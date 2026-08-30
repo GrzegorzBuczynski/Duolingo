@@ -18,6 +18,9 @@ public class User {
     @Column(nullable = false, unique = true)
     private String username;
 
+    @Column(name = "last_course_id")
+    private String lastCourseId;
+
     public Long getId() {
         return id;
     }
@@ -28,5 +31,13 @@ public class User {
 
     public void setUsername(String username) {
         this.username = username;
+    }
+
+    public String getLastCourseId() {
+        return lastCourseId;
+    }
+
+    public void setLastCourseId(String lastCourseId) {
+        this.lastCourseId = lastCourseId;
     }
 }
