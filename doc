@@ -36,3 +36,15 @@ frontend woła:
 cd learning-app/infra
 docker compose restart backend
 docker compose -f learning-app/infra/docker-compose.yml restart backend
+
+
+
+
+ Co chcesz, żebym zrobił dalej?
+Mogę np.:
+
+A) Naprawić MojeLingoApplication.java (przenieść do właściwego katalogu).
+B) Napisać porządny nginx.conf (serwowanie frontendu + reverse proxy /api → backend).
+C) Dodać healthchecki i .env do compose.
+D) Zbudować minimalny User stack (encja + repo + serwis + kontroler + JWT + hashowanie).
+E) Sprawdzić frontend (vite.config.js, Login.jsx) pod kątem CORS / proxy.

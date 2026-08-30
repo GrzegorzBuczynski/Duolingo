@@ -1,0 +1,150 @@
+OK, mam pełen obraz projektu. Poniżej podsumowanie + rzeczy, które rzuciły mi się w oczy.
+
+---
+
+## Struktura projektu
+
+```
+MojeLingo Pro/
+├── Makefile                       ← steruje docker-compose
+├── prompt.txt
+├── doc/
+└── learning-app/
+    ├── README.md
+    ├── infra/
+    │   ├── docker-compose.yml          ← produkcyjny
+    │   ├── docker-compose.dev.yml      ← developerski (volume mounts, hot reload)
+    │   ├── dockerignore.txt
+    │   └── nginx/nginx.conf            ← ⚠️ pusty
+    ├── backend/
+    │   ├── Dockerfile                  ← multi-stage: buduje JAR + uruchamia
+    │   ├── Dockerfile.dev              ← mvn spring-boot:run z live reload
+    │   ├── pom.xml                     ← Spring Boot 3.5.3, Java 21
+    │   └── src/main/
+    │       ├── java/com/MojeLingoApplication.java   ← ⚠️ zła ścieżka
+    │       ├── java/com/mojelingo/TestController.java
+    │       ├── java/com/mojelingo/user/UserController.java
+    │       └── resources/application.yml
+    └── frontend/
+        ├── Dockerfile / Dockerfile.dev
+        ├── package.json (Vite + React + axios)
+        └── src/...
+```
+
+---
+
+## Co robi każdy element
+
+### `Makefile`
+Wszystkie komendy idą przez `docker compose --file learning-app/infra/docker-compose.yml`. Cele: `up`, `down`, `build`, `rebuild`, `logs`, `ps`, `clean`, `fclean`, plus `dev-build/dev-up/dev/dev-down` dla compose.dev. **Działa poprawnie.**
+
+### `infra/docker-compose.yml`
+- **backend** — `context: ../backend`, `Dockerfile`, port 8080, dane do Postgresa przez env.
+- **frontend** — `context: ../frontend`, port 80, zależy od backendu.
+- **db** — `postgres:15`, hasło `admin`/`admin`, port 5432 wystawiony na hosta.
+
+Konteksty budowania są OK — `../backend` z `learning-app/infra/` = `learning-app/backend/` = katalog z `pom.xml`. **To powinno działać po twojej poprawce.**
+
+### `infra/docker-compose.dev.yml`
+Identyczne usługi, ale:
+- backend: `Dockerfile.dev` + volume `../backend:/app` + `command: mvn spring-boot:run` → live reload.
+- frontend: volume `../frontend:/app` + `npm run dev` → Vite HMR.
+- brak obrazu `postgres` w specyfikacji (ale usługa `db` nadal zdefiniowana).
+
+### `backend/Dockerfile` (produkcyjny)
+Multi-stage:
+1. `maven:3.9-eclipse-temurin-21` → `mvn clean package` → JAR.
+2. `eclipse-temurin:21` → kopiuje JAR → `java -jar app.jar`. ✅
+
+### `backend/Dockerfile.dev`
+Po prostu `mvn spring-boot:run` z `COPY . .`. OK dla devu.
+
+### `backend/pom.xml`
+- Spring Boot **3.5.3**
+- Java **21**
+- Starters: `web`, `data-jpa`, `postgresql`, `test`
+- Brak: startera security, validation, lombok, flyway/liquibase.
+- Brak: **JJWT** do obsługi tokena (a `application.yml` ma sekcję `jwt.secret`!).
+
+### `application.yml`
+```yaml
+server.port: 8080
+spring.datasource: jdbc:postgresql://db:5432/app  ← 'db' to nazwa serwisu, OK
+spring.jpa.hibernate.ddl-auto: update            ← tworzy/aktualizuje tabele
+spring.jpa.show-sql: true                        ← loguje SQL
+jwt.secret: "change_me"                          ← placeholder
+```
+
+### `MojeLingoApplication.java`
+Standardowy `main()` z `@SpringBootApplication`. ⚠️ Ale patrz niżej.
+
+### `TestController.java`
+`GET /api/test` → `"Backend działa!"`. Smoke test.
+
+### `UserController.java`
+`GET /api/users` → `"Backend działa"`. ⚠️ Duplikat sensu — dwa endpointy robiące to samo.
+
+### `frontend/src/api/client.js`
+Axios z:
+- `baseURL`: `import.meta.env.VITE_API_URL || '/api'` → w produkcji musi być reverse proxy na `/api` (nginx → backend:8080).
+- Automatyczny nagłówek `Authorization: Bearer <token>` z `localStorage`.
+
+---
+
+## ⚠️ Problemy, które widzę
+
+### 1. `MojeLingoApplication.java` jest w złym katalogu
+Plik leży w:
+```
+backend/src/main/java/com/MojeLingoApplication.java
+```
+Ale deklaruje `package com.mojelingo;`. Powinien być w:
+```
+backend/src/main/java/com/mojelingo/MojeLingoApplication.java
+```
+Maven to skompiluje (katalog nie musi zgadzać się z pakietem dla kompilatora), ale:
+- IDE będzie krzyczeć,
+- **`@ComponentScan` startuje z pakietu klasy głównej** → skanuje `com.mojelingo.*` → i tak znajdzie kontrolery (bo są tam, gdzie powinny), więc **apka ruszy**,
+- ale to bałagan — łamie konwencję Maven i każdej sensownej struktury projektu Spring.
+
+### 2. `nginx.conf` jest pusty
+```
+$ wc -l learning-app/infra/nginx/nginx.conf
+1 (sam znak nowej linii / spacja)
+```
+Frontendu kontener `mojelingo/frontend` nie ma jak serwować plików ani proxy'ować `/api` do backendu. Przy `docker compose up frontend` dostaniesz kontener, który albo w ogóle nie wystartuje, albo zwróci 403/domyślną stronę nginx. **To wygląda na główną przyczynę kłopotów z frontendem.**
+
+### 3. Brak zależności do JWT
+`application.yml` ma `jwt.secret`, ale `pom.xml` nie ma żadnej biblioteki JWT (np. `io.jsonwebtoken:jjwt-api/jjwt-impl/jjwt-jackson`). Sekcja konfiguracji jest martwa — nikt jej nie czyta.
+
+### 4. Brak `UserService` / `UserRepository` / encji `User`
+Są tylko dwa kontrolery, zero logiki biznesowej. Żeby rejestracja/logowanie miały sens, potrzebujesz:
+- encja `User` (`@Entity`),
+- `UserRepository` (`extends JpaRepository<User, Long>`),
+- `UserService`,
+- hashowanie hasła (`BCryptPasswordEncoder`).
+
+### 5. Hardcoded poświadczenia w compose
+`admin/admin` dla Postgresa i datasource. Powinny być w `.env` (i `.env` w `.gitignore`).
+
+### 6. Brak healthchecków w compose
+`depends_on` czeka tylko na **start** kontenera, nie na gotowość usługi. Jeśli backend wstanie szybciej niż Postgres zaakceptuje połączenia — backend się wywali. Rozwiązanie: `healthcheck` dla `db` + `condition: service_healthy` w `depends_on`.
+
+### 7. `UserController` i `TestController` to duplikaty
+Oba zwracają string `"Backend działa"` z różnych endpointów. Jeden wystarczy.
+
+### 8. Brak CORS
+Frontend gada z backendem (chyba) przez nginx reverse proxy na `/api`. Jeśli w dev odpalasz frontend na `localhost:5173` i backend na `localhost:8080` — dostaniesz CORS error. W dev compose'u masz CORS-a rozwiązanego albo przez proxy Vite (`vite.config.js` ma `proxy: '/api'`?), albo wymaga konfiguracji WebMvcConfigurer. Nie widzę ani CORS-a w backendzie, ani proxy w `vite.config.js` (nie czytałem jeszcze).
+
+---
+
+## Co chcesz, żebym zrobił dalej?
+
+Mogę np.:
+- **A)** Naprawić `MojeLingoApplication.java` (przenieść do właściwego katalogu).
+- **B)** Napisać porządny `nginx.conf` (serwowanie frontendu + reverse proxy `/api` → backend).
+- **C)** Dodać healthchecki i `.env` do compose.
+- **D)** Zbudować minimalny `User` stack (encja + repo + serwis + kontroler + JWT + hashowanie).
+- **E)** Sprawdzić frontend (`vite.config.js`, `Login.jsx`) pod kątem CORS / proxy.
+
+Które?
