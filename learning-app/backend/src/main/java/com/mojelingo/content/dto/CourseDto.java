@@ -6,5 +6,6 @@ public record CourseDto(
         String id,
         String name,
         String icon,
-        List<LessonSummary> lessons) {
+        List<LessonSummary> lessons,
+        List<DeckSummary> decks) {
 }

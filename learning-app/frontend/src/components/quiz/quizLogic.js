@@ -1,15 +1,26 @@
 export function isAnswerCorrect(question, answer) {
   if (question.type === 'multiple_choice') return answer === question.correct
-  if (question.type === 'typing') return question.correct.includes(String(answer).trim())
+  if (question.type === 'typing' || question.type === 'listening') {
+    return question.correct.includes(String(answer).trim())
+  }
   if (question.type === 'word_blocks') {
     return JSON.stringify(answer) === JSON.stringify(question.correct_order)
   }
+  if (question.type === 'matching') return matchingCorrect(question, answer)
   return false
+}
+
+function matchingCorrect(question, answer) {
+  const norm = (pairs) => pairs.map((p) => [...p].sort().join('=')).sort().join(';')
+  return norm(answer) === norm(question.pairs)
 }
 
 export function correctAnswerText(question) {
   if (question.type === 'multiple_choice') return question.correct
-  if (question.type === 'typing') return question.correct[0]
+  if (question.type === 'typing' || question.type === 'listening') return question.correct[0]
+  if (question.type === 'matching') {
+    return question.pairs.map((p) => p.join(' – ')).join(', ')
+  }
   return (question.correct_order || []).join(' ')
 }
 

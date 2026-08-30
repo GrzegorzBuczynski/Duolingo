@@ -11,5 +11,7 @@ public record QuestionDto(
         List<String> options,
         JsonNode correct,
         List<String> blocks,
+        List<List<String>> pairs,
+        String word,
         @JsonProperty("correct_order") List<String> correctOrder) {
 }

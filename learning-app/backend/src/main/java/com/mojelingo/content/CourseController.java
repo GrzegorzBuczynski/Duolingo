@@ -15,9 +15,11 @@ import com.mojelingo.content.dto.LessonDto;
 public class CourseController {
 
     private final ContentService contentService;
+    private final LessonService lessonService;
 
-    public CourseController(ContentService contentService) {
+    public CourseController(ContentService contentService, LessonService lessonService) {
         this.contentService = contentService;
+        this.lessonService = lessonService;
     }
 
     @GetMapping("/courses")
@@ -27,6 +29,6 @@ public class CourseController {
 
     @GetMapping("/courses/{courseId}/lessons/{lessonId}")
     public LessonDto getLesson(@PathVariable String courseId, @PathVariable String lessonId) {
-        return contentService.getLesson(courseId, lessonId);
+        return lessonService.getLesson(courseId, lessonId);
     }
 }

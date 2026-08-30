@@ -1,0 +1,9 @@
+{
+    "lessonTitle": "JS: Funkcje",
+    "questions": [
+        { "type": "typing", "question": "Wpisz słowo kluczowe zwracające wartość z funkcji", "correct": ["return"] },
+        { "type": "multiple_choice", "question": "Uzupełnij: 'function add(a, b) { ___ a + b }'", "options": ["return", "give", "print", "yield"], "correct": "return" },
+        { "type": "word_blocks", "question": "Ułóż kod: strzałka podwajająca liczbę", "blocks": ["const", "dbl", "=", "(x)", "=>", "x", "*", "2", "+"], "correct_order": ["const", "dbl", "=", "(x)", "=>", "x", "*", "2"] },
+        { "type": "matching", "question": "Dopasuj pojęcia", "pairs": [["zwraca wartość", "return"], ["funkcja strzałkowa", "arrow function"], ["parametr", "parameter"], ["wywołanie funkcji", "call"]] }
+    ]
+}

@@ -1,4 +1,4 @@
-*,
+,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -298,6 +298,83 @@ body {
   border-color: var(--primary);
   background: #e7f9d4;
   color: var(--primary-dark);
+}
+
+/* Dopasuj pary */
+.matching {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.matching-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.matching-btn {
+  padding: 12px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.matching-btn.selected {
+  border-color: #b0b0b0;
+}
+
+.matching-btn.matched {
+  border-color: var(--primary);
+  background: #e7f9d4;
+  color: var(--primary-dark);
+  cursor: default;
+}
+
+.listen-btn {
+  width: 100%;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Fiszki */
+.flashcard {
+  min-height: 180px;
+  border: 3px solid var(--border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  background: #fff;
+  touch-action: none;
+  user-select: none;
+  cursor: pointer;
+}
+
+.flashcard-word {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.fc-meta {
+  font-size: 12px;
+  color: #999;
+}
+
+.swipe-hints {
+  display: flex;
+  gap: 10px;
+}
+
+.swipe-hints .btn {
+  flex: 1;
 }
 
 .submit {

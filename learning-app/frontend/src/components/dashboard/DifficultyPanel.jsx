@@ -2,6 +2,8 @@ const OPTIONS = [
   { type: 'multiple_choice', label: 'Wielokrotny wybór' },
   { type: 'word_blocks', label: 'Bloki tekstu' },
   { type: 'typing', label: 'Wpisywanie' },
+  { type: 'matching', label: 'Dopasuj pary' },
+  { type: 'listening', label: 'Słuchanie (audio)' },
 ]
 
 export default function DifficultyPanel({ settings, onToggle }) {

@@ -1,0 +1,9 @@
+{
+    "lessonTitle": "JS: Obiekty",
+    "questions": [
+        { "type": "multiple_choice", "question": "Jak dostać się do pola 'name' obiektu 'user'?", "options": ["user.name", "user->name", "user::name", "user[name]"], "correct": "user.name" },
+        { "type": "typing", "question": "Wpisz nazwę metody zamieniającej obiekt na tekst", "correct": ["JSON.stringify", "stringify"] },
+        { "type": "matching", "question": "Dopasuj pojęcia", "pairs": [["klucz", "key"], ["wartość", "value"], ["właściwość", "property"], ["metoda", "method"]] },
+        { "type": "word_blocks", "question": "Ułóż kod: obiekt użytkownika", "blocks": ["const", "user", "=", "{", "name:", "'Jan'", "}", "["], "correct_order": ["const", "user", "=", "{", "name:", "'Jan'", "}"] }
+    ]
+}
