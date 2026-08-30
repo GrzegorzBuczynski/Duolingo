@@ -12,14 +12,12 @@ export default function Flashcards() {
   const title = location.state?.title || 'Fiszki'
   const [cards, setCards] = useState(null)
   const [index, setIndex] = useState(0)
-  const [revealed, setRevealed] = useState(false)
   const [known, setKnown] = useState(0)
   const [unknown, setUnknown] = useState(0)
 
   function loadSession() {
     setCards(null)
     setIndex(0)
-    setRevealed(false)
     setKnown(0)
     setUnknown(0)
     getSession(courseId, deckId).then(setCards).catch(() => setCards([]))
@@ -34,9 +32,18 @@ export default function Flashcards() {
     sendAnswer(courseId, deckId, card.cardIndex, userKnown).catch(() => {})
     if (userKnown) setKnown((k) => k + 1)
     else setUnknown((u) => u + 1)
-    setRevealed(false)
     setIndex((i) => i + 1)
   }
+
+  useEffect(() => {
+    function onKey(e) {
+      if (!cards || index >= cards.length) return
+      if (e.key === 'ArrowRight') answer(true)
+      else if (e.key === 'ArrowLeft') answer(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
 
   const topbar = <QuizHeader title={title} onBack={() => navigate('/')} />
 
@@ -69,8 +76,6 @@ export default function Flashcards() {
       <Flashcard
         key={card.cardIndex}
         card={card}
-        revealed={revealed}
-        onReveal={() => setRevealed(true)}
         onAnswer={answer}
       />
     </AppShell>

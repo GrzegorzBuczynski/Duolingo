@@ -2,13 +2,15 @@ import { useRef, useState } from 'react'
 
 const SWIPE_THRESHOLD = 90
 
-export default function Flashcard({ card, revealed, onReveal, onAnswer }) {
+export default function Flashcard({ card, onAnswer }) {
+  const [side, setSide] = useState('pl')
   const startX = useRef(null)
+  const swiped = useRef(false)
   const [delta, setDelta] = useState(0)
 
   function down(e) {
-    if (!revealed) return
     startX.current = e.clientX
+    swiped.current = false
   }
 
   function move(e) {
@@ -18,10 +20,20 @@ export default function Flashcard({ card, revealed, onReveal, onAnswer }) {
 
   function up() {
     if (startX.current === null) return
-    if (delta > SWIPE_THRESHOLD) onAnswer(true)
-    else if (delta < -SWIPE_THRESHOLD) onAnswer(false)
+    if (Math.abs(delta) > SWIPE_THRESHOLD) {
+      swiped.current = true
+      onAnswer(delta > 0)
+    }
     startX.current = null
     setDelta(0)
+  }
+
+  function flip() {
+    if (swiped.current) {
+      swiped.current = false
+      return
+    }
+    setSide(side === 'pl' ? 'en' : 'pl')
   }
 
   const dragStyle = delta !== 0 ? { transform: `translateX(${delta}px)`, opacity: 0.9 } : undefined
@@ -35,22 +47,17 @@ export default function Flashcard({ card, revealed, onReveal, onAnswer }) {
         onPointerMove={move}
         onPointerUp={up}
         onPointerLeave={up}
+        onClick={flip}
       >
-        <div className="flashcard-word" onClick={!revealed ? onReveal : undefined}>
-          {revealed ? card.en : card.pl}
+        <div className="flashcard-word">{side === 'pl' ? card.pl : card.en}</div>
+        <div className="fc-meta">
+          Lista {card.box} · kliknij, aby przełączyć PL ⇄ EN
         </div>
-        <div className="fc-meta">Lista {card.box} {revealed ? '· przeciągnij lub użyj przycisków' : ''}</div>
       </div>
-      {revealed ? (
-        <div className="swipe-hints">
-          <button className="btn danger" onClick={() => onAnswer(false)}>← Nie znam</button>
-          <button className="btn" onClick={() => onAnswer(true)}>Znam →</button>
-        </div>
-      ) : (
-        <button className="btn" style={{ width: '100%' }} onClick={onReveal}>
-          Pokaż odpowiedź
-        </button>
-      )}
+      <div className="swipe-hints">
+        <button className="btn danger" onClick={() => onAnswer(false)}>← Nie znam</button>
+        <button className="btn" onClick={() => onAnswer(true)}>Znam →</button>
+      </div>
     </div>
   )
 }
