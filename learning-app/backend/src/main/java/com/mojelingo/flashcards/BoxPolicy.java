@@ -23,9 +23,9 @@ public final class BoxPolicy {
         return Math.min(BOXES, box + 1);
     }
 
-    public static Map<Integer, Integer> boxByIndex(List<FlashcardState> states) {
-        Map<Integer, Integer> map = new HashMap<>();
-        states.forEach(s -> map.put(s.getCardIndex(), s.getBox()));
+    public static Map<String, Integer> boxById(List<FlashcardState> states) {
+        Map<String, Integer> map = new HashMap<>();
+        states.forEach(s -> map.put(s.getCardId(), s.getBox()));
         return map;
     }
 }

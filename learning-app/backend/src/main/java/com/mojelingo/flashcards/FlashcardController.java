@@ -37,7 +37,7 @@ public class FlashcardController {
     @PostMapping("/master")
     public FlashcardAnswerDto master(@PathVariable String courseId, @PathVariable String deckId,
             @RequestBody FlashcardMasterRequest request) {
-        return flashcardService.master(DemoUserInitializer.DEMO_USERNAME, courseId, deckId, request.cardIndex());
+        return flashcardService.master(DemoUserInitializer.DEMO_USERNAME, courseId, deckId, request.cardId());
     }
 
     @GetMapping("/stats")

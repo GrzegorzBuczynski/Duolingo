@@ -29,7 +29,7 @@ export function useDeckSession(courseId, deckId) {
   function answer(userKnown) {
     const card = cards[index]
     const wasLast = index + 1 >= cards.length
-    sendAnswer(courseId, deckId, card.cardIndex, userKnown).catch(() => {})
+    sendAnswer(courseId, deckId, card.cardId, userKnown).catch(() => {})
     if (userKnown) setKnown((k) => k + 1)
     else setUnknown((u) => u + 1)
     setIndex((i) => i + 1)
@@ -50,8 +50,8 @@ export function useDeckSession(courseId, deckId) {
 
   function masterCurrent() {
     const card = cards[index]
-    masterCard(courseId, deckId, card.cardIndex).then(() => {
-      setCards(cards.filter((c) => c.cardIndex !== card.cardIndex))
+    masterCard(courseId, deckId, card.cardId).then(() => {
+      setCards(cards.filter((c) => c.cardId !== card.cardId))
       refreshStats()
     }).catch(() => {})
   }

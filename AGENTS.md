@@ -104,3 +104,27 @@ GET http://localhost:5173/src/<ścieżka-pliku>   →  sprawdź czy treść zawi
 
 - `dist/`, `node_modules/` — już ignorowane (learning-app/.gitignore); nie dodawać wyjątków.
 - Gałąź robocza: `refactor/frontend-backend-split`. Remote: `origin` (bez `demo` na originie).
+
+## 9. Fiszki i talie — obowiązkowe narzędzie
+
+- Zanim cokolwiek zrobisz z plikami `backend/src/main/resources/content/deck_*.json`,
+  przeczytaj **`learning-app/tools/README.md`** i używaj narzędzia (z katalogu `learning-app`):
+
+```bash
+node tools/decks.js check      # duplikaty wewnatrz + MIEDZY plikami, braki ID, statystyki
+node tools/decks.js fix        # migracja pl/en -> front/back, dedup, nadanie ID
+node tools/decks.js add deck_1 "kot" "cat"    # odmawia przy duplikacie (--force wymusza)
+node tools/decks.js remove deck_1 "kot"
+```
+
+- Karta ma stabilne `id` + `front`/`back`; talia ma `frontLang`/`backLang`.
+  **Nigdy nie zmieniaj istniejących `id`** — postęp użytkowników w bazie kluczuje się po `cardId`.
+- Nie edytuj talii ręcznie bez uruchomienia `check` po zmianie (narzędzie wykryje błędy,
+  których nie widzisz).
+- Po każdej zmianie treści talii zrestartuj backend (czyta treść przy starcie):
+
+```bash
+docker compose -f learning-app/infra/docker-compose.dev.yml restart backend
+```
+
+- `check` zwraca kod 1 przy problemach — traktuj jako bramkę jakości przed commitem.

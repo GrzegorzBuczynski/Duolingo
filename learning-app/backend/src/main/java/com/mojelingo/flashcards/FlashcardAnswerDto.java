@@ -1,6 +1,6 @@
 package com.mojelingo.flashcards;
 
 public record FlashcardAnswerDto(
-        int cardIndex,
+        String cardId,
         int box) {
 }

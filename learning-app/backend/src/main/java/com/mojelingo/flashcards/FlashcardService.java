@@ -1,10 +1,8 @@
 package com.mojelingo.flashcards;
 
-import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import java.util.stream.IntStream;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
@@ -39,69 +37,63 @@ public class FlashcardService {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nieprawidlowy numer listy");
         }
         DeckDto deck = deckService.getDeck(courseId, deckId);
-        Long userId = userRepository.findByUsername(username)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
-                .getId();
-        Map<Integer, Integer> boxes = BoxPolicy
-                .boxByIndex(stateRepository.findByUserIdAndDeckId(userId, deckId));
-        return IntStream.range(0, deck.cards().size())
-                .mapToObj(i -> new FlashcardSessionCardDto(i, deck.cards().get(i).pl(),
-                        deck.cards().get(i).en(), boxes.getOrDefault(i, 1)))
-                .filter(c -> c.box() == requested)
+        Long userId = findUserId(username);
+        Map<String, Integer> boxes = BoxPolicy
+                .boxById(stateRepository.findByUserIdAndDeckId(userId, deckId));
+        return deck.cards().stream()
+                .filter(c -> boxes.getOrDefault(c.id(), 1) == requested)
                 .limit(requested <= BoxPolicy.LEARNING_BOXES ? MAX_PER_SESSION : deck.cards().size())
+                .map(c -> new FlashcardSessionCardDto(c.id(), c.front(), c.back(),
+                        boxes.getOrDefault(c.id(), 1)))
                 .toList();
     }
 
     @Transactional
     public FlashcardAnswerDto answer(String username, String courseId, String deckId, FlashcardAnswerRequest request) {
-        DeckDto deck = deckService.getDeck(courseId, deckId);
-        if (request.cardIndex() < 0 || request.cardIndex() >= deck.cards().size()) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nieprawidlowy indeks karty");
-        }
+        validateCard(courseId, deckId, request.cardId());
         User user = userRepository.findByUsername(username)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"));
         FlashcardState state = stateRepository
-                .findByUserIdAndDeckIdAndCardIndex(user.getId(), deckId, request.cardIndex())
+                .findByUserIdAndDeckIdAndCardId(user.getId(), deckId, request.cardId())
                 .orElseGet(() -> {
                     FlashcardState s = new FlashcardState();
                     s.setUser(user);
                     s.setDeckId(deckId);
-                    s.setCardIndex(request.cardIndex());
+                    s.setCardId(request.cardId());
                     s.setBox(1);
                     return s;
                 });
         state.setBox(BoxPolicy.promote(state.getBox(), request.known()));
         stateRepository.save(state);
-        return new FlashcardAnswerDto(request.cardIndex(), state.getBox());
+        return new FlashcardAnswerDto(request.cardId(), state.getBox());
     }
 
     /** Przeniesienie fiszki od razu do listy 5 (umiem) - bez powtorek. */
     @Transactional
-    public FlashcardAnswerDto master(String username, String courseId, String deckId, int cardIndex) {
+    public FlashcardAnswerDto master(String username, String courseId, String deckId, String cardId) {
+        validateCard(courseId, deckId, cardId);
         User user = userRepository.findByUsername(username)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"));
         FlashcardState state = stateRepository
-                .findByUserIdAndDeckIdAndCardIndex(user.getId(), deckId, cardIndex)
+                .findByUserIdAndDeckIdAndCardId(user.getId(), deckId, cardId)
                 .orElseGet(() -> {
                     FlashcardState s = new FlashcardState();
                     s.setUser(user);
                     s.setDeckId(deckId);
-                    s.setCardIndex(cardIndex);
+                    s.setCardId(cardId);
                     s.setBox(BoxPolicy.BOXES);
                     return s;
                 });
         state.setBox(BoxPolicy.BOXES);
         stateRepository.save(state);
-        return new FlashcardAnswerDto(cardIndex, BoxPolicy.BOXES);
+        return new FlashcardAnswerDto(cardId, BoxPolicy.BOXES);
     }
 
     public FlashcardStatsDto stats(String courseId, String deckId, String username) {
         int total = deckService.getDeck(courseId, deckId).cards().size();
-        Long userId = userRepository.findByUsername(username)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
-                .getId();
-        Map<Integer, Integer> boxes = BoxPolicy
-                .boxByIndex(stateRepository.findByUserIdAndDeckId(userId, deckId));
+        Long userId = findUserId(username);
+        Map<String, Integer> boxes = BoxPolicy
+                .boxById(stateRepository.findByUserIdAndDeckId(userId, deckId));
         Map<Integer, Long> distribution = new HashMap<>();
         int higher = 0;
         for (int box = 2; box <= BoxPolicy.BOXES; box++) {
@@ -112,5 +104,19 @@ public class FlashcardService {
         }
         distribution.put(1, (long) total - higher);
         return new FlashcardStatsDto(total, distribution);
+    }
+
+    private void validateCard(String courseId, String deckId, String cardId) {
+        DeckDto deck = deckService.getDeck(courseId, deckId);
+        boolean exists = deck.cards().stream().anyMatch(c -> c.id().equals(cardId));
+        if (!exists) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nieprawidlowa karta");
+        }
+    }
+
+    private Long findUserId(String username) {
+        return userRepository.findByUsername(username)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
+                .getId();
     }
 }

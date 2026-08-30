@@ -1,0 +1,64 @@
+# ===== System / OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE / edytory =====
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.iml
+
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# ===== Build artifacts =====
+dist/
+build/
+target/
+out/
+.cache/
+coverage/
+.nyc_output/
+
+# ===== Java / JVM =====
+*.class
+*.jar
+.gradle/
+
+# ===== Docker (lokalne nadpisania) =====
+docker-compose.override.yml
+
+# ===== Logs =====
+logs/
+*.log
+
+# ===== Environment / secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Runtime data / uploads =====
+uploads/
+.runtime/
+data/
+*.sqlite
+*.sqlite-journal
+*.db
+
+# ===== Temporary / backup files =====
+*.bak
+*.tmp
+*.orig
+tmp/
+temp/
+
+
+2026-08-30 21_44_54-Logs _ OpenRouter – Brave.png

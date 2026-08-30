@@ -1,6 +1,7 @@
 package com.mojelingo.content.dto;
 
 public record CardDto(
-        String pl,
-        String en) {
+        String id,
+        String front,
+        String back) {
 }

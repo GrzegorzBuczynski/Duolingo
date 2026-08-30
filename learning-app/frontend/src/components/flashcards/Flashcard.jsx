@@ -3,7 +3,7 @@ import { useRef, useState } from 'react'
 const SWIPE_THRESHOLD = 90
 
 export default function Flashcard({ card, onAnswer }) {
-  const [side, setSide] = useState('pl')
+  const [side, setSide] = useState('front')
   const startX = useRef(null)
   const swiped = useRef(false)
   const [delta, setDelta] = useState(0)
@@ -33,7 +33,7 @@ export default function Flashcard({ card, onAnswer }) {
       swiped.current = false
       return
     }
-    setSide(side === 'pl' ? 'en' : 'pl')
+    setSide(side === 'front' ? 'back' : 'front')
   }
 
   const dragStyle = delta !== 0 ? { transform: `translateX(${delta}px)`, opacity: 0.9 } : undefined
@@ -49,9 +49,10 @@ export default function Flashcard({ card, onAnswer }) {
         onPointerLeave={up}
         onClick={flip}
       >
-        <div className={`box-badge box-${card.box}`}>Lista {card.box} z 4</div>
-        <div className="flashcard-word">{side === 'pl' ? card.pl : card.en}</div>
-        <div className="fc-meta">{side === 'pl' ? 'polski' : 'angielski'} · kliknij, aby przełączyć</div>
+        <div className="flashcard-word">{side === 'front' ? card.front : card.back}</div>
+        <div className="fc-meta">
+          Lista {card.box} · kliknij, aby przełączyć stronę
+        </div>
       </div>
       <div className="swipe-hints">
         <button className="btn danger" onClick={() => onAnswer(false)}>← Nie znam</button>

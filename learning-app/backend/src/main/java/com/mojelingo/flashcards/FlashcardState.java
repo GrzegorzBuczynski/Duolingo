@@ -13,11 +13,12 @@ import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 
 /**
- * Stan jednej fiszki uzytkownika w systemie Leitnera (box 1-4).
+ * Stan jednej fiszki uzytkownika (system Leitnera, box 1-5).
+ * Kluczowana po stabilnym ID karty z pliku tresci - pozycja w talii nie ma znaczenia.
  */
 @Entity
 @Table(name = "flashcard_state", uniqueConstraints = @UniqueConstraint(columnNames = { "user_id", "deck_id",
-        "card_index" }))
+        "card_id" }))
 public class FlashcardState {
 
     @Id
@@ -31,8 +32,8 @@ public class FlashcardState {
     @Column(name = "deck_id", nullable = false)
     private String deckId;
 
-    @Column(name = "card_index", nullable = false)
-    private int cardIndex;
+    @Column(name = "card_id", nullable = false)
+    private String cardId;
 
     @Column(nullable = false)
     private int box;
@@ -57,12 +58,12 @@ public class FlashcardState {
         this.deckId = deckId;
     }
 
-    public int getCardIndex() {
-        return cardIndex;
+    public String getCardId() {
+        return cardId;
     }
 
-    public void setCardIndex(int cardIndex) {
-        this.cardIndex = cardIndex;
+    public void setCardId(String cardId) {
+        this.cardId = cardId;
     }
 
     public int getBox() {

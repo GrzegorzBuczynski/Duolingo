@@ -9,5 +9,5 @@ public interface FlashcardStateRepository extends JpaRepository<FlashcardState, 
 
     List<FlashcardState> findByUserIdAndDeckId(Long userId, String deckId);
 
-    Optional<FlashcardState> findByUserIdAndDeckIdAndCardIndex(Long userId, String deckId, int cardIndex);
+    Optional<FlashcardState> findByUserIdAndDeckIdAndCardId(Long userId, String deckId, String cardId);
 }

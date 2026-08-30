@@ -5,13 +5,13 @@ export async function getSession(courseId, deckId, box) {
   return res.data
 }
 
-export async function sendAnswer(courseId, deckId, cardIndex, known) {
-  const res = await apiClient.post(`/flashcards/${courseId}/${deckId}/answer`, { cardIndex, known })
+export async function sendAnswer(courseId, deckId, cardId, known) {
+  const res = await apiClient.post(`/flashcards/${courseId}/${deckId}/answer`, { cardId, known })
   return res.data
 }
 
-export async function masterCard(courseId, deckId, cardIndex) {
-  const res = await apiClient.post(`/flashcards/${courseId}/${deckId}/master`, { cardIndex })
+export async function masterCard(courseId, deckId, cardId) {
+  const res = await apiClient.post(`/flashcards/${courseId}/${deckId}/master`, { cardId })
   return res.data
 }
 
