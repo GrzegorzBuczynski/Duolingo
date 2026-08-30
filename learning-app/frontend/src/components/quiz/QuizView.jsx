@@ -3,7 +3,6 @@ import { saveProgress } from '../../api/progressApi'
 import { loadQuizTypes } from '../../state/settings'
 import { useQuiz } from '../../hooks/useQuiz'
 import { correctAnswerText, hasAnswer } from './quizLogic'
-import QuizHeader from './QuizHeader'
 import AnswerArea from './AnswerArea'
 import Feedback from './Feedback'
 
@@ -24,18 +23,13 @@ export default function QuizView({ courseId, lessonId, lesson }) {
   const quiz = useQuiz(questions, finish)
   const question = questions[quiz.index]
 
-  if (!question) {
-    return (
-      <div id="quizView">
-        <QuizHeader title={lesson.lessonTitle} progressPercent={0} onBack={() => navigate('/')} />
-        <p>Brak pytań dla wybranych typów. Włącz je w zakładce 🎯.</p>
-      </div>
-    )
-  }
+  if (!question) return <p>Brak pytań dla wybranych typów. Włącz je w zakładce 🎯.</p>
 
   return (
-    <div id="quizView">
-      <QuizHeader title={lesson.lessonTitle} progressPercent={quiz.percent} onBack={() => navigate('/')} />
+    <>
+      <div className="progress-bar">
+        <div className="progress-fill" style={{ width: `${quiz.percent}%` }} />
+      </div>
       <p className="question">{question.question}</p>
       <AnswerArea key={quiz.index} question={question} locked={quiz.answered} onAnswer={quiz.setAnswer} />
       <Feedback visible={quiz.answered} wasCorrect={quiz.wasCorrect} correctText={correctAnswerText(question)} />
@@ -46,6 +40,6 @@ export default function QuizView({ courseId, lessonId, lesson }) {
       >
         {quiz.answered ? 'Dalej' : 'Sprawdź'}
       </button>
-    </div>
+    </>
   )
 }

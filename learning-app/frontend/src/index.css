@@ -1,3 +1,9 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 :root {
   --primary: #58cc02;
   --primary-dark: #58a700;
@@ -16,29 +22,34 @@ body {
   display: flex;
   justify-content: center;
   height: 100vh;
-  box-sizing: border-box;
+}
+
+/* Wrapper Reacta - musi wypelniac body, inaczej kontener dopasowuje sie do tresci */
+#root {
+  width: 100%;
+  height: 100%;
 }
 
 .container {
   width: 100%;
-  max-width: 500px;
+  max-width: 400px;
   height: 100%;
   background: var(--bg);
   border-radius: 16px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   padding: 20px;
-  box-sizing: border-box;
   position: relative;
   display: flex;
   flex-direction: column;
   overflow: hidden;
 }
 
-/* Obszar paneli - przewijalny, topbar zawsze na gorze */
-#mainView,
-#quizView {
+/* Przewijalny obszar widoku - wspolny dla dashboardu i quizu */
+#view {
   flex: 1;
+  width: 100%;
   overflow-y: auto;
+  scrollbar-gutter: stable;
 }
 
 .header {
@@ -50,15 +61,9 @@ body {
   gap: 5px;
 }
 
-.btn-group {
-  display: flex;
-  gap: 5px;
-  flex-wrap: wrap;
-}
-
-/* Pasek zakladek */
 .topbar {
   display: flex;
+  width: 100%;
   gap: 5px;
   margin-bottom: 15px;
   padding-bottom: 10px;
@@ -74,11 +79,7 @@ body {
   align-items: center;
 }
 
-.topbar-content.hidden {
-  display: none;
-}
-
-#topbarQuiz h2 {
+.topbar h2 {
   margin: 0;
   font-size: 18px;
   flex: 1;
@@ -86,7 +87,8 @@ body {
 }
 
 .tab-btn {
-  flex: 1;
+  flex: 1 1 0;
+  min-width: 0;
   padding: 10px;
   font-size: 22px;
   background: #fff;
@@ -104,18 +106,6 @@ body {
 .course-item.active {
   border-color: var(--primary);
   background: #e7f9d4;
-}
-
-/* Akcje w panelu ustawien */
-.settings-actions {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-}
-
-.settings-actions .btn {
-  flex: 1;
-  text-align: center;
 }
 
 .btn {
@@ -139,16 +129,11 @@ body {
   color: var(--error);
 }
 
+/* Panel widoczny tylko dla aktywnej zakladki (renderowanie warunkowe) */
 .panel {
-  display: none;
-  margin-bottom: 20px;
   padding: 15px;
   background: #f0f0f0;
   border-radius: 12px;
-}
-
-.panel.show {
-  display: block;
 }
 
 .course-list {
@@ -232,10 +217,6 @@ body {
   visibility: visible;
 }
 
-.hidden {
-  display: none !important;
-}
-
 .progress-bar {
   width: 100%;
   height: 12px;
@@ -275,25 +256,12 @@ body {
   cursor: pointer;
 }
 
-.answer-btn.correct {
-  border-color: var(--primary);
-  background: #d7ffb8;
-  color: var(--primary-dark);
-}
-
-.answer-btn.incorrect {
-  border-color: var(--error);
-  background: #ffdada;
-  color: var(--error);
-}
-
 .text-input {
   width: 100%;
   padding: 15px;
   font-size: 18px;
   border: 2px solid var(--border);
   border-radius: 12px;
-  box-sizing: border-box;
   margin-bottom: 20px;
   text-align: center;
 }

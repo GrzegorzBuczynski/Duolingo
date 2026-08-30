@@ -1,10 +1,13 @@
 import { useEffect, useState } from 'react'
-import { useParams } from 'react-router-dom'
+import { useNavigate, useParams } from 'react-router-dom'
 import { getLesson } from '../api/contentApi'
+import AppShell from '../components/layout/AppShell'
+import QuizHeader from '../components/quiz/QuizHeader'
 import QuizView from '../components/quiz/QuizView'
 
 export default function Lesson() {
   const { courseId, lessonId } = useParams()
+  const navigate = useNavigate()
   const [lesson, setLesson] = useState(null)
   const [error, setError] = useState('')
 
@@ -16,12 +19,14 @@ export default function Lesson() {
       .catch(() => setError('Błąd ładowania lekcji!'))
   }, [courseId, lessonId])
 
-  if (error) return <div className="container"><p>{error}</p></div>
-  if (!lesson) return <div className="container"><p>Ładowanie...</p></div>
+  const topbar = <QuizHeader title={lesson?.lessonTitle || 'Lekcja'} onBack={() => navigate('/')} />
+
+  if (error) return <AppShell topbarContent={topbar}><p>{error}</p></AppShell>
+  if (!lesson) return <AppShell topbarContent={topbar}><p>Ładowanie...</p></AppShell>
 
   return (
-    <div className="container">
+    <AppShell topbarContent={topbar}>
       <QuizView key={lessonId} courseId={courseId} lessonId={lessonId} lesson={lesson} />
-    </div>
+    </AppShell>
   )
 }

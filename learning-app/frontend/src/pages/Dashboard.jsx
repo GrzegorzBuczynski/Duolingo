@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useDashboardData } from '../hooks/useDashboardData'
 import { loadSettings, saveSettings } from '../state/settings'
+import AppShell from '../components/layout/AppShell'
 import TabBar from '../components/dashboard/TabBar'
 import DashboardPanels from '../components/dashboard/DashboardPanels'
 
@@ -22,25 +23,26 @@ export default function Dashboard() {
   }
 
   const currentCourse = courses.find((c) => c.id === currentCourseId)
-  if (error) return <div className="container"><p>{error}</p></div>
+  const startLesson = (cid, lid) => navigate(`/lesson/${cid}/${lid}`)
+  const topbar = <TabBar active={activeTab} onSelect={setActiveTab} />
+
+  if (error) {
+    return <AppShell topbarContent={topbar}><p>{error}</p></AppShell>
+  }
 
   return (
-    <div className="container">
-      <div className="header"><strong>MojeLingo</strong></div>
-      <TabBar active={activeTab} onSelect={setActiveTab} />
-      <div id="mainView">
-        <DashboardPanels
-          activeTab={activeTab}
-          courses={courses}
-          currentCourse={currentCourse}
-          progress={progress}
-          settings={settings}
-          onSelectCourse={setCurrentCourseId}
-          onToggleType={toggleType}
-          onStartLesson={(cid, lid) => navigate(`/lesson/${cid}/${lid}`)}
-          onProgressChanged={reloadProgress}
-        />
-      </div>
-    </div>
+    <AppShell topbarContent={topbar}>
+      <DashboardPanels
+        activeTab={activeTab}
+        courses={courses}
+        currentCourse={currentCourse}
+        progress={progress}
+        settings={settings}
+        onSelectCourse={setCurrentCourseId}
+        onToggleType={toggleType}
+        onStartLesson={startLesson}
+        onProgressChanged={reloadProgress}
+      />
+    </AppShell>
   )
 }
