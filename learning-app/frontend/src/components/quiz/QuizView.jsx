@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { saveProgress } from '../../api/progressApi'
 import { loadQuizTypes } from '../../state/settings'
@@ -10,29 +10,45 @@ import Feedback from './Feedback'
 export default function QuizView({ courseId, lessonId, lesson }) {
   const navigate = useNavigate()
   const questions = lesson.questions.filter((q) => loadQuizTypes().includes(q.type))
+  const quiz = useQuiz(questions)
+  const savedRef = useRef(false)
 
-  async function finish(accuracy) {
-    try {
-      await saveProgress(courseId, lessonId, true, accuracy)
-    } catch (e) {
-      console.error('Nie udało się zapisać postępu', e)
-    }
-    alert(`Ukończono lekcję! Poprawność z pierwszego podejścia: ${accuracy}%`)
-    navigate('/')
-  }
-
-  const quiz = useQuiz(questions, finish)
+  useEffect(() => {
+    if (!quiz.result || savedRef.current) return
+    savedRef.current = true
+    saveProgress(courseId, lessonId, true, quiz.result.accuracy)
+      .catch((e) => console.error('Nie udało się zapisać postępu', e))
+  }, [quiz.result, courseId, lessonId])
 
   useEffect(() => {
     function onKey(e) {
+      if (quiz.result) return
       if (e.key === 'Enter' && (quiz.answered || hasAnswer(quiz.answer))) quiz.submit()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [quiz.answered, quiz.answer, quiz.submit])
+  }, [quiz.answered, quiz.answer, quiz.submit, quiz.result])
+
+  if (quiz.result) {
+    const { accuracy, firstTry, total, repeats } = quiz.result
+    return (
+      <div className="lesson-complete">
+        <div className="complete-icon">🎉</div>
+        <h2 className="question">Lekcja ukończona!</h2>
+        <div className="accuracy-badge">{accuracy}%</div>
+        <p className="accuracy-label">poprawność z pierwszego podejścia</p>
+        <p style={{ textAlign: 'center' }}>
+          Dobre za 1. razem: <strong>{firstTry}/{total}</strong> · Dodatkowe powtórki: <strong>{repeats}</strong>
+        </p>
+        <div className="swipe-hints">
+          <button className="btn" onClick={() => navigate('/')}>← Kursy</button>
+          <button className="btn active" onClick={quiz.restart}>Powtórz lekcję</button>
+        </div>
+      </div>
+    )
+  }
 
   const question = quiz.current
-
   if (!question) return <p>Brak pytań dla wybranych typów. Włącz je w zakładce 🎯.</p>
 
   return (

@@ -5,11 +5,13 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Zasady systemu Leitnera: 4 listy; znana -> wyzej, nieznana -> lista 1.
+ * Zasady systemu Leitnera: listy 1-4 to nauka, lista 5 = "umiem".
+ * Znana -> wyzej (max 5), nieznana -> lista 1.
  */
 public final class BoxPolicy {
 
-    public static final int BOXES = 4;
+    public static final int BOXES = 5;
+    public static final int LEARNING_BOXES = 4;
 
     private BoxPolicy() {
     }

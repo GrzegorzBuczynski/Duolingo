@@ -48,3 +48,7 @@ B) Napisać porządny nginx.conf (serwowanie frontendu + reverse proxy /api → 
 C) Dodać healthchecki i .env do compose.
 D) Zbudować minimalny User stack (encja + repo + serwis + kontroler + JWT + hashowanie).
 E) Sprawdzić frontend (vite.config.js, Login.jsx) pod kątem CORS / proxy.
+
+
+tak agent restartował po zmianach??
+wsl -e bash -c "cd '/mnt/d/Programowanie/MojeLingo Pro' && docker compose -f learning-app/infra/docker-compose.dev.yml restart backend frontend"

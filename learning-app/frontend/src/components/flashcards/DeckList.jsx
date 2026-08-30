@@ -4,7 +4,7 @@ import { getStats } from '../../api/flashcardsApi'
 
 function formatBoxes(stats) {
   if (!stats) return 'Lista 1: ... | 2: ... | 3: ... | 4: ...'
-  return [1, 2, 3, 4].map((b) => `L${b}: ${stats.boxes[b] ?? 0}`).join(' | ')
+  return [1, 2, 3, 4, 5].map((b) => `L${b}: ${stats.boxes[b] ?? 0}`).join(' | ')
 }
 
 export default function DeckList({ courseId, decks }) {

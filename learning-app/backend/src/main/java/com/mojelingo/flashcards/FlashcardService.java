@@ -19,7 +19,7 @@ import com.mojelingo.user.UserRepository;
 @Service
 public class FlashcardService {
 
-    private static final int DEFAULT_LIMIT = 12;
+    private static final int MAX_PER_SESSION = 50;
 
     private final DeckService deckService;
     private final FlashcardStateRepository stateRepository;
@@ -32,17 +32,23 @@ public class FlashcardService {
         this.userRepository = userRepository;
     }
 
-    /** Sesja: karty posortowane po numerze listy (nizsze listy czesciej powtarzane). */
-    public List<FlashcardSessionCardDto> buildSession(String courseId, String deckId, String username, Integer limit) {
+    /** Karty z wybranej listy; listy 1-4 ograniczone do 50, lista 5 (umiem) bez limitu. */
+    public List<FlashcardSessionCardDto> buildSession(String courseId, String deckId, String username, Integer box) {
+        int requested = box == null ? 1 : box;
+        if (requested < 1 || requested > BoxPolicy.BOXES) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nieprawidlowy numer listy");
+        }
         DeckDto deck = deckService.getDeck(courseId, deckId);
-        Long userId = findUserId(username);
+        Long userId = userRepository.findByUsername(username)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
+                .getId();
         Map<Integer, Integer> boxes = BoxPolicy
                 .boxByIndex(stateRepository.findByUserIdAndDeckId(userId, deckId));
         return IntStream.range(0, deck.cards().size())
                 .mapToObj(i -> new FlashcardSessionCardDto(i, deck.cards().get(i).pl(),
                         deck.cards().get(i).en(), boxes.getOrDefault(i, 1)))
-                .sorted(Comparator.comparingInt(FlashcardSessionCardDto::box))
-                .limit(limit == null ? DEFAULT_LIMIT : limit)
+                .filter(c -> c.box() == requested)
+                .limit(requested <= BoxPolicy.LEARNING_BOXES ? MAX_PER_SESSION : deck.cards().size())
                 .toList();
     }
 
@@ -69,9 +75,31 @@ public class FlashcardService {
         return new FlashcardAnswerDto(request.cardIndex(), state.getBox());
     }
 
+    /** Przeniesienie fiszki od razu do listy 5 (umiem) - bez powtorek. */
+    @Transactional
+    public FlashcardAnswerDto master(String username, String courseId, String deckId, int cardIndex) {
+        User user = userRepository.findByUsername(username)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"));
+        FlashcardState state = stateRepository
+                .findByUserIdAndDeckIdAndCardIndex(user.getId(), deckId, cardIndex)
+                .orElseGet(() -> {
+                    FlashcardState s = new FlashcardState();
+                    s.setUser(user);
+                    s.setDeckId(deckId);
+                    s.setCardIndex(cardIndex);
+                    s.setBox(BoxPolicy.BOXES);
+                    return s;
+                });
+        state.setBox(BoxPolicy.BOXES);
+        stateRepository.save(state);
+        return new FlashcardAnswerDto(cardIndex, BoxPolicy.BOXES);
+    }
+
     public FlashcardStatsDto stats(String courseId, String deckId, String username) {
         int total = deckService.getDeck(courseId, deckId).cards().size();
-        Long userId = findUserId(username);
+        Long userId = userRepository.findByUsername(username)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
+                .getId();
         Map<Integer, Integer> boxes = BoxPolicy
                 .boxByIndex(stateRepository.findByUserIdAndDeckId(userId, deckId));
         Map<Integer, Long> distribution = new HashMap<>();
@@ -84,11 +112,5 @@ public class FlashcardService {
         }
         distribution.put(1, (long) total - higher);
         return new FlashcardStatsDto(total, distribution);
-    }
-
-    private Long findUserId(String username) {
-        return userRepository.findByUsername(username)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"))
-                .getId();
     }
 }

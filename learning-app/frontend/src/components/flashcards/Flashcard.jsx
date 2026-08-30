@@ -49,10 +49,9 @@ export default function Flashcard({ card, onAnswer }) {
         onPointerLeave={up}
         onClick={flip}
       >
+        <div className={`box-badge box-${card.box}`}>Lista {card.box} z 4</div>
         <div className="flashcard-word">{side === 'pl' ? card.pl : card.en}</div>
-        <div className="fc-meta">
-          Lista {card.box} · kliknij, aby przełączyć PL ⇄ EN
-        </div>
+        <div className="fc-meta">{side === 'pl' ? 'polski' : 'angielski'} · kliknij, aby przełączyć</div>
       </div>
       <div className="swipe-hints">
         <button className="btn danger" onClick={() => onAnswer(false)}>← Nie znam</button>

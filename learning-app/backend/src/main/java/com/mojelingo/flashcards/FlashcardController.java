@@ -24,14 +24,20 @@ public class FlashcardController {
 
     @GetMapping("/session")
     public List<FlashcardSessionCardDto> session(@PathVariable String courseId, @PathVariable String deckId,
-            @RequestParam(required = false) Integer limit) {
-        return flashcardService.buildSession(courseId, deckId, DemoUserInitializer.DEMO_USERNAME, limit);
+            @RequestParam(required = false) Integer box) {
+        return flashcardService.buildSession(courseId, deckId, DemoUserInitializer.DEMO_USERNAME, box);
     }
 
     @PostMapping("/answer")
     public FlashcardAnswerDto answer(@PathVariable String courseId, @PathVariable String deckId,
             @RequestBody FlashcardAnswerRequest request) {
         return flashcardService.answer(DemoUserInitializer.DEMO_USERNAME, courseId, deckId, request);
+    }
+
+    @PostMapping("/master")
+    public FlashcardAnswerDto master(@PathVariable String courseId, @PathVariable String deckId,
+            @RequestBody FlashcardMasterRequest request) {
+        return flashcardService.master(DemoUserInitializer.DEMO_USERNAME, courseId, deckId, request.cardIndex());
     }
 
     @GetMapping("/stats")
