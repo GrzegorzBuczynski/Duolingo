@@ -2,7 +2,7 @@
 
 > **W skrócie:** Słowo = **pojęcie** (tabela `tools/vocab/<zestaw>.txt`) albo karta w talii z pliku. W kursie każde słowo
 > jest **dokładnie raz**, w jednej **podgrupie** (talii). **Kolektory** (`content/collectors/*.json`) to manifesty
-> wskazujące podgrupy, maks. **1000 kart**, domyślnie przypięte. Bramka: `node tools/course.js check` (+ `vocab.js check`,
+> wskazujące podgrupy, umownie ok. 1000 kart (kontrola: 1300), domyślnie przypięte. Bramka: `node tools/course.js check` (+ `vocab.js check`,
 > `decks.js check`). Duplikatów nie kasuj ręcznie — scalaj z mapą `stareId=noweId` i SQL-em przenoszącym postęp.
 
 Szczegóły formatów: [slownictwo.md](slownictwo.md) (tabela pojęć), [talie.md](talie.md) (talie z plików),
@@ -30,16 +30,18 @@ pojęcie (PL|EN|ES|FR + nagrania)      ← tools/vocab/<zestaw>.txt  (wspólne d
 ## Twarde zasady
 
 1. **Jedno słowo = jedna karta w kursie** (duplikaty liczy się zawsze w obrębie jednego kursu, czyli pary języków).
-   `course.js check` zgłasza błąd przy: tym samym ID karty w dwóch podgrupach lub kolektorach, tej samej parze
-   przód|tył oraz **bliskim duplikacie** (ten sam tył i wspólny wariant przodu: „pomagać|to help” i
-   „pomagać, wspierać|help”; „to ” przed angielskim bezokolicznikiem i dopiski w nawiasach są pomijane).
+   **Duplikat = identyczna cała karta** (ten sam przód i ten sam tył w całości), a nie jedno wspólne słowo
+   (decyzja właściciela 2026-12-13): „półka, regał” i „półka (na książki)” to dwie karty. Pomijane są tylko wielkość
+   liter, końcowa interpunkcja i „to ” przed angielskim bezokolicznikiem. Identyczne karty z różnych pojęć kurs
+   pomija sam i zostawia **starsze pojęcie** (karty z plików przed słownictwem, ID `s1e…`/`s1f…` przed `s1n…`),
+   żeby nikt nie stracił postępu. `course.js check` zgłasza błąd przy tym samym ID albo tej samej parze przód|tył.
    Komunikat pokazuje kolektor każdej karty («Podstawy»), więc widać duplikaty między kolektorami.
    Ten sam tył przy innym przodzie (synonimy i homonimy: „święto”/„impreza” → „la fiesta”, „pociąg”/„trenować”
    → „train”) to tylko uwaga (`--all`).
 2. **ID kart są nietykalne** (ID pojęcia = pierwsze nagranie, `s1e0001`; ID karty z pliku = `d1_0001`, nowe
    w `wiecej_01.json` → `w01_0001`). Kartę z pliku wolno przenieść do innego pliku kursu razem z jej ID.
    Nie zmieniaj numerów nagrań w wierszach i nie nadawaj ID ręcznie — robią to `vocab.js build` i `decks.js add`.
-3. **Kolektor ≤ 1000 kart**, a podgrupa należy do co najwyżej jednego kolektora w kursie. Podgrupa poza
+3. **Kolektor umownie ok. 1000 kart** (`COLLECTOR_MAX` = 1300 w `course.js`), a podgrupa należy do co najwyżej jednego kolektora w kursie. Podgrupa poza
    kolektorami to uwaga (dopisz ją do manifestu albo świadomie zostaw).
 4. **Usuwanie duplikatu = scalenie:** karta, która znika, dostaje wpis `stareId=noweId` w `tools/scalenia/`,
    a postęp przenosi SQL (`UPDATE flashcard_state ... card_id`). Bez tego użytkownik traci postęp tej karty.
@@ -98,10 +100,9 @@ więc wychodzą dwa pojęcia: jedno z nagraniem ES, drugie z FR.
 - Mapę usuniętych ID dopisz do `tools/scalenia/<zestaw>.txt` i przenieś postęp SQL-em (wzór w
   `data/backups/postep-scalenia-slownictwo_1.sql`: `UPDATE ... WHERE card_id = '<stare>' AND NOT EXISTS (...)`).
 
-Różne pojęcia, które w danej parze języków dają tę samą kartę albo bliski duplikat („czas” i „pogoda” →
-`el tiempo|le temps` w `fr_es`; „piłka (mała)” i „piłka (duża)” → „ball” w `english`, choć po hiszpańsku to
-pelota/balón), nie wymagają zmian w tabeli: backend i `course.js` biorą w danym kursie pierwszą (kolejność
-kategorii), kolejne pomijają. Jeśli pominięta karta miała postęp, przenieś go SQL-em na tę, która została.
+Różne pojęcia, które w danej parze języków dają tę samą kartę albo bardzo podobną („czas” i „pogoda” →
+`el tiempo|le temps` w `fr_es`), nie wymagają zmian w tabeli: backend i `course.js` biorą w danym kursie starsze pojęcie,
+kolejne pomijają. Jeśli pominięta karta miała postęp, przenieś go SQL-em na tę, która została.
 
 ## Bramka przed oddaniem
 

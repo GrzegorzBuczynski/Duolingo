@@ -50,7 +50,7 @@ s1e0404|czy (w pytaniu)|question particle|-|est-ce que|A2
 - **POZIOM** (A1…C2, wymagany): `node tools/levels.js fill <zestaw>` wpisuje poziom z list CEFR-J (A1–B2) i Octanove
   (C1–C2) po tekście EN; słowa spoza list wypisuje — poziom ustawiasz ręcznie. `node tools/levels.js check <zestaw>`:
   rozkład poziomów, ile ustawionych ręcznie, które różnią się od listy. Listy: `data/zrodla/cefrj/` (poza gitem,
-  pobranie opisane na początku `tools/levels.js`). Dziś: A1 853, A2 317, B1 148, B2 35 (170 ręcznie, „teren” B2 zamiast C1).
+  pobranie opisane na początku `tools/levels.js`). Dziś: A1 1199, A2 1275, B1 148, B2 35 (171 ręcznie). Uzupełnianie z list partiami: `node tools/vocab_batch.js` ([zlecenia.md](zlecenia.md)).
 - **Poziom domowy kategorii:** słowa tego poziomu są w talii o ID kategorii (`<kurs>-slownictwo_1-01`), słowa innych
   poziomów — w taliach `…-01-b1` itd. Kolektor z polem `level` bierze z każdej kategorii z `parts` jej talię swojego
   poziomu (Podstawy A1, Rozszerzenie A2, Więcej słów B1, B2). B2 ponad ok. 1000 słów → kolektor „B2.1” (potem „B2.2”).

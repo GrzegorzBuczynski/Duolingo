@@ -41,7 +41,11 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
 - Wyjście: wiersze tabeli `|PL|EN|ES|FR|POZIOM|KATEGORIA` (puste ID — nada je `vocab.js build`), rzeczowniki
   hiszpańskie i francuskie z rodzajnikiem (`el/la`, `le/la/l'`), czasowniki w bezokoliczniku, EN jak na liście CEFR-J,
   kategoria z istniejących 50 (`#NN`) albo propozycja nowej.
-- Po zapisie: `vocab.js build`, `levels.js check`, `course.js check` (duplikaty), przegląd tłumaczeń.
+- Narzędzie: `node tools/vocab_batch.js export <zestaw> <poziom> <katalog> [rozmiar]` (brakujące hasła w plikach po 125,
+  najpierw z list podstawowych) → zlecenie (`files`: hasła, lista kategorii, wzór wierszy) → korekta językowa →
+  `... import <zestaw> <pliki>` (raport) → `--write`. Wiersz `-|hasło` = wykonawca pominął (forma gramatyczna, skrót).
+- Po zapisie: `vocab.js build`, `levels.js check`, `course.js check`, przegląd tłumaczeń. Porównaj karty kursów przed
+  i po (żadna istniejąca karta nie może zniknąć).
 
 ## D. Lekcje zdaniowe ścieżki (uzupełnienie lekcji generowanych z kart)
 
@@ -53,6 +57,6 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
 
 1. Opowieści (A): `es_pl` +8 (3×A1, 5×A2), `english` +8 → po 10 na kurs. **Zrobione 2026-12-13** (narzędzie importu: `node tools/stories_import.js <kurs> <plik>` — format zwarty).
 2. Opowieści (B): `fr_es` ← `fr_pl`, `es_fr` ← `es_pl`, `en_es` i `en_fr` ← `english`. **Zrobione 2026-12-13** (po 10 na kurs).
-3. Słownictwo (C): A1 do ok. 1000, A2, B1 po ok. 1000, B2 (pierwsze 1000 → kolektor B2, dalej B2.1…).
+3. Słownictwo (C): **A1 i A2 zrobione 2026-12-13** (całe listy CEFR-J: +1304 pojęcia). Dalej B1, B2. Plan: A1 do ok. 1000, A2, B1 po ok. 1000, B2 (pierwsze 1000 → kolektor B2, dalej B2.1…).
 4. Lekcje zdaniowe (D): po kilka na poziom i kurs.
 5. Nagrania: `node tools/tts.js cards <kurs>` dla każdego kursu i `node tools/tts.js stories` — po skompletowaniu A1–B2.

@@ -8,7 +8,7 @@
  *                                                        --all wypisuje tez synonimy (ten sam tyl / przod)
  *   node tools/course.js decks <kurs>                  - lista talii kursu (kolektory, podgrupy, liczby kart)
  *   node tools/course.js dedupe <kurs> <talia> [--map <plik>] [--write] [--sql <plik>]
- *       usuwa z talii z pliku karty, ktore sa juz w innej podgrupie kursu (ten sam tyl + zgodny przod,
+ *       usuwa z talii z pliku karty, ktore sa juz w innej podgrupie kursu (ten sam przod i tyl,
  *       albo para z pliku --map "stareId=noweId"); --sql zapisuje SQL przenoszacy postep na karty, ktore zostaja.
  *       Bez --write tylko raport.
  *   node tools/course.js tracker                       - zapisuje docs/tracker.md: co i ile ma kazdy kurs
@@ -19,7 +19,7 @@ const fs = require('fs')
 const path = require('path')
 const { CONTENT_DIR, loadIndex } = require('./lib')
 
-const COLLECTOR_MAX = 1000
+const COLLECTOR_MAX = 1300 // umownie ok. 1000 slow na poziom (decyzja wlasciciela), z zapasem na cale listy A1/A2
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
@@ -30,12 +30,20 @@ function key(text) {
   return String(text || '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.!?;:,]+$/, '')
 }
 
-// Warianty: "a, b" / "a / b" / "a; b"; bez dopiskow w nawiasach
 // Tyl karty: jak key, bez angielskiego "to " przed bezokolicznikiem ("to ask" = "ask")
 function backKey(text) {
   return key(text).replace(/^to (?=\p{L})/u, '')
 }
 
+/** Cala karta do porownan: duplikat = ten sam przod i ten sam tyl w calosci (nie pojedyncze slowo). */
+function pairKey(front, back) {
+  return `${key(front)}|${backKey(back)}`
+}
+
+/** Numer dopisania pojecia: ID nadane przez vocab.js build (s1n0001) - jego numer, starsze ID (s1e..., s1f...) - 0. */
+const addedNo = (id) => Number(/n(\d+)$/.exec(id)?.[1] ?? 0)
+
+// Warianty: "a, b" / "a / b" / "a; b"; bez dopiskow w nawiasach
 function variants(text) {
   return key(text).replace(/\([^)]*\)/g, ' ').split(/[,/;]/).map((s) => backKey(s.trim().replace(/\s+/g, ' '))).filter(Boolean)
 }
@@ -52,23 +60,21 @@ function loadCourse(courseId) {
     const data = readJson(file)
     subgroups.push({ id: d.id, refs: [d.id], title: d.title, kind: 'plik', file, data, cards: data.cards || [] })
   }
-  // jak VocabDeckBuilder: pojecie dajace w tej parze jezykow karte, ktora juz byla w kursie (ten sam tyl
-  // i wspolny wariant przodu), jest pomijane - duplikaty liczone sa zawsze w obrebie jednego kursu
-  const seenFronts = new Map()
+  // jak VocabDeckBuilder: pojecie dajace w tej parze jezykow karte, ktora juz jest w kursie (takze w talii z pliku),
+  // jest pomijane - duplikat to identyczna cala karta, liczony zawsze w obrebie jednego kursu
+  const seen = new Set(subgroups.flatMap((s) => s.cards.map((card) => pairKey(card.front, card.back))))
   for (const setId of course.vocab || []) {
     const set = readJson(path.join(CONTENT_DIR, 'vocab', `${setId}.json`))
+    // z identycznych kart zostaje starsze pojecie (postep uzytkownikow), niezaleznie od kolejnosci kategorii
+    const kept = new Set([...set.concepts].sort((a, b) => addedNo(a.id) - addedNo(b.id))
+      .filter((c) => c.text[course.sourceLang] && c.text[course.lang])
+      .filter((c) => {
+        const pair = pairKey(c.text[course.sourceLang], c.text[course.lang])
+        return !seen.has(pair) && seen.add(pair)
+      }))
     for (const cat of set.categories) {
       const cards = set.concepts
-        .filter((c) => c.category === cat.id && c.text[course.sourceLang] && c.text[course.lang])
-        .filter((c) => {
-          const b = backKey(c.text[course.lang])
-          const fronts = seenFronts.get(b) || new Set()
-          const own = variants(c.text[course.sourceLang])
-          if (own.some((v) => fronts.has(v))) return false
-          own.forEach((v) => fronts.add(v))
-          seenFronts.set(b, fronts)
-          return true
-        })
+        .filter((c) => c.category === cat.id && kept.has(c))
         .map((c) => ({ id: c.id, front: c.text[course.sourceLang], back: c.text[course.lang], level: c.level }))
       // jak VocabDeckBuilder: talia na kategorie i poziom; poziom domowy kategorii - ID bez przyrostka
       for (const level of LEVELS) {
@@ -109,8 +115,8 @@ function loadCourse(courseId) {
 }
 
 /**
- * Duplikaty miedzy kartami podgrup kursu: to samo ID, ta sama para, bliski duplikat (ten sam tyl i wspolny
- * wariant przodu, np. "pomagac" / "pomagac, wspierac"), ten sam tyl (synonimy), ten sam przod.
+ * Duplikaty miedzy kartami podgrup kursu: to samo ID, ta sama para (cala karta); osobno synonimy:
+ * ten sam tyl albo ten sam przod.
  */
 function findDuplicates({ subgroups }) {
   const byId = new Map()
@@ -128,24 +134,16 @@ function findDuplicates({ subgroups }) {
   const groups = (map) => [...map.values()].filter((list) => list.length > 1)
   const sameId = groups(byId)
   const samePair = []
-  const nearPair = []
   const sameBack = []
   for (const list of groups(byBack)) {
     const pairs = new Map()
     for (const e of list) push(pairs, key(e.card.front), e)
     const exact = [...pairs.values()].filter((l) => l.length > 1)
     samePair.push(...exact)
-    const firsts = [...pairs.values()].map((l) => l[0])
-    for (let i = 0; i < firsts.length; i++) {
-      for (let j = i + 1; j < firsts.length; j++) {
-        const vi = new Set(variants(firsts[i].card.front))
-        if (variants(firsts[j].card.front).some((v) => vi.has(v))) nearPair.push([firsts[i], firsts[j]])
-      }
-    }
     if (pairs.size > 1) sameBack.push(list)
   }
   const sameFront = groups(byFront).filter((list) => new Set(list.map((e) => backKey(e.card.back))).size > 1)
-  return { sameId, samePair, nearPair, sameBack, sameFront }
+  return { sameId, samePair, sameBack, sameFront }
 }
 
 // collectorOf: ID podgrupy -> tytul kolektora (w komunikatach widac, czy duplikat jest miedzy kolektorami)
@@ -185,7 +183,6 @@ function check(onlyCourse, showAll) {
     const d = findDuplicates(c)
     d.sameId.forEach((l) => err(`${courseId}: ta sama karta w kilku podgrupach: ${l.map(where).join(' ; ')}`))
     d.samePair.forEach((l) => err(`${courseId}: duplikat: ${l.map(where).join(' ; ')}`))
-    d.nearPair.forEach((l) => err(`${courseId}: bliski duplikat (ten sam tyl, wspolny wariant przodu): ${l.map(where).join(' ; ')}`))
     // miedzy kolektorami: wspolne karty sa bledem (wyzej); homonimy (ten sam tyl, inne znaczenie) to uwaga
     const crossBack = d.sameBack.filter((l) => collectorsOf(l, collectorOf).size > 1)
     // synonimy / wieloznacznosc - nie duplikat, ale warto przejrzec (--all pokazuje liste)
@@ -274,8 +271,7 @@ function dedupe(courseId, deckId, opts) {
       continue
     }
     const exactBack = others.filter((e) => backKey(e.card.back) === backKey(card.back))
-    const fronts = new Set(variants(card.front))
-    const match = exactBack.find((e) => variants(e.card.front).some((v) => fronts.has(v)))
+    const match = exactBack.find((e) => key(e.card.front) === key(card.front))
     if (match) {
       merges.push({ card, target: match, how: 'tyl+przod' })
       continue
@@ -440,6 +436,6 @@ function main() {
 }
 
 // decks.js add korzysta z tych samych regul duplikatow
-module.exports = { loadCourse, key, backKey, variants }
+module.exports = { loadCourse, pairKey }
 
 if (require.main === module) main()

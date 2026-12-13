@@ -159,11 +159,10 @@ function add(name, front, back) {
     if (!fs.existsSync(other.file)) continue
     if ((load(other).cards || []).some((c) => norm(c.front ?? c.pl) === key)) clash.push(other.rel)
   }
-  // cały kurs (także kategorie słownictwa): ten sam tył i wspólny wariant przodu = to samo słowo
-  const { loadCourse, backKey, variants } = require('./course')
-  const own = new Set(variants(front))
+  // cały kurs (także kategorie słownictwa): ten sam przód i tył (cała karta) = duplikat
+  const { loadCourse, pairKey } = require('./course')
   for (const group of loadCourse(deckRef.courseId).subgroups) {
-    const hit = group.cards.find((c) => backKey(c.back) === backKey(back) && variants(c.front).some((v) => own.has(v)))
+    const hit = group.cards.find((c) => pairKey(c.front, c.back) === pairKey(front, back))
     if (hit) clash.push(`${group.title} [${hit.id}] "${hit.front}|${hit.back}"`)
   }
   if (clash.length && !force) {

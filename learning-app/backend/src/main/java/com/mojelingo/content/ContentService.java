@@ -69,9 +69,11 @@ public class ContentService {
                 register(loadedDecks, summary.id(), deck);
                 summaries.add(new DeckSummary(summary.id(), summary.title(), summary.file(), deck.cards().size()));
             }
+            List<CardDto> fileCards = summaries.stream()
+                    .flatMap(s -> loadedDecks.get(s.id()).cards().stream()).toList();
             for (String setId : raw.vocab() == null ? List.<String>of() : raw.vocab()) {
                 for (VocabDeckBuilder.VocabDeck vd : VocabDeckBuilder.build(courseId, raw.sourceLang(), raw.lang(),
-                        vocabSet(setId))) {
+                        vocabSet(setId), fileCards)) {
                     register(loadedDecks, vd.id(), withAudio(vd.deck(), ownAudio));
                     summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size(), null, vd.level()));
                     vd.refs().forEach(r -> vocabRefs.put(r, vd.id()));

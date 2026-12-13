@@ -1,13 +1,14 @@
 package com.mojelingo.content;
 
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.HashMap;
+import java.util.Comparator;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
-import java.util.Map;
 import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+import java.util.stream.Collectors;
 
 import com.mojelingo.content.dto.CardDto;
 import com.mojelingo.content.dto.DeckDto;
@@ -20,9 +21,9 @@ import com.mojelingo.content.dto.VocabSetDto;
  * Karta = pojecie, ktore ma tekst w obu jezykach pary
  * (przod - jezyk zrodlowy, tyl - jezyk nauki). ID karty = ID pojecia, wiec postep jest wspolny dla
  * calego zestawu w obrebie kursu, a nowa para jezykow nie wymaga zmian w danych.
- * Rozne pojecia moga w danej parze jezykow dac te sama karte: ten sam tyl i wspolny wariant przodu
- * (np. "czas" i "pogoda" -> el tiempo|le temps, "pilka (mala)" i "pilka (duza)" -> ball); w kursie zostaje
- * wtedy pierwsza, kolejne sa pomijane (tak samo liczy tools/course.js).
+ * Rozne pojecia moga w danej parze jezykow dac te sama karte - identyczny caly przod i tyl (np. "czas"
+ * i "pogoda" -> el tiempo|le temps); w kursie zostaje wtedy starsza, kolejne sa pomijane, tak samo pojecia
+ * identyczne z karta z talii z pliku (tak samo liczy tools/course.js).
  */
 final class VocabDeckBuilder {
 
@@ -35,18 +36,27 @@ final class VocabDeckBuilder {
 
     static final List<String> LEVELS = List.of("A1", "A2", "B1", "B2", "C1", "C2");
 
+    private static final Pattern ADDED_ID = Pattern.compile("n(\\d+)$");
+
     private VocabDeckBuilder() {
     }
 
-    static List<VocabDeck> build(String courseId, String sourceLang, String lang, VocabSetDto set) {
+    /** existing - karty kursu z talii z plikow; maja pierwszenstwo przed identycznymi kartami ze slownictwa. */
+    static List<VocabDeck> build(String courseId, String sourceLang, String lang, VocabSetDto set,
+            List<CardDto> existing) {
         List<VocabDeck> decks = new ArrayList<>();
-        Map<String, Set<String>> seen = new HashMap<>();
+        Set<String> seen = new HashSet<>();
+        existing.forEach(c -> seen.add(pairKey(c.front(), c.back())));
+        // z identycznych kart zostaje starsze pojecie (postep uzytkownikow), niezaleznie od kolejnosci kategorii
+        Set<String> keptIds = set.concepts().stream()
+                .sorted(Comparator.comparingInt(c -> addedNo(c.id())))
+                .filter(c -> c.text().containsKey(sourceLang) && c.text().containsKey(lang))
+                .filter(c -> seen.add(pairKey(c.text().get(sourceLang), c.text().get(lang))))
+                .map(VocabSetDto.Concept::id)
+                .collect(Collectors.toSet());
         for (VocabSetDto.Category category : set.categories()) {
-            // pominiecie duplikatow w kolejnosci pojec kategorii - jak przed podzialem na poziomy (te same karty w kursie)
             List<VocabSetDto.Concept> kept = set.concepts().stream()
-                    .filter(c -> c.category().equals(category.id()))
-                    .filter(c -> c.text().containsKey(sourceLang) && c.text().containsKey(lang))
-                    .filter(c -> isNew(seen, c.text().get(sourceLang), c.text().get(lang)))
+                    .filter(c -> c.category().equals(category.id()) && keptIds.contains(c.id()))
                     .toList();
             String title = category.names().getOrDefault("pl", category.id());
             String base = courseId + "-" + set.id() + "-" + category.id();
@@ -68,15 +78,15 @@ final class VocabDeckBuilder {
         return decks;
     }
 
-    /** seen: tyl -> warianty przodow kart juz w kursie. Karta nowa, gdy jej przod nie ma z nimi wspolnego wariantu. */
-    private static boolean isNew(Map<String, Set<String>> seen, String front, String back) {
-        Set<String> fronts = seen.computeIfAbsent(backKey(back), k -> new HashSet<>());
-        List<String> own = variants(front);
-        if (own.stream().anyMatch(fronts::contains)) {
-            return false;
-        }
-        fronts.addAll(own);
-        return true;
+    /** Numer dopisania pojecia: ID nadane przez vocab.js build (s1n0001) - jego numer, starsze ID (s1e..., s1f...) - 0. */
+    private static int addedNo(String id) {
+        Matcher m = ADDED_ID.matcher(id);
+        return m.find() ? Integer.parseInt(m.group(1)) : 0;
+    }
+
+    /** Cala karta do porownan: duplikat = ten sam przod i ten sam tyl w calosci. */
+    private static String pairKey(String front, String back) {
+        return key(front) + "|" + backKey(back);
     }
 
     /** Porownanie tekstow kart: male litery, pojedyncze spacje, bez koncowej interpunkcji. */
@@ -87,14 +97,6 @@ final class VocabDeckBuilder {
     /** Tyl karty bez angielskiego "to " przed bezokolicznikiem ("to ask" = "ask"). */
     static String backKey(String text) {
         return key(text).replaceFirst("^to (?=\\p{L})", "");
-    }
-
-    /** Warianty tekstu: "a, b" / "a / b" / "a; b", bez dopiskow w nawiasach. */
-    static List<String> variants(String text) {
-        return Arrays.stream(key(text).replaceAll("\\([^)]*\\)", " ").split("[,/;]"))
-                .map(v -> backKey(v.strip().replaceAll("\\s+", " ")))
-                .filter(v -> !v.isEmpty())
-                .toList();
     }
 
 }
