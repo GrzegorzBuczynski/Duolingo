@@ -13,11 +13,12 @@ const NUDGE_MS = 1800
 /**
  * Przebieg quizu (lekcja sciezki albo cwiczenie z talii).
  * onComplete(result) - raz, po ukonczeniu; onRestart - wlasna "kolejna runda" (domyslnie powtorka tych samych pytan).
+ * next {label, onClick} - drugi przycisk konca (glowny), np. nastepna lekcja.
  * onPairResult(question, indeksPary, zPomylka) - wynik kazdej dopasowanej pary (np. do kontenerow fiszek).
  * onQuestionResult(question, poprawnie) - wynik pierwszego podejscia do pytania (np. do kontenerow wpisywania).
  * onExclude(question) - "Wyrzuc z nauki" (z potwierdzeniem); pytanie znika z rundy.
  */
-export default function QuizView({ questions, onComplete, restartLabel = 'Powtórz', onRestart, onPairResult, onQuestionResult, onExclude }) {
+export default function QuizView({ questions, onComplete, restartLabel = 'Powtórz', onRestart, next, onPairResult, onQuestionResult, onExclude }) {
   const quiz = useQuiz(questions, onQuestionResult)
   const [confirmExclude, setConfirmExclude] = useState(false)
   const doneRef = useRef(false)
@@ -84,7 +85,8 @@ export default function QuizView({ questions, onComplete, restartLabel = 'Powtó
         </p>
         {/* Wyjscie tylko przez "Wroc" w pierwszej linii */}
         <div className="row-actions">
-          <button className="btn primary" onClick={restart}>{restartLabel}</button>
+          <button className={`btn ${next ? '' : 'primary'}`} onClick={restart}>{restartLabel}</button>
+          {next && <button className="btn primary" onClick={next.onClick}>{next.label}</button>}
         </div>
       </div>
     )

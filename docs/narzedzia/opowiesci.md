@@ -10,7 +10,7 @@ Opowieści służą dwóm trybom (kafelki na Nauce):
 - **Opowieści** — czytanie ze słuchaniem: zdania z ▶, dotknięcie słowa = dymek z tłumaczeniem + nagranie słowa,
   „Ukończ” zapisuje opowieść jako przesłuchaną (postęp lekcji: `lessonId` = ID opowieści; widać na Postępie).
 - **Słuchanie** — zdania opowieści w losowej kolejności: nagranie gra po wejściu, użytkownik układa zdanie
-  z kafelków (słowa zdania + 3 słowa z innych zdań); „Odtwórz” i „Wolniej” (nagranie wolne). Wynik zapisuje się
+  z kafelków (słowa zdania + 3 słowa z innych zdań); „Odtwórz” i „Wolniej” (nagranie wolne). Na końcu „Jeszcze raz” i „Następna lekcja” (kolejna opowieść). Wynik zapisuje się
   pod `lessonId` = `<id>#sluchanie`.
 
 ## Format opowieści

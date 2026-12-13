@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useState } from 'react'
-import { useLocation, useParams } from 'react-router-dom'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { getStory } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
+import { useCourse } from '../state/courses'
 import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
@@ -37,6 +38,8 @@ function listeningQuestions(story) {
 export default function StoryListening() {
   const { courseId, storyId } = useParams()
   const title = useLocation().state?.title
+  const navigate = useNavigate()
+  const { course } = useCourse(courseId)
   const exit = useBack(`/c/${courseId}/stories?mode=listen`)
   const [questions, setQuestions] = useState(null)
   const [error, setError] = useState('')
@@ -53,14 +56,25 @@ export default function StoryListening() {
     saveProgress(courseId, listeningId(storyId), true, result.accuracy).catch(() => {})
   }, [courseId, storyId])
 
+  // Nastepna opowiesc z listy (brak po ostatniej); zastepuje biezaca w historii - "Wroc" prowadzi na liste
+  const next = useMemo(() => {
+    const stories = course?.stories ?? []
+    const i = stories.findIndex((s) => s.id === storyId)
+    const story = i >= 0 ? stories[i + 1] : null
+    return story && {
+      label: 'Następna lekcja',
+      onClick: () => navigate(`/c/${courseId}/stories/${story.id}/listen`, { replace: true, state: { title: story.title } }),
+    }
+  }, [course, courseId, storyId, navigate])
+
   const topbar = <SessionBar title={title ? `Słuchanie · ${title}` : 'Słuchanie'} onClose={exit} />
   return (
     <AppShell variant="session" topbar={topbar}>
       {error && <p className="error-text">{error}</p>}
       {!questions && !error && <p className="empty">Ładowanie...</p>}
       {questions && (
-        <QuizView key={round} questions={questions} onComplete={complete}
-          restartLabel="Jeszcze raz" onRestart={() => setRound((r) => r + 1)} />
+        <QuizView key={`${storyId}-${round}`} questions={questions} onComplete={complete}
+          restartLabel="Jeszcze raz" onRestart={() => setRound((r) => r + 1)} next={next} />
       )}
     </AppShell>
   )
