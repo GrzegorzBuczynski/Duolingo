@@ -13,6 +13,9 @@
   reguły z tego dokumentu, „odpowiedz wyłącznie blokami ```json, jeden plik na blok, w pierwszej linii bloku ścieżka”.
 - Nigdy nie wysyłaj kluczy ani plików `.env`; treść kursów jest w gicie, więc można ją wysyłać.
 - Wynik zawsze czyta agent przed zapisem. Odrzucaj zamiast poprawiać masowo: lepiej ponowić partię z dopiskiem, co było źle.
+- Duże wyniki: `output_path: "tmp/zlecenia/<nazwa>.json"` — `delegate` zapisuje wynik do pliku (tylko wewnątrz
+  repozytorium; `tmp/` jest poza gitem) i zwraca samo podsumowanie, więc wynik nie przechodzi przez rozmowę.
+  Agent sprawdza go automatycznie (import, `check`) i czyta próbki, potem importuje narzędziem.
 
 ## A. Nowe opowieści (język nauki = `lang`, tłumaczenia w `sourceLang`)
 
