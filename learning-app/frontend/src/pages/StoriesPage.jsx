@@ -23,7 +23,7 @@ function StoriesList({ course, mode }) {
     <div className="stack">
       <p className="hint">{MODES[mode].hint}</p>
       {course.stories.map((s) => (
-        <button key={s.id} className="deck-main story-item"
+        <button key={s.id} className={`deck-main story-item ${done(s.id) ? 'done' : ''}`}
           onClick={() => navigate(`/c/${course.id}/stories/${s.id}${MODES[mode].path}`, { state: { title: s.title } })}>
           <span className="deck-title">
             <strong>{s.level && <span className="level lead">{s.level}</span>}{s.title}</strong>

@@ -733,6 +733,22 @@ a.btn {
   margin: 0 8px 0 0;
 }
 
+/* Ukonczona opowiesc - wypelniona jak ukonczony wezel Sciezki */
+.story-item.done {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--primary-dark);
+}
+
+.story-item.done small {
+  color: #fff;
+}
+
+.story-item.done .level {
+  background: #fff;
+}
+
 /* Kolektor - talia zbiorcza: zielona obwodka i lekkie tlo */
 .deck-row.collector .deck-main {
   border-color: var(--primary);
