@@ -38,6 +38,21 @@
 Zarządzanie: `systemctl status|restart|stop mojelingo`, logi: `make logs`, aktualizacja: `git pull && sudo systemctl reload mojelingo`
 (przebudowa i restart).
 
+### Nazwa w sieci lokalnej (mDNS)
+
+`http://mojelingo.local/` — rozgłasza ją avahi na RPi, bez zmian w routerze. W `/etc/avahi/avahi-daemon.conf`, sekcja
+`[server]`: `host-name=mojelingo` i `allow-interfaces=eth0,wlan0` (inaczej rozgłaszane są też adresy sieci Dockera),
+potem `sudo systemctl restart avahi-daemon`. Nazwa działa też po zmianie IP. Na starszych Androidach `.local` może nie
+działać — wtedy adres IP.
+
+### RPi bez pulpitu i z 32-bitowym systemem
+
+- Tylko konsola: `sudo systemctl set-default multi-user.target` (powrót: `graphical.target`) i restart.
+- `dpkg --print-architecture` = `armhf` przy `uname -m` = `aarch64`: pakietowy Docker byłby 32-bitowy. Zamiast niego
+  statyczne binaria arm64 z `download.docker.com/linux/static/stable/aarch64/` w `/usr/local/bin` (+ link `/usr/bin/docker`),
+  wtyczki compose i buildx z GitHuba w `/usr/local/lib/docker/cli-plugins`, pakiet `iptables`, własny `docker.service`
+  (`dockerd --group docker`). **Nie aktualizują się przez apt** — podmienia się pliki. Docelowo lepszy 64-bitowy system Lite.
+
 ### HTTPS w sieci lokalnej (potrzebne do instalacji aplikacji na telefonie — PWA)
 
 Przeglądarki pozwalają zainstalować aplikację tylko przez HTTPS. W sieci lokalnej nie ma publicznego certyfikatu,
