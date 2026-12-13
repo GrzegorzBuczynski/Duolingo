@@ -52,15 +52,11 @@ function problems(src, item) {
   return out
 }
 
-function cmdImport(srcKurs, dstKurs, file) {
+/** Zapis przetlumaczonych opowiesci; zwraca liste problemow (niepusta = nic nie zapisano). */
+function importTranslated(srcKurs, dstKurs, items) {
   const sources = new Map(loadStories(srcKurs).map((s) => [s.id, s]))
-  const items = readJson(file)
   const bad = items.flatMap((item) => problems(sources.get(item.id), item).map((p) => `${item.id}: ${p}`))
-  if (bad.length) {
-    console.log(`Nie zapisano, problemow: ${bad.length}\n  ${bad.join('\n  ')}`)
-    process.exitCode = 1
-    return
-  }
+  if (bad.length) return bad
   const course = readJson(coursePath(dstKurs))
   const entries = new Map((course.stories || []).map((s) => [s.id, s]))
   fs.mkdirSync(path.join(CONTENT_DIR, dstKurs, 'stories'), { recursive: true })
@@ -79,12 +75,26 @@ function cmdImport(srcKurs, dstKurs, file) {
   course.stories = [...entries.values()].sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id))
   writeJson(coursePath(dstKurs), course)
   console.log(`${dstKurs}: zapisano ${items.length} (razem ${course.stories.length})`)
+  return []
 }
 
-const [cmd, ...args] = process.argv.slice(2)
-if (cmd === 'export' && args.length >= 2) cmdExport(...args)
-else if (cmd === 'import' && args.length === 3) cmdImport(...args)
-else {
-  console.log('Uzycie: node tools/stories_translate.js export <kurs_zrodlowy> <plik.json> [od] [do] | import <kurs_zrodlowy> <kurs_docelowy> <plik.json>')
+function cmdImport(srcKurs, dstKurs, file) {
+  const bad = importTranslated(srcKurs, dstKurs, readJson(file))
+  if (!bad.length) return
+  console.log(`Nie zapisano, problemow: ${bad.length}\n  ${bad.join('\n  ')}`)
   process.exitCode = 1
 }
+
+function main() {
+  const [cmd, ...args] = process.argv.slice(2)
+  if (cmd === 'export' && args.length >= 2) cmdExport(...args)
+  else if (cmd === 'import' && args.length === 3) cmdImport(...args)
+  else {
+    console.log('Uzycie: node tools/stories_translate.js export <kurs_zrodlowy> <plik.json> [od] [do] | import <kurs_zrodlowy> <kurs_docelowy> <plik.json>')
+    process.exitCode = 1
+  }
+}
+
+module.exports = { importTranslated, loadStories }
+
+if (require.main === module) main()

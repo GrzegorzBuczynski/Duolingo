@@ -11,17 +11,10 @@ const path = require('path')
 
 const CONTENT_DIR = path.join(__dirname, '..', 'backend', 'src', 'main', 'resources', 'content')
 
-function main() {
-  const [kurs, file] = process.argv.slice(2)
-  if (!kurs || !file) {
-    console.log('Uzycie: node tools/stories_import.js <kurs> <plik.json>')
-    process.exitCode = 1
-    return
-  }
+function importStories(kurs, items) {
   const coursePath = path.join(CONTENT_DIR, kurs, 'course.json')
   const course = JSON.parse(fs.readFileSync(coursePath, 'utf8'))
   course.stories = course.stories || []
-  const items = JSON.parse(fs.readFileSync(file, 'utf8'))
   fs.mkdirSync(path.join(CONTENT_DIR, kurs, 'stories'), { recursive: true })
   for (const s of items) {
     const data = {
@@ -42,4 +35,16 @@ function main() {
   fs.writeFileSync(coursePath, JSON.stringify(course, null, 4) + '\n', 'utf8')
 }
 
-main()
+function main() {
+  const [kurs, file] = process.argv.slice(2)
+  if (!kurs || !file) {
+    console.log('Uzycie: node tools/stories_import.js <kurs> <plik.json>')
+    process.exitCode = 1
+    return
+  }
+  importStories(kurs, JSON.parse(fs.readFileSync(file, 'utf8')))
+}
+
+module.exports = { importStories }
+
+if (require.main === module) main()

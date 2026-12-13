@@ -39,11 +39,13 @@ Lista zadań właściciela: `ToDo` (katalog główny, poza gitem); braki treści
    ([datasety.md](docs/narzedzia/datasety.md)).
 8. Docker z Git Bash: `MSYS_NO_PATHCONV=1 wsl -e docker ...`; port 8080 tylko w WSL (z Windows: `:5173/api`).
 9. Commit tylko na prośbę właściciela.
+10. Każde nowe ustalenie właściciela dopisz od razu do [docs/wymagania.md](docs/wymagania.md).
 
 ## Gdzie szukać (czytaj tylko potrzebne)
 
 | Zadanie | Dokument |
 |---|---|
+| **wymagania i ustalenia właściciela** | [docs/wymagania.md](docs/wymagania.md) |
 | uruchomienie, restart, kopia bazy, „coś nie działa”, testy | [docs/uruchamianie.md](docs/uruchamianie.md) |
 | produkcja: Raspberry Pi 5, VPS, HTTPS, usługa systemd | [docs/wdrozenie.md](docs/wdrozenie.md) |
 | zmiana struktury frontendu/backendu, konwencje | [docs/zasady-kodu.md](docs/zasady-kodu.md) |

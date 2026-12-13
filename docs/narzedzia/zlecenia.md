@@ -56,6 +56,43 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
   i `node tools/tts.js words` (nagrania zdań i pojedynczych słów kafelków, EN/ES/FR); `node tools/sentences.js check`. Pytania składa backend (`content/SentenceLessons.java`), lekcje
   trafiają na ścieżkę każdego kursu równo między lekcje słów poziomu. ID lekcji (`a1-01`) są stałe — nowe dopisujemy na końcu.
 
+## E. Opowieści z puli słów (automat)
+
+Nowe opowieści EN/ES/FR (kursy `english`, `es_pl`, `fr_pl`) piszą programy; zleceń A i B nie składa się już ręcznie.
+Liczby i zasady właściciela: [wymagania.md](../wymagania.md#treść-opowieści-z-puli-słów).
+
+```bash
+cd learning-app
+node tools/story_words.js status              # ile słów ma score 0 / 1 / 2 / 3+, ile opowieści brakuje do celu
+node tools/stories_auto.js write all 6        # do 6 nowych historii na poziom, od razu z wersjami (albo: write B1 10 --cel 2)
+node tools/stories_auto.js versions           # brakujące wersje EN/ES/FR (np. opowieści dodanych ręcznie)
+node tools/stories_auto.js translate          # brakujące opowieści en_es, en_fr, es_fr, fr_es
+node tools/tts.js stories && node tools/tts.js check && node tools/course.js check && node tools/story_words.js check
+```
+
+Historia powstaje raz i jest tłumaczona: pula to pojęcia z tabeli słów, więc te same słowa liczą się w każdym języku.
+Oryginał jest na zmianę angielski, hiszpański i francuski. Praca idzie falami po 3 historie na poziom; po fali program
+zapisuje i zlicza słowa, dopiero potem losuje następne.
+
+1. `story_words.js` losuje pulę: słowa z najniższym score, najpierw te, których model nie pomijał w poprzednich pulach.
+2. Pełne polecenie (`tools/story-words/polecenia/napisz.txt`) + pula → `delegate` (`tools/delegate_batch.py`: ten sam kod co
+   serwer MCP, więc te same limity, log kosztów i zapis tylko w repozytorium; rozumowanie `high`).
+3. Odpowiedź `{"NIEMOZLIWE": "powód"}` albo błędy (za mało słów z puli, zła liczba zdań, zły JSON) → nowa pula, najwyżej 3 próby.
+   Słowo z puli liczy się, gdy podana forma jest w tekście i pasuje do hasła albo do jego polskiego znaczenia.
+4. Korekta drugim zleceniem (`popraw.txt`): polszczyzna, gramatyka, brakujące hasła słowniczka.
+5. Kontrola, zapis w kursie, dopisanie słów do listy śledzącej (z puli i inne słowa poziomu znalezione w tekście).
+6. Wersje w dwóch pozostałych językach (`wersja.txt`, potem też korekta); słowa, które wypadły w przekładzie, nie są liczone.
+7. `translate` (`przetlumacz.txt`): w kursie bez polskiego tłumaczeniem zdań jest gotowa wersja w tamtym języku, więc
+   tłumaczy się tylko tytuł i słowniczek.
+
+Cel (1, potem 2, najwyżej 3 opowieści na słowo) jest osiągnięty, gdy ma go 80% słów poziomu; resztę stanowią słowa najczęściej
+pomijane.
+
+Lista śledząca: `tools/story-words/<język>.json` (opowieść → słowa, `from` = oryginał wersji; `skipped`: ile razy słowo było w puli i nie zostało użyte)
+i czytelna `tools/story-words/lista.csv` (słowo → w ilu opowieściach, dla EN/ES/FR; otwiera się w Excelu). Opowieść dodana
+albo usunięta ręcznie: `story_words.js scan <język>`. Agent czyta raport z konsoli i próbkę opowieści; surowe odpowiedzi
+są w `tmp/zlecenia/auto/`.
+
 ## Kolejność (zadanie 13 w ToDo)
 
 1. Opowieści (A): `es_pl` +8 (3×A1, 5×A2), `english` +8 → po 10 na kurs. **Zrobione 2026-12-13** (narzędzie importu: `node tools/stories_import.js <kurs> <plik>` — format zwarty).

@@ -1,0 +1,12 @@
+Przygotowujesz opowieść do nauki języka dla osób mówiących językiem DOCELOWYM (pole "target": hiszpański albo francuski).
+Dostajesz JSON: { lang (język opowieści), target, title, sentences: { "nr": [zdanie oryginalne, polskie tłumaczenie] }, glossary: { słowo: polskie tłumaczenie w kontekście } }.
+Gdy jest pole "translatedSentences", zdania są już przetłumaczone: korzystaj z nich przy znaczeniach słów, a w odpowiedzi pomiń "sentences".
+
+- title, tłumaczenia zdań i wartości glossary: w języku docelowym zamiast polskiego. Tłumacz z tekstu oryginalnego, polski tylko pomaga w sensie.
+- Tłumaczenia zdań naturalne i poprawne gramatycznie, tak jak napisałby je rodzimy użytkownik języka docelowego.
+- Wartości glossary krótkie, w kontekście zdania, z podpowiedzią dla zwrotów jak w oryginale ("wake up – despertarse"). "(imię)" -> "(nombre)" / "(prénom)", "(miasto)" -> "(ciudad)" / "(ville)". Opisy gramatyczne też w języku docelowym. Żadnego polskiego słowa w wyniku.
+- WSZYSTKIE klucze glossary skopiuj bez żadnej zmiany (ta sama liczba, te same znaki). Każde zdanie musi mieć tłumaczenie (chyba że dostałeś "translatedSentences").
+- Wewnątrz tekstów nie używaj prostego cudzysłowu ".
+
+Odpowiedz WYŁĄCZNIE jednym blokiem ```json z obiektem:
+{ "title": "tytuł", "sentences": { "1": "tłumaczenie zdania 1", "2": "..." }, "glossary": { "słowo": "tłumaczenie" } }

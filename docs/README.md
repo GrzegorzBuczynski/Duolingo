@@ -8,6 +8,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 
 | Dokument | Zawartość | Czytaj, gdy… |
 |---|---|---|
+| [wymagania.md](wymagania.md) | **ustalenia właściciela**: co aplikacja ma robić, liczby i zasady, plany | zaczynasz zmianę albo właściciel coś ustalił (dopisz tu) |
 | [wdrozenie.md](wdrozenie.md) | produkcja na Raspberry Pi 5 i VPS: Docker, usługa systemd, HTTPS (Caddy), kopie, przeniesienie danych | stawiasz lub aktualizujesz serwer |
 | [instalacja-na-telefonie.md](instalacja-na-telefonie.md) | dla użytkownika: certyfikat i ikona aplikacji na Androidzie, iPhonie i Windows, typowe kłopoty | instalujesz aplikację na urządzeniu |
 | [uruchamianie.md](uruchamianie.md) | tryby dev/prod, restarty, baza i kopie, typowe problemy, diagnostyka, testy (też Playwright) | uruchamiasz, coś „nie działa”, testujesz |
@@ -19,7 +20,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
 | [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
 | [narzedzia/opowiesci.md](narzedzia/opowiesci.md) | format opowieści, słowniczek, nagrania `tts.js` (głosy Piper, wolne tempo) | dodajesz opowieść albo nagrania |
-| [narzedzia/zlecenia.md](narzedzia/zlecenia.md) | specyfikacje zleceń treści przez `delegate` (opowieści, lekcje, słownictwo) i weryfikacja | zlecasz generowanie treści |
+| [narzedzia/zlecenia.md](narzedzia/zlecenia.md) | zlecenia treści przez `delegate`: automat opowieści z puli słów (`stories_auto.js`, lista śledząca), lekcje, słownictwo | zlecasz generowanie treści |
 | [tracker.md](tracker.md) | **generowany** (`node tools/course.js tracker`): co i ile ma każdy kurs — słowa i opowieści na poziom, nagrania, braki do zlecenia | planujesz lub zlecasz nową treść |
 | [narzedzia/datasety.md](narzedzia/datasety.md) | model treści (pojęcie → podgrupa → kolektor), zasady bez duplikatów, `course.js`, przepisy | dodajesz słowa, kategorie, kolektory albo scalasz duplikaty |
 | [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |

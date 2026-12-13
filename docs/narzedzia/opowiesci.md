@@ -38,7 +38,7 @@ Opowieści służą dwóm trybom (kafelki na Nauce):
 - `level` (wymagany, A1…C2) — poziom jak przy kolektorach słów; lista opowieści jest sortowana po poziomie
   (w poziomie — kolejność z `course.json`), poziom widać przy tytule.
 - `audio`/`audioSlow` wpisuje narzędzie — nie edytuj ich ręcznie.
-- Dziś: `fr_pl` 10 (5×A1, 5×A2), `english` i `es_pl` po 2 (A1). Stan i braki: [tracker.md](../tracker.md); cel: 10 na kurs, docelowo 100.
+- Stan: [tracker.md](../tracker.md). Nowe opowieści pisze automat z puli słów poziomu: [zlecenia.md](zlecenia.md#e-opowieści-z-puli-słów-automat).
 
 ## Nagrania (`tools/tts.js`)
 
@@ -59,6 +59,9 @@ node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używ
   - `node tools/tts.js voices` pokazuje oba rodzaje. Wymagany `ffmpeg` w PATH.
 - Zdanie nagrywane jest dwa razy: tempo normalne (`audio`) i wolne (`audioSlow`: Windows Rate −4, Piper
   length_scale 1,5), słowa — raz.
+- **Krótkie hasła po angielsku** (tekst bez znaku końca zdania: słowa, karty) mają osobne ustawienia `PIPER_SHORT`: głos
+  `cori` losowo skracał głoski i połykał początki („she” brzmiało jak „he”), więc długość głosek jest stała, tempo o 10% wolniejsze,
+  a na końcu dochodzi kropka. Zmiana ustawień = nowy `tag`, bo przeglądarki trzymają nagrania przez rok pod starą nazwą.
 - Plik: `media/<język>/tts/<sha1(głos|tempo|tekst)>.m4a` (AAC 48 kbps mono; głos Piper = `piper:<model>`) — ten sam tekst = ten sam plik,
   więc powtórne uruchomienie nagrywa tylko nowe teksty. `media/` jest poza gitem.
 - Bez nagrania (brak głosu, brak pliku) frontend czyta tekst **syntezą mowy przeglądarki** (`utils/speech.js`).

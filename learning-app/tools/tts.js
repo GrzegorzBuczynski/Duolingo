@@ -131,6 +131,19 @@ function listVoices() {
   return runPowerShell(['-List']).stdout.split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
 }
 
+// Pojedyncze slowa i krotkie hasla (bez znaku konca zdania): glos angielski ma duzy losowy rozrzut dlugosci glosek
+// i polykal poczatki ("she" brzmialo jak "he") - dla nich stala dlugosc, wolniej i z kropka. `tag` wchodzi do nazwy
+// pliku: nowe ustawienia = nowe nazwy (przegladarki trzymaja nagrania w pamieci przez rok).
+const PIPER_SHORT = { en: { tag: 'slowo1', suffix: '.', lengthScale: 1.1, noiseScale: 0.3, noiseW: 0 } }
+const shortConfig = (voice, lang, item) => (
+  voice.startsWith(PIPER_PREFIX) && !/[.!?…]$/.test(item.text) ? PIPER_SHORT[lang] : null
+)
+const piperJob = (voice, lang, item) => {
+  const short = shortConfig(voice, lang, item)
+  const job = { text: item.text, model: piperModel(voice), lengthScale: PIPER_LENGTH[item.rate] ?? 1.0, out: item.wav }
+  return short ? { ...job, text: item.text + short.suffix, lengthScale: job.lengthScale * short.lengthScale, noiseScale: short.noiseScale, noiseW: short.noiseW } : job
+}
+
 const piperModel = (voice) => path.join(PIPER_DIR, voice.slice(PIPER_PREFIX.length) + '.onnx')
 
 // Glos dla jezyka: Piper, jesli jest model w data/piper, inaczej pierwszy pasujacy glos Windows (lista raz)
@@ -174,7 +187,8 @@ function synthesize(items, voice, lang, force, archiveDir) {
   const queued = new Set()
   let cached = 0
   for (const item of items) {
-    item.name = crypto.createHash('sha1').update(`${voice}|${item.rate}|${item.text}`).digest('hex').slice(0, 12) + '.m4a'
+    const short = shortConfig(voice, lang, item)
+    item.name = crypto.createHash('sha1').update(`${voice}${short ? `#${short.tag}` : ''}|${item.rate}|${item.text}`).digest('hex').slice(0, 12) + '.m4a'
     item.rel = `${lang}/tts/${item.name}`
     item.abs = path.join(MEDIA_DIR, lang, 'tts', item.name)
     if (queued.has(item.name)) {
@@ -195,7 +209,7 @@ function synthesize(items, voice, lang, force, archiveDir) {
     const jobsFile = path.join(tmpDir, `jobs-${process.pid}.json`)
     const piper = voice.startsWith(PIPER_PREFIX)
     const jobs = batch.map((it) => (piper
-      ? { text: it.text, model: piperModel(voice), lengthScale: PIPER_LENGTH[it.rate] ?? 1.0, out: it.wav }
+      ? piperJob(voice, lang, it)
       : { text: it.text, voice, rate: it.rate, out: it.wav }))
     fs.writeFileSync(jobsFile, JSON.stringify(jobs), 'utf8')
     try {
