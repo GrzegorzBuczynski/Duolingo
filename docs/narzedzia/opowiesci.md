@@ -74,4 +74,4 @@ node tools/tts.js cards english      # tył każdej karty kursu (język nauki) g
   mapa karta → nagranie w `content/<kurs>/audio.json` (w gicie). Restart backendu.
 - Backend ustawia te nagrania jako dźwięk tyłu karty **przed** nagraniami zestawu (FISZKI.pl, licencja tylko dla
   właściciela) — własne nagrania słyszy każdy zalogowany.
-- Dziś: `english` (głos Zira). `es_pl`, `fr_pl`, `fr_es`, `es_fr` czekają na głosy ES/FR (`[BRAK GLOSU]`).
+- Dziś: `english`, `en_es`, `en_fr` (głos Zira). `es_pl`, `fr_pl`, `fr_es`, `es_fr` czekają na głosy ES/FR (`[BRAK GLOSU]`).

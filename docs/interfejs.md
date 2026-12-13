@@ -12,7 +12,7 @@ Kod: `learning-app/frontend/src`.
 | Zasada | Jak |
 |---|---|
 | **Powrót do poprzedniego ekranu** | „← Wróć” (`components/layout/BackButton.jsx`) w **pierwszej linii, przy prawej krawędzi**. Cofa w historii (`hooks/useBack.js`); bez historii (wejście z linku) idzie do sensownego ekranu nadrzędnego. Tylko dolne zakładki nawigują bezpośrednio. |
-| **Wybór kursu tylko na ekranach głównych** | Chip kursu (`CourseSwitcher`) jest na Nauce i Ścieżce. Po wejściu w tryb nauki (lista talii, fiszki, pary, lekcja) pierwsza linia to tytuł + „Wróć”. |
+| **Wybór kursu tylko na ekranach głównych** | Chip kursu (`CourseSwitcher`) jest na Nauce i Ścieżce. Po wejściu w tryb nauki (lista talii, fiszki, pary, lekcja) pierwsza linia to tytuł + „Wróć”. Arkusz kursów: najpierw „Rozpoczęte” (bieżący + z postępem: `startedCourses` z `/api/users/me`), potem „Pozostałe kursy”. |
 | **Bez technicznych etykiet** | „Kontener 1” + częstotliwość („każdy przebieg”, „co 2. przebieg”) zamiast „K1”; krótkie podpowiedzi zamiast opisów. |
 | **Oszczędność miejsca** | Brak nagłówka aplikacji; w sesjach nauki tylko pierwsza linia (bez dolnej nawigacji). |
 | **Nic ważnego „niechcący”** | Odpinanie talii tylko na rozwiniętej liście; wyrzucenie karty z potwierdzeniem i daleko od przycisków odpowiedzi. |

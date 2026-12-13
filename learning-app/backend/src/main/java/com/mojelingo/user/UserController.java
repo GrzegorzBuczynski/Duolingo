@@ -20,8 +20,7 @@ public class UserController {
 
     @GetMapping("/me")
     public UserMeDto me() {
-        User user = currentUser.require();
-        return new UserMeDto(user.getUsername(), user.getLastCourseId());
+        return userService.me(currentUser.require());
     }
 
     @PutMapping("/me/last-course")

@@ -1,5 +1,6 @@
 package com.mojelingo.auth;
 
+import java.util.List;
 import java.util.regex.Pattern;
 
 import org.springframework.http.HttpStatus;
@@ -91,7 +92,7 @@ public class AuthController {
         }
         attempts.succeeded(username);
         startSession(auth, request, response);
-        return new UserMeDto(auth.getName(), null);
+        return new UserMeDto(auth.getName(), null, List.of());
     }
 
     @PostMapping("/register")
@@ -101,7 +102,7 @@ public class AuthController {
         UserDetails details = userDetailsService.loadUserByUsername(user.getUsername());
         startSession(UsernamePasswordAuthenticationToken.authenticated(details, null, details.getAuthorities()),
                 request, response);
-        return new UserMeDto(user.getUsername(), user.getLastCourseId());
+        return new UserMeDto(user.getUsername(), user.getLastCourseId(), List.of());
     }
 
     @PostMapping("/logout")

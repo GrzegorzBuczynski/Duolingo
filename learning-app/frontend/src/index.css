@@ -303,6 +303,14 @@ button {
   gap: 10px;
 }
 
+.course-group + .course-group {
+  margin-top: 14px;
+}
+
+.course-group .section-label {
+  margin: 0 0 6px 10px;
+}
+
 .course-rows {
   display: flex;
   flex-direction: column;
