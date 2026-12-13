@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useLocation, useParams } from 'react-router-dom'
 import { getStory } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
@@ -19,10 +19,11 @@ export default function StoryReader() {
   const exit = useBack(`/c/${courseId}/stories`)
   const [story, setStory] = useState(null)
   const [error, setError] = useState('')
-  const [bubble, setBubble] = useState(null) // { key, sentence, index, align }
+  const [bubble, setBubble] = useState(null) // { key, sentence, index }
   const [playing, setPlaying] = useState(null) // indeks odtwarzanego zdania
   const [shown, setShown] = useState(() => new Set()) // zdania z widocznym tlumaczeniem
   const stopAll = useRef(false)
+  const bubbleRef = useRef(null)
 
   useEffect(() => {
     getStory(courseId, storyId).then(setStory).catch(() => setError('Nie udało się pobrać opowieści.'))
@@ -31,6 +32,18 @@ export default function StoryReader() {
       stopSpeech()
     }
   }, [courseId, storyId])
+
+  // Dymek wysrodkowany nad slowem, ale przesuniety tak, zeby miescil sie w obszarze opowiesci
+  // (mierzone po wyrenderowaniu - dziala przy kazdej szerokosci okna i kolumny aplikacji)
+  useLayoutEffect(() => {
+    const el = bubbleRef.current
+    if (!el) return
+    const box = el.closest('.story').getBoundingClientRect()
+    el.style.transform = 'translateX(-50%)'
+    const r = el.getBoundingClientRect()
+    const shift = r.left < box.left ? box.left - r.left : r.right > box.right ? box.right - r.right : 0
+    el.style.transform = `translateX(calc(-50% + ${shift}px))`
+  }, [bubble])
 
   // Klik poza dymkiem zwija go (dymek i slowa zatrzymuja propagacje)
   useEffect(() => {
@@ -44,12 +57,9 @@ export default function StoryReader() {
     speak({ url: story.glossary[key]?.audio, text: key, lang: story.lang })
   }
 
-  // Dymek przy slowie z brzegu ekranu wyrownany do tej krawedzi, zeby sie miescil
   function openWord(e, key, sentence, index) {
     e.stopPropagation()
-    const { left, right } = e.currentTarget.getBoundingClientRect()
-    const align = left < 130 ? 'left' : window.innerWidth - right < 130 ? 'right' : ''
-    setBubble({ key, sentence, index, align })
+    setBubble({ key, sentence, index })
     playWord(key)
   }
 
@@ -97,7 +107,7 @@ export default function StoryReader() {
                     <button className={`story-word ${bubble?.sentence === i && bubble?.index === j ? 'open' : ''}`}
                       onClick={(e) => openWord(e, t.key, i, j)}>{t.raw}</button>
                     {bubble?.sentence === i && bubble?.index === j && (
-                      <span className={`word-bubble ${bubble.align}`} role="dialog" onClick={(e) => e.stopPropagation()}>
+                      <span ref={bubbleRef} className="word-bubble" role="dialog" onClick={(e) => e.stopPropagation()}>
                         <span className="word-bubble-text">{story.glossary[t.key]?.t ?? '—'}</span>
                         <button className="word-bubble-play" aria-label={`Odtwórz ${t.raw}`} onClick={() => playWord(t.key)}>🔊</button>
                       </span>
