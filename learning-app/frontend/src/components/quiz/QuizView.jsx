@@ -97,7 +97,7 @@ export default function QuizView({ questions, onComplete, onExit, exitLabel = 'â
       {question.prompt && <p className="question-prompt">{question.prompt}</p>}
       <p className="question">{question.question}</p>
       <AnswerArea
-        key={quiz.remaining + '-' + question.question}
+        key={quiz.step}
         question={question}
         locked={quiz.answered}
         onAnswer={quiz.setAnswer}

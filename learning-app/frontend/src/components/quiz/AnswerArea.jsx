@@ -3,6 +3,7 @@ import Typing from './Typing'
 import WordBlocks from './WordBlocks'
 import MatchingPairs from './MatchingPairs'
 import ListeningTyping from './ListeningTyping'
+import SentenceTiles from './SentenceTiles'
 
 /** onPairResult(question, indeksPary, zPomylka) - tylko pary; pozwala przesuwac karty w kontenerach. */
 export default function AnswerArea({ question, locked, onAnswer, onPairResult }) {
@@ -27,6 +28,9 @@ export default function AnswerArea({ question, locked, onAnswer, onPairResult })
   }
   if (question.type === 'listening') {
     return <ListeningTyping question={question} locked={locked} onAnswerChange={onAnswer} />
+  }
+  if (question.type === 'sentence_tiles') {
+    return <SentenceTiles question={question} locked={locked} onAnswerChange={onAnswer} />
   }
   return null
 }

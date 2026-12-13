@@ -1,0 +1,63 @@
+# Opowieści i nagrania z generatora mowy (`tools/tts.js`)
+
+> **W skrócie:** Opowieść = `content/<kurs>/stories/<id>.json` (zdania w języku nauki + tłumaczenia + słowniczek
+> każdego słowa) i wpis w `"stories"` w `course.json`. `node tools/tts.js check` (każde słowo ma tłumaczenie),
+> `node tools/tts.js stories` (nagrania zdań: normalne i wolne, oraz słów — głosem Windows, AAC do `media/<język>/tts/`),
+> restart backendu. Brak głosu Windows dla języka → aplikacja czyta głosem przeglądarki.
+
+Opowieści służą dwóm trybom (kafelki na Nauce):
+
+- **Opowieści** — czytanie ze słuchaniem: zdania z ▶, dotknięcie słowa = dymek z tłumaczeniem + nagranie słowa,
+  „Ukończ” zapisuje opowieść jako przesłuchaną (postęp lekcji: `lessonId` = ID opowieści; widać na Postępie).
+- **Słuchanie** — zdania opowieści w losowej kolejności: nagranie gra po wejściu, użytkownik układa zdanie
+  z kafelków (słowa zdania + 3 słowa z innych zdań); „Odtwórz” i „Wolniej” (nagranie wolne). Wynik zapisuje się
+  pod `lessonId` = `<id>#sluchanie`.
+
+## Format opowieści
+
+```json
+{
+    "id": "en_story_1",
+    "title": "Poranek Toma",
+    "lang": "en",
+    "sentences": [
+        { "text": "Tom wakes up at seven o'clock.", "translation": "Tom budzi się o siódmej.",
+          "audio": "en/tts/0bba96805d4f.m4a", "audioSlow": "en/tts/890ef388a4b6.m4a" }
+    ],
+    "glossary": {
+        "wakes": { "t": "budzi (wake up – budzić się)", "audio": "en/tts/....m4a" }
+    }
+}
+```
+
+- `id` = nazwa pliku = wpis w `course.json`: `"stories": [{"id": "en_story_1", "title": "Poranek Toma", "file": "stories/en_story_1.json"}]`.
+- **Klucz słowniczka** = słowo małymi literami bez interpunkcji na brzegach (`"Good` → `good`, `o'clock` zostaje,
+  `’` → `'`). Regułę mają `tools/tts.js` (`wordKey`) i frontend (`components/story/words.js`) — zmieniaj obie naraz.
+- Tłumaczenie słowa piszemy **w kontekście zdania**, z podpowiedzią dla zwrotów („wake up – budzić się”).
+- `audio`/`audioSlow` wpisuje narzędzie — nie edytuj ich ręcznie.
+- Dziś: po 2 przykładowe opowieści (A1, 6 zdań) w `english`, `es_pl`, `fr_pl`.
+
+## Nagrania (`tools/tts.js`)
+
+```bash
+cd learning-app
+node tools/tts.js voices            # głosy Windows (nazwa|kultura)
+node tools/tts.js check [kurs]      # brakujące słowa w słowniczku = błąd, nieużyte = uwaga
+node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używane ponownie); --force nagrywa od nowa
+```
+
+- Działa **na Windows** (PowerShell + System.Speech, `tools/tts.ps1`) i wymaga `ffmpeg` w PATH.
+- Głos wybierany po kulturze języka opowieści (`en-…`, `es-…`, `fr-…`). Dziś zainstalowany jest tylko
+  angielski (Microsoft Zira) — dla ES/FR narzędzie wypisuje `[BRAK GLOSU]` i pomija opowieść.
+  Głos dodasz w: Ustawienia → Czas i język → Mowa → Dodaj głosy (uwaga: część głosów trafia tylko do „OneCore”
+  i nie jest widoczna dla System.Speech — sprawdź `node tools/tts.js voices`).
+- Zdanie nagrywane jest dwa razy: tempo normalne (`audio`) i wolne (`audioSlow`, Rate −4), słowa — raz.
+- Plik: `media/<język>/tts/<sha1(głos|tempo|tekst)>.m4a` (AAC 48 kbps mono) — ten sam tekst = ten sam plik,
+  więc powtórne uruchomienie nagrywa tylko nowe teksty. `media/` jest poza gitem.
+- Bez nagrania (brak głosu, brak pliku) frontend czyta tekst **syntezą mowy przeglądarki** (`utils/speech.js`).
+
+## Nowa opowieść
+
+1. Plik `content/<kurs>/stories/<id>.json` (bez `audio`) + wpis w `"stories"` w `course.json`.
+2. `node tools/tts.js check <kurs>` — uzupełnij słowniczek, aż będzie „OK - brak bledow”.
+3. `node tools/tts.js stories <kurs>`, restart backendu (lista opowieści czytana przy starcie).

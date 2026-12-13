@@ -13,6 +13,7 @@ export function useQuiz(questions, onFirstResult) {
   const [answered, setAnswered] = useState(false)
   const [wasCorrect, setWasCorrect] = useState(false)
   const [result, setResult] = useState(null)
+  const [step, setStep] = useState(0) // kolejne wyswietlenie pytania (takze powrot blednego) - klucz widoku odpowiedzi
   const wrongFirst = useRef(new Set())
   const wrongTotal = useRef(0)
   const dropped = useRef(0)
@@ -45,6 +46,7 @@ export function useQuiz(questions, onFirstResult) {
       return
     }
     const rest = queue.slice(1)
+    setStep((s) => s + 1)
     if (!wasCorrect) {
       setAnswer(null)
       setAnswered(false)
@@ -65,6 +67,7 @@ export function useQuiz(questions, onFirstResult) {
     wrongFirst.current.delete(current)
     dropped.current += 1
     const rest = queue.slice(1)
+    setStep((s) => s + 1)
     setAnswer(null)
     setAnswered(false)
     setQueue(rest)
@@ -75,6 +78,7 @@ export function useQuiz(questions, onFirstResult) {
     wrongFirst.current = new Set()
     wrongTotal.current = 0
     dropped.current = 0
+    setStep((s) => s + 1)
     seen.current = new Set()
     setQueue(questions)
     setAnswer(null)
@@ -85,6 +89,7 @@ export function useQuiz(questions, onFirstResult) {
 
   return {
     current: queue[0],
+    step,
     remaining: queue.length,
     answer,
     setAnswer,

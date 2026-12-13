@@ -16,7 +16,8 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 Gotowe: etapy 0–2 (Flyway, nowy UI, nowe fiszki, audio AAC, słownictwo ES/FR, pary języków, przypinanie talii,
 pary z kontenerami) — commit „upgrade”. Niezacommitowane: **kolektory** (Podstawy/Rozszerzenie, w angielskim też
 Więcej słów), postęp wspólny dla kursu (V5), scalone duplikaty (w kursie każde słowo raz), `tools/course.js`,
-naprawa par na końcu przebiegu, Wpisywanie z własnymi kontenerami (V6).
+naprawa par na końcu przebiegu, Wpisywanie z własnymi kontenerami (V6), uproszczony Postęp,
+Opowieści (czytanie ze słuchaniem) i Słuchanie (kafelki) z nagraniami TTS. Lista zadań właściciela: `rzeczy do zrobienia`.
 Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`](docs/projekt.md#5-plan).
 
 ## Twarde zasady (złamanie = zepsute dane albo „nie działa”)
@@ -51,3 +52,4 @@ Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`]
 | słownictwo, tłumaczenia, nowa para języków | [docs/narzedzia/slownictwo.md](docs/narzedzia/slownictwo.md) |
 | talie z plików JSON (angielski) | [docs/narzedzia/talie.md](docs/narzedzia/talie.md) |
 | **tworzenie/rozszerzanie datasetów, kolektory, duplikaty** | [docs/narzedzia/datasety.md](docs/narzedzia/datasety.md) |
+| opowieści, Słuchanie, nagrania z generatora mowy (`tts.js`) | [docs/narzedzia/opowiesci.md](docs/narzedzia/opowiesci.md) |

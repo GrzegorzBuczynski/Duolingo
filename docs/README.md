@@ -17,6 +17,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [narzedzia/audio.md](narzedzia/audio.md) | okładki, konwersja AAC mono, manifest, serwowanie przez nginx, licencja | dodajesz/zmieniasz nagrania |
 | [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
 | [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
+| [narzedzia/opowiesci.md](narzedzia/opowiesci.md) | format opowieści, słowniczek, nagrania `tts.js` (głosy Windows, wolne tempo) | dodajesz opowieść albo nagrania |
 | [narzedzia/datasety.md](narzedzia/datasety.md) | model treści (pojęcie → podgrupa → kolektor), zasady bez duplikatów, `course.js`, przepisy | dodajesz słowa, kategorie, kolektory albo scalasz duplikaty |
 | [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |
 

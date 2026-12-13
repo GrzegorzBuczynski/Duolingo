@@ -24,14 +24,16 @@ Kod: `learning-app/frontend/src`.
 Nauka (/c/:kurs)                      ← chip kursu, dolne zakładki
  ├─ karta „Fiszki · <talia>: N kart do nauki”   → fiszki ostatnio używanej talii
  ├─ „Kontynuuj ścieżkę · Lekcja N”              → lekcja
- └─ kafelki: Fiszki · Pary · Wpisywanie         → lista talii trybu
+ ├─ kafelki: Fiszki · Pary · Wpisywanie         → lista talii trybu
+ └─ kafelki: Opowieści · Słuchanie (gdy kurs ma opowieści) → lista opowieści (/c/:kurs/stories[?mode=listen])
+      ├─ czytanie (/stories/:id)  ├─ słuchanie (/stories/:id/listen)
 Ścieżka (/c/:kurs/path)               ← chip kursu, działy i lekcje (zygzak)
 Lista talii (/c/:kurs/decks?mode=…)   ← „Fiszki|Pary|Wpisywanie” + Wróć
  ├─ fiszki  (/decks/:talia/cards[?box=N])
  ├─ pary    (/decks/:talia/pairs[?box=N])
  ├─ wpisywanie (/decks/:talia/type)
  └─ wyrzucone  (/decks/:talia/excluded)
-Postęp (/stats) · Profil (/profile) → Ustawienia (/profile/settings)
+Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → Ustawienia (/profile/settings)
 ```
 
 ## Lista talii
@@ -85,6 +87,21 @@ Postęp (/stats) · Profil (/profile) → Ustawienia (/profile/settings)
   na liście talii Wpisywania prowadzi do listy z przywracaniem.
 - Wpisywanie porównuje bez wielkości liter, nadmiarowych spacji i końcowej interpunkcji;
   „a / b” w tłumaczeniu = kilka poprawnych odpowiedzi.
+
+## Opowieści i Słuchanie
+
+- **Opowieść:** zdania w języku nauki, każde w ramce z ▶ (czyta zdanie) i „Tłumaczenie”. Dotknięcie słowa →
+  dymek z tłumaczeniem + nagranie słowa (🔊 w dymku powtarza); dotknięcie poza dymkiem go zwija. Na dole
+  „Odtwórz całość” i „Ukończ” (zapisuje przesłuchanie, ✓ na liście). Kod: `pages/StoryReader.jsx`.
+- **Słuchanie:** po wejściu gra zdanie; „🔊 Odtwórz”, „🐢 Wolniej”; kafelki słów (użyty zostaje jako blady ślad,
+  dotknięcie ułożonego zwraca go). Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
+- Dźwięk: nagranie z `tools/tts.js`, a bez nagrania synteza mowy przeglądarki (`utils/speech.js`).
+
+## Postęp
+
+Tylko aktualny kurs (ostatnio wybrany na Nauce/Ścieżce), kilka zdań: umiesz (kontener 4 Fiszek), potrafisz
+wpisać (kontener 4 Wpisywania), w trakcie nauki (kontenery 1–3), nowe, przesłuchane opowieści, lekcje ścieżki.
+Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 
 ## Ustawienia (Profil › Ustawienia)
 

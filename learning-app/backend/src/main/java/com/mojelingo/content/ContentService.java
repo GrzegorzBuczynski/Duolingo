@@ -17,6 +17,8 @@ import com.mojelingo.content.dto.CourseDto;
 import com.mojelingo.content.dto.CourseIndexDto;
 import com.mojelingo.content.dto.DeckDto;
 import com.mojelingo.content.dto.DeckSummary;
+import com.mojelingo.content.dto.StoryDto;
+import com.mojelingo.content.dto.StorySummary;
 import com.mojelingo.content.dto.VocabSetDto;
 
 import jakarta.annotation.PostConstruct;
@@ -80,9 +82,17 @@ public class ContentService {
                 allDecks.add(new DeckSummary(id, manifest.title(), null, cards.size(), parts));
             }
             allDecks.addAll(summaries);
+            List<StorySummary> stories = new ArrayList<>();
+            for (StorySummary story : raw.stories() == null ? List.<StorySummary>of() : raw.stories()) {
+                StoryDto data = jsonLoader.read(path(courseId, story.file()), StoryDto.class);
+                if (!story.id().equals(data.id())) {
+                    throw new IllegalStateException("Opowiesc " + story.file() + " ma id " + data.id());
+                }
+                stories.add(new StorySummary(story.id(), story.title(), story.file(), data.sentences().size()));
+            }
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
-                    raw.path() == null ? List.of() : raw.path(), List.copyOf(allDecks), raw.vocab(),
-                    raw.collectors()));
+                    raw.path() == null ? List.of() : raw.path(), List.copyOf(allDecks), List.copyOf(stories),
+                    raw.vocab(), raw.collectors()));
         }
         courses = List.copyOf(loadedCourses);
         decks = Map.copyOf(loadedDecks);

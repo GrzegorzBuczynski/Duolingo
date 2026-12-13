@@ -12,6 +12,9 @@ export function isAnswerCorrect(question, answer) {
     return JSON.stringify(answer) === JSON.stringify(question.correct_order)
   }
   if (question.type === 'matching') return matchingCorrect(question, answer)
+  if (question.type === 'sentence_tiles') {
+    return normalizeTyped((answer || []).join(' ')) === normalizeTyped(question.correct.join(' '))
+  }
   return false
 }
 
@@ -26,6 +29,7 @@ export function correctAnswerText(question) {
   if (question.type === 'matching') {
     return question.pairs.map((p) => p.join(' – ')).join(', ')
   }
+  if (question.type === 'sentence_tiles') return question.text
   return (question.correct_order || []).join(' ')
 }
 

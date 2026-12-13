@@ -81,6 +81,7 @@ english/lessons/en_1.json …
 english/decks/wiecej/*.json   „… (więcej)”: angielskie słowa spoza słownictwa, podgrupy kolektora „Więcej słów”
 collectors/podstawy.json …    kolektory: manifesty {title, parts: ["slownictwo_1/15", "english-wiecej-01"…]} -> talia <kurs>-<nazwa>
 es_pl/ fr_pl/ fr_es/ es_fr/   kursy słownictwa: tylko course.json (para języków + "vocab")
+<kurs>/stories/<id>.json      opowieści (zdania, tłumaczenia, słowniczek, nagrania z tools/tts.js)
 programming/                  lekcje JS/HTML
 vocab/slownictwo_1.json       zestaw pojęć (budowany przez tools/vocab.js)
 ```
@@ -96,6 +97,7 @@ przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/audio.md](n
 ```
 GET    /api/courses                                → kursy (path, decks z cardCount, lang, sourceLang)
 GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
+GET    /api/courses/{c}/stories/{s}                → opowieść (adresy nagrań z prefiksem media)
 GET    /api/users/me                               → {username, lastCourseId}
 PUT    /api/users/me/last-course                   → zapis ostatniego kursu
 GET    /api/progress | PUT | DELETE                → postęp lekcji

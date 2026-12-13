@@ -66,6 +66,7 @@ function CourseHomeContent({ course }) {
   const { progress } = useLessonProgress()
   const [stats, setStats] = useState(null)
   const hasDecks = course.decks.length > 0
+  const stories = course.stories ?? []
   const words = subgroups(course).reduce((acc, d) => acc + (d.cardCount ?? 0), 0)
 
   useEffect(() => {
@@ -85,19 +86,31 @@ function CourseHomeContent({ course }) {
         onStart={(lesson) => navigate(`/c/${course.id}/lesson/${lesson.id}`)}
         onOpenPath={() => navigate(`/c/${course.id}/path`)}
       />
-      {hasDecks && (
+      {(hasDecks || stories.length > 0) && (
         <>
           <h2 className="section-label">Tryby nauki</h2>
           <div className="tiles">
-            <ActivityTile icon="🗂️" title="Fiszki"
-              note={`${plural(subgroups(course).length, 'talia', 'talie', 'talii')} · ${plural(words, 'słowo', 'słowa', 'słów')}`}
-              onClick={() => openDecks('cards')} />
-            <ActivityTile icon="🧩" title="Pary" note="dopasuj słowa" onClick={() => openDecks('pairs')} />
-            <ActivityTile icon="⌨️" title="Wpisywanie" note="pisownia słówek" onClick={() => openDecks('type')} />
+            {hasDecks && (
+              <>
+                <ActivityTile icon="🗂️" title="Fiszki"
+                  note={`${plural(subgroups(course).length, 'talia', 'talie', 'talii')} · ${plural(words, 'słowo', 'słowa', 'słów')}`}
+                  onClick={() => openDecks('cards')} />
+                <ActivityTile icon="🧩" title="Pary" note="dopasuj słowa" onClick={() => openDecks('pairs')} />
+                <ActivityTile icon="⌨️" title="Wpisywanie" note="pisownia słówek" onClick={() => openDecks('type')} />
+              </>
+            )}
+            {stories.length > 0 && (
+              <>
+                <ActivityTile icon="📖" title="Opowieści" note={plural(stories.length, 'opowieść', 'opowieści', 'opowieści')}
+                  onClick={() => navigate(`/c/${course.id}/stories`)} />
+                <ActivityTile icon="🎧" title="Słuchanie" note="ułóż usłyszane zdanie"
+                  onClick={() => navigate(`/c/${course.id}/stories?mode=listen`)} />
+              </>
+            )}
           </div>
         </>
       )}
-      {!hasDecks && !flatLessons(course).length && <p className="empty">Ten kurs jest jeszcze pusty.</p>}
+      {!hasDecks && !stories.length && !flatLessons(course).length && <p className="empty">Ten kurs jest jeszcze pusty.</p>}
     </div>
   )
 }

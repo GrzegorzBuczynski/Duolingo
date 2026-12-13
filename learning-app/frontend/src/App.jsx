@@ -7,6 +7,9 @@ import Flashcards from './pages/Flashcards.jsx'
 import Practice from './pages/Practice.jsx'
 import ExcludedPage from './pages/ExcludedPage.jsx'
 import Lesson from './pages/Lesson.jsx'
+import StoriesPage from './pages/StoriesPage.jsx'
+import StoryReader from './pages/StoryReader.jsx'
+import StoryListening from './pages/StoryListening.jsx'
 import Stats from './pages/Stats.jsx'
 import Profile from './pages/Profile.jsx'
 import Settings from './pages/Settings.jsx'
@@ -24,6 +27,9 @@ function App() {
       <Route path="/c/:courseId/decks/:deckId/type" element={<Practice key="type" mode="type" />} />
       <Route path="/c/:courseId/decks/:deckId/excluded" element={<ExcludedPage />} />
       <Route path="/c/:courseId/lesson/:lessonId" element={<Lesson />} />
+      <Route path="/c/:courseId/stories" element={<StoriesPage />} />
+      <Route path="/c/:courseId/stories/:storyId" element={<StoryReader />} />
+      <Route path="/c/:courseId/stories/:storyId/listen" element={<StoryListening />} />
       <Route path="/stats" element={<Stats />} />
       <Route path="/profile" element={<Profile />} />
       <Route path="/profile/settings" element={<Settings />} />
