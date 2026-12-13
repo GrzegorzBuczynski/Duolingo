@@ -15,7 +15,6 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [fiszki.md](fiszki.md) | kontenery i przebiegi, pary i wpisywanie wobec kontenerów, kod, API fiszek | zmieniasz logikę nauki lub API `/api/flashcards` |
 | [projekt.md](projekt.md) | cel, architektura, trasy, pakiety, treść, API ogólne, decyzje, plan, ograniczenia | planujesz kolejny etap albo zmieniasz architekturę |
 | [narzedzia/README.md](narzedzia/README.md) | przegląd CLI, wymagania, gdzie leżą dane | pierwszy raz używasz narzędzi |
-| [narzedzia/audio.md](narzedzia/audio.md) | okładki, konwersja AAC mono, manifest, serwowanie przez nginx, licencja | dodajesz/zmieniasz nagrania |
 | [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
 | [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
 | [narzedzia/opowiesci.md](narzedzia/opowiesci.md) | format opowieści, słowniczek, nagrania `tts.js` (głosy Windows, wolne tempo) | dodajesz opowieść albo nagrania |
@@ -31,7 +30,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | sprawdzić zmianę w przeglądarce | [uruchamianie.md](uruchamianie.md#testy-ui-w-przeglądarce-playwright-w-kontenerze) |
 | dodać nowy ekran | [zasady-kodu.md](zasady-kodu.md#frontend-learning-appfrontendsrc) → [interfejs.md](interfejs.md#zasady-obowiązują-w-każdym-nowym-ekranie) |
 | dodać kolumnę w bazie | [zasady-kodu.md](zasady-kodu.md#backend-learning-appbackendsrcmainjavacommojelingo) (Flyway) |
-| dodać nowy zestaw nagrań | [narzedzia/audio.md](narzedzia/audio.md) → [narzedzia/slownictwo.md](narzedzia/slownictwo.md) |
+| nagrać karty / opowieści, zmienić głos | [narzedzia/opowiesci.md](narzedzia/opowiesci.md) |
 | dodać kurs „X z języka Y” | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#nowa-para-języków) |
 | poprawić tłumaczenie słowa | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#poprawki-tłumaczeń) |
 | dodać słowa / kategorię / kolektor | [narzedzia/datasety.md](narzedzia/datasety.md#przepisy) |

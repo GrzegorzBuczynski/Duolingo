@@ -9,7 +9,7 @@
  *   node tools/tts.js voices                   - glosy: Piper (data/piper) i Windows (nazwa|kultura)
  *   node tools/tts.js check [kurs]             - kazde slowo opowiesci ma wpis w slowniczku (glossary)
  *   node tools/tts.js stories [kurs] [--force] - nagrania brakujacych zdan i slow; --force nagrywa od nowa
- *   node tools/tts.js cards <kurs> [--force]   - nagrania tylu wszystkich kart kursu (wlasne dzwieki zamiast licencjonowanych)
+ *   node tools/tts.js cards <kurs> [--force]   - nagrania kart kursu (tyl, a przod gdy nie jest po polsku)
  * Kopie nagran trafiaja tez do data/<kurs>/tts/ (zrodla, poza gitem).
  */
 const fs = require('fs')
@@ -256,9 +256,8 @@ function speechText(back) {
 }
 
 /**
- * Nagrania tylu kart kursu (jezyk nauki) wlasnym glosem: pliki w data/<kurs>/tts/ (+ index.json: karta -> tekst,
- * plik) i media/<jezyk>/tts/; mapa karta -> nagranie w content/<kurs>/audio.json (backend wybiera je przed
- * nagraniami z zestawu, np. licencjonowanymi FISZKI.pl).
+ * Nagrania kart kursu (tyl, a przod gdy nie jest po polsku): pliki w data/<kurs>/tts/ (+ index.json: karta -> tekst,
+ * plik) i media/<jezyk>/tts/; mapa karta -> nagranie w content/<kurs>/audio.json - jedyne zrodlo dzwieku kart.
  */
 function cmdCards(kurs, force) {
   if (!kurs) fail('Podaj kurs, np. node tools/tts.js cards english')

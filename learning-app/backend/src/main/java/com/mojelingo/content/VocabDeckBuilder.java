@@ -30,7 +30,7 @@ final class VocabDeckBuilder {
     private VocabDeckBuilder() {
     }
 
-    static List<VocabDeck> build(String courseId, String sourceLang, String lang, VocabSetDto set, String mediaBaseUrl) {
+    static List<VocabDeck> build(String courseId, String sourceLang, String lang, VocabSetDto set) {
         List<VocabDeck> decks = new ArrayList<>();
         Map<String, Set<String>> seen = new HashMap<>();
         for (VocabSetDto.Category category : set.categories()) {
@@ -38,8 +38,7 @@ final class VocabDeckBuilder {
                     .filter(c -> c.category().equals(category.id()))
                     .filter(c -> c.text().containsKey(sourceLang) && c.text().containsKey(lang))
                     .filter(c -> isNew(seen, c.text().get(sourceLang), c.text().get(lang)))
-                    .map(c -> new CardDto(c.id(), c.text().get(sourceLang), c.text().get(lang),
-                            audioUrl(c.audio(), sourceLang, mediaBaseUrl), audioUrl(c.audio(), lang, mediaBaseUrl)))
+                    .map(c -> new CardDto(c.id(), c.text().get(sourceLang), c.text().get(lang), null, null))
                     .toList();
             if (cards.isEmpty()) {
                 continue;
@@ -80,10 +79,4 @@ final class VocabDeckBuilder {
                 .toList();
     }
 
-    private static String audioUrl(Map<String, String> audio, String lang, String mediaBaseUrl) {
-        if (audio == null || !audio.containsKey(lang)) {
-            return null;
-        }
-        return mediaBaseUrl + audio.get(lang);
-    }
 }

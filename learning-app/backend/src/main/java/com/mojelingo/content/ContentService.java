@@ -70,7 +70,7 @@ public class ContentService {
             }
             for (String setId : raw.vocab() == null ? List.<String>of() : raw.vocab()) {
                 for (VocabDeckBuilder.VocabDeck vd : VocabDeckBuilder.build(courseId, raw.sourceLang(), raw.lang(),
-                        vocabSet(setId), mediaBaseUrl)) {
+                        vocabSet(setId))) {
                     register(loadedDecks, vd.id(), withAudio(vd.deck(), ownAudio));
                     summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size()));
                 }

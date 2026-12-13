@@ -50,8 +50,7 @@ Lista zadań właściciela: `rzeczy do zrobienia`; braki treści do zlecenia: [`
 | ekrany, nawigacja, zachowanie UI, ustawienia | [docs/interfejs.md](docs/interfejs.md) |
 | logika fiszek/par (kontenery, przebiegi), API fiszek | [docs/fiszki.md](docs/fiszki.md) |
 | architektura, API ogólne, decyzje, plan | [docs/projekt.md](docs/projekt.md) |
-| audio (konwersja AAC mono, serwowanie) | [docs/narzedzia/audio.md](docs/narzedzia/audio.md) |
 | słownictwo, tłumaczenia, nowa para języków | [docs/narzedzia/slownictwo.md](docs/narzedzia/slownictwo.md) |
 | talie z plików JSON (angielski) | [docs/narzedzia/talie.md](docs/narzedzia/talie.md) |
 | **tworzenie/rozszerzanie datasetów, kolektory, duplikaty** | [docs/narzedzia/datasety.md](docs/narzedzia/datasety.md) |
-| opowieści, Słuchanie, nagrania z generatora mowy (`tts.js`) | [docs/narzedzia/opowiesci.md](docs/narzedzia/opowiesci.md) |
+| nagrania (generator mowy `tts.js`: karty, opowieści), serwowanie `/media`, Słuchanie | [docs/narzedzia/opowiesci.md](docs/narzedzia/opowiesci.md) |

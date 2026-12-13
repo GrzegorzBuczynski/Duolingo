@@ -80,7 +80,15 @@ node tools/tts.js cards english      # tył każdej karty kursu (język nauki) g
   w `fr_es`) — w `"fronts"`.
 - Wynik: `media/<język>/tts/*.m4a` (serwowane), kopie w `data/<kurs>/tts/` + `index.json` (karta → tekst, plik),
   mapa karta → nagranie w `content/<kurs>/audio.json` (w gicie). Restart backendu.
-- Backend ustawia te nagrania jako dźwięk tyłu karty **przed** nagraniami zestawu (FISZKI.pl, licencja tylko dla
-  właściciela) — własne nagrania słyszy każdy zalogowany.
+- To jedyne źródło dźwięku kart (zestawy słownictwa nie mają nagrań). Karta bez nagrania — głos przeglądarki.
+
+## Serwowanie (`/media`)
+
+- Karta ma `audioFront`/`audioBack`, np. `/media/fr/tts/317284f22b14.m4a` (prefiks `app.media-base-url`,
+  zmienna `MEDIA_BASE_URL`; przy większej skali wystarczy przenieść `media/` do CDN).
+- Serwuje **nginx** (`infra/nginx/media.conf`): `sendfile`, `open_file_cache`, cache przeglądarki na rok
+  (nazwa = hash treści). Dev: kontener `media`, Vite przekazuje `/media`; prod: ten sam blok w `nginx.conf`.
+- Dostęp po zalogowaniu (`auth_request` → `/api/auth/media`) i **tylko do `/<język>/tts/`** — inne pliki w `media/`
+  nie są serwowane nikomu.
 - Dziś: wszystkie kursy językowe — tył: angielski Zira, francuski i hiszpański Piper; przody ES/FR w `fr_es`,
   `es_fr`, `en_es`, `en_fr` (Piper). Opowieści FR (10) i ES (2) nagrane Piperem, EN — Zira.

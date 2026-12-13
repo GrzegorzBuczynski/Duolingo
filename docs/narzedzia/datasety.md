@@ -6,7 +6,7 @@
 > `decks.js check`). Duplikatów nie kasuj ręcznie — scalaj z mapą `stareId=noweId` i SQL-em przenoszącym postęp.
 
 Szczegóły formatów: [slownictwo.md](slownictwo.md) (tabela pojęć), [talie.md](talie.md) (talie z plików),
-[audio.md](audio.md) (nagrania). Ten dokument mówi, **jak** układać dane i **czego pilnować**.
+[opowiesci.md](opowiesci.md) (nagrania). Ten dokument mówi, **jak** układać dane i **czego pilnować**.
 
 ## Model treści
 
@@ -56,7 +56,7 @@ Uruchamiane z `learning-app/`.
 | `node tools/course.js check [kurs] [--all]` | **bramka**: duplikaty między podgrupami kursu, kolektory, limit 1000 |
 | `node tools/course.js decks <kurs>` | kolektory → podgrupy → liczby kart, podgrupy poza kolektorami |
 | `node tools/course.js dedupe <kurs> <talia> [--map plik] [--sql plik] [--write]` | usuwa z talii z pliku karty, które są już w innej podgrupie; zapisuje mapę scaleń i SQL postępu |
-| `node tools/audio.js build ...` | nagrania (patrz [audio.md](audio.md)) |
+| `node tools/tts.js cards <kurs>` | nagrania kart po dodaniu słów (patrz [opowiesci.md](opowiesci.md)) |
 
 ## Przepisy
 

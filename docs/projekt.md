@@ -89,9 +89,9 @@ vocab/slownictwo_1.json       zestaw pojęć (budowany przez tools/vocab.js)
 
 ### Audio
 
-Nagrania → `tools/audio.js build` (AAC 48 kbps mono, nazwa z hashem) → `media/` → nginx z
+Nagrania → `tools/tts.js` (Piper / głos Windows, AAC 48 kbps mono, nazwa z hashem) → `media/<język>/tts/` → nginx z
 `Cache-Control: immutable` i page cache systemu (RAM). Prefiks adresów `MEDIA_BASE_URL` pozwala
-przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/audio.md](narzedzia/audio.md).
+przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/opowiesci.md](narzedzia/opowiesci.md#serwowanie-media).
 
 ## 3. API
 
@@ -120,7 +120,7 @@ DELETE /api/progress/{courseId}                    → reset całego postępu w 
 | 7 | `AppShell` jako jedyna powłoka, kurs w adresie | spójny layout, działający przycisk „wstecz”, linki do talii |
 | 8 | `CurrentUser` jako jedyne źródło użytkownika | logowanie podmienia jedną klasę |
 | 9 | Sesja w ciasteczku httpOnly w bazie (Spring Session JDBC, 30 dni), CSRF w ciasteczku `XSRF-TOKEN`; nie JWT w localStorage | jedna domena za nginx; odporność na XSS, natychmiastowe wylogowanie, restart serwera nie wylogowuje |
-| 13 | `/media/` za `auth_request`; nagrania FISZKI.pl tylko dla roli `OWNER`, nagrania TTS dla zalogowanych | licencja nagrań wydawcy tylko dla właściciela |
+| 13 | `/media/` za `auth_request`, tylko własne nagrania (`<język>/tts/`); nagrania wydawcy (FISZKI.pl) usunięte 2026-12-13 | aplikacja dla wielu użytkowników bez licencjonowanych treści |
 | 10 | Fiszki i pary na jednych kontenerach (`track=CARDS`); wpisywanie na własnych (`TYPE`, od 2026-12-13) | rozpoznanie i wpisanie słowa to różne umiejętności — każda ma własny rytm powtórek |
 | 11 | Dokumentacja wielopoziomowa (AGENTS.md → docs/README.md → dokumenty z „W skrócie”) | agent po resecie kontekstu czyta tylko to, czego potrzebuje |
 | 12 | Kolektory jako manifesty podgrup (≤ 1000 kart), w kursie każde słowo raz | duże talie do codziennej nauki bez duplikowania danych; narzędzie `course.js` pilnuje spójności |
@@ -139,11 +139,7 @@ Propozycja z makietami: https://claude.ai/artifact/UUqnCrN4vEM6FUHpw36WYh
 
 ## 6. Znane ograniczenia
 
-- Nagrania FISZKI.pl zawierają też polski lektor i zdania (10–14 s) — do podmiany na nagrania TTS
-  (tylko słowo w języku nauki) przed publicznym udostępnieniem.
 - Teksty wygenerowane (PL, EN i brakujące ES/FR) warto przejrzeć — poprawki w `tools/vocab/slownictwo_1.txt`.
-- Ustawienia i przypięte talie są w przeglądarce (localStorage) — wspólne dla kont na tym samym urządzeniu;
-  do przeniesienia na konto.
 - Nazwy kont rozróżniają wielkość liter; blokada po 5 złych hasłach jest w pamięci procesu (restart ją czyści).
 - Wynik końcowy par (procent „z pierwszego podejścia”) nie uwzględnia błędnych prób — liczy je tylko
   przesuwanie kart w kontenerach.

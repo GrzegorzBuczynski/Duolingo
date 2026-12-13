@@ -70,10 +70,10 @@ Rób kopię przed każdą migracją bazy i przed ręcznym kasowaniem danych.
 
 ## Pierwsze uruchomienie po sklonowaniu repo
 
-1. Oryginalne nagrania do `data/<zestaw>/` (nie są w gicie).
-2. `cd learning-app && node tools/audio.js build ../data/hiszpanski_slownictwo_1 --lang es --set slownictwo_1`
-   (i to samo dla `fr`) — [narzedzia/audio.md](narzedzia/audio.md#pełny-proces-od-zera).
-3. `make dev`.
+1. Nagrania (nie są w gicie): `cd learning-app && node tools/tts.js cards <kurs>` dla każdego kursu językowego
+   i `node tools/tts.js stories` — [narzedzia/opowiesci.md](narzedzia/opowiesci.md#nagrania-toolsttsjs)
+   (albo skopiuj `learning-app/media/` z innego komputera). Bez nich działa głos przeglądarki.
+2. `make dev`.
 
 ## Typowe problemy
 
@@ -83,7 +83,7 @@ Rób kopię przed każdą migracją bazy i przed ręcznym kasowaniem danych.
 | backend: `Unable to find a single main class` | stare klasy w `backend/target` — usuń katalog `backend/target` i zrestartuj backend |
 | backend nie startuje: `Zduplikowane ID talii` | dwie talie o tym samym ID w różnych kursach — popraw `course.json` (`node tools/decks.js check`) |
 | backend nie startuje: `Schema-validation` | encja nie zgadza się z bazą — brakuje migracji Flyway |
-| brak dźwięku na fiszkach (404 na `/media/...`) | `learning-app/media` puste lub nieaktualne — `audio.js build`, potem `vocab.js check` |
+| brak dźwięku na fiszkach (404 na `/media/...`) | `learning-app/media` puste lub nieaktualne — `node tools/tts.js cards <kurs>` |
 | `localhost:8080` nie odpowiada z Windows | Docker działa w WSL; API testuj przez `localhost:5173/api/...` albo `wsl -e curl localhost:8080/...` |
 | z Git Bash `wsl -e docker ...` psuje ścieżki `/mnt/...` | poprzedź komendę `MSYS_NO_PATHCONV=1` |
 | 502 zaraz po `make up` (prod) | nginx wstaje szybciej niż backend — odczekaj ~10 s |

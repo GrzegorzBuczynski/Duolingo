@@ -1,151 +1,101 @@
 /**
- * Narzedzie CLI do budowania i sprawdzania zestawow slownictwa (pojecia w wielu jezykach + audio).
- * Zrodlo: tools/vocab/<set>.txt (tabela pojec) + media/<jezyk>/<set>/index.json (manifesty z audio.js build).
- * Wynik: backend/src/main/resources/content/vocab/<set>.json - z niego backend buduje talie dla par jezykow.
+ * Narzedzie CLI do budowania i sprawdzania zestawow slownictwa (pojecia w wielu jezykach).
+ * Zrodlo: tools/vocab/<set>.txt (tabela pojec z ID). Wynik: backend/src/main/resources/content/vocab/<set>.json -
+ * z niego backend buduje talie dla par jezykow. Nagrania kart robi tools/tts.js (content/<kurs>/audio.json).
  *
  * Uzycie:
- *   node tools/vocab.js build <set>   - buduje <set>.json, np. build slownictwo_1
- *   node tools/vocab.js check         - sprawdza zbudowane pliki (ID, kategorie, pliki audio)
+ *   node tools/vocab.js build <set>   - buduje <set>.json, np. build slownictwo_1; puste ID w tabeli dostaja
+ *                                       kolejne wolne (<prefiks>n0001, ...) zapisywane z powrotem do tabeli
+ *   node tools/vocab.js check         - sprawdza zbudowane pliki (ID, kategorie, teksty)
  */
 const fs = require('fs')
 const path = require('path')
 
 const SRC_DIR = path.join(__dirname, 'vocab')
-const MEDIA_DIR = path.join(__dirname, '..', 'media')
 const OUT_DIR = path.join(__dirname, '..', 'backend', 'src', 'main', 'resources', 'content', 'vocab')
 
 const LANGS = ['pl', 'en', 'es', 'fr']
-const AUDIO_LANGS = ['es', 'fr']
 const SET_PREFIX = { slownictwo_1: 's1' }
+const ID_RE = /^[a-z0-9]+$/
 
 function prefixFor(set) {
   return SET_PREFIX[set] || set.replace(/[^a-zA-Z0-9]/g, '')
 }
 
-// Manifest audio jako mapa num -> wpis; null gdy brak pliku
-function loadManifest(lang, set) {
-  const file = path.join(MEDIA_DIR, lang, set, 'index.json')
-  if (!fs.existsSync(file)) return null
-  const manifest = JSON.parse(fs.readFileSync(file, 'utf8'))
-  return new Map((manifest.items || []).map((item) => [item.num, item]))
-}
+const sourceFile = (set) => path.join(SRC_DIR, `${set}.txt`)
 
 // Kategorie i pojecia z numerami linii; pojecie dostaje kategorie z ostatniego naglowka.
-// "!es 348 931" - nagrania celowo nieuzyte (duplikat slowa nagranego w innej kategorii).
 function parseSource(set) {
-  const file = path.join(SRC_DIR, `${set}.txt`)
+  const file = sourceFile(set)
   if (!fs.existsSync(file)) throw new Error(`Brak pliku zrodlowego: ${file}`)
+  const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/)
   const categories = []
   const concepts = []
-  const unused = []
   let current = null
-  fs.readFileSync(file, 'utf8').split(/\r?\n/).forEach((line, i) => {
+  lines.forEach((line, i) => {
     const raw = line.trim()
     if (!raw || raw.startsWith('//')) return
-    if (raw.startsWith('!')) {
-      const [lang, ...nums] = raw.slice(1).replace(/\/\/.*$/, '').trim().split(/\s+/)
-      nums.forEach((num) => unused.push({ line: i + 1, lang, num }))
-      return
-    }
     const fields = raw.split('|').map((s) => s.trim())
     if (raw.startsWith('#')) {
       current = { line: i + 1, id: fields[0].slice(1), names: { pl: fields[1] || '', en: fields[2] || '', es: fields[3] || '', fr: fields[4] || '' } }
       categories.push(current)
     } else {
-      concepts.push({ line: i + 1, category: current, fields })
+      concepts.push({ line: i + 1, index: i, category: current, fields })
     }
   })
-  return { categories, concepts, unused }
+  return { lines, categories, concepts }
+}
+
+// Nowe ID: <prefiks>n<NNNN>, pierwsze wolne (istniejace ID nigdy sie nie zmieniaja)
+function newIdFactory(set, taken) {
+  const base = `${prefixFor(set)}n`
+  let n = 0
+  return () => {
+    let id
+    do {
+      n++
+      id = base + String(n).padStart(4, '0')
+    } while (taken.has(id))
+    taken.add(id)
+    return id
+  }
 }
 
 function build(set) {
   const errors = []
-  const err = (line, msg) => errors.push(line ? `[BLAD] linia ${line}: ${msg}` : `[BLAD] ${msg}`)
-  const { categories, concepts, unused } = parseSource(set)
+  const err = (line, msg) => errors.push(`[BLAD] linia ${line}: ${msg}`)
+  const { lines, categories, concepts } = parseSource(set)
 
-  const manifests = new Map()
-  for (const lang of AUDIO_LANGS) {
-    const manifest = loadManifest(lang, set)
-    manifests.set(lang, manifest)
-    if (!manifest) err(0, `brak manifestu audio ${lang}/${set} - uruchom: node tools/audio.js build <katalog z mp3> --lang ${lang} --set ${set}`)
-  }
-
-  const usedNum = new Map(AUDIO_LANGS.map((lang) => [lang, new Map()]))
-  const conceptIds = new Map()
+  const taken = new Set(concepts.map((c) => c.fields[0]).filter(Boolean))
+  const nextId = newIdFactory(set, taken)
+  const seen = new Map()
+  const assigned = []
   const outConcepts = []
-  let crossCategory = 0
-  for (const u of unused) {
-    const num4 = u.num.padStart(4, '0')
-    if (!AUDIO_LANGS.includes(u.lang) || !/^\d+$/.test(u.num)) err(u.line, `zla dyrektywa nieuzytego nagrania: !${u.lang} ${u.num}`)
-    else if (!manifests.get(u.lang)?.has(num4)) err(u.line, `brak nagrania ${u.lang} ${num4} w manifescie`)
-    else usedNum.get(u.lang).set(num4, u.line)
-  }
-
   for (const c of concepts) {
-    if (c.fields.length !== 4) {
-      err(c.line, `oczekiwano 4 pol, jest ${c.fields.length}`)
+    if (c.fields.length !== 5) {
+      err(c.line, `oczekiwano 5 pol (ID|PL|EN|ES|FR), jest ${c.fields.length}`)
       continue
     }
     if (!c.category) {
       err(c.line, 'pojecie przed pierwsza kategoria')
       continue
     }
-    const [pl, en] = c.fields
-    if (!pl) err(c.line, 'puste pole pl')
-    if (!en) err(c.line, 'puste pole en')
-
-    const text = { pl, en }
-    const audio = {}
-    const nums = {}
-    AUDIO_LANGS.forEach((lang, idx) => {
-      const field = c.fields[2 + idx]
-      if (!field || field === '-') return
-      if (field.startsWith('+')) {
-        text[lang] = field.slice(1).trim()
-        return
-      }
-      const m = field.match(/^(\d+)(?:=(.+))?$/)
-      if (!m) {
-        err(c.line, `zle pole ${lang}: "${field}"`)
-        return
-      }
-      const num4 = m[1].padStart(4, '0')
-      const seen = usedNum.get(lang)
-      if (seen.has(num4)) {
-        err(c.line, `nagranie ${lang} ${num4} uzyte drugi raz (pierwszy raz linia ${seen.get(num4)})`)
-        return
-      }
-      seen.set(num4, c.line)
-      const item = manifests.get(lang)?.get(num4)
-      if (!item) {
-        err(c.line, `brak nagrania ${lang} ${num4} w manifescie`)
-        return
-      }
-      // scalone pojecie moze miec nagranie z innej kategorii (to samo slowo nagrane w dwoch zestawach)
-      if (item.category !== c.category.id) crossCategory++
-      text[lang] = m[2] !== undefined ? m[2].trim() : item.text
-      audio[lang] = `${lang}/${set}/${item.file}`
-      nums[lang] = num4
-    })
-
-    const audioLang = AUDIO_LANGS.find((l) => nums[l])
-    if (!audioLang) {
-      err(c.line, 'pojecie bez zadnego nagrania (ID pochodzi od nagrania)')
+    let [id, pl, en, es, fr] = c.fields
+    if (!id) {
+      id = nextId()
+      assigned.push({ c, id })
+    } else if (!ID_RE.test(id)) {
+      err(c.line, `zle ID "${id}" (male litery i cyfry)`)
       continue
     }
-    const id = `${prefixFor(set)}${audioLang[0]}${nums[audioLang]}`
-    if (conceptIds.has(id)) err(c.line, `duplikat ID pojecia ${id} (pierwszy raz linia ${conceptIds.get(id)})`)
-    conceptIds.set(id, c.line)
-    const concept = { id, category: c.category.id, text }
-    if (Object.keys(audio).length > 0) concept.audio = audio
-    outConcepts.push(concept)
-  }
-
-  // kazde nagranie z manifestow musi byc uzyte dokladnie raz
-  for (const lang of AUDIO_LANGS) {
-    for (const [num, item] of manifests.get(lang) ?? []) {
-      if (!usedNum.get(lang).has(num)) errors.push(`[BRAK] ${lang} ${num} ${item.text}`)
-    }
+    if (seen.has(id)) err(c.line, `duplikat ID pojecia ${id} (pierwszy raz linia ${seen.get(id)})`)
+    seen.set(id, c.line)
+    if (!pl) err(c.line, 'puste pole pl')
+    if (!en) err(c.line, 'puste pole en')
+    const text = { pl, en }
+    if (es && es !== '-') text.es = es
+    if (fr && fr !== '-') text.fr = fr
+    outConcepts.push({ id, category: c.category.id, text })
   }
 
   if (errors.length > 0) {
@@ -155,23 +105,25 @@ function build(set) {
     return
   }
 
+  // nadane ID zapisane w tabeli - kolejny build da te same
+  if (assigned.length) {
+    for (const { c, id } of assigned) lines[c.index] = lines[c.index].replace(/^(\s*)\|/, `$1${id}|`)
+    fs.writeFileSync(sourceFile(set), lines.join('\n'), 'utf8')
+    console.log(`Nadane ID (zapisane w tools/vocab/${set}.txt): ${assigned.map((a) => a.id).join(', ')}`)
+  }
+
   const out = {
     id: set,
     languages: LANGS,
-    audioLanguages: AUDIO_LANGS.filter((lang) => manifests.get(lang)),
     categories: categories.map((c) => ({ id: c.id, names: c.names })),
     concepts: outConcepts,
   }
   fs.mkdirSync(OUT_DIR, { recursive: true })
   const outFile = path.join(OUT_DIR, `${set}.json`)
   fs.writeFileSync(outFile, JSON.stringify(out, null, 1) + '\n')
-
-  const count = (pred) => AUDIO_LANGS.map((lang) => `${lang} ${outConcepts.filter((c) => pred(c, lang)).length}`).join(', ')
+  const count = (lang) => outConcepts.filter((c) => c.text[lang]).length
   console.log(`[${set}] kategorie: ${out.categories.length} | pojecia: ${outConcepts.length}`
-    + ` | nagrania: ${count((c, l) => c.audio?.[l])}`
-    + ` | wygenerowane teksty: ${count((c, l) => c.text[l] && !c.audio?.[l])}`
-    + ` | nieuzyte nagrania: ${unused.length} | nagrania z innej kategorii: ${crossCategory}`
-    + ` -> ${path.relative(process.cwd(), outFile)}`)
+    + ` | ${LANGS.map((l) => `${l} ${count(l)}`).join(', ')} -> ${path.relative(process.cwd(), outFile)}`)
 }
 
 function check() {
@@ -188,7 +140,6 @@ function check() {
     }
     const categoryIds = new Set((data.categories || []).map((c) => c.id))
     const ids = new Set()
-    let missingAudio = 0
     for (const c of data.concepts || []) {
       if (ids.has(c.id)) {
         console.log(`[DUP ID] ${f}: ${c.id}`)
@@ -203,10 +154,8 @@ function check() {
         console.log(`[BRAK KATEGORII] ${f}: ${c.id} -> ${c.category}`)
         issues++
       }
-      // media nie sa w gicie - brak pliku to tylko ostrzezenie
-      missingAudio += Object.values(c.audio || {}).filter((p) => !fs.existsSync(path.join(MEDIA_DIR, p))).length
     }
-    console.log(`${f}: ${(data.concepts || []).length} pojec | brak plikow audio: ${missingAudio}${missingAudio ? ' (ostrzezenie: uruchom audio.js build)' : ''}`)
+    console.log(`${f}: ${(data.concepts || []).length} pojec`)
   }
   console.log(issues === 0 ? 'OK - brak problemow' : `Problemow: ${issues}`)
   process.exitCode = issues === 0 ? 0 : 1

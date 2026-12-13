@@ -1,6 +1,6 @@
 package com.mojelingo.user;
 
-/** OWNER - wlasciciel (m.in. licencjonowane nagrania FISZKI.pl tylko dla niego), USER - pozostali. */
+/** OWNER - wlasciciel aplikacji (pierwsze konto / przejete konto demo), USER - pozostali. */
 public enum Role {
     OWNER, USER
 }

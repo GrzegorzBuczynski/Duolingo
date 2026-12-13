@@ -38,8 +38,8 @@ import jakarta.servlet.http.HttpSession;
 @RequestMapping("/api/auth")
 public class AuthController {
 
-    /** Nagrania generowane (TTS) - dla kazdego zalogowanego; pozostale (licencja FISZKI.pl) - tylko OWNER. */
-    private static final Pattern PUBLIC_MEDIA = Pattern.compile("^/media/[a-z]{2}/tts/[^/]+$");
+    /** Serwowane sa tylko wlasne nagrania (tools/tts.js: media/<jezyk>/tts/) - kazdy inny plik w media/ jest blokowany. */
+    private static final Pattern OWN_MEDIA = Pattern.compile("^/media/[a-z]{2}/tts/[^/]+$");
 
     public record Credentials(String username, String password) {
     }
@@ -116,7 +116,7 @@ public class AuthController {
     }
 
     /**
-     * nginx auth_request dla /media/: 204 - wolno, 401 - brak logowania, 403 - nagranie tylko dla wlasciciela.
+     * nginx auth_request dla /media/: 204 - wolno, 401 - brak logowania, 403 - plik spoza wlasnych nagran.
      * X-Original-URI ustawia nginx (adres zadanego pliku).
      */
     @GetMapping("/media")
@@ -126,8 +126,7 @@ public class AuthController {
             return ResponseEntity.status(HttpStatus.UNAUTHORIZED).build();
         }
         String path = uri.split("\\?", 2)[0];
-        boolean owner = auth.getAuthorities().stream().anyMatch(a -> "ROLE_OWNER".equals(a.getAuthority()));
-        return owner || PUBLIC_MEDIA.matcher(path).matches()
+        return OWN_MEDIA.matcher(path).matches()
                 ? ResponseEntity.noContent().build()
                 : ResponseEntity.status(HttpStatus.FORBIDDEN).build();
     }

@@ -54,8 +54,7 @@ więc Caddy wystawia własny:
 ## VPS (domena)
 
 1. Rekord DNS `A` domeny → IP serwera; porty 80 i 443 otwarte.
-2. Kroki 1–4 jak na RPi (Docker, kod, `.env`, nagrania — **tylko własne nagrania TTS**: licencja FISZKI.pl nie pozwala
-   ich udostępniać, zob. decyzja 13 w [projekt.md](projekt.md#4-decyzje-adr-lite)).
+2. Kroki 1–4 jak na RPi (Docker, kod, `.env`, nagrania `learning-app/media/`).
 3. W `infra/.env`: `SITE_ADDRESS=twoja.domena.pl`, `CADDY_TLS=` (puste), `HTTP_PORT=127.0.0.1:8081`,
    `SESSION_COOKIE_SECURE=true`; po założeniu swoich kont `APP_REGISTRATION_OPEN=false`.
 4. `make deploy HTTPS=1` — Caddy sam pobierze certyfikat Let's Encrypt.
