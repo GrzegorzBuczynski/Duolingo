@@ -126,6 +126,19 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   dotknięcie ułożonego zwraca go). Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
 - Dźwięk: nagranie z `tools/tts.js`, a bez nagrania synteza mowy przeglądarki (`utils/speech.js`).
 
+## Uwagi i zgłoszenia błędów
+
+- **Robak** (`components/report/ReportButton.jsx`): przy pasku postępu w lekcjach, fiszkach, parach, wpisywaniu
+  i Słuchaniu, w opowieści w pierwszej linii przed „Wróć”. Arkusz: „Błąd interfejsu”, „Błąd wymowy”, „Literówka”,
+  „Inny błąd” + opis do 100 znaków (wymagany tylko przy „Inny błąd”). Przy otwartym arkuszu ekran nie reaguje na klawisze.
+- **Miejsce zgłoszenia** zbiera `components/report/place.js`: ekran i tytuł, adres, kurs, numer i treść zadania
+  (z adresami nagrań), odpowiedź użytkownika, wersja aplikacji (`__APP_VERSION__` z `vite.config.js`), rozmiar ekranu,
+  przeglądarka; konto i datę dopisuje serwer. Nowy ekran nauki: dodaj `ReportButton` z `where`.
+- Profil › „Podziel się uwagami” (`pages/FeedbackPage.jsx`): jedna notatka na konto do 400 znaków, którą można zmieniać,
+  i lista własnych zgłoszeń (można usunąć). Po „Załatwione” właściciela użytkownik pisze nową notatkę.
+- Profil › „Zgłoszenia” (tylko właściciel, `pages/ReportsPage.jsx`): wszystkie uwagi i zgłoszenia, „Szczegóły”,
+  „Załatwione”, „Usuń”, „Kopiuj wszystkie jako tekst”. Limit: 30 otwartych zgłoszeń na konto.
+
 ## Logowanie
 
 - `/login`: „Zaloguj się” albo „Załóż konto” (link pod przyciskiem). Gdy istnieje konto sprzed logowania (demo),

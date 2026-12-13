@@ -121,6 +121,7 @@ export default function Practice({ mode }) {
         <QuizView
           key={round}
           questions={questions}
+          place={title ? `${label} · ${title}` : label}
           restartLabel="Nowa runda"
           onRestart={() => setRound((r) => r + 1)}
           onPairResult={mode === 'pairs' ? pairResult : undefined}

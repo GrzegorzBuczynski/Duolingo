@@ -5,6 +5,7 @@ import AnswerArea from './AnswerArea'
 import Feedback from './Feedback'
 import { randomCheer } from './cheers'
 import Sheet from '../layout/Sheet'
+import ReportButton from '../report/ReportButton'
 
 // Pary zatwierdzaja sie same po dopasowaniu wszystkich - zamiast "Sprawdz" od razu doping i "Dalej"
 const autoSubmits = (question) => question?.type === 'matching'
@@ -16,11 +17,13 @@ const NUDGE_MS = 1800
  * next {label, onClick} - drugi przycisk konca (glowny), np. nastepna lekcja.
  * onPairResult(question, indeksPary, zPomylka) - wynik kazdej dopasowanej pary (np. do kontenerow fiszek).
  * onQuestionResult(question, poprawnie) - wynik pierwszego podejscia do pytania (np. do kontenerow wpisywania).
+ * place - nazwa ekranu do zgloszen bledow (robak przy pasku postepu), np. "Lekcja · Dom".
  * onExclude(question) - "Wyrzuc z nauki" (z potwierdzeniem); pytanie znika z rundy.
  */
-export default function QuizView({ questions, onComplete, restartLabel = 'Powtórz', onRestart, next, onPairResult, onQuestionResult, onExclude }) {
+export default function QuizView({ questions, onComplete, restartLabel = 'Powtórz', onRestart, next, onPairResult, onQuestionResult, onExclude, place }) {
   const quiz = useQuiz(questions, onQuestionResult)
   const [confirmExclude, setConfirmExclude] = useState(false)
+  const [reporting, setReporting] = useState(false)
   const doneRef = useRef(false)
   const [nudge, setNudge] = useState(false)
   const nudgeTimer = useRef(null)
@@ -42,12 +45,12 @@ export default function QuizView({ questions, onComplete, restartLabel = 'Powtó
 
   useEffect(() => {
     function onKey(e) {
-      if (quiz.result || confirmExclude) return
+      if (quiz.result || confirmExclude || reporting) return
       if (e.key === 'Enter' && (quiz.answered || hasAnswer(quiz.answer))) quiz.submit()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [quiz.answered, quiz.answer, quiz.submit, quiz.result, confirmExclude])
+  }, [quiz.answered, quiz.answer, quiz.submit, quiz.result, confirmExclude, reporting])
 
   // Ostatnia para dopasowana -> zatwierdz bez czekania na przycisk
   useEffect(() => {
@@ -95,7 +98,11 @@ export default function QuizView({ questions, onComplete, restartLabel = 'Powtó
   const question = quiz.current
   return (
     <>
-      <div className="session-progress"><span style={{ width: `${quiz.percent}%` }} /></div>
+      <div className="session-row">
+        <div className="session-progress"><span style={{ width: `${quiz.percent}%` }} /></div>
+        <ReportButton onOpenChange={setReporting}
+          where={{ place, number: quiz.step + 1, question: question.question, task: question, answer: quiz.answer }} />
+      </div>
       {question.prompt && <p className="question-prompt">{question.prompt}</p>}
       <p className="question">{question.question}</p>
       <AnswerArea

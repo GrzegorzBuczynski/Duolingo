@@ -10,6 +10,7 @@ import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import Sheet from '../components/layout/Sheet'
 import SwipeCard, { boxLabel } from '../components/flashcards/SwipeCard'
+import ReportButton from '../components/report/ReportButton'
 import BoxButtons from '../components/flashcards/BoxButtons'
 
 function Summary({ session, box, courseId, deckId, title, onExit, onAuto }) {
@@ -52,6 +53,7 @@ export default function Flashcards() {
   const autoplayAudio = autoplay && effectsOn()
   const [side, setSide] = useState('front')
   const [confirmExclude, setConfirmExclude] = useState(false)
+  const [reporting, setReporting] = useState(false)
   const cardRef = useRef(null)
   const exit = useBack(`/c/${courseId}/decks?mode=cards`)
   const labels = course ? { front: langName(course.sourceLang), back: langName(course.lang) } : null
@@ -81,7 +83,7 @@ export default function Flashcards() {
 
   useEffect(() => {
     function onKey(e) {
-      if (!current || confirmExclude) return
+      if (!current || confirmExclude || reporting) return
       if (e.key === 'ArrowRight') cardRef.current?.fly(true)
       else if (e.key === 'ArrowLeft') cardRef.current?.fly(false)
       else if (e.key === ' ' || e.key === 'ArrowUp' || e.key === 'ArrowDown') {
@@ -91,7 +93,7 @@ export default function Flashcards() {
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [current, confirmExclude])
+  }, [current, confirmExclude, reporting])
 
   const counter = current ? `zostało ${session.remaining}` : null
   const topbar = <SessionBar title={title} onClose={exit} right={counter} />
@@ -109,7 +111,13 @@ export default function Flashcards() {
           Kontener {box} od początku · <span>wróć do przebiegu</span>
         </button>
       )}
-      <div className="session-progress"><span style={{ width: `${session.percent}%` }} /></div>
+      <div className="session-row">
+        <div className="session-progress"><span style={{ width: `${session.percent}%` }} /></div>
+        {current && (
+          <ReportButton onOpenChange={setReporting}
+            where={{ place: `Fiszki · ${title}`, question: `${current.front} = ${current.back}`, task: current }} />
+        )}
+      </div>
       {session.error && <p className="error-text">{session.error}</p>}
       {session.loading && <p className="empty">Ładowanie fiszek...</p>}
       {session.finished && (

@@ -6,9 +6,11 @@ const CONTRACTIONS = [
 ]
 
 // Porownanie wpisanej odpowiedzi: bez wielkosci liter, nadmiarowych spacji, interpunkcji i rodzaju apostrofu
+// oraz bez "to" przed angielskim bezokolicznikiem ("be" = "to be")
 export function normalizeTyped(text) {
   const plain = String(text ?? '').toLowerCase().replace(/[’`]/g, "'").replace(/[.,!?¿¡…;:]+/g, ' ')
   return CONTRACTIONS.reduce((t, [from, to]) => t.replace(from, to), plain).replace(/\s+/g, ' ').trim()
+    .replace(/^to (?=\S)/, '')
 }
 
 export function isAnswerCorrect(question, answer) {

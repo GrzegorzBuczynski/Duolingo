@@ -4,7 +4,8 @@ import { getStory } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
 import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
-import SessionBar from '../components/layout/SessionBar'
+import { PageBar } from '../components/layout/SessionBar'
+import ReportButton from '../components/report/ReportButton'
 import { tokens } from '../components/story/words'
 import { effectsOn } from '../state/settings'
 import { speak, stopSpeech } from '../utils/speech'
@@ -187,7 +188,18 @@ export default function StoryReader() {
     )
   }
 
-  const topbar = <SessionBar title={story?.title ?? title ?? 'Opowieść'} onClose={exit} />
+  // Zgloszenie dotyczy czytanego albo ostatnio odslonietego zdania; otwarty dymek wskazuje slowo
+  const sentence = bubble?.sentence ?? playing ?? revealed - 1
+  const word = typeof bubble?.index === 'number' ? bubble.key : undefined
+  const report = story && (
+    <ReportButton where={{
+      place: `Opowieść · ${story.title}`,
+      number: sentence + 1,
+      question: word ? `${word} (${story.glossary[word]?.t ?? 'brak tłumaczenia'})` : story.sentences[sentence].text,
+      task: { ...story.sentences[sentence], ...(word && { word, wordAudio: story.glossary[word]?.audio }) },
+    }} />
+  )
+  const topbar = <PageBar title={story?.title ?? title ?? 'Opowieść'} onBack={exit} end={report} />
   const footer = story && (
     <>
       {readingAll

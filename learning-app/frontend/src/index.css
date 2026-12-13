@@ -978,6 +978,151 @@ a.btn {
   transition: width 0.3s;
 }
 
+/* Pasek postepu z robakiem (zgloszenie bledu) przy prawej krawedzi */
+.session-row {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: -8px 0 4px;
+}
+
+.session-row .session-progress {
+  flex: 1;
+  margin: 0;
+}
+
+.report-btn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-right: -6px;
+  padding: 0;
+  border: none;
+  background: none;
+  color: var(--muted);
+}
+
+.report-btn .ui-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.report-kinds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.report-kinds .btn.chosen {
+  border-color: var(--primary);
+  background: var(--primary);
+  color: #fff;
+}
+
+.report-text span {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.report-text .text-input {
+  margin: 0;
+  padding: 9px 10px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.report-hint {
+  margin: 8px 0 14px;
+}
+
+/* Uwagi (Profil) i lista zgloszen wlasciciela */
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feedback-form label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.feedback-form label small {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.feedback-form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+  color: inherit;
+  font: inherit;
+  font-size: 16px;
+  resize: vertical;
+}
+
+.report-row {
+  cursor: default;
+}
+
+.feedback-item {
+  padding: 10px 14px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.feedback-item p {
+  margin: 0 0 6px;
+}
+
+.feedback-item small {
+  color: var(--muted);
+}
+
+.feedback-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.feedback-item details {
+  font-size: 13px;
+}
+
+.feedback-item dl {
+  margin: 6px 0;
+}
+
+.feedback-item dt {
+  color: var(--muted);
+}
+
+.feedback-item dd {
+  margin: 0 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.feedback-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.feedback-done .feedback-item {
+  margin-top: 10px;
+}
+
 /* ---------- Kontenery (kwadraty z liczba kart) ---------- */
 .box-buttons {
   flex: none;

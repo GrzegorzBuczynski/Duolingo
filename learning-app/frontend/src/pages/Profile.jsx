@@ -39,11 +39,23 @@ export default function Profile() {
             <small>nowe hasło do konta</small>
             <span className="chev" aria-hidden="true">›</span>
           </Link>
+          <Link className="menu-item" to="/profile/feedback">
+            <span>Podziel się uwagami</span>
+            <small>pomysły, uwagi i Twoje zgłoszenia błędów</small>
+            <span className="chev" aria-hidden="true">›</span>
+          </Link>
           <Link className="menu-item" to="/profile/sources">
             <span>Źródła i licencje</span>
             <small>skąd są poziomy słów i głosy nagrań</small>
             <span className="chev" aria-hidden="true">›</span>
           </Link>
+          {me?.role === 'OWNER' && (
+            <Link className="menu-item" to="/profile/reports">
+              <span>Zgłoszenia</span>
+              <small>uwagi i błędy od użytkowników</small>
+              <span className="chev" aria-hidden="true">›</span>
+            </Link>
+          )}
           {me?.role === 'OWNER' && (
             <Link className="menu-item" to="/profile/invites">
               <span>Kody zaproszeń</span>

@@ -69,9 +69,10 @@ przez nginx z cache i migracje bazy.
 | `gamification/` | pasmo nauki: `ActivityRepository` (tabela `activity_days`, wiersz na dzień), `StreakCalculator` (pasmo i zamrożenia wyliczane z dni), `StreakController` |
 | `user/` | `User` (hasło BCrypt, rola `OWNER`/`USER`), `CurrentUser` (konto z sesji), `UserController` |
 | `auth/` | `SecurityConfig` (sesja + CSRF dla SPA), `AuthController` (`/api/auth/*`: status, login, register, logout, media), `AuthService` (rejestracja, przejęcie konta demo), `InviteService`/`InviteController` (kody zaproszeń: SHA-256 w bazie, zużycie warunkowym UPDATE w transakcji rejestracji, przełącznik w `app_settings`), `LoginAttempts` (też zgadywanie kodów) |
+| `feedback/` | uwagi i zgłoszenia błędów: `FeedbackRepository` (tabela `feedback`, miejsce zgłoszenia jako JSON), `FeedbackService` (limity), `FeedbackController` |
 | `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
 
-Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`, V7 logowanie, V8 ustawienia, V9 zaproszenia, V10 dni aktywności),
+Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`, V7 logowanie, V8 ustawienia, V9 zaproszenia, V10 dni aktywności, V11 uwagi i zgłoszenia),
 Hibernate `validate`.
 
 ### Treść (`backend/src/main/resources/content`)
@@ -107,6 +108,11 @@ GET    /api/users/me/preferences | PUT             → ustawienia i przypięte t
 GET    /api/invites | POST {count, days, note}       → kody zaproszeń (tylko OWNER; POST zwraca jawne kody raz)
 DELETE /api/invites/{id}                           → unieważnienie niewykorzystanego kodu
 GET    /api/invites/settings | PUT {inviteRequired} → przełącznik „rejestracja tylko z kodem”
+GET    /api/feedback                               → własna notatka i nierozpatrzone zgłoszenia
+PUT    /api/feedback/note {text}                   → zapis notatki (pusty tekst usuwa)
+POST   /api/feedback/reports {kind, text, context} → zgłoszenie błędu (kind: ui, audio, typo, other)
+DELETE /api/feedback/reports/{id}                  → wycofanie własnego zgłoszenia
+GET    /api/feedback/all | PUT /all/{id}/done | DELETE /all/{id} → wszystkie zgłoszenia (tylko OWNER)
 GET    /api/progress | PUT                         → postęp lekcji
 DELETE /api/progress/{courseId}                    → reset całego postępu w kursie (lekcje + fiszki/pary/wpisywanie)
 GET    /api/streak                                 → pasmo nauki, zamrożenia i bieżący tydzień

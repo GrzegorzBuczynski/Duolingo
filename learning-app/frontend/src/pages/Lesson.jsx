@@ -61,6 +61,7 @@ export default function Lesson() {
           key={lessonId}
           questions={questions}
           onComplete={save}
+          place={`Lekcja · ${lesson.lessonTitle}`}
           restartLabel={next ? (next.kind === 'story' ? 'Następna: opowieść' : 'Następna lekcja') : 'Powtórz lekcję'}
           onRestart={next ? () => {
             if (course) rememberPathItem(course, next.id)

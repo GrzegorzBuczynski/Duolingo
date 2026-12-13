@@ -78,6 +78,7 @@ export default function StoryListening() {
       {!questions && !error && <p className="empty">Ładowanie...</p>}
       {questions && (
         <QuizView key={`${storyId}-${round}`} questions={questions} onComplete={complete}
+          place={title ? `Słuchanie · ${title}` : 'Słuchanie'}
           restartLabel="Jeszcze raz" onRestart={() => setRound((r) => r + 1)} next={next} />
       )}
     </AppShell>
