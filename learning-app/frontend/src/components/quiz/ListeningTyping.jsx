@@ -1,21 +1,19 @@
 import { useEffect } from 'react'
+import { speak as play, stopSpeech } from '../../utils/speech'
 
-function speak(text) {
-  window.speechSynthesis.cancel()
-  const utterance = new SpeechSynthesisUtterance(text)
-  utterance.lang = 'en-US'
-  utterance.rate = 0.85
-  window.speechSynthesis.speak(utterance)
-}
+// Nagranie slowa (lekcje generowane z kart) albo synteza przegladarki w jezyku pytania (lekcje z plikow: angielski)
+const speak = (question) => play({ url: question.audio, text: question.word, lang: question.lang ?? 'en' })
 
 export default function ListeningTyping({ question, locked, onAnswerChange }) {
   useEffect(() => {
-    if (!locked) speak(question.word)
+    if (!locked) speak(question)
   }, [question, locked])
+
+  useEffect(() => stopSpeech, [])
 
   return (
     <div>
-      <button className="btn listen-btn" disabled={locked} onClick={() => speak(question.word)}>
+      <button className="btn listen-btn" disabled={locked} onClick={() => speak(question)}>
         🔊 Odtwórz
       </button>
       <input

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { TRACKS, getCourseStats } from '../api/flashcardsApi'
-import { flatLessons, lastCourseId, subgroups, useCourses, useLessonProgress } from '../state/courses'
+import { flatLessons, isStoryItem, lastCourseId, subgroups, useCourses, useLessonProgress } from '../state/courses'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import { loadCapacity } from '../state/settings'
@@ -30,7 +30,7 @@ function isAre(n) {
 }
 
 function Summary({ course, progress, cards, typing }) {
-  const lessons = flatLessons(course)
+  const lessons = flatLessons(course).filter((l) => !isStoryItem(l)) // opowiesci liczone osobno
   const done = lessons.filter((l) => progress?.[course.id]?.[l.id]?.completed).length
   const hasWords = course.decks.length > 0
   const stories = course.stories ?? []

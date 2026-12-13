@@ -3,7 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useBack } from '../hooks/useBack'
 import { getLesson } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
-import { flatLessons, useCourse } from '../state/courses'
+import { flatLessons, pathItemRoute, useCourse } from '../state/courses'
 import { loadQuizTypes } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
@@ -58,8 +58,11 @@ export default function Lesson() {
           key={lessonId}
           questions={questions}
           onComplete={save}
-          restartLabel={next ? 'Następna lekcja' : 'Powtórz lekcję'}
-          onRestart={next ? () => navigate(`/c/${courseId}/lesson/${next.id}`, { replace: true }) : undefined}
+          restartLabel={next ? (next.kind === 'story' ? 'Następna: opowieść' : 'Następna lekcja') : 'Powtórz lekcję'}
+          onRestart={next ? () => {
+            const [to, opts] = pathItemRoute(courseId, next)
+            navigate(to, { ...opts, replace: true })
+          } : undefined}
         />
       )}
     </AppShell>

@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { flatLessons, nextLesson, useLessonProgress } from '../state/courses'
+import { flatLessons, isStoryItem, nextLesson, pathItemRoute, useLessonProgress } from '../state/courses'
 import CoursePage from '../components/layout/CoursePage'
 
 // Zygzak sciezki: przesuniecie wezla zalezne od pozycji w calej sciezce
@@ -45,12 +45,12 @@ function PathContent({ course }) {
                     ref={state === 'current' ? currentRef : undefined}
                     className={`path-node ${state} ${OFFSETS[index % OFFSETS.length]}`}
                     disabled={locked}
-                    onClick={() => navigate(`/c/${course.id}/lesson/${lesson.id}`)}
+                    onClick={() => navigate(...pathItemRoute(course.id, lesson))}
                   >
-                    <span className="path-circle">{p?.completed ? '✓' : state === 'current' ? '▶' : index + 1}</span>
+                    <span className="path-circle">{p?.completed ? '✓' : state === 'current' ? '▶' : isStoryItem(lesson) ? '📖' : index + 1}</span>
                     <span className="path-label">
                       {lesson.title}
-                      {p?.completed && <small>{p.accuracy}%</small>}
+                      {p?.completed && !isStoryItem(lesson) && <small>{p.accuracy}%</small>}
                     </span>
                   </button>
                 )

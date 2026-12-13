@@ -308,6 +308,7 @@ function dedupe(courseId, deckId, opts) {
 }
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const WORDS_PER_LESSON = 8 // jak LevelPath.WORDS_PER_LESSON
 const TRACKER_FILE = path.join(__dirname, '..', '..', 'docs', 'tracker.md')
 
 // Co i ile ma kurs: slowa na poziom (kolektory z level), opowiesci na poziom, nagrania kart i opowiesci
@@ -328,8 +329,19 @@ function courseStatus(courseId) {
     return { title: data.title, level: data.level, sentences: data.sentences.length,
       recorded: data.sentences.every((x) => x.audio) }
   })
-  const lessons = (c.course.path || []).reduce((n, u) => n + u.lessons.length, 0)
-  return { c, words, noLevel, cards: cardIds.size, ownAudio, stories, lessons }
+  // lekcje z plikow + generowane etapy (jak LevelPath w backendzie: podgrupa raz, porcje po ok. 8 slow)
+  const fileLessons = (c.course.path || []).reduce((n, u) => n + u.lessons.length, 0)
+  const usedParts = new Set()
+  let levelLessons = 0
+  for (const col of [...c.collectors].filter((x) => LEVELS.includes(x.level))
+    .sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level))) {
+    for (const part of col.parts) {
+      if (usedParts.has(part.id) || !part.cards.length) continue
+      usedParts.add(part.id)
+      levelLessons += Math.ceil(part.cards.length / WORDS_PER_LESSON)
+    }
+  }
+  return { c, words, noLevel, cards: cardIds.size, ownAudio, stories, lessons: fileLessons + levelLessons }
 }
 
 function tracker() {

@@ -22,6 +22,7 @@ import com.mojelingo.content.dto.DeckDto;
 import com.mojelingo.content.dto.DeckSummary;
 import com.mojelingo.content.dto.StoryDto;
 import com.mojelingo.content.dto.StorySummary;
+import com.mojelingo.content.dto.UnitDto;
 import com.mojelingo.content.dto.VocabSetDto;
 
 import jakarta.annotation.PostConstruct;
@@ -42,6 +43,7 @@ public class ContentService {
     private final Map<String, VocabSetDto> vocabSets = new HashMap<>();
     private List<CourseDto> courses;
     private Map<String, DeckDto> decks;
+    private Map<String, LevelPath.Lesson> generatedLessons; // klucz: "<kurs>/<lekcja>"
 
     public ContentService(JsonLoader jsonLoader, @Value("${app.media-base-url:/media/}") String mediaBaseUrl) {
         this.jsonLoader = jsonLoader;
@@ -53,12 +55,13 @@ public class ContentService {
         CourseIndexDto index = jsonLoader.read(CONTENT_DIR + "index.json", CourseIndexDto.class);
         List<CourseDto> loadedCourses = new ArrayList<>();
         Map<String, DeckDto> loadedDecks = new HashMap<>();
+        Map<String, LevelPath.Lesson> loadedLessons = new HashMap<>();
         for (String courseId : index.courses()) {
             CourseDto raw = jsonLoader.read(path(courseId, "course.json"), CourseDto.class);
             if (!courseId.equals(raw.id())) {
                 throw new IllegalStateException("course.json w katalogu " + courseId + " ma id " + raw.id());
             }
-            Map<String, String> ownAudio = cardAudio(courseId);
+            CardAudioDto ownAudio = cardAudio(courseId);
             List<DeckSummary> summaries = new ArrayList<>();
             for (DeckSummary summary : raw.decks() == null ? List.<DeckSummary>of() : raw.decks()) {
                 DeckDto deck = withAudio(jsonLoader.read(path(courseId, summary.file()), DeckDto.class), ownAudio);
@@ -96,12 +99,23 @@ public class ContentService {
                         data.level()));
             }
             stories.sort(Comparator.comparingInt(s -> Levels.rank(s.level()))); // stabilne: w poziomie kolejnosc z course.json
+            // sciezka: lekcje z plikow (course.json), potem etapy A1...C2 z kolektorow i opowiesci
+            List<UnitDto> path = new ArrayList<>(raw.path() == null ? List.of() : raw.path());
+            LevelPath.Result levels = LevelPath.build(courseId, allDecks, loadedDecks, stories);
+            path.addAll(levels.units());
+            levels.lessons().forEach((id, lesson) -> loadedLessons.put(courseId + "/" + id, lesson));
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
-                    raw.path() == null ? List.of() : raw.path(), List.copyOf(allDecks), List.copyOf(stories),
+                    List.copyOf(path), List.copyOf(allDecks), List.copyOf(stories),
                     raw.vocab(), raw.collectors()));
         }
         courses = List.copyOf(loadedCourses);
         decks = Map.copyOf(loadedDecks);
+        generatedLessons = Map.copyOf(loadedLessons);
+    }
+
+    /** Lekcja sciezki generowana z kart (LevelPath) albo null, gdy to lekcja z pliku. */
+    LevelPath.Lesson generatedLesson(String courseId, String lessonId) {
+        return generatedLessons.get(courseId + "/" + lessonId);
     }
 
     public List<CourseDto> getCourses() {
@@ -143,23 +157,27 @@ public class ContentService {
         return List.copyOf(cards.values());
     }
 
-    /** Wlasne nagrania kart kursu (content/<kurs>/audio.json) albo pusta mapa. */
-    private Map<String, String> cardAudio(String courseId) {
+    /** Wlasne nagrania kart kursu (content/<kurs>/audio.json) albo brak. */
+    private CardAudioDto cardAudio(String courseId) {
         String file = path(courseId, "audio.json");
-        return jsonLoader.exists(file) ? jsonLoader.read(file, CardAudioDto.class).cards() : Map.of();
+        return jsonLoader.exists(file) ? jsonLoader.read(file, CardAudioDto.class) : CardAudioDto.NONE;
     }
 
-    /** Tyl karty z wlasnym nagraniem dostaje je zamiast nagrania z zestawu. */
-    private DeckDto withAudio(DeckDto deck, Map<String, String> ownAudio) {
-        if (ownAudio.isEmpty()) {
+    /** Strona karty z wlasnym nagraniem dostaje je zamiast nagrania z zestawu. */
+    private DeckDto withAudio(DeckDto deck, CardAudioDto own) {
+        if (own.cards().isEmpty() && own.fronts().isEmpty()) {
             return deck;
         }
         List<CardDto> cards = deck.cards().stream()
-                .map(c -> ownAudio.containsKey(c.id())
-                        ? new CardDto(c.id(), c.front(), c.back(), c.audioFront(), mediaBaseUrl + ownAudio.get(c.id()))
-                        : c)
+                .map(c -> new CardDto(c.id(), c.front(), c.back(),
+                        own(own.fronts(), c.id(), c.audioFront()), own(own.cards(), c.id(), c.audioBack())))
                 .toList();
         return new DeckDto(deck.deckTitle(), deck.frontLang(), deck.backLang(), cards);
+    }
+
+    private String own(Map<String, String> audio, String cardId, String fallback) {
+        String file = audio.get(cardId);
+        return file == null ? fallback : mediaBaseUrl + file;
     }
 
     private VocabSetDto vocabSet(String setId) {

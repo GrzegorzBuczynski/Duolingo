@@ -11,13 +11,16 @@ i opcjonalnie nagrania. Kurs to tylko **para języków** nad zestawem:
 
 | Kurs (`content/<id>/course.json`) | Przód karty (`sourceLang`) | Tył karty (`lang`) | Audio |
 |---|---|---|---|
-| `es_pl` Hiszpański | polski | hiszpański | tył |
-| `fr_pl` Francuski | polski | francuski | tył |
-| `fr_es` Francuski z hiszpańskiego | hiszpański | francuski | przód i tył |
-| `es_fr` Hiszpański z francuskiego | francuski | hiszpański | przód i tył |
-| `english` Angielski (+ lekcje i talie z plików) | polski | angielski | własne (TTS) |
-| `en_es` Angielski z hiszpańskiego | hiszpański | angielski | przód; tył własne (TTS) |
-| `en_fr` Angielski z francuskiego | francuski | angielski | przód; tył własne (TTS) |
+| `es_pl` Hiszpański | polski | hiszpański | tył: własne (Piper) |
+| `fr_pl` Francuski | polski | francuski | tył: własne (Piper) |
+| `fr_es` Francuski z hiszpańskiego | hiszpański | francuski | przód i tył: własne (Piper) |
+| `es_fr` Hiszpański z francuskiego | francuski | hiszpański | przód i tył: własne (Piper) |
+| `english` Angielski (+ lekcje i talie z plików) | polski | angielski | tył: własne (Windows Zira) |
+| `en_es` Angielski z hiszpańskiego | hiszpański | angielski | przód: Piper, tył: Windows Zira |
+| `en_fr` Angielski z francuskiego | francuski | angielski | przód: Piper, tył: Windows Zira |
+
+Własne nagrania (`content/<kurs>/audio.json`, `tools/tts.js cards`) zastępują nagrania zestawu (FISZKI.pl, licencja tylko
+dla właściciela) — [opowiesci.md](opowiesci.md#własne-nagrania-kart-kursu-cards).
 
 Backend przy starcie robi z zestawu jedną talię na kategorię (np. „Charakter”, „Czas”) i bierze do niej
 pojęcia, które mają tekst w obu językach pary (pojęcie dające kartę, która już była w kursie, jest pomijane).

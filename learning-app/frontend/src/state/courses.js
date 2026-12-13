@@ -58,6 +58,16 @@ export function flatLessons(course) {
   return course.path.flatMap((unit) => unit.lessons)
 }
 
+/** Pozycja sciezki to lekcja albo opowiesc (kind "story" - czytanie, postep pod ID opowiesci). */
+export const isStoryItem = (lesson) => lesson.kind === 'story'
+
+/** Adres pozycji sciezki; state z tytulem - ekran opowiesci pokazuje go przed pobraniem tresci. */
+export function pathItemRoute(courseId, lesson) {
+  return isStoryItem(lesson)
+    ? [`/c/${courseId}/stories/${lesson.id}`, { state: { title: lesson.title } }]
+    : [`/c/${courseId}/lesson/${lesson.id}`]
+}
+
 /** Pierwsza nieukonczona lekcja sciezki (null gdy wszystko ukonczone). */
 export function nextLesson(course, progress) {
   return flatLessons(course).find((l) => !progress?.[course.id]?.[l.id]?.completed) ?? null

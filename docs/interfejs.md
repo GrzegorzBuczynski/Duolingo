@@ -37,6 +37,14 @@ Logowanie (/login) — bez sesji każda strona prowadzi tutaj (`components/layou
 Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → Ustawienia (/profile/settings)
 ```
 
+## Ścieżka
+
+Działy: najpierw lekcje z plików (`course.json` → `path`, dziś tylko angielski), potem **etapy A1…C2** budowane
+przez backend z kolektorów z polem `level` (`content/LevelPath.java`): dział „A1 · Podstawy”, „A2 · Rozszerzenie”…,
+lekcje = kolejne porcje ok. 8 słów z podgrup kolektora (ID `<talia>~<n>`), na końcu działu opowieści tego poziomu (📖,
+otwierają czytanie). Pytania lekcji generowane z jej kart przy każdym otwarciu: pary, wybór tłumaczenia każdego
+słowa, wpisywanie (2), słuchanie (1, nagranie karty). Po lekcji „Następna lekcja” / „Następna: opowieść”.
+
 ## Lista talii
 
 - Na wierzchu **talie przypięte** — z licznikami („do nauki”, „nowe”, „wyrzucone”) i kafelkami kontenerów

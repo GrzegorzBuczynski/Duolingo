@@ -1,10 +1,12 @@
 /**
- * Nagrania opowiesci z generatora mowy Windows (System.Speech, tools/tts.ps1) + konwersja do AAC (ffmpeg).
+ * Nagrania opowiesci i kart z generatora mowy + konwersja do AAC (ffmpeg). Generator na jezyk:
+ * Piper (lokalne glosy neuronowe, tools/tts_piper.py, modele w data/piper/) dla jezykow z PIPER_VOICES,
+ * inaczej glos Windows (System.Speech, tools/tts.ps1).
  * Zdania: tempo normalne (audio) i wolne (audioSlow, do Sluchania); slowa slowniczka: tempo normalne.
  * Pliki: media/<jezyk>/tts/<sha1(glos|tempo|tekst)>.m4a (poza gitem), sciezki zapisywane w JSON opowiesci.
  *
  * Uzycie:
- *   node tools/tts.js voices                   - glosy Windows (nazwa|kultura)
+ *   node tools/tts.js voices                   - glosy: Piper (data/piper) i Windows (nazwa|kultura)
  *   node tools/tts.js check [kurs]             - kazde slowo opowiesci ma wpis w slowniczku (glossary)
  *   node tools/tts.js stories [kurs] [--force] - nagrania brakujacych zdan i slow; --force nagrywa od nowa
  *   node tools/tts.js cards <kurs> [--force]   - nagrania tylu wszystkich kart kursu (wlasne dzwieki zamiast licencjonowanych)
@@ -24,6 +26,12 @@ const RATE_NORMAL = 0
 const RATE_SLOW = -4
 const BITRATE = '48k'
 const VOICE_CULTURE = { en: 'en-', es: 'es-', fr: 'fr-', pl: 'pl-' }
+// Piper: glos na jezyk (pierwszenstwo przed Windows); tempo wolne = dluzsze gloski (length_scale)
+const PIPER_DIR = path.join(DATA_DIR, 'piper')
+const PIPER_VOICES = { fr: 'fr_FR-siwis-medium', es: 'es_ES-davefx-medium' }
+const PIPER_PREFIX = 'piper:'
+const PIPER_LENGTH = { [RATE_NORMAL]: 1.0, [RATE_SLOW]: 1.5 }
+const PYTHON = process.env.PYTHON || 'python'
 
 // Klucz slowa w slowniczku - ta sama regula co w frontendzie (components/story/words.js)
 function wordKey(token) { return token.replace(/[’`]/g, "'").toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '') }
@@ -118,6 +126,27 @@ function listVoices() {
   return runPowerShell(['-List']).stdout.split(/\r?\n/).map((l) => l.trim()).filter(Boolean)
 }
 
+const piperModel = (voice) => path.join(PIPER_DIR, voice.slice(PIPER_PREFIX.length) + '.onnx')
+
+// Glos dla jezyka: Piper, jesli jest model w data/piper, inaczej pierwszy pasujacy glos Windows (lista raz)
+let windowsVoices = null
+function voiceFor(lang) {
+  const piper = PIPER_VOICES[lang]
+  if (piper) {
+    if (fs.existsSync(piperModel(PIPER_PREFIX + piper))) return PIPER_PREFIX + piper
+    console.log(`[UWAGA] brak modelu Piper ${piper} - pobierz: ${PYTHON} -m piper.download_voices --download-dir ../data/piper ${piper}`)
+  }
+  windowsVoices = windowsVoices || listVoices()
+  return pickVoice(windowsVoices, lang)
+}
+
+const NO_VOICE = (lang) => `[BRAK GLOSU] ${lang}: dodaj glos Piper (PIPER_VOICES w tools/tts.js) albo Windows (Ustawienia > Czas i jezyk > Mowa)`
+
+function runPiper(jobsFile) {
+  const res = spawnSync(PYTHON, [path.join(__dirname, 'tts_piper.py'), jobsFile], { encoding: 'utf8' })
+  if (res.status !== 0) fail('Piper: ' + (res.stderr || res.stdout || 'nieznany blad (pip install piper-tts)').trim())
+}
+
 // Pierwszy glos, ktorego kultura zaczyna sie od prefiksu jezyka
 function pickVoice(voiceLines, lang) {
   const prefix = (VOICE_CULTURE[lang] || '?').toLowerCase()
@@ -159,9 +188,14 @@ function synthesize(items, voice, lang, force, archiveDir) {
   for (let i = 0; i < todo.length; i += BATCH) {
     const batch = todo.slice(i, i + BATCH)
     const jobsFile = path.join(tmpDir, `jobs-${process.pid}.json`)
-    fs.writeFileSync(jobsFile, JSON.stringify(batch.map((it) => ({ text: it.text, voice, rate: it.rate, out: it.wav }))), 'utf8')
+    const piper = voice.startsWith(PIPER_PREFIX)
+    const jobs = batch.map((it) => (piper
+      ? { text: it.text, model: piperModel(voice), lengthScale: PIPER_LENGTH[it.rate] ?? 1.0, out: it.wav }
+      : { text: it.text, voice, rate: it.rate, out: it.wav }))
+    fs.writeFileSync(jobsFile, JSON.stringify(jobs), 'utf8')
     try {
-      runPowerShell(['-Jobs', jobsFile])
+      if (piper) runPiper(jobsFile)
+      else runPowerShell(['-Jobs', jobsFile])
     } finally {
       fs.rmSync(jobsFile, { force: true })
     }
@@ -195,11 +229,10 @@ function cmdStories(kurs, force) {
     process.exitCode = 1
     return
   }
-  const voiceLines = listVoices()
   for (const { courseId, story, data } of loaded) {
-    const voice = pickVoice(voiceLines, data.lang)
+    const voice = voiceFor(data.lang)
     if (!voice) {
-      console.log(`[BRAK GLOSU] ${data.lang}: zainstaluj glos (Ustawienia > Czas i jezyk > Mowa) - ${data.id} bez nagran`)
+      console.log(`${NO_VOICE(data.lang)} - ${data.id} bez nagran`)
       continue
     }
     // zdania (normalne i wolne) oraz slowa slowniczka - nagrywane jest obce slowo (klucz), nie tlumaczenie
@@ -232,9 +265,9 @@ function cmdCards(kurs, force) {
   const { loadCourse } = require('./course')
   const c = loadCourse(kurs)
   const lang = c.course.lang
-  const voice = pickVoice(listVoices(), lang)
+  const voice = voiceFor(lang)
   if (!voice) {
-    console.log(`[BRAK GLOSU] ${lang}: zainstaluj glos (Ustawienia > Czas i jezyk > Mowa) - kurs ${kurs} bez nagran kart`)
+    console.log(`${NO_VOICE(lang)} - kurs ${kurs} bez nagran kart`)
     return
   }
   const audio = {}
@@ -255,9 +288,31 @@ function cmdCards(kurs, force) {
   const archive = path.join(DATA_DIR, kurs, 'tts')
   console.log(`${kurs}: ${items.length} kart, glos ${voice}`)
   const r = synthesize(items, voice, lang, force, archive)
+  // Przod karty w jezyku obcym (np. hiszpanski w fr_es) - tez wlasne nagranie; polskiego przodu nie nagrywamy
+  const fronts = {}
+  const frontLang = c.course.sourceLang
+  const frontVoice = frontLang && frontLang !== 'pl' ? voiceFor(frontLang) : null
+  if (frontVoice) {
+    const frontItems = []
+    const seenFront = new Set()
+    for (const group of c.subgroups) {
+      for (const card of group.cards) {
+        const text = speechText(card.front)
+        if (seenFront.has(card.id) || !text) continue
+        seenFront.add(card.id)
+        frontItems.push({ text, rate: RATE_NORMAL, set: (p) => {
+          fronts[card.id] = p
+          manifest[card.id] = { ...manifest[card.id], front: { text, file: path.basename(p) } }
+        } })
+      }
+    }
+    const f = synthesize(frontItems, frontVoice, frontLang, force, archive)
+    console.log(`${kurs}: przody (${frontLang}, glos ${frontVoice}): nowe ${f.created}, z pamieci ${f.cached}`)
+  }
   const sorted = (obj) => Object.fromEntries(Object.keys(obj).sort().map((k) => [k, obj[k]]))
-  fs.writeFileSync(path.join(CONTENT_DIR, kurs, 'audio.json'),
-    JSON.stringify({ lang, voice, cards: sorted(audio) }, null, 1) + '\n', 'utf8')
+  const out = { lang, voice, cards: sorted(audio) }
+  if (frontVoice) Object.assign(out, { frontLang, frontVoice, fronts: sorted(fronts) })
+  fs.writeFileSync(path.join(CONTENT_DIR, kurs, 'audio.json'), JSON.stringify(out, null, 1) + '\n', 'utf8')
   fs.writeFileSync(path.join(archive, 'index.json'), JSON.stringify(sorted(manifest), null, 1) + '\n', 'utf8')
   console.log(`${kurs}: nowe ${r.created}, z pamieci ${r.cached} -> content/${kurs}/audio.json, data/${kurs}/tts/`)
 }
@@ -266,7 +321,12 @@ function main() {
   const [cmd, ...rest] = process.argv.slice(2)
   const force = rest.includes('--force')
   const kurs = rest.find((a) => a !== '--force')
-  if (cmd === 'voices') listVoices().forEach((line) => console.log(line))
+  if (cmd === 'voices') {
+    for (const [lang, v] of Object.entries(PIPER_VOICES)) {
+      console.log(`${PIPER_PREFIX}${v}|${lang} ${fs.existsSync(piperModel(PIPER_PREFIX + v)) ? '(jest)' : '(brak modelu w data/piper)'}`)
+    }
+    listVoices().forEach((line) => console.log(line))
+  }
   else if (cmd === 'check') process.exitCode = checkAll(kurs).total > 0 ? 1 : 0
   else if (cmd === 'stories') cmdStories(kurs, force)
   else if (cmd === 'cards') cmdCards(kurs, force)
