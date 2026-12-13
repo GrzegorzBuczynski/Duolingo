@@ -21,6 +21,10 @@ public class JsonLoader {
         this.mapper = mapper;
     }
 
+    public boolean exists(String path) {
+        return getClass().getResource(path) != null;
+    }
+
     public <T> T read(String path, Class<T> type) {
         try (InputStream in = getClass().getResourceAsStream(path)) {
             if (in == null) {

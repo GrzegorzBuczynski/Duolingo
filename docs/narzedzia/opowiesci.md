@@ -1,4 +1,4 @@
-# Opowieści i nagrania z generatora mowy (`tools/tts.js`)
+# Opowieści i własne nagrania z generatora mowy (`tools/tts.js`)
 
 > **W skrócie:** Opowieść = `content/<kurs>/stories/<id>.json` (zdania w języku nauki + tłumaczenia + słowniczek
 > każdego słowa) i wpis w `"stories"` w `course.json`. `node tools/tts.js check` (każde słowo ma tłumaczenie),
@@ -61,3 +61,17 @@ node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używ
 1. Plik `content/<kurs>/stories/<id>.json` (bez `audio`) + wpis w `"stories"` w `course.json`.
 2. `node tools/tts.js check <kurs>` — uzupełnij słowniczek, aż będzie „OK - brak bledow”.
 3. `node tools/tts.js stories <kurs>`, restart backendu (lista opowieści czytana przy starcie).
+
+## Własne nagrania kart kursu (`cards`)
+
+```bash
+node tools/tts.js cards english      # tył każdej karty kursu (język nauki) głosem Windows
+```
+
+- Karty kursu jak w backendzie (`tools/course.js`): kategorie słownictwa i talie z plików; tekst bez dopisków
+  w nawiasach, „a / b” czytane jako „a, b”.
+- Wynik: `media/<język>/tts/*.m4a` (serwowane), kopie w `data/<kurs>/tts/` + `index.json` (karta → tekst, plik),
+  mapa karta → nagranie w `content/<kurs>/audio.json` (w gicie). Restart backendu.
+- Backend ustawia te nagrania jako dźwięk tyłu karty **przed** nagraniami zestawu (FISZKI.pl, licencja tylko dla
+  właściciela) — własne nagrania słyszy każdy zalogowany.
+- Dziś: `english` (głos Zira). `es_pl`, `fr_pl`, `fr_es`, `es_fr` czekają na głosy ES/FR (`[BRAK GLOSU]`).

@@ -11,6 +11,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
+import com.mojelingo.content.dto.CardAudioDto;
 import com.mojelingo.content.dto.CardDto;
 import com.mojelingo.content.dto.CollectorDto;
 import com.mojelingo.content.dto.CourseDto;
@@ -55,16 +56,17 @@ public class ContentService {
             if (!courseId.equals(raw.id())) {
                 throw new IllegalStateException("course.json w katalogu " + courseId + " ma id " + raw.id());
             }
+            Map<String, String> ownAudio = cardAudio(courseId);
             List<DeckSummary> summaries = new ArrayList<>();
             for (DeckSummary summary : raw.decks() == null ? List.<DeckSummary>of() : raw.decks()) {
-                DeckDto deck = jsonLoader.read(path(courseId, summary.file()), DeckDto.class);
+                DeckDto deck = withAudio(jsonLoader.read(path(courseId, summary.file()), DeckDto.class), ownAudio);
                 register(loadedDecks, summary.id(), deck);
                 summaries.add(new DeckSummary(summary.id(), summary.title(), summary.file(), deck.cards().size()));
             }
             for (String setId : raw.vocab() == null ? List.<String>of() : raw.vocab()) {
                 for (VocabDeckBuilder.VocabDeck vd : VocabDeckBuilder.build(courseId, raw.sourceLang(), raw.lang(),
                         vocabSet(setId), mediaBaseUrl)) {
-                    register(loadedDecks, vd.id(), vd.deck());
+                    register(loadedDecks, vd.id(), withAudio(vd.deck(), ownAudio));
                     summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size()));
                 }
             }
@@ -135,6 +137,25 @@ public class ContentService {
             decks.get(part).cards().forEach(c -> cards.putIfAbsent(c.id(), c));
         }
         return List.copyOf(cards.values());
+    }
+
+    /** Wlasne nagrania kart kursu (content/<kurs>/audio.json) albo pusta mapa. */
+    private Map<String, String> cardAudio(String courseId) {
+        String file = path(courseId, "audio.json");
+        return jsonLoader.exists(file) ? jsonLoader.read(file, CardAudioDto.class).cards() : Map.of();
+    }
+
+    /** Tyl karty z wlasnym nagraniem dostaje je zamiast nagrania z zestawu. */
+    private DeckDto withAudio(DeckDto deck, Map<String, String> ownAudio) {
+        if (ownAudio.isEmpty()) {
+            return deck;
+        }
+        List<CardDto> cards = deck.cards().stream()
+                .map(c -> ownAudio.containsKey(c.id())
+                        ? new CardDto(c.id(), c.front(), c.back(), c.audioFront(), mediaBaseUrl + ownAudio.get(c.id()))
+                        : c)
+                .toList();
+        return new DeckDto(deck.deckTitle(), deck.frontLang(), deck.backLang(), cards);
     }
 
     private VocabSetDto vocabSet(String setId) {

@@ -17,7 +17,7 @@ node tools/<narzędzie>.js <komenda> [argumenty]
 | `tools/audio.js` | `strip` — usuwa okładki z mp3; `build` — konwersja do AAC mono + manifest | [audio.md](audio.md) |
 | `tools/vocab.js` | `build` — buduje zestaw słownictwa (pojęcia w wielu językach + audio); `check` | [slownictwo.md](slownictwo.md) |
 | `tools/decks.js` | `check`/`fix`/`add`/`remove` — talie fiszek z plików JSON | [talie.md](talie.md) |
-| `tools/tts.js` | `check` — słowniczki opowieści; `stories` — nagrania zdań i słów głosem Windows | [opowiesci.md](opowiesci.md) |
+| `tools/tts.js` | `check` — słowniczki opowieści; `stories` — nagrania zdań i słów; `cards` — własne nagrania kart kursu (głos Windows) | [opowiesci.md](opowiesci.md) |
 | `tools/course.js` | `check` — duplikaty między podgrupami kursu, kolektory, limit 1000; `decks`; `dedupe` — scalanie z przeniesieniem postępu | [datasety.md](datasety.md) |
 
 ## Wymagania
