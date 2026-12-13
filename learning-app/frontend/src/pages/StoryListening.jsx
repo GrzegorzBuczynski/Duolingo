@@ -3,6 +3,7 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { getStory } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
 import { useCourse } from '../state/courses'
+import { visibleStories } from '../state/pathView'
 import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
@@ -58,11 +59,12 @@ export default function StoryListening() {
     saveProgress(courseId, listeningId(storyId), true, result.accuracy).catch(() => {})
   }, [courseId, storyId])
 
-  // Nastepna opowiesc z listy (brak po ostatniej); zastepuje biezaca w historii - "Wroc" prowadzi na liste
+  // Nastepna opowiesc z widocznych poziomow listy (brak po ostatniej); zastepuje biezaca w historii - "Wroc" prowadzi na liste
   const next = useMemo(() => {
     const stories = course?.stories ?? []
     const i = stories.findIndex((s) => s.id === storyId)
-    const story = i >= 0 ? stories[i + 1] : null
+    const visible = course ? visibleStories(course) : []
+    const story = i >= 0 ? stories.slice(i + 1).find((s) => visible.includes(s)) : null
     return story && {
       label: 'Następna lekcja',
       onClick: () => navigate(`/c/${courseId}/stories/${story.id}/listen`, { replace: true, state: { title: story.title } }),

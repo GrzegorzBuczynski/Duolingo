@@ -7,7 +7,7 @@ import CourseSwitcher from './CourseSwitcher'
 /**
  * Strona w kontekscie kursu z adresu (/c/:courseId/...): guard "jeszcze nie ma danych" i nieznanego kursu.
  * Domyslny topbar to przelacznik kursu (ekrany glowne: Nauka, Sciezka); podstrony kursu (np. lista talii)
- * podaja wlasny topbar bez przelacznika. topbarEnd(course) - dodatkowy element po prawej w linii przelacznika
+ * podaja wlasny topbar bez przelacznika (element albo topbar(course) - przed pobraniem kursu course jest puste). topbarEnd(course) - dodatkowy element po prawej w linii przelacznika
  * (np. poziom na Sciezce). children dostaje gotowy kurs.
  */
 export default function CoursePage({ topbar, topbarEnd, children }) {
@@ -20,8 +20,9 @@ export default function CoursePage({ topbar, topbarEnd, children }) {
 
   if (!loading && !error && !course) return <Navigate to="/" replace />
 
+  const ownTopbar = typeof topbar === 'function' ? topbar(course) : topbar
   return (
-    <AppShell topbar={topbar ?? (
+    <AppShell topbar={ownTopbar ?? (
       <>
         <CourseSwitcher courses={courses} current={course} />
         {course && topbarEnd && <span className="topbar-end">{topbarEnd(course)}</span>}

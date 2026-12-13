@@ -113,6 +113,9 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 
 ## Opowieści i Słuchanie
 
+- **Lista:** w pierwszej linii, przed „Wróć”, przycisk „Poziomy” (`LevelFilter`): „Zaznacz / Odznacz wszystkie” i poziomy
+  do włączania — widać opowieści zaznaczonych poziomów. Wybór jest wspólny dla Opowieści i Słuchania, osobny dla kursu,
+  zapisany na koncie (`mojelingo_path`: `hiddenStoryLevels`). Ukończone pozycje są wypełnione zielenią.
 - **Opowieść:** jeden ciągły tekst; zdania odsłaniają się po kolei (pierwsze czytane po wejściu, „Dalej” odsłania
   i czyta następne). Na końcu każdego zdania małe kwadratowe przyciski: ▶ (czyta zdanie) i tłumaczenie (całe zdanie
   w dymku). Dotknięcie słowa → dymek z tłumaczeniem + nagranie słowa (🔊 w dymku powtarza); dotknięcie poza dymkiem

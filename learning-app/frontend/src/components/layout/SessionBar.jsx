@@ -1,16 +1,17 @@
 import BackButton from './BackButton'
 
 /**
- * Pierwsza linia widoku: tytul po lewej (+ drobny dopisek, np. licznik), przycisk "Wroc" przy prawej krawedzi.
+ * Pierwsza linia widoku: tytul po lewej (+ drobny dopisek, np. licznik), opcjonalny filtr (end), przycisk "Wroc" przy prawej krawedzi.
  * Jeden wzorzec dla sesji (fiszki, lekcje, cwiczenia) i podstron (Ustawienia, Wyrzucone, listy talii).
  */
-export function PageBar({ title, onBack, right }) {
+export function PageBar({ title, onBack, right, end }) {
   return (
     <>
       <h1 className="topbar-title left">
         {title}
         {right && <small className="topbar-sub">{right}</small>}
       </h1>
+      {end}
       {onBack && <BackButton onClick={onBack} />}
     </>
   )

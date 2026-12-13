@@ -4,7 +4,7 @@ import apiClient from '../api/client'
  * Ustawienia i przypiete talie na koncie (GET/PUT /api/users/me/preferences). Ekrany czytaja je synchronicznie
  * z localStorage (state/settings.js, state/pins.js) - localStorage jest kopia konta: po zalogowaniu
  * syncPreferences() wpisuje do niego dane konta, a kazdy zapis ustawien/przypiec wysyla calosc na konto.
- * Dokument: { settings: {...}, pins: { [courseId]: [deckId, ...] }, path: { [courseId]: { level, last } } }.
+ * Dokument: { settings: {...}, pins: { [courseId]: [deckId, ...] }, path: { [courseId]: {...} } } (state/pathView.js).
  */
 export const SETTINGS_KEY = 'mojelingo_settings'
 export const PINS_KEY = 'mojelingo_pinned_decks_v3'

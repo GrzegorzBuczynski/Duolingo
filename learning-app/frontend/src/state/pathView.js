@@ -2,7 +2,8 @@ import { PATH_KEY, pushPreferences } from './preferences'
 
 /**
  * Widok Sciezki per kurs: wybrany poziom (filtr dzialow) i ostatnio wybrana pozycja (przewiniecie po wejsciu).
- * W localStorage jako kopia konta (state/preferences.js): { [courseId]: { level, last } }.
+ * Takze filtr listy opowiesci: hiddenStoryLevels - ukryte poziomy (nowy poziom jest domyslnie widoczny).
+ * W localStorage jako kopia konta (state/preferences.js): { [courseId]: { level, last, hiddenStoryLevels } }.
  */
 function loadAll() {
   try {
@@ -25,6 +26,11 @@ export function savePathView(courseId, patch) {
     // brak localStorage - widok dziala do odswiezenia strony
   }
   pushPreferences()
+}
+
+/** Opowiesci widoczne na liscie wedlug filtra poziomow (opowiesc bez poziomu - zawsze). */
+export function visibleStories(course, hidden = loadPathView(course.id).hiddenStoryLevels ?? []) {
+  return (course.stories ?? []).filter((s) => !hidden.includes(s.level))
 }
 
 /** Poziomy kursu w kolejnosci sciezki; dzialy bez poziomu (np. kurs programowania) - brak filtra. */
