@@ -41,7 +41,7 @@ Postęp (/stats) — pasmo nauki z widokiem tygodnia + kilka zdań o aktualnym k
 
 Działy: najpierw lekcje z plików (`course.json` → `path`, dziś tylko angielski), potem **etapy A1…C2** budowane
 przez backend z kolektorów z polem `level` (`content/LevelPath.java`): dział „A1 · Podstawy”, „A2 · Rozszerzenie”…,
-lekcje = kolejne porcje ok. 8 słów z podgrup kolektora (ID `<talia>~<n>`), na końcu działu opowieści tego poziomu (📖,
+lekcje = kolejne porcje ok. 8 słów z podgrup kolektora (ID `<talia>~<n>`), opowieści tego poziomu równo w drugiej połowie działu (📖,
 otwierają czytanie). Pytania lekcji generowane z jej kart przy każdym otwarciu: pary, wybór tłumaczenia każdego
 słowa, wpisywanie (2), słuchanie (1, nagranie karty). Między lekcjami słów równo rozłożone **lekcje zdaniowe**
 („Zdania: Rodzina”, po 10 na A1–B2, ID `zdania-a1-01`; `content/SentenceLessons.java`): 8 zdań tematu = 8 pytań —

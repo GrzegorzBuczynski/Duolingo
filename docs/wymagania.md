@@ -37,6 +37,7 @@
 - Jeden ciągły tekst, małe przyciski ▶ i tłumaczenie na końcu zdań; „Dalej” odsłania i **od razu czyta** następne zdanie;
   dolny pasek zawsze widoczny.
 - Klik słowa = dymek z tłumaczeniem i dźwięk słowa; 🔊 w dymku powtarza.
+- Na ścieżce opowieści poziomu są rozłożone równo w drugiej połowie działu (nie jednym blokiem na końcu).
 - Ukończone opowieści wypełnione kolorem jak węzły ścieżki. Poziom przy tytule, od najłatwiejszych.
 - Przycisk „Poziomy” między tytułem a „Wróć”: „Zaznacz / Odznacz wszystkie” i poziomy, z których widać opowieści.
 - Słuchanie: układanie usłyszanego zdania z kafelków, wersja wolna, na końcu „Następna lekcja”.

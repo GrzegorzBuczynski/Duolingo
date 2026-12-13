@@ -28,7 +28,7 @@ import com.mojelingo.content.dto.UnitDto;
  * Sciezka z etapami zaawansowania (A1...C2), budowana przy starcie z kolektorow z polem level:
  * dzial = poziom kolektora ("A1 · Podstawy"), lekcje = kolejne porcje ok. WORDS_PER_LESSON slow z podgrup
  * kolektora (w kolejnosci manifestu) przeplatane rowno lekcjami zdaniowymi poziomu (SentenceLessons),
- * na koncu dzialu - opowiesci tego poziomu.
+ * opowiesci poziomu - rowno w drugiej polowie dzialu (korzystaja ze slow calego poziomu), ostatnia na koncu.
  * ID lekcji: "<talia>~<n>" (n od 1) - stale, dopoki podgrupa ma te same karty. Pytania lekcji
  * (pary, wybor, wpisywanie, sluchanie) generowane z jej kart przy kazdym otwarciu.
  */
@@ -87,11 +87,12 @@ final class LevelPath {
                 }
             }
             if (!items.isEmpty() && sentencesByLevel.containsKey(col.level())) {
-                interleave(items, sentencesByLevel.remove(col.level()));
+                interleave(items, sentencesByLevel.remove(col.level()), 0);
             }
             List<StorySummary> levelStories = storiesByLevel.remove(col.level());
             if (levelStories != null) {
-                levelStories.forEach(s -> items.add(new LessonSummary(s.id(), s.title(), null, STORY)));
+                interleave(items, levelStories.stream()
+                        .map(s -> new LessonSummary(s.id(), s.title(), null, STORY)).toList(), items.size() / 2);
             }
             if (!items.isEmpty()) {
                 // tytul kolektora rowny poziomowi (np. "B2") - bez powtorzenia "B2 · B2"
@@ -108,11 +109,11 @@ final class LevelPath {
         return new Result(List.copyOf(units), Map.copyOf(lessons));
     }
 
-    /** Wstawia dodatkowe lekcje w rownych odstepach: po kazdej porcji slow jedna lekcja zdaniowa, ostatnia na koncu. */
-    private static void interleave(List<LessonSummary> items, List<LessonSummary> extra) {
-        int n = items.size();
+    /** Wstawia dodatkowe pozycje w rownych odstepach od pozycji start, ostatnia na koncu. */
+    private static void interleave(List<LessonSummary> items, List<LessonSummary> extra, int start) {
+        int n = items.size() - start;
         for (int i = extra.size(); i >= 1; i--) { // od konca - wczesniejsze pozycje sie nie przesuwaja
-            items.add(i * n / extra.size(), extra.get(i - 1));
+            items.add(start + i * n / extra.size(), extra.get(i - 1));
         }
     }
 

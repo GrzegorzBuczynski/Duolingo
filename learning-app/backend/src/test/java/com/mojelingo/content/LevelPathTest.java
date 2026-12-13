@@ -84,6 +84,16 @@ class LevelPathTest {
     }
 
     @Test
+    void manyStoriesSpreadOverSecondHalfOfLevel() {
+        List<StorySummary> stories = IntStream.rangeClosed(1, 3)
+                .mapToObj(i -> new StorySummary("s" + i, "Opowiesc " + i, null, 5, "A1")).toList();
+        LevelPath.Result r = LevelPath.build("k", SUMMARIES, DECKS, stories, Map.of());
+        // 3 lekcje slow: pierwsza bez opowiesci, potem przeplatane, ostatnia opowiesc na koncu
+        assertEquals(List.of("k-a~1", "s1", "k-a~2", "s2", "k-b~1", "s3"),
+                r.units().get(0).lessons().stream().map(LessonSummary::id).toList());
+    }
+
+    @Test
     void questionsFromLessonCards() {
         LevelPath.Lesson lesson = new LevelPath.Lesson("k-c", "Kategoria C 1", 0, 8);
         LessonDto dto = LevelPath.questions(lesson, DECKS.get("k-c"), "fr", new Random(1));
