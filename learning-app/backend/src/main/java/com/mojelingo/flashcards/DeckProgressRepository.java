@@ -18,6 +18,8 @@ public interface DeckProgressRepository extends JpaRepository<DeckProgress, Long
 
     List<DeckProgress> findByUserIdAndTrackAndDeckIdIn(Long userId, Track track, Collection<String> deckIds);
 
+    void deleteByUserIdAndDeckIdIn(Long userId, Collection<String> deckIds);
+
     /** Tworzy wiersz przebiegu, jesli go nie ma - bez wyjatku przy rownoleglym wywolaniu. */
     @Modifying
     @Query(value = "INSERT INTO deck_progress (user_id, deck_id, track, round_no) VALUES (:userId, :deckId, :track, 1) "

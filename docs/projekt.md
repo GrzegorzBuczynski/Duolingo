@@ -101,7 +101,8 @@ GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
 GET    /api/courses/{c}/stories/{s}                → opowieść (adresy nagrań z prefiksem media)
 GET    /api/users/me                               → {username, lastCourseId}
 PUT    /api/users/me/last-course                   → zapis ostatniego kursu
-GET    /api/progress | PUT | DELETE                → postęp lekcji
+GET    /api/progress | PUT                         → postęp lekcji
+DELETE /api/progress/{courseId}                    → reset całego postępu w kursie (lekcje + fiszki/pary/wpisywanie)
 /api/flashcards/...                                → patrz fiszki.md#api
 ```
 

@@ -102,6 +102,6 @@ GET  /api/flashcards/{kurs}/{talia}/stats?capacity=20          → {total, newCa
 GET  /api/flashcards/{kurs}/stats?capacity=20                  → to samo dla wszystkich talii kursu
 ```
 
-Reset postępu fiszek (dev): `DELETE FROM flashcard_state; DELETE FROM deck_progress;` —
+Reset postępu jednego kursu: Ustawienia → „Reset postępu kursu” (`DELETE /api/progress/{courseId}`). Reset postępu fiszek wszystkich (dev): `DELETE FROM flashcard_state; DELETE FROM deck_progress;` —
 patrz [uruchamianie.md](uruchamianie.md#baza-danych). Jeden kurs: `WHERE course_id = '<kurs>'`
 (stan kart jest wspólny dla wszystkich talii kursu).

@@ -4,6 +4,7 @@ import java.util.List;
 
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -33,9 +34,9 @@ public class ProgressController {
         return progressService.save(currentUser.require(), request);
     }
 
-    @DeleteMapping
-    public void resetProgress() {
-        progressService.reset(currentUser.require());
+    @DeleteMapping("/{courseId}")
+    public void resetCourse(@PathVariable String courseId) {
+        progressService.resetCourse(currentUser.require(), courseId);
     }
 }
 

@@ -121,7 +121,7 @@ Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 | Następna karta pokazuje stronę, którą oglądałeś | wył. | po odpowiedzi kolejna karta nie wraca do przodu |
 | Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
 | Aplikacja na ekranie głównym | — | instalacja PWA: przycisk (Chrome/Edge na Androidzie i Windows), instrukcja dla iOS; wymaga HTTPS albo localhost (`state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`) |
-| Dane: Eksport / Import / Reset postępu lekcji | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem (nie dotyczy fiszek) |
+| Dane: Eksport / Import / Reset postępu kursu | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem — tylko bieżący kurs (wybrany na Nauce/Ścieżce): lekcje, opowieści, fiszki, pary, wpisywanie, wyrzucone karty |
 
 ## Co jest zapisywane w przeglądarce
 

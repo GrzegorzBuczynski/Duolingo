@@ -12,7 +12,7 @@ public interface ProgressRepository extends JpaRepository<Progress, Long> {
 
     Optional<Progress> findByUserIdAndCourseIdAndLessonId(Long userId, String courseId, String lessonId);
 
-    void deleteByUserId(Long userId);
+    void deleteByUserIdAndCourseId(Long userId, String courseId);
 
     @Query("select distinct p.courseId from Progress p where p.user.id = :userId")
     List<String> findCourseIdsByUserId(Long userId);

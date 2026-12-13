@@ -10,8 +10,9 @@ export async function saveProgress(courseId, lessonId, completed, accuracy) {
   return res.data
 }
 
-export async function resetProgress() {
-  await apiClient.delete('/progress')
+/** Caly postep w kursie: lekcje, opowiesci, fiszki, pary i wpisywanie. */
+export async function resetCourseProgress(courseId) {
+  await apiClient.delete(`/progress/${encodeURIComponent(courseId)}`)
 }
 
 // Zamienia liste wpisow z backendu na mape { [courseId]: { [lessonId]: {completed, accuracy} } }

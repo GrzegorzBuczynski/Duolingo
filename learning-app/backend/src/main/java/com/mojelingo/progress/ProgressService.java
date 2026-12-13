@@ -5,15 +5,26 @@ import java.util.List;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import com.mojelingo.content.ContentService;
+import com.mojelingo.content.dto.DeckSummary;
+import com.mojelingo.flashcards.DeckProgressRepository;
+import com.mojelingo.flashcards.FlashcardStateRepository;
 import com.mojelingo.user.User;
 
 @Service
 public class ProgressService {
 
     private final ProgressRepository progressRepository;
+    private final FlashcardStateRepository flashcardStateRepository;
+    private final DeckProgressRepository deckProgressRepository;
+    private final ContentService contentService;
 
-    public ProgressService(ProgressRepository progressRepository) {
+    public ProgressService(ProgressRepository progressRepository, FlashcardStateRepository flashcardStateRepository,
+            DeckProgressRepository deckProgressRepository, ContentService contentService) {
         this.progressRepository = progressRepository;
+        this.flashcardStateRepository = flashcardStateRepository;
+        this.deckProgressRepository = deckProgressRepository;
+        this.contentService = contentService;
     }
 
     public List<ProgressDto> getProgress(User user) {
@@ -38,9 +49,13 @@ public class ProgressService {
         return toDto(progressRepository.save(entry));
     }
 
+    /** Caly postep uzytkownika w jednym kursie: lekcje i opowiesci, fiszki/pary i wpisywanie (stany kart i przebiegi talii). */
     @Transactional
-    public void reset(User user) {
-        progressRepository.deleteByUserId(user.getId());
+    public void resetCourse(User user, String courseId) {
+        List<String> deckIds = contentService.findCourse(courseId).decks().stream().map(DeckSummary::id).toList();
+        progressRepository.deleteByUserIdAndCourseId(user.getId(), courseId);
+        flashcardStateRepository.deleteByUserIdAndCourseId(user.getId(), courseId);
+        deckProgressRepository.deleteByUserIdAndDeckIdIn(user.getId(), deckIds);
     }
 
     private static ProgressDto toDto(Progress p) {

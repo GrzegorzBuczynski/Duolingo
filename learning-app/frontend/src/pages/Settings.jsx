@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { useBack } from '../hooks/useBack'
-import { resetProgress } from '../api/progressApi'
+import { resetCourseProgress } from '../api/progressApi'
 import { applyImport, exportToFile } from '../state/progressFile'
-import { useLessonProgress } from '../state/courses'
+import { lastCourseId, useCourses, useLessonProgress } from '../state/courses'
 import { CAPACITY_MAX, CAPACITY_MIN, QUESTION_TYPES, clampCapacity, loadSettings, updateSettings } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
@@ -61,6 +61,9 @@ export default function Settings() {
   const { progress, reload } = useLessonProgress()
   const [message, setMessage] = useState('')
   const [confirmReset, setConfirmReset] = useState(false)
+  const { courses } = useCourses()
+  // Reset dotyczy kursu wybranego na Nauce/Sciezce (wybor kursu tylko tam)
+  const course = courses?.find((c) => c.id === lastCourseId()) ?? courses?.[0]
   const importRef = useRef(null)
 
   const patch = (change) => setSettings(updateSettings(change))
@@ -85,9 +88,13 @@ export default function Settings() {
 
   async function handleReset() {
     setConfirmReset(false)
-    await resetProgress()
-    reload()
-    setMessage('Postęp lekcji wyzerowany.')
+    try {
+      await resetCourseProgress(course.id)
+      reload()
+      setMessage(`Postęp kursu „${course.name}” wyzerowany.`)
+    } catch (e) {
+      setMessage('Nie udało się wyzerować postępu.')
+    }
   }
 
   return (
@@ -127,15 +134,20 @@ export default function Settings() {
           <div className="settings-actions">
             <button className="btn" disabled={!progress} onClick={() => exportToFile(progress, settings)}>Eksport</button>
             <button className="btn" onClick={() => importRef.current?.click()}>Import</button>
-            <button className="btn danger" onClick={() => setConfirmReset(true)}>Reset postępu lekcji</button>
+            <button className="btn danger" disabled={!course} onClick={() => setConfirmReset(true)}>
+              Reset postępu kursu{course ? ` „${course.name}”` : ''}
+            </button>
           </div>
           <input ref={importRef} type="file" accept="application/json" hidden onChange={handleImport} />
           {message && <p className="hint">{message}</p>}
         </section>
       </div>
 
-      <Sheet open={confirmReset} onClose={() => setConfirmReset(false)} title="Wyzerować postęp lekcji?">
-        <p className="sheet-text">Ukończone lekcje ścieżki zostaną oznaczone jako nieukończone. Fiszek to nie dotyczy.</p>
+      <Sheet open={confirmReset} onClose={() => setConfirmReset(false)} title={`Wyzerować postęp kursu „${course?.name ?? ''}”?`}>
+        <p className="sheet-text">
+          W tym kursie znikną: ukończone lekcje i opowieści, kontenery fiszek i par, kontenery wpisywania
+          i karty wyrzucone z nauki. Inne kursy zostają bez zmian. Tego nie da się cofnąć.
+        </p>
         <div className="sheet-actions">
           <button className="btn" onClick={() => setConfirmReset(false)}>Anuluj</button>
           <button className="btn danger-solid" onClick={handleReset}>Wyzeruj</button>
