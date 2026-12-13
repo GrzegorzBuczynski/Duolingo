@@ -57,6 +57,6 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
 
 1. Opowieści (A): `es_pl` +8 (3×A1, 5×A2), `english` +8 → po 10 na kurs. **Zrobione 2026-12-13** (narzędzie importu: `node tools/stories_import.js <kurs> <plik>` — format zwarty).
 2. Opowieści (B): `fr_es` ← `fr_pl`, `es_fr` ← `es_pl`, `en_es` i `en_fr` ← `english`. **Zrobione 2026-12-13** (po 10 na kurs).
-3. Słownictwo (C): **A1 i A2 zrobione 2026-12-13** (całe listy CEFR-J: +1304 pojęcia). Dalej B1, B2. Plan: A1 do ok. 1000, A2, B1 po ok. 1000, B2 (pierwsze 1000 → kolektor B2, dalej B2.1…).
+3. Słownictwo (C): **A1–B2 zrobione 2026-12-13** (całe listy CEFR-J: +5564 pojęcia; nadwyżka B1 → B1.1, B2 → B2.1, B2.2 — przydziela `vocab_batch.js import`). C1/C2 odłożone. Duże paczki sprawdzamy próbkami + kontrolami automatycznymi.
 4. Lekcje zdaniowe (D): po kilka na poziom i kurs.
 5. Nagrania: `node tools/tts.js cards <kurs>` dla każdego kursu i `node tools/tts.js stories` — po skompletowaniu A1–B2.

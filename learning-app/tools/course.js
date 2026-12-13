@@ -19,8 +19,8 @@ const fs = require('fs')
 const path = require('path')
 const { CONTENT_DIR, loadIndex } = require('./lib')
 
-const COLLECTOR_MAX = 1300 // umownie ok. 1000 slow na poziom (decyzja wlasciciela), z zapasem na cale listy A1/A2
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const COLLECTOR_MAX = 1300 // umownie ok. 1000 slow na poziom (decyzja wlasciciela), z zapasem; bez talii z plikow
+const { LEVELS, levelSuffix } = require('./level-list')
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 
@@ -83,7 +83,7 @@ function loadCourse(courseId) {
         const home = level === cat.level
         const ref = `${setId}/${cat.id}`
         subgroups.push({
-          id: `${courseId}-${setId}-${cat.id}${home ? '' : '-' + level.toLowerCase()}`,
+          id: `${courseId}-${setId}-${cat.id}${home ? '' : '-' + levelSuffix(level)}`,
           refs: home ? [`${ref}@${level}`, ref] : [`${ref}@${level}`],
           level, title: cat.names.pl || cat.id, kind: 'slownictwo', cards: own,
         })
@@ -172,7 +172,8 @@ function check(onlyCourse, showAll) {
       }
       // pusty kolektor poziomu (np. C2 przed dodaniem slow) to stan oczekiwany - backend go pomija
       if (!col.parts.length && !col.level) warn(`${courseId}: kolektor ${col.name} nie ma w tym kursie zadnej podgrupy`)
-      if (col.cards.length > COLLECTOR_MAX) err(`${courseId}: kolektor ${col.name} ma ${col.cards.length} kart (limit ${COLLECTOR_MAX})`)
+      const vocabCards = col.parts.filter((p) => p.kind === 'slownictwo').reduce((n, p) => n + p.cards.length, 0)
+      if (vocabCards > COLLECTOR_MAX) err(`${courseId}: kolektor ${col.name} ma ${vocabCards} kart slownictwa (limit ${COLLECTOR_MAX})`)
       for (const part of col.parts) {
         if (owner.has(part.id)) err(`${courseId}: podgrupa ${part.title} (${part.id}) w kolektorach ${owner.get(part.id)} i ${col.name}`)
         else owner.set(part.id, col.name)

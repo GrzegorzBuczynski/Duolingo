@@ -15,7 +15,7 @@ const path = require('path')
 
 const SRC_DIR = path.join(__dirname, '..', '..', 'data', 'zrodla', 'cefrj')
 const VOCAB_DIR = path.join(__dirname, 'vocab')
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const { BASE_LEVELS, LEVELS, baseLevel } = require('./level-list')
 const SOURCES = [
   { file: 'cefrj-vocabulary-profile-1.5.csv', name: 'CEFR-J' },
   { file: 'octanove-vocabulary-profile-c1c2-1.0.csv', name: 'Octanove' },
@@ -35,7 +35,7 @@ function loadIndex() {
     const file = path.join(SRC_DIR, src.file)
     if (!fs.existsSync(file)) throw new Error(`Brak ${file} - pobierz listy (opis na poczatku tools/levels.js)`)
     for (const row of readCsv(file)) {
-      if (!LEVELS.includes(row.CEFR)) continue
+      if (!BASE_LEVELS.includes(row.CEFR)) continue
       for (const h of row.headword.split('/')) {
         const key = h.trim().toLowerCase()
         const cur = index.get(key)
@@ -119,7 +119,7 @@ function check(set) {
     count[level]++
     const hit = lookup(index, f[2] || '')
     if (!hit) manual++
-    else if (hit.level !== level) differ.push(`${f[0]} ${f[2]}: tabela ${level}, ${hit.source} ${hit.level}`)
+    else if (hit.level !== baseLevel(level)) differ.push(`${f[0]} ${f[2]}: tabela ${level}, ${hit.source} ${hit.level}`)
   }
   console.log(`Poziomy: ${Object.entries(count).map(([l, n]) => `${l} ${n}`).join(', ')}`)
   console.log(`Spoza list (poziom ustawiony recznie): ${manual} | inny niz na liscie: ${differ.length} | bez poziomu: ${empty}`)

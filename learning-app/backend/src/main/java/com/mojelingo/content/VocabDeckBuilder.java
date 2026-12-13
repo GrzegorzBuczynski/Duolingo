@@ -12,6 +12,7 @@ import java.util.stream.Collectors;
 
 import com.mojelingo.content.dto.CardDto;
 import com.mojelingo.content.dto.DeckDto;
+import com.mojelingo.content.dto.Levels;
 import com.mojelingo.content.dto.VocabSetDto;
 
 /**
@@ -34,7 +35,6 @@ final class VocabDeckBuilder {
     record VocabDeck(String id, String title, String level, List<String> refs, DeckDto deck) {
     }
 
-    static final List<String> LEVELS = List.of("A1", "A2", "B1", "B2", "C1", "C2");
 
     private static final Pattern ADDED_ID = Pattern.compile("n(\\d+)$");
 
@@ -61,7 +61,7 @@ final class VocabDeckBuilder {
             String title = category.names().getOrDefault("pl", category.id());
             String base = courseId + "-" + set.id() + "-" + category.id();
             String ref = set.id() + "/" + category.id();
-            for (String level : LEVELS) {
+            for (String level : Levels.ORDER) {
                 List<CardDto> cards = kept.stream()
                         .filter(c -> level.equals(c.level()))
                         .map(c -> new CardDto(c.id(), c.text().get(sourceLang), c.text().get(lang), null, null))
@@ -71,7 +71,7 @@ final class VocabDeckBuilder {
                 }
                 boolean home = level.equals(category.level());
                 List<String> refs = home ? List.of(ref + "@" + level, ref) : List.of(ref + "@" + level);
-                decks.add(new VocabDeck(home ? base : base + "-" + level.toLowerCase(Locale.ROOT), title, level, refs,
+                decks.add(new VocabDeck(home ? base : base + "-" + level.toLowerCase(Locale.ROOT).replace('.', '-'), title, level, refs,
                         new DeckDto(title, sourceLang, lang, cards)));
             }
         }

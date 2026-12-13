@@ -15,7 +15,7 @@ const SRC_DIR = path.join(__dirname, 'vocab')
 const OUT_DIR = path.join(__dirname, '..', 'backend', 'src', 'main', 'resources', 'content', 'vocab')
 
 const LANGS = ['pl', 'en', 'es', 'fr']
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const { LEVELS } = require('./level-list')
 const SET_PREFIX = { slownictwo_1: 's1' }
 const ID_RE = /^[a-z0-9]+$/
 

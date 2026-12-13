@@ -6,28 +6,31 @@
 
 ## Podsumowanie
 
-| Kurs | Słowa | Opowieści (etap 10 / cel 100) | Nagrania kart | Lekcje ścieżki |
+| Kurs | Słowa | Opowieści (etap 20 / cel 100) | Nagrania kart | Lekcje ścieżki |
 |---|---|---|---|---|
-| Angielski (`english`) | 3062 | 10 | 1876/3062 | 509 |
-| Angielski z hiszpańskiego (`en_es`) | 2629 | 10 | 1327/2629 | 420 |
-| Angielski z francuskiego (`en_fr`) | 2629 | 10 | 1327/2629 | 421 |
-| Hiszpański (`es_pl`) | 2551 | 10 | 1310/2551 | 409 |
-| Francuski (`fr_pl`) | 2558 | 10 | 1317/2558 | 412 |
-| Francuski z hiszpańskiego (`fr_es`) | 2458 | 10 | 1297/2458 | 403 |
-| Hiszpański z francuskiego (`es_fr`) | 2458 | 10 | 1297/2458 | 403 |
+| Angielski (`english`) | 7194 | 10 | 1876/7194 | 1089 |
+| Angielski z hiszpańskiego (`en_es`) | 6889 | 10 | 1327/6889 | 1019 |
+| Angielski z francuskiego (`en_fr`) | 6889 | 10 | 1327/6889 | 1020 |
+| Hiszpański (`es_pl`) | 6496 | 10 | 1310/6496 | 969 |
+| Francuski (`fr_pl`) | 6491 | 10 | 1317/6491 | 971 |
+| Francuski z hiszpańskiego (`fr_es`) | 6299 | 10 | 1297/6299 | 941 |
+| Hiszpański z francuskiego (`es_fr`) | 6299 | 10 | 1297/6299 | 941 |
 
 ## Angielski (`english`)
 
-pl → en; kart w kursie: 3062.
+pl → en; kart w kursie: 7194.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1144 / 1000 | 5 / 5 |
 | A2 | 1190 / 1000 | 5 / 5 |
-| B1 | 693 / 1000 | 0 / 0 |
-| B2 | 35 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 1490 / 1000 | 0 / 5 |
+| B1.1 | 1079 / 0 | 0 / 0 |
+| B2 | 975 / 1000 | 0 / 5 |
+| B2.1 | 982 / 0 | 0 / 0 |
+| B2.2 | 334 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -44,16 +47,19 @@ Opowieści:
 
 ## Angielski z hiszpańskiego (`en_es`)
 
-es → en; kart w kursie: 2629.
+es → en; kart w kursie: 6889.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1177 / 1000 | 5 / 5 |
 | A2 | 1269 / 1000 | 5 / 5 |
-| B1 | 148 / 1000 | 0 / 0 |
-| B2 | 35 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 1000 / 1000 | 0 / 5 |
+| B1.1 | 1106 / 0 | 0 / 0 |
+| B2 | 1000 / 1000 | 0 / 5 |
+| B2.1 | 1000 / 0 | 0 / 0 |
+| B2.2 | 337 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -70,16 +76,19 @@ Opowieści:
 
 ## Angielski z francuskiego (`en_fr`)
 
-fr → en; kart w kursie: 2629.
+fr → en; kart w kursie: 6889.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1176 / 1000 | 5 / 5 |
 | A2 | 1270 / 1000 | 5 / 5 |
-| B1 | 148 / 1000 | 0 / 0 |
-| B2 | 35 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 1000 / 1000 | 0 / 5 |
+| B1.1 | 1106 / 0 | 0 / 0 |
+| B2 | 1000 / 1000 | 0 / 5 |
+| B2.1 | 1000 / 0 | 0 / 0 |
+| B2.2 | 337 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -96,16 +105,19 @@ Opowieści:
 
 ## Hiszpański (`es_pl`)
 
-pl → es; kart w kursie: 2551.
+pl → es; kart w kursie: 6496.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1158 / 1000 | 5 / 5 |
 | A2 | 1210 / 1000 | 5 / 5 |
-| B1 | 148 / 1000 | 0 / 0 |
-| B2 | 35 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 932 / 1000 | 0 / 5 |
+| B1.1 | 1021 / 0 | 0 / 0 |
+| B2 | 940 / 1000 | 0 / 5 |
+| B2.1 | 922 / 0 | 0 / 0 |
+| B2.2 | 313 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -122,16 +134,19 @@ Opowieści:
 
 ## Francuski (`fr_pl`)
 
-pl → fr; kart w kursie: 2558.
+pl → fr; kart w kursie: 6491.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1156 / 1000 | 5 / 5 |
 | A2 | 1219 / 1000 | 5 / 5 |
-| B1 | 148 / 1000 | 0 / 0 |
-| B2 | 35 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 934 / 1000 | 0 / 5 |
+| B1.1 | 1009 / 0 | 0 / 0 |
+| B2 | 939 / 1000 | 0 / 5 |
+| B2.1 | 923 / 0 | 0 / 0 |
+| B2.2 | 311 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -148,16 +163,19 @@ Opowieści:
 
 ## Francuski z hiszpańskiego (`fr_es`)
 
-es → fr; kart w kursie: 2458.
+es → fr; kart w kursie: 6299.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1099 / 1000 | 5 / 5 |
 | A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 147 / 1000 | 0 / 0 |
-| B2 | 34 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 910 / 1000 | 0 / 5 |
+| B1.1 | 991 / 0 | 0 / 0 |
+| B2 | 913 / 1000 | 0 / 5 |
+| B2.1 | 907 / 0 | 0 / 0 |
+| B2.2 | 301 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -174,16 +192,19 @@ Opowieści:
 
 ## Hiszpański z francuskiego (`es_fr`)
 
-fr → es; kart w kursie: 2458.
+fr → es; kart w kursie: 6299.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
 | A1 | 1099 / 1000 | 5 / 5 |
 | A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 147 / 1000 | 0 / 0 |
-| B2 | 34 / 1000 | 0 / 0 |
-| C1 | 0 / 1000 | 0 / 0 |
-| C2 | 0 / 1000 | 0 / 0 |
+| B1 | 910 / 1000 | 0 / 5 |
+| B1.1 | 991 / 0 | 0 / 0 |
+| B2 | 913 / 1000 | 0 / 5 |
+| B2.1 | 907 / 0 | 0 / 0 |
+| B2.2 | 301 / 0 | 0 / 0 |
+| C1 | 0 / 0 | 0 / 0 |
+| C2 | 0 / 0 | 0 / 0 |
 
 Opowieści:
 
@@ -200,38 +221,33 @@ Opowieści:
 
 ## Do zlecenia
 
-- Angielski (`english`): słowa B1 — brakuje 307
-- Angielski (`english`): słowa B2 — brakuje 965
-- Angielski (`english`): słowa C1 — brakuje 1000
-- Angielski (`english`): słowa C2 — brakuje 1000
-- Angielski (`english`): nagrania kart — 1186 bez własnego nagrania (`node tools/tts.js cards english`)
-- Angielski z hiszpańskiego (`en_es`): słowa B1 — brakuje 852
-- Angielski z hiszpańskiego (`en_es`): słowa B2 — brakuje 965
-- Angielski z hiszpańskiego (`en_es`): słowa C1 — brakuje 1000
-- Angielski z hiszpańskiego (`en_es`): słowa C2 — brakuje 1000
-- Angielski z hiszpańskiego (`en_es`): nagrania kart — 1302 bez własnego nagrania (`node tools/tts.js cards en_es`)
-- Angielski z francuskiego (`en_fr`): słowa B1 — brakuje 852
-- Angielski z francuskiego (`en_fr`): słowa B2 — brakuje 965
-- Angielski z francuskiego (`en_fr`): słowa C1 — brakuje 1000
-- Angielski z francuskiego (`en_fr`): słowa C2 — brakuje 1000
-- Angielski z francuskiego (`en_fr`): nagrania kart — 1302 bez własnego nagrania (`node tools/tts.js cards en_fr`)
-- Hiszpański (`es_pl`): słowa B1 — brakuje 852
-- Hiszpański (`es_pl`): słowa B2 — brakuje 965
-- Hiszpański (`es_pl`): słowa C1 — brakuje 1000
-- Hiszpański (`es_pl`): słowa C2 — brakuje 1000
-- Hiszpański (`es_pl`): nagrania kart — 1241 bez własnego nagrania (`node tools/tts.js cards es_pl`)
-- Francuski (`fr_pl`): słowa B1 — brakuje 852
-- Francuski (`fr_pl`): słowa B2 — brakuje 965
-- Francuski (`fr_pl`): słowa C1 — brakuje 1000
-- Francuski (`fr_pl`): słowa C2 — brakuje 1000
-- Francuski (`fr_pl`): nagrania kart — 1241 bez własnego nagrania (`node tools/tts.js cards fr_pl`)
-- Francuski z hiszpańskiego (`fr_es`): słowa B1 — brakuje 853
-- Francuski z hiszpańskiego (`fr_es`): słowa B2 — brakuje 966
-- Francuski z hiszpańskiego (`fr_es`): słowa C1 — brakuje 1000
-- Francuski z hiszpańskiego (`fr_es`): słowa C2 — brakuje 1000
-- Francuski z hiszpańskiego (`fr_es`): nagrania kart — 1161 bez własnego nagrania (`node tools/tts.js cards fr_es`)
-- Hiszpański z francuskiego (`es_fr`): słowa B1 — brakuje 853
-- Hiszpański z francuskiego (`es_fr`): słowa B2 — brakuje 966
-- Hiszpański z francuskiego (`es_fr`): słowa C1 — brakuje 1000
-- Hiszpański z francuskiego (`es_fr`): słowa C2 — brakuje 1000
-- Hiszpański z francuskiego (`es_fr`): nagrania kart — 1161 bez własnego nagrania (`node tools/tts.js cards es_fr`)
+- Angielski (`english`): opowieści B1 — brakuje 5 (etap 20)
+- Angielski (`english`): słowa B2 — brakuje 25
+- Angielski (`english`): opowieści B2 — brakuje 5 (etap 20)
+- Angielski (`english`): nagrania kart — 5318 bez własnego nagrania (`node tools/tts.js cards english`)
+- Angielski z hiszpańskiego (`en_es`): opowieści B1 — brakuje 5 (etap 20)
+- Angielski z hiszpańskiego (`en_es`): opowieści B2 — brakuje 5 (etap 20)
+- Angielski z hiszpańskiego (`en_es`): nagrania kart — 5562 bez własnego nagrania (`node tools/tts.js cards en_es`)
+- Angielski z francuskiego (`en_fr`): opowieści B1 — brakuje 5 (etap 20)
+- Angielski z francuskiego (`en_fr`): opowieści B2 — brakuje 5 (etap 20)
+- Angielski z francuskiego (`en_fr`): nagrania kart — 5562 bez własnego nagrania (`node tools/tts.js cards en_fr`)
+- Hiszpański (`es_pl`): słowa B1 — brakuje 68
+- Hiszpański (`es_pl`): opowieści B1 — brakuje 5 (etap 20)
+- Hiszpański (`es_pl`): słowa B2 — brakuje 60
+- Hiszpański (`es_pl`): opowieści B2 — brakuje 5 (etap 20)
+- Hiszpański (`es_pl`): nagrania kart — 5186 bez własnego nagrania (`node tools/tts.js cards es_pl`)
+- Francuski (`fr_pl`): słowa B1 — brakuje 66
+- Francuski (`fr_pl`): opowieści B1 — brakuje 5 (etap 20)
+- Francuski (`fr_pl`): słowa B2 — brakuje 61
+- Francuski (`fr_pl`): opowieści B2 — brakuje 5 (etap 20)
+- Francuski (`fr_pl`): nagrania kart — 5174 bez własnego nagrania (`node tools/tts.js cards fr_pl`)
+- Francuski z hiszpańskiego (`fr_es`): słowa B1 — brakuje 90
+- Francuski z hiszpańskiego (`fr_es`): opowieści B1 — brakuje 5 (etap 20)
+- Francuski z hiszpańskiego (`fr_es`): słowa B2 — brakuje 87
+- Francuski z hiszpańskiego (`fr_es`): opowieści B2 — brakuje 5 (etap 20)
+- Francuski z hiszpańskiego (`fr_es`): nagrania kart — 5002 bez własnego nagrania (`node tools/tts.js cards fr_es`)
+- Hiszpański z francuskiego (`es_fr`): słowa B1 — brakuje 90
+- Hiszpański z francuskiego (`es_fr`): opowieści B1 — brakuje 5 (etap 20)
+- Hiszpański z francuskiego (`es_fr`): słowa B2 — brakuje 87
+- Hiszpański z francuskiego (`es_fr`): opowieści B2 — brakuje 5 (etap 20)
+- Hiszpański z francuskiego (`es_fr`): nagrania kart — 5002 bez własnego nagrania (`node tools/tts.js cards es_fr`)

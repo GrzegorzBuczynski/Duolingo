@@ -7,14 +7,18 @@
  *       (Core Inventory, Threshold), potem reszta
  *   node tools/vocab_batch.js import <set> <plik>... [--max N] [--write]  - wiersze PL|EN|ES|FR|POZIOM|KATEGORIA dopisuje
  *       (z pustym ID) na koncu kategorii; bez --write tylko raport. Pomija wiersze identyczne w calosci (wszystkie jezyki) z wierszem tabeli, a przy zlym formacie wypisuje bledy i nic nie zapisuje. Wiersze "-|haslo" = pominiete przez wykonawce.
+ *       Slowa ponad LEVEL_SIZE w poziomie B1/B2 dostaja podpoziom (B1.1, B2.1, B2.2).
  * Potem: node tools/vocab.js build <set> && node tools/vocab.js check && node tools/levels.js check <set> && node tools/course.js check
  */
+const crypto = require('crypto')
 const fs = require('fs')
 const path = require('path')
 
 const VOCAB_DIR = path.join(__dirname, 'vocab')
 const CEFRJ = path.join(__dirname, '..', '..', 'data', 'zrodla', 'cefrj', 'cefrj-vocabulary-profile-1.5.csv')
 const LEVELS = ['A1', 'A2', 'B1', 'B2']
+const LEVEL_SIZE = 1000 // tyle slow ma poziom, zanim nadwyzka trafi do podpoziomu
+const OVERFLOW = { B1: ['B1', 'B1.1'], B2: ['B2', 'B2.1', 'B2.2'] }
 // formy gramatyczne, nie slowa do nauki na fiszkach
 const SKIP_POS = ['be-verb', 'do-verb', 'have-verb', 'modal auxiliary']
 const ARTICLES = { es: /^(el|la|los|las) /i, fr: /^(le |la |les |l’)/i }
@@ -61,7 +65,10 @@ function cmdExport(set, level, dir, size = 100) {
     words.set(headword, w)
   }
   const missing = [...words.values()].filter((w) => w.level === level && !variants(w.headword).some((v) => known.has(v)))
-  missing.sort((a, b) => Number(b.basic) - Number(a.basic)) // stabilne: w grupie alfabetycznie
+  // najpierw listy podstawowe, w grupie kolejnosc stala, ale wymieszana (nadwyzka trafia do podpoziomu B1.1, B2.1...,
+  // wiec alfabet dzielilby slowa wedlug pierwszej litery)
+  const mix = (w) => crypto.createHash('md5').update(w.headword).digest('hex')
+  missing.sort((a, b) => Number(b.basic) - Number(a.basic) || mix(a).localeCompare(mix(b)))
   fs.mkdirSync(dir, { recursive: true })
   let files = 0
   for (let i = 0; i < missing.length; i += Number(size)) {
@@ -95,7 +102,18 @@ function parseRows(files, categories) {
   return { rows, errors, skipped }
 }
 
+/** Doprecyzowanie w nawiasie: dwa rozne = rozne znaczenia (luk (bron) / luk (w budowli)). */
+const note = (text) => text.match(/\(([^)]*)\)/)?.[1] ?? ''
+
 const same = (a, b) => a.toLowerCase().replace(/'/g, '’') === b.toLowerCase().replace(/'/g, '’')
+
+/** Pelny poziom (LEVEL_SIZE slow) - nastepny podpoziom; ostatni bierze reszte. */
+function placeLevel(level, count) {
+  const chain = OVERFLOW[level] ?? [level]
+  const target = chain.find((l) => (count[l] ?? 0) < LEVEL_SIZE) ?? chain.at(-1)
+  count[target] = (count[target] ?? 0) + 1
+  return target
+}
 
 function cmdImport(set, args) {
   const write = args.includes('--write')
@@ -107,6 +125,8 @@ function cmdImport(set, args) {
   errors.forEach((e) => console.log(e))
   const fatal = errors.filter((e) => !e.includes('[uwaga]')).length
 
+  const count = {}
+  concepts.forEach((c) => { count[c.level] = (count[c.level] ?? 0) + 1 })
   const known = [...concepts]
   const accepted = []
   const dup = []
@@ -123,14 +143,17 @@ function cmdImport(set, args) {
     }
     // angielski synonim istniejacego slowa (bike / bicycle): ten sam tekst PL, wiec w kursach ES i FR to ta sama
     // karta (kurs ja pominie), a w angielskim - nowe slowo
-    const twin = known.find((c) => same(c.es, r.es) && same(c.fr, r.fr) && variants(c.pl).some((v) => variants(r.pl).includes(v)))
+    const twin = known.find((c) => same(c.es, r.es) && same(c.fr, r.fr) && variants(c.pl).some((v) => variants(r.pl).includes(v))
+      && !(note(c.pl) && note(r.pl) && note(c.pl) !== note(r.pl)))
     if (twin && twin.pl !== r.pl) {
       unified.push(`${r.en}: ${r.pl} -> ${twin.pl}`)
       r.pl = twin.pl
     }
+    r.level = placeLevel(r.level, count)
     accepted.push(r)
     known.push(r)
   }
+  console.log(`Poziomy po imporcie: ${Object.entries(count).sort().map(([l, n]) => `${l} ${n}`).join(', ')}`)
   console.log(`Wierszy ${rows.length}: nowe ${accepted.length}, juz sa ${dup.length}, ponad limit ${over.length}; pominiete przez wykonawce ${skipped.length}; bledy ${fatal}`)
   if (dup.length) console.log(`Juz sa:\n  ${dup.join('\n  ')}`)
   if (unified.length) console.log(`Ujednolicony PL (synonim EN): ${unified.length}\n  ${unified.join('\n  ')}`)

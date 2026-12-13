@@ -5,6 +5,11 @@ import { PageBar } from '../components/layout/SessionBar'
 // Uznanie autorstwa wymagane licencjami danych i glosow (aktualizuj przy dodaniu nowego zrodla)
 const SOURCES = [
   {
+    title: 'Zestaw słownictwa (PL, EN, ES, FR)',
+    text: 'Pojęcia z tłumaczeniami opracowane dla MojeLingo, udostępniane na licencji Creative Commons BY-SA 4.0 (także komercyjnie, z podaniem autorstwa i na tych samych warunkach).',
+    link: 'https://creativecommons.org/licenses/by-sa/4.0/deed.pl',
+  },
+  {
     title: 'Poziomy słów (A1–B2)',
     text: 'The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies (Tono Laboratory).',
     link: 'http://www.cefr-j.org/',

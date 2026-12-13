@@ -42,7 +42,7 @@ function DeckRow({ course, deck, mode, stats, full, pinned, onTogglePin }) {
       <div className="deck-line">
         <button className="deck-main" onClick={() => open(null)}>
           <span className="deck-title">
-            <strong>{deck.title}{deck.level && <span className="level">{deck.level}</span>}</strong>
+            <strong>{deck.title}{deck.level && deck.level !== deck.title && <span className="level">{deck.level}</span>}</strong>
             <small>{collector ? `${plural(deck.parts.length, 'talia', 'talie', 'talii')} · ${size}` : size}</small>
           </span>
           {MODES[mode].boxes && stats && (

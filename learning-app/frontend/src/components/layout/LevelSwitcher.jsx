@@ -28,8 +28,8 @@ export default function LevelSwitcher({ levels, current, onSelect }) {
               onClick={() => select(l.level)}>
               <span className="course-row-icon level-code">{l.level}</span>
               <span className="course-row-text">
-                <strong>{l.name}</strong>
-                <small>ukończone {l.done} z {plural(l.total, 'lekcja', 'lekcje', 'lekcji')}</small>
+                {l.name !== l.level && <strong>{l.name}</strong>}
+                <small>ukończone {l.done} z {l.total} lekcji</small>
               </span>
               {l.level === current && <span className="course-row-check">✓</span>}
             </button>

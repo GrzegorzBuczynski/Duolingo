@@ -14,7 +14,7 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 ## Stan (2026-12-13)
 
 Gotowe i w gicie (gałąź `refactor/frontend-backend-split`): fiszki/pary/wpisywanie z kontenerami, kolektory
-z poziomami (Podstawy A1, Rozszerzenie A2, Więcej słów B1), **ścieżki z etapami A1…C2** generowane z kolektorów
+z poziomami (Podstawy A1, Rozszerzenie A2, Więcej słów B1, B1.1, B2, B2.1, B2.2; ok. 6900 pojęć), **ścieżki z etapami A1…C2** generowane z kolektorów
 (`content/LevelPath.java`), opowieści z poziomem (po 10 w każdym kursie językowym) i Słuchanie, konta i logowanie (V7),
 ustawienia na koncie (V8), reset postępu kursu, PWA, produkcja w Dockerze (RPi/VPS, `docs/wdrozenie.md`),
 własne nagrania wszystkich kursów (FR/ES — Piper, EN — Windows; `tools/tts.js`).
