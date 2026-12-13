@@ -102,6 +102,7 @@ GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
 GET    /api/courses/{c}/stories/{s}                → opowieść (adresy nagrań z prefiksem media)
 GET    /api/users/me                               → {username, lastCourseId, startedCourses}
 PUT    /api/users/me/last-course                   → zapis ostatniego kursu
+PUT    /api/users/me/password {currentPassword, newPassword} → zmiana hasła (wylogowuje inne sesje konta)
 GET    /api/users/me/preferences | PUT             → ustawienia i przypięte talie konta (JSON, 204 = brak)
 GET    /api/invites | POST {count, days, note}       → kody zaproszeń (tylko OWNER; POST zwraca jawne kody raz)
 DELETE /api/invites/{id}                           → unieważnienie niewykorzystanego kodu

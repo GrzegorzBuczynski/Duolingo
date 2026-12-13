@@ -96,6 +96,28 @@ public class AuthService {
         return saved;
     }
 
+    /** Zmiana hasla zalogowanego konta - wymaga dotychczasowego (przejeta, otwarta sesja to za malo). */
+    @Transactional
+    public void changePassword(User user, String currentPassword, String newPassword) {
+        if (currentPassword == null || user.getPasswordHash() == null
+                || !passwordEncoder.matches(currentPassword, user.getPasswordHash())) {
+            throw new WrongPasswordException();
+        }
+        validatePassword(newPassword);
+        if (newPassword.equals(currentPassword)) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nowe hasło jest takie samo jak obecne");
+        }
+        user.setPasswordHash(passwordEncoder.encode(newPassword));
+        userRepository.save(user);
+    }
+
+    /** Zle obecne haslo (liczone do blokady prob); 400, bo 401 oznacza dla frontendu wygasla sesje. */
+    public static class WrongPasswordException extends ResponseStatusException {
+        public WrongPasswordException() {
+            super(HttpStatus.BAD_REQUEST, "Obecne hasło jest nieprawidłowe");
+        }
+    }
+
     /** Kod zaproszenia nieprawidlowy, wykorzystany, uniewazniony albo wygasly (liczone do blokady prob). */
     public static class InvalidInviteException extends ResponseStatusException {
         public InvalidInviteException() {

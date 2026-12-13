@@ -133,6 +133,8 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   generator (ile, ważność w dniach — puste = bez terminu, notatka „dla kogo”), nowe kody widoczne **tylko raz** (Kopiuj),
   lista kodów (początek kodu, status: aktywny / wykorzystany przez… / wygasł / unieważniony) i „Unieważnij”.
 - Sesja trwa 30 dni; wygasła sesja (401) przenosi na `/login`. „Wyloguj” w Profilu.
+- Profil › „Zmiana hasła” (`pages/PasswordPage.jsx`, `PUT /api/users/me/password`): obecne hasło + nowe dwa razy; pozostałe
+  urządzenia konta są wylogowywane, po 5 złych próbach minuta blokady.
 - Profil › „Aplikacja na pulpicie”: instalacja PWA (ikona na pulpicie / ekranie głównym, okno bez paska adresu) —
   przycisk w Chrome/Edge/Brave na Androidzie i Windows, instrukcja dla iOS; wymaga HTTPS albo localhost
   (`components/layout/InstallApp.jsx`, `state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`).

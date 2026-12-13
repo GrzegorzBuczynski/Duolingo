@@ -174,4 +174,23 @@ class AuthServiceTest {
         assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "krotkie", false, null)));
         assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "ą".repeat(37), false, null)));
     }
+
+    @Test
+    void passwordChangeNeedsCurrentPassword() {
+        User user = new User();
+        user.setPasswordHash(encoder.encode("stare-haslo"));
+        AuthService auth = service(true, true);
+
+        assertThrows(AuthService.WrongPasswordException.class,
+                () -> auth.changePassword(user, "zle-haslo", "nowe-haslo"));
+        assertThrows(AuthService.WrongPasswordException.class, () -> auth.changePassword(user, null, "nowe-haslo"));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.changePassword(user, "stare-haslo", "krotkie")));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.changePassword(user, "stare-haslo", "stare-haslo")));
+        assertTrue(encoder.matches("stare-haslo", user.getPasswordHash()));
+        verify(repo, never()).save(any());
+
+        auth.changePassword(user, "stare-haslo", "nowe-haslo");
+        assertTrue(encoder.matches("nowe-haslo", user.getPasswordHash()));
+        verify(repo).save(user);
+    }
 }

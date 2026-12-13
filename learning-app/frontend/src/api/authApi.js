@@ -20,6 +20,11 @@ export async function register(username, password, claimDemo, inviteCode) {
   return res.data
 }
 
+/** Po zmianie serwer wylogowuje pozostale urzadzenia tego konta. */
+export async function changePassword(currentPassword, newPassword) {
+  await apiClient.put('/users/me/password', { currentPassword, newPassword })
+}
+
 export async function logout() {
   await apiClient.post('/auth/logout')
 }
