@@ -138,7 +138,8 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 - Profil › „Zmiana hasła” (`pages/PasswordPage.jsx`, `PUT /api/users/me/password`): obecne hasło + nowe dwa razy; pozostałe
   urządzenia konta są wylogowywane, po 5 złych próbach minuta blokady.
 - Profil › „Aplikacja na pulpicie”: instalacja PWA (ikona na pulpicie / ekranie głównym, okno bez paska adresu) —
-  przycisk w Chrome/Edge/Brave na Androidzie i Windows, instrukcja dla iOS; wymaga HTTPS albo localhost
+  przycisk w Chrome/Edge/Brave na Androidzie i Windows, instrukcja dla iOS; wymaga HTTPS albo localhost;
+  na serwerze z własnym certyfikatem (`Caddyfile.lan`) także „Pobierz certyfikat” i „Otwórz HTTPS” (`LanCertificate.jsx`)
   (`components/layout/InstallApp.jsx`, `state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`).
 - Kod: `pages/Login.jsx`, `api/authApi.js`, `api/client.js` (CSRF i przekierowanie na 401).
 

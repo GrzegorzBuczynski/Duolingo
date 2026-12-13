@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { canPrompt, isIOS, isStandalone, onInstallChange, promptInstall } from '../../state/install'
+import LanCertificate from './LanCertificate'
 
 /**
  * Ikona na pulpicie / ekranie glownym i okno bez paska adresu (PWA).
@@ -22,16 +23,22 @@ export default function InstallApp() {
   }
   if (isIOS()) {
     return (
-      <p className="hint">
-        W Safari dotknij <strong>Udostępnij</strong> (kwadrat ze strzałką), potem <strong>Do ekranu początkowego</strong>.
-      </p>
+      <>
+        <p className="hint">
+          W Safari dotknij <strong>Udostępnij</strong> (kwadrat ze strzałką), potem <strong>Do ekranu początkowego</strong>.
+        </p>
+        <LanCertificate />
+      </>
     )
   }
   return (
-    <p className="hint">
-      {window.isSecureContext
-        ? 'Przeglądarka nie proponuje teraz instalacji. W Chrome, Edge lub Brave użyj menu (⋮ albo ≡) → „Zainstaluj MojeLingo” / „Zainstaluj aplikację”, na telefonie „Dodaj do ekranu głównego”.'
-        : 'Instalacja wymaga połączenia przez HTTPS (adres zaczynający się od https://) albo localhost.'}
-    </p>
+    <>
+      <p className="hint">
+        {window.isSecureContext
+          ? 'Przeglądarka nie proponuje teraz instalacji. W Chrome, Edge lub Brave użyj menu (⋮ albo ≡) → „Zainstaluj MojeLingo” / „Zainstaluj aplikację”, na telefonie „Dodaj do ekranu głównego”.'
+          : 'Instalacja wymaga połączenia przez HTTPS (adres zaczynający się od https://) albo localhost.'}
+      </p>
+      <LanCertificate />
+    </>
   )
 }
