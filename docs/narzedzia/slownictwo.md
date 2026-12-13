@@ -45,6 +45,7 @@ s1e0404|czy (w pytaniu)|question particle|-|est-ce que|A2
 |kot|cat|el gato|le chat|                                      ← nowe pojęcie: puste ID i poziom
 ```
 
+- EN: czasowniki w bezokoliczniku z „to” (`to be`, `to begin, to start`), modalne bez (`can`).
 - ES/FR: tekst albo `-` — brak odpowiednika (pojęcie nie trafi do kursów z tym językiem). PL i EN są wymagane.
 - **Puste ID** → `build` nada kolejne wolne (`s1n0001`, `s1n0002`…) i **zapisze je w tabeli**.
 - **POZIOM** (A1…C2, wymagany): `node tools/levels.js fill <zestaw>` wpisuje poziom z list CEFR-J (A1–B2) i Octanove

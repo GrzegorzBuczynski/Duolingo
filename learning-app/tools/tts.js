@@ -132,16 +132,17 @@ function listVoices() {
 }
 
 // Pojedyncze slowa i krotkie hasla (bez znaku konca zdania): glos angielski ma duzy losowy rozrzut dlugosci glosek
-// i polykal poczatki ("she" brzmialo jak "he") - dla nich stala dlugosc, wolniej i z kropka. `tag` wchodzi do nazwy
+// i polykal poczatki ("she" brzmialo jak "he") - dla nich stala dlugosc, wolniej i z kropka, a gdy slowo wyjdzie rozciagniete - z przecinkiem
+// albo wykrzyknikiem (tts_piper.py). `tag` wchodzi do nazwy
 // pliku: nowe ustawienia = nowe nazwy (przegladarki trzymaja nagrania w pamieci przez rok).
-const PIPER_SHORT = { en: { tag: 'slowo1', suffix: '.', lengthScale: 1.1, noiseScale: 0.3, noiseW: 0 } }
+const PIPER_SHORT = { en: { tag: 'slowo1', endings: ['.', ',', '!'], lengthScale: 1.1, noiseScale: 0.3, noiseW: 0 } }
 const shortConfig = (voice, lang, item) => (
   voice.startsWith(PIPER_PREFIX) && !/[.!?…]$/.test(item.text) ? PIPER_SHORT[lang] : null
 )
 const piperJob = (voice, lang, item) => {
   const short = shortConfig(voice, lang, item)
   const job = { text: item.text, model: piperModel(voice), lengthScale: PIPER_LENGTH[item.rate] ?? 1.0, out: item.wav }
-  return short ? { ...job, text: item.text + short.suffix, lengthScale: job.lengthScale * short.lengthScale, noiseScale: short.noiseScale, noiseW: short.noiseW } : job
+  return short ? { ...job, endings: short.endings, lengthScale: job.lengthScale * short.lengthScale, noiseScale: short.noiseScale, noiseW: short.noiseW } : job
 }
 
 const piperModel = (voice) => path.join(PIPER_DIR, voice.slice(PIPER_PREFIX.length) + '.onnx')
@@ -162,6 +163,7 @@ const NO_VOICE = (lang) => `[BRAK GLOSU] ${lang}: dodaj glos Piper (PIPER_VOICES
 
 function runPiper(jobsFile) {
   const res = spawnSync(PYTHON, [path.join(__dirname, 'tts_piper.py'), jobsFile], { encoding: 'utf8' })
+  ;(res.stdout || '').split(/\r?\n/).filter((l) => l.startsWith('[UWAGA]')).forEach((l) => console.log('  ' + l))
   if (res.status !== 0) fail('Piper: ' + (res.stderr || res.stdout || 'nieznany blad (pip install piper-tts)').trim())
 }
 

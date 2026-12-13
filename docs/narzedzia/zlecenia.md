@@ -39,7 +39,7 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
 
 - Wejście: lista haseł EN z CEFR-J (poziom, część mowy) spoza zestawu (`tools/levels.js` + filtr), partie po ok. 100.
 - Wyjście: wiersze tabeli `|PL|EN|ES|FR|POZIOM|KATEGORIA` (puste ID — nada je `vocab.js build`), rzeczowniki
-  hiszpańskie i francuskie z rodzajnikiem (`el/la`, `le/la/l'`), czasowniki w bezokoliczniku, EN jak na liście CEFR-J,
+  hiszpańskie i francuskie z rodzajnikiem (`el/la`, `le/la/l'`), czasowniki w bezokoliczniku (angielskie z „to”), EN poza tym jak na liście CEFR-J,
   kategoria z istniejących 50 (`#NN`) albo propozycja nowej.
 - Narzędzie: `node tools/vocab_batch.js export <zestaw> <poziom> <katalog> [rozmiar]` (brakujące hasła w plikach po 125,
   najpierw z list podstawowych) → zlecenie (`files`: hasła, lista kategorii, wzór wierszy) → korekta językowa →

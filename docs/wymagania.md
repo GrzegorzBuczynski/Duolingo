@@ -44,6 +44,7 @@
 ## Treść: słowa ([narzedzia/datasety.md](narzedzia/datasety.md))
 
 - Poziomy CEFR A1–B2 (C1/C2 odłożone), ok. 1000 słów na zestaw; nadmiar B1 → B1.1, B2 → B2.1, B2.2.
+- Angielskie czasowniki na kartach z „to” (`to be`, `to book`); wyjątek: czasowniki modalne (`can`). Wpisywanie zalicza też bez „to”.
 - Duplikat = identyczna cała karta, nie samo słowo. ID słów i kart nigdy się nie zmieniają (postęp użytkowników).
 
 ## Treść: opowieści z puli słów ([narzedzia/zlecenia.md](narzedzia/zlecenia.md#e-opowieści-z-puli-słów-automat))
@@ -78,11 +79,11 @@
 - Rejestracja za jednorazowym kodem od właściciela; zmiana hasła; reset postępu tylko bieżącego kursu.
 - Ustawienia i wybory użytkownika zapisane na koncie, nie w przeglądarce.
 - Pasmo nauki z tygodniem i zamrożeniami jak w Duolingo.
+- Uwagi użytkowników: w Profilu pole do 400 znaków na osobę. Na ekranach nauki przycisk z robakiem: błąd interfejsu, błąd
+  wymowy, literówka albo własny tekst do 100 znaków; zgłoszenie trafia do uwag tej osoby i samo zapisuje miejsce
+  (kurs, lekcja, zadanie, nagranie, ekran, wersja). Właściciel widzi wszystkie w Profil › Zgłoszenia.
 - Narzędzie `delegate` zapisuje tylko wewnątrz repozytorium; nie wysyłamy kluczy ani plików `.env`.
 
 ## Zaplanowane
 
-- Uwagi użytkowników: w Profilu pole na 300–400 znaków na osobę. W zadaniach przycisk z robakiem: błąd interfejsu, błąd
-  wymowy, literówka albo własny tekst do 100 znaków; zgłoszenie trafia do tych samych uwag i samo zapisuje miejsce
-  (kurs, lekcja, zadanie, ekran).
 - Słowa i opowieści C1/C2.
