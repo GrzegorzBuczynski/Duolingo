@@ -25,7 +25,7 @@ import com.mojelingo.user.User;
  * zapis XXXX-XXXX-XXXX (~59 bitow losowosci, SecureRandom). W bazie tylko SHA-256 kodu - jawny kod widzi
  * wlasciciel raz, przy tworzeniu. Wpisany kod: wielkosc liter, spacje i minusy bez znaczenia.
  * Wymog kodu przy rejestracji wlacza i wylacza wlasciciel (app_settings "invite_required"); dopoki go nie ustawi -
- * wartosc z app.auth.invite-required (domyslnie wylaczony).
+ * wartosc z app.auth.invite-required (domyslnie wlaczony).
  */
 @Service
 public class InviteService {
@@ -48,7 +48,7 @@ public class InviteService {
     private final SecureRandom random = new SecureRandom();
 
     public InviteService(InviteCodeRepository repository, AppSettingRepository settings, Clock clock,
-            @Value("${app.auth.invite-required:false}") boolean requiredByDefault) {
+            @Value("${app.auth.invite-required:true}") boolean requiredByDefault) {
         this.repository = repository;
         this.settings = settings;
         this.clock = clock;

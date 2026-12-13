@@ -126,7 +126,7 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   „Kod zaproszenia” (`status.inviteRequired`). Kod jest jednorazowy (`XXXX-XXXX-XXXX`, wielkość liter, spacje i minusy
   bez znaczenia) i zużywa się razem z założeniem konta. Nie dotyczy pierwszego konta czystej instalacji ani przejęcia
   konta demo. Po 5 złych kodach z jednego adresu — minuta blokady.
-- Profil › „Kody zaproszeń” (tylko właściciel, `pages/InvitesPage.jsx`): przełącznik wymogu kodu (domyślnie wyłączony),
+- Profil › „Kody zaproszeń” (tylko właściciel, `pages/InvitesPage.jsx`): przełącznik wymogu kodu (domyślnie włączony),
   generator (ile, ważność w dniach — puste = bez terminu, notatka „dla kogo”), nowe kody widoczne **tylko raz** (Kopiuj),
   lista kodów (początek kodu, status: aktywny / wykorzystany przez… / wygasł / unieważniony) i „Unieważnij”.
 - Sesja trwa 30 dni; wygasła sesja (401) przenosi na `/login`. „Wyloguj” w Profilu.

@@ -46,6 +46,6 @@ app:
     # Nowe konto tylko z jednorazowym kodem zaproszenia (wlasciciel generuje je w Profilu); nie dotyczy pierwszego
     # konta czystej instalacji i przejecia konta demo. Wartosc startowa - wlasciciel przelacza to w aplikacji
     # (Profil > Kody zaproszen) i jego wybor ma pierwszenstwo.
-    invite-required: ${APP_INVITE_REQUIRED:false}
+    invite-required: ${APP_INVITE_REQUIRED:true}
     # Pierwsza rejestracja moze przejac konto "demo" (postep sprzed logowania) - staje sie wlascicielem (OWNER)
     claim-demo: ${APP_CLAIM_DEMO:true}
