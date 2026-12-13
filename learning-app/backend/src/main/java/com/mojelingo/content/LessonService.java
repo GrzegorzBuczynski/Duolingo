@@ -1,12 +1,16 @@
 package com.mojelingo.content;
 
+import java.util.HashMap;
+import java.util.Map;
 import java.util.Random;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
 import com.mojelingo.content.dto.CourseDto;
+import com.mojelingo.content.dto.LessonAudioDto;
 import com.mojelingo.content.dto.LessonDto;
 import com.mojelingo.content.dto.LessonSummary;
 
@@ -15,11 +19,25 @@ public class LessonService {
 
     private final ContentService contentService;
     private final JsonLoader jsonLoader;
+    private final String mediaBaseUrl;
     private final Random random = new Random();
 
-    public LessonService(ContentService contentService, JsonLoader jsonLoader) {
+    public LessonService(ContentService contentService, JsonLoader jsonLoader,
+            @Value("${app.media-base-url:/media/}") String mediaBaseUrl) {
         this.contentService = contentService;
         this.jsonLoader = jsonLoader;
+        this.mediaBaseUrl = mediaBaseUrl;
+    }
+
+    /** Nagrania lekcji z plikow kursu: obcy tekst -> adres (pusto, gdy kurs ich nie ma). */
+    private Map<String, String> recordings(String courseId) {
+        String file = ContentService.path(courseId, "lesson-audio.json");
+        if (!jsonLoader.exists(file)) {
+            return Map.of();
+        }
+        Map<String, String> urls = new HashMap<>();
+        jsonLoader.read(file, LessonAudioDto.class).texts().forEach((text, path) -> urls.put(text, mediaBaseUrl + path));
+        return urls;
     }
 
     /** Lekcja z pliku, zdaniowa (SentenceLessons) albo generowana z kart etapu (LevelPath); opowiesc ze sciezki ma osobny adres. */
@@ -29,7 +47,8 @@ public class LessonService {
                 .filter(l -> !LevelPath.STORY.equals(l.kind()))
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Lekcja nie istnieje"));
         if (summary.file() != null) {
-            return jsonLoader.read(ContentService.path(courseId, summary.file()), LessonDto.class);
+            LessonDto lesson = jsonLoader.read(ContentService.path(courseId, summary.file()), LessonDto.class);
+            return LessonAudio.apply(lesson, recordings(courseId), course.lang());
         }
         SentenceLessons.Lesson sentences = contentService.sentenceLesson(courseId, lessonId);
         if (sentences != null) {

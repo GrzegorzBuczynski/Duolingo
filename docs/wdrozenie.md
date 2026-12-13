@@ -58,6 +58,17 @@ działać — wtedy adres IP.
 Przeglądarki pozwalają zainstalować aplikację tylko przez HTTPS. W sieci lokalnej nie ma publicznego certyfikatu,
 więc Caddy wystawia własny:
 
+**Zalecane (tak działa RPi właściciela): HTTP i HTTPS obok siebie, własny certyfikat.**
+
+1. `learning-app/infra/rpi/cert-lan.sh mojelingo.local <adres-IP-rpi>` — certyfikat tylko dla tej nazwy i IP, klucz urzędu
+   jest od razu kasowany. Ważny ok. 2 lata; zmiana IP albo odnowienie = nowy certyfikat na telefonach.
+2. W `infra/.env`: `CADDYFILE=Caddyfile.lan`, `HTTP_PORT=127.0.0.1:8081`, `SESSION_COOKIE_SECURE=false` (działa też HTTP).
+3. `sudo learning-app/infra/rpi/install.sh --https`.
+4. Telefon: pobierz `http://mojelingo.local/mojelingo-ca.crt` i zainstaluj (punkt 3 niżej), potem wejdź na
+   `https://mojelingo.local/` i zainstaluj aplikację.
+
+Wariant z urzędem Caddy (tylko HTTPS; klucz urzędu zostaje na serwerze):
+
 1. W `infra/.env`: `SITE_ADDRESS=https://<adres-IP-rpi>`, `CADDY_TLS=tls internal`, `HTTP_PORT=127.0.0.1:8081`,
    `SESSION_COOKIE_SECURE=true`.
 2. `sudo learning-app/infra/rpi/install.sh --https` (albo `make deploy HTTPS=1`).

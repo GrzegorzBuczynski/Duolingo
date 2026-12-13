@@ -11,6 +11,7 @@
  *   node tools/tts.js stories [kurs] [--force] - nagrania brakujacych zdan i slow; --force nagrywa od nowa
  *   node tools/tts.js cards <kurs> [--force]   - nagrania kart kursu (tyl, a przod gdy nie jest po polsku)
  *   node tools/tts.js sentences [--force]      - nagrania zdan lekcji sciezki (content/sentences, EN/ES/FR)
+ *   node tools/tts.js lessons <kurs> [--force] - nagrania obcych slow lekcji z plikow (content/<kurs>/lesson-audio.json)
  * Kopie nagran trafiaja tez do data/<kurs>/tts/ (zrodla, poza gitem).
  */
 const fs = require('fs')
@@ -338,6 +339,37 @@ function cmdSentences(force) {
   }
 }
 
+/**
+ * Obce slowa pytania lekcji z pliku: prawe strony par, odpowiedzi "Jak jest '...'?", slowo do odsluchania.
+ * Pytania gramatyczne i "Co znaczy" (odpowiedzi po polsku) - bez nagran.
+ */
+function lessonTexts(q) {
+  if (q.type === 'matching') return q.pairs.map((p) => p[1])
+  if (q.type === 'multiple_choice' && /^Jak jest /.test(q.question)) return q.options
+  if (q.type === 'listening') return [q.word]
+  return []
+}
+
+/** Nagrania lekcji z plikow: tekst -> plik w content/<kurs>/lesson-audio.json (dokleja je LessonService). */
+function cmdLessons(kurs, force) {
+  if (!kurs) fail('Podaj kurs, np. node tools/tts.js lessons english')
+  courseIds(kurs)
+  const dir = path.join(CONTENT_DIR, kurs)
+  const course = JSON.parse(fs.readFileSync(path.join(dir, 'course.json'), 'utf8'))
+  const voice = voiceFor(course.lang)
+  if (!voice) fail(NO_VOICE(course.lang))
+  const texts = new Set()
+  for (const lesson of (course.path || []).flatMap((u) => u.lessons).filter((l) => l.file)) {
+    JSON.parse(fs.readFileSync(path.join(dir, lesson.file), 'utf8')).questions.flatMap(lessonTexts).forEach((t) => texts.add(t))
+  }
+  const audio = {}
+  const items = [...texts].sort().map((text) => ({ text, rate: RATE_NORMAL, set: (p) => { audio[text] = p } }))
+  const r = synthesize(items, voice, course.lang, force, path.join(DATA_DIR, kurs, 'tts'))
+  const sorted = Object.fromEntries(Object.keys(audio).sort().map((k) => [k, audio[k]]))
+  fs.writeFileSync(path.join(dir, 'lesson-audio.json'), JSON.stringify({ texts: sorted }, null, 1) + '\n', 'utf8')
+  console.log(`${kurs}: lekcje z plikow - nowe ${r.created}, z pamieci ${r.cached}`)
+}
+
 function main() {
   const [cmd, ...rest] = process.argv.slice(2)
   const force = rest.includes('--force')
@@ -350,10 +382,11 @@ function main() {
   }
   else if (cmd === 'check') process.exitCode = checkAll(kurs).total > 0 ? 1 : 0
   else if (cmd === 'stories') cmdStories(kurs, force)
+  else if (cmd === 'lessons') cmdLessons(kurs, force)
   else if (cmd === 'sentences') cmdSentences(force)
   else if (cmd === 'cards') cmdCards(kurs, force)
   else {
-    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force]')
+    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force] | lessons <kurs> [--force]')
     process.exitCode = 1
   }
 }

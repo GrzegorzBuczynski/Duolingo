@@ -1,0 +1,27 @@
+# Siec lokalna: HTTPS z wlasnym certyfikatem (rpi/cert-lan.sh) obok zwyklego HTTP. Wybor pliku: CADDYFILE w infra/.env.
+# http://<adres>/mojelingo-ca.crt - certyfikat do zainstalowania na telefonie (tylko czesc publiczna).
+{
+	auto_https off
+	admin off
+}
+
+(app) {
+	encode gzip
+	reverse_proxy frontend:80
+}
+
+:80 {
+	handle /mojelingo-ca.crt {
+		root * /etc/caddy/public
+		header Content-Type application/x-x509-ca-cert
+		file_server
+	}
+	handle {
+		import app
+	}
+}
+
+:443 {
+	tls /etc/caddy/certs/server.crt /etc/caddy/certs/server.key
+	import app
+}
