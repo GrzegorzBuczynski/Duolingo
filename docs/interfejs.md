@@ -120,6 +120,7 @@ Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 | Maksimum kontenera 1 | 20 (1–100) | do ilu kart kontener 1 jest dopełniany nowymi na starcie przebiegu; − / + co 5 albo wpisanie wartości |
 | Następna karta pokazuje stronę, którą oglądałeś | wył. | po odpowiedzi kolejna karta nie wraca do przodu |
 | Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
+| Aplikacja na ekranie głównym | — | instalacja PWA: przycisk (Chrome/Edge na Androidzie i Windows), instrukcja dla iOS; wymaga HTTPS albo localhost (`state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`) |
 | Dane: Eksport / Import / Reset postępu lekcji | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem (nie dotyczy fiszek) |
 
 ## Co jest zapisywane w przeglądarce

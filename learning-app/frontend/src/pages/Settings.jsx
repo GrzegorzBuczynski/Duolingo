@@ -7,6 +7,7 @@ import { CAPACITY_MAX, CAPACITY_MIN, QUESTION_TYPES, clampCapacity, loadSettings
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import Sheet from '../components/layout/Sheet'
+import InstallApp from '../components/layout/InstallApp'
 
 function Toggle({ id, label, checked, onChange }) {
   return (
@@ -114,6 +115,11 @@ export default function Settings() {
             checked={settings.keepFlippedSide} onChange={(on) => patch({ keepFlippedSide: on })} />
           <Toggle id="autoplay" label="Odtwarzaj nagranie po odwróceniu karty"
             checked={settings.autoplayAudio} onChange={(on) => patch({ autoplayAudio: on })} />
+        </section>
+
+        <section className="settings-group">
+          <h2>Aplikacja na ekranie głównym</h2>
+          <InstallApp />
         </section>
 
         <section className="settings-group">
