@@ -16,7 +16,7 @@ export default function InstallApp() {
     return (
       <>
         <button className="btn primary" onClick={() => promptInstall().then(setDone)}>Zainstaluj aplikację</button>
-        <p className="hint">Doda ikonę na pulpit / ekran główny; aplikacja otworzy się w oknie bez paska adresu.</p>
+        <p className="hint">Doda ikonę na pulpit / ekran główny.</p>
       </>
     )
   }
