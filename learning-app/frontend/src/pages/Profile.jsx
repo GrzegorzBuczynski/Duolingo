@@ -34,6 +34,11 @@ export default function Profile() {
             <small>typy zadań, fiszki, eksport danych</small>
             <span className="chev" aria-hidden="true">›</span>
           </Link>
+          <Link className="menu-item" to="/profile/sources">
+            <span>Źródła i licencje</span>
+            <small>skąd są poziomy słów i głosy nagrań</small>
+            <span className="chev" aria-hidden="true">›</span>
+          </Link>
           {me?.role === 'OWNER' && (
             <Link className="menu-item" to="/profile/invites">
               <span>Kody zaproszeń</span>

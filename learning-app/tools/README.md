@@ -5,6 +5,7 @@ Dokumentacja: [`docs/narzedzia/`](../../docs/narzedzia/README.md)
 ```bash
 cd learning-app
 node tools/vocab.js build slownictwo_1 && node tools/vocab.js check           # zestaw slownictwa
+node tools/levels.js fill slownictwo_1 && node tools/levels.js check slownictwo_1  # poziomy CEFR slow
 node tools/decks.js check                                                      # talie z plikow JSON
 node tools/course.js check                                                     # duplikaty w kursach, kolektory (bramka)
 node tools/course.js tracker                                                   # docs/tracker.md: co i ile ma kazdy kurs

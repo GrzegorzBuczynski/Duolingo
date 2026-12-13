@@ -1712,6 +1712,10 @@ button.box-btn:not(:disabled):hover {
   padding: 0 14px 12px;
 }
 
+.source-text a {
+  word-break: break-all;
+}
+
 .install-box {
   display: flex;
   flex-direction: column;

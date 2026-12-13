@@ -1,6 +1,6 @@
 /**
  * Narzedzie CLI do budowania i sprawdzania zestawow slownictwa (pojecia w wielu jezykach).
- * Zrodlo: tools/vocab/<set>.txt (tabela pojec z ID). Wynik: backend/src/main/resources/content/vocab/<set>.json -
+ * Zrodlo: tools/vocab/<set>.txt (tabela pojec z ID i poziomem CEFR; poziomy - tools/levels.js). Wynik: backend/src/main/resources/content/vocab/<set>.json -
  * z niego backend buduje talie dla par jezykow. Nagrania kart robi tools/tts.js (content/<kurs>/audio.json).
  *
  * Uzycie:
@@ -15,6 +15,7 @@ const SRC_DIR = path.join(__dirname, 'vocab')
 const OUT_DIR = path.join(__dirname, '..', 'backend', 'src', 'main', 'resources', 'content', 'vocab')
 
 const LANGS = ['pl', 'en', 'es', 'fr']
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 const SET_PREFIX = { slownictwo_1: 's1' }
 const ID_RE = /^[a-z0-9]+$/
 
@@ -37,7 +38,7 @@ function parseSource(set) {
     if (!raw || raw.startsWith('//')) return
     const fields = raw.split('|').map((s) => s.trim())
     if (raw.startsWith('#')) {
-      current = { line: i + 1, id: fields[0].slice(1), names: { pl: fields[1] || '', en: fields[2] || '', es: fields[3] || '', fr: fields[4] || '' } }
+      current = { line: i + 1, id: fields[0].slice(1), names: { pl: fields[1] || '', en: fields[2] || '', es: fields[3] || '', fr: fields[4] || '' }, level: fields[5] || '' }
       categories.push(current)
     } else {
       concepts.push({ line: i + 1, index: i, category: current, fields })
@@ -72,15 +73,15 @@ function build(set) {
   const assigned = []
   const outConcepts = []
   for (const c of concepts) {
-    if (c.fields.length !== 5) {
-      err(c.line, `oczekiwano 5 pol (ID|PL|EN|ES|FR), jest ${c.fields.length}`)
+    if (c.fields.length !== 6) {
+      err(c.line, `oczekiwano 6 pol (ID|PL|EN|ES|FR|POZIOM), jest ${c.fields.length}`)
       continue
     }
     if (!c.category) {
       err(c.line, 'pojecie przed pierwsza kategoria')
       continue
     }
-    let [id, pl, en, es, fr] = c.fields
+    let [id, pl, en, es, fr, level] = c.fields
     if (!id) {
       id = nextId()
       assigned.push({ c, id })
@@ -95,7 +96,12 @@ function build(set) {
     const text = { pl, en }
     if (es && es !== '-') text.es = es
     if (fr && fr !== '-') text.fr = fr
-    outConcepts.push({ id, category: c.category.id, text })
+    if (!LEVELS.includes(level)) err(c.line, `poziom "${level}" - oczekiwano ${LEVELS.join('/')} (node tools/levels.js fill)`)
+    outConcepts.push({ id, category: c.category.id, level, text })
+  }
+
+  for (const cat of categories) {
+    if (!LEVELS.includes(cat.level)) err(cat.line, `kategoria #${cat.id}: poziom domowy "${cat.level}" - oczekiwano ${LEVELS.join('/')}`)
   }
 
   if (errors.length > 0) {
@@ -115,15 +121,16 @@ function build(set) {
   const out = {
     id: set,
     languages: LANGS,
-    categories: categories.map((c) => ({ id: c.id, names: c.names })),
+    categories: categories.map((c) => ({ id: c.id, names: c.names, level: c.level })),
     concepts: outConcepts,
   }
   fs.mkdirSync(OUT_DIR, { recursive: true })
   const outFile = path.join(OUT_DIR, `${set}.json`)
   fs.writeFileSync(outFile, JSON.stringify(out, null, 1) + '\n')
   const count = (lang) => outConcepts.filter((c) => c.text[lang]).length
+  const perLevel = LEVELS.map((l) => `${l} ${outConcepts.filter((c) => c.level === l).length}`).join(', ')
   console.log(`[${set}] kategorie: ${out.categories.length} | pojecia: ${outConcepts.length}`
-    + ` | ${LANGS.map((l) => `${l} ${count(l)}`).join(', ')} -> ${path.relative(process.cwd(), outFile)}`)
+    + ` | ${LANGS.map((l) => `${l} ${count(l)}`).join(', ')} | poziomy: ${perLevel} -> ${path.relative(process.cwd(), outFile)}`)
 }
 
 function check() {

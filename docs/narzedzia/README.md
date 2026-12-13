@@ -15,6 +15,7 @@ node tools/<narzędzie>.js <komenda> [argumenty]
 | Narzędzie | Do czego | Dokumentacja |
 |---|---|---|
 | `tools/vocab.js` | `build` — buduje zestaw słownictwa (pojęcia w wielu językach, nadaje ID nowym); `check` | [slownictwo.md](slownictwo.md) |
+| `tools/levels.js` | `fill` / `check` — poziomy CEFR pojęć z list CEFR-J i Octanove | [slownictwo.md](slownictwo.md#format-tabeli-pojęć) |
 | `tools/decks.js` | `check`/`fix`/`add`/`remove` — talie fiszek z plików JSON | [talie.md](talie.md) |
 | `tools/tts.js` | `check` — słowniczki opowieści; `stories` — nagrania zdań i słów; `cards` — nagrania kart kursu (Piper / głos Windows) | [opowiesci.md](opowiesci.md) |
 | `tools/course.js` | `check` — duplikaty między podgrupami kursu, kolektory, limit 1000; `decks`; `dedupe` — scalanie z przeniesieniem postępu | [datasety.md](datasety.md) |
@@ -32,6 +33,7 @@ node tools/<narzędzie>.js <komenda> [argumenty]
 |---|---|---|
 | `data/<kurs>/tts/` | kopie nagrań kart i opowieści kursu (`index.json`: karta → tekst, plik) | nie |
 | `data/piper/` | modele głosów Piper | nie |
+| `data/zrodla/cefrj/` | listy CEFR-J i Octanove (poziomy słów) | nie |
 | `data/backups/` | kopie bazy (`pg_dump`) | nie |
 | `learning-app/media/<język>/tts/` | nagrania serwowane przez nginx (`<sha1>.m4a`) | nie |
 | `learning-app/tools/vocab/<zestaw>.txt` | tabela pojęć (źródło prawdy tłumaczeń) | **tak** |

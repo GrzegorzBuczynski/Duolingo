@@ -63,6 +63,7 @@ public class ContentService {
             }
             CardAudioDto ownAudio = cardAudio(courseId);
             List<DeckSummary> summaries = new ArrayList<>();
+            Map<String, String> vocabRefs = new HashMap<>(); // "zestaw/NN@B1" i "zestaw/NN" -> ID talii
             for (DeckSummary summary : raw.decks() == null ? List.<DeckSummary>of() : raw.decks()) {
                 DeckDto deck = withAudio(jsonLoader.read(path(courseId, summary.file()), DeckDto.class), ownAudio);
                 register(loadedDecks, summary.id(), deck);
@@ -72,14 +73,15 @@ public class ContentService {
                 for (VocabDeckBuilder.VocabDeck vd : VocabDeckBuilder.build(courseId, raw.sourceLang(), raw.lang(),
                         vocabSet(setId))) {
                     register(loadedDecks, vd.id(), withAudio(vd.deck(), ownAudio));
-                    summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size()));
+                    summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size(), null, vd.level()));
+                    vd.refs().forEach(r -> vocabRefs.put(r, vd.id()));
                 }
             }
             List<DeckSummary> allDecks = new ArrayList<>(); // kolektory na poczatku listy
             for (String name : raw.collectors() == null ? List.<String>of() : raw.collectors()) {
                 CollectorDto manifest = jsonLoader.read(CONTENT_DIR + "collectors/" + name + ".json",
                         CollectorDto.class);
-                List<String> parts = collectorParts(courseId, manifest, summaries);
+                List<String> parts = collectorParts(manifest, summaries, vocabRefs);
                 if (parts.isEmpty()) {
                     continue;
                 }
@@ -140,11 +142,18 @@ public class ContentService {
      * Podgrupy kolektora "<kurs>-<nazwa>", ktore kurs ma (pozostale pomijane); kolektor bez zadnej
      * podgrupy w kursie nie powstaje. "<zestaw>/<kategoria>" -> ID talii slownictwa "<kurs>-<zestaw>-<kategoria>".
      */
-    private static List<String> collectorParts(String courseId, CollectorDto manifest, List<DeckSummary> courseDecks) {
+    /**
+     * Talie kolektora: "zestaw/NN" - talia kategorii na poziomie kolektora (bez poziomu - domowa), inaczej ID talii
+     * z pliku. Czesci, ktorych kurs nie ma (albo kategoria bez slow tego poziomu), sa pomijane.
+     */
+    private static List<String> collectorParts(CollectorDto manifest, List<DeckSummary> courseDecks,
+            Map<String, String> vocabRefs) {
         List<String> owned = courseDecks.stream().map(DeckSummary::id).toList();
         return manifest.parts().stream()
-                .map(part -> part.contains("/") ? courseId + "-" + part.replace('/', '-') : part)
-                .filter(owned::contains)
+                .map(part -> part.contains("/")
+                        ? vocabRefs.get(manifest.level() == null ? part : part + "@" + manifest.level())
+                        : part)
+                .filter(id -> id != null && owned.contains(id))
                 .toList();
     }
 

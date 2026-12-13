@@ -20,6 +20,7 @@ const path = require('path')
 const { CONTENT_DIR, loadIndex } = require('./lib')
 
 const COLLECTOR_MAX = 1000
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 
@@ -49,7 +50,7 @@ function loadCourse(courseId) {
   for (const d of course.decks || []) {
     const file = path.join(CONTENT_DIR, courseId, d.file)
     const data = readJson(file)
-    subgroups.push({ id: d.id, ref: d.id, title: d.title, kind: 'plik', file, data, cards: data.cards || [] })
+    subgroups.push({ id: d.id, refs: [d.id], title: d.title, kind: 'plik', file, data, cards: data.cards || [] })
   }
   // jak VocabDeckBuilder: pojecie dajace w tej parze jezykow karte, ktora juz byla w kursie (ten sam tyl
   // i wspolny wariant przodu), jest pomijane - duplikaty liczone sa zawsze w obrebie jednego kursu
@@ -68,9 +69,19 @@ function loadCourse(courseId) {
           seenFronts.set(b, fronts)
           return true
         })
-        .map((c) => ({ id: c.id, front: c.text[course.sourceLang], back: c.text[course.lang] }))
-      if (!cards.length) continue
-      subgroups.push({ id: `${courseId}-${setId}-${cat.id}`, ref: `${setId}/${cat.id}`, title: cat.names.pl || cat.id, kind: 'slownictwo', cards })
+        .map((c) => ({ id: c.id, front: c.text[course.sourceLang], back: c.text[course.lang], level: c.level }))
+      // jak VocabDeckBuilder: talia na kategorie i poziom; poziom domowy kategorii - ID bez przyrostka
+      for (const level of LEVELS) {
+        const own = cards.filter((c) => c.level === level)
+        if (!own.length) continue
+        const home = level === cat.level
+        const ref = `${setId}/${cat.id}`
+        subgroups.push({
+          id: `${courseId}-${setId}-${cat.id}${home ? '' : '-' + level.toLowerCase()}`,
+          refs: home ? [`${ref}@${level}`, ref] : [`${ref}@${level}`],
+          level, title: cat.names.pl || cat.id, kind: 'slownictwo', cards: own,
+        })
+      }
     }
   }
   const collectors = []
@@ -84,7 +95,9 @@ function loadCourse(courseId) {
     const parts = []
     const skipped = []
     for (const ref of manifest.parts || []) {
-      const deck = subgroups.find((s) => s.ref === ref)
+      // "zestaw/NN" - talia kategorii na poziomie kolektora; ID talii z pliku - bez zmian
+      const key = ref.includes('/') && manifest.level ? `${ref}@${manifest.level}` : ref
+      const deck = subgroups.find((s) => s.refs.includes(key))
       if (deck) parts.push(deck)
       else skipped.push(ref)
     }
@@ -159,10 +172,11 @@ function check(onlyCourse, showAll) {
         err(`${courseId}: brak manifestu content/collectors/${col.name}.json`)
         continue
       }
-      if (!col.parts.length) warn(`${courseId}: kolektor ${col.name} nie ma w tym kursie zadnej podgrupy`)
+      // pusty kolektor poziomu (np. C2 przed dodaniem slow) to stan oczekiwany - backend go pomija
+      if (!col.parts.length && !col.level) warn(`${courseId}: kolektor ${col.name} nie ma w tym kursie zadnej podgrupy`)
       if (col.cards.length > COLLECTOR_MAX) err(`${courseId}: kolektor ${col.name} ma ${col.cards.length} kart (limit ${COLLECTOR_MAX})`)
       for (const part of col.parts) {
-        if (owner.has(part.id)) err(`${courseId}: podgrupa ${part.title} (${part.ref}) w kolektorach ${owner.get(part.id)} i ${col.name}`)
+        if (owner.has(part.id)) err(`${courseId}: podgrupa ${part.title} (${part.id}) w kolektorach ${owner.get(part.id)} i ${col.name}`)
         else owner.set(part.id, col.name)
       }
     }
@@ -202,7 +216,9 @@ function check(onlyCourse, showAll) {
       const name = f.replace(/\.json$/, '')
       if (!usedManifests.has(name)) warn(`manifest ${f} nie jest uzyty w zadnym course.json`)
       for (const ref of readJson(path.join(dir, f)).parts || []) {
-        if (!all.some((c) => c.subgroups.some((s) => s.ref === ref))) err(`manifest ${f}: podgrupa "${ref}" nie istnieje w zadnym kursie`)
+        // kategoria zestawu moze nie miec slow danego poziomu - wazne, ze istnieje (na jakimkolwiek poziomie)
+        const known = (s) => s.refs.some((r) => r === ref || r.startsWith(`${ref}@`))
+        if (!all.some((c) => c.subgroups.some(known))) err(`manifest ${f}: podgrupa "${ref}" nie istnieje w zadnym kursie`)
       }
     }
   }
@@ -214,13 +230,13 @@ function decks(courseId) {
   const c = loadCourse(courseId)
   for (const col of c.collectors) {
     console.log(`★ ${col.title} (${col.id}): ${col.cards.length} kart`)
-    col.parts.forEach((p) => console.log(`    ${p.title} (${p.ref}): ${p.cards.length}`))
+    col.parts.forEach((p) => console.log(`    ${p.title} (${p.id}): ${p.cards.length}`))
     if (col.skipped.length) console.log(`    pominiete (brak w kursie): ${col.skipped.join(', ')}`)
   }
   const inCollector = new Set(c.collectors.flatMap((col) => col.parts.map((p) => p.id)))
   const loose = c.subgroups.filter((s) => !inCollector.has(s.id))
   if (loose.length) console.log('Poza kolektorami:')
-  loose.forEach((s) => console.log(`    ${s.title} (${s.ref}): ${s.cards.length}`))
+  loose.forEach((s) => console.log(`    ${s.title} (${s.id}): ${s.cards.length}`))
 }
 
 /** Plik "stareId=noweId" (linie; # komentarz) -> Map */
@@ -307,7 +323,6 @@ function dedupe(courseId, deckId, opts) {
   }
 }
 
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 const WORDS_PER_LESSON = 8 // jak LevelPath.WORDS_PER_LESSON
 const TRACKER_FILE = path.join(__dirname, '..', '..', 'docs', 'tracker.md')
 

@@ -14,7 +14,10 @@ import com.mojelingo.content.dto.DeckDto;
 import com.mojelingo.content.dto.VocabSetDto;
 
 /**
- * Talie kursu slownictwa: jedna na kategorie zestawu. Karta = pojecie, ktore ma tekst w obu jezykach pary
+ * Talie kursu slownictwa: kategoria zestawu podzielona na poziomy (A1...C2) pojec - talia na kategorie i poziom.
+ * ID talii: "<kurs>-<zestaw>-<kategoria>" dla poziomu domowego kategorii, "...-<kategoria>-<poziom>" (np. -b1)
+ * dla pozostalych. Kolektor z poziomem bierze z kazdej swojej kategorii talie tego poziomu (ref "zestaw/NN@B1").
+ * Karta = pojecie, ktore ma tekst w obu jezykach pary
  * (przod - jezyk zrodlowy, tyl - jezyk nauki). ID karty = ID pojecia, wiec postep jest wspolny dla
  * calego zestawu w obrebie kursu, a nowa para jezykow nie wymaga zmian w danych.
  * Rozne pojecia moga w danej parze jezykow dac te sama karte: ten sam tyl i wspolny wariant przodu
@@ -23,9 +26,14 @@ import com.mojelingo.content.dto.VocabSetDto;
  */
 final class VocabDeckBuilder {
 
-    /** Gotowa talia z ID (unikalnym globalnie) i tytulem do listy talii. */
-    record VocabDeck(String id, String title, DeckDto deck) {
+    /**
+     * Gotowa talia z ID (unikalnym globalnie), tytulem do listy talii i poziomem; refs - odwolania z manifestow
+     * kolektorow: "zestaw/NN@POZIOM" i - dla poziomu domowego - "zestaw/NN".
+     */
+    record VocabDeck(String id, String title, String level, List<String> refs, DeckDto deck) {
     }
+
+    static final List<String> LEVELS = List.of("A1", "A2", "B1", "B2", "C1", "C2");
 
     private VocabDeckBuilder() {
     }
@@ -34,18 +42,28 @@ final class VocabDeckBuilder {
         List<VocabDeck> decks = new ArrayList<>();
         Map<String, Set<String>> seen = new HashMap<>();
         for (VocabSetDto.Category category : set.categories()) {
-            List<CardDto> cards = set.concepts().stream()
+            // pominiecie duplikatow w kolejnosci pojec kategorii - jak przed podzialem na poziomy (te same karty w kursie)
+            List<VocabSetDto.Concept> kept = set.concepts().stream()
                     .filter(c -> c.category().equals(category.id()))
                     .filter(c -> c.text().containsKey(sourceLang) && c.text().containsKey(lang))
                     .filter(c -> isNew(seen, c.text().get(sourceLang), c.text().get(lang)))
-                    .map(c -> new CardDto(c.id(), c.text().get(sourceLang), c.text().get(lang), null, null))
                     .toList();
-            if (cards.isEmpty()) {
-                continue;
-            }
             String title = category.names().getOrDefault("pl", category.id());
-            decks.add(new VocabDeck(courseId + "-" + set.id() + "-" + category.id(), title,
-                    new DeckDto(title, sourceLang, lang, cards)));
+            String base = courseId + "-" + set.id() + "-" + category.id();
+            String ref = set.id() + "/" + category.id();
+            for (String level : LEVELS) {
+                List<CardDto> cards = kept.stream()
+                        .filter(c -> level.equals(c.level()))
+                        .map(c -> new CardDto(c.id(), c.text().get(sourceLang), c.text().get(lang), null, null))
+                        .toList();
+                if (cards.isEmpty()) {
+                    continue;
+                }
+                boolean home = level.equals(category.level());
+                List<String> refs = home ? List.of(ref + "@" + level, ref) : List.of(ref + "@" + level);
+                decks.add(new VocabDeck(home ? base : base + "-" + level.toLowerCase(Locale.ROOT), title, level, refs,
+                        new DeckDto(title, sourceLang, lang, cards)));
+            }
         }
         return decks;
     }

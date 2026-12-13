@@ -89,7 +89,9 @@ final class LevelPath {
                 levelStories.forEach(s -> items.add(new LessonSummary(s.id(), s.title(), null, STORY)));
             }
             if (!items.isEmpty()) {
-                units.add(new UnitDto(col.id(), col.level() + " · " + col.title(), col.level(), List.copyOf(items)));
+                // tytul kolektora rowny poziomowi (np. "B2") - bez powtorzenia "B2 · B2"
+                String title = col.title().equals(col.level()) ? col.level() : col.level() + " · " + col.title();
+                units.add(new UnitDto(col.id(), title, col.level(), List.copyOf(items)));
             }
         }
         // opowiesci poziomow bez kolektora - osobny dzial

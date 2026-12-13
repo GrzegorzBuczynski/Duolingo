@@ -8,13 +8,13 @@
 
 | Kurs | Słowa | Opowieści (etap 10 / cel 100) | Nagrania kart | Lekcje ścieżki |
 |---|---|---|---|---|
-| Angielski (`english`) | 1876 | 2 | 1876/1876 | 286 |
-| Angielski z hiszpańskiego (`en_es`) | 1327 | 0 | 1327/1327 | 187 |
-| Angielski z francuskiego (`en_fr`) | 1327 | 0 | 1327/1327 | 188 |
-| Hiszpański (`es_pl`) | 1310 | 2 | 1310/1310 | 186 |
-| Francuski (`fr_pl`) | 1317 | 10 | 1317/1317 | 187 |
-| Francuski z hiszpańskiego (`fr_es`) | 1297 | 0 | 1297/1297 | 185 |
-| Hiszpański z francuskiego (`es_fr`) | 1297 | 0 | 1297/1297 | 185 |
+| Angielski (`english`) | 1876 | 2 | 1876/1876 | 356 |
+| Angielski z hiszpańskiego (`en_es`) | 1327 | 0 | 1327/1327 | 258 |
+| Angielski z francuskiego (`en_fr`) | 1327 | 0 | 1327/1327 | 258 |
+| Hiszpański (`es_pl`) | 1310 | 2 | 1310/1310 | 253 |
+| Francuski (`fr_pl`) | 1317 | 10 | 1317/1317 | 255 |
+| Francuski z hiszpańskiego (`fr_es`) | 1297 | 0 | 1297/1297 | 252 |
+| Hiszpański z francuskiego (`es_fr`) | 1297 | 0 | 1297/1297 | 252 |
 
 ## Angielski (`english`)
 
@@ -22,10 +22,10 @@ pl → en; kart w kursie: 1876.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 933 / 1000 | 2 / 5 |
-| A2 | 398 / 1000 | 0 / 5 |
-| B1 | 545 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 834 / 1000 | 2 / 5 |
+| A2 | 315 / 1000 | 0 / 5 |
+| B1 | 692 / 1000 | 0 / 0 |
+| B2 | 35 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -40,10 +40,10 @@ es → en; kart w kursie: 1327.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 931 / 1000 | 0 / 5 |
-| A2 | 396 / 1000 | 0 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 833 / 1000 | 0 / 5 |
+| A2 | 311 / 1000 | 0 / 5 |
+| B1 | 148 / 1000 | 0 / 0 |
+| B2 | 35 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -53,10 +53,10 @@ fr → en; kart w kursie: 1327.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 932 / 1000 | 0 / 5 |
-| A2 | 395 / 1000 | 0 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 831 / 1000 | 0 / 5 |
+| A2 | 313 / 1000 | 0 / 5 |
+| B1 | 148 / 1000 | 0 / 0 |
+| B2 | 35 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -66,10 +66,10 @@ pl → es; kart w kursie: 1310.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 917 / 1000 | 2 / 5 |
-| A2 | 393 / 1000 | 0 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 817 / 1000 | 2 / 5 |
+| A2 | 311 / 1000 | 0 / 5 |
+| B1 | 148 / 1000 | 0 / 0 |
+| B2 | 34 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -84,10 +84,10 @@ pl → fr; kart w kursie: 1317.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 926 / 1000 | 5 / 5 |
-| A2 | 391 / 1000 | 5 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 823 / 1000 | 5 / 5 |
+| A2 | 311 / 1000 | 5 / 5 |
+| B1 | 148 / 1000 | 0 / 0 |
+| B2 | 35 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -110,10 +110,10 @@ es → fr; kart w kursie: 1297.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 913 / 1000 | 0 / 5 |
-| A2 | 384 / 1000 | 0 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 812 / 1000 | 0 / 5 |
+| A2 | 304 / 1000 | 0 / 5 |
+| B1 | 147 / 1000 | 0 / 0 |
+| B2 | 34 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
@@ -123,66 +123,66 @@ fr → es; kart w kursie: 1297.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 913 / 1000 | 0 / 5 |
-| A2 | 384 / 1000 | 0 / 5 |
-| B1 | 0 / 1000 | 0 / 0 |
-| B2 | 0 / 1000 | 0 / 0 |
+| A1 | 812 / 1000 | 0 / 5 |
+| A2 | 304 / 1000 | 0 / 5 |
+| B1 | 147 / 1000 | 0 / 0 |
+| B2 | 34 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
 | C2 | 0 / 1000 | 0 / 0 |
 
 ## Do zlecenia
 
-- Angielski (`english`): słowa A1 — brakuje 67
+- Angielski (`english`): słowa A1 — brakuje 166
 - Angielski (`english`): opowieści A1 — brakuje 3 (etap 10)
-- Angielski (`english`): słowa A2 — brakuje 602
+- Angielski (`english`): słowa A2 — brakuje 685
 - Angielski (`english`): opowieści A2 — brakuje 5 (etap 10)
-- Angielski (`english`): słowa B1 — brakuje 455
-- Angielski (`english`): słowa B2 — brakuje 1000
+- Angielski (`english`): słowa B1 — brakuje 308
+- Angielski (`english`): słowa B2 — brakuje 965
 - Angielski (`english`): słowa C1 — brakuje 1000
 - Angielski (`english`): słowa C2 — brakuje 1000
-- Angielski z hiszpańskiego (`en_es`): słowa A1 — brakuje 69
+- Angielski z hiszpańskiego (`en_es`): słowa A1 — brakuje 167
 - Angielski z hiszpańskiego (`en_es`): opowieści A1 — brakuje 5 (etap 10)
-- Angielski z hiszpańskiego (`en_es`): słowa A2 — brakuje 604
+- Angielski z hiszpańskiego (`en_es`): słowa A2 — brakuje 689
 - Angielski z hiszpańskiego (`en_es`): opowieści A2 — brakuje 5 (etap 10)
-- Angielski z hiszpańskiego (`en_es`): słowa B1 — brakuje 1000
-- Angielski z hiszpańskiego (`en_es`): słowa B2 — brakuje 1000
+- Angielski z hiszpańskiego (`en_es`): słowa B1 — brakuje 852
+- Angielski z hiszpańskiego (`en_es`): słowa B2 — brakuje 965
 - Angielski z hiszpańskiego (`en_es`): słowa C1 — brakuje 1000
 - Angielski z hiszpańskiego (`en_es`): słowa C2 — brakuje 1000
-- Angielski z francuskiego (`en_fr`): słowa A1 — brakuje 68
+- Angielski z francuskiego (`en_fr`): słowa A1 — brakuje 169
 - Angielski z francuskiego (`en_fr`): opowieści A1 — brakuje 5 (etap 10)
-- Angielski z francuskiego (`en_fr`): słowa A2 — brakuje 605
+- Angielski z francuskiego (`en_fr`): słowa A2 — brakuje 687
 - Angielski z francuskiego (`en_fr`): opowieści A2 — brakuje 5 (etap 10)
-- Angielski z francuskiego (`en_fr`): słowa B1 — brakuje 1000
-- Angielski z francuskiego (`en_fr`): słowa B2 — brakuje 1000
+- Angielski z francuskiego (`en_fr`): słowa B1 — brakuje 852
+- Angielski z francuskiego (`en_fr`): słowa B2 — brakuje 965
 - Angielski z francuskiego (`en_fr`): słowa C1 — brakuje 1000
 - Angielski z francuskiego (`en_fr`): słowa C2 — brakuje 1000
-- Hiszpański (`es_pl`): słowa A1 — brakuje 83
+- Hiszpański (`es_pl`): słowa A1 — brakuje 183
 - Hiszpański (`es_pl`): opowieści A1 — brakuje 3 (etap 10)
-- Hiszpański (`es_pl`): słowa A2 — brakuje 607
+- Hiszpański (`es_pl`): słowa A2 — brakuje 689
 - Hiszpański (`es_pl`): opowieści A2 — brakuje 5 (etap 10)
-- Hiszpański (`es_pl`): słowa B1 — brakuje 1000
-- Hiszpański (`es_pl`): słowa B2 — brakuje 1000
+- Hiszpański (`es_pl`): słowa B1 — brakuje 852
+- Hiszpański (`es_pl`): słowa B2 — brakuje 966
 - Hiszpański (`es_pl`): słowa C1 — brakuje 1000
 - Hiszpański (`es_pl`): słowa C2 — brakuje 1000
-- Francuski (`fr_pl`): słowa A1 — brakuje 74
-- Francuski (`fr_pl`): słowa A2 — brakuje 609
-- Francuski (`fr_pl`): słowa B1 — brakuje 1000
-- Francuski (`fr_pl`): słowa B2 — brakuje 1000
+- Francuski (`fr_pl`): słowa A1 — brakuje 177
+- Francuski (`fr_pl`): słowa A2 — brakuje 689
+- Francuski (`fr_pl`): słowa B1 — brakuje 852
+- Francuski (`fr_pl`): słowa B2 — brakuje 965
 - Francuski (`fr_pl`): słowa C1 — brakuje 1000
 - Francuski (`fr_pl`): słowa C2 — brakuje 1000
-- Francuski z hiszpańskiego (`fr_es`): słowa A1 — brakuje 87
+- Francuski z hiszpańskiego (`fr_es`): słowa A1 — brakuje 188
 - Francuski z hiszpańskiego (`fr_es`): opowieści A1 — brakuje 5 (etap 10)
-- Francuski z hiszpańskiego (`fr_es`): słowa A2 — brakuje 616
+- Francuski z hiszpańskiego (`fr_es`): słowa A2 — brakuje 696
 - Francuski z hiszpańskiego (`fr_es`): opowieści A2 — brakuje 5 (etap 10)
-- Francuski z hiszpańskiego (`fr_es`): słowa B1 — brakuje 1000
-- Francuski z hiszpańskiego (`fr_es`): słowa B2 — brakuje 1000
+- Francuski z hiszpańskiego (`fr_es`): słowa B1 — brakuje 853
+- Francuski z hiszpańskiego (`fr_es`): słowa B2 — brakuje 966
 - Francuski z hiszpańskiego (`fr_es`): słowa C1 — brakuje 1000
 - Francuski z hiszpańskiego (`fr_es`): słowa C2 — brakuje 1000
-- Hiszpański z francuskiego (`es_fr`): słowa A1 — brakuje 87
+- Hiszpański z francuskiego (`es_fr`): słowa A1 — brakuje 188
 - Hiszpański z francuskiego (`es_fr`): opowieści A1 — brakuje 5 (etap 10)
-- Hiszpański z francuskiego (`es_fr`): słowa A2 — brakuje 616
+- Hiszpański z francuskiego (`es_fr`): słowa A2 — brakuje 696
 - Hiszpański z francuskiego (`es_fr`): opowieści A2 — brakuje 5 (etap 10)
-- Hiszpański z francuskiego (`es_fr`): słowa B1 — brakuje 1000
-- Hiszpański z francuskiego (`es_fr`): słowa B2 — brakuje 1000
+- Hiszpański z francuskiego (`es_fr`): słowa B1 — brakuje 853
+- Hiszpański z francuskiego (`es_fr`): słowa B2 — brakuje 966
 - Hiszpański z francuskiego (`es_fr`): słowa C1 — brakuje 1000
 - Hiszpański z francuskiego (`es_fr`): słowa C2 — brakuje 1000

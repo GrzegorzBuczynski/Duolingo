@@ -14,6 +14,7 @@ import Stats from './pages/Stats.jsx'
 import Profile from './pages/Profile.jsx'
 import Settings from './pages/Settings.jsx'
 import InvitesPage from './pages/InvitesPage.jsx'
+import SourcesPage from './pages/SourcesPage.jsx'
 import Login from './pages/Login.jsx'
 import AuthGate from './components/layout/AuthGate.jsx'
 
@@ -37,6 +38,7 @@ function App() {
         <Route path="/profile" element={<Profile />} />
         <Route path="/profile/settings" element={<Settings />} />
         <Route path="/profile/invites" element={<InvitesPage />} />
+        <Route path="/profile/sources" element={<SourcesPage />} />
       </Route>
       <Route path="/login" element={<Login />} />
       <Route path="*" element={<Navigate to="/" replace />} />

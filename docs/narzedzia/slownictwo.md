@@ -1,6 +1,7 @@
 # Zestawy słownictwa i pary języków (`tools/vocab.js`)
 
-> **W skrócie:** Źródło: tabela `tools/vocab/<zestaw>.txt` (`ID|PL|EN|ES|FR`, `-` = brak odpowiednika).
+> **W skrócie:** Źródło: tabela `tools/vocab/<zestaw>.txt` (`ID|PL|EN|ES|FR|POZIOM`, `-` = brak odpowiednika,
+> poziom A1…C2 z list CEFR-J/Octanove — `tools/levels.js`).
 > `node tools/vocab.js build <zestaw> && node tools/vocab.js check`, restart backendu.
 > Nowa para języków = `content/<id>/course.json` + wpis w `index.json`. Istniejących ID nie zmieniaj.
 
@@ -37,15 +38,22 @@ bez zmian w danych i kodzie.
 ## Format tabeli pojęć
 
 ```
-#01|Charakter|character|el carácter|le caractère              ← kategoria: #NN|PL|EN|ES|FR
-s1e0001|charakter|character|el carácter|le caractère          ← pojęcie:   ID|PL|EN|ES|FR
-s1f0002|złośliwy, niegodziwy|mean, wicked|malvado|méchant
-s1e0404|czy (w pytaniu)|question particle|-|est-ce que
-|kot|cat|el gato|le chat                                       ← nowe pojęcie: puste ID
+#01|Charakter|character|el carácter|le caractère|A1           ← kategoria: #NN|PL|EN|ES|FR|POZIOM DOMOWY
+s1e0001|charakter|character|el carácter|le caractère|A1       ← pojęcie:   ID|PL|EN|ES|FR|POZIOM
+s1f0002|złośliwy, niegodziwy|mean, wicked|malvado|méchant|A1
+s1e0404|czy (w pytaniu)|question particle|-|est-ce que|A2
+|kot|cat|el gato|le chat|                                      ← nowe pojęcie: puste ID i poziom
 ```
 
 - ES/FR: tekst albo `-` — brak odpowiednika (pojęcie nie trafi do kursów z tym językiem). PL i EN są wymagane.
 - **Puste ID** → `build` nada kolejne wolne (`s1n0001`, `s1n0002`…) i **zapisze je w tabeli**.
+- **POZIOM** (A1…C2, wymagany): `node tools/levels.js fill <zestaw>` wpisuje poziom z list CEFR-J (A1–B2) i Octanove
+  (C1–C2) po tekście EN; słowa spoza list wypisuje — poziom ustawiasz ręcznie. `node tools/levels.js check <zestaw>`:
+  rozkład poziomów, ile ustawionych ręcznie, które różnią się od listy. Listy: `data/zrodla/cefrj/` (poza gitem,
+  pobranie opisane na początku `tools/levels.js`). Dziś: A1 853, A2 317, B1 148, B2 35 (170 ręcznie, „teren” B2 zamiast C1).
+- **Poziom domowy kategorii:** słowa tego poziomu są w talii o ID kategorii (`<kurs>-slownictwo_1-01`), słowa innych
+  poziomów — w taliach `…-01-b1` itd. Kolektor z polem `level` bierze z każdej kategorii z `parts` jej talię swojego
+  poziomu (Podstawy A1, Rozszerzenie A2, Więcej słów B1, B2). B2 ponad ok. 1000 słów → kolektor „B2.1” (potem „B2.2”).
 - Linie `//` to komentarze.
 
 > **ID pojęcia = ID karty**, a postęp użytkowników w bazie kluczuje się po nim. Istniejących ID nie zmieniaj

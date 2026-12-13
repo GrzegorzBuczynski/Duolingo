@@ -1,1409 +1,1410 @@
 // Tabela pojec zestawu "slownictwo_1" (pojecia w 4 jezykach; nagrania: tools/tts.js, nie z tego pliku).
-// Wiersz kategorii:  #NN|nazwa PL|nazwa EN|nazwa ES|nazwa FR
-// Wiersz pojecia:    ID|PL|EN|ES|FR   (ES/FR: tekst albo "-" = brak odpowiednika w tym jezyku)
+// Wiersz kategorii:  #NN|nazwa PL|nazwa EN|nazwa ES|nazwa FR|POZIOM (domowy: slowa tego poziomu zostaja w talii o ID kategorii)
+// Wiersz pojecia:    ID|PL|EN|ES|FR|POZIOM   (ES/FR: tekst albo "-" = brak odpowiednika; POZIOM: A1..C2)
 // ID: NIGDY nie zmieniaj istniejacych - postep uzytkownikow kluczuje sie po ID pojecia. Nowe pojecie:
 // puste ID (np. "|kot|cat|el gato|le chat") - build nada kolejne wolne (s1n0001, ...) i zapisze je tutaj.
+// POZIOM: z list CEFR-J/Octanove (node tools/levels.js fill/check) albo ustawiony recznie.
 // Po zmianie: node tools/vocab.js build slownictwo_1 && node tools/vocab.js check
-#01|Charakter|character|el carácter|le caractère
-s1e0001|charakter|character|el carácter|le caractère
-s1e0002|dobry|good|bueno|bon
-s1e0003|zły|bad|malo|mauvais
-s1f0002|złośliwy, niegodziwy|mean, wicked|malvado|méchant
-s1e0004|miły|kind|amable|gentil
-s1e0006|sympatyczny|nice, likeable|simpático|sympathique
-s1f0005|antypatyczny|unpleasant|antipático|antipathique
-s1e0005|niegrzeczny, opryskliwy|rude|grosero|grossier
-s1f0006|grzeczny, uprzejmy|polite|educado|poli
-s1e0007|poważny|serious|serio|sérieux
-s1e0008|zabawny|funny|divertido|drôle
-s1e0009|cierpliwy|patient|paciente|patient
-s1e0010|nerwowy|nervous|nervioso|nerveux
-s1f0013|zdenerwowany|irritated|enfadado|énervé
-s1e0011|nieśmiały|shy|tímido|timide
-s1e0012|surowy|strict|severo|sévère
-s1f0009|rozsądek, rozum|reason, sense|la razón|la raison
-s1f0010|szalony|mad, crazy|loco|fou, fol
-#02|Czas|time|el tiempo|le temps
-s1e0013|czas|time|el tiempo|le temps
-s1f0016|zegar|clock|el reloj|l’horloge
-s1e0014|chwila, moment|moment|el momento|le moment
-s1e0015|kiedy|when|cuando|quand
-s1e0016|przed (w czasie)|before|antes|avant
-s1e0017|po (w czasie)|after|después|après
-s1e0018|minuta|minute|el minuto|la minute
-s1e0019|sekunda|second|el segundo|la seconde
-s1e0020|godzina|hour|la hora|l’heure
-s1e0021|jest pierwsza (godzina)|it is one o’clock|Es la una|il est une heure
-s1e0022|o (godzinie)|at (time)|a|à
-s1e0023|pół (godziny)|half (hour)|medio|et demie
-s1e0024|za (przed pełną godziną)|to (the hour)|menos|moins
-s1e0025|po (pełnej godzinie)|past (the hour)|y|et
-s1e0026|kwadrans|quarter (of an hour)|el cuarto|le quart
-s1e0027|późno|late|tarde|tard
-s1e0028|wcześnie|early|temprano|tôt
-s1e0029|rano, poranek|morning|la mañana|le matin
-s1f0036|przedpołudnie|morning (duration)|la mañana|la matinée
-s1e0030|południe (pora)|noon|el mediodía|le midi
-s1e0031|popołudnie|afternoon|la tarde|l’après-midi
-s1f0030|wieczór|evening|la noche|le soir
-s1e0032|noc|night|la noche|la nuit
-s1f0032|północ (pora)|midnight|la medianoche|le minuit
-s1e0033|wczoraj|yesterday|ayer|hier
-s1e0034|dzisiaj|today|hoy|aujourd’hui
-s1e0035|jutro|tomorrow|mañana|demain
-s1e0036|już|already|ya|déjà
-s1e0037|jeszcze, wciąż|still, yet|todavía|encore
-s1e0038|teraz|now|ahora|maintenant
-s1e0039|natychmiast, zaraz|right away|en seguida|tout de suite
-s1e0040|zawsze|always|siempre|toujours
-s1e0041|często|often|a menudo|souvent
-s1e0042|normalny|normal|normal|normal
-s1e0043|czasami|sometimes|a veces|parfois
-s1e0044|nigdy|never|nunca|jamais
-s1f0053|rzadko|rarely|raramente|rarement
-s1e0045|aż do|until|hasta|jusque
-s1e0046|potem, następnie|then|luego|puis
-s1f0043|najpierw|first|primero|d’abord
-s1e0047|zaczynać|begin, start|empezar|commencer
-s1e0048|początek|beginning|el principio|le début
-s1e0049|kończyć|finish|terminar|finir
-s1e0050|koniec|end|el final|la fin
-s1f0022|za (o czasie)|in (time)|dentro de|dans
-s1f0023|z, od (pochodzenie)|from, of|de|de
-s1f0035|około (o czasie)|around (time)|hacia|vers
-s1f0037|dzień (cały)|day (duration)|el día|la journée
-s1f0038|wieczór (cały)|evening (duration)|la velada|la soirée
-s1f0039|od (kiedy)|since|desde|depuis
-s1f0048|ostatni|last|último|dernier
-s1f0049|następny|next|próximo|prochain
-s1f0057|długo|a long time|mucho tiempo|longtemps
-s1f0058|niedługo, wkrótce|soon|pronto|bientôt
-s1f0061|spieszyć się|hurry|darse prisa|se dépêcher
-#03|Części ciała|parts of the body|las partes del cuerpo|les parties du corps
-s1e0051|ciało|body|el cuerpo|le corps
-s1e0052|głowa|head|la cabeza|la tête
-s1f0064|włos|hair (single)|el pelo|le cheveu
-s1e0053|twarz|face|la cara|le visage
-s1e0054|oko|eye|el ojo|l’oeil
-s1e0055|widzieć|see|ver|voir
-s1e0056|ucho|ear|la oreja|l’oreille
-s1e0057|słyszeć|hear|oír|entendre
-s1e0058|nos|nose|la nariz|le nez
-s1e0059|usta|mouth|la boca|la bouche
-s1e0060|język (narząd)|tongue|la lengua|la langue
-s1e0061|ząb|tooth|el diente|la dent
-s1e0062|gardło|throat|la garganta|la gorge
-s1e0063|klatka piersiowa|chest|el pecho|la poitrine
-s1f0075|plecy|back|la espalda|le dos
-s1e0064|serce|heart|el corazón|le coeur
-s1e0065|krew|blood|la sangre|le sang
-s1e0066|ramię, ręka|arm|el brazo|le bras
-s1e0067|łokieć|elbow|el codo|le coude
-s1e0068|dłoń|hand|la mano|la main
-s1e0069|palec|finger|el dedo|le doigt
-s1e0070|brzuch|belly|el vientre|le ventre
-s1e0071|żołądek|stomach|el estómago|l’estomac
-s1e0072|noga|leg|la pierna|la jambe
-s1e0073|kolano|knee|la rodilla|le genou
-s1e0074|stopa|foot|el pie|le pied
-s1e0075|skóra|skin|la piel|la peau
-#04|Dom|house|la casa|la maison
-s1e0076|dom|house|la casa|la maison
-s1e0077|mieszkać|live, reside|vivir|habiter
-s1e0078|sąsiad|neighbour|el vecino|le voisin
-s1e0079|mieszkanie|flat|el piso|l’appartement
-s1e0080|piętro|floor, storey|la planta|l’étage
-s1e0081|schody|stairs|la escalera|l’escalier
-s1e0082|winda|lift|el ascensor|l’ascenseur
-s1e0083|drzwi|door|la puerta|la porte
-s1e0084|klucz|key|la llave|la clé
-s1e0085|korytarz|corridor|el pasillo|le couloir
-s1e0086|kuchnia|kitchen|la cocina|la cuisine
-s1e0087|pokój|room|el cuarto|la pièce
-s1e0088|toaleta|toilet|el servicio|les toilettes
-s1e0089|lustro|mirror|el espejo|le miroir
-s1e0090|pomieszczenie, sala|room, hall|la habitación|la salle
-s1e0091|salon|living room|el salón|le salon
-s1e0092|półka, regał|shelf|el estante|l’étagère
-s1e0093|fotel|armchair|el sillón|le fauteuil
-s1e0094|wygodny|comfortable|cómodo|confortable
-s1e0095|kanapa|sofa|el sofá|le canapé
-s1e0096|podłoga|floor|el suelo|le sol
-s1e0097|dywan|carpet|la alfombra|le tapis
-s1e0098|jadalnia|dining room|el comedor|la salle à manger
-s1e0099|krzesło|chair|la silla|la chaise
-s1e0100|stół|table|la mesa|la table
-s1e0101|lampa|lamp|la lámpara|la lampe
-s1e0102|sufit|ceiling|el techo|le plafond
-s1e0103|sypialnia|bedroom|el dormitorio|la chambre
-s1e0104|łóżko|bed|la cama|le lit
-s1e0105|szafa|wardrobe|el armario|l’armoire
-s1e0106|ściana|wall|la pared|le mur
-s1e0107|okno|window|la ventana|la fenêtre
-s1e0108|balkon|balcony|el balcón|le balcon
-s1e0109|patio, dziedziniec|patio, courtyard|el patio|la cour
-s1f0083|garaż|garage|el garaje|le garage
-s1f0086|parter|ground floor|la planta baja|le rez-de-chaussée
-s1f0106|wazon|vase|el jarrón|le vase
-s1f0107|komoda|chest of drawers|la cómoda|la commode
-#05|Dźwięki|sounds|los sonidos|les sons
-s1e0110|cisza|silence|el silencio|le silence
-s1e0111|cichy (o dźwięku)|quiet|bajo|bas
-s1e0112|hałas|noise|el ruido|le bruit
-s1e0113|głośny|loud|alto|bruyant
-s1e0114|wołać|call|llamar|appeler
-s1f0112|głos|voice|la voz|la voix
-s1f0114|milczący, bezgłośny|silent|silencioso|silencieux
-s1f0115|dzwonić (o dzwonku)|ring|sonar|sonner
-s1f0116|pukać, uderzać|knock, hit|golpear|frapper
-#06|Ekologia|ecology|la ecología|l’écologie
-s1e0115|niszczyć, szkodzić|damage|dañar|abîmer
-s1e0116|chronić|protect|proteger|protéger
-s1e0117|środowisko|environment|el medio ambiente|l’environnement
-#07|Finanse|finance|las finanzas|les finances
-s1e0118|pieniądze|money|el dinero|l’argent
-s1e0119|mieć|have|tener|avoir
-s1e0120|kosztować|cost|costar|coûter
-s1e0121|cena|price|el precio|le prix
-s1e0122|tani|cheap|barato|bon marché
-s1e0123|drogi|expensive|caro|cher
-s1e0124|dość, wystarczająco|enough|bastante|assez
-s1e0125|bezpłatny|free of charge|gratuito|gratuit
-s1e0126|rachunek, konto|account, bill|la cuenta|le compte
-s1e0127|płacić|pay|pagar|payer
-s1e0128|wydawać (pieniądze)|spend|gastar|dépenser
-s1e0129|prawie|almost|casi|presque
-s1e0130|pożyczać (komuś)|lend|prestar|prêter
-s1e0131|oszczędzać|save|ahorrar|économiser
-s1e0132|bank|bank|el banco|la banque
-s1e0133|zmieniać, wymieniać|change|cambiar|changer
-s1f0127|brać|take|tomar|prendre
-s1f0129|pożyczać (od kogoś)|borrow|pedir prestado|emprunter
-s1f0136|bankowy|bank (adj.)|bancario|bancaire
-s1f0137|drobne (pieniądze)|change (coins)|el cambio|la monnaie
-s1f0138|oddawać, zwracać|give back|devolver|rendre
-#08|Gospodarka|economy|la economía|l’économie
-s1e0134|przemysł|industry|la industria|l’industrie
-s1e0135|produkować|manufacture|fabricar|fabriquer
-s1e0136|firma, przedsiębiorstwo|company|la empresa|l’entreprise
-s1e0137|prywatny|private|privado|privé
-s1e0138|publiczny|public|público|public
-s1e0139|interes, biznes|business|el negocio|les affaires
-s1e0140|handlować|trade|comerciar|faire du commerce
-s1f0145|społeczeństwo, spółka|society, company|la sociedad|la société
-s1f0146|fabryka|factory|la fábrica|l’usine
-#09|Higiena|hygiene|la higiene|l’hygiène
-s1e0141|myć|wash|lavar|laver
-s1f0147|myć się|wash oneself|lavarse|se laver
-s1e0142|mydło|soap|el jabón|le savon
-s1e0143|szampon|shampoo|el champú|le shampooing
-s1e0144|czesać|comb|peinar|peigner
-s1e0145|krem|cream|la crema|la crème
-s1e0146|golić|shave|afeitar|raser
-s1e0147|brać prysznic|take a shower|ducharse|se doucher
-s1e0148|ręcznik|towel|la toalla|la serviette
-s1e0149|mokry|wet|mojado|mouillé
-s1e0150|suchy|dry|seco|sec
-s1e0151|kłaść spać|put to bed|acostar|coucher
-s1f0160|kłaść się spać|go to bed|acostarse|se coucher
-s1e0152|spać|sleep|dormir|dormir
-s1e0153|budzić|wake (someone)|despertar|réveiller
-s1e0154|wstawać|get up|levantarse|se lever
-s1e0155|sjesta, drzemka|siesta, nap|la siesta|la sieste
-s1f0150|pasta do zębów|toothpaste|la pasta de dientes|le dentifrice
-s1f0151|prysznic|shower|la ducha|la douche
-s1f0152|kąpiel|bath|el baño|le bain
-s1f0156|chusteczka do nosa|handkerchief|el pañuelo|le mouchoir
-s1f0157|szczotka|brush|el cepillo|la brosse
-s1f0158|szczotkować|brush|cepillar|brosser
-#10|Kalendarz|calendar|el calendario|le calendrier
-s1e0156|kalendarz|calendar|el calendario|le calendrier
-s1e0157|dzień|day|el día|le jour
-s1e0165|tydzień|week|la semana|la semaine
-s1e0158|poniedziałek|Monday|el lunes|le lundi
-s1e0159|wtorek|Tuesday|el martes|le mardi
-s1e0160|środa|Wednesday|el miércoles|le mercredi
-s1e0161|czwartek|Thursday|el jueves|le jeudi
-s1e0162|piątek|Friday|el viernes|le vendredi
-s1e0163|sobota|Saturday|el sábado|le samedi
-s1e0164|niedziela|Sunday|el domingo|le dimanche
-s1f0172|weekend|weekend|el fin de semana|le week-end
-s1e0166|miesiąc|month|el mes|le mois
-s1e0167|styczeń|January|enero|le janvier
-s1e0168|luty|February|febrero|le février
-s1e0169|marzec|March|marzo|le mars
-s1e0170|kwiecień|April|abril|l’avril
-s1e0171|maj|May|mayo|le mai
-s1e0172|czerwiec|June|junio|le juin
-s1e0173|lipiec|July|julio|le juillet
-s1e0174|sierpień|August|agosto|l’août
-s1e0175|wrzesień|September|septiembre|le septembre
-s1e0176|październik|October|octubre|l’octobre
-s1e0177|listopad|November|noviembre|le novembre
-s1e0178|grudzień|December|diciembre|le décembre
-s1e0179|rok|year|el año|l’année
-s1f0186|rok (w rachubie lat)|year (count)|el año|l’an
-s1e0180|pora roku|season|la estación del año|la saison
-s1e0181|wiosna|spring|la primavera|le printemps
-s1e0182|lato|summer|el verano|l’été
-s1e0183|jesień|autumn|el otoño|l’automne
-s1e0184|zima|winter|el invierno|l’hiver
-s1e0185|Nowy Rok|New Year|el Año Nuevo|le Nouvel An
-#11|Kolory|colours|los colores|les couleurs
-s1e0186|kolor|colour|el color|la couleur
-s1e0187|biały|white|blanco|blanc
-s1e0188|czarny|black|negro|noir
-s1e0189|czerwony|red|rojo|rouge
-s1e0190|żółty|yellow|amarillo|jaune
-s1e0191|zielony|green|verde|vert
-s1e0192|niebieski|blue|azul|bleu
-s1e0193|szary|grey|gris|gris
-s1e0194|brązowy|brown|marrón|marron
-s1e0195|jasny|light|claro|clair
-s1e0196|ciemny|dark|oscuro|foncé
-s1f0201|pomarańczowy|orange|naranja|orange
-s1f0203|różowy|pink|rosa|rose
-#12|Kraje, narodowości, języki|countries, nationalities, languages|países, nacionalidades, idiomas|pays, nationalités, langues
-s1e0197|kraj|country|el país|le pays
-s1e0198|pochodzić z|be from|ser de|être de
-s1e0199|Polska|Poland|Polonia|la Pologne
-s1e0200|Hiszpania|Spain|España|l’Espagne
-s1e0201|Niemcy|Germany|Alemania|l’Allemagne
-s1e0202|Anglia|England|Inglaterra|l’Angleterre
-s1e0203|Francja|France|Francia|la France
-s1e0204|Włochy|Italy|Italia|l’Italie
-s1e0205|Grecja|Greece|Grecia|la Grèce
-s1e0206|Rosja|Russia|Rusia|la Russie
-s1e0207|Ameryka|America|América|l’Amérique
-s1e0208|Stany Zjednoczone|United States|los Estados Unidos de América|les États-Unis
-s1e0209|Meksyk|Mexico|Méjico|le Mexique
-s1e0210|Argentyna|Argentina|Argentina|l’Argentine
-s1e0211|mówić|speak|hablar|parler
-s1e0212|wiedzieć, umieć|know|saber|savoir
-s1e0213|tłumaczyć (na inny język)|translate|traducir|traduire
-s1e0214|hiszpański (język)|Spanish (language)|el español|l’espagnol
-s1e0215|słownik|dictionary|el diccionario|le dictionnaire
-s1e0216|język (mowa)|language|la lengua|la langue
-s1e0217|język (obcy)|language|el idioma|la langue
-s1e0218|zagranica|abroad|el extranjero|l’étranger
-s1e0219|cudzoziemiec|foreigner|el extranjero|l’étranger
-s1f0206|Polak|Pole|el polaco|le Polonais
-s1f0207|polski|Polish|polaco|polonais
-s1f0209|Francuz|Frenchman|el francés|le Français
-s1f0210|francuski|French|francés|français
-s1f0216|Belgia|Belgium|Bélgica|la Belgique
-s1f0217|Szwajcaria|Switzerland|Suiza|la Suisse
-s1f0219|amerykański|American|americano|américain
-s1f0220|Europa|Europe|Europa|l’Europe
-s1f0223|francuski (język)|French (language)|el francés|le français
-s1f0224|polski (język)|Polish (language)|el polaco|le polonais
-#13|Kształty|shapes|las formas|les formes
-s1e0220|kształt|shape|la forma|la forme
-s1e0221|kwadrat|square|el cuadrado|le carré
-s1e0222|koło, okrąg|circle|el círculo|le cercle
-s1e0223|okrągły|round|redondo|rond
-s1e0224|prosty|straight|recto|droit
-s1f0231|płaski|flat|plano|plat
-#14|Kultura i sztuka|culture and art|la cultura y el arte|la culture et l’art
-s1e0225|kultura|culture|la cultura|la culture
-s1e0226|muzeum|museum|el museo|le musée
-s1e0227|obraz|painting|el cuadro|le tableau
-s1e0228|malować|paint|pintar|peindre
-s1e0229|sztuka|art|el arte|l’art
-s1e0230|rysować|draw|dibujar|dessiner
-s1e0231|fotografia|photography|la fotografía|la photographie
-s1e0232|aparat fotograficzny|camera|la cámara|l’appareil photo
-s1e0233|kino|cinema|el cine|le cinéma
-s1e0234|film|film|la película|le film
-s1e0235|teatr|theatre|el teatro|le théâtre
-s1e0236|aktor|actor|el actor|l’acteur
-s1e0237|tańczyć|dance|bailar|danser
-s1e0238|muzyka|music|la música|la musique
-s1e0239|klasyczny|classical|clásico|classique
-s1e0240|słuchać|listen|escuchar|écouter
-s1e0241|grać (na instrumencie)|play (an instrument)|tocar|jouer
-s1e0242|fortepian|piano|el piano|le piano
-s1e0243|gitara|guitar|la guitarra|la guitare
-s1e0244|zespół|band|el grupo|le groupe
-s1e0245|koncert|concert|el concierto|le concert
-s1e0246|śpiewać|sing|cantar|chanter
-s1e0247|cud|wonder|la maravilla|la merveille
-s1f0233|interesować się|be interested in|interesarse|s’intéresser
-s1f0235|zdjęcie|photo|la foto|la photo
-s1f0237|świetny, genialny|great|genial|génial
-s1f0242|piosenkarz|singer|el cantante|le chanteur
-s1f0245|muzyk|musician|el músico|le musicien
-s1f0249|oglądać|watch|mirar|regarder
-#15|Liczby|numbers|los números|les nombres
-s1e0248|liczyć|count|contar|compter
-s1e0249|numer|number|el número|le numéro
-s1e0250|ile|how many, how much|cuanto|combien
-s1e0251|zero|zero|cero|zéro
-s1e0252|jeden|one|uno|un
-s1e0253|dwa|two|dos|deux
-s1e0254|trzy|three|tres|trois
-s1e0255|cztery|four|cuatro|quatre
-s1e0256|pięć|five|cinco|cinq
-s1e0257|sześć|six|seis|six
-s1e0258|siedem|seven|siete|sept
-s1e0259|osiem|eight|ocho|huit
-s1e0260|dziewięć|nine|nueve|neuf
-s1e0261|dziesięć|ten|diez|dix
-s1e0262|jedenaście|eleven|once|onze
-s1e0263|dwanaście|twelve|doce|douze
-s1e0264|trzynaście|thirteen|trece|treize
-s1e0265|czternaście|fourteen|catorce|quatorze
-s1e0266|piętnaście|fifteen|quince|quinze
-s1e0267|szesnaście|sixteen|dieciséis|seize
-s1e0268|siedemnaście|seventeen|diecisiete|dix-sept
-s1e0269|osiemnaście|eighteen|dieciocho|dix-huit
-s1e0270|dziewiętnaście|nineteen|diecinueve|dix-neuf
-s1e0271|dwadzieścia|twenty|veinte|vingt
-s1e0272|trzydzieści|thirty|treinta|trente
-s1e0273|czterdzieści|forty|cuarenta|quarante
-s1e0274|pięćdziesiąt|fifty|cincuenta|cinquante
-s1e0275|sześćdziesiąt|sixty|sesenta|soixante
-s1e0276|siedemdziesiąt|seventy|setenta|soixante-dix
-s1e0277|osiemdziesiąt|eighty|ochenta|quatre-vingts
-s1e0278|dziewięćdziesiąt|ninety|noventa|quatre-vingt-dix
-s1e0279|sto|one hundred|cien|cent
-s1e0280|dwieście|two hundred|doscientos|deux cents
-s1e0281|trzysta|three hundred|trescientos|trois cents
-s1e0282|czterysta|four hundred|cuatrocientos|quatre cents
-s1e0283|pięćset|five hundred|quinientos|cinq cents
-s1e0284|sześćset|six hundred|seiscientos|six cents
-s1e0285|siedemset|seven hundred|setecientos|sept cents
-s1e0286|osiemset|eight hundred|ochocientos|huit cents
-s1e0287|dziewięćset|nine hundred|novecientos|neuf cents
-s1e0288|tysiąc|thousand|mil|mille
-s1e0289|milion|million|un millón|un million
-s1e0290|miliard|billion|mil millones|un milliard
-s1f0288|raz (krotność)|time (occurrence)|la vez|la fois
-#16|Media i technologia|media and technology|los medios y la tecnología|les médias et la technologie
-s1e0291|poczta|post|el correo|la poste
-s1e0292|list|letter|la carta|la lettre
-s1e0293|kartka, karta|card|la tarjeta|la carte
-s1e0294|pocztowy|postal|postal|postal
-s1e0295|znaczek|stamp|el sello|le timbre
-s1e0296|adres|address|la dirección|l’adresse
-s1e0297|wysyłać|send|enviar|envoyer
-s1e0298|listonosz|postman|el cartero|le facteur
-s1e0299|telefon|telephone|el teléfono|le téléphone
-s1e0300|dzwonić (telefonować)|phone|llamar|téléphoner
-s1e0301|słucham? (przez telefon)|hello? (on the phone)|¡Diga!|Allô ?
-s1e0302|telefoniczny|telephone (adj.)|telefónico|téléphonique
-s1e0303|gazeta|newspaper|el periódico|le journal
-s1e0304|czasopismo|magazine|la revista|la revue
-s1e0305|radio|radio|la radio|la radio
-s1e0306|telewizor|TV set|el televisor|le téléviseur
-s1e0307|telewizja|television|la televisión|la télévision
-s1e0308|program|programme|el programa|le programme
-s1e0309|komputer|computer|el ordenador|l’ordinateur
-s1e0310|internet|internet|Internet|Internet
-s1e0311|wiadomość|message|el mensaje|le message
-s1e0312|elektroniczny|electronic|electrónico|électronique
-s1f0294|koperta|envelope|el sobre|l’enveloppe
-s1f0295|paczka|parcel|el paquete|le colis
-s1f0296|adresować|address (a letter)|poner la dirección|adresser
-s1f0299|komórka (telefon)|mobile phone|el móvil|portable
-s1f0300|aparat, urządzenie|device|el aparato|l’appareil
-s1f0309|kanał (telewizyjny)|channel|el canal|la chaîne
-s1f0310|magnetofon|tape recorder|el magnetófono|le magnétophone
-s1f0311|e-mail|e-mail|el correo electrónico|l'e-mail
-#17|Miary|measures|las medidas|les mesures
-s1e0313|metr|metre|el metro|le mètre
-s1e0314|centymetr|centimetre|el centímetro|le centimètre
-s1e0315|kilometr|kilometre|el kilómetro|le kilomètre
-s1e0316|gram|gram|el gramo|le gramme
-s1e0317|kilogram|kilogram|el kilogramo|le kilogramme
-s1e0318|tona|tonne|la tonelada|la tonne
-s1e0319|pół|half|medio|demi
-s1e0320|lekki|light|ligero|léger
-s1e0321|ciężki|heavy|pesado|lourd
-s1e0322|litr|litre|el litro|le litre
-s1e0323|butelka|bottle|la botella|la bouteille
-s1e0324|pełny|full|lleno|plein
-s1e0325|pusty|empty|vacío|vide
-s1e0326|puszka|can|la lata|la cannette
-s1e0327|paczka, opakowanie|packet|el paquete|le paquet
-s1e0328|kawałek|piece|el trozo|le morceau
-s1e0329|coś|something|algo|quelque chose
-s1e0330|wszystko|everything|todo|tout
-s1e0331|nic|nothing|nada|rien
-s1e0332|duży|big|grande|grand
-s1e0333|mały|small|pequeño|petit
-s1e0334|dużo|a lot|mucho|beaucoup
-s1e0335|mało|little|poco|peu
-s1e0336|tylko|only|sólo|seulement
-s1e0337|długi|long|largo|long
-s1e0338|krótki|short|corto|court
-s1e0339|szeroki|wide|ancho|large
-s1e0340|wąski|narrow|estrecho|étroit
-s1f0321|cały|whole|todo|tout
-s1f0324|więcej|more|más|plus
-s1f0327|kilka|a few|algunos|quelques
-s1f0329|około|about|aproximadamente|environ
-s1f0330|niski (o rzeczy)|low|bajo|bas
-s1f0331|wysoki (o rzeczy)|high|alto|haut
-s1f0336|gruby|thick|grueso|épais
-s1f0337|cienki|thin|fino|fin
-s1f0340|za dużo, zbyt|too much|demasiado|trop
-s1f0315|pudełko|box|la caja|la boîte
-#18|Miasto|town|la ciudad|la ville
-s1e0341|miasto|town, city|la ciudad|la ville
-s1e0342|stolica|capital|la capital|la capitale
-s1e0343|ulica|street|la calle|la rue
-s1e0344|plac|square|la plaza|la place
-s1e0345|centrum|centre|el centro|le centre
-s1e0346|dzielnica|district|el barrio|le quartier
-s1e0347|park|park|el parque|le parc
-s1e0349|autobus|bus|el autobús|l’autobus
-s1e0350|tramwaj|tram|el tranvía|le tramway
-s1e0351|przystanek|stop|la parada|l’arrêt
-s1e0352|metro|underground|el metro|le métro
-s1e0353|taksówka|taxi|el taxi|le taxi
-s1e0354|parkować|park|aparcar|garer
-s1e0355|most|bridge|el puente|le pont
-s1e0356|budować|build|construir|construire
-s1e0357|budynek|building|el edificio|l’immeuble
-s1e0358|nowoczesny|modern|moderno|moderne
-s1e0359|stary, zabytkowy|old, ancient|antiguo|ancien
-s1f0359|stacja|station|la estación|la station
-s1f0360|bilet (komunikacji miejskiej)|ticket|el billete|le ticket
-s1f0362|parking|car park|el aparcamiento|le parking
-s1f0363|przechodzić (przez ulicę)|cross|cruzar|traverser
-#19|Moda|fashion|la moda|la mode
-s1e0360|ubranie|clothes|la ropa|les vêtements
-s1e0361|nosić (ubranie)|wear|llevar|porter
-s1e0362|sweter|jumper|el jersey|le pull-over
-s1e0363|koszula|shirt|la camisa|la chemise
-s1e0364|spodnie|trousers|los pantalones|le pantalon
-s1e0365|skarpetka|sock|el calcetín|la chaussette
-s1e0366|dżinsy|jeans|los vaqueros|le jean
-s1e0367|kurtka|jacket|la cazadora|le blouson
-s1e0368|kieszeń|pocket|el bolsillo|la poche
-s1e0369|bluzka|blouse|la blusa|le chemisier
-s1e0370|spódnica|skirt|la falda|la jupe
-s1e0371|sukienka|dress|el vestido|la robe
-s1e0372|płaszcz|coat|el abrigo|le manteau
-s1e0373|parasol|umbrella|el paraguas|le parapluie
-s1e0374|kapelusz|hat|el sombrero|le chapeau
-s1e0375|but|shoe|el zapato|la chaussure
-s1e0376|kozak (but)|boot|la bota|la botte
-s1e0377|elegancki|elegant|elegante|élégant
-s1e0378|ubierać (kogoś)|dress|vestir|habiller
-s1e0379|moda|fashion|la moda|la mode
-s1e0380|torebka|handbag|el bolso|le sac à main
-s1e0381|pierścionek|ring|el anillo|la bague
-s1e0382|okulary|glasses|las gafas|les lunettes
-s1e0383|zegarek|watch|el reloj|la montre
-s1e0384|świetny|great|estupendo|formidable
-s1e0385|zbyt, za bardzo|too (much)|demasiado|trop
-s1f0367|wkładać (ubranie)|put on|ponerse|mettre
-s1f0368|zdejmować|take off|quitarse|enlever
-s1f0370|koszulka|T-shirt|la camiseta|le tee-shirt
-s1f0373|garnitur|suit|el traje|le costume
-s1f0374|krawat|tie|la corbata|la cravate
-s1f0375|marynarka|jacket (suit)|la chaqueta|la veste
-s1f0380|szorty|shorts|los pantalones cortos|le short
-s1f0386|ubierać się|get dressed|vestirse|s’habiller
-s1f0387|rozbierać się|get undressed|desvestirse|se déshabiller
-s1f0388|ubrany|dressed|vestido|habillé
-s1f0389|przebierać się|get changed|cambiarse|se changer
-s1f0392|przymierzać|try on|probarse|essayer
-s1f0393|rozmiar|size|la talla|la taille
-#20|Mowa i komunikacja|speech and communication|el habla y la comunicación|la parole et la communication
-s1e0386|jak|how|como|comment
-s1e0387|mówić, powiedzieć|say|decir|dire
-s1e0388|tak|yes|sí|oui
-s1e0389|nie|no|no|non
-s1e0390|że|that|que|que
-s1e0391|słowo|word|la palabra|le mot
-s1e0392|znaczyć|mean|significar|signifier
-s1e0393|zdanie|sentence|la frase|la phrase
-s1e0394|przykład|example|el ejemplo|l’exemple
-s1e0395|opisywać|describe|describir|décrire
-s1e0396|literować|spell|deletrear|épeler
-s1e0397|przedstawiać|introduce|presentar|présenter
-s1e0398|nazywać się|be called|llamarse|s’appeler
-s1e0399|miło mi|pleased to meet you|encantado|enchanté
-s1e0400|znać|know (someone)|conocer|connaître
-s1e0401|przyjemność|pleasure|el gusto|le plaisir
-s1e0402|pan|Mr, sir|el Señor|Monsieur
-s1e0403|pani|Mrs, madam|la Señora|Madame
-s1e0404|szanowny|dear (formal)|estimado|cher
-s1e0405|znajdować, spotykać|find, meet|encontrar|trouver
-s1e0406|spotkanie, randka|appointment, date|la cita|le rendez-vous
-s1e0407|dzień dobry|good morning|¡Buenos días!|Bonjour !
-s1e0408|dobry wieczór|good evening|¡Buenas tardes!|Bonsoir !
-s1e0409|dobranoc|good night|¡Buenas noches!|Bonne nuit !
-s1e0410|cześć|hi|¡Hola!|Salut !
-s1e0411|co słychać?|how are you?|Qué tal|Comment ça va ?
-s1e0412|wkrótce|soon|pronto|bientôt
-s1e0413|do widzenia|goodbye|¡Adiós!|Au revoir !
-s1e0414|miłego dnia|have a nice day|¡Que tenga un buen día!|Bonne journée !
-s1e0415|dziękuję|thank you|Gracias|Merci !
-s1e0416|nie ma za co|you’re welcome|De nada|De rien !
-s1e0417|prosić|ask for|pedir|demander
-s1e0418|proszę|please|Por favor|s’il vous plaît
-s1e0419|przepraszam|excuse me|¡Perdone!|Pardon !
-s1e0420|przykro mi|I’m sorry|Lo siento|désolé
-s1e0421|szkoda|pity|la lástima|dommage
-s1f0403|mówić (rozmawiać)|speak|hablar|parler
-s1f0404|czy (w pytaniu)|question particle|-|est-ce que
-s1f0407|nie (przeczenie)|not|no|ne...pas
-s1f0408|ależ tak (na przeczenie)|yes (contradicting)|que sí|si
-s1f0418|panna|Miss|señorita|Mademoiselle
-s1f0421|witać się|greet each other|saludarse|se saluer
-s1f0426|zobaczyć się znowu|see again|volver a verse|se revoir
-s1f0432|wybaczać|excuse, forgive|disculpar|excuser
-s1f0433|przebaczenie|forgiveness|el perdón|le pardon
-s1f0435|poważny (o sprawie)|serious|grave|grave
-s1f0436|nic nie szkodzi|never mind|No pasa nada|Ça ne fait rien !
-s1f0437|proszę (podając), oto|here you are|aquí tienes|Voilà !
-s1f0438|drogi (bliski)|dear|querido|cher
-s1f0439|na zdrowie! (toast)|cheers!|¡Salud!|À ta santé !
-s1f0440|nawzajem|same to you|¡Igualmente!|À toi de même !
-#21|Natura|nature|la naturaleza|la nature
-s1e0422|przyroda|nature|la naturaleza|la nature
-s1e0423|świat|world|el mundo|le monde
-s1e0424|gwiazda|star|la estrella|l’étoile
-s1e0425|Księżyc|Moon|la Luna|la Lune
-s1e0426|Ziemia|Earth|la Tierra|la terre
-s1e0427|woda|water|el agua|l’eau
-s1e0428|ocean|ocean|el océano|l’océan
-s1e0429|wyspa|island|la isla|l’île
-s1e0430|morze|sea|el mar|la mer
-s1e0431|rzeka|river|el río|le fleuve
-s1e0432|jezioro|lake|el lago|le lac
-s1e0433|góra|mountain|la montaña|la montagne
-s1e0434|las|forest|el bosque|le bois
-s1f0442|obserwować|observe|observar|observer
-s1f0449|brzeg|shore, edge|la orilla|le bord
-s1f0451|piasek|sand|la arena|le sable
-s1f0452|kamień|stone|la piedra|la pierre
-s1f0458|teren|terrain|el terreno|le terrain
-#22|Nauka i edukacja|learning and education|el aprendizaje y la educación|l’apprentissage et l’éducation
-s1e0435|szkoła|school|la escuela|l’école
-s1e0436|klasa (grupa uczniów)|class|la clase|la classe
-s1e0437|nauczyciel|teacher|el maestro|le maître
-s1e0438|uczeń|pupil|el alumno|l’élève
-s1e0439|pilny|diligent|aplicado|appliqué
-s1e0440|leniwy|lazy|vago|paresseux
-s1e0441|studiować|study|estudiar|étudier
-s1e0442|uniwersytet|university|la universidad|l’université
-s1e0443|profesor|professor|el profesor|le professeur
-s1e0444|zajęcia|class (session)|la clase|la séance
-s1e0445|przerwa|break|el recreo|la récréation
-s1e0446|uczęszczać|attend|asistir|assister
-s1e0447|kurs|course|el curso|le cours
-s1e0448|lekcja|lesson|la lección|la leçon
-s1e0449|temat|topic|el tema|le sujet
-s1e0450|pisać|write|escribir|écrire
-s1e0451|tablica|blackboard|la pizarra|le tableau
-s1e0452|kreda|chalk|la tiza|la craie
-s1e0453|książka|book|el libro|le livre
-s1e0454|czytać|read|leer|lire
-s1e0455|tekst|text|el texto|le texte
-s1e0456|o (czymś), na temat|about|sobre|sur
-s1e0457|strona|page|la página|la page
-s1e0458|biblioteka|library|la biblioteca|la bibliothèque
-s1e0459|uczyć się|learn|aprender|apprendre
-s1e0460|łatwy|easy|fácil|facile
-s1e0461|trudny|difficult|difícil|difficile
-s1e0462|rozumieć|understand|entender|comprendre
-s1e0463|powtarzać|repeat|repetir|répéter
-s1e0464|zadanie domowe|homework|los deberes|le devoir
-s1e0465|zeszyt|exercise book|el cuaderno|le cahier
-s1e0466|pokazywać|show|mostrar|montrer
-s1e0467|pytać|ask|preguntar|demander
-s1e0468|odpowiadać|answer|responder|répondre
-s1e0469|wiedzieć|know|saber|savoir
-s1e0470|zapominać|forget|olvidar|oublier
-s1e0471|przygotowany|prepared|preparado|préparé
-s1e0472|egzamin|exam|el examen|l’examen
-s1e0473|błąd|mistake|el error|l'erreur
-s1e0474|dyskutować|discuss|discutir|discuter
-s1e0475|ocena|mark|la nota|la note
-s1e0476|przedmiot (szkolny)|subject|la asignatura|la matière
-s1e0477|ulubiony|favourite|favorito|préféré
-s1e0478|matematyka|mathematics|las matemáticas|les mathématiques
-s1e0479|geografia|geography|la geografía|la géographie
-s1e0480|chemia|chemistry|la química|la chimie
-s1e0481|fizyka|physics|la física|la physique
-s1e0482|historia|history|la historia|l’histoire
-s1e0483|biologia|biology|la biología|la biologie
-s1e0484|kolega (ze szkoły)|classmate|el compañero|le camarade
-s1e0485|inteligencja|intelligence|la inteligencia|l’intelligence
-s1e0486|głupota, bzdura|nonsense|la tontería|la bêtise
-s1e0487|musieć|have to, must|tener que|devoir
-s1e0488|trzeba|one must|hay que|il faut
-s1f0461|błyskotliwy|brilliant|brillante|brillant
-s1f0462|głupi|stupid|tonto|bête
-s1f0471|wyjaśniać|explain|explicar|expliquer
-s1f0472|pytanie|question|la pregunta|la question
-s1f0484|sprawdzać|check|controlar|contrôler
-s1f0501|nauczycielka|teacher (female)|la profesora|la professeur
-#23|Odżywianie|food and nutrition|la alimentación|l’alimentation
-s1e0489|jeść śniadanie|have breakfast|desayunar|prendre le petit déjeuner
-s1e0490|głód|hunger|el hambre|la faim
-s1e0491|żywność, pokarm|food|el alimento|l’aliment
-s1e0492|chleb|bread|el pan|le pain
-s1e0493|bułka|bread roll|el panecillo|le petit pain
-s1e0494|kroić|cut|cortar|couper
-s1e0495|masło|butter|la mantequilla|le beurre
-s1e0496|miód|honey|la miel|le miel
-s1e0497|dżem|jam|la mermelada|la confiture
-s1e0498|mleko|milk|la leche|le lait
-s1e0499|kakao|cocoa|el cacao|le cacao
-s1e0500|jogurt|yoghurt|el yogur|le yaourt
-s1e0501|ser|cheese|el queso|le fromage
-s1e0502|twaróg|curd cheese|el requesón|le fromage blanc
-s1e0503|świeży|fresh|fresco|frais
-s1e0504|śmietana|cream|la nata|la crème
-s1e0505|jajko|egg|el huevo|l’oeuf
-s1e0506|szynka|ham|el jamón|le jambon
-s1e0507|kiełbasa|sausage|la salchicha|le saucisson
-s1e0508|gotować|cook|cocinar|cuire
-s1e0509|restauracja|restaurant|el restaurante|le restaurant
-s1e0510|jeść|eat|comer|manger
-s1e0511|jeść kolację|have dinner|cenar|dîner
-s1e0512|zupa|soup|la sopa|la soupe
-s1e0513|ryż|rice|el arroz|le riz
-s1e0514|makaron|pasta|los macarrones|les pâtes
-s1e0515|frytki|chips, fries|las patatas fritas|les frites
-s1e0516|olej|oil|el aceite|l’huile
-s1e0517|ryba (jedzenie)|fish|el pescado|le poisson
-s1e0518|smażyć|fry|freír|faire frire
-s1e0519|mięso|meat|la carne|la viande
-s1e0520|owoce morza|seafood|el marisco|les fruits de mer
-s1e0521|paella|paella|la paella|la paella
-s1e0522|sos|sauce|la salsa|la sauce
-s1e0523|sól|salt|la sal|le sel
-s1e0524|pieprz|pepper|la pimienta|le poivre
-s1e0525|smaczny|tasty|rico|savoureux
-s1e0526|sałatka|salad|la ensalada|la salade
-s1e0527|smacznego!|enjoy your meal!|¡Qué aproveche!|Bon appétit !
-s1e0528|pragnienie|thirst|la sed|la soif
-s1e0529|pić|drink|beber|boire
-s1e0530|sok|juice|el zumo|le jus
-s1e0531|mineralny|mineral|mineral|minéral
-s1e0532|kawiarnia|café|la cafetería|la cafétéria
-s1e0533|czekolada|chocolate|el chocolate|le chocolat
-s1e0534|tort, ciasto|cake|la tarta|le gâteau
-s1e0535|słodki|sweet|dulce|sucré
-s1e0536|ciastko|pastry|el pastel|la pâtisserie
-s1e0537|herbatnik|biscuit|la galleta|le biscuit
-s1e0538|lody|ice cream|el helado|la glace
-s1e0539|kawa|coffee|el café|le café
-s1e0540|czarna kawa|black coffee|el café solo|le café noir
-s1e0541|herbata|tea|el té|le thé
-s1e0542|cukier|sugar|el azúcar|le sucre
-s1e0543|bar|bar|el bar|le bar
-s1e0544|tapa (przekąska)|tapa|la tapa|la tapa
-s1e0545|omlet|omelette|la tortilla|l’omelette
-s1e0546|piwo|beer|la cerveza|la bière
-s1e0547|wino|wine|el vino|le vin
-s1e0548|białe wino|white wine|el vino blanco|le vin blanc
-s1f0504|jeść obiad|have lunch|almorzar|déjeuner
-s1f0505|śniadanie|breakfast|el desayuno|le petit déjeuner
-s1f0509|bagietka|baguette|la barra de pan|la baguette
-s1f0510|rogalik|croissant|el cruasán|le croissant
-s1f0517|kanapka|sandwich|el bocadillo|le sandwich
-s1f0539|gazowany|sparkling|con gas|gazeux
-s1f0540|danie|dish|el plato|plat
-s1f0545|kawiarnia (lokal)|café|el café|le café
-s1f0547|posiłek|meal|la comida|le repas
-s1f0548|apetyt|appetite|el apetito|l’appétit
-s1f0549|pyszny|delicious|delicioso|délicieux
-#24|Opinie|opinions|las opiniones|les opinions
-s1e0549|opinia, zdanie|opinion|la opinión|l’avis
-s1e0550|pomysł|idea|la idea|l’idée
-s1e0551|dlaczego|why|Por qué|pourquoi
-s1e0552|ponieważ|because|porque|parce que
-s1e0553|dlatego|that’s why|por eso|c’est pourquoi
-s1e0554|i|and|y|et
-s1e0555|i (przed i-, hi-)|and (before i-)|e|-
-s1e0556|myśleć|think|pensar|penser
-s1e0557|też, także|also|también|aussi
-s1e0558|też nie|neither|tampoco|non plus
-s1e0559|ale|but|pero|mais
-s1e0560|lecz, tylko|but (rather)|sino|mais plutôt
-s1e0561|lub|or|o|ou
-s1e0562|lub (przed o-, ho-)|or (before o-)|u|-
-s1e0564|jeśli|if|si|si
-s1e0565|woleć|prefer|preferir|préférer
-s1e0566|równy, taki sam|equal|igual|égal
-s1e0567|więcej, bardziej|more|más|plus
-s1e0568|mniej|less|menos|moins
-s1e0569|możliwy|possible|posible|possible
-s1e0570|tak ... jak|as ... as|tan como|aussi ... que
-s1e0571|tyle ... co|as much as|tanto como|autant que
-s1e0572|pewny|sure|seguro|sûr
-s1e0573|jasny, oczywisty|clear|claro|clair
-s1e0574|prawda|truth|la verdad|la vérité
-s1e0575|ważny|important|importante|important
-s1f0561|ten sam|the same|el mismo|le même
-s1f0562|różny|different|diferente|différent
-s1f0564|zgoda!|agreed!|¡De acuerdo!|D’accord !
-s1f0566|może|maybe|quizás|peut-être
-s1f0567|prawdziwy|true|verdadero|vrai
-s1f0568|naprawdę|really|de verdad|vraiment
-s1f0569|fałszywy|false|falso|faux
-s1f0570|prawdopodobnie|probably|probablemente|probablement
-s1f0571|więc|so|entonces|alors
-s1f0573|racja|right (being right)|la razón|la raison
-s1f0574|wina, krzywda|wrong, fault|la culpa|le tort
-s1f0575|zwłaszcza|especially|sobre todo|surtout
-s1f0576|jak, jako|like, as|como|comme
-#25|Osoba|person|la persona|la personne
-s1e0576|być|be|ser|être
-s1e0577|ja|I|yo|je
-s1e0578|ty|you|tú|tu
-s1e0579|on|he|él|il
-s1e0580|ona|she|ella|elle
-s1e0581|pan, pani (forma grzecznościowa)|you (formal)|usted|vous
-s1e0582|my|we|nosotros|nous
-s1e0583|wy|you (plural)|vosotros|vous
-s1e0584|oni|they|ellos|ils
-s1e0585|państwo (forma grzecznościowa)|you (formal plural)|ustedes|vous
-s1e0586|być (stan, położenie)|be (state)|estar|-
-s1e0587|kto|who|quien|qui
-s1e0588|kobieta|woman|la mujer|la femme
-s1e0589|mężczyzna|man|el hombre|l’homme
-s1e0590|chłopiec|boy|el chico|le garçon
-s1e0591|osoba|person|la persona|la personne
-s1e0592|człowiek|human being|el hombre|l’être humain
-s1e0593|ludzie|people|la gente|les gens
-s1e0594|ktoś|someone|alguien|quelqu’un
-s1e0595|nikt|nobody|nadie|personne
-s1e0596|jakiś, któryś|some|alguno|quelque
-s1e0597|żaden|none|ninguno|aucun
-s1e0598|inny|other|otro|l’autre
-s1e0599|każdy|each|cada|chaque
-s1e0600|wszyscy|everybody|todos|tous
-s1f0581|dziewczynka, dziewczyna|girl|la chica|la fille
-s1f0582|to|that, it|eso|ça
-s1f0583|jaki, który|which|cuál|quel
-s1f0584|ten|this|este|ce, cet
-s1f0585|ta|this (fem.)|esta|cette
-s1f0593|mój|my|mi|mon
-s1f0594|twój|your|tu|ton
-s1f0595|jego, jej|his, her|su|son
-s1f0596|nasz|our|nuestro|notre
-s1f0597|wasz, pański|your|vuestro|votre
-s1f0598|ich|their|su|leur
-#26|Państwo|the state|el Estado|l’État
-s1e0601|państwo|state|el estado|l’État
-s1e0602|wolność|freedom|la libertad|la liberté
-s1e0603|prezydent|president|el presidente|le président
-s1e0604|parlament|parliament|el parlamento|le parlement
-s1e0605|minister|minister|el ministro|le ministre
-s1e0606|rządzić|govern|gobernar|gouverner
-s1e0607|naród|nation|la nación|la nation
-s1f0602|królowa|queen|la reina|la reine
-#27|Podróże|travel|los viajes|les voyages
-s1e0608|podróżować|travel|viajar|voyager
-s1e0609|wakacje|holidays|las vacaciones|les vacances
-s1e0610|biuro podróży, agencja|agency|la agencia|l’agence
-s1e0611|rezerwować|book|reservar|réserver
-s1e0612|hotel|hotel|el hotel|l’hôtel
-s1e0613|spędzać (czas)|spend (time)|pasar|passer
-s1e0614|plecak|rucksack|la mochila|le sac à dos
-s1e0615|torba|bag|la bolsa|le sac
-s1e0616|walizka|suitcase|la maleta|la valise
-s1e0617|bagaż|luggage|el equipaje|les bagages
-s1e0618|gotowy|ready|listo|prêt
-s1e0619|granica|border|la frontera|la frontière
-s1e0620|paszport|passport|el pasaporte|le passeport
-s1e0621|mapa|map|el mapa|la carte
-s1e0622|wycieczka|trip, excursion|la excursión|l’excursion
-s1e0623|kemping|campsite|el camping|le camping
-s1e0624|namiot|tent|la tienda de campaña|la tente
-s1e0625|turystyka|tourism|el turismo|le tourisme
-s1e0626|informować|inform|informar|informer
-s1e0627|planować|plan|planear|planifier
-s1e0628|zwiedzać, odwiedzać|visit|visitar|visiter
-s1e0629|przewodnik|guide|el guía|le guide
-s1e0630|zabytek, pomnik|monument|el monumento|le monument
-s1e0631|sławny|famous|famoso|célèbre
-s1e0632|odpoczywać|rest|descansar|se reposer
-s1e0633|plaża|beach|la playa|la plage
-s1e0634|brać, przyjmować|take|tomar|prendre
-s1e0635|spokój|calm, peace|la tranquilidad|le calme
-s1e0636|kąpać|bathe|bañar|baigner
-s1e0637|przyjemny|pleasant|agradable|agréable
-s1e0638|witać, pozdrawiać|greet|saludar|saluer
-s1e0639|wracać|come back|volver|revenir
-s1f0608|podróż|journey|el viaje|le voyage
-s1f0610|droga, szosa|road|la carretera|la route
-s1f0611|wyjeżdżać|leave|marcharse|partir
-s1f0612|przyjeżdżać|arrive|llegar|arriver
-s1f0614|spotykać|meet|encontrar|rencontrer
-s1f0621|agent|agent|el agente|l’agent
-s1f0622|turysta|tourist|el turista|le touriste
-s1f0623|grupa|group|el grupo|le groupe
-s1f0624|plan (miasta)|street map|el plano|le plan
-s1f0627|zamek|castle|el castillo|le château
-s1f0628|wspaniały|magnificent|magnífico|magnifique
-s1f0630|pamiętać|remember|acordarse|se souvenir
-#28|Pogoda|weather|el tiempo|le temps
-s1e0640|pogoda|weather|el tiempo|le temps
-s1e0641|słońce|sun|el sol|le soleil
-s1e0642|upał|heat|el calor|la chaleur
-s1e0643|gorący|hot|caliente|chaud
-s1e0644|zimny|cold|frío|froid
-s1e0645|padać (o deszczu)|rain|llover|pleuvoir
-s1e0646|deszcz|rain|la lluvia|la pluie
-s1e0647|padać (o śniegu)|snow|nevar|neiger
-s1e0648|śnieg|snow|la nieve|la neige
-s1e0649|lód|ice|el hielo|la glace
-s1e0650|wiatr|wind|el viento|le vent
-s1e0651|powietrze|air|el aire|l’air
-s1e0652|niebo|sky|el cielo|le ciel
-s1e0653|chmura|cloud|la nube|le nuage
-s1e0654|temperatura|temperature|la temperatura|la température
-s1e0655|stopień|degree|el grado|le degré
-s1f0632|piękny (o pogodzie)|fine, beautiful|bonito|beau, bel
-s1f0635|prognoza pogody|weather forecast|el pronóstico del tiempo|la météo
-s1f0637|świecić|shine|brillar|briller
-s1f0644|pogodny, jasny|clear|despejado|clair
-s1f0645|ciemny, pochmurny|dark|oscuro|sombre
-#29|Polityka|politics|la política|la politique
-s1e0656|polityka|politics|la política|la politique
-s1e0657|partia|party|el partido|le parti
-s1e0658|organizować|organise|organizar|organiser
-s1f0648|polityczny|political|político|politique
-s1f0649|proponować|propose|proponer|proposer
-#30|Praca|work|el trabajo|le travail
-s1e0659|pracować|work|trabajar|travailler
-s1e0660|zawód|profession|la profesión|la profession
-s1e0661|robić|do, make|hacer|faire
-s1e0662|sekretariat|secretary’s office|la secretaría|le secrétariat
-s1e0663|biuro|office|la oficina|le bureau
-s1e0664|szef|boss|el jefe|le chef
-s1e0665|dyrektor|director|el director|le directeur
-s1e0666|inżynier|engineer|el ingeniero|l’ingénieur
-s1e0667|zarabiać|earn|ganar|gagner
-s1e0668|zmęczony|tired|cansado|fatigué
-s1f0652|praca|work|el trabajo|le travail
-s1f0653|trzeba, należy|be necessary|hacer falta|falloir
-s1f0655|asystent|assistant|el asistente|l'assistant
-s1f0657|pracowity|hard-working|trabajador|travailleur
-s1f0662|kolega z pracy|colleague|el colega|le collègue
-s1f0663|zatrudnienie, posada|job|el empleo|l’emploi
-#31|Prawo|law|el derecho|le droit
-s1e0669|kraść|steal|robar|voler
-s1e0670|złodziej|thief|el ladrón|le voleur
-s1e0671|policja|police|la policía|la police
-s1e0672|sąd|court|el tribunal|le tribunal
-s1e0673|sędzia|judge|el juez|le juge
-s1e0674|prawo|law|el derecho|le droit
-s1f0665|zabijać|kill|matar|tuer
-s1f0666|martwy|dead|muerto|mort
-s1f0667|żywy|alive|vivo|vivant
-s1f0669|więzienie|prison|la cárcel|la prison
-s1f0670|prawnik|lawyer|el jurista|le juriste
-#32|Problemy społeczne|social problems|los problemas sociales|les problèmes sociaux
-s1e0675|problem|problem|el problema|le problème
-s1e0676|alkohol|alcohol|el alcohol|l’alcool
-s1e0677|tytoń|tobacco|el tabaco|le tabac
-s1e0678|narkotyk|drug|la droga|la drogue
-s1e0679|sytuacja|situation|la situación|la situation
-s1e0680|bieda, ubóstwo|poverty|la pobreza|la pauvreté
-s1e0681|bogactwo|wealth|la riqueza|la richesse
-s1f0673|społeczeństwo|society|la sociedad|la société
-s1f0674|biedny|poor|pobre|pauvre
-s1f0675|bogaty|rich|rico|riche
-#33|Przedmioty|objects|los objetos|les objets
-s1e0682|rzecz|thing|la cosa|la chose
-s1e0683|ołówek|pencil|el lápiz|le crayon
-s1e0684|długopis|ballpoint pen|el bolígrafo|le stylo
-s1e0685|pióro|fountain pen|la pluma|le stylo plume
-s1e0686|wymazywać, kasować|erase|borrar|effacer
-s1e0687|linijka|ruler|la regla|la règle
-s1e0688|portfel|wallet|la cartera|le portefeuille
-s1e0689|zostawiać|leave|dejar|laisser
-s1e0690|gubić, tracić|lose|perder|perdre
-s1e0691|szukać|look for|buscar|chercher
-s1e0692|znajdować|find|encontrar|trouver
-s1e0693|przynosić|bring|traer|apporter
-s1e0694|nowy|new|nuevo|nouveau, nouvel
-s1e0695|stary|old|viejo|vieux, vieil
-s1e0696|bawić się, grać|play|jugar|jouer
-s1e0697|lalka|doll|la muñeca|la poupée
-s1e0698|z (kimś, czymś)|with|con|avec
-s1e0699|bez|without|sin|sans
-s1f0677|zabawka|toy|el juguete|le jouet
-s1f0682|trzymać|hold|sostener|tenir
-s1f0687|zabierać (ze sobą)|take away|llevarse|emporter
-s1f0688|podawać, przekazywać|pass|pasar|passer
-s1f0693|nowiutki, fabrycznie nowy|brand new|nuevo|neuf
-s1f0696|dawny, były|former|antiguo|ancien
-s1f0697|karta, mapa|card, map|la tarjeta|la carte
-s1f0698|zapałka|match|la cerilla|l’allumette
-s1f0699|nożyczki|scissors|las tijeras|les ciseaux
-s1f0700|łańcuch|chain|la cadena|la chaîne
-s1f0701|używać|use|utilizar|utiliser
-s1f0702|chodzić, działać (o urządzeniu)|walk, work|funcionar|marcher
-#34|Religia|religion|la religión|la religion
-s1e0700|religia|religion|la religión|la religion
-s1e0701|wierzyć|believe|creer|croire
-s1e0702|Bóg|God|Dios|le Dieu
-s1e0703|święto, impreza|holiday, party|la fiesta|la fête
-s1e0704|Boże Narodzenie|Christmas|la Navidad|Noël
-s1e0705|dekorować, ozdabiać|decorate|decorar|décorer
-s1e0706|Święty Mikołaj|Father Christmas|Papá Noel|le Père Noël
-s1e0707|Wigilia|Christmas Eve|la Nochebuena|la veille de Noël
-s1e0708|kolęda|Christmas carol|el villancico|le cantique
-s1e0709|anioł|angel|el ángel|l’ange
-s1e0710|diabeł|devil|el diablo|le diable
-s1e0711|szopka (bożonarodzeniowa)|nativity scene|el belén|la crèche
-s1e0712|kościół|church|la iglesia|l’église
-s1e0713|krzyż|cross|la cruz|la croix
-s1e0714|msza|mass|la misa|la messe
-s1e0715|ksiądz|priest|el cura|le prêtre
-s1e0716|król|king|el rey|le roi
-s1e0717|Wielkanoc|Easter|la Pascua|Pâques
-s1f0713|tradycja|tradition|la tradición|la tradition
-#35|Rodzina|family|la familia|la famille
-s1e0718|rodzina|family|la familia|la famille
-s1e0719|ojciec|father|el padre|le père
-s1e0720|matka|mother|la madre|la mère
-s1e0721|rodzice|parents|los padres|les parents
-s1e0722|brat|brother|el hermano|le frère
-s1e0723|rodzeństwo|siblings|los hermanos|les frères et sœurs
-s1e0724|dziecko|child|el niño|l’enfant
-s1e0725|syn|son|el hijo|le fils
-s1e0726|dzieci (potomstwo)|children|los hijos|les enfants
-s1e0727|starszy|older|mayor|aîné
-s1e0728|młodszy|younger|menor|cadet
-s1e0729|dziadek|grandfather|el abuelo|le grand-père
-s1e0730|wnuk|grandson|el nieto|le petit-fils
-s1e0731|wujek|uncle|el tío|l’oncle
-s1e0732|mąż|husband|el marido|le mari
-s1e0733|żona, kobieta|wife, woman|la mujer|la femme
-s1e0734|kończyć (lata)|turn (an age)|cumplir|avoir ... ans
-s1e0735|urodziny|birthday|el cumpleaños|l’anniversaire
-s1e0736|imieniny|name day|el santo|la fête
-s1e0737|przyjęcie, święto|party|la fiesta|la fête
-s1e0738|zapraszać|invite|invitar|inviter
-s1e0739|odwiedzać|visit|visitar|rendre visite
-s1e0740|gość|guest|el huésped|l’invité
-s1e0741|życzyć|wish|desear|souhaiter
-s1e0742|gratulować|congratulate|felicitar|féliciter
-s1e0743|niespodzianka|surprise|la sorpresa|la surprise
-s1e0744|dawać w prezencie|give (as a present)|regalar|offrir
-s1e0745|dawać|give|dar|donner
-s1e0746|dostawać, otrzymywać|receive|recibir|recevoir
-s1e0747|od (kogoś)|from|de|de
-s1e0748|dla|for|para|pour
-s1e0749|razem|together|junto|ensemble
-s1f0719|siostra|sister|la hermana|la soeur
-s1f0721|córka|daughter|la hija|la fille
-s1f0722|babcia|grandmother|la abuela|la grand-mère
-s1f0728|ciocia|aunt|la tía|la tante
-s1f0730|kuzyn|cousin|el primo|le cousin
-s1f0735|życzenia|wishes|los deseos|les voeux
-s1f0736|prezent|present|el regalo|le cadeau
-s1f0741|sam, samotny|alone|solo|seul
-s1f0742|stanu wolnego|single|soltero|célibataire
-s1f0743|brać ślub|get married|casarse|se marier
-s1f0744|niemowlę|baby|el bebé|le bébé
-s1f0745|rodzić się|be born|nacer|naître
-s1f0746|umierać|die|morir|mourir
-#36|Rośliny|plants|las plantas|les plantes
-s1e0750|drzewo|tree|el árbol|l’arbre
-s1e0751|palma|palm tree|la palma|le palmier
-s1e0752|kwiat|flower|la flor|la fleur
-s1e0753|róża|rose|la rosa|la rose
-s1e0754|sadzić|plant|plantar|planter
-s1e0755|rosnąć|grow|crecer|pousser
-s1e0756|trawa|grass|la hierba|l’herbe
-s1e0757|ogród|garden|el jardín|le jardin
-s1e0758|warzywo|vegetable|la verdura|le légume
-s1e0759|ziemniak|potato|la patata|la pomme de terre
-s1e0760|marchewka|carrot|la zanahoria|la carotte
-s1e0761|ogórek|cucumber|el pepino|le concombre
-s1e0762|pomidor|tomato|el tomate|la tomate
-s1e0763|cebula|onion|la cebolla|l’oignon
-s1e0764|papryka|pepper (vegetable)|el pimiento|le poivron
-s1e0765|owoc|fruit|la fruta|le fruit
-s1e0766|jabłko|apple|la manzana|la pomme
-s1e0767|gruszka|pear|la pera|la poire
-s1e0768|truskawka|strawberry|la fresa|la fraise
-s1e0769|winogrono|grape|la uva|le raisin
-s1e0770|pomarańcza|orange|la naranja|l’orange
-s1e0771|cytryna|lemon|el limón|le citron
-s1e0772|banan|banana|el plátano|la banane
-s1f0748|grzyb|mushroom|la seta|le champignon
-s1f0758|sałata|lettuce|la lechuga|la salade
-s1f0763|śliwka|plum|la ciruela|la prune
-s1f0764|czereśnia|cherry|la cereza|la cerise
-s1f0765|brzoskwinia|peach|el melocotón|la pêche
-#37|Ruch i położenie|movement and position|el movimiento y la posición|le mouvement et la position
-s1e0773|iść, jechać|go|ir|aller
-s1e0774|gdzie|where|donde|où
-s1e0775|dokąd|where to|Adónde|où
-s1e0776|do (kierunek)|to|a|à
-s1e0777|tutaj|here|aquí|ici
-s1e0778|tam|there|allí|là
-s1e0779|bliski|near (adj.)|cercano|proche
-s1e0780|daleki|distant|lejano|lointain
-s1e0781|z tyłu, za|behind|detrás|derrière
-s1e0782|przed|in front of|delante|devant
-s1e0783|obok|next to|al lado|à côté
-s1e0784|naprzeciwko|opposite|enfrente|en face
-s1e0785|między|between|entre|entre
-s1e0786|środek|middle|el centro|le milieu
-s1e0787|prosto|straight on|derecho|droit
-s1e0788|lewy|left|izquierdo|gauche
-s1e0789|wchodzić|go in|entrar|entrer
-s1e0790|wychodzić|go out|salir|sortir
-s1e0791|z (skąd)|from|de|de
-s1e0792|przychodzić|come|venir|venir
-s1e0793|w (miejscu)|in|en|en
-s1e0794|zostawać|stay|quedar|rester
-s1e0795|w domu|at home|en casa|à la maison
-s1e0796|sadzać|seat (someone)|sentar|asseoir
-s1e0797|siadać|sit down|sentarse|s’asseoir
-s1e0798|w, na (miejscu)|in, at|en|dans
-s1e0799|kłaść, stawiać|put|poner|poser
-s1e0800|na (powierzchni)|on top|encima|sur
-s1e0801|pod|under|debajo|sous
-s1e0802|wkładać (do środka)|put in|meter|mettre
-s1e0803|wyjmować|take out|sacar|sortir
-s1e0804|wieszać|hang|colgar|accrocher
-s1e0805|przez|through|por|par
-s1e0806|wchodzić (na górę)|go up|subir|monter
-s1e0807|schodzić|go down|bajar|descendre
-s1e0808|na górze|upstairs, above|arriba|en haut
-s1e0809|na dole|downstairs, below|abajo|en bas
-s1e0810|wschód|east|el Este|l’est
-s1e0811|zachód|west|el Oeste|l’ouest
-s1e0812|północ|north|el Norte|le nord
-s1e0813|południe|south|el Sur|le sud
-s1f0770|chodzić (pieszo)|walk|caminar|marcher
-s1f0776|u (kogoś)|at (someone’s place)|en casa de|chez
-s1f0781|wracać (do domu)|return home|volver a casa|rentrer
-s1f0788|spadać, upadać|fall|caer|tomber
-s1f0792|bok, strona|side|el lado|le côté
-s1f0793|gubić się|get lost|perderse|se perdre
-s1f0795|daleko|far|lejos|loin
-s1f0796|blisko|near|cerca|près
-s1f0800|prawy|right|derecho|droit
-s1f0802|skręcać|turn|girar|tourner
-s1f0803|przechodzić (obok), mijać|pass|pasar|passer
-s1f0806|nisko|low|bajo|bas
-s1f0807|wysoko|high|alto|haut
-s1f0808|wszędzie|everywhere|en todas partes|partout
-#38|Sport i czas wolny|sport and leisure|el deporte y el tiempo libre|le sport et les loisirs
-s1e0814|sport|sport|el deporte|le sport
-s1e0815|piłka (mała)|ball|la pelota|la balle
-s1e0816|rzucać|throw|echar|jeter
-s1e0817|łapać|catch|coger|attraper
-s1e0818|grać|play|jugar|jouer
-s1e0819|piłka nożna|football|el fútbol|le football
-s1e0820|piłka (duża)|ball|el balón|le ballon
-s1e0821|siatkówka|volleyball|el voleibol|le volley-ball
-s1e0822|koszykówka|basketball|el baloncesto|le basket
-s1e0823|drużyna|team|el equipo|l’équipe
-s1e0824|mecz|match|el partido|le match
-s1e0825|stadion|stadium|el estadio|le stade
-s1e0826|biegać|run|correr|courir
-s1e0827|ćwiczenie|exercise|el ejercicio|l’exercice
-s1e0828|słaby|weak|débil|faible
-s1e0829|siła|strength|la fuerza|la force
-s1e0830|jeździć na nartach|ski|esquiar|skier
-s1e0831|tenis|tennis|el tenis|le tennis
-s1e0832|pływać|swim|nadar|nager
-s1e0833|basen|swimming pool|la piscina|la piscine
-s1e0834|rower|bicycle|la bicicleta|le vélo
-s1e0835|interesować|interest|interesar|intéresser
-s1e0836|spacerować|go for a walk|pasear|se promener
-s1e0837|nudzić|bore|aburrir|ennuyer
-s1e0838|karta (do gry)|playing card|la carta|la carte à jouer
-s1e0839|szachy|chess|el ajedrez|les échecs
-s1e0840|podobać się, lubić|like|gustar|plaire
-s1e0841|dyskoteka|disco|la discoteca|la boîte
-s1e0842|bawić się|have fun|divertirse|s’amuser
-s1f0815|narty|skis|el esquí|le ski
-s1f0822|trenować, ćwiczyć|practise|practicar|exercer
-s1f0823|silny|strong|fuerte|fort
-s1f0825|gra|game|el juego|le jeu
-s1f0834|wolny|free|libre|libre
-s1f0839|nudny|boring|aburrido|ennuyeux
-s1f0840|hobby|hobby|el pasatiempo|le hobby
-#39|Substancje i materiały|substances and materials|las sustancias y los materiales|les substances et les matériaux
-s1e0843|drewno|wood|la madera|le bois
-s1e0844|szkło|glass|el cristal|le verre
-s1e0845|metal|metal|el metal|le métal
-s1e0846|srebro|silver|la plata|l’argent
-s1e0847|złoto|gold|el oro|l’or
-s1e0848|skóra (materiał)|leather|el cuero|le cuir
-s1e0849|papier|paper|el papel|le papier
-s1e0850|plastik|plastic|el plástico|le plastique
-s1e0851|twardy|hard|duro|dur
-s1e0852|miękki|soft|blando|mou, mol
-s1f0843|żelazo|iron|el hierro|le fer
-s1f0848|gaz|gas|el gas|le gaz
-#40|Świat fantazji|the world of fantasy|el mundo de la fantasía|le monde imaginaire
-s1e0853|opowiadać|tell|contar|raconter
-s1e0854|dziwny|strange|raro|bizarre
-s1e0855|czarownica|witch|la bruja|la sorcière
-s1e0856|książę|prince|el príncipe|le prince
-s1e0857|fantazja, wyobraźnia|fantasy|la fantasía|la fantaisie
-s1f0852|historia, opowieść|story|la historia|l’histoire
-s1f0853|smok|dragon|el dragón|le dragon
-s1f0855|czarodziej|wizard|el brujo|le sorcier
-s1f0856|duch|ghost|el fantasma|le fantôme
-#41|Transport|transport|el transporte|le transport
-s1e0858|prowadzić (samochód)|drive|conducir|conduire
-s1e0859|powoli|slowly|despacio|lentement
-s1e0860|szybko|quickly, fast|deprisa|vite
-s1e0861|samochód|car|el coche|la voiture
-s1e0862|motocykl|motorcycle|la motocicleta|la moto
-s1e0863|wolny, powolny|slow|lento|lent
-s1e0864|szybki|fast|rápido|rapide
-s1e0865|szosa, droga|road|la carretera|le chemin
-s1e0866|pieszo|on foot|a pie|à pied
-s1e0867|dworzec, stacja|station|la estación|la gare
-s1e0868|bilet (na pociąg, samolot)|ticket|el billete|le billet
-s1e0869|pociąg|train|el tren|le train
-s1e0870|czekać|wait|esperar|attendre
-s1e0871|punktualny|punctual|puntual|ponctuel
-s1e0872|miejsce (siedzące)|seat|el sitio|la place
-s1e0873|wolny (niezajęty)|free|libre|libre
-s1e0874|zajęty|taken, busy|ocupado|pris
-s1e0875|uwaga!|attention!|¡Atención!|l’attention
-s1e0876|statek|ship|el barco|le bateau
-s1e0877|port|port|el puerto|le port
-s1e0878|latać|fly|volar|voler
-s1e0879|samolot|plane|el avión|l’avion
-s1e0880|pilot|pilot|el piloto|le pilote
-s1e0881|lotnisko|airport|el aeropuerto|l’aéroport
-s1f0860|kierowca|driver|el conductor|le chauffeur
-s1f0861|wypadek|accident|el accidente|l’accident
-s1f0862|mechanik|mechanic|el mecánico|le mécanicien
-s1f0863|naprawiać|repair|reparar|réparer
-#42|Uczucia|feelings|los sentimientos|les sentiments
-s1e0882|przyjaciel|friend|el amigo|l’ami
-s1e0883|chcieć, kochać|want, love|querer|vouloir
-s1e0884|kochać|love|amar|aimer
-s1e0885|całować|kiss|besar|s’embrasser
-s1e0886|nienawidzić|hate|odiar|détester
-s1e0887|cieszyć się|be glad|alegrarse|se réjouir
-s1e0888|szczęśliwy|happy|feliz|heureux
-s1e0889|żart|joke|la broma|la blague
-s1e0890|śmiać się|laugh|reír|rire
-s1e0891|płakać|cry|llorar|pleurer
-s1e0892|smutny|sad|triste|triste
-s1e0893|mieć nadzieję|hope|esperar|espérer
-s1e0894|strach|fear|el miedo|la peur
-s1e0895|okropny|horrible|horrible|terrible
-s1f0879|dumny|proud|orgulloso|fier
-s1f0881|miłość|love|el amor|l’amour
-s1f0883|przyjaciółka|friend (female)|la amiga|l’amie
-s1f0885|buziak|kiss|el beso|le bisou
-s1f0887|uwielbiać|adore|adorar|adorer
-s1f0889|ochota|desire|las ganas|l’envie
-s1f0893|złościć się|get angry|enfadarse|se fâcher
-s1f0894|wściekły|furious|furioso|furieux
-s1f0898|radosny|joyful|alegre|joyeux
-s1f0899|uśmiechać się|smile|sonreír|sourire
-s1f0900|szczęście (fart)|luck|la suerte|la chance
-s1f0903|zaskakiwać|surprise|sorprender|surprendre
-#43|Urząd|office (administration)|la oficina|le bureau administratif
-s1e0896|imię|first name|el nombre|le prénom
-s1e0897|nazwisko|surname|el apellido|le nom
-s1e0898|narodowość|nationality|la nacionalidad|la nationalité
-s1e0899|płeć|sex|el sexo|le sexe
-s1e0900|urodzić się|be born|nacer|naître
-s1e0901|miejsce|place|el lugar|le lieu
-s1e0902|umrzeć|die|morir|mourir
-s1e0903|data|date|la fecha|la date
-s1e0904|poprawny|correct|correcto|correct
-s1e0905|fałszywy, błędny|false|falso|faux
-s1e0906|dokument|document|el documento|le document
-s1e0907|formularz|form|el formulario|le formulaire
-s1e0908|potrzebny, konieczny|necessary|necesario|nécessaire
-s1e0909|niestety|unfortunately|desgraciadamente|malheureusement
-s1f0906|dokumenty, papiery|papers|los papeles|les papiers
-s1f0914|wypełniać|fill in|rellenar|remplir
-s1f0915|litera|letter (of the alphabet)|la letra|la lettre
-s1f0916|podkreślać|underline|subrayar|souligner
-s1f0917|zaznaczać (krzyżykiem)|tick|marcar|cocher
-s1f0918|kratka, rubryka|box|la casilla|la case
-s1f0919|pieczątka|stamp|el sello|le tampon
-#44|Wieś|the countryside|el campo|la campagne
-s1e0910|wieś (tereny wiejskie)|countryside|el campo|la campagne
-s1e0911|rolnik, chłop|farmer, peasant|el campesino|le paysan
-s1e0912|wioska|village|el pueblo|le village
-s1e0913|pole|field|el campo|le champ
-s1e0914|traktor|tractor|el tractor|le tracteur
-s1e0915|droga (polna)|path|el camino|le chemin
-s1f0923|spokojny|calm|tranquilo|calme
-s1f0924|gospodarstwo|farm|la granja|la ferme
-#45|Wojny i katastrofy|wars and disasters|las guerras y las catástrofes|les guerres et les catastrophes
-s1e0916|wojna|war|la guerra|la guerre
-s1e0917|pokój (brak wojny)|peace|la paz|la paix
-s1e0918|żołnierz|soldier|el soldado|le soldat
-s1e0919|strzelać|shoot|disparar|tirer
-s1e0920|pistolet|pistol|la pistola|le pistolet
-s1e0921|bomba|bomb|la bomba|la bombe
-s1e0922|ogień|fire|el fuego|le feu
-s1e0923|katastrofa|disaster|la catástrofe|la catastrophe
-s1e0924|niebezpieczeństwo|danger|el peligro|le danger
-s1e0925|bezpieczeństwo|safety|la seguridad|la sécurité
-s1e0926|ostrożność|care, caution|el cuidado|la prudence
-s1f0929|armia, wojsko|army|el ejército|l’armée
-s1f0930|bić|beat|pegar|battre
-s1f0934|niebezpieczny|dangerous|peligroso|dangereux
-s1f0935|bezpieczny|safe|seguro|sûr
-s1f0936|ostrożny|careful|prudente|prudent
-s1f0938|strażak|firefighter|el bombero|le pompier
-s1f0939|pomoc, ratunek|help, rescue|el socorro|le secours
-#46|Wygląd|appearance|el aspecto|l’apparence
-s1e0927|wysoki (o człowieku)|tall|alto|grand
-s1e0928|niski (o człowieku)|short|bajo|petit
-s1e0929|niż|than|que|que
-s1e0930|młody|young|joven|jeune
-s1e0932|ładny|pretty|bonito|joli
-s1e0933|brzydki|ugly|feo|laid
-s1e0934|figura, sylwetka|figure|la figura|la silhouette
-s1e0935|gruby|fat|gordo|gros
-s1e0936|szczupły|slim|delgado|mince
-s1e0937|włosy|hair|el pelo|les cheveux
-s1e0938|blondyn, jasnowłosy|blond|rubio|blond
-s1e0939|brunet, ciemnowłosy|dark-haired|moreno|brun
-s1e0940|szatyn|brown-haired|castaño|châtain
-s1e0941|rudy|red-haired|pelirrojo|roux
-s1e0942|łysy|bald|calvo|chauve
-s1e0943|broda|beard|la barba|la barbe
-s1e0944|wąsy|moustache|el bigote|la moustache
-s1f0942|wiek|age|la edad|l’âge
-s1f0954|być podobnym|resemble|parecerse|ressembler
-#47|Zakupy i usługi|shopping and services|las compras y los servicios|les achats et les services
-s1e0945|sklep|shop|la tienda|le magasin
-s1e0946|kiosk|kiosk|el quiosco|le kiosque
-s1e0947|apteka|chemist’s|la farmacia|la pharmacie
-s1e0948|księgarnia|bookshop|la librería|la librairie
-s1e0949|sklep mięsny|butcher’s|la carnicería|la boucherie
-s1e0950|sklep rybny|fishmonger’s|la pescadería|la poissonnerie
-s1e0951|piekarnia|bakery|la panadería|la boulangerie
-s1e0952|cukiernia|cake shop|la pastelería|la pâtisserie
-s1e0953|sklep obuwniczy|shoe shop|la zapatería|le magasin de chaussures
-s1e0954|zegarmistrz (zakład)|watchmaker’s|la relojería|l’horlogerie
-s1e0955|otwierać|open|abrir|ouvrir
-s1e0956|zamykać|close|cerrar|fermer
-s1e0957|targ|market|el mercado|le marché
-s1e0958|kupować|buy|comprar|acheter
-s1e0959|sprzedawać|sell|vender|vendre
-s1e0960|kasa|till|la caja|la caisse
-s1e0961|sprzedawca|shop assistant|el dependiente|le vendeur
-s1e0962|klient|customer|el cliente|le client
-s1e0963|potrzebować|need|necesitar|avoir besoin
-s1e0964|chcieć|want|querer|vouloir
-s1e0965|który|which|Cuál|lequel
-s1e0966|oglądać, patrzeć|look at|mirar|regarder
-s1e0967|podobać się|please, like|gustar|plaire
-s1e0969|bardzo|very|muy|très
-s1e0970|zadowolony|pleased|contento|content
-s1e0971|wymieniać|exchange|cambiar|échanger
-s1f0955|potrzeba|need|la necesidad|le besoin
-s1f0956|zakupy|shopping|las compras|les courses
-s1f0960|piekarz|baker|el panadero|le boulanger
-s1f0961|rzeźnik|butcher|el carnicero|le boucher
-s1f0970|wybierać|choose|elegir|choisir
-s1f0972|darmowy|free|gratuito|gratuit
-#48|Zdrowie|health|la salud|la santé
-s1e0972|żyć|live|vivir|vivre
-s1e0973|zdrowy|healthy|sano|sain
-s1e0974|zdrowie|health|la salud|la santé
-s1e0975|chory|ill|enfermo|malade
-s1e0976|łamać|break|romper|casser
-s1e0977|lekarz|doctor|el médico|le médecin
-s1e0978|wzywać|call|llamar|appeler
-s1e0979|pomoc (doraźna)|help, aid|el socorro|le secours
-s1e0980|szpital|hospital|el hospital|l’hôpital
-s1e0981|pielęgniarka|nurse|la enfermera|l’infirmière
-s1e0982|pomagać|help|ayudar|aider
-s1e0983|dentysta|dentist|el dentista|le dentiste
-s1e0984|móc|can|poder|pouvoir
-s1e0985|zdarzać się|happen|pasar|se passer
-s1e0986|dobrze|well|bien|bien
-s1e0987|źle|badly|mal|mal
-s1e0988|czuć|feel|sentir|se sentir
-s1e0989|boleć|hurt|doler|avoir mal
-s1e0990|ból|pain|el dolor|le mal
-s1e0991|kaszleć|cough|toser|tousser
-s1e0992|katar, przeziębienie|cold|el catarro|le rhume
-s1e0993|gorączka|fever|la fiebre|la fièvre
-s1e0994|termometr|thermometer|el termómetro|le thermomètre
-s1e0995|grypa|flu|la gripe|la grippe
-s1e0996|lek, lekarstwo|medicine|el medicamento|le médicament
-s1e0997|tabletka|tablet|la pastilla|le comprimé
-s1e0998|aspiryna|aspirin|la aspirina|l’aspirine
-s1e0999|palić|smoke|fumar|fumer
-s1e1000|papieros|cigarette|el cigarrillo|la cigarette
-s1f0979|karetka|ambulance|la ambulancia|l’ambulance
-s1f0982|pacjent|patient|el paciente|le patient
-s1f0986|wizyta (umówiona)|appointment|la cita|le rendez-vous
-s1f0991|złapać (chorobę)|catch|coger|attraper
-s1f0993|przeciw|against|contra|contre
-#49|Zwierzęta|animals|los animales|les animaux
-s1e1001|zwierzę|animal|el animal|l’animal
-s1e1002|pies|dog|el perro|le chien
-s1e1003|kot|cat|el gato|le chat
-s1e1004|krowa|cow|la vaca|la vache
-s1e1005|byk|bull|el toro|le taureau
-s1e1006|koń|horse|el caballo|le cheval
-s1e1007|owca|sheep|la oveja|le mouton
-s1e1008|świnia|pig|el cerdo|le cochon
-s1e1009|mysz|mouse|el ratón|la souris
-s1e1010|ryba|fish|el pez|le poisson
-s1e1011|żaba|frog|la rana|la grenouille
-s1e1012|ptak|bird|el pájaro|l’oiseau
-s1e1013|papuga|parrot|el papagayo|le perroquet
-s1e1014|kurczak|chicken|el pollo|le poulet
-s1e1015|lis|fox|el zorro|le renard
-s1e1016|wilk|wolf|el lobo|le loup
-s1e1017|niedźwiedź|bear|el oso|l’ours
-s1e1018|zoo|zoo|el zoológico|le zoo
-s1e1019|dziki|wild|salvaje|sauvage
-s1e1020|lew|lion|el león|le lion
-s1e1021|tygrys|tiger|el tigre|le tigre
-s1e1022|słoń|elephant|el elefante|l’éléphant
-s1e1023|żyrafa|giraffe|la jirafa|la girafe
-s1e1024|krokodyl|crocodile|el cocodrilo|le crocodile
-s1e1025|małpa|monkey|el mono|le singe
-s1f1002|koza|goat|la cabra|la chèvre
-s1f1006|kura|hen|la gallina|la poule
-s1f1007|mucha|fly|la mosca|la mouche
-s1f1010|królik|rabbit|el conejo|le lapin
-s1f1011|wąż|snake|la serpiente|le serpent
-#50|Życie codzienne|everyday life|la vida cotidiana|la vie quotidienne
-s1e1026|talerz|plate|el plato|l’assiette
-s1e1027|łyżka|spoon|la cuchara|la cuillère
-s1e1028|widelec|fork|el tenedor|la fourchette
-s1e1029|nóż|knife|el cuchillo|le couteau
-s1e1030|szklanka|glass|el vaso|le verre
-s1e1031|filiżanka, kubek|cup|la taza|la tasse
-s1e1032|garnek|pot|la olla|la casserole
-s1e1033|patelnia|frying pan|la sartén|la poêle
-s1e1034|przygotowywać|prepare|preparar|préparer
-s1e1035|porządek|order, tidiness|el orden|l’ordre
-s1e1036|brud|dirt|la suciedad|la saleté
-s1e1037|śmieci|rubbish|la basura|les ordures
-s1e1038|sprzątać, czyścić|clean|limpiar|nettoyer
-s1e1039|myć, prać|wash|lavar|laver
-s1e1040|lodówka|fridge|la nevera|le réfrigérateur
-s1f1019|sprzątanie|housework|las tareas domésticas|le ménage
-s1f1020|kuchnia (gotowanie)|cooking|la cocina|la cuisine
-s1f1029|tłuc, rozbijać|break|romper|casser
-s1f1030|brudzić się|get dirty|ensuciarse|se salir
-s1f1031|czysty|clean|limpio|propre
-s1f1033|pralka|washing machine|la lavadora|la machine
-s1f1035|naczynia|dishes|los platos|la vaisselle
-s1f1036|kosz (na śmieci)|bin|la papelera|la corbeille
-s1f1040|bałagan|mess|el desorden|le désordre
+#01|Charakter|character|el carácter|le caractère|A1
+s1e0001|charakter|character|el carácter|le caractère|A1
+s1e0002|dobry|good|bueno|bon|A1
+s1e0003|zły|bad|malo|mauvais|A1
+s1f0002|złośliwy, niegodziwy|mean, wicked|malvado|méchant|A1
+s1e0004|miły|kind|amable|gentil|A1
+s1e0006|sympatyczny|nice, likeable|simpático|sympathique|A1
+s1f0005|antypatyczny|unpleasant|antipático|antipathique|A2
+s1e0005|niegrzeczny, opryskliwy|rude|grosero|grossier|A1
+s1f0006|grzeczny, uprzejmy|polite|educado|poli|A2
+s1e0007|poważny|serious|serio|sérieux|B1
+s1e0008|zabawny|funny|divertido|drôle|A1
+s1e0009|cierpliwy|patient|paciente|patient|A2
+s1e0010|nerwowy|nervous|nervioso|nerveux|A2
+s1f0013|zdenerwowany|irritated|enfadado|énervé|B2
+s1e0011|nieśmiały|shy|tímido|timide|A1
+s1e0012|surowy|strict|severo|sévère|A1
+s1f0009|rozsądek, rozum|reason, sense|la razón|la raison|A1
+s1f0010|szalony|mad, crazy|loco|fou, fol|A2
+#02|Czas|time|el tiempo|le temps|A1
+s1e0013|czas|time|el tiempo|le temps|A1
+s1f0016|zegar|clock|el reloj|l’horloge|A1
+s1e0014|chwila, moment|moment|el momento|le moment|A1
+s1e0015|kiedy|when|cuando|quand|A1
+s1e0016|przed (w czasie)|before|antes|avant|A1
+s1e0017|po (w czasie)|after|después|après|A1
+s1e0018|minuta|minute|el minuto|la minute|A1
+s1e0019|sekunda|second|el segundo|la seconde|A1
+s1e0020|godzina|hour|la hora|l’heure|A1
+s1e0021|jest pierwsza (godzina)|it is one o’clock|Es la una|il est une heure|A1
+s1e0022|o (godzinie)|at (time)|a|à|A1
+s1e0023|pół (godziny)|half (hour)|medio|et demie|A1
+s1e0024|za (przed pełną godziną)|to (the hour)|menos|moins|A1
+s1e0025|po (pełnej godzinie)|past (the hour)|y|et|A1
+s1e0026|kwadrans|quarter (of an hour)|el cuarto|le quart|A1
+s1e0027|późno|late|tarde|tard|A1
+s1e0028|wcześnie|early|temprano|tôt|A1
+s1e0029|rano, poranek|morning|la mañana|le matin|A1
+s1f0036|przedpołudnie|morning (duration)|la mañana|la matinée|A1
+s1e0030|południe (pora)|noon|el mediodía|le midi|A2
+s1e0031|popołudnie|afternoon|la tarde|l’après-midi|A1
+s1f0030|wieczór|evening|la noche|le soir|A1
+s1e0032|noc|night|la noche|la nuit|A1
+s1f0032|północ (pora)|midnight|la medianoche|le minuit|A2
+s1e0033|wczoraj|yesterday|ayer|hier|A1
+s1e0034|dzisiaj|today|hoy|aujourd’hui|A1
+s1e0035|jutro|tomorrow|mañana|demain|A1
+s1e0036|już|already|ya|déjà|A1
+s1e0037|jeszcze, wciąż|still, yet|todavía|encore|A1
+s1e0038|teraz|now|ahora|maintenant|A1
+s1e0039|natychmiast, zaraz|right away|en seguida|tout de suite|A2
+s1e0040|zawsze|always|siempre|toujours|A1
+s1e0041|często|often|a menudo|souvent|A1
+s1e0042|normalny|normal|normal|normal|A2
+s1e0043|czasami|sometimes|a veces|parfois|B1
+s1e0044|nigdy|never|nunca|jamais|A1
+s1f0053|rzadko|rarely|raramente|rarement|B1
+s1e0045|aż do|until|hasta|jusque|A1
+s1e0046|potem, następnie|then|luego|puis|A1
+s1f0043|najpierw|first|primero|d’abord|A1
+s1e0047|zaczynać|begin, start|empezar|commencer|A1
+s1e0048|początek|beginning|el principio|le début|A2
+s1e0049|kończyć|finish|terminar|finir|A1
+s1e0050|koniec|end|el final|la fin|A1
+s1f0022|za (o czasie)|in (time)|dentro de|dans|A1
+s1f0023|z, od (pochodzenie)|from, of|de|de|A1
+s1f0035|około (o czasie)|around (time)|hacia|vers|A1
+s1f0037|dzień (cały)|day (duration)|el día|la journée|A1
+s1f0038|wieczór (cały)|evening (duration)|la velada|la soirée|A1
+s1f0039|od (kiedy)|since|desde|depuis|A2
+s1f0048|ostatni|last|último|dernier|A2
+s1f0049|następny|next|próximo|prochain|A2
+s1f0057|długo|a long time|mucho tiempo|longtemps|A1
+s1f0058|niedługo, wkrótce|soon|pronto|bientôt|A1
+s1f0061|spieszyć się|hurry|darse prisa|se dépêcher|A1
+#03|Części ciała|parts of the body|las partes del cuerpo|les parties du corps|A1
+s1e0051|ciało|body|el cuerpo|le corps|A1
+s1e0052|głowa|head|la cabeza|la tête|A1
+s1f0064|włos|hair (single)|el pelo|le cheveu|A1
+s1e0053|twarz|face|la cara|le visage|A1
+s1e0054|oko|eye|el ojo|l’oeil|A1
+s1e0055|widzieć|see|ver|voir|A1
+s1e0056|ucho|ear|la oreja|l’oreille|A1
+s1e0057|słyszeć|hear|oír|entendre|A1
+s1e0058|nos|nose|la nariz|le nez|A1
+s1e0059|usta|mouth|la boca|la bouche|A1
+s1e0060|język (narząd)|tongue|la lengua|la langue|B1
+s1e0061|ząb|tooth|el diente|la dent|A1
+s1e0062|gardło|throat|la garganta|la gorge|B2
+s1e0063|klatka piersiowa|chest|el pecho|la poitrine|A2
+s1f0075|plecy|back|la espalda|le dos|A1
+s1e0064|serce|heart|el corazón|le coeur|A1
+s1e0065|krew|blood|la sangre|le sang|A2
+s1e0066|ramię, ręka|arm|el brazo|le bras|A1
+s1e0067|łokieć|elbow|el codo|le coude|B1
+s1e0068|dłoń|hand|la mano|la main|A1
+s1e0069|palec|finger|el dedo|le doigt|B1
+s1e0070|brzuch|belly|el vientre|le ventre|A2
+s1e0071|żołądek|stomach|el estómago|l’estomac|A2
+s1e0072|noga|leg|la pierna|la jambe|A1
+s1e0073|kolano|knee|la rodilla|le genou|A1
+s1e0074|stopa|foot|el pie|le pied|B1
+s1e0075|skóra|skin|la piel|la peau|B1
+#04|Dom|house|la casa|la maison|A1
+s1e0076|dom|house|la casa|la maison|A1
+s1e0077|mieszkać|live, reside|vivir|habiter|A1
+s1e0078|sąsiad|neighbour|el vecino|le voisin|A1
+s1e0079|mieszkanie|flat|el piso|l’appartement|A1
+s1e0080|piętro|floor, storey|la planta|l’étage|A1
+s1e0081|schody|stairs|la escalera|l’escalier|A1
+s1e0082|winda|lift|el ascensor|l’ascenseur|B1
+s1e0083|drzwi|door|la puerta|la porte|A1
+s1e0084|klucz|key|la llave|la clé|A1
+s1e0085|korytarz|corridor|el pasillo|le couloir|B2
+s1e0086|kuchnia|kitchen|la cocina|la cuisine|A1
+s1e0087|pokój|room|el cuarto|la pièce|A1
+s1e0088|toaleta|toilet|el servicio|les toilettes|A1
+s1e0089|lustro|mirror|el espejo|le miroir|A2
+s1e0090|pomieszczenie, sala|room, hall|la habitación|la salle|A1
+s1e0091|salon|living room|el salón|le salon|A1
+s1e0092|półka, regał|shelf|el estante|l’étagère|A1
+s1e0093|fotel|armchair|el sillón|le fauteuil|A2
+s1e0094|wygodny|comfortable|cómodo|confortable|A2
+s1e0095|kanapa|sofa|el sofá|le canapé|A1
+s1e0096|podłoga|floor|el suelo|le sol|A1
+s1e0097|dywan|carpet|la alfombra|le tapis|B1
+s1e0098|jadalnia|dining room|el comedor|la salle à manger|A1
+s1e0099|krzesło|chair|la silla|la chaise|A1
+s1e0100|stół|table|la mesa|la table|A1
+s1e0101|lampa|lamp|la lámpara|la lampe|A2
+s1e0102|sufit|ceiling|el techo|le plafond|B2
+s1e0103|sypialnia|bedroom|el dormitorio|la chambre|A1
+s1e0104|łóżko|bed|la cama|le lit|A1
+s1e0105|szafa|wardrobe|el armario|l’armoire|B1
+s1e0106|ściana|wall|la pared|le mur|A1
+s1e0107|okno|window|la ventana|la fenêtre|A1
+s1e0108|balkon|balcony|el balcón|le balcon|A2
+s1e0109|patio, dziedziniec|patio, courtyard|el patio|la cour|B1
+s1f0083|garaż|garage|el garaje|le garage|A2
+s1f0086|parter|ground floor|la planta baja|le rez-de-chaussée|B1
+s1f0106|wazon|vase|el jarrón|le vase|A1
+s1f0107|komoda|chest of drawers|la cómoda|la commode|B1
+#05|Dźwięki|sounds|los sonidos|les sons|A2
+s1e0110|cisza|silence|el silencio|le silence|A2
+s1e0111|cichy (o dźwięku)|quiet|bajo|bas|A1
+s1e0112|hałas|noise|el ruido|le bruit|A1
+s1e0113|głośny|loud|alto|bruyant|B1
+s1e0114|wołać|call|llamar|appeler|A1
+s1f0112|głos|voice|la voz|la voix|A2
+s1f0114|milczący, bezgłośny|silent|silencioso|silencieux|B1
+s1f0115|dzwonić (o dzwonku)|ring|sonar|sonner|A1
+s1f0116|pukać, uderzać|knock, hit|golpear|frapper|A2
+#06|Ekologia|ecology|la ecología|l’écologie|A2
+s1e0115|niszczyć, szkodzić|damage|dañar|abîmer|B1
+s1e0116|chronić|protect|proteger|protéger|B1
+s1e0117|środowisko|environment|el medio ambiente|l’environnement|B2
+#07|Finanse|finance|las finanzas|les finances|A2
+s1e0118|pieniądze|money|el dinero|l’argent|A1
+s1e0119|mieć|have|tener|avoir|A1
+s1e0120|kosztować|cost|costar|coûter|A2
+s1e0121|cena|price|el precio|le prix|A1
+s1e0122|tani|cheap|barato|bon marché|A2
+s1e0123|drogi|expensive|caro|cher|A1
+s1e0124|dość, wystarczająco|enough|bastante|assez|A2
+s1e0125|bezpłatny|free of charge|gratuito|gratuit|B1
+s1e0126|rachunek, konto|account, bill|la cuenta|le compte|A2
+s1e0127|płacić|pay|pagar|payer|A1
+s1e0128|wydawać (pieniądze)|spend|gastar|dépenser|A1
+s1e0129|prawie|almost|casi|presque|A1
+s1e0130|pożyczać (komuś)|lend|prestar|prêter|A2
+s1e0131|oszczędzać|save|ahorrar|économiser|A1
+s1e0132|bank|bank|el banco|la banque|A1
+s1e0133|zmieniać, wymieniać|change|cambiar|changer|A1
+s1f0127|brać|take|tomar|prendre|A1
+s1f0129|pożyczać (od kogoś)|borrow|pedir prestado|emprunter|A1
+s1f0136|bankowy|bank (adj.)|bancario|bancaire|A1
+s1f0137|drobne (pieniądze)|change (coins)|el cambio|la monnaie|A1
+s1f0138|oddawać, zwracać|give back|devolver|rendre|A2
+#08|Gospodarka|economy|la economía|l’économie|A2
+s1e0134|przemysł|industry|la industria|l’industrie|B1
+s1e0135|produkować|manufacture|fabricar|fabriquer|B2
+s1e0136|firma, przedsiębiorstwo|company|la empresa|l’entreprise|A2
+s1e0137|prywatny|private|privado|privé|A2
+s1e0138|publiczny|public|público|public|A2
+s1e0139|interes, biznes|business|el negocio|les affaires|A1
+s1e0140|handlować|trade|comerciar|faire du commerce|A2
+s1f0145|społeczeństwo, spółka|society, company|la sociedad|la société|A2
+s1f0146|fabryka|factory|la fábrica|l’usine|A1
+#09|Higiena|hygiene|la higiene|l’hygiène|A1
+s1e0141|myć|wash|lavar|laver|A1
+s1f0147|myć się|wash oneself|lavarse|se laver|A1
+s1e0142|mydło|soap|el jabón|le savon|A2
+s1e0143|szampon|shampoo|el champú|le shampooing|A2
+s1e0144|czesać|comb|peinar|peigner|A2
+s1e0145|krem|cream|la crema|la crème|A1
+s1e0146|golić|shave|afeitar|raser|B1
+s1e0147|brać prysznic|take a shower|ducharse|se doucher|A1
+s1e0148|ręcznik|towel|la toalla|la serviette|A1
+s1e0149|mokry|wet|mojado|mouillé|A2
+s1e0150|suchy|dry|seco|sec|A1
+s1e0151|kłaść spać|put to bed|acostar|coucher|A2
+s1f0160|kłaść się spać|go to bed|acostarse|se coucher|A1
+s1e0152|spać|sleep|dormir|dormir|A1
+s1e0153|budzić|wake (someone)|despertar|réveiller|A1
+s1e0154|wstawać|get up|levantarse|se lever|A1
+s1e0155|sjesta, drzemka|siesta, nap|la siesta|la sieste|B1
+s1f0150|pasta do zębów|toothpaste|la pasta de dientes|le dentifrice|B1
+s1f0151|prysznic|shower|la ducha|la douche|A1
+s1f0152|kąpiel|bath|el baño|le bain|A1
+s1f0156|chusteczka do nosa|handkerchief|el pañuelo|le mouchoir|B1
+s1f0157|szczotka|brush|el cepillo|la brosse|A1
+s1f0158|szczotkować|brush|cepillar|brosser|A1
+#10|Kalendarz|calendar|el calendario|le calendrier|A1
+s1e0156|kalendarz|calendar|el calendario|le calendrier|A2
+s1e0157|dzień|day|el día|le jour|A1
+s1e0165|tydzień|week|la semana|la semaine|A1
+s1e0158|poniedziałek|Monday|el lunes|le lundi|A1
+s1e0159|wtorek|Tuesday|el martes|le mardi|A1
+s1e0160|środa|Wednesday|el miércoles|le mercredi|A1
+s1e0161|czwartek|Thursday|el jueves|le jeudi|A1
+s1e0162|piątek|Friday|el viernes|le vendredi|A1
+s1e0163|sobota|Saturday|el sábado|le samedi|A1
+s1e0164|niedziela|Sunday|el domingo|le dimanche|A1
+s1f0172|weekend|weekend|el fin de semana|le week-end|A1
+s1e0166|miesiąc|month|el mes|le mois|A1
+s1e0167|styczeń|January|enero|le janvier|A1
+s1e0168|luty|February|febrero|le février|A1
+s1e0169|marzec|March|marzo|le mars|A1
+s1e0170|kwiecień|April|abril|l’avril|A1
+s1e0171|maj|May|mayo|le mai|A1
+s1e0172|czerwiec|June|junio|le juin|A1
+s1e0173|lipiec|July|julio|le juillet|A1
+s1e0174|sierpień|August|agosto|l’août|A1
+s1e0175|wrzesień|September|septiembre|le septembre|A1
+s1e0176|październik|October|octubre|l’octobre|A1
+s1e0177|listopad|November|noviembre|le novembre|A1
+s1e0178|grudzień|December|diciembre|le décembre|A1
+s1e0179|rok|year|el año|l’année|A1
+s1f0186|rok (w rachubie lat)|year (count)|el año|l’an|A1
+s1e0180|pora roku|season|la estación del año|la saison|B1
+s1e0181|wiosna|spring|la primavera|le printemps|A1
+s1e0182|lato|summer|el verano|l’été|A1
+s1e0183|jesień|autumn|el otoño|l’automne|A1
+s1e0184|zima|winter|el invierno|l’hiver|A1
+s1e0185|Nowy Rok|New Year|el Año Nuevo|le Nouvel An|A1
+#11|Kolory|colours|los colores|les couleurs|A1
+s1e0186|kolor|colour|el color|la couleur|A1
+s1e0187|biały|white|blanco|blanc|A1
+s1e0188|czarny|black|negro|noir|A1
+s1e0189|czerwony|red|rojo|rouge|A1
+s1e0190|żółty|yellow|amarillo|jaune|A1
+s1e0191|zielony|green|verde|vert|A1
+s1e0192|niebieski|blue|azul|bleu|A1
+s1e0193|szary|grey|gris|gris|A1
+s1e0194|brązowy|brown|marrón|marron|A1
+s1e0195|jasny|light|claro|clair|A1
+s1e0196|ciemny|dark|oscuro|foncé|A1
+s1f0201|pomarańczowy|orange|naranja|orange|A1
+s1f0203|różowy|pink|rosa|rose|A1
+#12|Kraje, narodowości, języki|countries, nationalities, languages|países, nacionalidades, idiomas|pays, nationalités, langues|A2
+s1e0197|kraj|country|el país|le pays|A2
+s1e0198|pochodzić z|be from|ser de|être de|A1
+s1e0199|Polska|Poland|Polonia|la Pologne|A1
+s1e0200|Hiszpania|Spain|España|l’Espagne|A1
+s1e0201|Niemcy|Germany|Alemania|l’Allemagne|A1
+s1e0202|Anglia|England|Inglaterra|l’Angleterre|A1
+s1e0203|Francja|France|Francia|la France|A1
+s1e0204|Włochy|Italy|Italia|l’Italie|A1
+s1e0205|Grecja|Greece|Grecia|la Grèce|A2
+s1e0206|Rosja|Russia|Rusia|la Russie|A2
+s1e0207|Ameryka|America|América|l’Amérique|A1
+s1e0208|Stany Zjednoczone|United States|los Estados Unidos de América|les États-Unis|A1
+s1e0209|Meksyk|Mexico|Méjico|le Mexique|A2
+s1e0210|Argentyna|Argentina|Argentina|l’Argentine|A2
+s1e0211|mówić|speak|hablar|parler|A1
+s1e0212|wiedzieć, umieć|know|saber|savoir|A1
+s1e0213|tłumaczyć (na inny język)|translate|traducir|traduire|B1
+s1e0214|hiszpański (język)|Spanish (language)|el español|l’espagnol|A1
+s1e0215|słownik|dictionary|el diccionario|le dictionnaire|A1
+s1e0216|język (mowa)|language|la lengua|la langue|A1
+s1e0217|język (obcy)|language|el idioma|la langue|A1
+s1e0218|zagranica|abroad|el extranjero|l’étranger|A2
+s1e0219|cudzoziemiec|foreigner|el extranjero|l’étranger|A1
+s1f0206|Polak|Pole|el polaco|le Polonais|B1
+s1f0207|polski|Polish|polaco|polonais|B2
+s1f0209|Francuz|Frenchman|el francés|le Français|A1
+s1f0210|francuski|French|francés|français|A1
+s1f0216|Belgia|Belgium|Bélgica|la Belgique|A2
+s1f0217|Szwajcaria|Switzerland|Suiza|la Suisse|A2
+s1f0219|amerykański|American|americano|américain|A1
+s1f0220|Europa|Europe|Europa|l’Europe|A1
+s1f0223|francuski (język)|French (language)|el francés|le français|A1
+s1f0224|polski (język)|Polish (language)|el polaco|le polonais|B2
+#13|Kształty|shapes|las formas|les formes|A1
+s1e0220|kształt|shape|la forma|la forme|A2
+s1e0221|kwadrat|square|el cuadrado|le carré|A2
+s1e0222|koło, okrąg|circle|el círculo|le cercle|A1
+s1e0223|okrągły|round|redondo|rond|A2
+s1e0224|prosty|straight|recto|droit|A1
+s1f0231|płaski|flat|plano|plat|A1
+#14|Kultura i sztuka|culture and art|la cultura y el arte|la culture et l’art|A2
+s1e0225|kultura|culture|la cultura|la culture|A1
+s1e0226|muzeum|museum|el museo|le musée|A2
+s1e0227|obraz|painting|el cuadro|le tableau|A1
+s1e0228|malować|paint|pintar|peindre|A1
+s1e0229|sztuka|art|el arte|l’art|A1
+s1e0230|rysować|draw|dibujar|dessiner|A1
+s1e0231|fotografia|photography|la fotografía|la photographie|A2
+s1e0232|aparat fotograficzny|camera|la cámara|l’appareil photo|A1
+s1e0233|kino|cinema|el cine|le cinéma|A1
+s1e0234|film|film|la película|le film|A2
+s1e0235|teatr|theatre|el teatro|le théâtre|A1
+s1e0236|aktor|actor|el actor|l’acteur|A1
+s1e0237|tańczyć|dance|bailar|danser|A1
+s1e0238|muzyka|music|la música|la musique|A1
+s1e0239|klasyczny|classical|clásico|classique|B1
+s1e0240|słuchać|listen|escuchar|écouter|A1
+s1e0241|grać (na instrumencie)|play (an instrument)|tocar|jouer|A1
+s1e0242|fortepian|piano|el piano|le piano|A1
+s1e0243|gitara|guitar|la guitarra|la guitare|A1
+s1e0244|zespół|band|el grupo|le groupe|A1
+s1e0245|koncert|concert|el concierto|le concert|A1
+s1e0246|śpiewać|sing|cantar|chanter|A1
+s1e0247|cud|wonder|la maravilla|la merveille|A2
+s1f0233|interesować się|be interested in|interesarse|s’intéresser|A2
+s1f0235|zdjęcie|photo|la foto|la photo|A1
+s1f0237|świetny, genialny|great|genial|génial|A1
+s1f0242|piosenkarz|singer|el cantante|le chanteur|A1
+s1f0245|muzyk|musician|el músico|le musicien|A1
+s1f0249|oglądać|watch|mirar|regarder|A1
+#15|Liczby|numbers|los números|les nombres|A1
+s1e0248|liczyć|count|contar|compter|A2
+s1e0249|numer|number|el número|le numéro|A1
+s1e0250|ile|how many, how much|cuanto|combien|A1
+s1e0251|zero|zero|cero|zéro|A1
+s1e0252|jeden|one|uno|un|A1
+s1e0253|dwa|two|dos|deux|A1
+s1e0254|trzy|three|tres|trois|A1
+s1e0255|cztery|four|cuatro|quatre|A1
+s1e0256|pięć|five|cinco|cinq|A1
+s1e0257|sześć|six|seis|six|A1
+s1e0258|siedem|seven|siete|sept|A1
+s1e0259|osiem|eight|ocho|huit|A1
+s1e0260|dziewięć|nine|nueve|neuf|A1
+s1e0261|dziesięć|ten|diez|dix|A1
+s1e0262|jedenaście|eleven|once|onze|A1
+s1e0263|dwanaście|twelve|doce|douze|A1
+s1e0264|trzynaście|thirteen|trece|treize|A1
+s1e0265|czternaście|fourteen|catorce|quatorze|A1
+s1e0266|piętnaście|fifteen|quince|quinze|A1
+s1e0267|szesnaście|sixteen|dieciséis|seize|A1
+s1e0268|siedemnaście|seventeen|diecisiete|dix-sept|A1
+s1e0269|osiemnaście|eighteen|dieciocho|dix-huit|A1
+s1e0270|dziewiętnaście|nineteen|diecinueve|dix-neuf|A1
+s1e0271|dwadzieścia|twenty|veinte|vingt|A1
+s1e0272|trzydzieści|thirty|treinta|trente|A1
+s1e0273|czterdzieści|forty|cuarenta|quarante|A1
+s1e0274|pięćdziesiąt|fifty|cincuenta|cinquante|A1
+s1e0275|sześćdziesiąt|sixty|sesenta|soixante|A1
+s1e0276|siedemdziesiąt|seventy|setenta|soixante-dix|A1
+s1e0277|osiemdziesiąt|eighty|ochenta|quatre-vingts|A1
+s1e0278|dziewięćdziesiąt|ninety|noventa|quatre-vingt-dix|A1
+s1e0279|sto|one hundred|cien|cent|A1
+s1e0280|dwieście|two hundred|doscientos|deux cents|A1
+s1e0281|trzysta|three hundred|trescientos|trois cents|A1
+s1e0282|czterysta|four hundred|cuatrocientos|quatre cents|A1
+s1e0283|pięćset|five hundred|quinientos|cinq cents|A1
+s1e0284|sześćset|six hundred|seiscientos|six cents|A1
+s1e0285|siedemset|seven hundred|setecientos|sept cents|A1
+s1e0286|osiemset|eight hundred|ochocientos|huit cents|A1
+s1e0287|dziewięćset|nine hundred|novecientos|neuf cents|A1
+s1e0288|tysiąc|thousand|mil|mille|A2
+s1e0289|milion|million|un millón|un million|A2
+s1e0290|miliard|billion|mil millones|un milliard|B2
+s1f0288|raz (krotność)|time (occurrence)|la vez|la fois|A1
+#16|Media i technologia|media and technology|los medios y la tecnología|les médias et la technologie|A2
+s1e0291|poczta|post|el correo|la poste|A1
+s1e0292|list|letter|la carta|la lettre|A1
+s1e0293|kartka, karta|card|la tarjeta|la carte|A1
+s1e0294|pocztowy|postal|postal|postal|B2
+s1e0295|znaczek|stamp|el sello|le timbre|A2
+s1e0296|adres|address|la dirección|l’adresse|A1
+s1e0297|wysyłać|send|enviar|envoyer|A2
+s1e0298|listonosz|postman|el cartero|le facteur|B1
+s1e0299|telefon|telephone|el teléfono|le téléphone|A1
+s1e0300|dzwonić (telefonować)|phone|llamar|téléphoner|A1
+s1e0301|słucham? (przez telefon)|hello? (on the phone)|¡Diga!|Allô ?|A1
+s1e0302|telefoniczny|telephone (adj.)|telefónico|téléphonique|A1
+s1e0303|gazeta|newspaper|el periódico|le journal|A1
+s1e0304|czasopismo|magazine|la revista|la revue|A1
+s1e0305|radio|radio|la radio|la radio|A1
+s1e0306|telewizor|TV set|el televisor|le téléviseur|A1
+s1e0307|telewizja|television|la televisión|la télévision|A1
+s1e0308|program|programme|el programa|le programme|A1
+s1e0309|komputer|computer|el ordenador|l’ordinateur|A1
+s1e0310|internet|internet|Internet|Internet|A1
+s1e0311|wiadomość|message|el mensaje|le message|A1
+s1e0312|elektroniczny|electronic|electrónico|électronique|B1
+s1f0294|koperta|envelope|el sobre|l’enveloppe|A2
+s1f0295|paczka|parcel|el paquete|le colis|B1
+s1f0296|adresować|address (a letter)|poner la dirección|adresser|A1
+s1f0299|komórka (telefon)|mobile phone|el móvil|portable|A1
+s1f0300|aparat, urządzenie|device|el aparato|l’appareil|B1
+s1f0309|kanał (telewizyjny)|channel|el canal|la chaîne|B1
+s1f0310|magnetofon|tape recorder|el magnetófono|le magnétophone|B1
+s1f0311|e-mail|e-mail|el correo electrónico|l'e-mail|A1
+#17|Miary|measures|las medidas|les mesures|A1
+s1e0313|metr|metre|el metro|le mètre|A2
+s1e0314|centymetr|centimetre|el centímetro|le centimètre|A2
+s1e0315|kilometr|kilometre|el kilómetro|le kilomètre|A2
+s1e0316|gram|gram|el gramo|le gramme|A2
+s1e0317|kilogram|kilogram|el kilogramo|le kilogramme|A2
+s1e0318|tona|tonne|la tonelada|la tonne|A2
+s1e0319|pół|half|medio|demi|A1
+s1e0320|lekki|light|ligero|léger|A1
+s1e0321|ciężki|heavy|pesado|lourd|A1
+s1e0322|litr|litre|el litro|le litre|A2
+s1e0323|butelka|bottle|la botella|la bouteille|A1
+s1e0324|pełny|full|lleno|plein|A1
+s1e0325|pusty|empty|vacío|vide|A2
+s1e0326|puszka|can|la lata|la cannette|A1
+s1e0327|paczka, opakowanie|packet|el paquete|le paquet|B2
+s1e0328|kawałek|piece|el trozo|le morceau|A1
+s1e0329|coś|something|algo|quelque chose|A1
+s1e0330|wszystko|everything|todo|tout|A1
+s1e0331|nic|nothing|nada|rien|A1
+s1e0332|duży|big|grande|grand|A1
+s1e0333|mały|small|pequeño|petit|A1
+s1e0334|dużo|a lot|mucho|beaucoup|A1
+s1e0335|mało|little|poco|peu|A1
+s1e0336|tylko|only|sólo|seulement|A1
+s1e0337|długi|long|largo|long|A1
+s1e0338|krótki|short|corto|court|A1
+s1e0339|szeroki|wide|ancho|large|A2
+s1e0340|wąski|narrow|estrecho|étroit|B1
+s1f0321|cały|whole|todo|tout|A2
+s1f0324|więcej|more|más|plus|A1
+s1f0327|kilka|a few|algunos|quelques|A2
+s1f0329|około|about|aproximadamente|environ|A1
+s1f0330|niski (o rzeczy)|low|bajo|bas|A2
+s1f0331|wysoki (o rzeczy)|high|alto|haut|A1
+s1f0336|gruby|thick|grueso|épais|A1
+s1f0337|cienki|thin|fino|fin|A1
+s1f0340|za dużo, zbyt|too much|demasiado|trop|A1
+s1f0315|pudełko|box|la caja|la boîte|A1
+#18|Miasto|town|la ciudad|la ville|A1
+s1e0341|miasto|town, city|la ciudad|la ville|A1
+s1e0342|stolica|capital|la capital|la capitale|A2
+s1e0343|ulica|street|la calle|la rue|A1
+s1e0344|plac|square|la plaza|la place|A2
+s1e0345|centrum|centre|el centro|le centre|A2
+s1e0346|dzielnica|district|el barrio|le quartier|B1
+s1e0347|park|park|el parque|le parc|A1
+s1e0349|autobus|bus|el autobús|l’autobus|A1
+s1e0350|tramwaj|tram|el tranvía|le tramway|A2
+s1e0351|przystanek|stop|la parada|l’arrêt|A1
+s1e0352|metro|underground|el metro|le métro|B2
+s1e0353|taksówka|taxi|el taxi|le taxi|A1
+s1e0354|parkować|park|aparcar|garer|A1
+s1e0355|most|bridge|el puente|le pont|A1
+s1e0356|budować|build|construir|construire|A1
+s1e0357|budynek|building|el edificio|l’immeuble|A1
+s1e0358|nowoczesny|modern|moderno|moderne|A2
+s1e0359|stary, zabytkowy|old, ancient|antiguo|ancien|A1
+s1f0359|stacja|station|la estación|la station|A1
+s1f0360|bilet (komunikacji miejskiej)|ticket|el billete|le ticket|A1
+s1f0362|parking|car park|el aparcamiento|le parking|A2
+s1f0363|przechodzić (przez ulicę)|cross|cruzar|traverser|A2
+#19|Moda|fashion|la moda|la mode|A1
+s1e0360|ubranie|clothes|la ropa|les vêtements|A1
+s1e0361|nosić (ubranie)|wear|llevar|porter|A1
+s1e0362|sweter|jumper|el jersey|le pull-over|B1
+s1e0363|koszula|shirt|la camisa|la chemise|A1
+s1e0364|spodnie|trousers|los pantalones|le pantalon|A1
+s1e0365|skarpetka|sock|el calcetín|la chaussette|A2
+s1e0366|dżinsy|jeans|los vaqueros|le jean|A1
+s1e0367|kurtka|jacket|la cazadora|le blouson|A1
+s1e0368|kieszeń|pocket|el bolsillo|la poche|A1
+s1e0369|bluzka|blouse|la blusa|le chemisier|A2
+s1e0370|spódnica|skirt|la falda|la jupe|A1
+s1e0371|sukienka|dress|el vestido|la robe|A1
+s1e0372|płaszcz|coat|el abrigo|le manteau|A1
+s1e0373|parasol|umbrella|el paraguas|le parapluie|A1
+s1e0374|kapelusz|hat|el sombrero|le chapeau|A1
+s1e0375|but|shoe|el zapato|la chaussure|A1
+s1e0376|kozak (but)|boot|la bota|la botte|B1
+s1e0377|elegancki|elegant|elegante|élégant|B2
+s1e0378|ubierać (kogoś)|dress|vestir|habiller|A1
+s1e0379|moda|fashion|la moda|la mode|A2
+s1e0380|torebka|handbag|el bolso|le sac à main|A2
+s1e0381|pierścionek|ring|el anillo|la bague|A1
+s1e0382|okulary|glasses|las gafas|les lunettes|A1
+s1e0383|zegarek|watch|el reloj|la montre|A1
+s1e0384|świetny|great|estupendo|formidable|A1
+s1e0385|zbyt, za bardzo|too (much)|demasiado|trop|A1
+s1f0367|wkładać (ubranie)|put on|ponerse|mettre|A1
+s1f0368|zdejmować|take off|quitarse|enlever|A1
+s1f0370|koszulka|T-shirt|la camiseta|le tee-shirt|A1
+s1f0373|garnitur|suit|el traje|le costume|A2
+s1f0374|krawat|tie|la corbata|la cravate|A2
+s1f0375|marynarka|jacket (suit)|la chaqueta|la veste|A1
+s1f0380|szorty|shorts|los pantalones cortos|le short|A2
+s1f0386|ubierać się|get dressed|vestirse|s’habiller|A1
+s1f0387|rozbierać się|get undressed|desvestirse|se déshabiller|A2
+s1f0388|ubrany|dressed|vestido|habillé|A2
+s1f0389|przebierać się|get changed|cambiarse|se changer|A2
+s1f0392|przymierzać|try on|probarse|essayer|A2
+s1f0393|rozmiar|size|la talla|la taille|A1
+#20|Mowa i komunikacja|speech and communication|el habla y la comunicación|la parole et la communication|A2
+s1e0386|jak|how|como|comment|A1
+s1e0387|mówić, powiedzieć|say|decir|dire|A1
+s1e0388|tak|yes|sí|oui|A1
+s1e0389|nie|no|no|non|A1
+s1e0390|że|that|que|que|A1
+s1e0391|słowo|word|la palabra|le mot|A1
+s1e0392|znaczyć|mean|significar|signifier|A1
+s1e0393|zdanie|sentence|la frase|la phrase|A1
+s1e0394|przykład|example|el ejemplo|l’exemple|A1
+s1e0395|opisywać|describe|describir|décrire|A1
+s1e0396|literować|spell|deletrear|épeler|A1
+s1e0397|przedstawiać|introduce|presentar|présenter|A1
+s1e0398|nazywać się|be called|llamarse|s’appeler|A1
+s1e0399|miło mi|pleased to meet you|encantado|enchanté|A1
+s1e0400|znać|know (someone)|conocer|connaître|A1
+s1e0401|przyjemność|pleasure|el gusto|le plaisir|A1
+s1e0402|pan|Mr, sir|el Señor|Monsieur|A1
+s1e0403|pani|Mrs, madam|la Señora|Madame|A1
+s1e0404|szanowny|dear (formal)|estimado|cher|A1
+s1e0405|znajdować, spotykać|find, meet|encontrar|trouver|A1
+s1e0406|spotkanie, randka|appointment, date|la cita|le rendez-vous|A1
+s1e0407|dzień dobry|good morning|¡Buenos días!|Bonjour !|A1
+s1e0408|dobry wieczór|good evening|¡Buenas tardes!|Bonsoir !|A1
+s1e0409|dobranoc|good night|¡Buenas noches!|Bonne nuit !|A1
+s1e0410|cześć|hi|¡Hola!|Salut !|A1
+s1e0411|co słychać?|how are you?|Qué tal|Comment ça va ?|A1
+s1e0412|wkrótce|soon|pronto|bientôt|A1
+s1e0413|do widzenia|goodbye|¡Adiós!|Au revoir !|A1
+s1e0414|miłego dnia|have a nice day|¡Que tenga un buen día!|Bonne journée !|A1
+s1e0415|dziękuję|thank you|Gracias|Merci !|A1
+s1e0416|nie ma za co|you’re welcome|De nada|De rien !|A1
+s1e0417|prosić|ask for|pedir|demander|A1
+s1e0418|proszę|please|Por favor|s’il vous plaît|A1
+s1e0419|przepraszam|excuse me|¡Perdone!|Pardon !|A1
+s1e0420|przykro mi|I’m sorry|Lo siento|désolé|A1
+s1e0421|szkoda|pity|la lástima|dommage|A2
+s1f0403|mówić (rozmawiać)|speak|hablar|parler|A1
+s1f0404|czy (w pytaniu)|question particle|-|est-ce que|A2
+s1f0407|nie (przeczenie)|not|no|ne...pas|A1
+s1f0408|ależ tak (na przeczenie)|yes (contradicting)|que sí|si|A1
+s1f0418|panna|Miss|señorita|Mademoiselle|A1
+s1f0421|witać się|greet each other|saludarse|se saluer|A2
+s1f0426|zobaczyć się znowu|see again|volver a verse|se revoir|A2
+s1f0432|wybaczać|excuse, forgive|disculpar|excuser|A1
+s1f0433|przebaczenie|forgiveness|el perdón|le pardon|B1
+s1f0435|poważny (o sprawie)|serious|grave|grave|B1
+s1f0436|nic nie szkodzi|never mind|No pasa nada|Ça ne fait rien !|A2
+s1f0437|proszę (podając), oto|here you are|aquí tienes|Voilà !|A1
+s1f0438|drogi (bliski)|dear|querido|cher|A1
+s1f0439|na zdrowie! (toast)|cheers!|¡Salud!|À ta santé !|A2
+s1f0440|nawzajem|same to you|¡Igualmente!|À toi de même !|A2
+#21|Natura|nature|la naturaleza|la nature|A1
+s1e0422|przyroda|nature|la naturaleza|la nature|A2
+s1e0423|świat|world|el mundo|le monde|A1
+s1e0424|gwiazda|star|la estrella|l’étoile|A1
+s1e0425|Księżyc|Moon|la Luna|la Lune|A1
+s1e0426|Ziemia|Earth|la Tierra|la terre|A2
+s1e0427|woda|water|el agua|l’eau|A1
+s1e0428|ocean|ocean|el océano|l’océan|B1
+s1e0429|wyspa|island|la isla|l’île|A1
+s1e0430|morze|sea|el mar|la mer|A1
+s1e0431|rzeka|river|el río|le fleuve|A1
+s1e0432|jezioro|lake|el lago|le lac|A2
+s1e0433|góra|mountain|la montaña|la montagne|A1
+s1e0434|las|forest|el bosque|le bois|A2
+s1f0442|obserwować|observe|observar|observer|B1
+s1f0449|brzeg|shore, edge|la orilla|le bord|A2
+s1f0451|piasek|sand|la arena|le sable|B1
+s1f0452|kamień|stone|la piedra|la pierre|A1
+s1f0458|teren|terrain|el terreno|le terrain|B2
+#22|Nauka i edukacja|learning and education|el aprendizaje y la educación|l’apprentissage et l’éducation|A2
+s1e0435|szkoła|school|la escuela|l’école|A1
+s1e0436|klasa (grupa uczniów)|class|la clase|la classe|A1
+s1e0437|nauczyciel|teacher|el maestro|le maître|A1
+s1e0438|uczeń|pupil|el alumno|l’élève|B1
+s1e0439|pilny|diligent|aplicado|appliqué|B1
+s1e0440|leniwy|lazy|vago|paresseux|A1
+s1e0441|studiować|study|estudiar|étudier|A1
+s1e0442|uniwersytet|university|la universidad|l’université|A2
+s1e0443|profesor|professor|el profesor|le professeur|B1
+s1e0444|zajęcia|class (session)|la clase|la séance|A1
+s1e0445|przerwa|break|el recreo|la récréation|A1
+s1e0446|uczęszczać|attend|asistir|assister|B1
+s1e0447|kurs|course|el curso|le cours|A1
+s1e0448|lekcja|lesson|la lección|la leçon|A1
+s1e0449|temat|topic|el tema|le sujet|A1
+s1e0450|pisać|write|escribir|écrire|A1
+s1e0451|tablica|blackboard|la pizarra|le tableau|A2
+s1e0452|kreda|chalk|la tiza|la craie|A2
+s1e0453|książka|book|el libro|le livre|A1
+s1e0454|czytać|read|leer|lire|A1
+s1e0455|tekst|text|el texto|le texte|A2
+s1e0456|o (czymś), na temat|about|sobre|sur|A1
+s1e0457|strona|page|la página|la page|A1
+s1e0458|biblioteka|library|la biblioteca|la bibliothèque|A1
+s1e0459|uczyć się|learn|aprender|apprendre|A1
+s1e0460|łatwy|easy|fácil|facile|A1
+s1e0461|trudny|difficult|difícil|difficile|A1
+s1e0462|rozumieć|understand|entender|comprendre|A2
+s1e0463|powtarzać|repeat|repetir|répéter|A1
+s1e0464|zadanie domowe|homework|los deberes|le devoir|A1
+s1e0465|zeszyt|exercise book|el cuaderno|le cahier|A1
+s1e0466|pokazywać|show|mostrar|montrer|A1
+s1e0467|pytać|ask|preguntar|demander|A1
+s1e0468|odpowiadać|answer|responder|répondre|A1
+s1e0469|wiedzieć|know|saber|savoir|A1
+s1e0470|zapominać|forget|olvidar|oublier|A1
+s1e0471|przygotowany|prepared|preparado|préparé|B1
+s1e0472|egzamin|exam|el examen|l’examen|A2
+s1e0473|błąd|mistake|el error|l'erreur|A2
+s1e0474|dyskutować|discuss|discutir|discuter|A1
+s1e0475|ocena|mark|la nota|la note|A2
+s1e0476|przedmiot (szkolny)|subject|la asignatura|la matière|A1
+s1e0477|ulubiony|favourite|favorito|préféré|A1
+s1e0478|matematyka|mathematics|las matemáticas|les mathématiques|B1
+s1e0479|geografia|geography|la geografía|la géographie|B1
+s1e0480|chemia|chemistry|la química|la chimie|B1
+s1e0481|fizyka|physics|la física|la physique|B1
+s1e0482|historia|history|la historia|l’histoire|A1
+s1e0483|biologia|biology|la biología|la biologie|B1
+s1e0484|kolega (ze szkoły)|classmate|el compañero|le camarade|A1
+s1e0485|inteligencja|intelligence|la inteligencia|l’intelligence|A2
+s1e0486|głupota, bzdura|nonsense|la tontería|la bêtise|B1
+s1e0487|musieć|have to, must|tener que|devoir|A1
+s1e0488|trzeba|one must|hay que|il faut|A2
+s1f0461|błyskotliwy|brilliant|brillante|brillant|A2
+s1f0462|głupi|stupid|tonto|bête|B1
+s1f0471|wyjaśniać|explain|explicar|expliquer|A2
+s1f0472|pytanie|question|la pregunta|la question|A1
+s1f0484|sprawdzać|check|controlar|contrôler|A1
+s1f0501|nauczycielka|teacher (female)|la profesora|la professeur|A1
+#23|Odżywianie|food and nutrition|la alimentación|l’alimentation|A1
+s1e0489|jeść śniadanie|have breakfast|desayunar|prendre le petit déjeuner|A1
+s1e0490|głód|hunger|el hambre|la faim|B1
+s1e0491|żywność, pokarm|food|el alimento|l’aliment|A1
+s1e0492|chleb|bread|el pan|le pain|A1
+s1e0493|bułka|bread roll|el panecillo|le petit pain|A1
+s1e0494|kroić|cut|cortar|couper|A1
+s1e0495|masło|butter|la mantequilla|le beurre|A1
+s1e0496|miód|honey|la miel|le miel|A2
+s1e0497|dżem|jam|la mermelada|la confiture|A2
+s1e0498|mleko|milk|la leche|le lait|A1
+s1e0499|kakao|cocoa|el cacao|le cacao|B2
+s1e0500|jogurt|yoghurt|el yogur|le yaourt|A1
+s1e0501|ser|cheese|el queso|le fromage|A1
+s1e0502|twaróg|curd cheese|el requesón|le fromage blanc|A2
+s1e0503|świeży|fresh|fresco|frais|A2
+s1e0504|śmietana|cream|la nata|la crème|A1
+s1e0505|jajko|egg|el huevo|l’oeuf|A1
+s1e0506|szynka|ham|el jamón|le jambon|A2
+s1e0507|kiełbasa|sausage|la salchicha|le saucisson|A2
+s1e0508|gotować|cook|cocinar|cuire|A1
+s1e0509|restauracja|restaurant|el restaurante|le restaurant|A1
+s1e0510|jeść|eat|comer|manger|A1
+s1e0511|jeść kolację|have dinner|cenar|dîner|A1
+s1e0512|zupa|soup|la sopa|la soupe|A1
+s1e0513|ryż|rice|el arroz|le riz|A1
+s1e0514|makaron|pasta|los macarrones|les pâtes|A2
+s1e0515|frytki|chips, fries|las patatas fritas|les frites|A1
+s1e0516|olej|oil|el aceite|l’huile|A2
+s1e0517|ryba (jedzenie)|fish|el pescado|le poisson|A1
+s1e0518|smażyć|fry|freír|faire frire|A2
+s1e0519|mięso|meat|la carne|la viande|A1
+s1e0520|owoce morza|seafood|el marisco|les fruits de mer|A2
+s1e0521|paella|paella|la paella|la paella|A2
+s1e0522|sos|sauce|la salsa|la sauce|A2
+s1e0523|sól|salt|la sal|le sel|A2
+s1e0524|pieprz|pepper|la pimienta|le poivre|A2
+s1e0525|smaczny|tasty|rico|savoureux|B1
+s1e0526|sałatka|salad|la ensalada|la salade|A1
+s1e0527|smacznego!|enjoy your meal!|¡Qué aproveche!|Bon appétit !|A1
+s1e0528|pragnienie|thirst|la sed|la soif|B1
+s1e0529|pić|drink|beber|boire|A1
+s1e0530|sok|juice|el zumo|le jus|A1
+s1e0531|mineralny|mineral|mineral|minéral|B1
+s1e0532|kawiarnia|café|la cafetería|la cafétéria|A1
+s1e0533|czekolada|chocolate|el chocolate|le chocolat|A1
+s1e0534|tort, ciasto|cake|la tarta|le gâteau|A1
+s1e0535|słodki|sweet|dulce|sucré|A1
+s1e0536|ciastko|pastry|el pastel|la pâtisserie|A2
+s1e0537|herbatnik|biscuit|la galleta|le biscuit|A1
+s1e0538|lody|ice cream|el helado|la glace|A1
+s1e0539|kawa|coffee|el café|le café|A1
+s1e0540|czarna kawa|black coffee|el café solo|le café noir|A1
+s1e0541|herbata|tea|el té|le thé|A1
+s1e0542|cukier|sugar|el azúcar|le sucre|A1
+s1e0543|bar|bar|el bar|le bar|A1
+s1e0544|tapa (przekąska)|tapa|la tapa|la tapa|A2
+s1e0545|omlet|omelette|la tortilla|l’omelette|A2
+s1e0546|piwo|beer|la cerveza|la bière|A2
+s1e0547|wino|wine|el vino|le vin|A2
+s1e0548|białe wino|white wine|el vino blanco|le vin blanc|A1
+s1f0504|jeść obiad|have lunch|almorzar|déjeuner|A1
+s1f0505|śniadanie|breakfast|el desayuno|le petit déjeuner|A1
+s1f0509|bagietka|baguette|la barra de pan|la baguette|A1
+s1f0510|rogalik|croissant|el cruasán|le croissant|A1
+s1f0517|kanapka|sandwich|el bocadillo|le sandwich|A1
+s1f0539|gazowany|sparkling|con gas|gazeux|B2
+s1f0540|danie|dish|el plato|plat|A1
+s1f0545|kawiarnia (lokal)|café|el café|le café|A1
+s1f0547|posiłek|meal|la comida|le repas|A1
+s1f0548|apetyt|appetite|el apetito|l’appétit|B1
+s1f0549|pyszny|delicious|delicioso|délicieux|A1
+#24|Opinie|opinions|las opiniones|les opinions|A2
+s1e0549|opinia, zdanie|opinion|la opinión|l’avis|A2
+s1e0550|pomysł|idea|la idea|l’idée|A1
+s1e0551|dlaczego|why|Por qué|pourquoi|A1
+s1e0552|ponieważ|because|porque|parce que|A1
+s1e0553|dlatego|that’s why|por eso|c’est pourquoi|A2
+s1e0554|i|and|y|et|A1
+s1e0555|i (przed i-, hi-)|and (before i-)|e|-|A1
+s1e0556|myśleć|think|pensar|penser|A1
+s1e0557|też, także|also|también|aussi|A1
+s1e0558|też nie|neither|tampoco|non plus|B2
+s1e0559|ale|but|pero|mais|A1
+s1e0560|lecz, tylko|but (rather)|sino|mais plutôt|A1
+s1e0561|lub|or|o|ou|A1
+s1e0562|lub (przed o-, ho-)|or (before o-)|u|-|A1
+s1e0564|jeśli|if|si|si|A1
+s1e0565|woleć|prefer|preferir|préférer|A2
+s1e0566|równy, taki sam|equal|igual|égal|B1
+s1e0567|więcej, bardziej|more|más|plus|A1
+s1e0568|mniej|less|menos|moins|A2
+s1e0569|możliwy|possible|posible|possible|A2
+s1e0570|tak ... jak|as ... as|tan como|aussi ... que|A2
+s1e0571|tyle ... co|as much as|tanto como|autant que|A2
+s1e0572|pewny|sure|seguro|sûr|A1
+s1e0573|jasny, oczywisty|clear|claro|clair|A2
+s1e0574|prawda|truth|la verdad|la vérité|A2
+s1e0575|ważny|important|importante|important|A1
+s1f0561|ten sam|the same|el mismo|le même|A1
+s1f0562|różny|different|diferente|différent|A1
+s1f0564|zgoda!|agreed!|¡De acuerdo!|D’accord !|A2
+s1f0566|może|maybe|quizás|peut-être|A1
+s1f0567|prawdziwy|true|verdadero|vrai|A1
+s1f0568|naprawdę|really|de verdad|vraiment|A1
+s1f0569|fałszywy|false|falso|faux|A1
+s1f0570|prawdopodobnie|probably|probablemente|probablement|A2
+s1f0571|więc|so|entonces|alors|A1
+s1f0573|racja|right (being right)|la razón|la raison|A1
+s1f0574|wina, krzywda|wrong, fault|la culpa|le tort|A1
+s1f0575|zwłaszcza|especially|sobre todo|surtout|A2
+s1f0576|jak, jako|like, as|como|comme|A1
+#25|Osoba|person|la persona|la personne|A1
+s1e0576|być|be|ser|être|A1
+s1e0577|ja|I|yo|je|A1
+s1e0578|ty|you|tú|tu|A1
+s1e0579|on|he|él|il|A1
+s1e0580|ona|she|ella|elle|A1
+s1e0581|pan, pani (forma grzecznościowa)|you (formal)|usted|vous|A1
+s1e0582|my|we|nosotros|nous|A1
+s1e0583|wy|you (plural)|vosotros|vous|A1
+s1e0584|oni|they|ellos|ils|A1
+s1e0585|państwo (forma grzecznościowa)|you (formal plural)|ustedes|vous|A1
+s1e0586|być (stan, położenie)|be (state)|estar|-|A1
+s1e0587|kto|who|quien|qui|A1
+s1e0588|kobieta|woman|la mujer|la femme|A1
+s1e0589|mężczyzna|man|el hombre|l’homme|A1
+s1e0590|chłopiec|boy|el chico|le garçon|A1
+s1e0591|osoba|person|la persona|la personne|A1
+s1e0592|człowiek|human being|el hombre|l’être humain|B1
+s1e0593|ludzie|people|la gente|les gens|A1
+s1e0594|ktoś|someone|alguien|quelqu’un|A1
+s1e0595|nikt|nobody|nadie|personne|A2
+s1e0596|jakiś, któryś|some|alguno|quelque|A1
+s1e0597|żaden|none|ninguno|aucun|B1
+s1e0598|inny|other|otro|l’autre|A1
+s1e0599|każdy|each|cada|chaque|A1
+s1e0600|wszyscy|everybody|todos|tous|A1
+s1f0581|dziewczynka, dziewczyna|girl|la chica|la fille|A1
+s1f0582|to|that, it|eso|ça|A1
+s1f0583|jaki, który|which|cuál|quel|A1
+s1f0584|ten|this|este|ce, cet|A1
+s1f0585|ta|this (fem.)|esta|cette|A1
+s1f0593|mój|my|mi|mon|A1
+s1f0594|twój|your|tu|ton|A1
+s1f0595|jego, jej|his, her|su|son|A1
+s1f0596|nasz|our|nuestro|notre|A1
+s1f0597|wasz, pański|your|vuestro|votre|A1
+s1f0598|ich|their|su|leur|A1
+#26|Państwo|the state|el Estado|l’État|A2
+s1e0601|państwo|state|el estado|l’État|A2
+s1e0602|wolność|freedom|la libertad|la liberté|A2
+s1e0603|prezydent|president|el presidente|le président|B1
+s1e0604|parlament|parliament|el parlamento|le parlement|B2
+s1e0605|minister|minister|el ministro|le ministre|B2
+s1e0606|rządzić|govern|gobernar|gouverner|B1
+s1e0607|naród|nation|la nación|la nation|A2
+s1f0602|królowa|queen|la reina|la reine|A2
+#27|Podróże|travel|los viajes|les voyages|A1
+s1e0608|podróżować|travel|viajar|voyager|A1
+s1e0609|wakacje|holidays|las vacaciones|les vacances|A1
+s1e0610|biuro podróży, agencja|agency|la agencia|l’agence|A2
+s1e0611|rezerwować|book|reservar|réserver|A1
+s1e0612|hotel|hotel|el hotel|l’hôtel|A1
+s1e0613|spędzać (czas)|spend (time)|pasar|passer|A1
+s1e0614|plecak|rucksack|la mochila|le sac à dos|A2
+s1e0615|torba|bag|la bolsa|le sac|A1
+s1e0616|walizka|suitcase|la maleta|la valise|A2
+s1e0617|bagaż|luggage|el equipaje|les bagages|B1
+s1e0618|gotowy|ready|listo|prêt|A1
+s1e0619|granica|border|la frontera|la frontière|B1
+s1e0620|paszport|passport|el pasaporte|le passeport|B1
+s1e0621|mapa|map|el mapa|la carte|A1
+s1e0622|wycieczka|trip, excursion|la excursión|l’excursion|A1
+s1e0623|kemping|campsite|el camping|le camping|B1
+s1e0624|namiot|tent|la tienda de campaña|la tente|B1
+s1e0625|turystyka|tourism|el turismo|le tourisme|B1
+s1e0626|informować|inform|informar|informer|B1
+s1e0627|planować|plan|planear|planifier|A1
+s1e0628|zwiedzać, odwiedzać|visit|visitar|visiter|A1
+s1e0629|przewodnik|guide|el guía|le guide|B1
+s1e0630|zabytek, pomnik|monument|el monumento|le monument|B1
+s1e0631|sławny|famous|famoso|célèbre|A1
+s1e0632|odpoczywać|rest|descansar|se reposer|B1
+s1e0633|plaża|beach|la playa|la plage|A1
+s1e0634|brać, przyjmować|take|tomar|prendre|A1
+s1e0635|spokój|calm, peace|la tranquilidad|le calme|A1
+s1e0636|kąpać|bathe|bañar|baigner|B1
+s1e0637|przyjemny|pleasant|agradable|agréable|A2
+s1e0638|witać, pozdrawiać|greet|saludar|saluer|A1
+s1e0639|wracać|come back|volver|revenir|A1
+s1f0608|podróż|journey|el viaje|le voyage|A2
+s1f0610|droga, szosa|road|la carretera|la route|A2
+s1f0611|wyjeżdżać|leave|marcharse|partir|A1
+s1f0612|przyjeżdżać|arrive|llegar|arriver|A1
+s1f0614|spotykać|meet|encontrar|rencontrer|A1
+s1f0621|agent|agent|el agente|l’agent|A2
+s1f0622|turysta|tourist|el turista|le touriste|A2
+s1f0623|grupa|group|el grupo|le groupe|A1
+s1f0624|plan (miasta)|street map|el plano|le plan|A2
+s1f0627|zamek|castle|el castillo|le château|A2
+s1f0628|wspaniały|magnificent|magnífico|magnifique|B1
+s1f0630|pamiętać|remember|acordarse|se souvenir|A1
+#28|Pogoda|weather|el tiempo|le temps|A1
+s1e0640|pogoda|weather|el tiempo|le temps|A1
+s1e0641|słońce|sun|el sol|le soleil|A1
+s1e0642|upał|heat|el calor|la chaleur|A2
+s1e0643|gorący|hot|caliente|chaud|A1
+s1e0644|zimny|cold|frío|froid|A1
+s1e0645|padać (o deszczu)|rain|llover|pleuvoir|A1
+s1e0646|deszcz|rain|la lluvia|la pluie|A1
+s1e0647|padać (o śniegu)|snow|nevar|neiger|A1
+s1e0648|śnieg|snow|la nieve|la neige|A1
+s1e0649|lód|ice|el hielo|la glace|A1
+s1e0650|wiatr|wind|el viento|le vent|A1
+s1e0651|powietrze|air|el aire|l’air|A2
+s1e0652|niebo|sky|el cielo|le ciel|A1
+s1e0653|chmura|cloud|la nube|le nuage|A1
+s1e0654|temperatura|temperature|la temperatura|la température|A2
+s1e0655|stopień|degree|el grado|le degré|A2
+s1f0632|piękny (o pogodzie)|fine, beautiful|bonito|beau, bel|A1
+s1f0635|prognoza pogody|weather forecast|el pronóstico del tiempo|la météo|B1
+s1f0637|świecić|shine|brillar|briller|A2
+s1f0644|pogodny, jasny|clear|despejado|clair|A2
+s1f0645|ciemny, pochmurny|dark|oscuro|sombre|A1
+#29|Polityka|politics|la política|la politique|A2
+s1e0656|polityka|politics|la política|la politique|B1
+s1e0657|partia|party|el partido|le parti|A1
+s1e0658|organizować|organise|organizar|organiser|A2
+s1f0648|polityczny|political|político|politique|A2
+s1f0649|proponować|propose|proponer|proposer|B1
+#30|Praca|work|el trabajo|le travail|A1
+s1e0659|pracować|work|trabajar|travailler|A1
+s1e0660|zawód|profession|la profesión|la profession|B1
+s1e0661|robić|do, make|hacer|faire|A1
+s1e0662|sekretariat|secretary’s office|la secretaría|le secrétariat|B1
+s1e0663|biuro|office|la oficina|le bureau|A1
+s1e0664|szef|boss|el jefe|le chef|A2
+s1e0665|dyrektor|director|el director|le directeur|A2
+s1e0666|inżynier|engineer|el ingeniero|l’ingénieur|A1
+s1e0667|zarabiać|earn|ganar|gagner|A2
+s1e0668|zmęczony|tired|cansado|fatigué|A1
+s1f0652|praca|work|el trabajo|le travail|A1
+s1f0653|trzeba, należy|be necessary|hacer falta|falloir|B1
+s1f0655|asystent|assistant|el asistente|l'assistant|A2
+s1f0657|pracowity|hard-working|trabajador|travailleur|B1
+s1f0662|kolega z pracy|colleague|el colega|le collègue|B2
+s1f0663|zatrudnienie, posada|job|el empleo|l’emploi|A1
+#31|Prawo|law|el derecho|le droit|A2
+s1e0669|kraść|steal|robar|voler|A2
+s1e0670|złodziej|thief|el ladrón|le voleur|A2
+s1e0671|policja|police|la policía|la police|A2
+s1e0672|sąd|court|el tribunal|le tribunal|A2
+s1e0673|sędzia|judge|el juez|le juge|A1
+s1e0674|prawo|law|el derecho|le droit|A2
+s1f0665|zabijać|kill|matar|tuer|A1
+s1f0666|martwy|dead|muerto|mort|A2
+s1f0667|żywy|alive|vivo|vivant|A2
+s1f0669|więzienie|prison|la cárcel|la prison|B1
+s1f0670|prawnik|lawyer|el jurista|le juriste|A2
+#32|Problemy społeczne|social problems|los problemas sociales|les problèmes sociaux|A2
+s1e0675|problem|problem|el problema|le problème|A1
+s1e0676|alkohol|alcohol|el alcohol|l’alcool|B1
+s1e0677|tytoń|tobacco|el tabaco|le tabac|B1
+s1e0678|narkotyk|drug|la droga|la drogue|A2
+s1e0679|sytuacja|situation|la situación|la situation|A2
+s1e0680|bieda, ubóstwo|poverty|la pobreza|la pauvreté|B1
+s1e0681|bogactwo|wealth|la riqueza|la richesse|A2
+s1f0673|społeczeństwo|society|la sociedad|la société|A2
+s1f0674|biedny|poor|pobre|pauvre|A1
+s1f0675|bogaty|rich|rico|riche|A1
+#33|Przedmioty|objects|los objetos|les objets|A1
+s1e0682|rzecz|thing|la cosa|la chose|A1
+s1e0683|ołówek|pencil|el lápiz|le crayon|A1
+s1e0684|długopis|ballpoint pen|el bolígrafo|le stylo|A2
+s1e0685|pióro|fountain pen|la pluma|le stylo plume|B1
+s1e0686|wymazywać, kasować|erase|borrar|effacer|A2
+s1e0687|linijka|ruler|la regla|la règle|A1
+s1e0688|portfel|wallet|la cartera|le portefeuille|A2
+s1e0689|zostawiać|leave|dejar|laisser|A1
+s1e0690|gubić, tracić|lose|perder|perdre|A2
+s1e0691|szukać|look for|buscar|chercher|A1
+s1e0692|znajdować|find|encontrar|trouver|A1
+s1e0693|przynosić|bring|traer|apporter|A1
+s1e0694|nowy|new|nuevo|nouveau, nouvel|A1
+s1e0695|stary|old|viejo|vieux, vieil|A1
+s1e0696|bawić się, grać|play|jugar|jouer|A1
+s1e0697|lalka|doll|la muñeca|la poupée|A1
+s1e0698|z (kimś, czymś)|with|con|avec|A1
+s1e0699|bez|without|sin|sans|A2
+s1f0677|zabawka|toy|el juguete|le jouet|A1
+s1f0682|trzymać|hold|sostener|tenir|A1
+s1f0687|zabierać (ze sobą)|take away|llevarse|emporter|A2
+s1f0688|podawać, przekazywać|pass|pasar|passer|A2
+s1f0693|nowiutki, fabrycznie nowy|brand new|nuevo|neuf|B1
+s1f0696|dawny, były|former|antiguo|ancien|B1
+s1f0697|karta, mapa|card, map|la tarjeta|la carte|A1
+s1f0698|zapałka|match|la cerilla|l’allumette|A1
+s1f0699|nożyczki|scissors|las tijeras|les ciseaux|A2
+s1f0700|łańcuch|chain|la cadena|la chaîne|A2
+s1f0701|używać|use|utilizar|utiliser|A1
+s1f0702|chodzić, działać (o urządzeniu)|walk, work|funcionar|marcher|A1
+#34|Religia|religion|la religión|la religion|A2
+s1e0700|religia|religion|la religión|la religion|B1
+s1e0701|wierzyć|believe|creer|croire|A1
+s1e0702|Bóg|God|Dios|le Dieu|B2
+s1e0703|święto, impreza|holiday, party|la fiesta|la fête|A1
+s1e0704|Boże Narodzenie|Christmas|la Navidad|Noël|A1
+s1e0705|dekorować, ozdabiać|decorate|decorar|décorer|B2
+s1e0706|Święty Mikołaj|Father Christmas|Papá Noel|le Père Noël|A2
+s1e0707|Wigilia|Christmas Eve|la Nochebuena|la veille de Noël|A2
+s1e0708|kolęda|Christmas carol|el villancico|le cantique|A2
+s1e0709|anioł|angel|el ángel|l’ange|A2
+s1e0710|diabeł|devil|el diablo|le diable|B2
+s1e0711|szopka (bożonarodzeniowa)|nativity scene|el belén|la crèche|B1
+s1e0712|kościół|church|la iglesia|l’église|A1
+s1e0713|krzyż|cross|la cruz|la croix|A2
+s1e0714|msza|mass|la misa|la messe|B1
+s1e0715|ksiądz|priest|el cura|le prêtre|B1
+s1e0716|król|king|el rey|le roi|A1
+s1e0717|Wielkanoc|Easter|la Pascua|Pâques|A1
+s1f0713|tradycja|tradition|la tradición|la tradition|A2
+#35|Rodzina|family|la familia|la famille|A1
+s1e0718|rodzina|family|la familia|la famille|A1
+s1e0719|ojciec|father|el padre|le père|A1
+s1e0720|matka|mother|la madre|la mère|A1
+s1e0721|rodzice|parents|los padres|les parents|A1
+s1e0722|brat|brother|el hermano|le frère|A1
+s1e0723|rodzeństwo|siblings|los hermanos|les frères et sœurs|A2
+s1e0724|dziecko|child|el niño|l’enfant|A1
+s1e0725|syn|son|el hijo|le fils|A1
+s1e0726|dzieci (potomstwo)|children|los hijos|les enfants|A1
+s1e0727|starszy|older|mayor|aîné|A1
+s1e0728|młodszy|younger|menor|cadet|A1
+s1e0729|dziadek|grandfather|el abuelo|le grand-père|A1
+s1e0730|wnuk|grandson|el nieto|le petit-fils|A2
+s1e0731|wujek|uncle|el tío|l’oncle|A1
+s1e0732|mąż|husband|el marido|le mari|A1
+s1e0733|żona, kobieta|wife, woman|la mujer|la femme|A1
+s1e0734|kończyć (lata)|turn (an age)|cumplir|avoir ... ans|A1
+s1e0735|urodziny|birthday|el cumpleaños|l’anniversaire|A1
+s1e0736|imieniny|name day|el santo|la fête|A2
+s1e0737|przyjęcie, święto|party|la fiesta|la fête|A1
+s1e0738|zapraszać|invite|invitar|inviter|A2
+s1e0739|odwiedzać|visit|visitar|rendre visite|A1
+s1e0740|gość|guest|el huésped|l’invité|A1
+s1e0741|życzyć|wish|desear|souhaiter|A1
+s1e0742|gratulować|congratulate|felicitar|féliciter|B1
+s1e0743|niespodzianka|surprise|la sorpresa|la surprise|A1
+s1e0744|dawać w prezencie|give (as a present)|regalar|offrir|A1
+s1e0745|dawać|give|dar|donner|A1
+s1e0746|dostawać, otrzymywać|receive|recibir|recevoir|A2
+s1e0747|od (kogoś)|from|de|de|A1
+s1e0748|dla|for|para|pour|A1
+s1e0749|razem|together|junto|ensemble|A1
+s1f0719|siostra|sister|la hermana|la soeur|A1
+s1f0721|córka|daughter|la hija|la fille|A1
+s1f0722|babcia|grandmother|la abuela|la grand-mère|A1
+s1f0728|ciocia|aunt|la tía|la tante|A1
+s1f0730|kuzyn|cousin|el primo|le cousin|A1
+s1f0735|życzenia|wishes|los deseos|les voeux|A2
+s1f0736|prezent|present|el regalo|le cadeau|A1
+s1f0741|sam, samotny|alone|solo|seul|A1
+s1f0742|stanu wolnego|single|soltero|célibataire|A2
+s1f0743|brać ślub|get married|casarse|se marier|A2
+s1f0744|niemowlę|baby|el bebé|le bébé|A1
+s1f0745|rodzić się|be born|nacer|naître|A1
+s1f0746|umierać|die|morir|mourir|A2
+#36|Rośliny|plants|las plantas|les plantes|A1
+s1e0750|drzewo|tree|el árbol|l’arbre|A1
+s1e0751|palma|palm tree|la palma|le palmier|A2
+s1e0752|kwiat|flower|la flor|la fleur|A1
+s1e0753|róża|rose|la rosa|la rose|A1
+s1e0754|sadzić|plant|plantar|planter|A2
+s1e0755|rosnąć|grow|crecer|pousser|A1
+s1e0756|trawa|grass|la hierba|l’herbe|A1
+s1e0757|ogród|garden|el jardín|le jardin|A1
+s1e0758|warzywo|vegetable|la verdura|le légume|A1
+s1e0759|ziemniak|potato|la patata|la pomme de terre|A1
+s1e0760|marchewka|carrot|la zanahoria|la carotte|A2
+s1e0761|ogórek|cucumber|el pepino|le concombre|B1
+s1e0762|pomidor|tomato|el tomate|la tomate|A1
+s1e0763|cebula|onion|la cebolla|l’oignon|A2
+s1e0764|papryka|pepper (vegetable)|el pimiento|le poivron|A2
+s1e0765|owoc|fruit|la fruta|le fruit|A1
+s1e0766|jabłko|apple|la manzana|la pomme|A1
+s1e0767|gruszka|pear|la pera|la poire|A2
+s1e0768|truskawka|strawberry|la fresa|la fraise|B1
+s1e0769|winogrono|grape|la uva|le raisin|A1
+s1e0770|pomarańcza|orange|la naranja|l’orange|A1
+s1e0771|cytryna|lemon|el limón|le citron|A2
+s1e0772|banan|banana|el plátano|la banane|A1
+s1f0748|grzyb|mushroom|la seta|le champignon|A2
+s1f0758|sałata|lettuce|la lechuga|la salade|B1
+s1f0763|śliwka|plum|la ciruela|la prune|B2
+s1f0764|czereśnia|cherry|la cereza|la cerise|B2
+s1f0765|brzoskwinia|peach|el melocotón|la pêche|B2
+#37|Ruch i położenie|movement and position|el movimiento y la posición|le mouvement et la position|A1
+s1e0773|iść, jechać|go|ir|aller|A1
+s1e0774|gdzie|where|donde|où|A1
+s1e0775|dokąd|where to|Adónde|où|A1
+s1e0776|do (kierunek)|to|a|à|A1
+s1e0777|tutaj|here|aquí|ici|A1
+s1e0778|tam|there|allí|là|A1
+s1e0779|bliski|near (adj.)|cercano|proche|A1
+s1e0780|daleki|distant|lejano|lointain|B1
+s1e0781|z tyłu, za|behind|detrás|derrière|A1
+s1e0782|przed|in front of|delante|devant|A1
+s1e0783|obok|next to|al lado|à côté|A2
+s1e0784|naprzeciwko|opposite|enfrente|en face|A2
+s1e0785|między|between|entre|entre|A1
+s1e0786|środek|middle|el centro|le milieu|A1
+s1e0787|prosto|straight on|derecho|droit|A1
+s1e0788|lewy|left|izquierdo|gauche|A1
+s1e0789|wchodzić|go in|entrar|entrer|A1
+s1e0790|wychodzić|go out|salir|sortir|A1
+s1e0791|z (skąd)|from|de|de|A1
+s1e0792|przychodzić|come|venir|venir|A1
+s1e0793|w (miejscu)|in|en|en|A1
+s1e0794|zostawać|stay|quedar|rester|A1
+s1e0795|w domu|at home|en casa|à la maison|A1
+s1e0796|sadzać|seat (someone)|sentar|asseoir|A1
+s1e0797|siadać|sit down|sentarse|s’asseoir|A1
+s1e0798|w, na (miejscu)|in, at|en|dans|A1
+s1e0799|kłaść, stawiać|put|poner|poser|A1
+s1e0800|na (powierzchni)|on top|encima|sur|A2
+s1e0801|pod|under|debajo|sous|A1
+s1e0802|wkładać (do środka)|put in|meter|mettre|A2
+s1e0803|wyjmować|take out|sacar|sortir|A2
+s1e0804|wieszać|hang|colgar|accrocher|B1
+s1e0805|przez|through|por|par|A1
+s1e0806|wchodzić (na górę)|go up|subir|monter|A1
+s1e0807|schodzić|go down|bajar|descendre|A1
+s1e0808|na górze|upstairs, above|arriba|en haut|A1
+s1e0809|na dole|downstairs, below|abajo|en bas|A1
+s1e0810|wschód|east|el Este|l’est|A2
+s1e0811|zachód|west|el Oeste|l’ouest|A2
+s1e0812|północ|north|el Norte|le nord|A2
+s1e0813|południe|south|el Sur|le sud|A2
+s1f0770|chodzić (pieszo)|walk|caminar|marcher|A1
+s1f0776|u (kogoś)|at (someone’s place)|en casa de|chez|A1
+s1f0781|wracać (do domu)|return home|volver a casa|rentrer|A1
+s1f0788|spadać, upadać|fall|caer|tomber|A2
+s1f0792|bok, strona|side|el lado|le côté|A1
+s1f0793|gubić się|get lost|perderse|se perdre|A2
+s1f0795|daleko|far|lejos|loin|A2
+s1f0796|blisko|near|cerca|près|A1
+s1f0800|prawy|right|derecho|droit|A1
+s1f0802|skręcać|turn|girar|tourner|A1
+s1f0803|przechodzić (obok), mijać|pass|pasar|passer|A2
+s1f0806|nisko|low|bajo|bas|A2
+s1f0807|wysoko|high|alto|haut|A1
+s1f0808|wszędzie|everywhere|en todas partes|partout|A1
+#38|Sport i czas wolny|sport and leisure|el deporte y el tiempo libre|le sport et les loisirs|A1
+s1e0814|sport|sport|el deporte|le sport|A1
+s1e0815|piłka (mała)|ball|la pelota|la balle|A1
+s1e0816|rzucać|throw|echar|jeter|A1
+s1e0817|łapać|catch|coger|attraper|A1
+s1e0818|grać|play|jugar|jouer|A1
+s1e0819|piłka nożna|football|el fútbol|le football|A1
+s1e0820|piłka (duża)|ball|el balón|le ballon|A1
+s1e0821|siatkówka|volleyball|el voleibol|le volley-ball|A1
+s1e0822|koszykówka|basketball|el baloncesto|le basket|A1
+s1e0823|drużyna|team|el equipo|l’équipe|A1
+s1e0824|mecz|match|el partido|le match|A1
+s1e0825|stadion|stadium|el estadio|le stade|A2
+s1e0826|biegać|run|correr|courir|A1
+s1e0827|ćwiczenie|exercise|el ejercicio|l’exercice|A1
+s1e0828|słaby|weak|débil|faible|A2
+s1e0829|siła|strength|la fuerza|la force|A2
+s1e0830|jeździć na nartach|ski|esquiar|skier|A2
+s1e0831|tenis|tennis|el tenis|le tennis|A1
+s1e0832|pływać|swim|nadar|nager|A1
+s1e0833|basen|swimming pool|la piscina|la piscine|A1
+s1e0834|rower|bicycle|la bicicleta|le vélo|A1
+s1e0835|interesować|interest|interesar|intéresser|A2
+s1e0836|spacerować|go for a walk|pasear|se promener|A1
+s1e0837|nudzić|bore|aburrir|ennuyer|B1
+s1e0838|karta (do gry)|playing card|la carta|la carte à jouer|A2
+s1e0839|szachy|chess|el ajedrez|les échecs|A2
+s1e0840|podobać się, lubić|like|gustar|plaire|A1
+s1e0841|dyskoteka|disco|la discoteca|la boîte|A2
+s1e0842|bawić się|have fun|divertirse|s’amuser|A1
+s1f0815|narty|skis|el esquí|le ski|A2
+s1f0822|trenować, ćwiczyć|practise|practicar|exercer|A1
+s1f0823|silny|strong|fuerte|fort|A1
+s1f0825|gra|game|el juego|le jeu|A1
+s1f0834|wolny|free|libre|libre|A1
+s1f0839|nudny|boring|aburrido|ennuyeux|A1
+s1f0840|hobby|hobby|el pasatiempo|le hobby|A1
+#39|Substancje i materiały|substances and materials|las sustancias y los materiales|les substances et les matériaux|A2
+s1e0843|drewno|wood|la madera|le bois|A2
+s1e0844|szkło|glass|el cristal|le verre|A1
+s1e0845|metal|metal|el metal|le métal|A2
+s1e0846|srebro|silver|la plata|l’argent|A2
+s1e0847|złoto|gold|el oro|l’or|A1
+s1e0848|skóra (materiał)|leather|el cuero|le cuir|A2
+s1e0849|papier|paper|el papel|le papier|A1
+s1e0850|plastik|plastic|el plástico|le plastique|A2
+s1e0851|twardy|hard|duro|dur|A1
+s1e0852|miękki|soft|blando|mou, mol|A2
+s1f0843|żelazo|iron|el hierro|le fer|B1
+s1f0848|gaz|gas|el gas|le gaz|A2
+#40|Świat fantazji|the world of fantasy|el mundo de la fantasía|le monde imaginaire|A2
+s1e0853|opowiadać|tell|contar|raconter|A1
+s1e0854|dziwny|strange|raro|bizarre|A1
+s1e0855|czarownica|witch|la bruja|la sorcière|A2
+s1e0856|książę|prince|el príncipe|le prince|A1
+s1e0857|fantazja, wyobraźnia|fantasy|la fantasía|la fantaisie|B1
+s1f0852|historia, opowieść|story|la historia|l’histoire|A1
+s1f0853|smok|dragon|el dragón|le dragon|A2
+s1f0855|czarodziej|wizard|el brujo|le sorcier|B1
+s1f0856|duch|ghost|el fantasma|le fantôme|A1
+#41|Transport|transport|el transporte|le transport|A1
+s1e0858|prowadzić (samochód)|drive|conducir|conduire|A1
+s1e0859|powoli|slowly|despacio|lentement|A2
+s1e0860|szybko|quickly, fast|deprisa|vite|A1
+s1e0861|samochód|car|el coche|la voiture|A1
+s1e0862|motocykl|motorcycle|la motocicleta|la moto|B1
+s1e0863|wolny, powolny|slow|lento|lent|A1
+s1e0864|szybki|fast|rápido|rapide|A1
+s1e0865|szosa, droga|road|la carretera|le chemin|A2
+s1e0866|pieszo|on foot|a pie|à pied|A1
+s1e0867|dworzec, stacja|station|la estación|la gare|A1
+s1e0868|bilet (na pociąg, samolot)|ticket|el billete|le billet|A1
+s1e0869|pociąg|train|el tren|le train|A1
+s1e0870|czekać|wait|esperar|attendre|A1
+s1e0871|punktualny|punctual|puntual|ponctuel|B2
+s1e0872|miejsce (siedzące)|seat|el sitio|la place|A1
+s1e0873|wolny (niezajęty)|free|libre|libre|A1
+s1e0874|zajęty|taken, busy|ocupado|pris|A1
+s1e0875|uwaga!|attention!|¡Atención!|l’attention|A2
+s1e0876|statek|ship|el barco|le bateau|A1
+s1e0877|port|port|el puerto|le port|B1
+s1e0878|latać|fly|volar|voler|A1
+s1e0879|samolot|plane|el avión|l’avion|A1
+s1e0880|pilot|pilot|el piloto|le pilote|A2
+s1e0881|lotnisko|airport|el aeropuerto|l’aéroport|A1
+s1f0860|kierowca|driver|el conductor|le chauffeur|A1
+s1f0861|wypadek|accident|el accidente|l’accident|A2
+s1f0862|mechanik|mechanic|el mecánico|le mécanicien|B1
+s1f0863|naprawiać|repair|reparar|réparer|A2
+#42|Uczucia|feelings|los sentimientos|les sentiments|A1
+s1e0882|przyjaciel|friend|el amigo|l’ami|A1
+s1e0883|chcieć, kochać|want, love|querer|vouloir|A1
+s1e0884|kochać|love|amar|aimer|A1
+s1e0885|całować|kiss|besar|s’embrasser|A1
+s1e0886|nienawidzić|hate|odiar|détester|A2
+s1e0887|cieszyć się|be glad|alegrarse|se réjouir|A2
+s1e0888|szczęśliwy|happy|feliz|heureux|A1
+s1e0889|żart|joke|la broma|la blague|A2
+s1e0890|śmiać się|laugh|reír|rire|A1
+s1e0891|płakać|cry|llorar|pleurer|A1
+s1e0892|smutny|sad|triste|triste|A1
+s1e0893|mieć nadzieję|hope|esperar|espérer|A1
+s1e0894|strach|fear|el miedo|la peur|A2
+s1e0895|okropny|horrible|horrible|terrible|B1
+s1f0879|dumny|proud|orgulloso|fier|B1
+s1f0881|miłość|love|el amor|l’amour|A1
+s1f0883|przyjaciółka|friend (female)|la amiga|l’amie|A1
+s1f0885|buziak|kiss|el beso|le bisou|A1
+s1f0887|uwielbiać|adore|adorar|adorer|B2
+s1f0889|ochota|desire|las ganas|l’envie|B1
+s1f0893|złościć się|get angry|enfadarse|se fâcher|A2
+s1f0894|wściekły|furious|furioso|furieux|B2
+s1f0898|radosny|joyful|alegre|joyeux|B1
+s1f0899|uśmiechać się|smile|sonreír|sourire|A1
+s1f0900|szczęście (fart)|luck|la suerte|la chance|A1
+s1f0903|zaskakiwać|surprise|sorprender|surprendre|A1
+#43|Urząd|office (administration)|la oficina|le bureau administratif|A2
+s1e0896|imię|first name|el nombre|le prénom|A2
+s1e0897|nazwisko|surname|el apellido|le nom|A2
+s1e0898|narodowość|nationality|la nacionalidad|la nationalité|A1
+s1e0899|płeć|sex|el sexo|le sexe|B1
+s1e0900|urodzić się|be born|nacer|naître|A1
+s1e0901|miejsce|place|el lugar|le lieu|A1
+s1e0902|umrzeć|die|morir|mourir|A2
+s1e0903|data|date|la fecha|la date|A1
+s1e0904|poprawny|correct|correcto|correct|A1
+s1e0905|fałszywy, błędny|false|falso|faux|A1
+s1e0906|dokument|document|el documento|le document|B1
+s1e0907|formularz|form|el formulario|le formulaire|A1
+s1e0908|potrzebny, konieczny|necessary|necesario|nécessaire|A2
+s1e0909|niestety|unfortunately|desgraciadamente|malheureusement|A2
+s1f0906|dokumenty, papiery|papers|los papeles|les papiers|B1
+s1f0914|wypełniać|fill in|rellenar|remplir|A2
+s1f0915|litera|letter (of the alphabet)|la letra|la lettre|A1
+s1f0916|podkreślać|underline|subrayar|souligner|A1
+s1f0917|zaznaczać (krzyżykiem)|tick|marcar|cocher|B1
+s1f0918|kratka, rubryka|box|la casilla|la case|A1
+s1f0919|pieczątka|stamp|el sello|le tampon|A2
+#44|Wieś|the countryside|el campo|la campagne|A2
+s1e0910|wieś (tereny wiejskie)|countryside|el campo|la campagne|A2
+s1e0911|rolnik, chłop|farmer, peasant|el campesino|le paysan|A1
+s1e0912|wioska|village|el pueblo|le village|A2
+s1e0913|pole|field|el campo|le champ|A1
+s1e0914|traktor|tractor|el tractor|le tracteur|A2
+s1e0915|droga (polna)|path|el camino|le chemin|A2
+s1f0923|spokojny|calm|tranquilo|calme|B1
+s1f0924|gospodarstwo|farm|la granja|la ferme|A1
+#45|Wojny i katastrofy|wars and disasters|las guerras y las catástrofes|les guerres et les catastrophes|A2
+s1e0916|wojna|war|la guerra|la guerre|A1
+s1e0917|pokój (brak wojny)|peace|la paz|la paix|A1
+s1e0918|żołnierz|soldier|el soldado|le soldat|A2
+s1e0919|strzelać|shoot|disparar|tirer|A2
+s1e0920|pistolet|pistol|la pistola|le pistolet|B1
+s1e0921|bomba|bomb|la bomba|la bombe|B1
+s1e0922|ogień|fire|el fuego|le feu|A1
+s1e0923|katastrofa|disaster|la catástrofe|la catastrophe|B1
+s1e0924|niebezpieczeństwo|danger|el peligro|le danger|A2
+s1e0925|bezpieczeństwo|safety|la seguridad|la sécurité|B1
+s1e0926|ostrożność|care, caution|el cuidado|la prudence|A1
+s1f0929|armia, wojsko|army|el ejército|l’armée|B1
+s1f0930|bić|beat|pegar|battre|B1
+s1f0934|niebezpieczny|dangerous|peligroso|dangereux|A2
+s1f0935|bezpieczny|safe|seguro|sûr|A2
+s1f0936|ostrożny|careful|prudente|prudent|A1
+s1f0938|strażak|firefighter|el bombero|le pompier|B1
+s1f0939|pomoc, ratunek|help, rescue|el socorro|le secours|A1
+#46|Wygląd|appearance|el aspecto|l’apparence|A1
+s1e0927|wysoki (o człowieku)|tall|alto|grand|A1
+s1e0928|niski (o człowieku)|short|bajo|petit|A1
+s1e0929|niż|than|que|que|A1
+s1e0930|młody|young|joven|jeune|A1
+s1e0932|ładny|pretty|bonito|joli|A1
+s1e0933|brzydki|ugly|feo|laid|A1
+s1e0934|figura, sylwetka|figure|la figura|la silhouette|A2
+s1e0935|gruby|fat|gordo|gros|A1
+s1e0936|szczupły|slim|delgado|mince|A2
+s1e0937|włosy|hair|el pelo|les cheveux|A1
+s1e0938|blondyn, jasnowłosy|blond|rubio|blond|A2
+s1e0939|brunet, ciemnowłosy|dark-haired|moreno|brun|A2
+s1e0940|szatyn|brown-haired|castaño|châtain|A2
+s1e0941|rudy|red-haired|pelirrojo|roux|A2
+s1e0942|łysy|bald|calvo|chauve|B1
+s1e0943|broda|beard|la barba|la barbe|B1
+s1e0944|wąsy|moustache|el bigote|la moustache|B2
+s1f0942|wiek|age|la edad|l’âge|A1
+s1f0954|być podobnym|resemble|parecerse|ressembler|B1
+#47|Zakupy i usługi|shopping and services|las compras y los servicios|les achats et les services|A1
+s1e0945|sklep|shop|la tienda|le magasin|A1
+s1e0946|kiosk|kiosk|el quiosco|le kiosque|A2
+s1e0947|apteka|chemist’s|la farmacia|la pharmacie|A2
+s1e0948|księgarnia|bookshop|la librería|la librairie|A2
+s1e0949|sklep mięsny|butcher’s|la carnicería|la boucherie|A2
+s1e0950|sklep rybny|fishmonger’s|la pescadería|la poissonnerie|B1
+s1e0951|piekarnia|bakery|la panadería|la boulangerie|B1
+s1e0952|cukiernia|cake shop|la pastelería|la pâtisserie|A2
+s1e0953|sklep obuwniczy|shoe shop|la zapatería|le magasin de chaussures|A2
+s1e0954|zegarmistrz (zakład)|watchmaker’s|la relojería|l’horlogerie|B1
+s1e0955|otwierać|open|abrir|ouvrir|A1
+s1e0956|zamykać|close|cerrar|fermer|A1
+s1e0957|targ|market|el mercado|le marché|A2
+s1e0958|kupować|buy|comprar|acheter|A1
+s1e0959|sprzedawać|sell|vender|vendre|A1
+s1e0960|kasa|till|la caja|la caisse|A2
+s1e0961|sprzedawca|shop assistant|el dependiente|le vendeur|A2
+s1e0962|klient|customer|el cliente|le client|A2
+s1e0963|potrzebować|need|necesitar|avoir besoin|A1
+s1e0964|chcieć|want|querer|vouloir|A1
+s1e0965|który|which|Cuál|lequel|A1
+s1e0966|oglądać, patrzeć|look at|mirar|regarder|A1
+s1e0967|podobać się|please, like|gustar|plaire|A1
+s1e0969|bardzo|very|muy|très|A1
+s1e0970|zadowolony|pleased|contento|content|A2
+s1e0971|wymieniać|exchange|cambiar|échanger|A2
+s1f0955|potrzeba|need|la necesidad|le besoin|A1
+s1f0956|zakupy|shopping|las compras|les courses|A1
+s1f0960|piekarz|baker|el panadero|le boulanger|B1
+s1f0961|rzeźnik|butcher|el carnicero|le boucher|B1
+s1f0970|wybierać|choose|elegir|choisir|A1
+s1f0972|darmowy|free|gratuito|gratuit|A1
+#48|Zdrowie|health|la salud|la santé|A1
+s1e0972|żyć|live|vivir|vivre|A1
+s1e0973|zdrowy|healthy|sano|sain|A1
+s1e0974|zdrowie|health|la salud|la santé|A1
+s1e0975|chory|ill|enfermo|malade|A2
+s1e0976|łamać|break|romper|casser|A1
+s1e0977|lekarz|doctor|el médico|le médecin|A1
+s1e0978|wzywać|call|llamar|appeler|A1
+s1e0979|pomoc (doraźna)|help, aid|el socorro|le secours|A1
+s1e0980|szpital|hospital|el hospital|l’hôpital|A1
+s1e0981|pielęgniarka|nurse|la enfermera|l’infirmière|A1
+s1e0982|pomagać|help|ayudar|aider|A1
+s1e0983|dentysta|dentist|el dentista|le dentiste|A2
+s1e0984|móc|can|poder|pouvoir|A1
+s1e0985|zdarzać się|happen|pasar|se passer|A1
+s1e0986|dobrze|well|bien|bien|A1
+s1e0987|źle|badly|mal|mal|A2
+s1e0988|czuć|feel|sentir|se sentir|A1
+s1e0989|boleć|hurt|doler|avoir mal|A1
+s1e0990|ból|pain|el dolor|le mal|B1
+s1e0991|kaszleć|cough|toser|tousser|B1
+s1e0992|katar, przeziębienie|cold|el catarro|le rhume|A1
+s1e0993|gorączka|fever|la fiebre|la fièvre|A1
+s1e0994|termometr|thermometer|el termómetro|le thermomètre|B2
+s1e0995|grypa|flu|la gripe|la grippe|B1
+s1e0996|lek, lekarstwo|medicine|el medicamento|le médicament|A1
+s1e0997|tabletka|tablet|la pastilla|le comprimé|B1
+s1e0998|aspiryna|aspirin|la aspirina|l’aspirine|B1
+s1e0999|palić|smoke|fumar|fumer|A1
+s1e1000|papieros|cigarette|el cigarrillo|la cigarette|A2
+s1f0979|karetka|ambulance|la ambulancia|l’ambulance|B1
+s1f0982|pacjent|patient|el paciente|le patient|A2
+s1f0986|wizyta (umówiona)|appointment|la cita|le rendez-vous|A2
+s1f0991|złapać (chorobę)|catch|coger|attraper|A1
+s1f0993|przeciw|against|contra|contre|A2
+#49|Zwierzęta|animals|los animales|les animaux|A1
+s1e1001|zwierzę|animal|el animal|l’animal|A1
+s1e1002|pies|dog|el perro|le chien|A1
+s1e1003|kot|cat|el gato|le chat|A1
+s1e1004|krowa|cow|la vaca|la vache|A1
+s1e1005|byk|bull|el toro|le taureau|B1
+s1e1006|koń|horse|el caballo|le cheval|A1
+s1e1007|owca|sheep|la oveja|le mouton|A1
+s1e1008|świnia|pig|el cerdo|le cochon|A1
+s1e1009|mysz|mouse|el ratón|la souris|A1
+s1e1010|ryba|fish|el pez|le poisson|A1
+s1e1011|żaba|frog|la rana|la grenouille|A1
+s1e1012|ptak|bird|el pájaro|l’oiseau|A1
+s1e1013|papuga|parrot|el papagayo|le perroquet|B1
+s1e1014|kurczak|chicken|el pollo|le poulet|A1
+s1e1015|lis|fox|el zorro|le renard|B2
+s1e1016|wilk|wolf|el lobo|le loup|B2
+s1e1017|niedźwiedź|bear|el oso|l’ours|A1
+s1e1018|zoo|zoo|el zoológico|le zoo|A1
+s1e1019|dziki|wild|salvaje|sauvage|A2
+s1e1020|lew|lion|el león|le lion|A1
+s1e1021|tygrys|tiger|el tigre|le tigre|A1
+s1e1022|słoń|elephant|el elefante|l’éléphant|A2
+s1e1023|żyrafa|giraffe|la jirafa|la girafe|B1
+s1e1024|krokodyl|crocodile|el cocodrilo|le crocodile|B2
+s1e1025|małpa|monkey|el mono|le singe|A1
+s1f1002|koza|goat|la cabra|la chèvre|B2
+s1f1006|kura|hen|la gallina|la poule|A2
+s1f1007|mucha|fly|la mosca|la mouche|A1
+s1f1010|królik|rabbit|el conejo|le lapin|A1
+s1f1011|wąż|snake|la serpiente|le serpent|A1
+#50|Życie codzienne|everyday life|la vida cotidiana|la vie quotidienne|A1
+s1e1026|talerz|plate|el plato|l’assiette|A2
+s1e1027|łyżka|spoon|la cuchara|la cuillère|A2
+s1e1028|widelec|fork|el tenedor|la fourchette|A2
+s1e1029|nóż|knife|el cuchillo|le couteau|A1
+s1e1030|szklanka|glass|el vaso|le verre|A1
+s1e1031|filiżanka, kubek|cup|la taza|la tasse|A1
+s1e1032|garnek|pot|la olla|la casserole|B1
+s1e1033|patelnia|frying pan|la sartén|la poêle|B1
+s1e1034|przygotowywać|prepare|preparar|préparer|A2
+s1e1035|porządek|order, tidiness|el orden|l’ordre|A1
+s1e1036|brud|dirt|la suciedad|la saleté|B1
+s1e1037|śmieci|rubbish|la basura|les ordures|B1
+s1e1038|sprzątać, czyścić|clean|limpiar|nettoyer|A1
+s1e1039|myć, prać|wash|lavar|laver|A1
+s1e1040|lodówka|fridge|la nevera|le réfrigérateur|A2
+s1f1019|sprzątanie|housework|las tareas domésticas|le ménage|B1
+s1f1020|kuchnia (gotowanie)|cooking|la cocina|la cuisine|A2
+s1f1029|tłuc, rozbijać|break|romper|casser|A1
+s1f1030|brudzić się|get dirty|ensuciarse|se salir|A2
+s1f1031|czysty|clean|limpio|propre|A1
+s1f1033|pralka|washing machine|la lavadora|la machine|A2
+s1f1035|naczynia|dishes|los platos|la vaisselle|A2
+s1f1036|kosz (na śmieci)|bin|la papelera|la corbeille|B1
+s1f1040|bałagan|mess|el desorden|le désordre|B1
