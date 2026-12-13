@@ -12,6 +12,7 @@
   --error-soft: #ffeceb;
   --warn: #b26a00;
   --warn-soft: #fff3dc;
+  --gold: #f5b800;
   --select: #2f6fd6;
   --select-soft: #e8f0fd;
   --bg: #ffffff;
@@ -1025,8 +1026,8 @@ a.btn {
 }
 
 .box-btn.active {
-  border-color: var(--primary);
-  box-shadow: 0 0 0 3px var(--primary-soft);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px var(--gold); /* razem z obwodka 4 px, bez przesuwania tresci */
 }
 
 button.box-btn:disabled {
@@ -1034,7 +1035,7 @@ button.box-btn:disabled {
   cursor: default;
 }
 
-button.box-btn:not(:disabled):hover {
+button.box-btn:not(:disabled):not(.active):hover {
   border-color: var(--primary);
 }
 

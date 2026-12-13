@@ -65,7 +65,8 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   Przypięcia są wspólne dla wszystkich trybów.
 - „**Wszystkie talie (N) ▾**” rozwija pełną listę; tylko tam jest pinezka (przypnij / odepnij,
   przypięte podświetlone). Gdy nic nie jest przypięte, lista jest otwarta z podpowiedzią.
-- Dotknięcie talii → nauka w przebiegu; dotknięcie kafelka kontenera → ten kontener od początku.
+- Dotknięcie talii → nauka w przebiegu; dotknięcie kafelka kontenera → ten kontener od początku. W nauce złota
+  ramka pokazuje kontener bieżącej karty (w przebiegu zmienia się razem z kartami).
 - Kod: `pages/DecksPage.jsx`, przypięcia `state/pins.js`.
 
 ## Fiszki

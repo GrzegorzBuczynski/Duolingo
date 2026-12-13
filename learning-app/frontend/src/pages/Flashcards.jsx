@@ -100,7 +100,7 @@ export default function Flashcards() {
     <AppShell variant="session" topbar={topbar}>
       <BoxButtons
         boxes={session.stats?.boxes}
-        active={box}
+        active={box ?? current?.box}
         inRound={box ? [] : session.round?.boxes ?? []}
         onSelect={(b) => chooseBox(b === box ? null : b)}
       />

@@ -3,7 +3,8 @@ const FREQUENCY = ['każdy przebieg', 'co 2. przebieg', 'co 4. przebieg', 'co 8.
 
 /**
  * Cztery kwadratowe kontenery z liczba kart. Z onSelect - przyciski (start nauki od poczatku kontenera),
- * bez - sam podglad. active = wybrany kontener, inRound = kontenery biezacego przebiegu (obwodka).
+ * bez - sam podglad. active = wybrany kontener albo kontener
+ * biezacej karty (zlota ramka), inRound = kontenery biezacego przebiegu (jasna obwodka).
  */
 export default function BoxButtons({ boxes, active, inRound = [], onSelect, compact = false }) {
   return (
