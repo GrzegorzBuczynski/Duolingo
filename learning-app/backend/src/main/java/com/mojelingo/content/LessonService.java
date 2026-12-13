@@ -29,9 +29,8 @@ public class LessonService {
         this.mediaBaseUrl = mediaBaseUrl;
     }
 
-    /** Nagrania lekcji z plikow kursu: obcy tekst -> adres (pusto, gdy kurs ich nie ma). */
-    private Map<String, String> recordings(String courseId) {
-        String file = ContentService.path(courseId, "lesson-audio.json");
+    /** Nagrania z pliku: obcy tekst -> adres (pusto, gdy pliku nie ma). */
+    private Map<String, String> recordings(String file) {
         if (!jsonLoader.exists(file)) {
             return Map.of();
         }
@@ -43,12 +42,17 @@ public class LessonService {
     /** Lekcja z pliku, zdaniowa (SentenceLessons) albo generowana z kart etapu (LevelPath); opowiesc ze sciezki ma osobny adres. */
     public LessonDto getLesson(String courseId, String lessonId) {
         CourseDto course = contentService.findCourse(courseId);
+        LessonDto lesson = lesson(course, courseId, lessonId);
+        return LessonAudio.withBlocks(lesson, recordings(ContentService.CONTENT_DIR + "words/" + course.lang() + ".json"));
+    }
+
+    private LessonDto lesson(CourseDto course, String courseId, String lessonId) {
         LessonSummary summary = course.findLesson(lessonId)
                 .filter(l -> !LevelPath.STORY.equals(l.kind()))
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Lekcja nie istnieje"));
         if (summary.file() != null) {
             LessonDto lesson = jsonLoader.read(ContentService.path(courseId, summary.file()), LessonDto.class);
-            return LessonAudio.apply(lesson, recordings(courseId), course.lang());
+            return LessonAudio.apply(lesson, recordings(ContentService.path(courseId, "lesson-audio.json")), course.lang());
         }
         SentenceLessons.Lesson sentences = contentService.sentenceLesson(courseId, lessonId);
         if (sentences != null) {

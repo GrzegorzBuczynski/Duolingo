@@ -19,9 +19,10 @@ export default function WordBlocks({ question, locked, onAnswerChange }) {
   const tiles = useMemo(() => mixed(question), [question])
   const play = () => speak({ url: question.audio, text: question.word, lang: question.lang })
 
+  const audioOf = (word) => question.blockAudio?.[question.blocks.indexOf(word)]
+
   useEffect(() => {
-    if (!question.audio) return undefined
-    play()
+    if (question.audio) play()
     return stopSpeech
   }, [question])
 
@@ -32,7 +33,7 @@ export default function WordBlocks({ question, locked, onAnswerChange }) {
           <button className="btn listen-btn" onClick={play}>🔊 Odtwórz</button>
         </div>
       )}
-      <TilePicker tiles={tiles} locked={locked} onAnswerChange={onAnswerChange} />
+      <TilePicker tiles={tiles} locked={locked} onAnswerChange={onAnswerChange} audioOf={audioOf} />
     </div>
   )
 }

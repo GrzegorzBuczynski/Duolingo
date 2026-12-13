@@ -11,7 +11,8 @@ import com.fasterxml.jackson.databind.JsonNode;
  * audio/lang - nagranie i jezyk slowa w pytaniu "listening" (bez audio frontend czyta word glosem przegladarki);
  * word_blocks z audio = skladanie ze sluchu (word - caly tekst zdania);
  * pairAudio - nagrania slow par ([lewe, prawe] jak pairs, null = brak), odtwarzane po kliknieciu slowa;
- * optionAudio - nagrania odpowiedzi pytania wyboru (jak options, null = brak).
+ * optionAudio - nagrania odpowiedzi pytania wyboru (jak options, null = brak);
+ * blockAudio - nagrania slow kafelkow (jak blocks, null = brak).
  */
 public record QuestionDto(
         String type,
@@ -26,5 +27,6 @@ public record QuestionDto(
         @JsonInclude(JsonInclude.Include.NON_NULL) String audio,
         @JsonInclude(JsonInclude.Include.NON_NULL) String lang,
         @JsonInclude(JsonInclude.Include.NON_NULL) List<List<String>> pairAudio,
-        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> optionAudio) {
+        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> optionAudio,
+        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> blockAudio) {
 }

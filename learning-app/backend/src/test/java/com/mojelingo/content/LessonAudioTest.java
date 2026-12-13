@@ -18,7 +18,7 @@ class LessonAudioTest {
             "Saturday", "/media/s.m4a", "A", "/media/a.m4a");
 
     private static QuestionDto question(String type, List<String> options, List<List<String>> pairs, String word) {
-        return new QuestionDto(type, "?", options, null, null, pairs, word, null, null, null, null, null, null);
+        return new QuestionDto(type, "?", options, null, null, pairs, word, null, null, null, null, null, null, null);
     }
 
     private static QuestionDto applied(QuestionDto q) {
@@ -34,6 +34,15 @@ class LessonAudioTest {
         QuestionDto listening = applied(question("listening", null, null, "Saturday"));
         assertEquals("/media/s.m4a", listening.audio());
         assertEquals("en", listening.lang());
+    }
+
+    @Test
+    void blockWordsMatchedIgnoringCase() {
+        QuestionDto q = new QuestionDto("word_blocks", "?", null, null, List.of("Je", "m’appelle", "Marco"), null, null,
+                List.of("Je", "m’appelle", "Marco"), null, null, null, null, null, null);
+        LessonDto dto = LessonAudio.withBlocks(new LessonDto("L", List.of(q)),
+                Map.of("je", "/media/je.m4a", "m'appelle", "/media/ma.m4a"));
+        assertEquals(Arrays.asList("/media/je.m4a", "/media/ma.m4a", null), dto.questions().get(0).blockAudio());
     }
 
     @Test

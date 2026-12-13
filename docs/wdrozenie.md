@@ -64,8 +64,7 @@ więc Caddy wystawia własny:
    jest od razu kasowany. Ważny ok. 2 lata; zmiana IP albo odnowienie = nowy certyfikat na telefonach.
 2. W `infra/.env`: `CADDYFILE=Caddyfile.lan`, `HTTP_PORT=127.0.0.1:8081`, `SESSION_COOKIE_SECURE=false` (działa też HTTP).
 3. `sudo learning-app/infra/rpi/install.sh --https`.
-4. Telefon: pobierz `http://mojelingo.local/mojelingo-ca.crt` i zainstaluj (punkt 3 niżej), potem wejdź na
-   `https://mojelingo.local/` i zainstaluj aplikację.
+4. Telefony i komputery: [instalacja-na-telefonie.md](instalacja-na-telefonie.md).
 
 Wariant z urzędem Caddy (tylko HTTPS; klucz urzędu zostaje na serwerze):
 

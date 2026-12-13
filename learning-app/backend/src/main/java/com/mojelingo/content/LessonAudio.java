@@ -2,16 +2,30 @@ package com.mojelingo.content;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
 
 import com.mojelingo.content.dto.LessonDto;
 import com.mojelingo.content.dto.QuestionDto;
 
-/** Dokleja nagrania do pytan lekcji z pliku (pary, wybor, sluchanie) po tekscie obcego slowa. */
+/** Dokleja nagrania do pytan lekcji po tekscie obcego slowa: pary, wybor, sluchanie (lekcje z plikow) i kafelki. */
 final class LessonAudio {
 
     private LessonAudio() {
+    }
+
+    /** Nagrania slow kafelkow; words: slowo malymi literami -> adres. */
+    static LessonDto withBlocks(LessonDto lesson, Map<String, String> words) {
+        return new LessonDto(lesson.lessonTitle(), lesson.questions().stream()
+                .map(q -> "word_blocks".equals(q.type()) ? withBlocks(q, words) : q).toList());
+    }
+
+    private static QuestionDto withBlocks(QuestionDto q, Map<String, String> words) {
+        List<String> blockAudio = q.blocks().stream()
+                .map(b -> words.get(b.replace('’', '\'').toLowerCase(Locale.ROOT))).toList();
+        return new QuestionDto(q.type(), q.question(), q.options(), q.correct(), q.blocks(), q.pairs(), q.word(),
+                q.correctOrder(), q.prompt(), q.audio(), q.lang(), q.pairAudio(), q.optionAudio(), blockAudio);
     }
 
     /** urls: obcy tekst -> adres nagrania. Pytanie, ktore ma juz nagranie, i teksty bez nagrania zostaja bez zmian. */
@@ -35,6 +49,6 @@ final class LessonAudio {
             optionAudio = found.stream().allMatch(Objects::nonNull) ? found : null;
         }
         return new QuestionDto(q.type(), q.question(), q.options(), q.correct(), q.blocks(), q.pairs(), q.word(),
-                q.correctOrder(), q.prompt(), audio, language, pairAudio, optionAudio);
+                q.correctOrder(), q.prompt(), audio, language, pairAudio, optionAudio, q.blockAudio());
     }
 }

@@ -6,6 +6,7 @@ import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import { tokens } from '../components/story/words'
+import { effectsOn } from '../state/settings'
 import { speak, stopSpeech } from '../utils/speech'
 
 const TRANSLATION = 'translation' // "indeks slowa" dymka z tlumaczeniem calego zdania
@@ -47,7 +48,7 @@ export default function StoryReader() {
         if (!alive) return
         setStory(s)
         setRevealed(1)
-        playSentence(0, s)
+        if (effectsOn()) playSentence(0, s)
       })
       .catch(() => alive && setError('Nie udało się pobrać opowieści.'))
     return () => {
@@ -96,10 +97,11 @@ export default function StoryReader() {
     speak({ url: story.glossary[key]?.audio, text: key, lang: story.lang })
   }
 
+  // Dzwiek po dotknieciu slowa - gdy dzwieki wlaczone; glosnik w dymku gra zawsze
   function openWord(e, key, sentence, index) {
     e.stopPropagation()
     setBubble({ key, sentence, index })
-    playWord(key)
+    if (effectsOn()) playWord(key)
   }
 
   function toggleTranslation(e, sentence) {
@@ -133,7 +135,8 @@ export default function StoryReader() {
 
   function next() {
     setRevealed(revealed + 1)
-    playSentence(revealed)
+    if (effectsOn()) playSentence(revealed)
+    else stopReading()
   }
 
   function finish() {

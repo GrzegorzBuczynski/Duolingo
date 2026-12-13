@@ -70,7 +70,7 @@ Rób kopię przed każdą migracją bazy i przed ręcznym kasowaniem danych.
 
 ## Pierwsze uruchomienie po sklonowaniu repo
 
-1. Nagrania (nie są w gicie): `cd learning-app && node tools/tts.js sentences && node tools/tts.js lessons english && node tools/tts.js cards <kurs>` — `cards` dla każdego kursu językowego
+1. Nagrania (nie są w gicie): `cd learning-app && node tools/tts.js sentences && node tools/tts.js lessons english && node tools/tts.js words && node tools/tts.js cards <kurs>` — `cards` dla każdego kursu językowego
    i `node tools/tts.js stories` — [narzedzia/opowiesci.md](narzedzia/opowiesci.md#nagrania-toolsttsjs)
    (albo skopiuj `learning-app/media/` z innego komputera). Bez nich działa głos przeglądarki.
 2. `make dev`.

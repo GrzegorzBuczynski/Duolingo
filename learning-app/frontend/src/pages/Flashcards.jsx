@@ -3,7 +3,7 @@ import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { useDeckSession } from '../hooks/useDeckSession'
 import { useBack } from '../hooks/useBack'
 import { useCourse } from '../state/courses'
-import { loadSettings } from '../state/settings'
+import { effectsOn, loadSettings } from '../state/settings'
 import { playAudio, stopAudio } from '../utils/audio'
 import { langName } from '../utils/langs'
 import AppShell from '../components/layout/AppShell'
@@ -48,7 +48,8 @@ export default function Flashcards() {
   const title = useLocation().state?.title || deck?.title || 'Fiszki'
   const session = useDeckSession(courseId, deckId, box)
   const { current, next } = session
-  const { keepFlippedSide, autoplayAudio } = loadSettings()
+  const { keepFlippedSide, autoplayAudio: autoplay } = loadSettings()
+  const autoplayAudio = autoplay && effectsOn()
   const [side, setSide] = useState('front')
   const [confirmExclude, setConfirmExclude] = useState(false)
   const cardRef = useRef(null)

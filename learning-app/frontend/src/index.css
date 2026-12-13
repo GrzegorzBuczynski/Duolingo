@@ -1888,6 +1888,14 @@ button.box-btn:not(:disabled):hover {
   background: var(--primary-soft);
 }
 
+/* Wybor jednej opcji z listy */
+.radio {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+}
+
 .setting select {
   padding: 4px 8px;
   border: 2px solid var(--border);

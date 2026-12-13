@@ -1,10 +1,11 @@
 import { useState } from 'react'
+import { speakEffect } from '../../utils/speech'
 
 /**
  * Ukladanie zdania z kafelkow. Kafelki po indeksie - to samo slowo moze wystapic w zdaniu dwa razy.
- * Odpowiedz: lista slow w kolejnosci wyboru.
+ * Odpowiedz: lista slow w kolejnosci wyboru. audioOf(slowo) - nagranie odtwarzane po wybraniu kafelka (albo brak).
  */
-export default function TilePicker({ tiles, locked, onAnswerChange }) {
+export default function TilePicker({ tiles, locked, onAnswerChange, audioOf }) {
   const [picked, setPicked] = useState([]) // indeksy kafelkow w kolejnosci wyboru
 
   function update(next) {
@@ -12,7 +13,12 @@ export default function TilePicker({ tiles, locked, onAnswerChange }) {
     onAnswerChange(next.map((i) => tiles[i]))
   }
 
-  const pick = (i) => !locked && update([...picked, i])
+  function pick(i) {
+    if (locked) return
+    const url = audioOf?.(tiles[i])
+    if (url) speakEffect({ url })
+    update([...picked, i])
+  }
   const unpick = (i) => !locked && update(picked.filter((p) => p !== i))
 
   return (

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import FitText from './FitText'
-import { speak, stopSpeech } from '../../utils/speech'
+import { speakEffect, stopSpeech } from '../../utils/speech'
 
 const WRONG_MS = 650 // jak dlugo bledna para swieci na czerwono
 
@@ -79,7 +79,7 @@ export default function MatchingPairs({ question, locked, onAnswerChange, onPair
       return
     }
     const url = audioOf(word, isLeft)
-    if (url) speak({ url })
+    if (url) speakEffect({ url })
     if (other !== null) resolve(isLeft ? word : other, isLeft ? other : word)
     else setOwn(word)
   }

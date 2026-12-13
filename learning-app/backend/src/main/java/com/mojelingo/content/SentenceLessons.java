@@ -75,14 +75,14 @@ final class SentenceLessons {
         choice.forEach(p -> out.add(choice(p, lesson.pairs(), random)));
         rest.forEach(p -> out.add(new QuestionDto("word_blocks", p.source(), null, null,
                 blocks(p, lesson.pairs(), random), null, null, words(p.target()), "Ułóż zdanie",
-                null, null, null, null)));
+                null, null, null, null, null)));
         // word_blocks z nagraniem = skladanie ze sluchu (word: tekst dla glosu przegladarki, gdy nagranie nie zagra)
         listening.forEach(p -> out.add(new QuestionDto("word_blocks", "Ułóż usłyszane zdanie", null, null,
                 blocks(p, lesson.pairs(), random), null, p.target(), words(p.target()), "Słuchanie",
-                p.audio(), lang, null, null)));
+                p.audio(), lang, null, null, null)));
         typing.forEach(p -> out.add(new QuestionDto("typing", p.source(), null,
                 JsonNodeFactory.instance.arrayNode().add(p.target()), null, null, null, null, "Przetłumacz",
-                null, null, null, null)));
+                null, null, null, null, null)));
         return new LessonDto(lesson.title(), List.copyOf(out));
     }
 
@@ -95,7 +95,7 @@ final class SentenceLessons {
         Collections.shuffle(options, random);
         return new QuestionDto("multiple_choice", pair.source(), options.stream().map(Pair::target).toList(),
                 JsonNodeFactory.instance.textNode(pair.target()), null, null, null, null, "Wybierz tłumaczenie",
-                null, null, null, options.stream().map(Pair::audio).toList());
+                null, null, null, options.stream().map(Pair::audio).toList(), null);
     }
 
     /** Slowa zdania i kilka slow z innych zdan lekcji, wymieszane. */

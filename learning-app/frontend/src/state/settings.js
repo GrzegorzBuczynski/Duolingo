@@ -10,6 +10,15 @@ export const QUESTION_TYPES = [
   { type: 'matching', label: 'Dopasuj pary' },
   { type: 'listening', label: 'Słuchanie (audio)' },
 ]
+/**
+ * Dzwieki: all - wszystkie; listening - tylko zadania ze sluchu; none - zadne, sciezka nie podaje zadan ze sluchu.
+ * Przyciski odtwarzania (glosnik, ▶) dzialaja zawsze - to swiadomy wybor uzytkownika.
+ */
+export const SOUND_MODES = [
+  { value: 'all', label: 'Włączone' },
+  { value: 'listening', label: 'Tylko w zadaniach ze słuchu' },
+  { value: 'none', label: 'Wyłączone', hint: 'lekcje ścieżki pomijają zadania ze słuchu' },
+]
 const ALL_TYPES = QUESTION_TYPES.map((q) => q.type)
 
 /** Maksimum kontenera 1 - do tylu kart jest dopelniany nowymi na starcie przebiegu (limit serwera: 100). */
@@ -27,6 +36,7 @@ const DEFAULTS = {
   keepFlippedSide: false,
   firstBoxCapacity: 20,
   autoplayAudio: true,
+  sounds: 'all',
 }
 
 export function loadSettings() {
@@ -66,8 +76,14 @@ export function updateSettings(patch) {
   return next
 }
 
-export function loadQuizTypes() {
-  return loadSettings().types
+/** Dzwieki po kliknieciu i automatyczne (poza zadaniami ze sluchu). */
+export const effectsOn = () => loadSettings().sounds === 'all'
+
+/** Czy pytanie lekcji jest wlaczone w ustawieniach; zdanie ze sluchu (word_blocks z audio) to bloki i sluchanie naraz. */
+export function questionEnabled(question) {
+  const { types, sounds } = loadSettings()
+  const listening = question.type === 'listening' || (question.type === 'word_blocks' && Boolean(question.audio))
+  return types.includes(question.type) && (!listening || (types.includes('listening') && sounds !== 'none'))
 }
 
 export function loadCapacity() {

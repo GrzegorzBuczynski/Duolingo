@@ -9,6 +9,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | Dokument | Zawartość | Czytaj, gdy… |
 |---|---|---|
 | [wdrozenie.md](wdrozenie.md) | produkcja na Raspberry Pi 5 i VPS: Docker, usługa systemd, HTTPS (Caddy), kopie, przeniesienie danych | stawiasz lub aktualizujesz serwer |
+| [instalacja-na-telefonie.md](instalacja-na-telefonie.md) | dla użytkownika: certyfikat i ikona aplikacji na Androidzie, iPhonie i Windows, typowe kłopoty | instalujesz aplikację na urządzeniu |
 | [uruchamianie.md](uruchamianie.md) | tryby dev/prod, restarty, baza i kopie, typowe problemy, diagnostyka, testy (też Playwright) | uruchamiasz, coś „nie działa”, testujesz |
 | [zasady-kodu.md](zasady-kodu.md) | reguły frontendu i backendu, identyfikatory, lekcje z pracy agentów, git | zmieniasz strukturę kodu, dodajesz stronę/encję/endpoint |
 | [interfejs.md](interfejs.md) | ekrany, nawigacja, lista talii, fiszki, pary, lekcje, ustawienia, klucze `localStorage`, wygląd | zmieniasz UI albo pytanie brzmi „jak działa ekran X” |

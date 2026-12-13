@@ -12,6 +12,7 @@
  *   node tools/tts.js cards <kurs> [--force]   - nagrania kart kursu (tyl, a przod gdy nie jest po polsku)
  *   node tools/tts.js sentences [--force]      - nagrania zdan lekcji sciezki (content/sentences, EN/ES/FR)
  *   node tools/tts.js lessons <kurs> [--force] - nagrania obcych slow lekcji z plikow (content/<kurs>/lesson-audio.json)
+ *   node tools/tts.js words [--force]          - pojedyncze slowa zdan (kafelki): content/words/<jezyk>.json
  * Kopie nagran trafiaja tez do data/<kurs>/tts/ (zrodla, poza gitem).
  */
 const fs = require('fs')
@@ -370,6 +371,44 @@ function cmdLessons(kurs, force) {
   console.log(`${kurs}: lekcje z plikow - nowe ${r.created}, z pamieci ${r.cached}`)
 }
 
+/**
+ * Slowa do kafelkow (word_blocks): ze zdan lekcji sciezki i z lekcji z plikow, klucz = wordKey.
+ * Slowa opowiesci (kafelki Sluchania) maja nagrania w slowniczku opowiesci.
+ */
+function cmdWords(force) {
+  const { loadAll } = require('./sentences')
+  const found = Object.fromEntries(SENTENCE_LANGS.map((l) => [l, new Set()]))
+  for (const { data } of loadAll()) {
+    for (const s of data.lessons.flatMap((l) => l.sentences)) {
+      for (const lang of SENTENCE_LANGS) words(s[lang]).forEach((w) => found[lang].add(w))
+    }
+  }
+  for (const kurs of courseIds()) {
+    const dir = path.join(CONTENT_DIR, kurs)
+    const course = JSON.parse(fs.readFileSync(path.join(dir, 'course.json'), 'utf8'))
+    if (!found[course.lang]) continue
+    for (const lesson of (course.path || []).flatMap((u) => u.lessons).filter((l) => l.file)) {
+      JSON.parse(fs.readFileSync(path.join(dir, lesson.file), 'utf8')).questions
+        .filter((q) => q.type === 'word_blocks').flatMap((q) => q.blocks)
+        .map(wordKey).filter(Boolean).forEach((w) => found[course.lang].add(w))
+    }
+  }
+  fs.mkdirSync(path.join(CONTENT_DIR, 'words'), { recursive: true })
+  for (const lang of SENTENCE_LANGS) {
+    const voice = voiceFor(lang)
+    if (!voice) {
+      console.log(`${NO_VOICE(lang)} - slowa bez nagran`)
+      continue
+    }
+    const audio = {}
+    const items = [...found[lang]].sort().map((text) => ({ text, rate: RATE_NORMAL, set: (p) => { audio[text] = p } }))
+    const r = synthesize(items, voice, lang, force, path.join(DATA_DIR, 'sentences', 'tts', lang))
+    const sorted = Object.fromEntries(Object.keys(audio).sort().map((k) => [k, audio[k]]))
+    fs.writeFileSync(path.join(CONTENT_DIR, 'words', `${lang}.json`), JSON.stringify({ texts: sorted }, null, 1) + '\n', 'utf8')
+    console.log(`slowa ${lang}: nowe ${r.created}, z pamieci ${r.cached}`)
+  }
+}
+
 function main() {
   const [cmd, ...rest] = process.argv.slice(2)
   const force = rest.includes('--force')
@@ -383,10 +422,11 @@ function main() {
   else if (cmd === 'check') process.exitCode = checkAll(kurs).total > 0 ? 1 : 0
   else if (cmd === 'stories') cmdStories(kurs, force)
   else if (cmd === 'lessons') cmdLessons(kurs, force)
+  else if (cmd === 'words') cmdWords(force)
   else if (cmd === 'sentences') cmdSentences(force)
   else if (cmd === 'cards') cmdCards(kurs, force)
   else {
-    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force] | lessons <kurs> [--force]')
+    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force] | lessons <kurs> [--force] | words [--force]')
     process.exitCode = 1
   }
 }

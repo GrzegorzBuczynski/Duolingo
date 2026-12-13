@@ -1,3 +1,5 @@
+import { effectsOn } from '../state/settings'
+
 // Odtwarzanie wypowiedzi: nagranie (tools/tts.js) albo - gdy go brak - synteza mowy przegladarki.
 // Zawsze gra tylko jedno: kazde wywolanie przerywa poprzednie (takze jego zapasowa synteze).
 const VOICE_LANG = { en: 'en-US', es: 'es-ES', fr: 'fr-FR', pl: 'pl-PL' }
@@ -41,4 +43,9 @@ export function speak({ url, text, lang, slow = false }) {
       synth().then(resolve)
     })
   })
+}
+
+/** Dzwiek dodatkowy (po kliknieciu slowa, automatyczny) - tylko przy wlaczonych dzwiekach w Ustawieniach. */
+export function speakEffect(options) {
+  return effectsOn() ? speak(options) : Promise.resolve()
 }

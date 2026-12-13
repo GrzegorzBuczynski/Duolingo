@@ -3,15 +3,15 @@ import { useBack } from '../hooks/useBack'
 import { resetCourseProgress } from '../api/progressApi'
 import { applyImport, exportToFile } from '../state/progressFile'
 import { lastCourseId, useCourses, useLessonProgress } from '../state/courses'
-import { CAPACITY_MAX, CAPACITY_MIN, QUESTION_TYPES, clampCapacity, loadSettings, updateSettings } from '../state/settings'
+import { CAPACITY_MAX, CAPACITY_MIN, QUESTION_TYPES, SOUND_MODES, clampCapacity, loadSettings, updateSettings } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import Sheet from '../components/layout/Sheet'
 
-function Toggle({ id, label, checked, onChange }) {
+function Toggle({ id, label, hint, checked, onChange }) {
   return (
     <label className="setting" htmlFor={id}>
-      <span>{label}</span>
+      <span>{label}{hint && <small>{hint}</small>}</span>
       <input id={id} type="checkbox" className="switch" checked={checked} onChange={(e) => onChange(e.target.checked)} />
     </label>
   )
@@ -108,6 +108,18 @@ export default function Settings() {
         </section>
 
         <section className="settings-group">
+          <h2>Dźwięki</h2>
+          {SOUND_MODES.map((m) => (
+            <label key={m.value} className="setting" htmlFor={`sounds-${m.value}`}>
+              <span>{m.label}{m.hint && <small>{m.hint}</small>}</span>
+              <input id={`sounds-${m.value}`} type="radio" name="sounds" className="radio"
+                checked={settings.sounds === m.value} onChange={() => patch({ sounds: m.value })} />
+            </label>
+          ))}
+          <p className="hint">Przyciski odtwarzania (🔊, ▶) działają zawsze.</p>
+        </section>
+
+        <section className="settings-group">
           <h2>Fiszki</h2>
           <div className="setting">
             <label htmlFor="capacity">
@@ -120,6 +132,7 @@ export default function Settings() {
           <Toggle id="keep-side" label="Następna karta pokazuje stronę, którą oglądałeś"
             checked={settings.keepFlippedSide} onChange={(on) => patch({ keepFlippedSide: on })} />
           <Toggle id="autoplay" label="Odtwarzaj nagranie po odwróceniu karty"
+            hint={settings.sounds === 'all' ? null : 'teraz bez dźwięku — patrz Dźwięki'}
             checked={settings.autoplayAudio} onChange={(on) => patch({ autoplayAudio: on })} />
         </section>
 

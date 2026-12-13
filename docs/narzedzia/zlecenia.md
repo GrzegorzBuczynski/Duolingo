@@ -53,7 +53,7 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
   znaczenie w każdym języku, bez wariantów, znak końca zdania); słownictwo i gramatyka poziomu. Drugie zlecenie: korekta
   językowa (wypisz tylko poprawione wiersze). Sprawdzamy próbkę + `check`.
 - `node tools/sentences.js import <poziom> <plik>` → `content/sentences/<poziom>.json`; `node tools/tts.js sentences`
-  (nagrania EN/ES/FR); `node tools/sentences.js check`. Pytania składa backend (`content/SentenceLessons.java`), lekcje
+  i `node tools/tts.js words` (nagrania zdań i pojedynczych słów kafelków, EN/ES/FR); `node tools/sentences.js check`. Pytania składa backend (`content/SentenceLessons.java`), lekcje
   trafiają na ścieżkę każdego kursu równo między lekcje słów poziomu. ID lekcji (`a1-01`) są stałe — nowe dopisujemy na końcu.
 
 ## Kolejność (zadanie 13 w ToDo)

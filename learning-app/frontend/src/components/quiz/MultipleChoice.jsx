@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { speak, stopSpeech } from '../../utils/speech'
+import { speakEffect, stopSpeech } from '../../utils/speech'
 
 /** question.optionAudio (opcjonalnie) - nagrania odpowiedzi jak options; klik odpowiedzi je odtwarza. */
 export default function MultipleChoice({ question, locked, onSelect }) {
@@ -9,7 +9,7 @@ export default function MultipleChoice({ question, locked, onSelect }) {
   function pick(option, index) {
     if (locked) return
     const url = question.optionAudio?.[index]
-    if (url) speak({ url })
+    if (url) speakEffect({ url })
     setSelected(option)
     onSelect(option)
   }

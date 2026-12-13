@@ -7,7 +7,7 @@ import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import QuizView from '../components/quiz/QuizView'
-import { bareWords } from '../components/story/words'
+import { bareWords, wordKey } from '../components/story/words'
 import { shuffle } from '../utils/shuffle'
 import { listeningId } from './StoriesPage'
 
@@ -20,6 +20,7 @@ function listeningQuestions(story) {
     const own = all[i]
     const lower = new Set(own.map((w) => w.toLowerCase()))
     const pool = [...new Set(all.flat().filter((w) => !lower.has(w.toLowerCase())))]
+    const tiles = shuffle([...own, ...shuffle(pool).slice(0, DISTRACTORS)])
     return {
       type: 'sentence_tiles',
       prompt: 'Słuchanie',
@@ -29,7 +30,8 @@ function listeningQuestions(story) {
       audio: s.audio,
       audioSlow: s.audioSlow,
       correct: own,
-      tiles: shuffle([...own, ...shuffle(pool).slice(0, DISTRACTORS)]),
+      tiles,
+      tileAudio: Object.fromEntries(tiles.map((w) => [w, story.glossary[wordKey(w)]?.audio])),
     }
   })
 }

@@ -131,7 +131,7 @@ final class LevelPath {
             if (group.size() >= 2) {
                 out.add(new QuestionDto("matching", "Dopasuj pary", null, null, null,
                         group.stream().map(c -> List.of(c.front(), c.back())).toList(), null, null, null, null, null,
-                        group.stream().map(c -> Arrays.asList(c.audioFront(), c.audioBack())).toList(), null));
+                        group.stream().map(c -> Arrays.asList(c.audioFront(), c.audioBack())).toList(), null, null));
             }
         }
         List<String> allBacks = deck.cards().stream().map(CardDto::back).distinct().toList();
@@ -153,15 +153,15 @@ final class LevelPath {
             Collections.shuffle(options, random);
             out.add(new QuestionDto("multiple_choice", "Jak jest '" + card.front() + "'?", options,
                     JSON.textNode(card.back()), null, null, null, null, null, null, null, null,
-                    options.stream().map(backAudio::get).toList()));
+                    options.stream().map(backAudio::get).toList(), null));
         }
         for (CardDto card : order.subList(0, Math.min(TYPING, order.size()))) {
             out.add(new QuestionDto("typing", card.front(), null, answers(card.back()), null, null, null, null,
-                    "Przetłumacz", null, null, null, null));
+                    "Przetłumacz", null, null, null, null, null));
         }
         order.stream().skip(TYPING).filter(c -> c.audioBack() != null).findFirst()
                 .ifPresent(c -> out.add(new QuestionDto("listening", "Odsłuchaj i wpisz, co słyszysz", null,
-                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null, null)));
+                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null, null, null)));
         return new LessonDto(lesson.title(), List.copyOf(out));
     }
 
