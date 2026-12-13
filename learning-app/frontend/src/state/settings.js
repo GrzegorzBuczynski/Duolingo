@@ -1,4 +1,4 @@
-const STORAGE_KEY = 'mojelingo_settings'
+import { SETTINGS_KEY as STORAGE_KEY, pushPreferences } from './preferences'
 const SETTINGS_VERSION = 5
 const NEW_IN_V2 = ['matching', 'listening']
 
@@ -52,7 +52,12 @@ export function loadSettings() {
 }
 
 export function saveSettings(settings) {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(settings))
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(settings))
+  } catch (e) {
+    // brak localStorage - zapis i tak trafia na konto
+  }
+  pushPreferences()
 }
 
 export function updateSettings(patch) {

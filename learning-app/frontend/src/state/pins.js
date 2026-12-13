@@ -1,11 +1,12 @@
 // v3: kolektory kursu sa domyslnie przypiete (dopisywane raz do przypiec z v2).
 // v2: pierwsza talia kursu byla domyslnie przypieta. v1 (najstarszy klucz): pierwsza talia byla na wierzchu
 // zawsze, a lista zawierala tylko dodatkowe przypiecia.
-const STORAGE_KEY = 'mojelingo_pinned_decks_v3'
+import { PINS_KEY as STORAGE_KEY, pushPreferences } from './preferences'
+
 const V2_KEY = 'mojelingo_pinned_decks_v2'
 const LEGACY_KEY = 'mojelingo_pinned_decks'
 
-// { [courseId]: [deckId, ...] } - w przegladarce do czasu ustawien na koncie (etap logowania)
+// { [courseId]: [deckId, ...] } - kopia z konta (state/preferences.js)
 function loadAll(key) {
   try {
     return JSON.parse(localStorage.getItem(key)) || {}
@@ -35,4 +36,5 @@ export function savePins(courseId, deckIds) {
   } catch (e) {
     // brak localStorage - przypiecie dziala do odswiezenia strony
   }
+  pushPreferences()
 }

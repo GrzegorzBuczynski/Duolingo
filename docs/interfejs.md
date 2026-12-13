@@ -133,15 +133,20 @@ Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 | Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
 | Dane: Eksport / Import / Reset postępu kursu | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem — tylko bieżący kurs (wybrany na Nauce/Ścieżce): lekcje, opowieści, fiszki, pary, wpisywanie, wyrzucone karty |
 
-## Co jest zapisywane w przeglądarce
+## Ustawienia na koncie i kopia w przeglądarce
 
-Do czasu kont (etap 3) preferencje są w `localStorage` — działają tylko na tym urządzeniu.
+Ustawienia i przypięte talie są **na koncie** (tabela `user_preferences`, `GET/PUT /api/users/me/preferences`,
+dokument `{settings, pins}`). Ekrany czytają je synchronicznie z `localStorage`, który jest kopią konta
+(`state/preferences.js`): po zalogowaniu `AuthGate` pobiera ustawienia konta do przeglądarki (konto bez ustawień
+dostaje kopię z przeglądarki — tylko jej właściciela, klucz `mojelingo_prefs_user`; dane innego konta są czyszczone),
+a każda zmiana ustawień lub przypięć wysyła całość na konto (z opóźnieniem ~0,6 s).
 
 | Klucz | Zawartość |
 |---|---|
 | `mojelingo_settings` | ustawienia (wersja 5; starsze wersje migrowane w `state/settings.js`) |
 | `mojelingo_pinned_decks_v3` | przypięte talie `{kurs: [id talii]}`; starsze klucze (`_v2`, bez wersji) są migrowane z dopisanymi kolektorami |
 | `mojelingo_last_course` | ostatni kurs (rezerwa, gdy serwer nie odpowie) |
+| `mojelingo_prefs_user` | czyje ustawienia są w kopii (nazwa konta) |
 
 Postęp nauki (kontenery, przebiegi, lekcje) i ostatni kurs są w bazie na serwerze.
 

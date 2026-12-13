@@ -1,14 +1,23 @@
 import { useEffect, useState } from 'react'
 import { Navigate, Outlet } from 'react-router-dom'
 import { getAuthStatus } from '../../api/authApi'
+import { syncPreferences } from '../../state/preferences'
 import AppShell from './AppShell'
 
-/** Trasy aplikacji tylko po zalogowaniu: raz na wejscie sprawdza sesje, bez niej - ekran logowania. */
+/**
+ * Trasy aplikacji tylko po zalogowaniu: raz na wejscie sprawdza sesje, bez niej - ekran logowania.
+ * Przed pokazaniem ekranow pobiera ustawienia konta do przegladarki (ekrany czytaja je synchronicznie).
+ */
 export default function AuthGate() {
   const [status, setStatus] = useState(undefined) // undefined - sprawdzam, null - blad sieci
 
   useEffect(() => {
-    getAuthStatus().then(setStatus).catch(() => setStatus(null))
+    getAuthStatus()
+      .then(async (s) => {
+        if (s.username) await syncPreferences(s.username)
+        setStatus(s)
+      })
+      .catch(() => setStatus(null))
   }, [])
 
   if (status === undefined) return <AppShell variant="bare"><p className="empty">Ładowanie...</p></AppShell>

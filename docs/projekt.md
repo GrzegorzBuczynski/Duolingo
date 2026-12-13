@@ -99,8 +99,9 @@ przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/audio.md](n
 GET    /api/courses                                → kursy (path, decks z cardCount, lang, sourceLang)
 GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
 GET    /api/courses/{c}/stories/{s}                → opowieść (adresy nagrań z prefiksem media)
-GET    /api/users/me                               → {username, lastCourseId}
+GET    /api/users/me                               → {username, lastCourseId, startedCourses}
 PUT    /api/users/me/last-course                   → zapis ostatniego kursu
+GET    /api/users/me/preferences | PUT             → ustawienia i przypięte talie konta (JSON, 204 = brak)
 GET    /api/progress | PUT                         → postęp lekcji
 DELETE /api/progress/{courseId}                    → reset całego postępu w kursie (lekcje + fiszki/pary/wpisywanie)
 /api/flashcards/...                                → patrz fiszki.md#api
