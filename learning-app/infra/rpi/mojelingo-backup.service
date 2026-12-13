@@ -1,0 +1,11 @@
+# Kopia bazy MojeLingo do data/backups (uruchamiana przez mojelingo-backup.timer); kopie starsze niz 14 dni sa usuwane.
+[Unit]
+Description=MojeLingo - kopia bazy
+Requires=mojelingo.service
+After=mojelingo.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=@DIR@
+ExecStart=/usr/bin/make backup
+ExecStartPost=/usr/bin/find @DIR@/data/backups -name 'app-*.sql' -mtime +14 -delete

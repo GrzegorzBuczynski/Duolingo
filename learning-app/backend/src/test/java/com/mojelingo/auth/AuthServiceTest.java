@@ -37,6 +37,7 @@ class AuthServiceTest {
         demo.setRole(Role.OWNER);
         when(repo.save(any(User.class))).thenAnswer(inv -> inv.getArgument(0));
         when(repo.findByUsername(any())).thenReturn(Optional.empty());
+        when(repo.count()).thenReturn(1L);
     }
 
     private AuthService service(boolean open, boolean claim) {
@@ -108,6 +109,12 @@ class AuthServiceTest {
     void claimingDemoMayKeepNameDemo() {
         when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
         assertSame(demo, service(true, true).register("demo", "nowe-haslo-1", true));
+    }
+
+    @Test
+    void firstAccountOnFreshInstallIsOwner() {
+        when(repo.count()).thenReturn(0L);
+        assertEquals(Role.OWNER, service(true, true).register("admin", "haslo-admina", false).getRole());
     }
 
     @Test

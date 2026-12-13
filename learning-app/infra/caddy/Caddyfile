@@ -1,0 +1,9 @@
+# HTTPS przed aplikacja (profil "https" w docker-compose.yml).
+# SITE_ADDRESS: domena (VPS - certyfikat Let's Encrypt automatycznie) albo adres w sieci lokalnej, np. https://192.168.1.50
+# CADDY_TLS: puste (domena) albo "tls internal" (siec lokalna - wlasny urzad certyfikacji Caddy; jego certyfikat
+# trzeba zainstalowac na telefonach, zeby przegladarka ufala stronie - patrz docs/wdrozenie.md).
+{$SITE_ADDRESS} {
+	{$CADDY_TLS}
+	encode gzip
+	reverse_proxy frontend:80
+}

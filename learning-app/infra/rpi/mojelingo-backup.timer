@@ -1,0 +1,10 @@
+# Codzienna kopia bazy o 3:30 (Persistent: nadrabia, jesli RPi bylo wylaczone).
+[Unit]
+Description=MojeLingo - codzienna kopia bazy
+
+[Timer]
+OnCalendar=*-*-* 03:30:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

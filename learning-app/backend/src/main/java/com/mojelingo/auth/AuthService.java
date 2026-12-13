@@ -17,7 +17,8 @@ import com.mojelingo.user.UserRepository;
 
 /**
  * Rejestracja kont. Konto "demo" (sprzed logowania, bez hasla) trzyma postep wlasciciela - pierwsza rejestracja
- * moze je przejac (zmiana nazwy + haslo, rola OWNER), zamiast zakladac puste konto.
+ * moze je przejac (zmiana nazwy + haslo, rola OWNER), zamiast zakladac puste konto. Na czystej instalacji
+ * (zadnego konta) wlascicielem zostaje pierwsze zalozone konto.
  */
 @Service
 public class AuthService {
@@ -68,10 +69,12 @@ public class AuthService {
                 .isPresent()) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Ta nazwa jest zajęta");
         }
+        // wlasciciel: kto przejmuje konto demo, a na czystej instalacji (brak kont) - pierwsze konto
+        boolean owner = demo.isPresent() || userRepository.count() == 0;
         User user = demo.orElseGet(User::new);
         user.setUsername(name);
         user.setPasswordHash(passwordEncoder.encode(password));
-        user.setRole(demo.isPresent() ? Role.OWNER : Role.USER);
+        user.setRole(owner ? Role.OWNER : Role.USER);
         return userRepository.save(user);
     }
 

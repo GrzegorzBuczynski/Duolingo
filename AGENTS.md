@@ -45,6 +45,7 @@ Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`]
 | Zadanie | Dokument |
 |---|---|
 | uruchomienie, restart, kopia bazy, „coś nie działa”, testy | [docs/uruchamianie.md](docs/uruchamianie.md) |
+| produkcja: Raspberry Pi 5, VPS, HTTPS, usługa systemd | [docs/wdrozenie.md](docs/wdrozenie.md) |
 | zmiana struktury frontendu/backendu, konwencje | [docs/zasady-kodu.md](docs/zasady-kodu.md) |
 | ekrany, nawigacja, zachowanie UI, ustawienia | [docs/interfejs.md](docs/interfejs.md) |
 | logika fiszek/par (kontenery, przebiegi), API fiszek | [docs/fiszki.md](docs/fiszki.md) |

@@ -131,7 +131,7 @@ GET    /api/progress | PUT | DELETE                → postęp lekcji
 | 1 | Nowy interfejs, nowe fiszki (kontenery, przebiegi, swipe, wyrzucanie), przypinanie talii, pary z kontenerami, doping | gotowe |
 | 2 | Audio (konwersja, nginx), słownictwo ES/FR, pary języków | gotowe; do zrobienia: tryb Słuchanie |
 | 3 | Konta: Spring Security, rejestracja/logowanie, konto demo → konto właściciela, `/media/` tylko dla zalogowanych | gotowe (2026-12-13); do zrobienia: ustawienia i przypięcia na koncie |
-| 4 | Produkcja: VPS + HTTPS, kopie bazy, SMTP (weryfikacja e-mail, reset hasła) | — |
+| 4 | Produkcja: VPS + HTTPS, kopie bazy, SMTP (weryfikacja e-mail, reset hasła) | kontenery, RPi (usługa systemd), HTTPS (Caddy), kopie — gotowe 2026-12-13 ([wdrozenie.md](wdrozenie.md)); do zrobienia: SMTP |
 
 Propozycja z makietami: https://claude.ai/artifact/UUqnCrN4vEM6FUHpw36WYh
 

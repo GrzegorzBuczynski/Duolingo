@@ -40,9 +40,9 @@ Sprawdzenie, co faktycznie serwuje Vite: `curl -s localhost:5173/src/App.jsx | g
 
 ### Tryb prod
 
-- Wymaga pliku `learning-app/infra/.env` (wzór: `.env.example`) z `POSTGRES_USER` i `POSTGRES_PASSWORD`.
-- nginx (`infra/nginx/nginx.conf`) serwuje statykę, `/api` → backend i `/media` (nagrania).
-- Zaraz po `make up` nginx wstaje szybciej niż backend — przez ~10 s możliwe 502.
+Stos produkcyjny (projekt `mojelingo`, port `HTTP_PORT`, opcjonalnie HTTPS) i instalacja na Raspberry Pi / VPS:
+[wdrozenie.md](wdrozenie.md). Skrót: `infra/.env` z `.env.example`, `make deploy` (`HTTPS=1` — z Caddy),
+`make backup`, `make restore FILE=… CONFIRM=tak`.
 
 ## Baza danych
 

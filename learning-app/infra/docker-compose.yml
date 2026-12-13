@@ -1,3 +1,8 @@
+# Produkcja: Raspberry Pi 5 (arm64) albo VPS (amd64) - obrazy budowane na miejscu (make deploy).
+# Wymaga infra/.env (wzor: .env.example) i katalogu learning-app/media z nagraniami. Opis: docs/wdrozenie.md.
+# Wlasna nazwa projektu: dev (docker-compose.dev.yml) w tym samym katalogu uzywa nazwy "infra".
+name: mojelingo
+
 services:
 
   backend:
@@ -5,22 +10,27 @@ services:
       context: ../backend
       dockerfile: Dockerfile
     image: mojelingo/backend:latest
-    ports:
-      - "8080:8080"
+    restart: unless-stopped
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/app
       SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:?ustaw POSTGRES_USER w infra/.env}
       SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:?ustaw POSTGRES_PASSWORD w infra/.env}
+      APP_REGISTRATION_OPEN: ${APP_REGISTRATION_OPEN:-true}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      JAVA_OPTS: ${JAVA_OPTS:--XX:MaxRAMPercentage=40}
     depends_on:
-      - db
+      db:
+        condition: service_healthy
 
+  # nginx: aplikacja (statyczne pliki), /api -> backend, /media (nagrania, za logowaniem)
   frontend:
     build:
       context: ../frontend
       dockerfile: Dockerfile
     image: mojelingo/frontend:latest
+    restart: unless-stopped
     ports:
-      - "80:80"
+      - "${HTTP_PORT:-80}:80"
     volumes:
       - ../infra/nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
       - ../infra/nginx/media.conf:/etc/nginx/snippets/media.conf:ro
@@ -28,16 +38,41 @@ services:
     depends_on:
       - backend
 
+  # Baza bez portu na zewnatrz - dostep tylko z sieci kontenerow (kopie: make backup)
   db:
     image: postgres:15
+    restart: unless-stopped
     environment:
       POSTGRES_DB: app
       POSTGRES_USER: ${POSTGRES_USER:?ustaw POSTGRES_USER w infra/.env}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?ustaw POSTGRES_PASSWORD w infra/.env}
-    ports:
-      - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d app"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # HTTPS (opcjonalnie): docker compose --profile https ... ; wtedy HTTP_PORT inny niz 80 (np. 127.0.0.1:8081)
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-localhost}
+      CADDY_TLS: ${CADDY_TLS:-}
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - frontend
 
 volumes:
   pgdata:
+  caddy_data:
+  caddy_config:

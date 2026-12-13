@@ -1,0 +1,19 @@
+# Usluga systemd: MojeLingo startuje razem z systemem (po Dockerze). Instalacja: sudo ./install.sh
+# @DIR@ - katalog repozytorium (wstawia install.sh).
+[Unit]
+Description=MojeLingo - serwer nauki jezykow (docker compose)
+Requires=docker.service
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=@DIR@
+ExecStart=/usr/bin/docker compose -f learning-app/infra/docker-compose.yml @PROFILE@ up -d
+ExecStop=/usr/bin/docker compose -f learning-app/infra/docker-compose.yml @PROFILE@ stop
+ExecReload=/usr/bin/docker compose -f learning-app/infra/docker-compose.yml @PROFILE@ up -d --build
+TimeoutStartSec=0
+
+[Install]
+WantedBy=multi-user.target
