@@ -4,6 +4,7 @@ import { correctAnswerText, hasAnswer } from './quizLogic'
 import AnswerArea from './AnswerArea'
 import Feedback from './Feedback'
 import { randomCheer } from './cheers'
+import Sheet from '../layout/Sheet'
 
 // Pary zatwierdzaja sie same po dopasowaniu wszystkich - zamiast "Sprawdz" od razu doping i "Dalej"
 const autoSubmits = (question) => question?.type === 'matching'
@@ -13,9 +14,12 @@ const NUDGE_MS = 1800
  * Przebieg quizu (lekcja sciezki albo cwiczenie z talii).
  * onComplete(result) - raz, po ukonczeniu; onRestart - wlasna "kolejna runda" (domyslnie powtorka tych samych pytan).
  * onPairResult(question, indeksPary, zPomylka) - wynik kazdej dopasowanej pary (np. do kontenerow fiszek).
+ * onQuestionResult(question, poprawnie) - wynik pierwszego podejscia do pytania (np. do kontenerow wpisywania).
+ * onExclude(question) - "Wyrzuc z nauki" (z potwierdzeniem); pytanie znika z rundy.
  */
-export default function QuizView({ questions, onComplete, onExit, exitLabel = '← Wróć', restartLabel = 'Powtórz', onRestart, onPairResult }) {
-  const quiz = useQuiz(questions)
+export default function QuizView({ questions, onComplete, onExit, exitLabel = '← Wróć', restartLabel = 'Powtórz', onRestart, onPairResult, onQuestionResult, onExclude }) {
+  const quiz = useQuiz(questions, onQuestionResult)
+  const [confirmExclude, setConfirmExclude] = useState(false)
   const doneRef = useRef(false)
   const [nudge, setNudge] = useState(false)
   const nudgeTimer = useRef(null)
@@ -37,12 +41,12 @@ export default function QuizView({ questions, onComplete, onExit, exitLabel = '�
 
   useEffect(() => {
     function onKey(e) {
-      if (quiz.result) return
+      if (quiz.result || confirmExclude) return
       if (e.key === 'Enter' && (quiz.answered || hasAnswer(quiz.answer))) quiz.submit()
     }
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
-  }, [quiz.answered, quiz.answer, quiz.submit, quiz.result])
+  }, [quiz.answered, quiz.answer, quiz.submit, quiz.result, confirmExclude])
 
   // Ostatnia para dopasowana -> zatwierdz bez czekania na przycisk
   useEffect(() => {
@@ -54,6 +58,12 @@ export default function QuizView({ questions, onComplete, onExit, exitLabel = '�
 
   // Jeden doping na pytanie (losowany po odpowiedzi, nie przy kazdym renderze)
   const cheer = useMemo(() => (quiz.answered ? randomCheer() : null), [quiz.answered, quiz.remaining, quiz.current])
+
+  function exclude() {
+    setConfirmExclude(false)
+    onExclude(quiz.current)
+    quiz.drop()
+  }
 
   function restart() {
     doneRef.current = false
@@ -93,6 +103,20 @@ export default function QuizView({ questions, onComplete, onExit, exitLabel = '�
         onAnswer={quiz.setAnswer}
         onPairResult={onPairResult}
       />
+      {/* Daleko od "Sprawdz" na dole ekranu - zeby nie wyrzucic karty niechcacy */}
+      {onExclude && !autoSubmits(question) && (
+        <button className="fc-exclude" onClick={() => setConfirmExclude(true)}>Wyrzuć z nauki…</button>
+      )}
+      <Sheet open={confirmExclude} onClose={() => setConfirmExclude(false)} title="Wyrzucić kartę z nauki?">
+        <p className="sheet-text">
+          „<strong>{question.question}</strong>” przestanie pojawiać się w tym trybie. Znajdziesz ją na liście
+          Wyrzucone i możesz ją przywrócić do kontenera 1.
+        </p>
+        <div className="sheet-actions">
+          <button className="btn" onClick={() => setConfirmExclude(false)}>Anuluj</button>
+          <button className="btn danger-solid" onClick={exclude}>Wyrzuć</button>
+        </div>
+      </Sheet>
       {/* Komunikat przyklejony do przycisku na dole - nalezy do "Dalej", nie do tresci zadania */}
       <div className="quiz-footer">
         {nudge && !quiz.answered && (

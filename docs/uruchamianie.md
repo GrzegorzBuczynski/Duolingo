@@ -108,7 +108,7 @@ docker run --rm -v "/mnt/d/Programowanie/MojeLingo Pro/learning-app/frontend:/sr
   'mkdir /w && cd /src && tar --exclude=node_modules --exclude=dist -cf - . | (cd /w && tar xf -) && cd /w && npm ci && npx vite build'
 
 # treść
-cd learning-app && node tools/decks.js check && node tools/vocab.js check
+cd learning-app && node tools/decks.js check && node tools/vocab.js check && node tools/course.js check
 ```
 
 ### Testy UI w przeglądarce (Playwright w kontenerze)
@@ -122,6 +122,7 @@ docker run --rm --network host -v "$S:/work" mcr.microsoft.com/playwright:v1.49.
 
 - W skrypcie `chromium.launch()`, adres `http://localhost:5173/...`, zrzuty `page.screenshot({ path: '/work/out/x.png' })`.
 - Ustawienia testu przez `page.addInitScript(() => localStorage.setItem('mojelingo_settings', ...))`.
-- **Fiszki i pary zmieniają bazę** — testuj na talii, której właściciel nie używa (np. `fr_es-slownictwo_1-04`),
-  a po teście: `DELETE FROM flashcard_state WHERE deck_id='<ta talia>'` i to samo dla `deck_progress`.
+- **Fiszki i pary zmieniają bazę** — testuj na kursie, którego właściciel nie używa (np. `fr_es`; sprawdź
+  `SELECT course_id, count(*) FROM flashcard_state GROUP BY 1`), a po teście:
+  `DELETE FROM flashcard_state WHERE course_id='fr_es'` i `DELETE FROM deck_progress WHERE deck_id LIKE 'fr\_es-%'`.
 - Polskie znaki na zrzutach z kontenera bywają pogrubione (brak fontów) — to nie błąd aplikacji.

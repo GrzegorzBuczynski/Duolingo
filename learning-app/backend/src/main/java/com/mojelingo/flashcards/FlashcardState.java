@@ -6,6 +6,8 @@ import com.mojelingo.user.User;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -16,11 +18,13 @@ import jakarta.persistence.UniqueConstraint;
 
 /**
  * Stan jednej fiszki uzytkownika (kontener 1-4, ostatni przebieg, w ktorym ja pokazano).
- * Brak wiersza = karta nowa. Kluczowana po stabilnym ID karty z pliku tresci.
+ * Brak wiersza = karta nowa. Kluczowana po (kurs, sciezka, stabilne ID karty) - wspolna dla wszystkich talii kursu,
+ * w ktorych karta wystepuje (kolektor i podgrupa). deckId - talia, w ktorej karte ostatnio pokazano
+ * (lastRound to numer przebiegu tej talii).
  */
 @Entity
-@Table(name = "flashcard_state", uniqueConstraints = @UniqueConstraint(columnNames = { "user_id", "deck_id",
-        "card_id" }))
+@Table(name = "flashcard_state", uniqueConstraints = @UniqueConstraint(columnNames = { "user_id", "course_id",
+        "track", "card_id" }))
 public class FlashcardState {
 
     @Id
@@ -30,6 +34,14 @@ public class FlashcardState {
     @ManyToOne(optional = false)
     @JoinColumn(name = "user_id", nullable = false)
     private User user;
+
+    @Column(name = "course_id", nullable = false)
+    private String courseId;
+
+    /** Fiszki i pary (CARDS) maja wspolne kontenery, wpisywanie (TYPE) - wlasne. */
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private Track track;
 
     @Column(name = "deck_id", nullable = false)
     private String deckId;
@@ -50,9 +62,11 @@ public class FlashcardState {
     private Instant lastReviewedAt;
 
     /** Nowa karta w K1, jeszcze nie pokazana w zadnym przebiegu. */
-    public static FlashcardState fresh(User user, String deckId, String cardId) {
+    public static FlashcardState fresh(User user, String courseId, Track track, String deckId, String cardId) {
         FlashcardState s = new FlashcardState();
         s.user = user;
+        s.courseId = courseId;
+        s.track = track;
         s.deckId = deckId;
         s.cardId = cardId;
         s.box = 1;
@@ -67,8 +81,16 @@ public class FlashcardState {
         return user;
     }
 
+    public String getCourseId() {
+        return courseId;
+    }
+
     public String getDeckId() {
         return deckId;
+    }
+
+    public void setDeckId(String deckId) {
+        this.deckId = deckId;
     }
 
     public String getCardId() {

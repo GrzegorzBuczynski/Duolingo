@@ -2,6 +2,7 @@ package com.mojelingo.content;
 
 import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
@@ -10,6 +11,8 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.web.server.ResponseStatusException;
 
+import com.mojelingo.content.dto.CardDto;
+import com.mojelingo.content.dto.CollectorDto;
 import com.mojelingo.content.dto.CourseDto;
 import com.mojelingo.content.dto.CourseIndexDto;
 import com.mojelingo.content.dto.DeckDto;
@@ -20,8 +23,9 @@ import jakarta.annotation.PostConstruct;
 
 /**
  * Katalog tresci ladowany raz przy starcie: content/index.json -> content/{kurs}/course.json -> talie.
- * Talie kursu = talie z plikow (decks) + talie generowane z zestawow slownictwa (vocab) dla pary jezykow.
- * ID talii musi byc unikalne globalnie - stan fiszek w bazie kluczuje sie po (user, deck_id, card_id).
+ * Talie kursu = kolektory (collectors, na poczatku listy) + talie z plikow (decks) + talie generowane
+ * z zestawow slownictwa (vocab) dla pary jezykow. Kolektor to talia zbiorcza z kart swoich podgrup.
+ * ID talii unikalne globalnie (przebiegi w deck_progress); stan kart kluczuje sie po (user, kurs, karta).
  */
 @Service
 public class ContentService {
@@ -62,8 +66,23 @@ public class ContentService {
                     summaries.add(new DeckSummary(vd.id(), vd.title(), null, vd.deck().cards().size()));
                 }
             }
+            List<DeckSummary> allDecks = new ArrayList<>(); // kolektory na poczatku listy
+            for (String name : raw.collectors() == null ? List.<String>of() : raw.collectors()) {
+                CollectorDto manifest = jsonLoader.read(CONTENT_DIR + "collectors/" + name + ".json",
+                        CollectorDto.class);
+                List<String> parts = collectorParts(courseId, manifest, summaries);
+                if (parts.isEmpty()) {
+                    continue;
+                }
+                List<CardDto> cards = collectorCards(parts, loadedDecks);
+                String id = courseId + "-" + name;
+                register(loadedDecks, id, new DeckDto(manifest.title(), raw.sourceLang(), raw.lang(), cards));
+                allDecks.add(new DeckSummary(id, manifest.title(), null, cards.size(), parts));
+            }
+            allDecks.addAll(summaries);
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
-                    raw.path() == null ? List.of() : raw.path(), List.copyOf(summaries), raw.vocab()));
+                    raw.path() == null ? List.of() : raw.path(), List.copyOf(allDecks), raw.vocab(),
+                    raw.collectors()));
         }
         courses = List.copyOf(loadedCourses);
         decks = Map.copyOf(loadedDecks);
@@ -85,6 +104,27 @@ public class ContentService {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Talia nie istnieje");
         }
         return decks.get(deckId);
+    }
+
+    /**
+     * Podgrupy kolektora "<kurs>-<nazwa>", ktore kurs ma (pozostale pomijane); kolektor bez zadnej
+     * podgrupy w kursie nie powstaje. "<zestaw>/<kategoria>" -> ID talii slownictwa "<kurs>-<zestaw>-<kategoria>".
+     */
+    private static List<String> collectorParts(String courseId, CollectorDto manifest, List<DeckSummary> courseDecks) {
+        List<String> owned = courseDecks.stream().map(DeckSummary::id).toList();
+        return manifest.parts().stream()
+                .map(part -> part.contains("/") ? courseId + "-" + part.replace('/', '-') : part)
+                .filter(owned::contains)
+                .toList();
+    }
+
+    /** Karty podgrup po kolei; karta obecna w kilku podgrupach tylko raz (duplikaty wylapuje tools/course.js). */
+    private static List<CardDto> collectorCards(List<String> parts, Map<String, DeckDto> decks) {
+        Map<String, CardDto> cards = new LinkedHashMap<>();
+        for (String part : parts) {
+            decks.get(part).cards().forEach(c -> cards.putIfAbsent(c.id(), c));
+        }
+        return List.copyOf(cards.values());
     }
 
     private VocabSetDto vocabSet(String setId) {

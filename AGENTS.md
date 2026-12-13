@@ -14,7 +14,9 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 ## Stan (2026-12-13)
 
 Gotowe: etapy 0–2 (Flyway, nowy UI, nowe fiszki, audio AAC, słownictwo ES/FR, pary języków, przypinanie talii,
-pary z kontenerami). **Wszystko niezacommitowane** na `refactor/frontend-backend-split`.
+pary z kontenerami) — commit „upgrade”. Niezacommitowane: **kolektory** (Podstawy/Rozszerzenie, w angielskim też
+Więcej słów), postęp wspólny dla kursu (V5), scalone duplikaty (w kursie każde słowo raz), `tools/course.js`,
+naprawa par na końcu przebiegu, Wpisywanie z własnymi kontenerami (V6).
 Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`](docs/projekt.md#5-plan).
 
 ## Twarde zasady (złamanie = zepsute dane albo „nie działa”)
@@ -25,11 +27,14 @@ Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`]
 2. Po zmianie backendu lub treści: `... restart backend` (~20 s; treść czytana przy starcie).
 3. **Schemat bazy tylko przez Flyway** (nowa migracja `V<n>__opis.sql`; wykonanych nie edytuj).
 4. **ID kart, pojęć i talii są nietykalne** — postęp kluczuje się po nich ([zasady-kodu.md](docs/zasady-kodu.md#identyfikatory-postęp-użytkowników-się-po-nich-kluczuje)).
-5. **Baza = dane właściciela:** testy na osobnej talii, kasowanie tylko po dokładnym `deck_id`, przed migracją dump.
+5. **Baza = dane właściciela:** testy na kursie, którego właściciel nie używa (np. `fr_es`), kasowanie tylko po
+   dokładnym `course_id` / `deck_id`, przed migracją dump.
 6. Użytkownik w backendzie tylko z `CurrentUser.require()`; strony frontu tylko przez `AppShell`,
    pierwsza linia = tytuł + „← Wróć” po prawej; wybór kursu tylko na Nauce i Ścieżce.
 7. Treść: po zmianie talii `node tools/decks.js check`, po zmianie słownictwa
-   `node tools/vocab.js build <zestaw> && node tools/vocab.js check` (z `learning-app/`).
+   `node tools/vocab.js build <zestaw> && node tools/vocab.js check`, zawsze na koniec `node tools/course.js check`
+   (z `learning-app/`). W kursie słowo jest raz; duplikaty scala się z przeniesieniem postępu
+   ([datasety.md](docs/narzedzia/datasety.md)).
 8. Docker z Git Bash: `MSYS_NO_PATHCONV=1 wsl -e docker ...`; port 8080 tylko w WSL (z Windows: `:5173/api`).
 9. Commit tylko na prośbę właściciela.
 
@@ -45,3 +50,4 @@ Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`]
 | audio (konwersja AAC mono, serwowanie) | [docs/narzedzia/audio.md](docs/narzedzia/audio.md) |
 | słownictwo, tłumaczenia, nowa para języków | [docs/narzedzia/slownictwo.md](docs/narzedzia/slownictwo.md) |
 | talie z plików JSON (angielski) | [docs/narzedzia/talie.md](docs/narzedzia/talie.md) |
+| **tworzenie/rozszerzanie datasetów, kolektory, duplikaty** | [docs/narzedzia/datasety.md](docs/narzedzia/datasety.md) |

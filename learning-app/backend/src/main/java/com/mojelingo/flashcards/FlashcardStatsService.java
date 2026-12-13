@@ -8,7 +8,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
-import java.util.function.Function;
 import java.util.stream.Collectors;
 
 import org.springframework.stereotype.Service;
@@ -35,45 +34,49 @@ public class FlashcardStatsService {
         this.progressRepository = progressRepository;
     }
 
-    public FlashcardStatsDto deckStats(User user, String courseId, String deckId, int capacity) {
+    public FlashcardStatsDto deckStats(User user, String courseId, Track track, String deckId, int capacity) {
         DeckDto deck = contentService.findDeck(courseId, deckId);
-        int round = progressRepository.findByUserIdAndDeckId(user.getId(), deckId).map(DeckProgress::getRound)
+        int round = progressRepository.findByUserIdAndDeckIdAndTrack(user.getId(), deckId, track)
+                .map(DeckProgress::getRound)
                 .orElse(1);
-        return compute(deck, stateRepository.findByUserIdAndDeckId(user.getId(), deckId), round, capacity);
+        return compute(deck, deckId, stateRepository.findByUserIdAndCourseIdAndTrack(user.getId(), courseId, track),
+                round, capacity);
     }
 
     /** Statystyki wszystkich talii kursu dwoma zapytaniami - dla ekranu Nauka i listy talii. */
-    public Map<String, FlashcardStatsDto> courseStats(User user, String courseId, int capacity) {
+    public Map<String, FlashcardStatsDto> courseStats(User user, String courseId, Track track, int capacity) {
         CourseDto course = contentService.findCourse(courseId);
         List<String> deckIds = course.decks().stream().map(DeckSummary::id).toList();
-        Map<String, List<FlashcardState>> byDeck = stateRepository.findByUserIdAndDeckIdIn(user.getId(), deckIds)
+        List<FlashcardState> states = stateRepository.findByUserIdAndCourseIdAndTrack(user.getId(), courseId, track);
+        Map<String, Integer> rounds = progressRepository.findByUserIdAndTrackAndDeckIdIn(user.getId(), track, deckIds)
                 .stream()
-                .collect(Collectors.groupingBy(FlashcardState::getDeckId));
-        Map<String, Integer> rounds = progressRepository.findByUserIdAndDeckIdIn(user.getId(), deckIds).stream()
                 .collect(Collectors.toMap(DeckProgress::getDeckId, DeckProgress::getRound));
         Map<String, FlashcardStatsDto> result = new LinkedHashMap<>();
         for (String deckId : deckIds) {
-            result.put(deckId, compute(contentService.findDeck(courseId, deckId),
-                    byDeck.getOrDefault(deckId, List.of()), rounds.getOrDefault(deckId, 1), capacity));
+            result.put(deckId, compute(contentService.findDeck(courseId, deckId), deckId, states,
+                    rounds.getOrDefault(deckId, 1), capacity));
         }
         return result;
     }
 
-    public List<CardDto> excludedCards(User user, String courseId, String deckId) {
+    public List<CardDto> excludedCards(User user, String courseId, Track track, String deckId) {
         DeckDto deck = contentService.findDeck(courseId, deckId);
-        Set<String> excluded = stateRepository.findByUserIdAndDeckId(user.getId(), deckId).stream()
+        Set<String> excluded = DeckStates.of(deck,
+                stateRepository.findByUserIdAndCourseIdAndTrack(user.getId(), courseId, track))
+                .values().stream()
                 .filter(FlashcardState::isExcluded)
                 .map(FlashcardState::getCardId)
                 .collect(Collectors.toSet());
         return deck.cards().stream().filter(c -> excluded.contains(c.id())).toList();
     }
 
-    /** Stany kart usunietych z pliku talii sa pomijane. */
-    private FlashcardStatsDto compute(DeckDto deck, List<FlashcardState> allStates, int round, int capacity) {
-        Set<String> ids = deck.cards().stream().map(CardDto::id).collect(Collectors.toSet());
-        Map<String, FlashcardState> states = allStates.stream()
-                .filter(s -> ids.contains(s.getCardId()))
-                .collect(Collectors.toMap(FlashcardState::getCardId, Function.identity()));
+    /**
+     * Kontener 1 liczony razem z kartami, ktore wejda do niego na starcie najblizszego przebiegu
+     * (kafelek pokazuje pelny kontener, zanim uzytkownik zacznie przebieg).
+     */
+    private FlashcardStatsDto compute(DeckDto deck, String deckId, List<FlashcardState> courseStates, int round,
+            int capacity) {
+        Map<String, FlashcardState> states = DeckStates.of(deck, courseStates);
         Map<Integer, Integer> boxes = new HashMap<>();
         for (int box = 1; box <= BoxPolicy.BOXES; box++) {
             boxes.put(box, 0);
@@ -86,13 +89,16 @@ public class FlashcardStatsService {
                 boxes.merge(s.getBox(), 1, Integer::sum);
             }
         }
-        RoundPlanner.Plan plan = RoundPlanner.plan(deck.cards(), states, round, BoxPolicy.clampCapacity(capacity));
+        RoundPlanner.Plan plan = RoundPlanner.plan(deck.cards(), DeckStates.snapshot(states), deckId, round,
+                BoxPolicy.clampCapacity(capacity));
+        boxes.merge(1, plan.refill().size(), Integer::sum);
         Instant last = states.values().stream()
                 .map(FlashcardState::getLastReviewedAt)
                 .filter(Objects::nonNull)
                 .max(Comparator.naturalOrder())
                 .orElse(null);
-        return new FlashcardStatsDto(deck.cards().size(), deck.cards().size() - states.size(), boxes, excluded,
+        int fresh = deck.cards().size() - states.size() - plan.refill().size();
+        return new FlashcardStatsDto(deck.cards().size(), fresh, boxes, plan.refill().size(), excluded,
                 plan.round(), BoxPolicy.dueBoxes(plan.round()), plan.remaining(), last);
     }
 }

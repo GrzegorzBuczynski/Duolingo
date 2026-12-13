@@ -1,33 +1,39 @@
 import { useEffect, useState } from 'react'
-import { useLocation, useParams } from 'react-router-dom'
+import { useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { useBack } from '../hooks/useBack'
-import { getExcluded, restoreCard } from '../api/flashcardsApi'
+import { TRACKS, getExcluded, restoreCard } from '../api/flashcardsApi'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 
-/** Kontener "Wyrzucone": karty wyjete z nauki; przywrocenie = kontener 1, powtorka dzis. */
+/**
+ * Kontener "Wyrzucone": karty wyjete z nauki; przywrocenie = kontener 1, powtorka dzis.
+ * ?track=type - wyrzucone z Wpisywania (wlasne kontenery), domyslnie z Fiszek i Par.
+ */
 export default function ExcludedPage() {
   const { courseId, deckId } = useParams()
-  const back = useBack(`/c/${courseId}/decks?mode=cards`)
+  const [params] = useSearchParams()
+  const track = params.get('track') === TRACKS.type ? TRACKS.type : TRACKS.cards
+  const back = useBack(`/c/${courseId}/decks?mode=${track === TRACKS.type ? 'type' : 'cards'}`)
   const title = useLocation().state?.title
   const [cards, setCards] = useState(null)
   const [error, setError] = useState('')
 
   useEffect(() => {
-    getExcluded(courseId, deckId)
+    getExcluded(courseId, deckId, track)
       .then(setCards)
       .catch(() => setError('Nie udało się pobrać wyrzuconych kart.'))
-  }, [courseId, deckId])
+  }, [courseId, deckId, track])
 
   function restore(card) {
     setCards((list) => list.filter((c) => c.id !== card.id))
-    restoreCard(courseId, deckId, card.id).catch(() => {
+    restoreCard(courseId, deckId, card.id, track).catch(() => {
       setCards((list) => [card, ...list])
       setError(`Nie udało się przywrócić „${card.front}”. Spróbuj ponownie.`)
     })
   }
 
-  const topbar = <PageBar title={title ? `Wyrzucone · ${title}` : 'Wyrzucone'} onBack={back} />
+  const label = track === TRACKS.type ? 'Wyrzucone z wpisywania' : 'Wyrzucone'
+  const topbar = <PageBar title={title ? `${label} · ${title}` : label} onBack={back} />
 
   return (
     <AppShell topbar={topbar}>

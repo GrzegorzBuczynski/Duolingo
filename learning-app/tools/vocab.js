@@ -30,16 +30,23 @@ function loadManifest(lang, set) {
   return new Map((manifest.items || []).map((item) => [item.num, item]))
 }
 
-// Kategorie i pojecia z numerami linii; pojecie dostaje kategorie z ostatniego naglowka
+// Kategorie i pojecia z numerami linii; pojecie dostaje kategorie z ostatniego naglowka.
+// "!es 348 931" - nagrania celowo nieuzyte (duplikat slowa nagranego w innej kategorii).
 function parseSource(set) {
   const file = path.join(SRC_DIR, `${set}.txt`)
   if (!fs.existsSync(file)) throw new Error(`Brak pliku zrodlowego: ${file}`)
   const categories = []
   const concepts = []
+  const unused = []
   let current = null
   fs.readFileSync(file, 'utf8').split(/\r?\n/).forEach((line, i) => {
     const raw = line.trim()
     if (!raw || raw.startsWith('//')) return
+    if (raw.startsWith('!')) {
+      const [lang, ...nums] = raw.slice(1).replace(/\/\/.*$/, '').trim().split(/\s+/)
+      nums.forEach((num) => unused.push({ line: i + 1, lang, num }))
+      return
+    }
     const fields = raw.split('|').map((s) => s.trim())
     if (raw.startsWith('#')) {
       current = { line: i + 1, id: fields[0].slice(1), names: { pl: fields[1] || '', en: fields[2] || '', es: fields[3] || '', fr: fields[4] || '' } }
@@ -48,13 +55,13 @@ function parseSource(set) {
       concepts.push({ line: i + 1, category: current, fields })
     }
   })
-  return { categories, concepts }
+  return { categories, concepts, unused }
 }
 
 function build(set) {
   const errors = []
   const err = (line, msg) => errors.push(line ? `[BLAD] linia ${line}: ${msg}` : `[BLAD] ${msg}`)
-  const { categories, concepts } = parseSource(set)
+  const { categories, concepts, unused } = parseSource(set)
 
   const manifests = new Map()
   for (const lang of AUDIO_LANGS) {
@@ -66,6 +73,13 @@ function build(set) {
   const usedNum = new Map(AUDIO_LANGS.map((lang) => [lang, new Map()]))
   const conceptIds = new Map()
   const outConcepts = []
+  let crossCategory = 0
+  for (const u of unused) {
+    const num4 = u.num.padStart(4, '0')
+    if (!AUDIO_LANGS.includes(u.lang) || !/^\d+$/.test(u.num)) err(u.line, `zla dyrektywa nieuzytego nagrania: !${u.lang} ${u.num}`)
+    else if (!manifests.get(u.lang)?.has(num4)) err(u.line, `brak nagrania ${u.lang} ${num4} w manifescie`)
+    else usedNum.get(u.lang).set(num4, u.line)
+  }
 
   for (const c of concepts) {
     if (c.fields.length !== 4) {
@@ -107,9 +121,8 @@ function build(set) {
         err(c.line, `brak nagrania ${lang} ${num4} w manifescie`)
         return
       }
-      if (item.category !== c.category.id) {
-        err(c.line, `nagranie ${lang} ${num4} (${item.text}) jest z kategorii ${item.category}, a wiersz z ${c.category.id}`)
-      }
+      // scalone pojecie moze miec nagranie z innej kategorii (to samo slowo nagrane w dwoch zestawach)
+      if (item.category !== c.category.id) crossCategory++
       text[lang] = m[2] !== undefined ? m[2].trim() : item.text
       audio[lang] = `${lang}/${set}/${item.file}`
       nums[lang] = num4
@@ -157,6 +170,7 @@ function build(set) {
   console.log(`[${set}] kategorie: ${out.categories.length} | pojecia: ${outConcepts.length}`
     + ` | nagrania: ${count((c, l) => c.audio?.[l])}`
     + ` | wygenerowane teksty: ${count((c, l) => c.text[l] && !c.audio?.[l])}`
+    + ` | nieuzyte nagrania: ${unused.length} | nagrania z innej kategorii: ${crossCategory}`
     + ` -> ${path.relative(process.cwd(), outFile)}`)
 }
 

@@ -1,19 +1,20 @@
 import { useEffect, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
-import { getCourseStats } from '../api/flashcardsApi'
+import { TRACKS, getCourseStats } from '../api/flashcardsApi'
 import CoursePage from '../components/layout/CoursePage'
 import BoxButtons from '../components/flashcards/BoxButtons'
 import { plural } from '../utils/plural'
 import { loadCapacity } from '../state/settings'
 import { loadPins, savePins } from '../state/pins'
+import { isCollector } from '../state/courses'
 import { useBack } from '../hooks/useBack'
 import { PageBar } from '../components/layout/SessionBar'
 
-// boxes - tryb korzysta z kontenerow (fiszki i pary przesuwaja karty miedzy kontenerami)
+// track - czyje kontenery: Fiszki i Pary maja wspolne, Wpisywanie - wlasne
 const MODES = {
-  cards: { label: 'Fiszki', hint: 'Wybierz kontener do nauki', boxes: true },
-  pairs: { label: 'Pary', hint: 'Wybierz kontener do nauki', boxes: true },
-  type: { label: 'Wpisywanie', hint: 'Wybierz talię do ćwiczenia', boxes: false },
+  cards: { label: 'Fiszki', hint: 'Wybierz kontener do nauki', boxes: true, track: TRACKS.cards },
+  pairs: { label: 'Pary', hint: 'Wybierz kontener do nauki', boxes: true, track: TRACKS.cards },
+  type: { label: 'Wpisywanie', hint: 'Wybierz kontener do nauki (własne kontenery wpisywania)', boxes: true, track: TRACKS.type },
 }
 
 function PinIcon() {
@@ -25,21 +26,24 @@ function PinIcon() {
 }
 
 /**
- * Wiersz talii. full - z kontenerami (talia podstawowa i przypiete), inaczej zwiezly (lista "Wiecej talii").
+ * Wiersz talii. full - z kontenerami (przypiete), inaczej zwiezly (lista "Wszystkie talie").
  * onTogglePin - przycisk pinezki; tylko na rozwinietej liscie (gorna czesc jest bez pinezek).
+ * Kolektor (talia zbiorcza z kilku talii) jest wyrozniony i pokazuje, z ilu talii sie sklada.
  */
 function DeckRow({ course, deck, mode, stats, full, pinned, onTogglePin }) {
   const navigate = useNavigate()
   const open = (box) => navigate(`/c/${course.id}/decks/${deck.id}/${mode}${box ? `?box=${box}` : ''}`,
     { state: { title: deck.title } })
   const showBoxes = full && MODES[mode].boxes && stats && stats.newCards < stats.total
+  const collector = isCollector(deck)
+  const size = plural(deck.cardCount ?? 0, 'słowo', 'słowa', 'słów')
   return (
-    <div className={`deck-row ${full ? '' : 'compact'}`}>
+    <div className={`deck-row ${full ? '' : 'compact'} ${collector ? 'collector' : ''}`}>
       <div className="deck-line">
         <button className="deck-main" onClick={() => open(null)}>
           <span className="deck-title">
             <strong>{deck.title}</strong>
-            <small>{plural(deck.cardCount ?? 0, 'słowo', 'słowa', 'słów')}</small>
+            <small>{collector ? `${plural(deck.parts.length, 'talia', 'talie', 'talii')} · ${size}` : size}</small>
           </span>
           {MODES[mode].boxes && stats && (
             <span className="deck-today">
@@ -61,8 +65,9 @@ function DeckRow({ course, deck, mode, stats, full, pinned, onTogglePin }) {
         )}
       </div>
       {showBoxes && <BoxButtons boxes={stats.boxes} compact onSelect={open} />}
-      {full && mode === 'cards' && stats?.excluded > 0 && (
-        <Link className="deck-excluded" to={`/c/${course.id}/decks/${deck.id}/excluded`} state={{ title: deck.title }}>
+      {full && mode !== 'pairs' && stats?.excluded > 0 && (
+        <Link className="deck-excluded" to={`/c/${course.id}/decks/${deck.id}/excluded?track=${MODES[mode].track}`}
+          state={{ title: deck.title }}>
           Wyrzucone ({stats.excluded})
         </Link>
       )}
@@ -72,13 +77,16 @@ function DeckRow({ course, deck, mode, stats, full, pinned, onTogglePin }) {
 
 function DecksContent({ course, mode }) {
   const [stats, setStats] = useState(null)
-  // Przy pierwszym wejsciu w kurs przypieta jest pierwsza talia
-  const [pins, setPins] = useState(() => loadPins(course.id, course.decks.slice(0, 1).map((d) => d.id)))
+  // Domyslnie przypiete kolektory (wspolne dla Fiszek i Par); kurs bez kolektorow - pierwsza talia
+  const [pins, setPins] = useState(() => {
+    const collectors = course.decks.filter(isCollector)
+    return loadPins(course.id, (collectors.length ? collectors : course.decks.slice(0, 1)).map((d) => d.id))
+  })
   const [expanded, setExpanded] = useState(false)
 
   useEffect(() => {
-    getCourseStats(course.id, loadCapacity()).then(setStats).catch(() => setStats({}))
-  }, [course.id])
+    getCourseStats(course.id, loadCapacity(), MODES[mode].track).then(setStats).catch(() => setStats({}))
+  }, [course.id, mode])
 
   if (!course.decks.length) return <p className="empty">Ten kurs nie ma jeszcze talii.</p>
 

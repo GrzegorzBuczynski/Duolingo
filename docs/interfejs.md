@@ -37,8 +37,10 @@ Postęp (/stats) · Profil (/profile) → Ustawienia (/profile/settings)
 ## Lista talii
 
 - Na wierzchu **talie przypięte** — z licznikami („do nauki”, „nowe”, „wyrzucone”) i kafelkami kontenerów
-  (w Fiszkach i Parach; kafelki pojawiają się, gdy talia ma karty w nauce). **Bez pinezek.**
-- Przy pierwszym wejściu w kurs przypięta jest jego pierwsza talia (np. „Podstawy”).
+  (Fiszki i Pary pokazują wspólne kontenery, Wpisywanie — własne). **Bez pinezek.**
+- **Kolektory** (★, zielona obwódka, „30 talii · 948 słów”) to talie zbiorcze z kilku talii — np. „Podstawy”,
+  „Rozszerzenie”. Są na początku listy i **domyślnie przypięte** (kurs bez kolektorów: pierwsza talia).
+  Przypięcia są wspólne dla wszystkich trybów.
 - „**Wszystkie talie (N) ▾**” rozwija pełną listę; tylko tam jest pinezka (przypnij / odepnij,
   przypięte podświetlone). Gdy nic nie jest przypięte, lista jest otwarta z podpowiedzią.
 - Dotknięcie talii → nauka w przebiegu; dotknięcie kafelka kontenera → ten kontener od początku.
@@ -77,6 +79,10 @@ Postęp (/stats) · Profil (/profile) → Ustawienia (/profile/settings)
 - Komunikat po odpowiedzi jest **tuż nad przyciskiem „Dalej”** (dół ekranu), nie pod treścią zadania.
 - Poprawna odpowiedź → losowy doping z 12 (bez powtórzenia dwa razy z rzędu), lista w
   `components/quiz/cheers.js`. Błędna → „Źle. Poprawna to: …”.
+- Wpisywanie: 10 kart z przebiegu własnych kontenerów (albo z wybranego kontenera); wynik pierwszego podejścia
+  przesuwa kartę (dobrze → wyżej, źle → kontener 1). Postęp ma osobny wiersz na ekranie Postęp.
+  „Wyrzuć z nauki…” pod polem odpowiedzi (arkusz z potwierdzeniem) — tylko z Wpisywania; link „Wyrzucone”
+  na liście talii Wpisywania prowadzi do listy z przywracaniem.
 - Wpisywanie porównuje bez wielkości liter, nadmiarowych spacji i końcowej interpunkcji;
   „a / b” w tłumaczeniu = kilka poprawnych odpowiedzi.
 
@@ -97,7 +103,7 @@ Do czasu kont (etap 3) preferencje są w `localStorage` — działają tylko na 
 | Klucz | Zawartość |
 |---|---|
 | `mojelingo_settings` | ustawienia (wersja 5; starsze wersje migrowane w `state/settings.js`) |
-| `mojelingo_pinned_decks_v2` | przypięte talie `{kurs: [id talii]}`; stary `mojelingo_pinned_decks` jest migrowany z dopisaną talią podstawową |
+| `mojelingo_pinned_decks_v3` | przypięte talie `{kurs: [id talii]}`; starsze klucze (`_v2`, bez wersji) są migrowane z dopisanymi kolektorami |
 | `mojelingo_last_course` | ostatni kurs (rezerwa, gdy serwer nie odpowie) |
 
 Postęp nauki (kontenery, przebiegi, lekcje) i ostatni kurs są w bazie na serwerze.

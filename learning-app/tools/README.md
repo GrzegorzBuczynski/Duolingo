@@ -8,4 +8,6 @@ node tools/audio.js strip ../data/<zestaw> [--dry-run]                       # u
 node tools/audio.js build ../data/<zestaw> --lang es --set slownictwo_1        # mp3 -> AAC mono (media/)
 node tools/vocab.js build slownictwo_1 && node tools/vocab.js check           # zestaw slownictwa
 node tools/decks.js check                                                      # talie z plikow JSON
+node tools/course.js check                                                     # duplikaty w kursach, kolektory (bramka)
+node tools/course.js dedupe english <talia> --map <mapa> --sql <plik> --write  # scalanie z przeniesieniem postepu
 ```

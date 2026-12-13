@@ -18,8 +18,8 @@
 - **Panele renderowane warunkowo** (JSX `&&`) — zero klas `.show`/`.hidden` (dotyczy też `Sheet`).
 - **Jedno miejsce na listy:** zakładki główne (`TABS`) w `BottomNav.jsx`; typy pytań (`QUESTION_TYPES`)
   w `state/settings.js`; doping w `components/quiz/cheers.js`; katalog kursów raz przez `state/courses.js`.
-- **Fiszki i Pary — jedno źródło (kontenery):** obie biorą karty z `POST .../session` i wysyłają `answer`.
-  Wpisywanie używa `/practice` i nie zmienia kontenerów.
+- **Kontenery przez jedno API:** Fiszki, Pary i Wpisywanie biorą karty z `POST .../session` i wysyłają `answer`;
+  Fiszki i Pary na ścieżce `track=cards` (wspólne kontenery), Wpisywanie na `track=type` (własne).
 - **Ustawienia i preferencje** w `localStorage` z wersjonowaną migracją (`state/settings.js`, `state/pins.js`);
   zmiana formatu = nowa wersja/klucz + migracja starego.
 - **Łańcuch szerokości** (nie psuć): `#root (width:100%) → .container (max-width:400px) → #view (width:100%)`.
@@ -48,7 +48,7 @@
 |---|---|---|---|
 | karta z pliku | `d1_0042` | `tools/decks.js` | nie zmieniaj, nie używaj ponownie |
 | pojęcie = karta słownictwa | `s1e0001`, `s1f0014` | pierwsze nagranie wiersza w `tools/vocab/<zestaw>.txt` | numerów nagrań nie przenoś między wierszami |
-| talia z pliku | `deck_1` | `course.json` | unikalne globalnie |
+| talia z pliku | `english-wiecej-01` (dawniej `deck_1`) | `course.json` | unikalne globalnie |
 | talia słownictwa | `fr_es-slownictwo_1-02` | `<kurs>-<zestaw>-<kategoria>` | zmiana ID kursu = utrata postępu talii |
 
 ## Lekcje z pracy agentów w tym repo
@@ -61,8 +61,9 @@
   i uruchom `wsl -e bash /mnt/.../skrypt.sh`. Z Git Bash: `MSYS_NO_PATHCONV=1 wsl -e ...`.
 - Edycje masowe skryptem `node -e` z odwrotnymi apostrofami (template string) psują się w bashu —
   dla takich zmian używaj zwykłej edycji pliku.
-- **Dane w bazie to dane właściciela.** Testy wykonuj na osobnej talii testowej i kasuj wyłącznie
-  po dokładnym `deck_id` (nigdy „wszystko poza…”); przed migracją lub kasowaniem — dump.
+- **Dane w bazie to dane właściciela.** Testy wykonuj na kursie, którego właściciel nie używa (np. `fr_es`),
+  i kasuj wyłącznie po dokładnym `course_id` / `deck_id` (nigdy „wszystko poza…”); przed migracją lub kasowaniem — dump.
+  Stan kart jest wspólny dla kursu, więc test na „osobnej talii” tego samego kursu zmienia też kolektor.
 - Weryfikacja UI: Playwright w kontenerze (`mcr.microsoft.com/playwright:v1.49.1-jammy`, `--network host`),
   skrypt w katalogu roboczym, zrzuty ekranu do obejrzenia ([uruchamianie.md](uruchamianie.md#testy)).
   Playwright nie klika przycisków z `aria-disabled="true"` — w teście `click({ force: true })`.

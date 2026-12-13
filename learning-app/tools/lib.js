@@ -43,7 +43,10 @@ function filePrefix(fileOrName) {
   const ref = fileOrName && typeof fileOrName === 'object' ? fileOrName.file : fileOrName
   const base = path.basename(String(ref)).replace(/\.json$/, '')
   const match = base.match(/deck_?(\w+)$/)
-  return 'd' + (match ? match[1] : base.replace(/\W/g, ''))
+  if (match) return 'd' + match[1]
+  // podgrupy typu wiecej_01.json -> w01 (ID kart w01_0001); przeniesione karty zachowuja swoje stare ID
+  const group = base.match(/^([a-z])[a-z]*_(\d+)$/i)
+  return group ? group[1].toLowerCase() + group[2] : 'd' + base.replace(/\W/g, '')
 }
 
 function nextId(deck, prefix) {

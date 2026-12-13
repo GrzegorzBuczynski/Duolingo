@@ -16,7 +16,8 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [narzedzia/README.md](narzedzia/README.md) | przegląd CLI, wymagania, gdzie leżą dane | pierwszy raz używasz narzędzi |
 | [narzedzia/audio.md](narzedzia/audio.md) | okładki, konwersja AAC mono, manifest, serwowanie przez nginx, licencja | dodajesz/zmieniasz nagrania |
 | [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
-| [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie `deck_*` |
+| [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
+| [narzedzia/datasety.md](narzedzia/datasety.md) | model treści (pojęcie → podgrupa → kolektor), zasady bez duplikatów, `course.js`, przepisy | dodajesz słowa, kategorie, kolektory albo scalasz duplikaty |
 | [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |
 
 ## Najczęstsze zadania
@@ -30,4 +31,5 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | dodać nowy zestaw nagrań | [narzedzia/audio.md](narzedzia/audio.md) → [narzedzia/slownictwo.md](narzedzia/slownictwo.md) |
 | dodać kurs „X z języka Y” | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#nowa-para-języków) |
 | poprawić tłumaczenie słowa | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#poprawki-tłumaczeń) |
+| dodać słowa / kategorię / kolektor | [narzedzia/datasety.md](narzedzia/datasety.md#przepisy) |
 | zrobić kopię bazy | [uruchamianie.md](uruchamianie.md#kopie-bazy) |

@@ -18,7 +18,9 @@ i opcjonalnie nagrania. Kurs to tylko **para języków** nad zestawem:
 | `english` Angielski (+ lekcje i talie z plików) | polski | angielski | brak |
 
 Backend przy starcie robi z zestawu jedną talię na kategorię (np. „Charakter”, „Czas”) i bierze do niej
-pojęcia, które mają tekst w obu językach pary. Nowa para = nowy plik `course.json` na kilka linii,
+pojęcia, które mają tekst w obu językach pary (pojęcie dające kartę, która już była w kursie, jest pomijane).
+Kategorie składają się na **kolektory** „Podstawy” i „Rozszerzenie” (`content/collectors/`, wpis `"collectors"`
+w `course.json`) — [datasety.md](datasety.md). Nowa para = nowy plik `course.json` na kilka linii,
 bez zmian w danych i kodzie.
 
 ## Pliki
@@ -50,7 +52,8 @@ Kolumny ES i FR:
 | `-` | brak odpowiednika w tym języku (pojęcie nie trafi do kursów z tym językiem) |
 
 Zasady (pilnuje ich `build`):
-- każde nagranie z manifestu użyte **dokładnie raz** i w swojej kategorii,
+- każde nagranie z manifestu użyte **dokładnie raz** (scalone pojęcie może mieć nagranie z innej kategorii;
+  zbędne nagranie tego samego słowa oznacza się na końcu tabeli jako nieużyte: `!es 348 968`),
 - każde pojęcie ma co najmniej jedno nagranie — z niego powstaje **ID pojęcia**:
   `s1e0001` (pierwsze nagranie hiszpańskie nr 1) albo `s1f0014` (francuskie nr 14),
 - PL i EN są wymagane.
@@ -62,6 +65,8 @@ Zasady (pilnuje ich `build`):
 Skąd tabela `slownictwo_1`: zestawy ES i FR mają te same 50 kategorii, ale **różne słowa pod tymi samymi
 numerami** (`0001 el carácter` vs `0001 bon`), więc pojęcia połączono po znaczeniu. Wynik: 1402 pojęcia
 z 2080 nagrań; brakujące odpowiedniki (ok. 360 na język) i wszystkie teksty PL/EN zostały wygenerowane.
+2026-12-13 scalono 49 duplikatów (to samo słowo nagrane w różnych kategoriach) → 1353 pojęcia; mapa starych ID
+w `tools/scalenia/slownictwo_1.txt`, zasady w [datasety.md](datasety.md#scalanie-duplikatów-w-tabeli-pojęć).
 
 ## Komendy
 
@@ -73,8 +78,8 @@ node tools/vocab.js check                # spójność zbudowanych plików + czy
 Przykładowy wynik:
 
 ```
-[slownictwo_1] kategorie: 50 | pojecia: 1402 | nagrania: es 1040, fr 1040 | wygenerowane teksty: es 361, fr 359
-slownictwo_1.json: 1402 pojec | brak plikow audio: 0
+[slownictwo_1] kategorie: 50 | pojecia: 1353 | nagrania: es 1036, fr 1035 | wygenerowane teksty: es 316, fr 315 | nieuzyte nagrania: 9 | nagrania z innej kategorii: 43
+slownictwo_1.json: 1353 pojec | brak plikow audio: 0
 OK - brak problemow
 ```
 
@@ -85,7 +90,8 @@ Po każdym `build` zrestartuj backend.
 
 1. Popraw wiersz w `tools/vocab/slownictwo_1.txt` (np. `łaskawy` → `miły`).
 2. `node tools/vocab.js build slownictwo_1 && node tools/vocab.js check`
-3. Restart backendu. Postęp kart zostaje (ID się nie zmienia).
+3. `node tools/course.js check` (czy poprawka nie zrobiła duplikatu w którymś kursie), restart backendu.
+   Postęp kart zostaje (ID się nie zmienia).
 
 ## Nowa para języków
 
@@ -101,6 +107,7 @@ Np. „Angielski z hiszpańskiego”:
        "sourceLang": "es",
        "path": [],
        "decks": [],
+       "collectors": ["podstawy", "rozszerzenie"],
        "vocab": ["slownictwo_1"]
    }
    ```

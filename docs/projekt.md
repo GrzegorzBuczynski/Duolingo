@@ -50,7 +50,7 @@ przez nginx z cache i migracje bazy.
   | `/c/:courseId/decks?mode=cards\|pairs\|type` | lista talii (przypięte + „Wszystkie talie”) |
   | `/c/:courseId/decks/:deckId/cards[?box=N]` | fiszki: przebieg albo wybrany kontener |
   | `/c/:courseId/decks/:deckId/pairs[?box=N]` | pary (z kontenerów) |
-  | `/c/:courseId/decks/:deckId/type` | wpisywanie (ćwiczenie bez kontenerów) |
+  | `/c/:courseId/decks/:deckId/type` | wpisywanie (własne kontenery) |
   | `/c/:courseId/decks/:deckId/excluded` | wyrzucone karty |
   | `/c/:courseId/lesson/:lessonId` | lekcja |
   | `/stats`, `/profile`, `/profile/settings` | Postęp, Profil, Ustawienia |
@@ -63,13 +63,14 @@ przez nginx z cache i migracje bazy.
 
 | Pakiet | Zawartość |
 |---|---|
-| `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
+| `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, kolektory, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
 | `flashcards/` | `BoxPolicy` (reguły), `RoundPlanner` (plan przebiegu), serwisy sesji/odpowiedzi/statystyk, `FlashcardController`; encje `FlashcardState`, `DeckProgress` |
 | `progress/` | postęp lekcji (upsert w `ProgressService`) |
 | `user/` | `User`, `CurrentUser` (dziś konto demo — punkt podmiany przy logowaniu), `UserController` |
 | `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
 
-Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki), Hibernate `validate`.
+Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`),
+Hibernate `validate`.
 
 ### Treść (`backend/src/main/resources/content`)
 
@@ -77,7 +78,8 @@ Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fi
 index.json                    kolejność kursów
 english/course.json           lekcje (path: działy -> lekcje), talie z plików (decks), słownictwo (vocab)
 english/lessons/en_1.json …
-english/decks/deck_1.json …
+english/decks/wiecej/*.json   „… (więcej)”: angielskie słowa spoza słownictwa, podgrupy kolektora „Więcej słów”
+collectors/podstawy.json …    kolektory: manifesty {title, parts: ["slownictwo_1/15", "english-wiecej-01"…]} -> talia <kurs>-<nazwa>
 es_pl/ fr_pl/ fr_es/ es_fr/   kursy słownictwa: tylko course.json (para języków + "vocab")
 programming/                  lekcje JS/HTML
 vocab/slownictwo_1.json       zestaw pojęć (budowany przez tools/vocab.js)
@@ -106,15 +108,16 @@ GET    /api/progress | PUT | DELETE                → postęp lekcji
 |---|---|---|
 | 1 | Stabilne ID kart (`d1_0001`, `s1e0001`) w treści i bazie | zmiany talii nie przesuwają postępu |
 | 2 | Słownictwo jako pojęcia w wielu językach, kurs = para języków | uczenie się z dowolnego języka bez duplikowania danych |
-| 3 | ID talii unikalne globalnie | `flashcard_state` kluczuje po `deck_id` bez kursu |
+| 3 | Stan karty per (użytkownik, kurs, karta); przebiegi per talia | kolektor i podgrupa to te same karty — jeden postęp słowa; `deck_id` w stanie = talia ostatniego pokazania |
 | 4 | Leitner oparty o częstotliwość (przebiegi), nie daty | wybór właściciela; przewidywalny rytm nauki |
 | 5 | Flyway + `ddl-auto: validate` | bezpieczne zmiany schematu przy prawdziwych danych |
 | 6 | Audio przez nginx, nazwy z hashem, cache na rok | RAM daje page cache; Spring nie obsługuje plików; łatwe przejście na CDN |
 | 7 | `AppShell` jako jedyna powłoka, kurs w adresie | spójny layout, działający przycisk „wstecz”, linki do talii |
 | 8 | `CurrentUser` jako jedyne źródło użytkownika | logowanie podmienia jedną klasę |
 | 9 | Sesja w ciasteczku httpOnly (planowane), nie JWT w localStorage | jedna domena za nginx; odporność na XSS, natychmiastowe wylogowanie |
-| 10 | Fiszki i pary na jednych kontenerach; wpisywanie poza nimi | jeden postęp słówka niezależnie od trybu; pary nie zaśmiecają panelu dodatkowymi przyciskami |
+| 10 | Fiszki i pary na jednych kontenerach (`track=CARDS`); wpisywanie na własnych (`TYPE`, od 2026-12-13) | rozpoznanie i wpisanie słowa to różne umiejętności — każda ma własny rytm powtórek |
 | 11 | Dokumentacja wielopoziomowa (AGENTS.md → docs/README.md → dokumenty z „W skrócie”) | agent po resecie kontekstu czyta tylko to, czego potrzebuje |
+| 12 | Kolektory jako manifesty podgrup (≤ 1000 kart), w kursie każde słowo raz | duże talie do codziennej nauki bez duplikowania danych; narzędzie `course.js` pilnuje spójności |
 
 ## 5. Plan
 

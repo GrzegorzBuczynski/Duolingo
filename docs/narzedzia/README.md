@@ -1,7 +1,8 @@
 # Narzędzia CLI
 
-> **W skrócie:** Trzy CLI w `learning-app/tools/` (uruchamiane z `learning-app/`): `audio.js` (okładki, AAC mono),
-> `vocab.js` (zestawy słownictwa), `decks.js` (talie JSON). Wymagają Node 18+, audio także ffmpeg.
+> **W skrócie:** Cztery CLI w `learning-app/tools/` (uruchamiane z `learning-app/`): `audio.js` (okładki, AAC mono),
+> `vocab.js` (zestawy słownictwa), `decks.js` (talie JSON), `course.js` (duplikaty w kursie, kolektory).
+> Wymagają Node 18+, audio także ffmpeg. Jak budować dane: [datasety.md](datasety.md).
 
 Wszystkie narzędzia są w `learning-app/tools/`, nie mają zależności npm i uruchamia się je
 **z katalogu `learning-app`**:
@@ -16,6 +17,7 @@ node tools/<narzędzie>.js <komenda> [argumenty]
 | `tools/audio.js` | `strip` — usuwa okładki z mp3; `build` — konwersja do AAC mono + manifest | [audio.md](audio.md) |
 | `tools/vocab.js` | `build` — buduje zestaw słownictwa (pojęcia w wielu językach + audio); `check` | [slownictwo.md](slownictwo.md) |
 | `tools/decks.js` | `check`/`fix`/`add`/`remove` — talie fiszek z plików JSON | [talie.md](talie.md) |
+| `tools/course.js` | `check` — duplikaty między podgrupami kursu, kolektory, limit 1000; `decks`; `dedupe` — scalanie z przeniesieniem postępu | [datasety.md](datasety.md) |
 
 ## Wymagania
 
@@ -39,4 +41,4 @@ odtworzyć `media/` z oryginałów — [audio.md](audio.md#pełny-proces-od-zera
 ## Kody wyjścia
 
 Każde narzędzie kończy się kodem `0` (OK) albo `1` (znalezione problemy / błędy) —
-można je łączyć w skryptach: `node tools/vocab.js check && node tools/decks.js check`.
+można je łączyć w skryptach: `node tools/vocab.js check && node tools/decks.js check && node tools/course.js check`.

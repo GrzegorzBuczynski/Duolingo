@@ -4,17 +4,30 @@ import { isAnswerCorrect } from '../components/quiz/quizLogic'
 /**
  * Kolejka pytań w stylu Duolingo: błędne wracaja na koniec,
  * petla do momentu az wszystkie beda poprawne.
- * Poprawnosc liczy sie tylko z PIERWSZEGO podejscia.
+ * Poprawnosc liczy sie tylko z PIERWSZEGO podejscia; onFirstResult(pytanie, poprawnie) - raz na pytanie.
+ * drop() - usuwa biezace pytanie z rundy (np. karta wyrzucona z nauki); nie liczy sie do wyniku.
  */
-export function useQuiz(questions) {
+export function useQuiz(questions, onFirstResult) {
   const [queue, setQueue] = useState(questions)
   const [answer, setAnswer] = useState(null)
   const [answered, setAnswered] = useState(false)
   const [wasCorrect, setWasCorrect] = useState(false)
   const [result, setResult] = useState(null)
-  const wrongFirst = useRef(0)
+  const wrongFirst = useRef(new Set())
   const wrongTotal = useRef(0)
+  const dropped = useRef(0)
   const seen = useRef(new Set())
+
+  function finish() {
+    const total = questions.length - dropped.current
+    const firstTry = total - wrongFirst.current.size
+    setResult({
+      accuracy: total ? Math.round((firstTry / total) * 100) : 0,
+      firstTry,
+      total,
+      repeats: wrongTotal.current,
+    })
+  }
 
   function submit() {
     const current = queue[0]
@@ -25,8 +38,9 @@ export function useQuiz(questions) {
       setWasCorrect(ok)
       if (!ok) {
         wrongTotal.current += 1
-        if (isFirstAttempt) wrongFirst.current += 1
+        if (isFirstAttempt) wrongFirst.current.add(current)
       }
+      if (isFirstAttempt) onFirstResult?.(current, ok)
       setAnswered(true)
       return
     }
@@ -38,13 +52,7 @@ export function useQuiz(questions) {
       return
     }
     if (rest.length === 0) {
-      const firstTry = questions.length - wrongFirst.current
-      setResult({
-        accuracy: Math.round((firstTry / questions.length) * 100),
-        firstTry,
-        total: questions.length,
-        repeats: wrongTotal.current,
-      })
+      finish()
       return
     }
     setAnswer(null)
@@ -52,9 +60,21 @@ export function useQuiz(questions) {
     setQueue(rest)
   }
 
+  function drop() {
+    const current = queue[0]
+    wrongFirst.current.delete(current)
+    dropped.current += 1
+    const rest = queue.slice(1)
+    setAnswer(null)
+    setAnswered(false)
+    setQueue(rest)
+    if (rest.length === 0) finish()
+  }
+
   function restart() {
-    wrongFirst.current = 0
+    wrongFirst.current = new Set()
     wrongTotal.current = 0
+    dropped.current = 0
     seen.current = new Set()
     setQueue(questions)
     setAnswer(null)
@@ -73,6 +93,7 @@ export function useQuiz(questions) {
     result,
     percent: Math.round(((questions.length - queue.length) / questions.length) * 100),
     submit,
+    drop,
     restart,
   }
 }

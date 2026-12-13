@@ -78,3 +78,9 @@ export function lastCourseId() {
     return null
   }
 }
+
+/** Kolektor - talia zbiorcza z kart swoich podgrup (parts: ID talii); jego karty sa juz w podgrupach. */
+export const isCollector = (deck) => Array.isArray(deck.parts)
+
+/** Talie bez kolektorow - kazda karta kursu raz (sumy slow i statystyk). */
+export const subgroups = (course) => course.decks.filter((d) => !isCollector(d))

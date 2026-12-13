@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getCourseStats } from '../api/flashcardsApi'
-import { flatLessons, nextLesson, useLessonProgress } from '../state/courses'
+import { flatLessons, nextLesson, subgroups, useLessonProgress } from '../state/courses'
 import { loadCapacity } from '../state/settings'
 import CoursePage from '../components/layout/CoursePage'
 import ActivityTile from '../components/course/ActivityTile'
@@ -66,7 +66,7 @@ function CourseHomeContent({ course }) {
   const { progress } = useLessonProgress()
   const [stats, setStats] = useState(null)
   const hasDecks = course.decks.length > 0
-  const words = course.decks.reduce((acc, d) => acc + (d.cardCount ?? 0), 0)
+  const words = subgroups(course).reduce((acc, d) => acc + (d.cardCount ?? 0), 0)
 
   useEffect(() => {
     setStats(null)
@@ -90,7 +90,7 @@ function CourseHomeContent({ course }) {
           <h2 className="section-label">Tryby nauki</h2>
           <div className="tiles">
             <ActivityTile icon="🗂️" title="Fiszki"
-              note={`${plural(course.decks.length, 'talia', 'talie', 'talii')} · ${plural(words, 'słowo', 'słowa', 'słów')}`}
+              note={`${plural(subgroups(course).length, 'talia', 'talie', 'talii')} · ${plural(words, 'słowo', 'słowa', 'słów')}`}
               onClick={() => openDecks('cards')} />
             <ActivityTile icon="🧩" title="Pary" note="dopasuj słowa" onClick={() => openDecks('pairs')} />
             <ActivityTile icon="⌨️" title="Wpisywanie" note="pisownia słówek" onClick={() => openDecks('type')} />

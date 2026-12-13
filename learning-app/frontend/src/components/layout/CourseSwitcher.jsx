@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { saveLastCourse } from '../../api/userApi'
-import { flatLessons, rememberCourse } from '../../state/courses'
+import { flatLessons, rememberCourse, subgroups } from '../../state/courses'
 import { plural } from '../../utils/plural'
 import Sheet from './Sheet'
 
@@ -9,7 +9,7 @@ function summary(course) {
   const parts = []
   const lessons = flatLessons(course).length
   if (lessons) parts.push(plural(lessons, 'lekcja', 'lekcje', 'lekcji'))
-  const words = course.decks.reduce((sum, d) => sum + (d.cardCount ?? 0), 0)
+  const words = subgroups(course).reduce((sum, d) => sum + (d.cardCount ?? 0), 0)
   if (words) parts.push(plural(words, 'słowo', 'słowa', 'słów'))
   return parts.join(' · ') || 'w przygotowaniu'
 }

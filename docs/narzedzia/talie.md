@@ -1,14 +1,18 @@
 # Narzędzie do zarządzania taliami fiszek (`tools/decks.js`)
 
-> **W skrócie:** Talie z plików JSON (angielskie `deck_1`, `deck_2`): `node tools/decks.js check|fix|add|remove`.
-> ID kart nietykalne; `check` jako bramka przed commitem; po zmianie restart backendu.
+> **W skrócie:** Talie z plików JSON (dziś angielskie podgrupy „… (więcej)” w `english/decks/wiecej/`, ID talii
+> `english-wiecej-NN`): `node tools/decks.js check|fix|add|remove`.
+> ID kart nietykalne; `check` jako bramka przed commitem; po zmianie restart backendu. Duplikaty ze słownictwem
+> kursu: `node tools/course.js dedupe` ([datasety.md](datasety.md)).
 
 CLI do tworzenia, sprawdzania i utrzymywania plików talii. Talia należy do kursu:
 plik leży w `backend/src/main/resources/content/<kurs>/decks/` i jest podpięty w
 `content/<kurs>/course.json` (sekcja `decks`). Kolejność kursów: `content/index.json`.
 Zero zależności — wystarczy Node.js (18+).
 
-> Dotyczy talii z **plików JSON** (np. angielskie `deck_1`, `deck_2`). Talie kursów słownictwa
+> Dotyczy talii z **plików JSON** (angielskie `english-wiecej-01` … `-26`; 2026-12-13 dawne `deck_1` „Podstawy”
+> podzielono na nie po usunięciu duplikatów ze słownictwem, a `deck_2` „Czasowniki” w całości trafiła do słownictwa).
+> Talie kursów słownictwa
 > (hiszpański, francuski…) powstają z zestawów pojęć — patrz [slownictwo.md](slownictwo.md).
 
 ## Uruchamianie
@@ -61,7 +65,8 @@ Sprawdza **wszystkie** talie podpięte w kursach:
 - karty bez `id` oraz zdublowane `id` (w obrębie pliku),
 - duplikaty `front` **wewnątrz** pliku (porównanie znormalizowane: wielkość liter,
   spacje i trim są ignorowane),
-- duplikaty **między plikami** (to samo słowo w dwóch talii),
+- duplikaty **między plikami** (to samo słowo w dwóch talii) — duplikaty z kategoriami słownictwa sprawdza
+  `tools/course.js check`,
 - statystyki: liczba kart, brakujące ID, ustawione języki.
 
 Przykładowy wynik:
@@ -84,13 +89,13 @@ node tools/decks.js fix
 Wykonuje na każdej talii:
 1. migrację starego formatu (`pl`/`en`) → `front`/`back` + ustawienie języków (`pl`/`en`),
 2. usunięcie duplikatów `front` w obrębie pliku (zostaje pierwsze wystąpienie),
-3. nadanie ID kartom, które ich nie mają (prefiks z nazwy pliku: `deck_1` → `d1_0001`…).
+3. nadanie ID kartom, które ich nie mają (prefiks z nazwy pliku: `deck_1` → `d1_0001`, `wiecej_01` → `w01_0001`).
 
 ### `add` — dodanie karty
 
 ```bash
-node tools/decks.js add deck_1 "kot" "cat"
-node tools/decks.js add deck_1 "kot" "cat" --force   # wymusza mimo duplikatu
+node tools/decks.js add english-wiecej-01 "kot" "cat"
+node tools/decks.js add english-wiecej-01 "kot" "cat" --force   # wymusza mimo duplikatu
 ```
 
 - Odmawia, jeśli `front` już istnieje **w dowolnej talii** (podaje, w której).
@@ -100,7 +105,7 @@ node tools/decks.js add deck_1 "kot" "cat" --force   # wymusza mimo duplikatu
 ### `remove` — usunięcie karty
 
 ```bash
-node tools/decks.js remove deck_1 "kot"
+node tools/decks.js remove english-wiecej-01 "kot"
 ```
 
 - Usuwa **wszystkie** karty o znormalizowanym `front` równym podanemu.
@@ -124,13 +129,14 @@ Reguły kontenerów i przebiegów: [../fiszki.md](../fiszki.md).
 
 1. **ID = tożsamość postępu.** Usunięcie karty usuwa też sens jej dotychczasowego stanu
    (w bazie pozostaje „osierocony" wpis — nieszkodliwy, ale statystyki lekko skrzywione).
+   Duplikat usuwaj przez `course.js dedupe ... --sql`, który przenosi postęp na kartę, która zostaje.
    Ponowne `add` tego samego słowa może odzyskać stare ID (jeśli nikt inny go nie zajął)
    — wtedy postęp wraca automatycznie.
 2. **Nie edytuj plików talii ręcznie w połowie sesji użytkowników** — backend czyta treść
    przy starcie; po zmianach zrestartuj kontener:
    `docker compose -f learning-app/infra/docker-compose.dev.yml restart backend`
-3. **Duplikaty między taliami** raportuje `check`; decyzja (zostawić / usunąć / przenieść)
-   należy do Ciebie — narzędzie celowo nie usuwa cross-file duplikatów automatycznie.
+3. **Duplikaty między taliami** raportuje `check` (pliki) i `course.js check` (cały kurs); `decks.js` celowo
+   nie usuwa ich automatycznie — do scalania służy `course.js dedupe` ([datasety.md](datasety.md#przepisy)).
 4. **Kolejność kart w pliku** = kolejność wprowadzania nowych słów. Nie ma znaczenia
    dla poprawności postępu, ale decyduje, które słowa pojawią się jako nowe najpierw.
 5. **ID talii unikalne globalnie** — backend odmówi startu przy duplikacie (`check` też go zgłosi).
@@ -172,7 +178,8 @@ docker compose -f learning-app/infra/docker-compose.dev.yml exec -T db \
   psql -U admin -d app -c 'DELETE FROM flashcard_state;' -c 'DELETE FROM deck_progress;'
 ```
 
-Jedna talia: dopisz `WHERE deck_id = '<id talii>'` do obu poleceń. **Najpierw zrób kopię bazy**
+Jeden kurs: `WHERE course_id = '<kurs>'` dla `flashcard_state` (stan kart jest wspólny dla talii kursu)
+i `WHERE deck_id LIKE '<kurs>-%'` (plus talie z plików kursu) dla `deck_progress`. **Najpierw zrób kopię bazy**
 ([uruchamianie.md](../uruchamianie.md#kopie-bazy)) — to są dane użytkownika.
 
 Nie usuwaj tabel (`DROP TABLE`) — schemat zmienia wyłącznie Flyway

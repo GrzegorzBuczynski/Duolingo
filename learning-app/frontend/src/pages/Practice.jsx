@@ -1,31 +1,38 @@
 import { useEffect, useState } from 'react'
 import { useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { useBack } from '../hooks/useBack'
-import { getPractice, sendAnswer, startSession } from '../api/flashcardsApi'
+import { TRACKS, excludeCard, sendAnswer, startSession } from '../api/flashcardsApi'
 import { loadCapacity } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import QuizView from '../components/quiz/QuizView'
 
 const PAIRS_PER_ROUND = 5
+const TYPING_PER_ROUND = 10
 
 /**
- * load - skad karty: Pary biora je z kontenerow (ten sam przebieg / kontener co fiszki) i przesuwaja je
- * miedzy kontenerami; Wpisywanie to luzne cwiczenie na losowych kartach (bez wplywu na kontenery).
+ * Oba tryby biora karty z przebiegu (albo z wybranego kontenera) swojej sciezki postepu i przesuwaja je
+ * miedzy kontenerami: Pary - wspolne kontenery z Fiszkami (track cards), Wpisywanie - wlasne (track type).
  */
 const MODES = {
   pairs: {
     title: 'Pary',
-    load: (courseId, deckId, box) => startSession(courseId, deckId, loadCapacity(), box ?? undefined)
+    // min: koncowka przebiegu (np. 1 karta) dostaje karty nastepnego przebiegu, zeby byl pelny zestaw
+    load: (courseId, deckId, box) => startSession(courseId, deckId, loadCapacity(), box ?? undefined,
+      box ? undefined : PAIRS_PER_ROUND)
       .then((s) => s.cards.slice(0, PAIRS_PER_ROUND * 3)),
     build: pairsQuestions,
-    tracksBoxes: true,
+    track: TRACKS.cards,
+    empty: 'za mało kart na pary',
   },
   type: {
     title: 'Wpisywanie',
-    load: (courseId, deckId) => getPractice(courseId, deckId, 10),
+    load: (courseId, deckId, box) => startSession(courseId, deckId, loadCapacity(), box ?? undefined, undefined,
+      TRACKS.type)
+      .then((s) => s.cards.slice(0, TYPING_PER_ROUND)),
     build: typingQuestions,
-    tracksBoxes: false,
+    track: TRACKS.type,
+    empty: 'nie ma kart',
   },
 }
 
@@ -51,9 +58,10 @@ function pairsQuestions(cards) {
   }))
 }
 
-// "a / b" w tlumaczeniu = kilka poprawnych odpowiedzi
+// "a / b" w tlumaczeniu = kilka poprawnych odpowiedzi; cardId - karta pytania (do przesuwania w kontenerach)
 function typingQuestions(cards) {
   return cards.map((card) => ({
+    cardId: card.cardId,
     type: 'typing',
     prompt: 'Przetłumacz',
     question: card.front,
@@ -82,8 +90,20 @@ export default function Practice({ mode }) {
 
   // Para bez pomylki = "znam" (kontener wyzej), z pomylka = "nie znam" (kontener 1) - jak w fiszkach
   function pairResult(question, index, missed) {
-    sendAnswer(courseId, deckId, question.cardIds[index], !missed)
+    sendAnswer(courseId, deckId, question.cardIds[index], !missed, config.track)
       .catch(() => setError('Ostatni wynik pary nie został zapisany. Sprawdź połączenie.'))
+  }
+
+  // Wpisywanie: dobrze za pierwszym razem = "znam", blad = "nie znam" (wlasne kontenery wpisywania)
+  function typingResult(question, correct) {
+    sendAnswer(courseId, deckId, question.cardId, correct, config.track)
+      .catch(() => setError('Ostatni wynik nie został zapisany. Sprawdź połączenie.'))
+  }
+
+  // Wyrzucenie dotyczy tylko kontenerow wpisywania (fiszki i pary maja wlasne "Wyrzucone")
+  function typingExclude(question) {
+    excludeCard(courseId, deckId, question.cardId, config.track)
+      .catch(() => setError(`Nie udało się wyrzucić „${question.question}”. Spróbuj ponownie.`))
   }
 
   const label = box ? `${config.title} · kontener ${box}` : config.title
@@ -94,7 +114,7 @@ export default function Practice({ mode }) {
       {error && <p className="error-text">{error}</p>}
       {!questions && !error && <p className="empty">Losuję karty...</p>}
       {questions && questions.length === 0 && (
-        <p className="empty">{box ? `Kontener ${box} jest pusty albo ma za mało kart na pary.` : 'Za mało kart w tej talii do tego ćwiczenia.'}</p>
+        <p className="empty">{box ? `Kontener ${box} jest pusty albo ${config.empty}.` : 'Za mało kart w tej talii do tego ćwiczenia.'}</p>
       )}
       {questions && questions.length > 0 && (
         <QuizView
@@ -104,7 +124,9 @@ export default function Practice({ mode }) {
           exitLabel="← Wróć"
           restartLabel="Nowa runda"
           onRestart={() => setRound((r) => r + 1)}
-          onPairResult={config.tracksBoxes ? pairResult : undefined}
+          onPairResult={mode === 'pairs' ? pairResult : undefined}
+          onQuestionResult={mode === 'type' ? typingResult : undefined}
+          onExclude={mode === 'type' ? typingExclude : undefined}
         />
       )}
     </AppShell>

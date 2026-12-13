@@ -10,7 +10,7 @@ import org.springframework.web.server.ResponseStatusException;
 import com.mojelingo.content.ContentService;
 import com.mojelingo.user.User;
 
-/** Zmiany stanu fiszki: odpowiedz, wyrzucenie z nauki, przywrocenie. */
+/** Zmiany stanu fiszki (wspolnego dla kursu): odpowiedz, wyrzucenie z nauki, przywrocenie. */
 @Service
 public class FlashcardService {
 
@@ -27,34 +27,37 @@ public class FlashcardService {
         this.clock = clock;
     }
 
-    /** Trafienie -> kontener wyzej, pomylka -> K1; karta odhaczona w biezacym przebiegu. */
+    /** Trafienie -> kontener wyzej, pomylka -> K1; karta odhaczona w biezacym przebiegu tej talii. */
     @Transactional
-    public FlashcardAnswerDto answer(User user, String courseId, String deckId, String cardId, boolean known) {
-        FlashcardState state = loadOrCreate(user, courseId, deckId, cardId);
+    public FlashcardAnswerDto answer(User user, String courseId, Track track, String deckId, String cardId,
+            boolean known) {
+        FlashcardState state = loadOrCreate(user, courseId, track, deckId, cardId);
         if (state.isExcluded()) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Karta jest wyrzucona z nauki");
         }
-        int round = progressRepository.findByUserIdAndDeckId(user.getId(), deckId)
+        int round = progressRepository.findByUserIdAndDeckIdAndTrack(user.getId(), deckId, track)
                 .map(DeckProgress::getRound)
                 .orElse(1);
         state.setBox(BoxPolicy.nextBox(state.getBox(), known));
+        state.setDeckId(deckId);
         state.setLastRound(round);
         state.setLastReviewedAt(clock.instant());
         return FlashcardAnswerDto.of(stateRepository.save(state));
     }
 
     @Transactional
-    public FlashcardAnswerDto exclude(User user, String courseId, String deckId, String cardId) {
-        FlashcardState state = loadOrCreate(user, courseId, deckId, cardId);
+    public FlashcardAnswerDto exclude(User user, String courseId, Track track, String deckId, String cardId) {
+        FlashcardState state = loadOrCreate(user, courseId, track, deckId, cardId);
         state.setExcluded(true);
         return FlashcardAnswerDto.of(stateRepository.save(state));
     }
 
     /** Wyrzucona karta wraca do K1 i pojawia sie jeszcze w biezacym przebiegu. */
     @Transactional
-    public FlashcardAnswerDto restore(User user, String courseId, String deckId, String cardId) {
+    public FlashcardAnswerDto restore(User user, String courseId, Track track, String deckId, String cardId) {
         validateCard(courseId, deckId, cardId);
-        FlashcardState state = stateRepository.findByUserIdAndDeckIdAndCardId(user.getId(), deckId, cardId)
+        FlashcardState state = stateRepository
+                .findByUserIdAndCourseIdAndTrackAndCardId(user.getId(), courseId, track, cardId)
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Karta nie była wyrzucona"));
         state.setExcluded(false);
         state.setBox(1);
@@ -62,10 +65,10 @@ public class FlashcardService {
         return FlashcardAnswerDto.of(stateRepository.save(state));
     }
 
-    private FlashcardState loadOrCreate(User user, String courseId, String deckId, String cardId) {
+    private FlashcardState loadOrCreate(User user, String courseId, Track track, String deckId, String cardId) {
         validateCard(courseId, deckId, cardId);
-        return stateRepository.findByUserIdAndDeckIdAndCardId(user.getId(), deckId, cardId)
-                .orElseGet(() -> FlashcardState.fresh(user, deckId, cardId));
+        return stateRepository.findByUserIdAndCourseIdAndTrackAndCardId(user.getId(), courseId, track, cardId)
+                .orElseGet(() -> FlashcardState.fresh(user, courseId, track, deckId, cardId));
     }
 
     private void validateCard(String courseId, String deckId, String cardId) {

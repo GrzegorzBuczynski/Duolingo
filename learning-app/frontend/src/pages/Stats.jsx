@@ -1,27 +1,30 @@
 import { useEffect, useState } from 'react'
-import { getCourseStats } from '../api/flashcardsApi'
-import { flatLessons, useCourses, useLessonProgress } from '../state/courses'
+import { TRACKS, getCourseStats } from '../api/flashcardsApi'
+import { flatLessons, subgroups, useCourses, useLessonProgress } from '../state/courses'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import BoxButtons from '../components/flashcards/BoxButtons'
 import { loadCapacity } from '../state/settings'
 
-function totals(deckStats) {
-  const all = Object.values(deckStats ?? {})
+// Sumy z podgrup (kazda karta kursu raz; kolektory to te same karty). K1 bez planowanego dopelnienia.
+function totals(course, deckStats) {
+  const all = subgroups(course).map((d) => deckStats?.[d.id]).filter(Boolean)
   const boxes = { 1: 0, 2: 0, 3: 0, 4: 0 }
   all.forEach((s) => [1, 2, 3, 4].forEach((b) => { boxes[b] += s.boxes[b] ?? 0 }))
-  const sum = (key) => all.reduce((acc, s) => acc + s[key], 0)
+  const sum = (key) => all.reduce((acc, s) => acc + (s[key] ?? 0), 0)
+  boxes[1] -= sum('refill')
   const learning = [1, 2, 3, 4].reduce((acc, b) => acc + boxes[b], 0)
-  return { boxes, learning, fresh: sum('newCards'), excluded: sum('excluded') }
+  return { boxes, learning, fresh: sum('newCards') + sum('refill'), excluded: sum('excluded') }
 }
 
-function CourseStats({ course, progress, deckStats }) {
+function CourseStats({ course, progress, deckStats, typeStats }) {
   const lessons = flatLessons(course)
   const done = lessons.filter((l) => progress?.[course.id]?.[l.id]?.completed)
   const accuracy = done.length
     ? Math.round(done.reduce((acc, l) => acc + progress[course.id][l.id].accuracy, 0) / done.length)
     : null
-  const cards = course.decks.length ? totals(deckStats) : null
+  const cards = course.decks.length ? totals(course, deckStats) : null
+  const typing = course.decks.length && typeStats ? totals(course, typeStats) : null
 
   return (
     <section className="stat-card">
@@ -41,6 +44,15 @@ function CourseStats({ course, progress, deckStats }) {
           <BoxButtons boxes={cards.boxes} compact />
         </>
       )}
+      {typing && typing.learning > 0 && (
+        <>
+          <div className="stat-row">
+            <span>Wpisywanie</span>
+            <strong>{typing.learning} w nauce · {typing.fresh} nowych</strong>
+          </div>
+          <BoxButtons boxes={typing.boxes} compact />
+        </>
+      )}
       {!deckStats && course.decks.length > 0 && <p className="hint">Ładowanie fiszek...</p>}
     </section>
   )
@@ -50,11 +62,14 @@ export default function Stats() {
   const { courses, error } = useCourses()
   const { progress } = useLessonProgress()
   const [stats, setStats] = useState({})
+  const [typeStats, setTypeStats] = useState({})
 
   useEffect(() => {
     if (!courses) return
     courses.filter((c) => c.decks.length).forEach((c) => {
       getCourseStats(c.id, loadCapacity()).then((s) => setStats((prev) => ({ ...prev, [c.id]: s }))).catch(() => {})
+      getCourseStats(c.id, loadCapacity(), TRACKS.type)
+        .then((s) => setTypeStats((prev) => ({ ...prev, [c.id]: s }))).catch(() => {})
     })
   }, [courses])
 
@@ -64,7 +79,8 @@ export default function Stats() {
       {!courses && !error && <p className="empty">Ładowanie...</p>}
       <div className="stack">
         {courses?.map((course) => (
-          <CourseStats key={course.id} course={course} progress={progress} deckStats={stats[course.id]} />
+          <CourseStats key={course.id} course={course} progress={progress} deckStats={stats[course.id]}
+            typeStats={typeStats[course.id]} />
         ))}
       </div>
     </AppShell>

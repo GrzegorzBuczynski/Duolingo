@@ -671,6 +671,17 @@ button {
   color: var(--muted);
 }
 
+/* Kolektor - talia zbiorcza: zielona obwodka i lekkie tlo */
+.deck-row.collector .deck-main {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.deck-row.collector .deck-title strong::before {
+  content: '★ ';
+  color: var(--primary-dark);
+}
+
 .deck-today {
   display: flex;
   flex-wrap: wrap;

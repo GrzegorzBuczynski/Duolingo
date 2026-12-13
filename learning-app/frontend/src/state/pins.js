@@ -1,6 +1,8 @@
-// v2: pierwsza talia kursu jest zwykla przypieta talia (domyslnie przypieta).
-// v1 (stary klucz): pierwsza talia byla na wierzchu zawsze, a lista zawierala tylko dodatkowe przypiecia.
-const STORAGE_KEY = 'mojelingo_pinned_decks_v2'
+// v3: kolektory kursu sa domyslnie przypiete (dopisywane raz do przypiec z v2).
+// v2: pierwsza talia kursu byla domyslnie przypieta. v1 (najstarszy klucz): pierwsza talia byla na wierzchu
+// zawsze, a lista zawierala tylko dodatkowe przypiecia.
+const STORAGE_KEY = 'mojelingo_pinned_decks_v3'
+const V2_KEY = 'mojelingo_pinned_decks_v2'
 const LEGACY_KEY = 'mojelingo_pinned_decks'
 
 // { [courseId]: [deckId, ...] } - w przegladarce do czasu ustawien na koncie (etap logowania)
@@ -13,15 +15,15 @@ function loadAll(key) {
 }
 
 /**
- * Przypiete talie kursu. Gdy uzytkownik jeszcze niczego nie zmienial w tym kursie - defaults
- * (pierwsza talia). Pusta zapisana lista = swiadomie odpiete wszystko.
- * Przypiecia z v1 sa przenoszone z dopisana talia podstawowa (wtedy zawsze widoczna).
+ * Przypiete talie kursu - wspolne dla Fiszek i Par. Gdy uzytkownik jeszcze niczego nie zmienial w tym kursie
+ * - defaults (kolektory, a bez kolektorow pierwsza talia). Pusta zapisana lista = swiadomie odpiete wszystko.
+ * Przypiecia ze starszych wersji sa przenoszone z dopisanymi domyslnymi.
  */
 export function loadPins(courseId, defaults = []) {
   const current = loadAll(STORAGE_KEY)[courseId]
   if (Array.isArray(current)) return current
-  const legacy = loadAll(LEGACY_KEY)[courseId]
-  if (Array.isArray(legacy)) return [...new Set([...defaults, ...legacy])]
+  const older = loadAll(V2_KEY)[courseId] ?? loadAll(LEGACY_KEY)[courseId]
+  if (Array.isArray(older)) return [...new Set([...defaults, ...older])]
   return defaults
 }
 
