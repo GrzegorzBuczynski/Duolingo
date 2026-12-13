@@ -27,7 +27,8 @@ import com.mojelingo.content.dto.UnitDto;
 /**
  * Sciezka z etapami zaawansowania (A1...C2), budowana przy starcie z kolektorow z polem level:
  * dzial = poziom kolektora ("A1 · Podstawy"), lekcje = kolejne porcje ok. WORDS_PER_LESSON slow z podgrup
- * kolektora (w kolejnosci manifestu), na koncu dzialu - opowiesci tego poziomu.
+ * kolektora (w kolejnosci manifestu) przeplatane rowno lekcjami zdaniowymi poziomu (SentenceLessons),
+ * na koncu dzialu - opowiesci tego poziomu.
  * ID lekcji: "<talia>~<n>" (n od 1) - stale, dopoki podgrupa ma te same karty. Pytania lekcji
  * (pary, wybor, wpisywanie, sluchanie) generowane z jej kart przy kazdym otwarciu.
  */
@@ -50,7 +51,7 @@ final class LevelPath {
     }
 
     static Result build(String courseId, List<DeckSummary> decks, Map<String, DeckDto> deckData,
-            List<StorySummary> stories) {
+            List<StorySummary> stories, Map<String, List<LessonSummary>> sentences) {
         Map<String, String> titles = new HashMap<>();
         decks.forEach(d -> titles.put(d.id(), d.title()));
         List<DeckSummary> collectors = decks.stream()
@@ -64,6 +65,7 @@ final class LevelPath {
             }
         }
 
+        Map<String, List<LessonSummary>> sentencesByLevel = new HashMap<>(sentences);
         List<UnitDto> units = new ArrayList<>();
         Map<String, Lesson> lessons = new HashMap<>();
         Set<String> usedParts = new HashSet<>(); // podgrupa w dwoch kolektorach - lekcje tylko w pierwszym
@@ -84,6 +86,9 @@ final class LevelPath {
                     items.add(new LessonSummary(id, title, null, null));
                 }
             }
+            if (!items.isEmpty() && sentencesByLevel.containsKey(col.level())) {
+                interleave(items, sentencesByLevel.remove(col.level()));
+            }
             List<StorySummary> levelStories = storiesByLevel.remove(col.level());
             if (levelStories != null) {
                 levelStories.forEach(s -> items.add(new LessonSummary(s.id(), s.title(), null, STORY)));
@@ -101,6 +106,14 @@ final class LevelPath {
                         e.getKey() + " · Opowieści", e.getKey(),
                         e.getValue().stream().map(s -> new LessonSummary(s.id(), s.title(), null, STORY)).toList())));
         return new Result(List.copyOf(units), Map.copyOf(lessons));
+    }
+
+    /** Wstawia dodatkowe lekcje w rownych odstepach: po kazdej porcji slow jedna lekcja zdaniowa, ostatnia na koncu. */
+    private static void interleave(List<LessonSummary> items, List<LessonSummary> extra) {
+        int n = items.size();
+        for (int i = extra.size(); i >= 1; i--) { // od konca - wczesniejsze pozycje sie nie przesuwaja
+            items.add(i * n / extra.size(), extra.get(i - 1));
+        }
     }
 
     /**

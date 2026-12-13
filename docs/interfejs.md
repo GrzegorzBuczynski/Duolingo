@@ -43,7 +43,9 @@ Działy: najpierw lekcje z plików (`course.json` → `path`, dziś tylko angiel
 przez backend z kolektorów z polem `level` (`content/LevelPath.java`): dział „A1 · Podstawy”, „A2 · Rozszerzenie”…,
 lekcje = kolejne porcje ok. 8 słów z podgrup kolektora (ID `<talia>~<n>`), na końcu działu opowieści tego poziomu (📖,
 otwierają czytanie). Pytania lekcji generowane z jej kart przy każdym otwarciu: pary, wybór tłumaczenia każdego
-słowa, wpisywanie (2), słuchanie (1, nagranie karty). Po lekcji „Następna lekcja” / „Następna: opowieść”.
+słowa, wpisywanie (2), słuchanie (1, nagranie karty). Między lekcjami słów równo rozłożone **lekcje zdaniowe**
+(„Zdania: Rodzina”, po 10 na A1–B2, ID `zdania-a1-01`; `content/SentenceLessons.java`): 8 zdań tematu = 8 pytań —
+wybór tłumaczenia, układanie z kafelków (+2 obce słowa), układanie ze słuchu, wpisywanie (tylko zdania do 6 słów). Po lekcji „Następna lekcja” / „Następna: opowieść”.
 Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`optionAudio`, `pairAudio`).
 
 - **Poziom:** chip po prawej w linii wyboru kursu (np. „A1 ▾”) → arkusz poziomów jak lista kursów (nazwa z działów,

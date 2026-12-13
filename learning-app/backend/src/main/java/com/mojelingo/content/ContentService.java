@@ -20,6 +20,8 @@ import com.mojelingo.content.dto.CourseDto;
 import com.mojelingo.content.dto.CourseIndexDto;
 import com.mojelingo.content.dto.DeckDto;
 import com.mojelingo.content.dto.DeckSummary;
+import com.mojelingo.content.dto.LessonSummary;
+import com.mojelingo.content.dto.SentenceSetDto;
 import com.mojelingo.content.dto.StoryDto;
 import com.mojelingo.content.dto.StorySummary;
 import com.mojelingo.content.dto.UnitDto;
@@ -44,6 +46,7 @@ public class ContentService {
     private List<CourseDto> courses;
     private Map<String, DeckDto> decks;
     private Map<String, LevelPath.Lesson> generatedLessons; // klucz: "<kurs>/<lekcja>"
+    private Map<String, SentenceLessons.Lesson> sentenceLessons; // klucz jw.
 
     public ContentService(JsonLoader jsonLoader, @Value("${app.media-base-url:/media/}") String mediaBaseUrl) {
         this.jsonLoader = jsonLoader;
@@ -56,6 +59,10 @@ public class ContentService {
         List<CourseDto> loadedCourses = new ArrayList<>();
         Map<String, DeckDto> loadedDecks = new HashMap<>();
         Map<String, LevelPath.Lesson> loadedLessons = new HashMap<>();
+        Map<String, SentenceLessons.Lesson> loadedSentences = new HashMap<>();
+        List<SentenceSetDto> sentenceSets = Levels.ORDER.stream()
+                .map(l -> CONTENT_DIR + "sentences/" + l + ".json").filter(jsonLoader::exists)
+                .map(f -> jsonLoader.read(f, SentenceSetDto.class)).toList();
         for (String courseId : index.courses()) {
             CourseDto raw = jsonLoader.read(path(courseId, "course.json"), CourseDto.class);
             if (!courseId.equals(raw.id())) {
@@ -103,9 +110,16 @@ public class ContentService {
                         data.level()));
             }
             stories.sort(Comparator.comparingInt(s -> Levels.rank(s.level()))); // stabilne: w poziomie kolejnosc z course.json
-            // sciezka: lekcje z plikow (course.json), potem etapy A1...C2 z kolektorow i opowiesci
+            // sciezka: lekcje z plikow (course.json), potem etapy A1...C2 z kolektorow, zdan i opowiesci
             List<UnitDto> path = new ArrayList<>(raw.path() == null ? List.of() : raw.path());
-            LevelPath.Result levels = LevelPath.build(courseId, allDecks, loadedDecks, stories);
+            Map<String, List<LessonSummary>> sentences = new HashMap<>();
+            boolean languages = raw.lang() != null && raw.sourceLang() != null; // kurs niejezykowy - bez zdan
+            for (SentenceSetDto set : languages ? sentenceSets : List.<SentenceSetDto>of()) {
+                sentences.put(set.level(), SentenceLessons.summaries(set));
+                set.lessons().forEach(l -> loadedSentences.put(courseId + "/" + SentenceLessons.ID_PREFIX + l.id(),
+                        SentenceLessons.lesson(l, raw.sourceLang(), raw.lang(), mediaBaseUrl)));
+            }
+            LevelPath.Result levels = LevelPath.build(courseId, allDecks, loadedDecks, stories, sentences);
             path.addAll(levels.units());
             levels.lessons().forEach((id, lesson) -> loadedLessons.put(courseId + "/" + id, lesson));
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
@@ -115,11 +129,17 @@ public class ContentService {
         courses = List.copyOf(loadedCourses);
         decks = Map.copyOf(loadedDecks);
         generatedLessons = Map.copyOf(loadedLessons);
+        sentenceLessons = Map.copyOf(loadedSentences);
     }
 
     /** Lekcja sciezki generowana z kart (LevelPath) albo null, gdy to lekcja z pliku. */
     LevelPath.Lesson generatedLesson(String courseId, String lessonId) {
         return generatedLessons.get(courseId + "/" + lessonId);
+    }
+
+    /** Lekcja zdaniowa sciezki (SentenceLessons) albo null. */
+    SentenceLessons.Lesson sentenceLesson(String courseId, String lessonId) {
+        return sentenceLessons.get(courseId + "/" + lessonId);
     }
 
     public List<CourseDto> getCourses() {

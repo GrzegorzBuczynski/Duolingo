@@ -8,13 +8,13 @@
 
 | Kurs | Słowa | Opowieści (etap 20 / cel 100) | Nagrania kart | Lekcje ścieżki |
 |---|---|---|---|---|
-| Angielski (`english`) | 7194 | 10 | 1876/7194 | 1089 |
-| Angielski z hiszpańskiego (`en_es`) | 6889 | 10 | 1327/6889 | 1019 |
-| Angielski z francuskiego (`en_fr`) | 6889 | 10 | 1327/6889 | 1020 |
-| Hiszpański (`es_pl`) | 6496 | 10 | 1310/6496 | 969 |
-| Francuski (`fr_pl`) | 6491 | 10 | 1317/6491 | 971 |
-| Francuski z hiszpańskiego (`fr_es`) | 6299 | 10 | 1297/6299 | 941 |
-| Hiszpański z francuskiego (`es_fr`) | 6299 | 10 | 1297/6299 | 941 |
+| Angielski (`english`) | 7194 | 20 | 7194/7194 | 1129 |
+| Angielski z hiszpańskiego (`en_es`) | 6889 | 20 | 6889/6889 | 1059 |
+| Angielski z francuskiego (`en_fr`) | 6889 | 20 | 6889/6889 | 1060 |
+| Hiszpański (`es_pl`) | 6496 | 20 | 6496/6496 | 1009 |
+| Francuski (`fr_pl`) | 6491 | 20 | 6491/6491 | 1011 |
+| Francuski z hiszpańskiego (`fr_es`) | 6299 | 20 | 6299/6299 | 981 |
+| Hiszpański z francuskiego (`es_fr`) | 6299 | 20 | 6299/6299 | 981 |
 
 ## Angielski (`english`)
 
@@ -24,9 +24,9 @@ pl → en; kart w kursie: 7194.
 |---|---|---|
 | A1 | 1144 / 1000 | 5 / 5 |
 | A2 | 1190 / 1000 | 5 / 5 |
-| B1 | 1490 / 1000 | 0 / 5 |
+| B1 | 1490 / 1000 | 5 / 5 |
 | B1.1 | 1079 / 0 | 0 / 0 |
-| B2 | 975 / 1000 | 0 / 5 |
+| B2 | 975 / 1000 | 5 / 5 |
 | B2.1 | 982 / 0 | 0 / 0 |
 | B2.2 | 334 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -44,6 +44,16 @@ Opowieści:
 - A2 · Przyjęcie urodzinowe — 9 zdań
 - A2 · Pierwszy dzień w pracy — 10 zdań
 - A2 · Wizyta u dentysty — 10 zdań
+- B1 · Nie ta walizka — 13 zdań
+- B1 · Tajemniczy ogród sąsiada — 13 zdań
+- B1 · Katastrofa na przedstawieniu szkolnym — 13 zdań
+- B1 · Prawo jazdy po czterdziestce — 13 zdań
+- B1 · Pies, który wsiadł do autobusu — 13 zdań
+- B2 · Ostatnia księgarnia w miasteczku — 14 zdań
+- B2 · Obietnica złożona na górze — 15 zdań
+- B2 · Wolontariuszka-tłumaczka — 15 zdań
+- B2 · Przeprosiny dwadzieścia lat później — 14 zdań
+- B2 · Rozmowa, która odwróciła role — 14 zdań
 
 ## Angielski z hiszpańskiego (`en_es`)
 
@@ -53,9 +63,9 @@ es → en; kart w kursie: 6889.
 |---|---|---|
 | A1 | 1177 / 1000 | 5 / 5 |
 | A2 | 1269 / 1000 | 5 / 5 |
-| B1 | 1000 / 1000 | 0 / 5 |
+| B1 | 1000 / 1000 | 5 / 5 |
 | B1.1 | 1106 / 0 | 0 / 0 |
-| B2 | 1000 / 1000 | 0 / 5 |
+| B2 | 1000 / 1000 | 5 / 5 |
 | B2.1 | 1000 / 0 | 0 / 0 |
 | B2.2 | 337 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -73,6 +83,16 @@ Opowieści:
 - A2 · La fiesta de cumpleaños — 9 zdań
 - A2 · El primer día de trabajo — 10 zdań
 - A2 · La visita al dentista — 10 zdań
+- B1 · La maleta equivocada — 13 zdań
+- B1 · El jardín secreto del vecino — 13 zdań
+- B1 · El desastre en la obra del colegio — 13 zdań
+- B1 · El carné de conducir a los cuarenta — 13 zdań
+- B1 · El perro que subió al autobús — 13 zdań
+- B2 · La última librería del pueblo — 14 zdań
+- B2 · La promesa hecha en la montaña — 15 zdań
+- B2 · La voluntaria traductora — 15 zdań
+- B2 · Una disculpa veinte años después — 14 zdań
+- B2 · La conversación que invirtió los papeles — 14 zdań
 
 ## Angielski z francuskiego (`en_fr`)
 
@@ -82,9 +102,9 @@ fr → en; kart w kursie: 6889.
 |---|---|---|
 | A1 | 1176 / 1000 | 5 / 5 |
 | A2 | 1270 / 1000 | 5 / 5 |
-| B1 | 1000 / 1000 | 0 / 5 |
+| B1 | 1000 / 1000 | 5 / 5 |
 | B1.1 | 1106 / 0 | 0 / 0 |
-| B2 | 1000 / 1000 | 0 / 5 |
+| B2 | 1000 / 1000 | 5 / 5 |
 | B2.1 | 1000 / 0 | 0 / 0 |
 | B2.2 | 337 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -102,6 +122,16 @@ Opowieści:
 - A2 · La fête d'anniversaire — 9 zdań
 - A2 · Le premier jour au travail — 10 zdań
 - A2 · Chez le dentiste — 10 zdań
+- B1 · Ce n'est pas la bonne valise — 13 zdań
+- B1 · Le jardin secret du voisin — 13 zdań
+- B1 · Catastrophe à la représentation scolaire — 13 zdań
+- B1 · Le permis de conduire à quarante ans — 13 zdań
+- B1 · Le chien qui montait dans le bus — 13 zdań
+- B2 · La dernière librairie de la ville — 14 zdań
+- B2 · Une promesse faite sur la montagne — 15 zdań
+- B2 · La bénévole-interprète — 15 zdań
+- B2 · Des excuses vingt ans plus tard — 14 zdań
+- B2 · L'entretien qui a inversé les rôles — 14 zdań
 
 ## Hiszpański (`es_pl`)
 
@@ -111,9 +141,9 @@ pl → es; kart w kursie: 6496.
 |---|---|---|
 | A1 | 1158 / 1000 | 5 / 5 |
 | A2 | 1210 / 1000 | 5 / 5 |
-| B1 | 932 / 1000 | 0 / 5 |
+| B1 | 932 / 1000 | 5 / 5 |
 | B1.1 | 1021 / 0 | 0 / 0 |
-| B2 | 940 / 1000 | 0 / 5 |
+| B2 | 940 / 1000 | 5 / 5 |
 | B2.1 | 922 / 0 | 0 / 0 |
 | B2.2 | 313 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -131,6 +161,16 @@ Opowieści:
 - A2 · Gotujemy paellę — 10 zdań
 - A2 · Deszczowy weekend — 10 zdań
 - A2 · U lekarza — 10 zdań
+- B1 · Przepis babci, którego nikt nie zapisał — 13 zdań
+- B1 · Wolontariat w schronisku dla psów — 13 zdań
+- B1 · Zepsuty samochód na pustej drodze — 13 zdań
+- B1 · Pożegnalna impreza, która nie poszła zgodnie z planem — 13 zdań
+- B1 · Lekcje pływania w wieku sześćdziesięciu lat — 13 zdań
+- B2 · Rozmowa o pracę przez pomyłkę — 13 zdań
+- B2 · Wieś, która nie chciała autostrady — 15 zdań
+- B2 · Obraz kupiony za grosze — 15 zdań
+- B2 · Restauracja, która się nie poddała — 14 zdań
+- B2 · Pamiętny nocny dyżur — 14 zdań
 
 ## Francuski (`fr_pl`)
 
@@ -140,9 +180,9 @@ pl → fr; kart w kursie: 6491.
 |---|---|---|
 | A1 | 1156 / 1000 | 5 / 5 |
 | A2 | 1219 / 1000 | 5 / 5 |
-| B1 | 934 / 1000 | 0 / 5 |
+| B1 | 934 / 1000 | 5 / 5 |
 | B1.1 | 1009 / 0 | 0 / 0 |
-| B2 | 939 / 1000 | 0 / 5 |
+| B2 | 939 / 1000 | 5 / 5 |
 | B2.1 | 923 / 0 | 0 / 0 |
 | B2.2 | 311 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -160,6 +200,16 @@ Opowieści:
 - A2 · Zgubiony klucz — 9 zdań
 - A2 · Urodziny babci — 9 zdań
 - A2 · Pociągiem do Lyonu — 9 zdań
+- B1 · Zgubiony klucz sąsiadki — 13 zdań
+- B1 · Pierwszy dzień w nowej pracy — 13 zdań
+- B1 · Awaria pociągu i nowa znajomość — 13 zdań
+- B1 · Zdjęcie z 1968 roku — 13 zdań
+- B1 · Słodka wygrana — 13 zdań
+- B2 · List znaleziony podczas remontu — 15 zdań
+- B2 · Dziennikarka i anonimowy rozmówca — 15 zdań
+- B2 · Drzewo na granicy — 14 zdań
+- B2 · Nowe korzenie — 15 zdań
+- B2 · Kiedy głos zamilkł — 15 zdań
 
 ## Francuski z hiszpańskiego (`fr_es`)
 
@@ -169,9 +219,9 @@ es → fr; kart w kursie: 6299.
 |---|---|---|
 | A1 | 1099 / 1000 | 5 / 5 |
 | A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 910 / 1000 | 0 / 5 |
+| B1 | 910 / 1000 | 5 / 5 |
 | B1.1 | 991 / 0 | 0 / 0 |
-| B2 | 913 / 1000 | 0 / 5 |
+| B2 | 913 / 1000 | 5 / 5 |
 | B2.1 | 907 / 0 | 0 / 0 |
 | B2.2 | 301 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -189,6 +239,16 @@ Opowieści:
 - A2 · La llave perdida — 9 zdań
 - A2 · El cumpleaños de la abuela — 9 zdań
 - A2 · En tren a Lyon — 9 zdań
+- B1 · La llave perdida de la vecina — 13 zdań
+- B1 · El primer día en el trabajo nuevo — 13 zdań
+- B1 · La avería del tren y una amistad nueva — 13 zdań
+- B1 · La foto de 1968 — 13 zdań
+- B1 · Una victoria dulce — 13 zdań
+- B2 · Carta encontrada durante una reforma — 15 zdań
+- B2 · La periodista y el interlocutor anónimo — 15 zdań
+- B2 · El árbol en el límite — 14 zdań
+- B2 · Raíces nuevas — 15 zdań
+- B2 · Cuando la voz enmudeció — 15 zdań
 
 ## Hiszpański z francuskiego (`es_fr`)
 
@@ -198,9 +258,9 @@ fr → es; kart w kursie: 6299.
 |---|---|---|
 | A1 | 1099 / 1000 | 5 / 5 |
 | A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 910 / 1000 | 0 / 5 |
+| B1 | 910 / 1000 | 5 / 5 |
 | B1.1 | 991 / 0 | 0 / 0 |
-| B2 | 913 / 1000 | 0 / 5 |
+| B2 | 913 / 1000 | 5 / 5 |
 | B2.1 | 907 / 0 | 0 / 0 |
 | B2.2 | 301 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -218,36 +278,17 @@ Opowieści:
 - A2 · On prépare la paella — 10 zdań
 - A2 · Un week-end sous la pluie — 10 zdań
 - A2 · Chez le médecin — 10 zdań
+- B1 · La recette de grand-mère que personne n'a écrite — 13 zdań
+- B1 · Bénévolat dans un refuge pour chiens — 13 zdań
+- B1 · La voiture en panne sur une route déserte — 13 zdań
+- B1 · La fête d'adieu qui n'a pas marché comme prévu — 13 zdań
+- B1 · Des leçons de natation à soixante ans — 13 zdań
+- B2 · Un entretien d'embauche par erreur — 13 zdań
+- B2 · Le village qui ne voulait pas d'autoroute — 15 zdań
+- B2 · Un tableau acheté pour presque rien — 15 zdań
+- B2 · Le restaurant qui n'a pas baissé les bras — 14 zdań
+- B2 · Une nuit de garde inoubliable — 14 zdań
 
 ## Do zlecenia
 
-- Angielski (`english`): opowieści B1 — brakuje 5 (etap 20)
-- Angielski (`english`): słowa B2 — brakuje 25
-- Angielski (`english`): opowieści B2 — brakuje 5 (etap 20)
-- Angielski (`english`): nagrania kart — 5318 bez własnego nagrania (`node tools/tts.js cards english`)
-- Angielski z hiszpańskiego (`en_es`): opowieści B1 — brakuje 5 (etap 20)
-- Angielski z hiszpańskiego (`en_es`): opowieści B2 — brakuje 5 (etap 20)
-- Angielski z hiszpańskiego (`en_es`): nagrania kart — 5562 bez własnego nagrania (`node tools/tts.js cards en_es`)
-- Angielski z francuskiego (`en_fr`): opowieści B1 — brakuje 5 (etap 20)
-- Angielski z francuskiego (`en_fr`): opowieści B2 — brakuje 5 (etap 20)
-- Angielski z francuskiego (`en_fr`): nagrania kart — 5562 bez własnego nagrania (`node tools/tts.js cards en_fr`)
-- Hiszpański (`es_pl`): słowa B1 — brakuje 68
-- Hiszpański (`es_pl`): opowieści B1 — brakuje 5 (etap 20)
-- Hiszpański (`es_pl`): słowa B2 — brakuje 60
-- Hiszpański (`es_pl`): opowieści B2 — brakuje 5 (etap 20)
-- Hiszpański (`es_pl`): nagrania kart — 5186 bez własnego nagrania (`node tools/tts.js cards es_pl`)
-- Francuski (`fr_pl`): słowa B1 — brakuje 66
-- Francuski (`fr_pl`): opowieści B1 — brakuje 5 (etap 20)
-- Francuski (`fr_pl`): słowa B2 — brakuje 61
-- Francuski (`fr_pl`): opowieści B2 — brakuje 5 (etap 20)
-- Francuski (`fr_pl`): nagrania kart — 5174 bez własnego nagrania (`node tools/tts.js cards fr_pl`)
-- Francuski z hiszpańskiego (`fr_es`): słowa B1 — brakuje 90
-- Francuski z hiszpańskiego (`fr_es`): opowieści B1 — brakuje 5 (etap 20)
-- Francuski z hiszpańskiego (`fr_es`): słowa B2 — brakuje 87
-- Francuski z hiszpańskiego (`fr_es`): opowieści B2 — brakuje 5 (etap 20)
-- Francuski z hiszpańskiego (`fr_es`): nagrania kart — 5002 bez własnego nagrania (`node tools/tts.js cards fr_es`)
-- Hiszpański z francuskiego (`es_fr`): słowa B1 — brakuje 90
-- Hiszpański z francuskiego (`es_fr`): opowieści B1 — brakuje 5 (etap 20)
-- Hiszpański z francuskiego (`es_fr`): słowa B2 — brakuje 87
-- Hiszpański z francuskiego (`es_fr`): opowieści B2 — brakuje 5 (etap 20)
-- Hiszpański z francuskiego (`es_fr`): nagrania kart — 5002 bez własnego nagrania (`node tools/tts.js cards es_fr`)
+- nic — wszystkie cele osiągnięte

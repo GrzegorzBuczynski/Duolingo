@@ -49,14 +49,18 @@ Narzędzie: `node tools/stories_translate.js export <źródło> <plik> [od] [do]
 
 ## D. Lekcje zdaniowe ścieżki (uzupełnienie lekcji generowanych z kart)
 
-- Plik `content/<kurs>/lessons/<id>.json` jak `content/english/lessons/en_5.json`; typy: `word_blocks` (zdanie z bloków
-  + 1–2 zbędne bloki), `typing` (krótkie zdanie), `multiple_choice`, `listening` (słowo/zdanie).
-- 5–8 pytań na lekcję, słownictwo z danego poziomu; dział w `course.json` → `path` z `"level"` (widoczny w filtrze poziomu).
+- Zleca się **tylko zdania**, jedna tabela dla wszystkich kursów: wiersz tematu, pod nim 8 wierszy `PL|EN|ES|FR` (to samo
+  znaczenie w każdym języku, bez wariantów, znak końca zdania); słownictwo i gramatyka poziomu. Drugie zlecenie: korekta
+  językowa (wypisz tylko poprawione wiersze). Sprawdzamy próbkę + `check`.
+- `node tools/sentences.js import <poziom> <plik>` → `content/sentences/<poziom>.json`; `node tools/tts.js sentences`
+  (nagrania EN/ES/FR); `node tools/sentences.js check`. Pytania składa backend (`content/SentenceLessons.java`), lekcje
+  trafiają na ścieżkę każdego kursu równo między lekcje słów poziomu. ID lekcji (`a1-01`) są stałe — nowe dopisujemy na końcu.
 
 ## Kolejność (zadanie 13 w ToDo)
 
 1. Opowieści (A): `es_pl` +8 (3×A1, 5×A2), `english` +8 → po 10 na kurs. **Zrobione 2026-12-13** (narzędzie importu: `node tools/stories_import.js <kurs> <plik>` — format zwarty).
 2. Opowieści (B): `fr_es` ← `fr_pl`, `es_fr` ← `es_pl`, `en_es` i `en_fr` ← `english`. **Zrobione 2026-12-13** (po 10 na kurs).
 3. Słownictwo (C): **A1–B2 zrobione 2026-12-13** (całe listy CEFR-J: +5564 pojęcia; nadwyżka B1 → B1.1, B2 → B2.1, B2.2 — przydziela `vocab_batch.js import`). C1/C2 odłożone. Duże paczki sprawdzamy próbkami + kontrolami automatycznymi.
-4. Lekcje zdaniowe (D): po kilka na poziom i kurs.
-5. Nagrania: `node tools/tts.js cards <kurs>` dla każdego kursu i `node tools/tts.js stories` — po skompletowaniu A1–B2.
+4. Lekcje zdaniowe (D): **zrobione 2026-12-13** — po 10 lekcji na A1, A2, B1, B2 (320 zdań), w każdym kursie językowym.
+5. Nagrania: `node tools/tts.js cards <kurs>` dla każdego kursu i `node tools/tts.js stories` — po skompletowaniu A1–B2. **Zrobione 2026-12-13** (też zdania lekcji: `tts.js sentences`).
+6. Opowieści B1 i B2: **zrobione 2026-12-13** — po 5 na poziom, razem 20 w każdym kursie językowym.

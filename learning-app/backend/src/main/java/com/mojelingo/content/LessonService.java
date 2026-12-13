@@ -22,7 +22,7 @@ public class LessonService {
         this.jsonLoader = jsonLoader;
     }
 
-    /** Lekcja z pliku albo generowana z kart etapu (LevelPath); opowiesc ze sciezki ma osobny adres. */
+    /** Lekcja z pliku, zdaniowa (SentenceLessons) albo generowana z kart etapu (LevelPath); opowiesc ze sciezki ma osobny adres. */
     public LessonDto getLesson(String courseId, String lessonId) {
         CourseDto course = contentService.findCourse(courseId);
         LessonSummary summary = course.findLesson(lessonId)
@@ -30,6 +30,10 @@ public class LessonService {
                 .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Lekcja nie istnieje"));
         if (summary.file() != null) {
             return jsonLoader.read(ContentService.path(courseId, summary.file()), LessonDto.class);
+        }
+        SentenceLessons.Lesson sentences = contentService.sentenceLesson(courseId, lessonId);
+        if (sentences != null) {
+            return SentenceLessons.questions(sentences, course.lang(), random);
         }
         LevelPath.Lesson lesson = contentService.generatedLesson(courseId, lessonId);
         if (lesson == null) {

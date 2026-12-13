@@ -1,6 +1,14 @@
-// Porownanie wpisanej odpowiedzi: bez wielkosci liter, nadmiarowych spacji i koncowej interpunkcji
+// Angielskie formy sciagniete = pelne ("I'm" = "I am"); te same zamiany po obu stronach porownania
+const CONTRACTIONS = [
+  [/\bwon't\b/g, 'will not'], [/\bcan't\b|\bcannot\b/g, 'can not'], [/n't\b/g, ' not'], [/\bi'm\b/g, 'i am'],
+  [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'],
+  [/\b(it|he|she|that|there|what|where|who|how)'s\b/g, '$1 is'],
+]
+
+// Porownanie wpisanej odpowiedzi: bez wielkosci liter, nadmiarowych spacji, interpunkcji i rodzaju apostrofu
 export function normalizeTyped(text) {
-  return String(text ?? '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.!?]+$/, '')
+  const plain = String(text ?? '').toLowerCase().replace(/[’`]/g, "'").replace(/[.,!?¿¡…;:]+/g, ' ')
+  return CONTRACTIONS.reduce((t, [from, to]) => t.replace(from, to), plain).replace(/\s+/g, ' ').trim()
 }
 
 export function isAnswerCorrect(question, answer) {

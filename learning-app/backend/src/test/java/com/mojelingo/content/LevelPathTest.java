@@ -53,7 +53,7 @@ class LevelPathTest {
                 new StorySummary("s2", "Opowiesc A2", null, 5, "A2"),
                 new StorySummary("s1", "Opowiesc A1", null, 5, "A1"),
                 new StorySummary("s3", "Opowiesc B1", null, 5, "B1"));
-        LevelPath.Result r = LevelPath.build("k", SUMMARIES, DECKS, stories);
+        LevelPath.Result r = LevelPath.build("k", SUMMARIES, DECKS, stories, Map.of());
 
         List<String> units = r.units().stream().map(UnitDto::title).toList();
         assertEquals(List.of("A1 · Podstawy", "A2 · Rozszerzenie", "B1 · Opowieści"), units);
@@ -71,6 +71,16 @@ class LevelPathTest {
         // k-a juz w A1 - w A2 tylko k-c (16 kart -> 2 lekcje po 8)
         List<String> a2 = r.units().get(1).lessons().stream().map(LessonSummary::id).toList();
         assertEquals(List.of("k-c~1", "k-c~2", "s2"), a2);
+    }
+
+    @Test
+    void sentenceLessonsSpreadEvenlyBeforeStories() {
+        List<StorySummary> stories = List.of(new StorySummary("s1", "Opowiesc A1", null, 5, "A1"));
+        List<LessonSummary> sentences = List.of(new LessonSummary("z1", "Zdania 1", null, null),
+                new LessonSummary("z2", "Zdania 2", null, null));
+        LevelPath.Result r = LevelPath.build("k", SUMMARIES, DECKS, stories, Map.of("A1", sentences));
+        assertEquals(List.of("k-a~1", "z1", "k-a~2", "k-b~1", "z2", "s1"),
+                r.units().get(0).lessons().stream().map(LessonSummary::id).toList());
     }
 
     @Test

@@ -10,6 +10,7 @@
  *   node tools/tts.js check [kurs]             - kazde slowo opowiesci ma wpis w slowniczku (glossary)
  *   node tools/tts.js stories [kurs] [--force] - nagrania brakujacych zdan i slow; --force nagrywa od nowa
  *   node tools/tts.js cards <kurs> [--force]   - nagrania kart kursu (tyl, a przod gdy nie jest po polsku)
+ *   node tools/tts.js sentences [--force]      - nagrania zdan lekcji sciezki (content/sentences, EN/ES/FR)
  * Kopie nagran trafiaja tez do data/<kurs>/tts/ (zrodla, poza gitem).
  */
 const fs = require('fs')
@@ -22,6 +23,7 @@ const CONTENT_DIR = path.join(__dirname, '..', 'backend', 'src', 'main', 'resour
 const MEDIA_DIR = path.join(__dirname, '..', 'media')
 const DATA_DIR = path.join(__dirname, '..', '..', 'data')
 const BATCH = 200
+const SENTENCE_LANGS = ['en', 'es', 'fr']
 const RATE_NORMAL = 0
 const RATE_SLOW = -4
 const BITRATE = '48k'
@@ -316,6 +318,26 @@ function cmdCards(kurs, force) {
   console.log(`${kurs}: nowe ${r.created}, z pamieci ${r.cached} -> content/${kurs}/audio.json, data/${kurs}/tts/`)
 }
 
+/** Zdania lekcji sciezki (content/sentences/<poziom>.json) - nagranie w kazdym jezyku z glosem. */
+function cmdSentences(force) {
+  const { loadAll, save } = require('./sentences')
+  for (const { file, data } of loadAll()) {
+    for (const lang of SENTENCE_LANGS) {
+      const voice = voiceFor(lang)
+      if (!voice) {
+        console.log(`${NO_VOICE(lang)} - zdania ${data.level} bez nagran`)
+        continue
+      }
+      const items = data.lessons.flatMap((l) => l.sentences).map((s) => ({
+        text: s[lang], rate: RATE_NORMAL, set: (p) => { s.audio = { ...s.audio, [lang]: p } },
+      }))
+      const r = synthesize(items, voice, lang, force, path.join(DATA_DIR, 'sentences', 'tts', lang))
+      console.log(`${data.level} ${lang}: glos ${voice}, nowe ${r.created}, z pamieci ${r.cached}`)
+    }
+    save(file, data)
+  }
+}
+
 function main() {
   const [cmd, ...rest] = process.argv.slice(2)
   const force = rest.includes('--force')
@@ -328,9 +350,10 @@ function main() {
   }
   else if (cmd === 'check') process.exitCode = checkAll(kurs).total > 0 ? 1 : 0
   else if (cmd === 'stories') cmdStories(kurs, force)
+  else if (cmd === 'sentences') cmdSentences(force)
   else if (cmd === 'cards') cmdCards(kurs, force)
   else {
-    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force]')
+    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force]')
     process.exitCode = 1
   }
 }

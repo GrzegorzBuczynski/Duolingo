@@ -38,10 +38,12 @@ export default function Lesson() {
   }, [courseId, lessonId])
 
   // Typy zadan wybiera uzytkownik w Profil > Ustawienia
-  const questions = useMemo(
-    () => (lesson ? lesson.questions.filter((q) => loadQuizTypes().includes(q.type)) : []),
-    [lesson],
-  )
+  const questions = useMemo(() => {
+    const types = loadQuizTypes()
+    // zdanie ze sluchu to zarazem bloki i sluchanie - wylaczenie ktoregokolwiek je pomija
+    return (lesson?.questions ?? []).filter((q) => types.includes(q.type)
+      && (q.type !== 'word_blocks' || !q.audio || types.includes('listening')))
+  }, [lesson])
 
   const save = useCallback((result) => {
     saveProgress(courseId, lessonId, true, result.accuracy)

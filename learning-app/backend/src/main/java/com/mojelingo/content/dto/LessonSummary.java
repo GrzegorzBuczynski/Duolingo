@@ -4,7 +4,7 @@ import com.fasterxml.jackson.annotation.JsonInclude;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 /**
- * Pozycja sciezki: lekcja z pliku (file), lekcja generowana z kart (file == null, LevelPath)
+ * Pozycja sciezki: lekcja z pliku (file), lekcja generowana z kart albo zdan (file == null)
  * albo opowiesc (kind = "story", id = ID opowiesci).
  */
 public record LessonSummary(

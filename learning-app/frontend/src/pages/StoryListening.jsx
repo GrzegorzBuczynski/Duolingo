@@ -7,18 +7,10 @@ import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import QuizView from '../components/quiz/QuizView'
 import { bareWords } from '../components/story/words'
+import { shuffle } from '../utils/shuffle'
 import { listeningId } from './StoriesPage'
 
 const DISTRACTORS = 3
-
-function shuffle(list) {
-  const a = [...list]
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]]
-  }
-  return a
-}
 
 /** Pytanie na kazde zdanie: kafelki = slowa zdania + kilka slow z innych zdan opowiesci (bez powtorek). */
 function listeningQuestions(story) {

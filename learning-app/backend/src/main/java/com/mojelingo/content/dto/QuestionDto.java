@@ -9,6 +9,7 @@ import com.fasterxml.jackson.databind.JsonNode;
 /**
  * Pytanie lekcji (z pliku albo generowane z kart - LevelPath). prompt - naglowek nad pytaniem (np. "Przetlumacz");
  * audio/lang - nagranie i jezyk slowa w pytaniu "listening" (bez audio frontend czyta word glosem przegladarki);
+ * word_blocks z audio = skladanie ze sluchu (word - caly tekst zdania);
  * pairAudio - nagrania slow par ([lewe, prawe] jak pairs, null = brak), odtwarzane po kliknieciu slowa;
  * optionAudio - nagrania odpowiedzi pytania wyboru (jak options, null = brak).
  */

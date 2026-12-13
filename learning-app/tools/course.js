@@ -20,7 +20,8 @@ const path = require('path')
 const { CONTENT_DIR, loadIndex } = require('./lib')
 
 const COLLECTOR_MAX = 1300 // umownie ok. 1000 slow na poziom (decyzja wlasciciela), z zapasem; bez talii z plikow
-const { LEVELS, levelSuffix } = require('./level-list')
+const { LEVELS, baseLevel, levelSuffix } = require('./level-list')
+const { loadAll: loadSentences } = require('./sentences')
 
 const readJson = (file) => JSON.parse(fs.readFileSync(file, 'utf8'))
 
@@ -341,10 +342,10 @@ function courseStatus(courseId) {
     return { title: data.title, level: data.level, sentences: data.sentences.length,
       recorded: data.sentences.every((x) => x.audio) }
   })
-  // lekcje z plikow + generowane etapy (jak LevelPath w backendzie: podgrupa raz, porcje po ok. 8 slow)
+  // lekcje z plikow + zdaniowe + generowane etapy (jak LevelPath w backendzie: podgrupa raz, porcje po ok. 8 slow)
   const fileLessons = (c.course.path || []).reduce((n, u) => n + u.lessons.length, 0)
   const usedParts = new Set()
-  let levelLessons = 0
+  let levelLessons = loadSentences().reduce((n, s) => n + s.data.lessons.length, 0)
   for (const col of [...c.collectors].filter((x) => LEVELS.includes(x.level))
     .sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level))) {
     for (const part of col.parts) {
@@ -385,7 +386,9 @@ function tracker() {
       const st = s.stories.filter((x) => x.level === l).length
       const next = goals.stories.nextByLevel[l] ?? 0
       details.push(`| ${l} | ${s.words[l]} / ${goals.words[l] ?? 0} | ${st} / ${next} |`)
-      const missW = (goals.words[l] ?? 0) - s.words[l]
+      // nadwyzka poziomu lezy w podpoziomach (B1.1, B2.1...) - cel poziomu liczy je razem
+      const inLevel = LEVELS.filter((x) => baseLevel(x) === l).reduce((n, x) => n + s.words[x], 0)
+      const missW = (goals.words[l] ?? 0) - inLevel
       const missS = next - st
       if (missW > 0) todo.push(`- ${name}: słowa ${l} — brakuje ${missW}`)
       if (missS > 0) todo.push(`- ${name}: opowieści ${l} — brakuje ${missS} (etap ${goals.stories.next})`)

@@ -58,6 +58,7 @@ Uruchamiane z `learning-app/`.
 | `node tools/course.js check [kurs] [--all]` | **bramka**: duplikaty między podgrupami kursu, kolektory, limit 1000 |
 | `node tools/course.js decks <kurs>` | kolektory → podgrupy → liczby kart, podgrupy poza kolektorami |
 | `node tools/course.js dedupe <kurs> <talia> [--map plik] [--sql plik] [--write]` | usuwa z talii z pliku karty, które są już w innej podgrupie; zapisuje mapę scaleń i SQL postępu |
+| `node tools/sentences.js import \| check` | zdania lekcji ścieżki, wspólne dla kursów ([zlecenia.md](zlecenia.md), D) |
 | `node tools/tts.js cards <kurs>` | nagrania kart po dodaniu słów (patrz [opowiesci.md](opowiesci.md)) |
 
 ## Przepisy
