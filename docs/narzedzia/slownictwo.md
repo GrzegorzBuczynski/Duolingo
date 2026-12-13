@@ -16,9 +16,9 @@ Zestaw słownictwa to lista **pojęć** — każde ma tekst w kilku językach (d
 | `fr_pl` Francuski | polski | francuski | tył: własne (Piper) |
 | `fr_es` Francuski z hiszpańskiego | hiszpański | francuski | przód i tył: własne (Piper) |
 | `es_fr` Hiszpański z francuskiego | francuski | hiszpański | przód i tył: własne (Piper) |
-| `english` Angielski (+ lekcje i talie z plików) | polski | angielski | tył: własne (Windows Zira) |
-| `en_es` Angielski z hiszpańskiego | hiszpański | angielski | przód: Piper, tył: Windows Zira |
-| `en_fr` Angielski z francuskiego | francuski | angielski | przód: Piper, tył: Windows Zira |
+| `english` Angielski (+ lekcje i talie z plików) | polski | angielski | tył: Piper |
+| `en_es` Angielski z hiszpańskiego | hiszpański | angielski | przód i tył: Piper |
+| `en_fr` Angielski z francuskiego | francuski | angielski | przód i tył: Piper |
 
 Nagrania kart: `content/<kurs>/audio.json` z `tools/tts.js cards` — [opowiesci.md](opowiesci.md#własne-nagrania-kart-kursu-cards).
 

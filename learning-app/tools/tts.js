@@ -32,7 +32,8 @@ const BITRATE = '48k'
 const VOICE_CULTURE = { en: 'en-', es: 'es-', fr: 'fr-', pl: 'pl-' }
 // Piper: glos na jezyk (pierwszenstwo przed Windows); tempo wolne = dluzsze gloski (length_scale)
 const PIPER_DIR = path.join(DATA_DIR, 'piper')
-const PIPER_VOICES = { fr: 'fr_FR-siwis-medium', es: 'es_ES-davefx-medium' }
+// Licencje glosow: tylko pozwalajace na uzytek komercyjny (MODEL_CARD glosu), wypisane w pages/SourcesPage.jsx
+const PIPER_VOICES = { en: 'en_GB-cori-high', fr: 'fr_FR-siwis-medium', es: 'es_ES-davefx-medium' }
 const PIPER_PREFIX = 'piper:'
 const PIPER_LENGTH = { [RATE_NORMAL]: 1.0, [RATE_SLOW]: 1.5 }
 const PYTHON = process.env.PYTHON || 'python'

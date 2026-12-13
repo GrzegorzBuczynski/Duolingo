@@ -15,6 +15,11 @@ const SOURCES = [
     link: 'http://www.cefr-j.org/',
   },
   {
+    title: 'Głos angielski (nagrania)',
+    text: 'Piper, głos en_GB-cori-high — na nagraniach LibriVox (Cori Samuel), domena publiczna.',
+    link: 'https://github.com/rhasspy/piper',
+  },
+  {
     title: 'Głos francuski (nagrania)',
     text: 'Piper, głos fr_FR-siwis-medium — na danych SIWIS (Junichi Yamagishi i in.), licencja CC BY 4.0.',
     link: 'https://github.com/rhasspy/piper',

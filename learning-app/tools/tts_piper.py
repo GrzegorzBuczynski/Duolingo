@@ -3,7 +3,7 @@
 Uzycie: python tools/tts_piper.py <jobs.json>
 jobs.json: [{"text": "...", "model": "<sciezka .onnx>", "lengthScale": 1.0, "out": "<plik .wav>"}, ...]
 Model ladowany raz na partie (pierwsze uzycie). Instalacja: pip install piper-tts; glosy:
-python -m piper.download_voices --download-dir data/piper fr_FR-siwis-medium es_ES-davefx-medium
+python -m piper.download_voices --download-dir data/piper en_GB-cori-high fr_FR-siwis-medium es_ES-davefx-medium
 """
 import json
 import sys

@@ -3,7 +3,7 @@
 > **W skrócie:** Opowieść = `content/<kurs>/stories/<id>.json` (zdania w języku nauki + tłumaczenia + słowniczek
 > każdego słowa) i wpis w `"stories"` w `course.json`. `node tools/tts.js check` (każde słowo ma tłumaczenie),
 > `node tools/tts.js stories` (nagrania zdań: normalne i wolne, oraz słów — francuski i hiszpański lokalnym generatorem
-> Piper, angielski głosem Windows; AAC do `media/<język>/tts/`), restart backendu. Brak nagrania → głos przeglądarki.
+> Piper; AAC do `media/<język>/tts/`), restart backendu. Brak nagrania → głos przeglądarki.
 
 Opowieści służą dwóm trybom (kafelki na Nauce):
 
@@ -44,17 +44,17 @@ Opowieści służą dwóm trybom (kafelki na Nauce):
 
 ```bash
 cd learning-app
-node tools/tts.js voices            # głosy Windows (nazwa|kultura)
+node tools/tts.js voices            # głosy Piper i Windows
 node tools/tts.js check [kurs]      # brakujące słowa w słowniczku = błąd, nieużyte = uwaga
 node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używane ponownie); --force nagrywa od nowa
 ```
 
 - Generator na język (`PIPER_VOICES` w `tools/tts.js`):
-  - **Piper** — lokalne głosy neuronowe, bez internetu i kont: francuski `fr_FR-siwis-medium` (dane SIWIS, CC BY 4.0),
+  - **Piper** — lokalne głosy neuronowe, bez internetu i kont: angielski `en_GB-cori-high` (domena publiczna), francuski `fr_FR-siwis-medium` (dane SIWIS, CC BY 4.0),
     hiszpański `es_ES-davefx-medium` (CC0). Wymaga `pip install piper-tts` i modeli w `data/piper/`
-    (poza gitem): `python -m piper.download_voices --download-dir ../data/piper fr_FR-siwis-medium es_ES-davefx-medium`.
+    (poza gitem): `python -m piper.download_voices --download-dir ../data/piper en_GB-cori-high fr_FR-siwis-medium es_ES-davefx-medium`.
     Synteza partiami w `tools/tts_piper.py` (model ładowany raz).
-  - **Windows** (PowerShell + System.Speech, `tools/tts.ps1`) — pozostałe języki; dziś angielski (Microsoft Zira).
+  - **Windows** (PowerShell + System.Speech, `tools/tts.ps1`) — tylko języki bez głosu Piper (dziś żaden).
     Głos po kulturze języka (`en-…`); dodasz go w Ustawienia → Czas i język → Mowa.
   - `node tools/tts.js voices` pokazuje oba rodzaje. Wymagany `ffmpeg` w PATH.
 - Zdanie nagrywane jest dwa razy: tempo normalne (`audio`) i wolne (`audioSlow`: Windows Rate −4, Piper
@@ -72,7 +72,7 @@ node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używ
 ## Własne nagrania kart kursu (`cards`)
 
 ```bash
-node tools/tts.js cards english      # tył każdej karty kursu (język nauki) głosem Windows
+node tools/tts.js cards english      # tył każdej karty kursu (język nauki)
 ```
 
 - Karty kursu jak w backendzie (`tools/course.js`): kategorie słownictwa i talie z plików; tekst bez dopisków
@@ -90,5 +90,5 @@ node tools/tts.js cards english      # tył każdej karty kursu (język nauki) g
   (nazwa = hash treści). Dev: kontener `media`, Vite przekazuje `/media`; prod: ten sam blok w `nginx.conf`.
 - Dostęp po zalogowaniu (`auth_request` → `/api/auth/media`) i **tylko do `/<język>/tts/`** — inne pliki w `media/`
   nie są serwowane nikomu.
-- Dziś: wszystkie kursy językowe — tył: angielski Zira, francuski i hiszpański Piper; przody ES/FR w `fr_es`,
-  `es_fr`, `en_es`, `en_fr` (Piper). Opowieści FR (10) i ES (2) nagrane Piperem, EN — Zira.
+- Dziś: wszystkie kursy językowe — tył: Piper (EN `en_GB-cori-high`, FR `fr_FR-siwis-medium`, ES `es_ES-davefx-medium`); przody ES/FR w `fr_es`,
+  `es_fr`, `en_es`, `en_fr` (Piper). Opowieści, zdania lekcji i słowa kafelków też. Nowy głos: tylko z licencją pozwalającą na użytek komercyjny (MODEL_CARD na huggingface.co/rhasspy/piper-voices) i wpis w `SourcesPage.jsx`.
