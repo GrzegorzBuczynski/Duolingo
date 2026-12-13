@@ -9,6 +9,7 @@ import com.mojelingo.content.ContentService;
 import com.mojelingo.content.dto.DeckSummary;
 import com.mojelingo.flashcards.DeckProgressRepository;
 import com.mojelingo.flashcards.FlashcardStateRepository;
+import com.mojelingo.gamification.StreakService;
 import com.mojelingo.user.User;
 
 @Service
@@ -18,13 +19,16 @@ public class ProgressService {
     private final FlashcardStateRepository flashcardStateRepository;
     private final DeckProgressRepository deckProgressRepository;
     private final ContentService contentService;
+    private final StreakService streakService;
 
     public ProgressService(ProgressRepository progressRepository, FlashcardStateRepository flashcardStateRepository,
-            DeckProgressRepository deckProgressRepository, ContentService contentService) {
+            DeckProgressRepository deckProgressRepository, ContentService contentService,
+            StreakService streakService) {
         this.progressRepository = progressRepository;
         this.flashcardStateRepository = flashcardStateRepository;
         this.deckProgressRepository = deckProgressRepository;
         this.contentService = contentService;
+        this.streakService = streakService;
     }
 
     public List<ProgressDto> getProgress(User user) {
@@ -46,6 +50,9 @@ public class ProgressService {
                 });
         entry.setCompleted(request.completed());
         entry.setAccuracy(request.accuracy());
+        if (request.completed() && !request.restored()) {
+            streakService.recordLesson(user);
+        }
         return toDto(progressRepository.save(entry));
     }
 

@@ -25,16 +25,6 @@ public class UserPreferences {
     protected UserPreferences() {
     }
 
-    public UserPreferences(Long userId, String data) {
-        this.userId = userId;
-        update(data);
-    }
-
-    public void update(String data) {
-        this.data = data;
-        this.updatedAt = Instant.now();
-    }
-
     public Long getUserId() {
         return userId;
     }

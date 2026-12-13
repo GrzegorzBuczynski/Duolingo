@@ -46,8 +46,6 @@ public class PreferencesService {
         if (json.length() > MAX_BYTES) {
             throw new ResponseStatusException(HttpStatus.PAYLOAD_TOO_LARGE, "Za duże ustawienia");
         }
-        repository.findById(user.getId()).ifPresentOrElse(
-                p -> p.update(json),
-                () -> repository.save(new UserPreferences(user.getId(), json)));
+        repository.upsert(user.getId(), json);
     }
 }

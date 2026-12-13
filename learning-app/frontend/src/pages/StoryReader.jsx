@@ -8,10 +8,23 @@ import SessionBar from '../components/layout/SessionBar'
 import { tokens } from '../components/story/words'
 import { speak, stopSpeech } from '../utils/speech'
 
+const TRANSLATION = 'translation' // "indeks slowa" dymka z tlumaczeniem calego zdania
+
+function TranslateIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2"
+      strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M2 6h11M7.5 3v3M11 6c-1 4-4 7-8.500 8.500M4.500 6c1 3.500 3 6 6 7.500" />
+      <path d="M12 21l4.500-11L21 21M13.500 17.500h6" />
+    </svg>
+  )
+}
+
 /**
- * Czytanie ze sluchaniem: zdania opowiesci w jezyku nauki, kazde z przyciskiem odtwarzania.
- * Klik w slowo - dymek z tlumaczeniem + nagranie slowa (w dymku przycisk powtorki); klik poza dymkiem go zwija.
- * "Ukończ" zapisuje opowiesc jako przesluchana (postep lekcji: lessonId = id opowiesci).
+ * Czytanie ze sluchaniem: opowiesc jako jeden tekst, zdania odslaniane po kolei ("Dalej" = nastepne zdanie
+ * i jego nagranie). Na koncu zdania: odtwarzanie i tlumaczenie (w dymku). Klik w slowo - dymek z tlumaczeniem
+ * + nagranie slowa; klik poza dymkiem go zwija. "Ukończ" (po ostatnim zdaniu) zapisuje opowiesc jako
+ * przesluchana (postep lekcji: lessonId = id opowiesci).
  */
 export default function StoryReader() {
   const { courseId, storyId } = useParams()
@@ -19,21 +32,33 @@ export default function StoryReader() {
   const exit = useBack(`/c/${courseId}/stories`)
   const [story, setStory] = useState(null)
   const [error, setError] = useState('')
-  const [bubble, setBubble] = useState(null) // { key, sentence, index }
+  const [revealed, setRevealed] = useState(1) // ile zdan widac
+  const [bubble, setBubble] = useState(null) // { sentence, index, key } - index slowa albo TRANSLATION
   const [playing, setPlaying] = useState(null) // indeks odtwarzanego zdania
-  const [shown, setShown] = useState(() => new Set()) // zdania z widocznym tlumaczeniem
-  const stopAll = useRef(false)
+  const [readingAll, setReadingAll] = useState(false)
+  const run = useRef(0) // kazde nowe odtwarzanie uniewaznia poprzednie (takze czytanie calosci)
   const bubbleRef = useRef(null)
+  const playingRef = useRef(null)
 
   useEffect(() => {
-    getStory(courseId, storyId).then(setStory).catch(() => setError('Nie udało się pobrać opowieści.'))
+    let alive = true
+    getStory(courseId, storyId)
+      .then((s) => {
+        if (!alive) return
+        setStory(s)
+        setRevealed(1)
+        playSentence(0, s)
+      })
+      .catch(() => alive && setError('Nie udało się pobrać opowieści.'))
     return () => {
-      stopAll.current = true
+      alive = false
+      run.current++
       stopSpeech()
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseId, storyId])
 
-  // Dymek wysrodkowany nad slowem, ale przesuniety tak, zeby miescil sie w obszarze opowiesci
+  // Dymek wysrodkowany pod slowem, ale przesuniety tak, zeby miescil sie w obszarze opowiesci
   // (mierzone po wyrenderowaniu - dziala przy kazdej szerokosci okna i kolumny aplikacji)
   useLayoutEffect(() => {
     const el = bubbleRef.current
@@ -43,7 +68,13 @@ export default function StoryReader() {
     const r = el.getBoundingClientRect()
     const shift = r.left < box.left ? box.left - r.left : r.right > box.right ? box.right - r.right : 0
     el.style.transform = `translateX(calc(-50% + ${shift}px))`
+    el.scrollIntoView({ block: 'nearest' }) // przy dolnej krawedzi dymek nie chowa sie pod przyciskami
   }, [bubble])
+
+  // Czytane zdanie zawsze na ekranie
+  useEffect(() => {
+    playingRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+  }, [playing, revealed])
 
   // Klik poza dymkiem zwija go (dymek i slowa zatrzymuja propagacje)
   useEffect(() => {
@@ -53,7 +84,15 @@ export default function StoryReader() {
     return () => document.removeEventListener('click', close)
   }, [bubble])
 
+  function stopReading() {
+    run.current++
+    stopSpeech()
+    setPlaying(null)
+    setReadingAll(false)
+  }
+
   function playWord(key) {
+    stopReading()
     speak({ url: story.glossary[key]?.audio, text: key, lang: story.lang })
   }
 
@@ -63,69 +102,108 @@ export default function StoryReader() {
     playWord(key)
   }
 
-  async function playSentence(i) {
+  function toggleTranslation(e, sentence) {
+    e.stopPropagation()
+    setBubble((b) => (b?.sentence === sentence && b.index === TRANSLATION ? null : { sentence, index: TRANSLATION }))
+  }
+
+  async function playSentence(i, from = story) {
+    stopReading()
+    const id = run.current
+    const s = from.sentences[i]
     setPlaying(i)
-    const s = story.sentences[i]
-    await speak({ url: s.audio, text: s.text, lang: story.lang })
-    setPlaying((p) => (p === i ? null : p))
+    await speak({ url: s.audio, text: s.text, lang: from.lang })
+    if (id === run.current) setPlaying(null)
   }
 
-  async function playAll() {
-    stopAll.current = false
-    for (let i = 0; i < story.sentences.length && !stopAll.current; i++) {
-      await playSentence(i)
+  async function readAll() {
+    stopReading()
+    const id = run.current
+    setReadingAll(true)
+    for (let i = 0; i < story.sentences.length; i++) {
+      const s = story.sentences[i]
+      setRevealed((n) => Math.max(n, i + 1))
+      setPlaying(i)
+      await speak({ url: s.audio, text: s.text, lang: story.lang })
+      if (id !== run.current) return
     }
+    setPlaying(null)
+    setReadingAll(false)
   }
 
-  function toggleTranslation(i) {
-    setShown((prev) => {
-      const next = new Set(prev)
-      if (next.has(i)) next.delete(i)
-      else next.add(i)
-      return next
-    })
+  function next() {
+    setRevealed(revealed + 1)
+    playSentence(revealed)
   }
 
   function finish() {
+    stopReading()
     saveProgress(courseId, storyId, true, 100).catch(() => {}).finally(exit)
   }
 
+  function renderWord(t, sentence, index) {
+    if (!t.key) return t.raw
+    const open = bubble?.sentence === sentence && bubble.index === index
+    return (
+      <span className="story-word-wrap">
+        <button className={`story-word ${open ? 'open' : ''}`}
+          onClick={(e) => openWord(e, t.key, sentence, index)}>{t.raw}</button>
+        {open && (
+          <span ref={bubbleRef} className="word-bubble" role="dialog" onClick={(e) => e.stopPropagation()}>
+            <span className="word-bubble-text">{story.glossary[t.key]?.t ?? '—'}</span>
+            <button className="word-bubble-play" aria-label={`Odtwórz ${t.raw}`} onClick={() => playWord(t.key)}>🔊</button>
+          </span>
+        )}
+      </span>
+    )
+  }
+
+  function renderSentence(s, i) {
+    const words = tokens(s.text)
+    const last = words.length - 1
+    const open = bubble?.sentence === i && bubble.index === TRANSLATION
+    return (
+      <span key={i}>
+        <span ref={playing === i ? playingRef : null} className={`story-sentence ${playing === i ? 'playing' : ''}`}>
+          {words.slice(0, last).map((t, j) => <span key={j}>{renderWord(t, i, j)} </span>)}
+          <span className="story-end">
+            {renderWord(words[last], i, last)}
+            <button className="story-btn play" aria-label={`Odtwórz zdanie ${i + 1}`} onClick={() => playSentence(i)}>▶</button>
+            <span className="story-word-wrap">
+              <button className={`story-btn ${open ? 'open' : ''}`} aria-label={`Tłumaczenie zdania ${i + 1}`}
+                aria-expanded={open} onClick={(e) => toggleTranslation(e, i)}><TranslateIcon /></button>
+              {open && (
+                <span ref={bubbleRef} className="word-bubble sentence" role="dialog" onClick={(e) => e.stopPropagation()}>
+                  <span className="word-bubble-text">{s.translation}</span>
+                </span>
+              )}
+            </span>
+          </span>
+        </span>{' '}
+      </span>
+    )
+  }
+
   const topbar = <SessionBar title={story?.title ?? title ?? 'Opowieść'} onClose={exit} />
+  const footer = story && (
+    <>
+      {readingAll
+        ? <button className="btn" onClick={stopReading}>■ Zatrzymaj</button>
+        : <button className="btn" onClick={readAll}>▶ Przeczytaj całość</button>}
+      {revealed < story.sentences.length
+        ? <button className="btn primary" onClick={next}>Dalej</button>
+        : <button className="btn primary" onClick={finish}>Ukończ</button>}
+    </>
+  )
 
   return (
-    <AppShell variant="session" topbar={topbar}>
+    <AppShell variant="session" topbar={topbar} footer={footer}>
       {error && <p className="error-text">{error}</p>}
       {!story && !error && <p className="empty">Ładowanie...</p>}
       {story && (
         <div className="story">
-          <p className="hint">Dotknij słowa, żeby zobaczyć tłumaczenie. ▶ czyta zdanie.</p>
-          {story.sentences.map((s, i) => (
-            <div key={i} className={`story-sentence ${playing === i ? 'playing' : ''}`}>
-              <p className="story-text">
-                {tokens(s.text).map((t, j) => (t.key ? (
-                  <span key={j} className="story-word-wrap">
-                    <button className={`story-word ${bubble?.sentence === i && bubble?.index === j ? 'open' : ''}`}
-                      onClick={(e) => openWord(e, t.key, i, j)}>{t.raw}</button>
-                    {bubble?.sentence === i && bubble?.index === j && (
-                      <span ref={bubbleRef} className="word-bubble" role="dialog" onClick={(e) => e.stopPropagation()}>
-                        <span className="word-bubble-text">{story.glossary[t.key]?.t ?? '—'}</span>
-                        <button className="word-bubble-play" aria-label={`Odtwórz ${t.raw}`} onClick={() => playWord(t.key)}>🔊</button>
-                      </span>
-                    )}
-                  </span>
-                ) : <span key={j}>{t.raw}</span>)).reduce((acc, el, j) => (j ? [...acc, ' ', el] : [el]), [])}
-                <button className="story-play" aria-label={`Odtwórz zdanie ${i + 1}`} onClick={() => playSentence(i)}>▶</button>
-              </p>
-              <button className="story-toggle" onClick={() => toggleTranslation(i)}>
-                {shown.has(i) ? 'Ukryj tłumaczenie' : 'Tłumaczenie'}
-              </button>
-              {shown.has(i) && <p className="story-translation">{s.translation}</p>}
-            </div>
-          ))}
-          <div className="row-actions">
-            <button className="btn" onClick={playAll}>▶ Odtwórz całość</button>
-            <button className="btn primary" onClick={finish}>Ukończ</button>
-          </div>
+          <p className="hint">Dotknij słowa, żeby zobaczyć tłumaczenie. „Dalej” odsłania i czyta następne zdanie.</p>
+          <p className="story-text">{story.sentences.slice(0, revealed).map(renderSentence)}</p>
         </div>
       )}
     </AppShell>

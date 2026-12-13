@@ -5,8 +5,15 @@ export async function getProgress() {
   return res.data
 }
 
-export async function saveProgress(courseId, lessonId, completed, accuracy) {
-  const res = await apiClient.put('/progress', { courseId, lessonId, completed, accuracy })
+/** restored - wpis z pliku z kopia postepu (nie zalicza dzisiejszego dnia do pasma nauki). */
+export async function saveProgress(courseId, lessonId, completed, accuracy, restored = false) {
+  const res = await apiClient.put('/progress', { courseId, lessonId, completed, accuracy, restored })
+  return res.data
+}
+
+/** Pasmo nauki: { streak, freezes, maxFreezes, nextFreezeIn, minCards, week: [{ date, state }] }. */
+export async function getStreak() {
+  const res = await apiClient.get('/streak')
   return res.data
 }
 

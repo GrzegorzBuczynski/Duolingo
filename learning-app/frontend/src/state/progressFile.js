@@ -22,7 +22,7 @@ export async function applyImport(data) {
       )
   for (const p of entries) {
     if (p.courseId && p.lessonId) {
-      await saveProgress(p.courseId, p.lessonId, Boolean(p.completed), Number(p.accuracy) || 0)
+      await saveProgress(p.courseId, p.lessonId, Boolean(p.completed), Number(p.accuracy) || 0, true)
     }
   }
 }

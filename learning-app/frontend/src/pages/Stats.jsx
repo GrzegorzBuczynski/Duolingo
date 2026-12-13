@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { TRACKS, getCourseStats } from '../api/flashcardsApi'
 import { flatLessons, isStoryItem, lastCourseId, subgroups, useCourses, useLessonProgress } from '../state/courses'
+import StreakCard from '../components/stats/StreakCard'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import { loadCapacity } from '../state/settings'
@@ -86,6 +87,7 @@ export default function Stats() {
   return (
     <AppShell topbar={<PageBar title="Postęp" />}>
       {error && <p className="error-text">{error}</p>}
+      <StreakCard />
       {!courses && !error && <p className="empty">Ładowanie...</p>}
       {course && <Summary course={course} progress={progress} cards={cards} typing={typing} />}
     </AppShell>

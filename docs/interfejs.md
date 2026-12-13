@@ -34,7 +34,7 @@ Lista talii (/c/:kurs/decks?mode=…)   ← „Fiszki|Pary|Wpisywanie” + Wró�
  ├─ wpisywanie (/decks/:talia/type)
  └─ wyrzucone  (/decks/:talia/excluded)
 Logowanie (/login) — bez sesji każda strona prowadzi tutaj (`components/layout/AuthGate.jsx`)
-Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → Ustawienia (/profile/settings)
+Postęp (/stats) — pasmo nauki z widokiem tygodnia + kilka zdań o aktualnym kursie · Profil (/profile) → Ustawienia (/profile/settings)
 ```
 
 ## Ścieżka
@@ -110,9 +110,12 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 
 ## Opowieści i Słuchanie
 
-- **Opowieść:** zdania w języku nauki, każde w ramce z ▶ (czyta zdanie) i „Tłumaczenie”. Dotknięcie słowa →
-  dymek z tłumaczeniem + nagranie słowa (🔊 w dymku powtarza); dotknięcie poza dymkiem go zwija. Na dole
-  „Odtwórz całość” i „Ukończ” (zapisuje przesłuchanie, ✓ na liście). Kod: `pages/StoryReader.jsx`.
+- **Opowieść:** jeden ciągły tekst; zdania odsłaniają się po kolei (pierwsze czytane po wejściu, „Dalej” odsłania
+  i czyta następne). Na końcu każdego zdania małe kwadratowe przyciski: ▶ (czyta zdanie) i tłumaczenie (całe zdanie
+  w dymku). Dotknięcie słowa → dymek z tłumaczeniem + nagranie słowa (🔊 w dymku powtarza); dotknięcie poza dymkiem
+  go zwija. Pasek przy dolnej krawędzi jest zawsze widoczny (`AppShell footer`), przewija się tylko tekst:
+  „Przeczytaj całość” / „Zatrzymaj” i „Dalej”, a po ostatnim zdaniu „Ukończ” (zapisuje przesłuchanie, ✓ na liście).
+  Kod: `pages/StoryReader.jsx`.
 - **Słuchanie:** po wejściu gra zdanie; „🔊 Odtwórz”, „🐢 Wolniej”; kafelki słów (użyty zostaje jako blady ślad,
   dotknięcie ułożonego zwraca go). Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
 - Dźwięk: nagranie z `tools/tts.js`, a bez nagrania synteza mowy przeglądarki (`utils/speech.js`).
@@ -136,6 +139,12 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 - Kod: `pages/Login.jsx`, `api/authApi.js`, `api/client.js` (CSRF i przekierowanie na 401).
 
 ## Postęp
+
+**Pasmo nauki** (wszystkie kursy razem, `components/stats/StreakCard.jsx`): dni z rzędu, bieżący tydzień (✓ nauka,
+❄️ dzień uratowany) i zamrożenia. Dzień zalicza ukończona lekcja, opowieść, słuchanie albo 10 odpowiedzi na kartach.
+Co 7 dni pasma jedno zamrożenie (najwyżej 2 w zapasie); opuszczony dzień zużywa je sam, bez zamrożenia pasmo spada do 0.
+Dziś bez nauki jeszcze niczego nie psuje. Reset kursu nie zmienia pasma; wczytanie kopii postępu z pliku nie zalicza dnia.
+Reguły i liczby: `gamification/StreakCalculator`, `StreakService.MIN_CARDS`.
 
 Tylko aktualny kurs (ostatnio wybrany na Nauce/Ścieżce), kilka zdań: umiesz (kontener 4 Fiszek), potrafisz
 wpisać (kontener 4 Wpisywania), w trakcie nauki (kontenery 1–3), nowe, przesłuchane opowieści, lekcje ścieżki.

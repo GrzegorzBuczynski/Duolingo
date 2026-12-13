@@ -66,11 +66,12 @@ przez nginx z cache i migracje bazy.
 | `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, kolektory, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
 | `flashcards/` | `BoxPolicy` (reguły), `RoundPlanner` (plan przebiegu), serwisy sesji/odpowiedzi/statystyk, `FlashcardController`; encje `FlashcardState`, `DeckProgress` |
 | `progress/` | postęp lekcji (upsert w `ProgressService`) |
+| `gamification/` | pasmo nauki: `ActivityRepository` (tabela `activity_days`, wiersz na dzień), `StreakCalculator` (pasmo i zamrożenia wyliczane z dni), `StreakController` |
 | `user/` | `User` (hasło BCrypt, rola `OWNER`/`USER`), `CurrentUser` (konto z sesji), `UserController` |
 | `auth/` | `SecurityConfig` (sesja + CSRF dla SPA), `AuthController` (`/api/auth/*`: status, login, register, logout, media), `AuthService` (rejestracja, przejęcie konta demo), `InviteService`/`InviteController` (kody zaproszeń: SHA-256 w bazie, zużycie warunkowym UPDATE w transakcji rejestracji, przełącznik w `app_settings`), `LoginAttempts` (też zgadywanie kodów) |
 | `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
 
-Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`),
+Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`, V7 logowanie, V8 ustawienia, V9 zaproszenia, V10 dni aktywności),
 Hibernate `validate`.
 
 ### Treść (`backend/src/main/resources/content`)
@@ -107,6 +108,7 @@ DELETE /api/invites/{id}                           → unieważnienie niewykorzy
 GET    /api/invites/settings | PUT {inviteRequired} → przełącznik „rejestracja tylko z kodem”
 GET    /api/progress | PUT                         → postęp lekcji
 DELETE /api/progress/{courseId}                    → reset całego postępu w kursie (lekcje + fiszki/pary/wpisywanie)
+GET    /api/streak                                 → pasmo nauki, zamrożenia i bieżący tydzień
 /api/flashcards/...                                → patrz fiszki.md#api
 ```
 

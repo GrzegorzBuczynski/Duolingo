@@ -8,6 +8,7 @@ import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 
 import com.mojelingo.content.ContentService;
+import com.mojelingo.gamification.StreakService;
 import com.mojelingo.user.User;
 
 /** Zmiany stanu fiszki (wspolnego dla kursu): odpowiedz, wyrzucenie z nauki, przywrocenie. */
@@ -17,13 +18,15 @@ public class FlashcardService {
     private final ContentService contentService;
     private final FlashcardStateRepository stateRepository;
     private final DeckProgressRepository progressRepository;
+    private final StreakService streakService;
     private final Clock clock;
 
     public FlashcardService(ContentService contentService, FlashcardStateRepository stateRepository,
-            DeckProgressRepository progressRepository, Clock clock) {
+            DeckProgressRepository progressRepository, StreakService streakService, Clock clock) {
         this.contentService = contentService;
         this.stateRepository = stateRepository;
         this.progressRepository = progressRepository;
+        this.streakService = streakService;
         this.clock = clock;
     }
 
@@ -42,6 +45,7 @@ public class FlashcardService {
         state.setDeckId(deckId);
         state.setLastRound(round);
         state.setLastReviewedAt(clock.instant());
+        streakService.recordCard(user);
         return FlashcardAnswerDto.of(stateRepository.save(state));
     }
 
