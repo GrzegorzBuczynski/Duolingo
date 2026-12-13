@@ -89,14 +89,14 @@ final class LevelPath {
                 levelStories.forEach(s -> items.add(new LessonSummary(s.id(), s.title(), null, STORY)));
             }
             if (!items.isEmpty()) {
-                units.add(new UnitDto(col.id(), col.level() + " · " + col.title(), List.copyOf(items)));
+                units.add(new UnitDto(col.id(), col.level() + " · " + col.title(), col.level(), List.copyOf(items)));
             }
         }
         // opowiesci poziomow bez kolektora - osobny dzial
         storiesByLevel.entrySet().stream()
                 .sorted(Comparator.comparingInt(e -> Levels.rank(e.getKey())))
                 .forEach(e -> units.add(new UnitDto(courseId + "-opowiesci-" + e.getKey().toLowerCase(),
-                        e.getKey() + " · Opowieści",
+                        e.getKey() + " · Opowieści", e.getKey(),
                         e.getValue().stream().map(s -> new LessonSummary(s.id(), s.title(), null, STORY)).toList())));
         return new Result(List.copyOf(units), Map.copyOf(lessons));
     }
@@ -116,10 +116,16 @@ final class LevelPath {
             if (group.size() >= 2) {
                 out.add(new QuestionDto("matching", "Dopasuj pary", null, null, null,
                         group.stream().map(c -> List.of(c.front(), c.back())).toList(), null, null, null, null, null,
-                        group.stream().map(c -> Arrays.asList(c.audioFront(), c.audioBack())).toList()));
+                        group.stream().map(c -> Arrays.asList(c.audioFront(), c.audioBack())).toList(), null));
             }
         }
         List<String> allBacks = deck.cards().stream().map(CardDto::back).distinct().toList();
+        Map<String, String> backAudio = new HashMap<>(); // tyl -> nagranie (pierwsza karta z tym tylem)
+        deck.cards().forEach(c -> {
+            if (c.audioBack() != null) {
+                backAudio.putIfAbsent(c.back(), c.audioBack());
+            }
+        });
         for (CardDto card : order) {
             List<String> wrong = new ArrayList<>(allBacks);
             wrong.remove(card.back());
@@ -131,15 +137,16 @@ final class LevelPath {
             options.add(card.back());
             Collections.shuffle(options, random);
             out.add(new QuestionDto("multiple_choice", "Jak jest '" + card.front() + "'?", options,
-                    JSON.textNode(card.back()), null, null, null, null, null, null, null, null));
+                    JSON.textNode(card.back()), null, null, null, null, null, null, null, null,
+                    options.stream().map(backAudio::get).toList()));
         }
         for (CardDto card : order.subList(0, Math.min(TYPING, order.size()))) {
             out.add(new QuestionDto("typing", card.front(), null, answers(card.back()), null, null, null, null,
-                    "Przetłumacz", null, null, null));
+                    "Przetłumacz", null, null, null, null));
         }
         order.stream().skip(TYPING).filter(c -> c.audioBack() != null).findFirst()
                 .ifPresent(c -> out.add(new QuestionDto("listening", "Odsłuchaj i wpisz, co słyszysz", null,
-                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null)));
+                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null, null)));
         return new LessonDto(lesson.title(), List.copyOf(out));
     }
 

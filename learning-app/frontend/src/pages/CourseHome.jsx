@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { getCourseStats } from '../api/flashcardsApi'
 import { flatLessons, nextLesson, pathItemRoute, subgroups, useLessonProgress } from '../state/courses'
+import { rememberPathItem } from '../state/pathView'
 import { loadCapacity } from '../state/settings'
 import CoursePage from '../components/layout/CoursePage'
 import ActivityTile from '../components/course/ActivityTile'
@@ -83,7 +84,10 @@ function CourseHomeContent({ course }) {
       <ContinuePath
         course={course}
         progress={progress}
-        onStart={(lesson) => navigate(...pathItemRoute(course.id, lesson))}
+        onStart={(lesson) => {
+          rememberPathItem(course, lesson.id)
+          navigate(...pathItemRoute(course.id, lesson))
+        }}
         onOpenPath={() => navigate(`/c/${course.id}/path`)}
       />
       {(hasDecks || stories.length > 0) && (

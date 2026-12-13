@@ -57,6 +57,7 @@ class LevelPathTest {
 
         List<String> units = r.units().stream().map(UnitDto::title).toList();
         assertEquals(List.of("A1 · Podstawy", "A2 · Rozszerzenie", "B1 · Opowieści"), units);
+        assertEquals(List.of("A1", "A2", "B1"), r.units().stream().map(UnitDto::level).toList());
 
         List<String> a1 = r.units().get(0).lessons().stream().map(LessonSummary::id).toList();
         // 9 kart -> 2 lekcje (4 + 5), 3 karty -> 1 lekcja, na koncu opowiesc A1
@@ -92,6 +93,8 @@ class LevelPathTest {
             if (q.type().equals("multiple_choice")) {
                 assertEquals(4, q.options().stream().distinct().count());
                 assertTrue(q.options().contains(q.correct().asText()));
+                assertEquals(4, q.optionAudio().size());
+                assertTrue(q.optionAudio().stream().allMatch(a -> a.startsWith("/media/fr/tts/")));
             }
             if (q.type().equals("matching")) {
                 assertEquals(q.pairs().size(), q.pairAudio().size());

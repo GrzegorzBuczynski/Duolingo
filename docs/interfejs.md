@@ -44,6 +44,15 @@ przez backend z kolektorów z polem `level` (`content/LevelPath.java`): dział �
 lekcje = kolejne porcje ok. 8 słów z podgrup kolektora (ID `<talia>~<n>`), na końcu działu opowieści tego poziomu (📖,
 otwierają czytanie). Pytania lekcji generowane z jej kart przy każdym otwarciu: pary, wybór tłumaczenia każdego
 słowa, wpisywanie (2), słuchanie (1, nagranie karty). Po lekcji „Następna lekcja” / „Następna: opowieść”.
+Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`optionAudio`, `pairAudio`).
+
+- **Poziom:** chip po prawej w linii wyboru kursu (np. „A1 ▾”) → arkusz poziomów jak lista kursów (nazwa z działów,
+  „ukończone X z Y lekcji”); widać tylko działy wybranego poziomu (`unit.level`; działy z plików mają `level`
+  w `course.json`). Kurs bez poziomów (programowanie) — bez chipa, cała ścieżka.
+- **Dowolna kolejność:** każda lekcja jest otwarta; ▶ = pierwsza nieukończona w poziomie (podpowiedź).
+- **Ostatnia lekcja:** otwarcie lekcji (ze Ścieżki, „Kontynuuj” na Nauce, „Następna lekcja”) zapamiętuje ją i jej
+  poziom; wejście na Ścieżkę pokazuje ten poziom i przewija do niej (wyróżniony podpis). Zapis: `state/pathView.js`,
+  na koncie razem z ustawieniami (`path` w dokumencie preferencji).
 
 ## Lista talii
 
@@ -149,6 +158,7 @@ a każda zmiana ustawień lub przypięć wysyła całość na konto (z opóźnie
 | `mojelingo_pinned_decks_v3` | przypięte talie `{kurs: [id talii]}`; starsze klucze (`_v2`, bez wersji) są migrowane z dopisanymi kolektorami |
 | `mojelingo_last_course` | ostatni kurs (rezerwa, gdy serwer nie odpowie) |
 | `mojelingo_prefs_user` | czyje ustawienia są w kopii (nazwa konta) |
+| `mojelingo_path` | Ścieżka: wybrany poziom i ostatnia lekcja `{kurs: {level, last}}` (kopia konta) |
 
 Postęp nauki (kontenery, przebiegi, lekcje) i ostatni kurs są w bazie na serwerze.
 

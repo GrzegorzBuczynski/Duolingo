@@ -149,6 +149,21 @@ button {
   font-size: 15px;
 }
 
+.topbar-end {
+  margin-left: auto;
+  flex: none;
+}
+
+.level-chip {
+  font-weight: 800;
+}
+
+.course-row-icon.level-code {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
 .course-chip-icon {
   font-size: 18px;
 }
@@ -617,9 +632,10 @@ button {
   box-shadow: 0 0 0 5px var(--primary-soft), 0 4px 0 var(--primary-dark);
 }
 
-.path-node.locked {
-  opacity: 0.45;
-  cursor: default;
+/* Ostatnio wybrana lekcja - na nia przewija sie widok po wejsciu na Sciezke */
+.path-node.last .path-label {
+  color: var(--primary-dark);
+  font-weight: 800;
 }
 
 .path-label {

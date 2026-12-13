@@ -18,7 +18,7 @@ z poziomami (Podstawy A1, Rozszerzenie A2, Więcej słów B1), **ścieżki z eta
 (`content/LevelPath.java`), opowieści z poziomem (FR 10, EN/ES po 2) i Słuchanie, konta i logowanie (V7),
 ustawienia na koncie (V8), reset postępu kursu, PWA, produkcja w Dockerze (RPi/VPS, `docs/wdrozenie.md`),
 własne nagrania wszystkich kursów (FR/ES — Piper, EN — Windows; `tools/tts.js`).
-Lista zadań właściciela: `rzeczy do zrobienia`; braki treści do zlecenia: [`docs/tracker.md`](docs/tracker.md).
+Lista zadań właściciela: `ToDo` (katalog główny, poza gitem); braki treści do zlecenia: [`docs/tracker.md`](docs/tracker.md).
 
 ## Twarde zasady (złamanie = zepsute dane albo „nie działa”)
 

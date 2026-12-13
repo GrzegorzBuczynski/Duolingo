@@ -4,6 +4,7 @@ import { useBack } from '../hooks/useBack'
 import { getLesson } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
 import { flatLessons, pathItemRoute, useCourse } from '../state/courses'
+import { rememberPathItem } from '../state/pathView'
 import { loadQuizTypes } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
@@ -21,6 +22,11 @@ export default function Lesson() {
   const next = useMemo(() => {
     const lessons = course ? flatLessons(course) : []
     return lessons[lessons.findIndex((l) => l.id === lessonId) + 1] ?? null
+  }, [course, lessonId])
+
+  // Ostatnio wybrana pozycja sciezki - po powrocie na Sciezke widok przewija sie do niej
+  useEffect(() => {
+    if (course) rememberPathItem(course, lessonId)
   }, [course, lessonId])
 
   useEffect(() => {
@@ -60,6 +66,7 @@ export default function Lesson() {
           onComplete={save}
           restartLabel={next ? (next.kind === 'story' ? 'Następna: opowieść' : 'Następna lekcja') : 'Powtórz lekcję'}
           onRestart={next ? () => {
+            if (course) rememberPathItem(course, next.id)
             const [to, opts] = pathItemRoute(courseId, next)
             navigate(to, { ...opts, replace: true })
           } : undefined}
