@@ -4,6 +4,7 @@ import { getUserMe } from '../api/userApi'
 import { logout } from '../api/authApi'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
+import InstallApp from '../components/layout/InstallApp'
 
 export default function Profile() {
   const [me, setMe] = useState(null)
@@ -34,6 +35,12 @@ export default function Profile() {
             <span className="chev" aria-hidden="true">›</span>
           </Link>
         </nav>
+        <section className="settings-group">
+          <h2>Aplikacja na pulpicie</h2>
+          <div className="install-box">
+            <InstallApp />
+          </div>
+        </section>
         <button className="btn" onClick={signOut}>Wyloguj</button>
       </div>
     </AppShell>

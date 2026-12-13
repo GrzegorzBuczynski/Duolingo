@@ -30,7 +30,7 @@ export default function InstallApp() {
   return (
     <p className="hint">
       {window.isSecureContext
-        ? 'Przeglądarka nie proponuje teraz instalacji. W Chrome lub Edge użyj menu ⋮ → „Zainstaluj aplikację” albo „Dodaj do ekranu głównego”.'
+        ? 'Przeglądarka nie proponuje teraz instalacji. W Chrome, Edge lub Brave użyj menu (⋮ albo ≡) → „Zainstaluj MojeLingo” / „Zainstaluj aplikację”, na telefonie „Dodaj do ekranu głównego”.'
         : 'Instalacja wymaga połączenia przez HTTPS (adres zaczynający się od https://) albo localhost.'}
     </p>
   )

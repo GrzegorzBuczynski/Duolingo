@@ -104,6 +104,9 @@ Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → U
   ekran startuje od zakładania konta z zaznaczonym „Przejmij dotychczasowe postępy” — konto przejmuje dane
   i zostaje właścicielem. Błędy z serwera pokazywane pod polami.
 - Sesja trwa 30 dni; wygasła sesja (401) przenosi na `/login`. „Wyloguj” w Profilu.
+- Profil › „Aplikacja na pulpicie”: instalacja PWA (ikona na pulpicie / ekranie głównym, okno bez paska adresu) —
+  przycisk w Chrome/Edge/Brave na Androidzie i Windows, instrukcja dla iOS; wymaga HTTPS albo localhost
+  (`components/layout/InstallApp.jsx`, `state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`).
 - Kod: `pages/Login.jsx`, `api/authApi.js`, `api/client.js` (CSRF i przekierowanie na 401).
 
 ## Postęp
@@ -120,7 +123,6 @@ Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 | Maksimum kontenera 1 | 20 (1–100) | do ilu kart kontener 1 jest dopełniany nowymi na starcie przebiegu; − / + co 5 albo wpisanie wartości |
 | Następna karta pokazuje stronę, którą oglądałeś | wył. | po odpowiedzi kolejna karta nie wraca do przodu |
 | Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
-| Aplikacja na ekranie głównym | — | instalacja PWA: przycisk (Chrome/Edge na Androidzie i Windows), instrukcja dla iOS; wymaga HTTPS albo localhost (`state/install.js`, `public/manifest.webmanifest`, `public/sw.js`, ikony: `tools/icons.ps1`) |
 | Dane: Eksport / Import / Reset postępu kursu | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem — tylko bieżący kurs (wybrany na Nauce/Ścieżce): lekcje, opowieści, fiszki, pary, wpisywanie, wyrzucone karty |
 
 ## Co jest zapisywane w przeglądarce
