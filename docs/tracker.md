@@ -8,10 +8,10 @@
 
 | Kurs | Słowa | Opowieści (etap 10 / cel 100) | Nagrania kart | Lekcje ścieżki |
 |---|---|---|---|---|
-| Angielski (`english`) | 1876 | 2 | 1876/1876 | 356 |
+| Angielski (`english`) | 1876 | 10 | 1876/1876 | 356 |
 | Angielski z hiszpańskiego (`en_es`) | 1327 | 0 | 1327/1327 | 258 |
 | Angielski z francuskiego (`en_fr`) | 1327 | 0 | 1327/1327 | 258 |
-| Hiszpański (`es_pl`) | 1310 | 2 | 1310/1310 | 253 |
+| Hiszpański (`es_pl`) | 1310 | 10 | 1310/1310 | 253 |
 | Francuski (`fr_pl`) | 1317 | 10 | 1317/1317 | 255 |
 | Francuski z hiszpańskiego (`fr_es`) | 1297 | 0 | 1297/1297 | 252 |
 | Hiszpański z francuskiego (`es_fr`) | 1297 | 0 | 1297/1297 | 252 |
@@ -22,8 +22,8 @@ pl → en; kart w kursie: 1876.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 834 / 1000 | 2 / 5 |
-| A2 | 315 / 1000 | 0 / 5 |
+| A1 | 834 / 1000 | 5 / 5 |
+| A2 | 315 / 1000 | 5 / 5 |
 | B1 | 692 / 1000 | 0 / 0 |
 | B2 | 35 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
@@ -33,6 +33,14 @@ Opowieści:
 
 - A1 · Poranek Toma — 6 zdań
 - A1 · W sklepie — 6 zdań
+- A1 · Mój pokój — 8 zdań
+- A1 · W parku — 8 zdań
+- A1 · Nowa koleżanka — 8 zdań
+- A2 · Wakacje w Londynie — 10 zdań
+- A2 · Zgubiony portfel — 10 zdań
+- A2 · Przyjęcie urodzinowe — 9 zdań
+- A2 · Pierwszy dzień w pracy — 10 zdań
+- A2 · Wizyta u dentysty — 10 zdań
 
 ## Angielski z hiszpańskiego (`en_es`)
 
@@ -66,8 +74,8 @@ pl → es; kart w kursie: 1310.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 817 / 1000 | 2 / 5 |
-| A2 | 311 / 1000 | 0 / 5 |
+| A1 | 817 / 1000 | 5 / 5 |
+| A2 | 311 / 1000 | 5 / 5 |
 | B1 | 148 / 1000 | 0 / 0 |
 | B2 | 34 / 1000 | 0 / 0 |
 | C1 | 0 / 1000 | 0 / 0 |
@@ -77,6 +85,14 @@ Opowieści:
 
 - A1 · Moja rodzina — 6 zdań
 - A1 · W kawiarni — 6 zdań
+- A1 · Nowe mieszkanie — 8 zdań
+- A1 · Na plaży — 8 zdań
+- A1 · Mój pies — 8 zdań
+- A2 · Wycieczka do Barcelony — 10 zdań
+- A2 · Mecz piłki nożnej — 10 zdań
+- A2 · Gotujemy paellę — 10 zdań
+- A2 · Deszczowy weekend — 10 zdań
+- A2 · U lekarza — 10 zdań
 
 ## Francuski (`fr_pl`)
 
@@ -133,9 +149,7 @@ fr → es; kart w kursie: 1297.
 ## Do zlecenia
 
 - Angielski (`english`): słowa A1 — brakuje 166
-- Angielski (`english`): opowieści A1 — brakuje 3 (etap 10)
 - Angielski (`english`): słowa A2 — brakuje 685
-- Angielski (`english`): opowieści A2 — brakuje 5 (etap 10)
 - Angielski (`english`): słowa B1 — brakuje 308
 - Angielski (`english`): słowa B2 — brakuje 965
 - Angielski (`english`): słowa C1 — brakuje 1000
@@ -157,9 +171,7 @@ fr → es; kart w kursie: 1297.
 - Angielski z francuskiego (`en_fr`): słowa C1 — brakuje 1000
 - Angielski z francuskiego (`en_fr`): słowa C2 — brakuje 1000
 - Hiszpański (`es_pl`): słowa A1 — brakuje 183
-- Hiszpański (`es_pl`): opowieści A1 — brakuje 3 (etap 10)
 - Hiszpański (`es_pl`): słowa A2 — brakuje 689
-- Hiszpański (`es_pl`): opowieści A2 — brakuje 5 (etap 10)
 - Hiszpański (`es_pl`): słowa B1 — brakuje 852
 - Hiszpański (`es_pl`): słowa B2 — brakuje 966
 - Hiszpański (`es_pl`): słowa C1 — brakuje 1000
