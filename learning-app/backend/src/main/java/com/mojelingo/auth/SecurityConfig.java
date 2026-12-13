@@ -30,6 +30,7 @@ public class SecurityConfig {
         http
                 .authorizeHttpRequests(auth -> auth
                         .requestMatchers("/api/auth/**", "/error").permitAll()
+                        .requestMatchers("/api/invites/**").hasRole("OWNER")
                         .requestMatchers("/api/**").authenticated()
                         .anyRequest().denyAll())
                 .csrf(csrf -> csrf

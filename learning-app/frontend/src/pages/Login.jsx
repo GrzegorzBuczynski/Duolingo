@@ -13,6 +13,7 @@ function errorText(error, fallback) {
 /**
  * Logowanie i zakladanie konta. Po sukcesie pelne przeladowanie na "/" - nowa sesja, czyste dane w pamieci.
  * Przy pierwszej rejestracji mozna przejac postepy z konta "demo" (sprzed wprowadzenia logowania).
+ * Gdy wlasciciel wlaczyl wymog kodow (status.inviteRequired) - nowe konto tylko z jednorazowym kodem zaproszenia.
  */
 export default function Login() {
   const [status, setStatus] = useState(null)
@@ -20,6 +21,7 @@ export default function Login() {
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [claimDemo, setClaimDemo] = useState(true)
+  const [inviteCode, setInviteCode] = useState('')
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
 
@@ -40,6 +42,8 @@ export default function Login() {
 
   const registering = mode === 'register'
   const canRegister = status.registrationOpen || status.demoClaimable
+  const takingDemo = Boolean(status.demoClaimable && claimDemo)
+  const needsInvite = registering && status.inviteRequired && !takingDemo
 
   async function submit(e) {
     e.preventDefault()
@@ -50,7 +54,7 @@ export default function Login() {
     }
     setBusy(true)
     try {
-      if (registering) await register(username, password, Boolean(status.demoClaimable && claimDemo))
+      if (registering) await register(username, password, takingDemo, needsInvite ? inviteCode : undefined)
       else await login(username, password)
       window.location.assign('/')
     } catch (err) {
@@ -76,6 +80,14 @@ export default function Login() {
             onChange={(e) => setPassword(e.target.value)} />
           {registering && <small className="hint">Co najmniej {MIN_PASSWORD} znaków.</small>}
         </label>
+        {needsInvite && (
+          <label className="auth-field">
+            <span>Kod zaproszenia</span>
+            <input className="text-input" value={inviteCode} required autoComplete="off" autoCapitalize="characters"
+              spellCheck={false} placeholder="XXXX-XXXX-XXXX" onChange={(e) => setInviteCode(e.target.value)} />
+            <small className="hint">Jednorazowy kod od właściciela aplikacji.</small>
+          </label>
+        )}
         {registering && status.demoClaimable && (
           <label className="auth-check">
             <input type="checkbox" checked={claimDemo} onChange={(e) => setClaimDemo(e.target.checked)} />

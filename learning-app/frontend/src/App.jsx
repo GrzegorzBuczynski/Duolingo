@@ -13,6 +13,7 @@ import StoryListening from './pages/StoryListening.jsx'
 import Stats from './pages/Stats.jsx'
 import Profile from './pages/Profile.jsx'
 import Settings from './pages/Settings.jsx'
+import InvitesPage from './pages/InvitesPage.jsx'
 import Login from './pages/Login.jsx'
 import AuthGate from './components/layout/AuthGate.jsx'
 
@@ -35,6 +36,7 @@ function App() {
         <Route path="/stats" element={<Stats />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/profile/settings" element={<Settings />} />
+        <Route path="/profile/invites" element={<InvitesPage />} />
       </Route>
       <Route path="/login" element={<Login />} />
       <Route path="*" element={<Navigate to="/" replace />} />

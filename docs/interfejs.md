@@ -122,6 +122,13 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 - `/login`: „Zaloguj się” albo „Załóż konto” (link pod przyciskiem). Gdy istnieje konto sprzed logowania (demo),
   ekran startuje od zakładania konta z zaznaczonym „Przejmij dotychczasowe postępy” — konto przejmuje dane
   i zostaje właścicielem. Błędy z serwera pokazywane pod polami.
+- **Kody zaproszeń:** gdy właściciel włączy „Nowe konta tylko z kodem zaproszenia”, formularz zakładania konta ma pole
+  „Kod zaproszenia” (`status.inviteRequired`). Kod jest jednorazowy (`XXXX-XXXX-XXXX`, wielkość liter, spacje i minusy
+  bez znaczenia) i zużywa się razem z założeniem konta. Nie dotyczy pierwszego konta czystej instalacji ani przejęcia
+  konta demo. Po 5 złych kodach z jednego adresu — minuta blokady.
+- Profil › „Kody zaproszeń” (tylko właściciel, `pages/InvitesPage.jsx`): przełącznik wymogu kodu (domyślnie wyłączony),
+  generator (ile, ważność w dniach — puste = bez terminu, notatka „dla kogo”), nowe kody widoczne **tylko raz** (Kopiuj),
+  lista kodów (początek kodu, status: aktywny / wykorzystany przez… / wygasł / unieważniony) i „Unieważnij”.
 - Sesja trwa 30 dni; wygasła sesja (401) przenosi na `/login`. „Wyloguj” w Profilu.
 - Profil › „Aplikacja na pulpicie”: instalacja PWA (ikona na pulpicie / ekranie głównym, okno bez paska adresu) —
   przycisk w Chrome/Edge/Brave na Androidzie i Windows, instrukcja dla iOS; wymaga HTTPS albo localhost

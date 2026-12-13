@@ -1,5 +1,8 @@
 server:
   port: 8080
+  # Adres klienta z X-Forwarded-For od nginx (tylko od adresow wewnetrznych - sieci Dockera); blokady prob
+  # (logowanie, kody zaproszen) licza sie per klient, a nie dla calego proxy
+  forward-headers-strategy: native
   servlet:
     session:
       # Logowanie trzyma 30 dni (aplikacja do codziennej nauki); ciasteczko httpOnly, bez dostepu z JS
@@ -40,5 +43,9 @@ app:
   auth:
     # Zakladanie kont z ekranu logowania; na publicznym serwerze mozna wylaczyc (APP_REGISTRATION_OPEN=false)
     registration-open: ${APP_REGISTRATION_OPEN:true}
+    # Nowe konto tylko z jednorazowym kodem zaproszenia (wlasciciel generuje je w Profilu); nie dotyczy pierwszego
+    # konta czystej instalacji i przejecia konta demo. Wartosc startowa - wlasciciel przelacza to w aplikacji
+    # (Profil > Kody zaproszen) i jego wybor ma pierwszenstwo.
+    invite-required: ${APP_INVITE_REQUIRED:false}
     # Pierwsza rejestracja moze przejac konto "demo" (postep sprzed logowania) - staje sie wlascicielem (OWNER)
     claim-demo: ${APP_CLAIM_DEMO:true}

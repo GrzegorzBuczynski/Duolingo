@@ -10,7 +10,7 @@
 | Plik | Rola |
 |---|---|
 | `learning-app/infra/docker-compose.yml` | stos produkcyjny: `frontend` (nginx), `backend`, `db`, `caddy` (profil `https`); `restart: unless-stopped` |
-| `learning-app/infra/.env.example` | wzór ustawień (`POSTGRES_*`, `HTTP_PORT`, `APP_REGISTRATION_OPEN`, `SESSION_COOKIE_SECURE`, `JAVA_OPTS`, `SITE_ADDRESS`, `CADDY_TLS`) |
+| `learning-app/infra/.env.example` | wzór ustawień (`POSTGRES_*`, `HTTP_PORT`, `APP_REGISTRATION_OPEN`, `APP_INVITE_REQUIRED`, `SESSION_COOKIE_SECURE`, `JAVA_OPTS`, `SITE_ADDRESS`, `CADDY_TLS`) |
 | `learning-app/infra/caddy/Caddyfile` | HTTPS: domena (Let's Encrypt) albo sieć lokalna (`tls internal`) |
 | `learning-app/infra/rpi/` | `mojelingo.service`, `mojelingo-backup.service/.timer`, `install.sh` |
 | `Makefile` | `make deploy`, `make backup`, `make restore FILE=… CONFIRM=tak`, `make logs`, `make ps` (z `HTTPS=1` — profil https) |
@@ -58,7 +58,8 @@ więc Caddy wystawia własny:
 3. W `infra/.env`: `SITE_ADDRESS=twoja.domena.pl`, `CADDY_TLS=` (puste), `HTTP_PORT=127.0.0.1:8081`,
    `SESSION_COOKIE_SECURE=true`; po założeniu swoich kont `APP_REGISTRATION_OPEN=false`.
 4. `make deploy HTTPS=1` — Caddy sam pobierze certyfikat Let's Encrypt.
-5. Na czystej instalacji **pierwsze założone konto zostaje właścicielem** — załóż je od razu.
+5. Na czystej instalacji **pierwsze założone konto zostaje właścicielem** — załóż je od razu. Potem w Profilu ›
+   „Kody zaproszeń” włącz „Nowe konta tylko z kodem zaproszenia” i rozdawaj jednorazowe kody (zamiast wyłączać rejestrację).
 6. Kopie: usługa z `infra/rpi/` działa też na VPS (systemd), albo `make backup` z crona; kopie trzymaj też poza serwerem.
 
 ## Uwagi

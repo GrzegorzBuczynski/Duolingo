@@ -25,7 +25,7 @@ public class UserService {
 
     @Transactional(readOnly = true)
     public UserMeDto me(User user) {
-        return new UserMeDto(user.getUsername(), user.getLastCourseId(), startedCourses(user));
+        return new UserMeDto(user.getUsername(), user.getLastCourseId(), startedCourses(user), user.getRole());
     }
 
     @Transactional

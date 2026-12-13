@@ -1723,6 +1723,66 @@ button.box-btn:not(:disabled):hover {
   padding: 0;
 }
 
+/* Kody zaproszen (wlasciciel) */
+.invite-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 10px;
+  padding: 0 14px 12px;
+}
+
+.invite-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.invite-form .text-input {
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.invite-form .invite-note,
+.invite-form .btn {
+  grid-column: 1 / -1;
+}
+
+.invite-fresh {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+}
+
+.invite-code {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.invite-code code,
+.invite-row code {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.invite-row {
+  cursor: default;
+}
+
+.invite-row.used,
+.invite-row.expired,
+.invite-row.revoked {
+  opacity: 0.6;
+}
+
 .setting {
   display: flex;
   align-items: center;

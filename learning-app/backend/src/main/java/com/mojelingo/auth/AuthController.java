@@ -23,6 +23,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.server.ResponseStatusException;
 
+import com.mojelingo.user.Role;
 import com.mojelingo.user.User;
 import com.mojelingo.user.UserMeDto;
 
@@ -44,10 +45,11 @@ public class AuthController {
     public record Credentials(String username, String password) {
     }
 
-    public record RegisterRequest(String username, String password, boolean claimDemo) {
+    public record RegisterRequest(String username, String password, boolean claimDemo, String inviteCode) {
     }
 
-    public record AuthStatus(String username, boolean registrationOpen, boolean demoClaimable) {
+    public record AuthStatus(String username, boolean registrationOpen, boolean demoClaimable,
+            boolean inviteRequired) {
     }
 
     private final AuthService authService;
@@ -71,7 +73,7 @@ public class AuthController {
     public AuthStatus status() {
         Authentication auth = current();
         return new AuthStatus(auth == null ? null : auth.getName(), authService.registrationOpen(),
-                authService.demoClaimable());
+                authService.demoClaimable(), authService.inviteRequired());
     }
 
     @PostMapping("/login")
@@ -92,17 +94,30 @@ public class AuthController {
         }
         attempts.succeeded(username);
         startSession(auth, request, response);
-        return new UserMeDto(auth.getName(), null, List.of());
+        boolean owner = auth.getAuthorities().stream().anyMatch(a -> "ROLE_OWNER".equals(a.getAuthority()));
+        return new UserMeDto(auth.getName(), null, List.of(), owner ? Role.OWNER : Role.USER);
     }
 
     @PostMapping("/register")
     public UserMeDto register(@RequestBody RegisterRequest body, HttpServletRequest request,
             HttpServletResponse response) {
-        User user = authService.register(body.username(), body.password(), body.claimDemo());
+        // zgadywanie kodow: po LoginAttempts.MAX_FAILURES zlych kodach z jednego adresu - blokada rejestracji
+        String key = "invite@" + request.getRemoteAddr();
+        if (attempts.isLocked(key)) {
+            throw new ResponseStatusException(HttpStatus.TOO_MANY_REQUESTS,
+                    "Za dużo nieudanych prób. Spróbuj ponownie za minutę.");
+        }
+        User user;
+        try {
+            user = authService.register(body.username(), body.password(), body.claimDemo(), body.inviteCode());
+        } catch (AuthService.InvalidInviteException e) {
+            attempts.failed(key);
+            throw e;
+        }
         UserDetails details = userDetailsService.loadUserByUsername(user.getUsername());
         startSession(UsernamePasswordAuthenticationToken.authenticated(details, null, details.getAuthorities()),
                 request, response);
-        return new UserMeDto(user.getUsername(), user.getLastCourseId(), List.of());
+        return new UserMeDto(user.getUsername(), user.getLastCourseId(), List.of(), user.getRole());
     }
 
     @PostMapping("/logout")

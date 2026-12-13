@@ -18,7 +18,9 @@ import com.mojelingo.user.UserRepository;
 /**
  * Rejestracja kont. Konto "demo" (sprzed logowania, bez hasla) trzyma postep wlasciciela - pierwsza rejestracja
  * moze je przejac (zmiana nazwy + haslo, rola OWNER), zamiast zakladac puste konto. Na czystej instalacji
- * (zadnego konta) wlascicielem zostaje pierwsze zalozone konto.
+ * (zadnego konta) wlascicielem zostaje pierwsze zalozone konto. Gdy wlasciciel wlaczy wymog kodow
+ * (InviteService.required), kazde inne nowe konto potrzebuje jednorazowego kodu zaproszenia, zuzywanego
+ * w tej samej transakcji co zapis konta.
  */
 @Service
 public class AuthService {
@@ -30,14 +32,16 @@ public class AuthService {
 
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
+    private final InviteService inviteService;
     private final boolean registrationOpen;
     private final boolean claimDemo;
 
-    public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder,
+    public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder, InviteService inviteService,
             @Value("${app.auth.registration-open:true}") boolean registrationOpen,
             @Value("${app.auth.claim-demo:true}") boolean claimDemo) {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
+        this.inviteService = inviteService;
         this.registrationOpen = registrationOpen;
         this.claimDemo = claimDemo;
     }
@@ -46,14 +50,19 @@ public class AuthService {
         return registrationOpen;
     }
 
+    /** Czy zwykla rejestracja wymaga kodu (pierwsze konto czystej instalacji - nie). */
+    public boolean inviteRequired() {
+        return inviteService.required() && userRepository.count() > 0;
+    }
+
     /** Konto demo istnieje, nie ma hasla i przejmowanie jest wlaczone. */
     public boolean demoClaimable() {
         return claimDemo && claimableDemo().isPresent();
     }
 
-    /** Nowe konto albo przejete demo (takeDemo); zwraca zapisane konto. */
+    /** Nowe konto (z kodem zaproszenia inviteCode) albo przejete demo (takeDemo); zwraca zapisane konto. */
     @Transactional
-    public User register(String username, String password, boolean takeDemo) {
+    public User register(String username, String password, boolean takeDemo, String inviteCode) {
         String name = username == null ? "" : username.trim();
         if (!USERNAME.matcher(name).matches()) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST,
@@ -71,11 +80,27 @@ public class AuthService {
         }
         // wlasciciel: kto przejmuje konto demo, a na czystej instalacji (brak kont) - pierwsze konto
         boolean owner = demo.isPresent() || userRepository.count() == 0;
+        boolean needsInvite = !owner && inviteService.required();
+        if (needsInvite && (inviteCode == null || inviteCode.isBlank())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Podaj kod zaproszenia");
+        }
         User user = demo.orElseGet(User::new);
         user.setUsername(name);
         user.setPasswordHash(passwordEncoder.encode(password));
         user.setRole(owner ? Role.OWNER : Role.USER);
-        return userRepository.save(user);
+        User saved = userRepository.save(user);
+        // kod zuzywany po zapisie konta (used_by); zly kod -> wyjatek -> wycofanie calej transakcji, konta nie ma
+        if (needsInvite && !inviteService.consume(inviteCode, saved)) {
+            throw new InvalidInviteException();
+        }
+        return saved;
+    }
+
+    /** Kod zaproszenia nieprawidlowy, wykorzystany, uniewazniony albo wygasly (liczone do blokady prob). */
+    public static class InvalidInviteException extends ResponseStatusException {
+        public InvalidInviteException() {
+            super(HttpStatus.BAD_REQUEST, "Nieprawidłowy, wykorzystany albo wygasły kod zaproszenia");
+        }
     }
 
     private static boolean sameAccount(User a, User b) {

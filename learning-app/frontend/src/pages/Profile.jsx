@@ -34,6 +34,13 @@ export default function Profile() {
             <small>typy zadań, fiszki, eksport danych</small>
             <span className="chev" aria-hidden="true">›</span>
           </Link>
+          {me?.role === 'OWNER' && (
+            <Link className="menu-item" to="/profile/invites">
+              <span>Kody zaproszeń</span>
+              <small>rejestracja tylko z kodem, nowe kody</small>
+              <span className="chev" aria-hidden="true">›</span>
+            </Link>
+          )}
         </nav>
         <section className="settings-group">
           <h2>Aplikacja na pulpicie</h2>

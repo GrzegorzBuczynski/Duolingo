@@ -7,7 +7,10 @@ import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.ArgumentMatchers.eq;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.never;
+import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
 import java.util.Optional;
@@ -27,11 +30,13 @@ class AuthServiceTest {
 
     private final PasswordEncoder encoder = PasswordEncoderFactories.createDelegatingPasswordEncoder();
     private UserRepository repo;
+    private InviteService invites;
     private User demo;
 
     @BeforeEach
     void setUp() {
         repo = mock(UserRepository.class);
+        invites = mock(InviteService.class);
         demo = new User();
         demo.setUsername("demo");
         demo.setRole(Role.OWNER);
@@ -40,8 +45,15 @@ class AuthServiceTest {
         when(repo.count()).thenReturn(1L);
     }
 
+    /** Wymog kodow wylaczony (przelacznik wlasciciela); z wymogiem - withInvites(). */
     private AuthService service(boolean open, boolean claim) {
-        return new AuthService(repo, encoder, open, claim);
+        when(invites.required()).thenReturn(false);
+        return new AuthService(repo, encoder, invites, open, claim);
+    }
+
+    private AuthService withInvites() {
+        when(invites.required()).thenReturn(true);
+        return new AuthService(repo, encoder, invites, true, true);
     }
 
     private static HttpStatus status(Runnable r) {
@@ -54,7 +66,7 @@ class AuthServiceTest {
         AuthService auth = service(true, true);
         assertTrue(auth.demoClaimable());
 
-        User owner = auth.register("grzegorz", "tajne-haslo", true);
+        User owner = auth.register("grzegorz", "tajne-haslo", true, null);
         assertSame(demo, owner);
         assertEquals("grzegorz", owner.getUsername());
         assertEquals(Role.OWNER, owner.getRole());
@@ -68,7 +80,7 @@ class AuthServiceTest {
         AuthService auth = service(true, true);
         assertFalse(auth.demoClaimable());
 
-        User user = auth.register("ktos", "haslo-ktosia", true);
+        User user = auth.register("ktos", "haslo-ktosia", true, null);
         assertNotEquals(demo, user);
         assertEquals(Role.USER, user.getRole());
     }
@@ -76,7 +88,7 @@ class AuthServiceTest {
     @Test
     void withoutClaimNewUserAccount() {
         when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
-        User user = service(true, true).register("anna", "haslo-anny-1", false);
+        User user = service(true, true).register("anna", "haslo-anny-1", false, null);
         assertNotEquals(demo, user);
         assertEquals(Role.USER, user.getRole());
         assertEquals("demo", demo.getUsername());
@@ -87,14 +99,14 @@ class AuthServiceTest {
         when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
         AuthService auth = service(true, false);
         assertFalse(auth.demoClaimable());
-        assertEquals(Role.USER, auth.register("anna", "haslo-anny-1", true).getRole());
+        assertEquals(Role.USER, auth.register("anna", "haslo-anny-1", true, null).getRole());
     }
 
     @Test
     void closedRegistrationStillAllowsDemoClaim() {
-        assertEquals(HttpStatus.FORBIDDEN, status(() -> service(false, true).register("anna", "haslo-anny-1", false)));
+        assertEquals(HttpStatus.FORBIDDEN, status(() -> service(false, true).register("anna", "haslo-anny-1", false, null)));
         when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
-        assertEquals(Role.OWNER, service(false, true).register("grzegorz", "tajne-haslo", true).getRole());
+        assertEquals(Role.OWNER, service(false, true).register("grzegorz", "tajne-haslo", true, null).getRole());
     }
 
     @Test
@@ -102,27 +114,64 @@ class AuthServiceTest {
         User other = new User();
         other.setUsername("anna");
         when(repo.findByUsername("anna")).thenReturn(Optional.of(other));
-        assertEquals(HttpStatus.CONFLICT, status(() -> service(true, true).register("anna", "haslo-anny-1", false)));
+        assertEquals(HttpStatus.CONFLICT, status(() -> service(true, true).register("anna", "haslo-anny-1", false, null)));
     }
 
     @Test
     void claimingDemoMayKeepNameDemo() {
         when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
-        assertSame(demo, service(true, true).register("demo", "nowe-haslo-1", true));
+        assertSame(demo, service(true, true).register("demo", "nowe-haslo-1", true, null));
     }
 
     @Test
     void firstAccountOnFreshInstallIsOwner() {
         when(repo.count()).thenReturn(0L);
-        assertEquals(Role.OWNER, service(true, true).register("admin", "haslo-admina", false).getRole());
+        assertEquals(Role.OWNER, service(true, true).register("admin", "haslo-admina", false, null).getRole());
+    }
+
+    @Test
+    void inviteRequiredForNewAccount() {
+        AuthService auth = withInvites();
+        assertTrue(auth.inviteRequired());
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "haslo-anny-1", false, null)));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "haslo-anny-1", false, "  ")));
+        verify(repo, never()).save(any(User.class));
+    }
+
+    @Test
+    void validInviteIsConsumedForSavedAccount() {
+        when(invites.consume(eq("ABCD-EFGH-JKMN"), any(User.class))).thenReturn(true);
+        User user = withInvites().register("anna", "haslo-anny-1", false, "ABCD-EFGH-JKMN");
+        assertEquals(Role.USER, user.getRole());
+        verify(invites).consume("ABCD-EFGH-JKMN", user);
+    }
+
+    @Test
+    void invalidInviteFailsRegistration() {
+        when(invites.consume(any(), any(User.class))).thenReturn(false);
+        assertThrows(AuthService.InvalidInviteException.class,
+                () -> withInvites().register("anna", "haslo-anny-1", false, "ZLY-KOD"));
+    }
+
+    @Test
+    void firstAccountAndDemoClaimNeedNoInvite() {
+        when(repo.count()).thenReturn(0L);
+        AuthService fresh = withInvites();
+        assertFalse(fresh.inviteRequired());
+        assertEquals(Role.OWNER, fresh.register("admin", "haslo-admina", false, null).getRole());
+
+        when(repo.count()).thenReturn(1L);
+        when(repo.findByUsername("demo")).thenReturn(Optional.of(demo));
+        assertSame(demo, withInvites().register("grzegorz", "tajne-haslo", true, null));
+        verify(invites, never()).consume(any(), any());
     }
 
     @Test
     void validation() {
         AuthService auth = service(true, true);
-        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("ab", "haslo-dlugie", false)));
-        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("zła nazwa", "haslo-dlugie", false)));
-        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "krotkie", false)));
-        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "ą".repeat(37), false)));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("ab", "haslo-dlugie", false, null)));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("zła nazwa", "haslo-dlugie", false, null)));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "krotkie", false, null)));
+        assertEquals(HttpStatus.BAD_REQUEST, status(() -> auth.register("anna", "ą".repeat(37), false, null)));
     }
 }
