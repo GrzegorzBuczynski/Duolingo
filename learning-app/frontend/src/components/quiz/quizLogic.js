@@ -1,7 +1,12 @@
+// Porownanie wpisanej odpowiedzi: bez wielkosci liter, nadmiarowych spacji i koncowej interpunkcji
+export function normalizeTyped(text) {
+  return String(text ?? '').trim().toLowerCase().replace(/\s+/g, ' ').replace(/[.!?]+$/, '')
+}
+
 export function isAnswerCorrect(question, answer) {
   if (question.type === 'multiple_choice') return answer === question.correct
   if (question.type === 'typing' || question.type === 'listening') {
-    return question.correct.includes(String(answer).trim())
+    return question.correct.some((c) => normalizeTyped(c) === normalizeTyped(answer))
   }
   if (question.type === 'word_blocks') {
     return JSON.stringify(answer) === JSON.stringify(question.correct_order)

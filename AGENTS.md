@@ -1,130 +1,47 @@
-# AGENTS.md — instrukcje dla agenta pracującego w tym repo
+# AGENTS.md — start pracy w repo MojeLingo
 
-Projekt: **MojeLingo** — React (Vite) frontend + Spring Boot backend + PostgreSQL, uruchamiany w Dockerze pod WSL.
-Środowisko pracy: Windows (PowerShell) + WSL + Docker Desktop; kod na `/mnt/d` (dysk Windows).
+Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie ich wymaga:
+**spis dokumentacji i „czytaj, gdy…” → [`docs/README.md`](docs/README.md)**.
 
----
+## Projekt w 5 liniach
 
-## 1. Cache Vite — NAJWAŻNIEJSZA PUŁAPKA
+- Aplikacja do nauki języków: ścieżka lekcji, **fiszki** (Leitner: 4 kontenery, przebiegi), **pary**, wpisywanie, audio.
+- Słownictwo jako pojęcia w wielu językach; kurs = para języków (np. francuski z hiszpańskiego).
+- React 18 + Vite (frontend) · Spring Boot 3.5 / Java 21 (backend) · PostgreSQL 15 · nginx (prod, audio).
+- Wszystko w Dockerze **pod WSL**, kod na `/mnt/d`; tryb dev na http://localhost:5173.
+- Właściciel jest dziś jedynym użytkownikiem (konto `demo`); plan: konta i 1000+ użytkowników.
 
-**Objaw:** zmiany w plikach frontendu „nie działają", przeglądarka pokazuje stary kod, F5 nie pomaga.
+## Stan (2026-12-13)
 
-- Projekt leży na `/mnt/d` (dysk Windows) → **zdarzenia zmian plików nie docierają do kontenera**
-  (brak inotify przez granicę Windows→WSL). Vite siedzi na przeterminowanym cache transformów.
-- **F5 nie pomaga** — serwer sam serwuje stary kod. Zanim zaczniesz debugować kod:
+Gotowe: etapy 0–2 (Flyway, nowy UI, nowe fiszki, audio AAC, słownictwo ES/FR, pary języków, przypinanie talii,
+pary z kontenerami). **Wszystko niezacommitowane** na `refactor/frontend-backend-split`.
+Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`](docs/projekt.md#5-plan).
 
-```bash
-docker compose -f learning-app/infra/docker-compose.dev.yml restart frontend
-```
+## Twarde zasady (złamanie = zepsute dane albo „nie działa”)
 
-- **Weryfikacja „co faktycznie serwuje Vite"** (zawsze przed wnioskowaniem o błędzie w kodzie):
+1. **Po zmianie frontendu zrestartuj kontener** — `/mnt/d` nie przekazuje zdarzeń plików do Vite:
+   `docker compose -f learning-app/infra/docker-compose.dev.yml restart frontend`.
+   Sprawdź, co serwuje: `curl -s localhost:5173/src/<plik> | grep <nowy fragment>`.
+2. Po zmianie backendu lub treści: `... restart backend` (~20 s; treść czytana przy starcie).
+3. **Schemat bazy tylko przez Flyway** (nowa migracja `V<n>__opis.sql`; wykonanych nie edytuj).
+4. **ID kart, pojęć i talii są nietykalne** — postęp kluczuje się po nich ([zasady-kodu.md](docs/zasady-kodu.md#identyfikatory-postęp-użytkowników-się-po-nich-kluczuje)).
+5. **Baza = dane właściciela:** testy na osobnej talii, kasowanie tylko po dokładnym `deck_id`, przed migracją dump.
+6. Użytkownik w backendzie tylko z `CurrentUser.require()`; strony frontu tylko przez `AppShell`,
+   pierwsza linia = tytuł + „← Wróć” po prawej; wybór kursu tylko na Nauce i Ścieżce.
+7. Treść: po zmianie talii `node tools/decks.js check`, po zmianie słownictwa
+   `node tools/vocab.js build <zestaw> && node tools/vocab.js check` (z `learning-app/`).
+8. Docker z Git Bash: `MSYS_NO_PATHCONV=1 wsl -e docker ...`; port 8080 tylko w WSL (z Windows: `:5173/api`).
+9. Commit tylko na prośbę właściciela.
 
-```
-GET http://localhost:5173/src/<ścieżka-pliku>   →  sprawdź czy treść zawiera NOWY marker
-```
+## Gdzie szukać (czytaj tylko potrzebne)
 
-  Wydajność porównawcza: sprawdź też `http://localhost:5173/src/index.css` pod kątem nowych reguł CSS.
-
-- Opcja `usePolling: true` w `vite.config.js` rozwiązuje auto-odświeżanie, ale wymaga restartu
-  kontenera — na razie świadomie NIE włączona (decyzja właściciela projektu).
-
-## 2. Tryby uruchomienia — nie mieszaj
-
-| Tryb | Komenda | Adres | Zmiany w kodzie |
-|---|---|---|---|
-| **dev** | `make dev` / `make dev-up` | :5173 | wolumeny — BEZ rebuildu (ale restart kontenera frontendu, patrz §1) |
-| **prod** | `make up` / `make rebuild` | :80 | kod wypiekany w obraz — każda zmiana = `make rebuild` |
-
-- Debugowanie „dlaczego zmiana nie działa" w trybie **prod** nie ma sensu — przełącz na dev.
-- `npm ci` w prod-Dockerfile wymaga **`package-lock.json`** — NIGDY go nie usuwaj;
-  po zmianie zależności generuj przez `npm install` (najlepiej w kontenerze `node:20`).
-
-## 3. Wyścig na starcie (502 Bad Gateway)
-
-- Nginx (prod) wstaje w ~1 s, Spring Boot potrzebuje ~5 s.
-- Pierwsze kliknięcia zaraz po `make up` dadzą 502 — **poczekaj ~10 s** zanim uznasz, że backend padł.
-- Diagnostyka: `docker compose -f learning-app/infra/docker-compose.yml logs backend --tail 40`.
-
-## 4. Architektura frontendu — zasady nienaruszalne
-
-- **Powłoka layoutu istnieje TYLKO w `components/layout/AppShell.jsx`**
-  (kontener + topbar + `#view`). Nigdy nie duplikuj tej struktury w stronach.
-  Nowe strony (`Login`, `Profile`) dostają AppShell — bez wyjątków.
-- **Panele renderowane warunkowo** (JSX `if`/`&&`) — zero klas `.show`/`.hidden`
-  i ręcznego przełączania widoczności przez CSS.
-- **Dane tabów** (`TABS`) tylko w `TabBar.jsx`; **typy pytań** tylko w `state/settings.js`.
-- **Globalny łańcuch szerokości** (nie psuć!): `#root (width:100%) → .container (max-width:400px)
-  → #view (width:100%)`. Pamiętaj: React wstawia `#root` między `body` a aplikację —
-  bez reguły na `#root` kontener kurczy się do szerokości treści (_historyczny bug różnej
-  szerokości zakładek_).
-- **Komponenty dostające dane z API muszą obsłużyć stan „jeszcze nie ma danych"**
-  (async fetch). Guard w rodzicu LUB w komponencie (`if (!course) return <p>Ładowanie...</p>`).
-  Historyczny crash: `LessonTree` na `course.lessons` przy pustym manifeście.
-
-## 5. Backend — zasady
-
-- Jeden pakiet na domenę: `content/`, `progress/`, `user/`. Maks. ~5 metod na klasę.
-- DTO jako rekordy; pola JSON pasują do plików źródłowych (`correct_order`, `lessonTitle`).
-- `LessonSummary.file` ma `@JsonProperty(access = WRITE_ONLY)` — nie wycieka w API.
-- Postęp użytkownika: tabela `progress`, unique `(user_id, course_id, lesson_id)`,
-  upsert w `ProgressService`. Auth/JWT — osobny etap; na razie użytkownik demo
-  (`DemoUserInitializer`, username=`demo`).
-
-## 6. Narzędzia agenta — twarde lekcje z tej sesji
-
-- **`edit_existing_file` bywa zawodny**: 2× wstawił wewnętrzne rozumowanie do pliku
-  (korupcja), 1× zgłosił sukces bez zmiany. **Standard: usuń plik + `create_new_file` od zera.**
-- **Po każdej edycji/tworzeniu — weryfikacja zawartości na dysku.** Marker korupcji:
-  plik zawiera tekst typu `The user wants` → odtworzyć od zera, nie edytować dalej.
-- **PowerShell maliści UTF-8 przy wyświetlaniu** („krzaki" typu `憰`, `坅` = zwykle tylko
-  artefakt konsoli). Wiarygodny test zawartości — wyłącznie boolean:
-
-```powershell
-[IO.File]::ReadAllText((Resolve-Path "<plik>"), [Text.Encoding]::UTF8).Contains("<polski fragment>")
-```
-
-- **Cudzysłowy PS→WSL**: zagnieżdżone cudzysłowy w `wsl -e bash -c "..."` się kruszą.
-  Używaj wzorca: PS double-quote na zewnątrz, pojedyncze wewnątrz, zero `\"`-escape;
-  unikaj `$()` i `$var` wewnątrz. Przy skomplikowanych skryptach — plik `.sh` na dysku
-  i `wsl -e bash /mnt/d/.../skrypt.sh`.
-- **Testy szybkich zmian bez rebuildu** (frontend): kontener jednorazowy
-  `docker run --rm -v '<projekt>/frontend:/src' node:20 sh -c '...'` — praca na wewnętrznym
-  dysku kontenera (montowanie NTFS/9p jest bardzo wolne przy tysiącach plików),
-  wyniki (`package-lock.json`, `dist`) kopiować z powrotem na `/src`.
-
-## 7. Diagnostyka — kolejność przy „coś nie działa"
-
-1. Co serwuje Vite? (§1 — fetch pliku, szukaj markera)
-2. Logi backendu: `logs backend --tail 40`
-3. Status kontenerów: `docker compose ... ps`
-4. API bezpośrednio: `curl localhost:8080/api/...` (ominięcie nginx)
-5. Dopiero potem: czytanie kodu.
-
-## 8. Git
-
-- `dist/`, `node_modules/` — już ignorowane (learning-app/.gitignore); nie dodawać wyjątków.
-- Gałąź robocza: `refactor/frontend-backend-split`. Remote: `origin` (bez `demo` na originie).
-
-## 9. Fiszki i talie — obowiązkowe narzędzie
-
-- Zanim cokolwiek zrobisz z plikami `backend/src/main/resources/content/deck_*.json`,
-  przeczytaj **`learning-app/tools/README.md`** i używaj narzędzia (z katalogu `learning-app`):
-
-```bash
-node tools/decks.js check      # duplikaty wewnatrz + MIEDZY plikami, braki ID, statystyki
-node tools/decks.js fix        # migracja pl/en -> front/back, dedup, nadanie ID
-node tools/decks.js add deck_1 "kot" "cat"    # odmawia przy duplikacie (--force wymusza)
-node tools/decks.js remove deck_1 "kot"
-```
-
-- Karta ma stabilne `id` + `front`/`back`; talia ma `frontLang`/`backLang`.
-  **Nigdy nie zmieniaj istniejących `id`** — postęp użytkowników w bazie kluczuje się po `cardId`.
-- Nie edytuj talii ręcznie bez uruchomienia `check` po zmianie (narzędzie wykryje błędy,
-  których nie widzisz).
-- Po każdej zmianie treści talii zrestartuj backend (czyta treść przy starcie):
-
-```bash
-docker compose -f learning-app/infra/docker-compose.dev.yml restart backend
-```
-
-- `check` zwraca kod 1 przy problemach — traktuj jako bramkę jakości przed commitem.
+| Zadanie | Dokument |
+|---|---|
+| uruchomienie, restart, kopia bazy, „coś nie działa”, testy | [docs/uruchamianie.md](docs/uruchamianie.md) |
+| zmiana struktury frontendu/backendu, konwencje | [docs/zasady-kodu.md](docs/zasady-kodu.md) |
+| ekrany, nawigacja, zachowanie UI, ustawienia | [docs/interfejs.md](docs/interfejs.md) |
+| logika fiszek/par (kontenery, przebiegi), API fiszek | [docs/fiszki.md](docs/fiszki.md) |
+| architektura, API ogólne, decyzje, plan | [docs/projekt.md](docs/projekt.md) |
+| audio (konwersja AAC mono, serwowanie) | [docs/narzedzia/audio.md](docs/narzedzia/audio.md) |
+| słownictwo, tłumaczenia, nowa para języków | [docs/narzedzia/slownictwo.md](docs/narzedzia/slownictwo.md) |
+| talie z plików JSON (angielski) | [docs/narzedzia/talie.md](docs/narzedzia/talie.md) |

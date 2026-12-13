@@ -1,0 +1,112 @@
+# Interfejs
+
+> **W skrócie:** Pierwsza linia podwidoku = tytuł + „← Wróć” po prawej; wybór kursu tylko na Nauce i Ścieżce; przypięte talie
+> na wierzchu (odpinanie tylko na rozwiniętej liście); pary bez „Sprawdź”, z dopingiem nad „Dalej”.
+> Czytaj przy zmianach UI lub pytaniach „jak działa ekran X”.
+
+Opis ekranów, zachowań i zasad UI. Reguły nauki (kontenery, przebiegi): [fiszki.md](fiszki.md).
+Kod: `learning-app/frontend/src`.
+
+## Zasady (obowiązują w każdym nowym ekranie)
+
+| Zasada | Jak |
+|---|---|
+| **Powrót do poprzedniego ekranu** | „← Wróć” (`components/layout/BackButton.jsx`) w **pierwszej linii, przy prawej krawędzi**. Cofa w historii (`hooks/useBack.js`); bez historii (wejście z linku) idzie do sensownego ekranu nadrzędnego. Tylko dolne zakładki nawigują bezpośrednio. |
+| **Wybór kursu tylko na ekranach głównych** | Chip kursu (`CourseSwitcher`) jest na Nauce i Ścieżce. Po wejściu w tryb nauki (lista talii, fiszki, pary, lekcja) pierwsza linia to tytuł + „Wróć”. |
+| **Bez technicznych etykiet** | „Kontener 1” + częstotliwość („każdy przebieg”, „co 2. przebieg”) zamiast „K1”; krótkie podpowiedzi zamiast opisów. |
+| **Oszczędność miejsca** | Brak nagłówka aplikacji; w sesjach nauki tylko pierwsza linia (bez dolnej nawigacji). |
+| **Nic ważnego „niechcący”** | Odpinanie talii tylko na rozwiniętej liście; wyrzucenie karty z potwierdzeniem i daleko od przycisków odpowiedzi. |
+| **Jedna powłoka** | Każda strona używa `AppShell` (warianty `tabs`, `session`, `bare`); pierwszą linię buduje `PageBar`/`SessionBar` (`components/layout/SessionBar.jsx`). |
+
+## Mapa ekranów
+
+```
+Nauka (/c/:kurs)                      ← chip kursu, dolne zakładki
+ ├─ karta „Fiszki · <talia>: N kart do nauki”   → fiszki ostatnio używanej talii
+ ├─ „Kontynuuj ścieżkę · Lekcja N”              → lekcja
+ └─ kafelki: Fiszki · Pary · Wpisywanie         → lista talii trybu
+Ścieżka (/c/:kurs/path)               ← chip kursu, działy i lekcje (zygzak)
+Lista talii (/c/:kurs/decks?mode=…)   ← „Fiszki|Pary|Wpisywanie” + Wróć
+ ├─ fiszki  (/decks/:talia/cards[?box=N])
+ ├─ pary    (/decks/:talia/pairs[?box=N])
+ ├─ wpisywanie (/decks/:talia/type)
+ └─ wyrzucone  (/decks/:talia/excluded)
+Postęp (/stats) · Profil (/profile) → Ustawienia (/profile/settings)
+```
+
+## Lista talii
+
+- Na wierzchu **talie przypięte** — z licznikami („do nauki”, „nowe”, „wyrzucone”) i kafelkami kontenerów
+  (w Fiszkach i Parach; kafelki pojawiają się, gdy talia ma karty w nauce). **Bez pinezek.**
+- Przy pierwszym wejściu w kurs przypięta jest jego pierwsza talia (np. „Podstawy”).
+- „**Wszystkie talie (N) ▾**” rozwija pełną listę; tylko tam jest pinezka (przypnij / odepnij,
+  przypięte podświetlone). Gdy nic nie jest przypięte, lista jest otwarta z podpowiedzią.
+- Dotknięcie talii → nauka w przebiegu; dotknięcie kafelka kontenera → ten kontener od początku.
+- Kod: `pages/DecksPage.jsx`, przypięcia `state/pins.js`.
+
+## Fiszki
+
+- Pierwsza linia: nazwa talii, „zostało N”, „Wróć”. Pod nią **4 kafelki kontenerów** (nazwa, liczba kart,
+  częstotliwość). Kafelki w bieżącym przebiegu mają zieloną obwódkę; dotknięcie kafelka = nauka tego
+  kontenera od początku (adres `?box=N`, bez nowego wpisu w historii), ponowne — powrót do przebiegu.
+- **Karta:** dotknięcie odwraca (etykieta języka strony, np. „hiszpański”), przesunięcie w bok jak w Tinderze
+  (karta podąża za palcem, obraca się, stempel ZNAM / NIE ZNAM, odlatuje po przekroczeniu progu);
+  pod spodem widać następną kartę. Przycisk ▶ odtwarza nagranie strony (nie odwraca karty).
+- Przyciski **← Nie znam / Znam →**, klawiatura: ←/→ odpowiedź, spacja/↑/↓ odwrócenie.
+- „Wyrzuć z nauki…” — z potwierdzeniem w arkuszu od dołu.
+- Koniec przebiegu: podsumowanie (znam / nie znam / wyrzucone) i „Następny przebieg”.
+- Kod: `pages/Flashcards.jsx`, `hooks/useDeckSession.js`, `components/flashcards/SwipeCard.jsx`, `BoxButtons.jsx`.
+
+## Pary
+
+- Zestaw 5 par, przyciski **stałej wielkości**; długi tekst zmniejsza czcionkę (16 → 10 px, maks. 2 linie),
+  żeby zmieścić się w całości (`components/quiz/FitText.jsx`).
+- Klik zaznacza słowo (niebieski), ponowny klik odznacza, klik innego w tej samej kolumnie przenosi
+  zaznaczenie; można zaczynać od dowolnej kolumny.
+- Poprawna para → zielona, zablokowana. **Błędna para** → oba słowa na ~0,65 s czerwone z drgnięciem,
+  potem same się odznaczają (kliknięcia w tym czasie są ignorowane).
+- **Bez „Sprawdź”:** po ostatniej parze od razu doping i aktywne „Dalej”. „Dalej” jest widoczne cały czas;
+  kliknięte wcześniej pokazuje na chwilę „Dopasuj wszystkie pary, zanim przejdziesz dalej”.
+- Wyniki par przesuwają karty w kontenerach ([fiszki.md](fiszki.md#ćwiczenia-z-talii)).
+- Kod: `components/quiz/MatchingPairs.jsx`, `QuizView.jsx`, `pages/Practice.jsx`.
+
+## Lekcje i wpisywanie
+
+- Wspólny przebieg quizu (`components/quiz/QuizView.jsx`, `hooks/useQuiz.js`): błędne pytania wracają
+  na koniec kolejki, wynik liczony z pierwszego podejścia.
+- Komunikat po odpowiedzi jest **tuż nad przyciskiem „Dalej”** (dół ekranu), nie pod treścią zadania.
+- Poprawna odpowiedź → losowy doping z 12 (bez powtórzenia dwa razy z rzędu), lista w
+  `components/quiz/cheers.js`. Błędna → „Źle. Poprawna to: …”.
+- Wpisywanie porównuje bez wielkości liter, nadmiarowych spacji i końcowej interpunkcji;
+  „a / b” w tłumaczeniu = kilka poprawnych odpowiedzi.
+
+## Ustawienia (Profil › Ustawienia)
+
+| Ustawienie | Domyślnie | Działanie |
+|---|---|---|
+| Ścieżka: typy zadań | wszystkie | które typy zadań pojawiają się w lekcjach |
+| Maksimum kontenera 1 | 20 (1–100) | do ilu kart kontener 1 jest dopełniany nowymi na starcie przebiegu; − / + co 5 albo wpisanie wartości |
+| Następna karta pokazuje stronę, którą oglądałeś | wył. | po odpowiedzi kolejna karta nie wraca do przodu |
+| Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
+| Dane: Eksport / Import / Reset postępu lekcji | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem (nie dotyczy fiszek) |
+
+## Co jest zapisywane w przeglądarce
+
+Do czasu kont (etap 3) preferencje są w `localStorage` — działają tylko na tym urządzeniu.
+
+| Klucz | Zawartość |
+|---|---|
+| `mojelingo_settings` | ustawienia (wersja 5; starsze wersje migrowane w `state/settings.js`) |
+| `mojelingo_pinned_decks_v2` | przypięte talie `{kurs: [id talii]}`; stary `mojelingo_pinned_decks` jest migrowany z dopisaną talią podstawową |
+| `mojelingo_last_course` | ostatni kurs (rezerwa, gdy serwer nie odpowie) |
+
+Postęp nauki (kontenery, przebiegi, lekcje) i ostatni kurs są w bazie na serwerze.
+
+## Wygląd
+
+- Kolory jako zmienne CSS w `index.css` (`:root`): zieleń marki `--primary`, błąd `--error`,
+  ostrzeżenie/podpowiedź `--warn`, zaznaczenie w parach `--select` (niebieski).
+- Kafelki kontenerów: im wyższy kontener, tym mocniejsza zieleń tła.
+- Kolumna aplikacji max 400 px; na telefonie cały ekran, na większym ekranie karta na środku.
+- Ikony liniowe SVG (`components/layout/icons.jsx`, dolna nawigacja) zamiast znaków tekstowych.
+- Po zmianach we frontendzie w trybie dev: restart kontenera `frontend` ([uruchamianie.md](uruchamianie.md)).

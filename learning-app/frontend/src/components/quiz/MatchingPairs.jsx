@@ -1,4 +1,7 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import FitText from './FitText'
+
+const WRONG_MS = 650 // jak dlugo bledna para swieci na czerwono
 
 function shuffle(items) {
   const arr = [...items]
@@ -9,69 +12,85 @@ function shuffle(items) {
   return arr
 }
 
-function isPairCorrect(pairs, pl, en) {
-  return pairs.some(([plWord, enWord]) => plWord === pl && enWord === en)
-}
-
-export default function MatchingPairs({ question, locked, onAnswerChange }) {
-  const [rights] = useState(() => shuffle(question.pairs.map(([, en]) => en)))
-  const [leftSel, setLeftSel] = useState(null)
-  const [rightSel, setRightSel] = useState(null)
+/**
+ * Dopasuj pary. Klik zaznacza slowo, ponowny klik odznacza, klik innego w tej samej kolumnie
+ * przenosi zaznaczenie; mozna zaczac od dowolnej kolumny. Gdy wybrane sa obie strony:
+ * poprawna para zostaje dopasowana, bledna na chwile swieci na czerwono i sie odznacza.
+ */
+export default function MatchingPairs({ question, locked, onAnswerChange, onPairResult }) {
+  const [rights] = useState(() => shuffle(question.pairs.map(([, right]) => right)))
+  const [left, setLeft] = useState(null)
+  const [right, setRight] = useState(null)
   const [matched, setMatched] = useState([])
+  const [wrong, setWrong] = useState(false)
+  const timer = useRef(null)
+  // Slowa uzyte w blednej probie - ich pary licza sie jako "nie znam" (osobno dla kolumn: ten sam tekst moze byc po obu stronach)
+  const missed = useRef({ left: new Set(), right: new Set() })
 
-  function tryMatch(pl, en) {
-    if (!isPairCorrect(question.pairs, pl, en)) return false
-    const next = [...matched, [pl, en]]
-    setMatched(next)
-    setLeftSel(null)
-    setRightSel(null)
-    if (next.length === question.pairs.length) onAnswerChange(next)
-    return true
-  }
+  useEffect(() => () => clearTimeout(timer.current), [])
 
-  function pick(pl, en) {
-    if (locked) return
-    if (pl) {
-      setLeftSel(pl)
+  const isMatched = (word, isLeft) => matched.some((m) => m[isLeft ? 0 : 1] === word)
+
+  function resolve(l, r) {
+    setLeft(l)
+    setRight(r)
+    const index = question.pairs.findIndex(([a, b]) => a === l && b === r)
+    if (index >= 0) {
+      onPairResult?.(index, missed.current.left.has(l) || missed.current.right.has(r))
+      const next = [...matched, [l, r]]
+      setMatched(next)
+      setLeft(null)
+      setRight(null)
+      if (next.length === question.pairs.length) onAnswerChange(next)
       return
     }
-    if (leftSel && tryMatch(leftSel, en)) return
-    setRightSel(leftSel ? null : en)
+    missed.current.left.add(l)
+    missed.current.right.add(r)
+    setWrong(true)
+    timer.current = setTimeout(() => {
+      setWrong(false)
+      setLeft(null)
+      setRight(null)
+    }, WRONG_MS)
   }
 
-  const stateOf = (word, isLeft) => {
-    if (matched.some((m) => (isLeft ? m[0] : m[1]) === word)) return 'matched'
-    if (isLeft && leftSel === word) return 'selected'
-    if (!isLeft && rightSel === word) return 'selected'
-    return ''
+  function pick(word, isLeft) {
+    if (locked || wrong || isMatched(word, isLeft)) return
+    const own = isLeft ? left : right
+    const other = isLeft ? right : left
+    const setOwn = isLeft ? setLeft : setRight
+    if (own === word) setOwn(null)
+    else if (other !== null) resolve(isLeft ? word : other, isLeft ? other : word)
+    else setOwn(word)
   }
+
+  function stateOf(word, isLeft) {
+    if (isMatched(word, isLeft)) return 'matched'
+    const chosen = isLeft ? left : right
+    if (chosen !== word) return ''
+    return wrong ? 'wrong' : 'selected'
+  }
+
+  const column = (words, isLeft) => (
+    <div className="matching-col">
+      {words.map((word) => (
+        <button
+          key={word}
+          className={`matching-btn ${stateOf(word, isLeft)}`}
+          disabled={locked || isMatched(word, isLeft)}
+          aria-pressed={(isLeft ? left : right) === word}
+          onClick={() => pick(word, isLeft)}
+        >
+          <FitText text={word} />
+        </button>
+      ))}
+    </div>
+  )
 
   return (
     <div className="matching">
-      <div className="matching-col">
-        {question.pairs.map(([pl]) => (
-          <button
-            key={pl}
-            className={`matching-btn ${stateOf(pl, true)}`}
-            disabled={locked}
-            onClick={() => pick(pl, null)}
-          >
-            {pl}
-          </button>
-        ))}
-      </div>
-      <div className="matching-col">
-        {rights.map((en) => (
-          <button
-            key={en}
-            className={`matching-btn ${stateOf(en, false)}`}
-            disabled={locked}
-            onClick={() => pick(null, en)}
-          >
-            {en}
-          </button>
-        ))}
-      </div>
+      {column(question.pairs.map(([l]) => l), true)}
+      {column(rights, false)}
     </div>
   )
 }

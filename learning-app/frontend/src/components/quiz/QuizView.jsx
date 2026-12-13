@@ -1,24 +1,39 @@
-import { useEffect, useRef } from 'react'
-import { useNavigate } from 'react-router-dom'
-import { saveProgress } from '../../api/progressApi'
-import { loadQuizTypes } from '../../state/settings'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useQuiz } from '../../hooks/useQuiz'
 import { correctAnswerText, hasAnswer } from './quizLogic'
 import AnswerArea from './AnswerArea'
 import Feedback from './Feedback'
+import { randomCheer } from './cheers'
 
-export default function QuizView({ courseId, lessonId, lesson }) {
-  const navigate = useNavigate()
-  const questions = lesson.questions.filter((q) => loadQuizTypes().includes(q.type))
+// Pary zatwierdzaja sie same po dopasowaniu wszystkich - zamiast "Sprawdz" od razu doping i "Dalej"
+const autoSubmits = (question) => question?.type === 'matching'
+const NUDGE_MS = 1800
+
+/**
+ * Przebieg quizu (lekcja sciezki albo cwiczenie z talii).
+ * onComplete(result) - raz, po ukonczeniu; onRestart - wlasna "kolejna runda" (domyslnie powtorka tych samych pytan).
+ * onPairResult(question, indeksPary, zPomylka) - wynik kazdej dopasowanej pary (np. do kontenerow fiszek).
+ */
+export default function QuizView({ questions, onComplete, onExit, exitLabel = '← Wróć', restartLabel = 'Powtórz', onRestart, onPairResult }) {
   const quiz = useQuiz(questions)
-  const savedRef = useRef(false)
+  const doneRef = useRef(false)
+  const [nudge, setNudge] = useState(false)
+  const nudgeTimer = useRef(null)
+
+  useEffect(() => () => clearTimeout(nudgeTimer.current), [])
+
+  // "Dalej" klikniete przed dopasowaniem wszystkich par - chwilowa podpowiedz w miejscu dopingu
+  function showNudge() {
+    clearTimeout(nudgeTimer.current)
+    setNudge(true)
+    nudgeTimer.current = setTimeout(() => setNudge(false), NUDGE_MS)
+  }
 
   useEffect(() => {
-    if (!quiz.result || savedRef.current) return
-    savedRef.current = true
-    saveProgress(courseId, lessonId, true, quiz.result.accuracy)
-      .catch((e) => console.error('Nie udało się zapisać postępu', e))
-  }, [quiz.result, courseId, lessonId])
+    if (!quiz.result || doneRef.current) return
+    doneRef.current = true
+    onComplete?.(quiz.result)
+  }, [quiz.result, onComplete])
 
   useEffect(() => {
     function onKey(e) {
@@ -29,48 +44,85 @@ export default function QuizView({ courseId, lessonId, lesson }) {
     return () => window.removeEventListener('keydown', onKey)
   }, [quiz.answered, quiz.answer, quiz.submit, quiz.result])
 
+  // Ostatnia para dopasowana -> zatwierdz bez czekania na przycisk
+  useEffect(() => {
+    if (autoSubmits(quiz.current) && !quiz.answered && hasAnswer(quiz.answer)) {
+      setNudge(false)
+      quiz.submit()
+    }
+  }, [quiz.answer])
+
+  // Jeden doping na pytanie (losowany po odpowiedzi, nie przy kazdym renderze)
+  const cheer = useMemo(() => (quiz.answered ? randomCheer() : null), [quiz.answered, quiz.remaining, quiz.current])
+
+  function restart() {
+    doneRef.current = false
+    if (onRestart) onRestart()
+    else quiz.restart()
+  }
+
   if (quiz.result) {
     const { accuracy, firstTry, total, repeats } = quiz.result
     return (
       <div className="lesson-complete">
-        <div className="complete-icon">🎉</div>
-        <h2 className="question">Lekcja ukończona!</h2>
+        <div className="complete-icon" aria-hidden="true">🎉</div>
+        <h2 className="question">Ukończone!</h2>
         <div className="accuracy-badge">{accuracy}%</div>
         <p className="accuracy-label">poprawność z pierwszego podejścia</p>
-        <p style={{ textAlign: 'center' }}>
+        <p>
           Dobre za 1. razem: <strong>{firstTry}/{total}</strong> · Dodatkowe powtórki: <strong>{repeats}</strong>
         </p>
-        <div className="swipe-hints">
-          <button className="btn" onClick={() => navigate('/')}>← Kursy</button>
-          <button className="btn active" onClick={quiz.restart}>Powtórz lekcję</button>
+        <div className="row-actions">
+          <button className="btn" onClick={onExit}>{exitLabel}</button>
+          <button className="btn primary" onClick={restart}>{restartLabel}</button>
         </div>
       </div>
     )
   }
 
   const question = quiz.current
-  if (!question) return <p>Brak pytań dla wybranych typów. Włącz je w zakładce 🎯.</p>
-
   return (
     <>
-      <div className="progress-bar">
-        <div className="progress-fill" style={{ width: `${quiz.percent}%` }} />
-      </div>
+      <div className="session-progress"><span style={{ width: `${quiz.percent}%` }} /></div>
+      {question.prompt && <p className="question-prompt">{question.prompt}</p>}
       <p className="question">{question.question}</p>
       <AnswerArea
         key={quiz.remaining + '-' + question.question}
         question={question}
         locked={quiz.answered}
         onAnswer={quiz.setAnswer}
+        onPairResult={onPairResult}
       />
-      <Feedback visible={quiz.answered} wasCorrect={quiz.wasCorrect} correctText={correctAnswerText(question)} />
-      <button
-        className={`submit ${quiz.answered || hasAnswer(quiz.answer) ? 'active' : ''}`}
-        disabled={!quiz.answered && !hasAnswer(quiz.answer)}
-        onClick={quiz.submit}
-      >
-        {quiz.answered ? 'Dalej' : 'Sprawdź'}
-      </button>
+      {/* Komunikat przyklejony do przycisku na dole - nalezy do "Dalej", nie do tresci zadania */}
+      <div className="quiz-footer">
+        {nudge && !quiz.answered && (
+          <div className="feedback nudge" role="status">Dopasuj wszystkie pary, zanim przejdziesz dalej</div>
+        )}
+        <Feedback
+          visible={quiz.answered}
+          wasCorrect={quiz.wasCorrect}
+          correctText={correctAnswerText(question)}
+          message={cheer}
+        />
+        {autoSubmits(question) ? (
+          // Pary: "Dalej" zawsze widoczne; nieaktywne do dopasowania wszystkich par (klik pokazuje podpowiedz)
+          <button
+            className={`submit ${quiz.answered ? 'active' : ''}`}
+            aria-disabled={!quiz.answered}
+            onClick={quiz.answered ? quiz.submit : showNudge}
+          >
+            Dalej
+          </button>
+        ) : (
+          <button
+            className={`submit ${quiz.answered || hasAnswer(quiz.answer) ? 'active' : ''}`}
+            disabled={!quiz.answered && !hasAnswer(quiz.answer)}
+            onClick={quiz.submit}
+          >
+            {quiz.answered ? 'Dalej' : 'Sprawdź'}
+          </button>
+        )}
+      </div>
     </>
   )
 }

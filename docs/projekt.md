@@ -1,0 +1,139 @@
+# MojeLingo — dokument projektu
+
+> **W skrócie:** Nauka języków: ścieżka lekcji + fiszki (4 kontenery, przebiegi) + pary + wpisywanie + audio;
+> kurs = para języków nad zestawem pojęć. React/Vite · Spring Boot · PostgreSQL · nginx. Etapy 0–2 gotowe,
+> następny: Słuchanie albo konta (etap 3). Czytaj przy planowaniu i zmianach architektury.
+
+> Cel, architektura, kontrakt API, decyzje i plan. Stan na 2026-12-13.
+> Uruchamianie: [uruchamianie.md](uruchamianie.md). Zasady pracy w repo: [`AGENTS.md`](../AGENTS.md).
+
+## 1. Cel
+
+Aplikacja do nauki łącząca:
+
+1. **Ścieżkę lekcji** (styl Duolingo) — krótkie lekcje z różnymi typami zadań, błędne pytania wracają
+   na koniec kolejki, wynik liczony z pierwszego podejścia.
+2. **Fiszki** — system Leitnera z 4 kontenerami i przebiegami ([fiszki.md](fiszki.md)), przesuwanie
+   kart jak w Tinderze, nagrania audio.
+3. **Ćwiczenia ze słówek** — Pary i Wpisywanie na kartach tych samych talii.
+
+**Wymienność języków:** słownictwo jest zapisane jako pojęcia w wielu językach, a kurs to para
+języków — można uczyć się francuskiego z polskiego albo z hiszpańskiego bez zmian w danych
+([narzedzia/slownictwo.md](narzedzia/slownictwo.md)).
+
+Skala docelowa: dziś jeden użytkownik (właściciel), w planie 1000+ — stąd konta, serwowanie audio
+przez nginx z cache i migracje bazy.
+
+## 2. Architektura
+
+| Warstwa | Technologia | Dev | Prod |
+|---|---|---|---|
+| Frontend | React 18 + Vite + react-router + axios | :5173 (proxy `/api`, `/media`) | nginx :80 |
+| Backend | Spring Boot 3.5 (Java 21), web + data-jpa + Flyway | :8080 | :8080 (jar) |
+| Baza | PostgreSQL 15 (nazwany wolumen) | :5432 | :5432 |
+| Audio | pliki AAC w `learning-app/media`, serwowane przez nginx | kontener `media` | blok `/media/` w nginx |
+
+### Frontend (`learning-app/frontend/src`)
+
+- **Powłoka:** `components/layout/AppShell.jsx` — jedyne miejsce z kontenerem, topbarem, `#view`
+  i dolną nawigacją. Warianty: `tabs`, `session` (lekcja/fiszki), `bare`.
+- **Nawigacja:** dolne zakładki Nauka · Ścieżka · Postęp · Profil (`BottomNav.jsx`); przełącznik kursu
+  (`CourseSwitcher.jsx`, arkusz od dołu) tylko na Nauce i Ścieżce. W podwidokach pierwsza linia to tytuł
+  i „← Wróć” po prawej (`PageBar`/`SessionBar`, `BackButton`, `hooks/useBack.js`). Szczegóły UI: [interfejs.md](interfejs.md).
+- **Trasy (`App.jsx`):**
+
+  | Adres | Ekran |
+  |---|---|
+  | `/` | przekierowanie do ostatniego kursu |
+  | `/c/:courseId` | Nauka: karta fiszek, „Kontynuuj ścieżkę”, kafelki trybów |
+  | `/c/:courseId/path` | Ścieżka (działy i lekcje) |
+  | `/c/:courseId/decks?mode=cards\|pairs\|type` | lista talii (przypięte + „Wszystkie talie”) |
+  | `/c/:courseId/decks/:deckId/cards[?box=N]` | fiszki: przebieg albo wybrany kontener |
+  | `/c/:courseId/decks/:deckId/pairs[?box=N]` | pary (z kontenerów) |
+  | `/c/:courseId/decks/:deckId/type` | wpisywanie (ćwiczenie bez kontenerów) |
+  | `/c/:courseId/decks/:deckId/excluded` | wyrzucone karty |
+  | `/c/:courseId/lesson/:lessonId` | lekcja |
+  | `/stats`, `/profile`, `/profile/settings` | Postęp, Profil, Ustawienia |
+
+- **Stan:** `state/courses.js` (katalog kursów pobierany raz), `state/settings.js` (localStorage,
+  wersjonowane: typy zadań, maksimum kontenera 1, autoodtwarzanie, strona karty), `state/pins.js`
+  (przypięte talie). Postęp nauki jest w bazie.
+
+### Backend (`learning-app/backend/src/main/java/com/mojelingo`)
+
+| Pakiet | Zawartość |
+|---|---|
+| `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
+| `flashcards/` | `BoxPolicy` (reguły), `RoundPlanner` (plan przebiegu), serwisy sesji/odpowiedzi/statystyk, `FlashcardController`; encje `FlashcardState`, `DeckProgress` |
+| `progress/` | postęp lekcji (upsert w `ProgressService`) |
+| `user/` | `User`, `CurrentUser` (dziś konto demo — punkt podmiany przy logowaniu), `UserController` |
+| `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
+
+Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki), Hibernate `validate`.
+
+### Treść (`backend/src/main/resources/content`)
+
+```
+index.json                    kolejność kursów
+english/course.json           lekcje (path: działy -> lekcje), talie z plików (decks), słownictwo (vocab)
+english/lessons/en_1.json …
+english/decks/deck_1.json …
+es_pl/ fr_pl/ fr_es/ es_fr/   kursy słownictwa: tylko course.json (para języków + "vocab")
+programming/                  lekcje JS/HTML
+vocab/slownictwo_1.json       zestaw pojęć (budowany przez tools/vocab.js)
+```
+
+### Audio
+
+Nagrania → `tools/audio.js build` (AAC 48 kbps mono, nazwa z hashem) → `media/` → nginx z
+`Cache-Control: immutable` i page cache systemu (RAM). Prefiks adresów `MEDIA_BASE_URL` pozwala
+przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/audio.md](narzedzia/audio.md).
+
+## 3. API
+
+```
+GET    /api/courses                                → kursy (path, decks z cardCount, lang, sourceLang)
+GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
+GET    /api/users/me                               → {username, lastCourseId}
+PUT    /api/users/me/last-course                   → zapis ostatniego kursu
+GET    /api/progress | PUT | DELETE                → postęp lekcji
+/api/flashcards/...                                → patrz fiszki.md#api
+```
+
+## 4. Decyzje (ADR-lite)
+
+| # | Decyzja | Dlaczego |
+|---|---|---|
+| 1 | Stabilne ID kart (`d1_0001`, `s1e0001`) w treści i bazie | zmiany talii nie przesuwają postępu |
+| 2 | Słownictwo jako pojęcia w wielu językach, kurs = para języków | uczenie się z dowolnego języka bez duplikowania danych |
+| 3 | ID talii unikalne globalnie | `flashcard_state` kluczuje po `deck_id` bez kursu |
+| 4 | Leitner oparty o częstotliwość (przebiegi), nie daty | wybór właściciela; przewidywalny rytm nauki |
+| 5 | Flyway + `ddl-auto: validate` | bezpieczne zmiany schematu przy prawdziwych danych |
+| 6 | Audio przez nginx, nazwy z hashem, cache na rok | RAM daje page cache; Spring nie obsługuje plików; łatwe przejście na CDN |
+| 7 | `AppShell` jako jedyna powłoka, kurs w adresie | spójny layout, działający przycisk „wstecz”, linki do talii |
+| 8 | `CurrentUser` jako jedyne źródło użytkownika | logowanie podmienia jedną klasę |
+| 9 | Sesja w ciasteczku httpOnly (planowane), nie JWT w localStorage | jedna domena za nginx; odporność na XSS, natychmiastowe wylogowanie |
+| 10 | Fiszki i pary na jednych kontenerach; wpisywanie poza nimi | jeden postęp słówka niezależnie od trybu; pary nie zaśmiecają panelu dodatkowymi przyciskami |
+| 11 | Dokumentacja wielopoziomowa (AGENTS.md → docs/README.md → dokumenty z „W skrócie”) | agent po resecie kontekstu czyta tylko to, czego potrzebuje |
+
+## 5. Plan
+
+| Etap | Zakres | Stan |
+|---|---|---|
+| 0 | Flyway, treść per kurs, wolumen bazy, `.env` | gotowe |
+| 1 | Nowy interfejs, nowe fiszki (kontenery, przebiegi, swipe, wyrzucanie), przypinanie talii, pary z kontenerami, doping | gotowe |
+| 2 | Audio (konwersja, nginx), słownictwo ES/FR, pary języków | gotowe; do zrobienia: tryb Słuchanie |
+| 3 | Konta: Spring Security, rejestracja/logowanie, konto demo → konto właściciela, ustawienia na serwerze, `/media/` tylko dla zalogowanych | następny |
+| 4 | Produkcja: VPS + HTTPS, kopie bazy, SMTP (weryfikacja e-mail, reset hasła) | — |
+
+Propozycja z makietami: https://claude.ai/artifact/UUqnCrN4vEM6FUHpw36WYh
+
+## 6. Znane ograniczenia
+
+- Nagrania FISZKI.pl zawierają też polski lektor i zdania (10–14 s) — do podmiany na nagrania TTS
+  (tylko słowo w języku nauki) przed publicznym udostępnieniem.
+- Teksty wygenerowane (PL, EN i brakujące ES/FR) warto przejrzeć — poprawki w `tools/vocab/slownictwo_1.txt`.
+- Ustawienia i przypięte talie są w przeglądarce (localStorage) — trafią na konto w etapie 3.
+- Wynik końcowy par (procent „z pierwszego podejścia”) nie uwzględnia błędnych prób — liczy je tylko
+  przesuwanie kart w kontenerach.
+- Cache Vite na `/mnt/d`: po zmianach frontendu restart kontenera ([uruchamianie.md](uruchamianie.md)).

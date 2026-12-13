@@ -1,65 +1,88 @@
-import { useEffect, useState } from 'react'
-import { getStats, getSession, masterCard, sendAnswer } from '../api/flashcardsApi'
+import { useEffect, useRef, useState } from 'react'
+import { excludeCard, getDeckStats, sendAnswer, startSession } from '../api/flashcardsApi'
+import { loadCapacity } from '../state/settings'
+
+const EMPTY_TALLY = { known: 0, unknown: 0, excluded: 0 }
 
 /**
- * Sesja fiszek dla jednej talii: wybor listy (1-5), liczniki,
- * auto-przejscie na wyzsza liste po ukonczeniu.
+ * Nauka fiszek: biezacy przebieg (box = null) albo wybrany kontener od poczatku (box = 1..4).
+ * Serwer wybiera karty i przenosi je miedzy kontenerami; tu jest kolejka (kazda karta raz)
+ * i liczniki kontenerow odswiezane po kazdej odpowiedzi.
  */
-export function useDeckSession(courseId, deckId) {
-  const [boxes, setBoxes] = useState(null)
-  const [activeBox, setActiveBox] = useState(1)
-  const [cards, setCards] = useState(null)
-  const [index, setIndex] = useState(0)
-  const [known, setKnown] = useState(0)
-  const [unknown, setUnknown] = useState(0)
+export function useDeckSession(courseId, deckId, box) {
+  const [queue, setQueue] = useState(null)
+  const [round, setRound] = useState(null)
+  const [size, setSize] = useState(0)
+  const [stats, setStats] = useState(null)
+  const [tally, setTally] = useState(EMPTY_TALLY)
+  const [error, setError] = useState('')
+  const [reload, setReload] = useState(0)
+  // Rosnie przy kazdej odpowiedzi - klucz karty, zeby nowa karta startowala z pozycji wyjsciowej
+  const turn = useRef(0)
 
   function refreshStats() {
-    getStats(courseId, deckId).then(setBoxes).catch(() => {})
-  }
-
-  function loadBox(box) {
-    setActiveBox(box)
-    setCards(null)
-    setIndex(0)
-    setKnown(0)
-    setUnknown(0)
-    getSession(courseId, deckId, box).then(setCards).catch(() => setCards([]))
-  }
-
-  function answer(userKnown) {
-    const card = cards[index]
-    const wasLast = index + 1 >= cards.length
-    sendAnswer(courseId, deckId, card.cardId, userKnown).catch(() => {})
-    if (userKnown) setKnown((k) => k + 1)
-    else setUnknown((u) => u + 1)
-    setIndex((i) => i + 1)
-    if (wasLast) {
-      getStats(courseId, deckId).then((s) => {
-        setBoxes(s)
-        if (activeBox < 5) {
-          const next = [1, 2, 3]
-            .map((offset) => activeBox + offset)
-            .find((b) => b <= 4 && (s.boxes[b] ?? 0) > 0)
-          if (next) loadBox(next)
-        }
-      }).catch(() => {})
-    } else {
-      refreshStats()
-    }
-  }
-
-  function masterCurrent() {
-    const card = cards[index]
-    masterCard(courseId, deckId, card.cardId).then(() => {
-      setCards(cards.filter((c) => c.cardId !== card.cardId))
-      refreshStats()
-    }).catch(() => {})
+    getDeckStats(courseId, deckId, loadCapacity()).then(setStats).catch(() => {})
   }
 
   useEffect(() => {
-    refreshStats()
-    loadBox(1)
-  }, [courseId, deckId])
+    let alive = true
+    setQueue(null)
+    setError('')
+    setTally(EMPTY_TALLY)
+    startSession(courseId, deckId, loadCapacity(), box ?? undefined)
+      .then((s) => {
+        if (!alive) return
+        setQueue(s.cards)
+        setSize(s.cards.length)
+        setRound({ number: s.round, boxes: s.boxes })
+        refreshStats()
+      })
+      .catch(() => alive && setError('Nie udało się pobrać fiszek. Sprawdź połączenie i spróbuj ponownie.'))
+    return () => {
+      alive = false
+    }
+  }, [courseId, deckId, box, reload])
 
-  return { boxes, activeBox, cards, index, known, unknown, loadBox, answer, masterCurrent }
+  function answer(known) {
+    const [card, ...rest] = queue
+    turn.current += 1
+    sendAnswer(courseId, deckId, card.cardId, known)
+      .then(refreshStats)
+      .catch(() => setError('Ostatnia odpowiedź nie została zapisana. Sprawdź połączenie.'))
+    setQueue(rest)
+    setTally((t) => (known ? { ...t, known: t.known + 1 } : { ...t, unknown: t.unknown + 1 }))
+  }
+
+  function exclude() {
+    const [card, ...rest] = queue
+    turn.current += 1
+    excludeCard(courseId, deckId, card.cardId)
+      .then(refreshStats)
+      .catch(() => setError(`Nie udało się wyrzucić „${card.front}”. Sprawdź połączenie.`))
+    setQueue(rest)
+    setTally((t) => ({ ...t, excluded: t.excluded + 1 }))
+  }
+
+  // Ponowne pobranie: w trybie przebiegu serwer zaczyna nastepny, w trybie kontenera - ten sam od poczatku
+  function restart() {
+    setReload((r) => r + 1)
+  }
+
+  const remaining = queue?.length ?? 0
+  return {
+    loading: queue === null && !error,
+    current: queue?.[0] ?? null,
+    next: queue?.[1] ?? null,
+    remaining,
+    percent: size ? Math.round(((size - remaining) / size) * 100) : 0,
+    finished: queue !== null && remaining === 0,
+    round,
+    stats,
+    tally,
+    error,
+    turn: turn.current,
+    answer,
+    exclude,
+    restart,
+  }
 }

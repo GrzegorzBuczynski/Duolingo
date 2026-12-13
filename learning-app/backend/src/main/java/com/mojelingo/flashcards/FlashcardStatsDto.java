@@ -1,8 +1,20 @@
 package com.mojelingo.flashcards;
 
+import java.time.Instant;
+import java.util.List;
 import java.util.Map;
 
+/**
+ * boxes: kontener 1-4 -> liczba kart (bez nowych i wyrzuconych).
+ * round/roundBoxes/remaining: przebieg, ktory pokaze najblizsza sesja, i ile kart w nim zostalo.
+ */
 public record FlashcardStatsDto(
-        long total,
-        Map<Integer, Long> boxes) {
+        int total,
+        int newCards,
+        Map<Integer, Integer> boxes,
+        int excluded,
+        int round,
+        List<Integer> roundBoxes,
+        int remaining,
+        Instant lastReviewedAt) {
 }

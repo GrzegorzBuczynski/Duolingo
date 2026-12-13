@@ -11,6 +11,11 @@ export default defineConfig({
         target: 'http://backend:8080',
         changeOrigin: true,
       },
+      // Nagrania serwuje kontener media (nginx) - jak w prod
+      '/media': {
+        target: 'http://media:80',
+        changeOrigin: true,
+      },
     },
   },
 })

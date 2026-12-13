@@ -3,14 +3,22 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://db:5432/app
-    username: admin
-    password: admin
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://db:5432/app}
+    username: ${SPRING_DATASOURCE_USERNAME:admin}
+    password: ${SPRING_DATASOURCE_PASSWORD:admin}
+
+  # Schemat zmienia wylacznie Flyway (db/migration); Hibernate tylko sprawdza zgodnosc encji.
+  flyway:
+    baseline-on-migrate: true
+    baseline-version: 1
 
   jpa:
     hibernate:
-      ddl-auto: update
-    show-sql: true
+      ddl-auto: validate
+    show-sql: false
+    open-in-view: false
 
-jwt:
-  secret: "change_me"
+app:
+  timezone: Europe/Warsaw
+  # Prefiks adresow nagran w kartach; serwuje je nginx (/media/), docelowo CDN - wtedy tylko zmiana tej wartosci
+  media-base-url: ${MEDIA_BASE_URL:/media/}

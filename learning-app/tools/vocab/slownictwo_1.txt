@@ -1,0 +1,1462 @@
+// Tabela pojec zestawu "slownictwo_1" (FISZKI.pl Slownictwo 1, nagrania ES i FR).
+// Wiersz kategorii:  #NN|nazwa PL|nazwa EN|nazwa ES|nazwa FR
+// Wiersz pojecia:    PL|EN|ES|FR
+//   ES/FR: numer nagrania z zestawu (np. 14) - tekst i audio z manifestu media/<jezyk>/slownictwo_1/index.json
+//          numer=tekst - nagranie z poprawionym tekstem (np. literowka w nazwie pliku)
+//          +tekst     - slowo wygenerowane (bez nagrania)
+//          -          - brak odpowiednika w tym jezyku
+// ID pojecia = pierwsze oryginalne nagranie: s1e0001 (ES) albo s1f0014 (FR). NIGDY nie zmieniaj numerow
+// istniejacych wierszy - postep uzytkownikow kluczuje sie po ID pojecia.
+// Po zmianie: node tools/vocab.js build slownictwo_1 && node tools/vocab.js check
+#01|Charakter|character|el carácter|le caractère
+charakter|character|1|14
+dobry|good|2|1
+zły|bad|3|+mauvais
+złośliwy, niegodziwy|mean, wicked|+malvado|2
+miły|kind|4|3
+sympatyczny|nice, likeable|6|4
+antypatyczny|unpleasant|+antipático|5
+niegrzeczny, opryskliwy|rude|5|+grossier
+grzeczny, uprzejmy|polite|+educado|6
+poważny|serious|7|12
+zabawny|funny|8|+drôle
+cierpliwy|patient|9|11
+nerwowy|nervous|10|+nerveux
+zdenerwowany|irritated|+enfadado|13
+nieśmiały|shy|11|8
+surowy|strict|12|7
+rozsądek, rozum|reason, sense|+la razón|9
+szalony|mad, crazy|+loco|10
+#02|Czas|time|el tiempo|le temps
+czas|time|13|15
+zegar|clock|+el reloj|16
+zegarek|watch|+el reloj de pulsera|17
+chwila, moment|moment|14|+le moment
+kiedy|when|15|41
+przed (w czasie)|before|16|33
+po (w czasie)|after|17|34
+minuta|minute|18|20
+sekunda|second|19|21
+godzina|hour|20|18
+jest pierwsza (godzina)|it is one o’clock|21|+il est une heure
+o (godzinie)|at (time)|22|24
+pół (godziny)|half (hour)|23|+et demie
+za (przed pełną godziną)|to (the hour)|24|+moins
+po (pełnej godzinie)|past (the hour)|25|+et
+kwadrans|quarter (of an hour)|26|19
+późno|late|27|25
+wcześnie|early|28|26
+rano, poranek|morning|29|27
+przedpołudnie|morning (duration)|+la mañana|36
+południe (pora)|noon|30|28
+popołudnie|afternoon|31|29
+wieczór|evening|+la noche|30
+noc|night|32|31
+północ (pora)|midnight|+la medianoche|32
+wczoraj|yesterday|33|45
+dzisiaj|today|34|46
+jutro|tomorrow|35|47
+już|already|36|56
+jeszcze, wciąż|still, yet|37|55
+teraz|now|38|42
+natychmiast, zaraz|right away|39|+tout de suite
+zawsze|always|40|50
+często|often|41|51
+normalny|normal|42|+normal
+czasami|sometimes|43|52
+nigdy|never|44|54
+rzadko|rarely|+raramente|53
+aż do|until|45|40
+potem, następnie|then|46|44
+najpierw|first|+primero|43
+zaczynać|begin, start|47|59
+początek|beginning|48|+le début
+kończyć|finish|49|60
+koniec|end|50|+la fin
+za (o czasie)|in (time)|+dentro de|22
+z, od (pochodzenie)|from, of|+de|23
+około (o czasie)|around (time)|+hacia|35
+dzień (cały)|day (duration)|+el día|37
+wieczór (cały)|evening (duration)|+la velada|38
+od (kiedy)|since|+desde|39
+ostatni|last|+último|48
+następny|next|+próximo|49
+długo|a long time|+mucho tiempo|57
+niedługo, wkrótce|soon|+pronto|58
+spieszyć się|hurry|+darse prisa|61
+#03|Części ciała|parts of the body|las partes del cuerpo|les parties du corps
+ciało|body|51|62
+głowa|head|52|63
+włos|hair (single)|+el pelo|64
+twarz|face|53|65
+oko|eye|54|66
+widzieć|see|55|67
+ucho|ear|56|68
+słyszeć|hear|57|69
+nos|nose|58|70
+usta|mouth|59|71
+język (narząd)|tongue|60|+la langue
+ząb|tooth|61|72
+gardło|throat|62|73
+klatka piersiowa|chest|63|76
+plecy|back|+la espalda|75
+serce|heart|64|77
+krew|blood|65|+le sang
+ramię, ręka|arm|66|74
+łokieć|elbow|67|+le coude
+dłoń|hand|68|79
+palec|finger|69|+le doigt
+brzuch|belly|70|78
+żołądek|stomach|71|+l’estomac
+noga|leg|72|80
+kolano|knee|73|+le genou
+stopa|foot|74|81
+skóra|skin|75|+la peau
+#04|Dom|house|la casa|la maison
+dom|house|76|82
+mieszkać|live|77|+habiter
+sąsiad|neighbour|78|84
+mieszkanie|flat|79|90
+piętro|floor, storey|80|87
+schody|stairs|81|85
+winda|lift|82|+l’ascenseur
+drzwi|door|83|88
+klucz|key|84|89
+korytarz|corridor|85|91
+kuchnia|kitchen|86|92
+pokój|room|87|+la pièce
+toaleta|toilet|88|111
+lustro|mirror|89|110
+pomieszczenie, sala|room, hall|90|109
+salon|living room|91|95
+półka, regał|shelf|92|105
+fotel|armchair|93|97
+wygodny|comfortable|94|+confortable
+kanapa|sofa|95|98
+podłoga|floor|96|+le sol
+dywan|carpet|97|96
+jadalnia|dining room|98|+la salle à manger
+krzesło|chair|99|93
+stół|table|100|94
+lampa|lamp|101|108
+sufit|ceiling|102|+le plafond
+sypialnia|bedroom|103|102
+łóżko|bed|104|103
+szafa|wardrobe|105|104
+ściana|wall|106|99
+okno|window|107|100
+balkon|balcony|108|101
+patio, dziedziniec|patio, courtyard|109|+la cour
+garaż|garage|+el garaje|83
+parter|ground floor|+la planta baja|86
+wazon|vase|+el jarrón|106
+komoda|chest of drawers|+la cómoda|107
+#05|Dźwięki|sounds|los sonidos|les sons
+cisza|silence|110|+le silence
+cichy (o dźwięku)|quiet|111|+bas
+hałas|noise|112|+le bruit
+głośny|loud|113|113
+wołać|call|114|+appeler
+głos|voice|+la voz|112
+milczący, bezgłośny|silent|+silencioso|114
+dzwonić (o dzwonku)|ring|+sonar|115
+pukać, uderzać|knock, hit|+golpear|116
+#06|Ekologia|ecology|la ecología|l’écologie
+niszczyć, szkodzić|damage|115|120
+chronić|protect|116|118
+środowisko|environment|117|+l’environnement
+park|park|+el parque|117
+przemysł|industry|+la industria|119
+#07|Finanse|finance|las finanzas|les finances
+pieniądze|money|118|121
+mieć|have|119|122
+kosztować|cost|120|134
+cena|price|121|131
+tani|cheap|122|133
+drogi|expensive|123|132
+dość, wystarczająco|enough|124|+assez
+bezpłatny|free of charge|125|+gratuit
+rachunek, konto|account, bill|126|+le compte
+płacić|pay|127|135
+wydawać (pieniądze)|spend|128|139
+prawie|almost|129|+presque
+pożyczać (komuś)|lend|130|128
+oszczędzać|save|131|140
+bank|bank|132|123
+zmieniać, wymieniać|change|133|124
+biuro|office|+la oficina|125
+dawać|give|+dar|126
+brać|take|+tomar|127
+pożyczać (od kogoś)|borrow|+pedir prestado|129
+ile|how much|+cuánto|130
+bankowy|bank (adj.)|+bancario|136
+drobne (pieniądze)|change (coins)|+el cambio|137
+oddawać, zwracać|give back|+devolver|138
+#08|Gospodarka|economy|la economía|l’économie
+przemysł|industry|134|+l’industrie
+produkować|manufacture|135|+fabriquer
+firma, przedsiębiorstwo|company|136|142
+prywatny|private|137|143
+publiczny|public|138|144
+interes, biznes|business|139|141
+handlować|trade|140|+faire du commerce
+społeczeństwo, spółka|society, company|+la sociedad|145
+fabryka|factory|+la fábrica|146
+#09|Higiena|hygiene|la higiene|l’hygiène
+myć|wash|141|+laver
+myć się|wash oneself|+lavarse|147
+mydło|soap|142|148
+szampon|shampoo|143|149
+czesać|comb|144|+peigner
+krem|cream|145|159
+golić|shave|146|+raser
+brać prysznic|take a shower|147|+se doucher
+ręcznik|towel|148|153
+mokry|wet|149|154
+suchy|dry|150|155
+kłaść spać|put to bed|151|+coucher
+kłaść się spać|go to bed|+acostarse|160
+spać|sleep|152|161
+budzić|wake (someone)|153|+réveiller
+wstawać|get up|154|162
+sjesta, drzemka|siesta, nap|155|+la sieste
+pasta do zębów|toothpaste|+la pasta de dientes|150
+prysznic|shower|+la ducha|151
+kąpiel|bath|+el baño|152
+chusteczka do nosa|handkerchief|+el pañuelo|156
+szczotka|brush|+el cepillo|157
+szczotkować|brush|+cepillar|158
+#10|Kalendarz|calendar|el calendario|le calendrier
+kalendarz|calendar|156|+le calendrier
+dzień|day|157|163
+tydzień|week|165|164
+poniedziałek|Monday|158|165
+wtorek|Tuesday|159|166
+środa|Wednesday|160|167
+czwartek|Thursday|161|168
+piątek|Friday|162|169
+sobota|Saturday|163|170
+niedziela|Sunday|164|171
+weekend|weekend|+el fin de semana|172
+miesiąc|month|166|173
+styczeń|January|167|174
+luty|February|168|175
+marzec|March|169|176
+kwiecień|April|170|177
+maj|May|171|178
+czerwiec|June|172|179
+lipiec|July|173|180
+sierpień|August|174|181
+wrzesień|September|175|182
+październik|October|176|183
+listopad|November|177|184
+grudzień|December|178|185
+rok|year|179|187
+rok (w rachubie lat)|year (count)|+el año|186
+pora roku|season|180|188
+wiosna|spring|181|189
+lato|summer|182|190
+jesień|autumn|183|191
+zima|winter|184|192
+Nowy Rok|New Year|185|+le Nouvel An
+#11|Kolory|colours|los colores|les couleurs
+kolor|colour|186|193
+biały|white|187|194
+czarny|black|188|195
+czerwony|red|189|196
+żółty|yellow|190|197
+zielony|green|191|198
+niebieski|blue|192|199
+szary|grey|193|202
+brązowy|brown|194|200
+jasny|light|195|+clair
+ciemny|dark|196|+foncé
+pomarańczowy|orange|+naranja|201
+różowy|pink|+rosa|203
+#12|Kraje, narodowości, języki|countries, nationalities, languages|países, nacionalidades, idiomas|pays, nationalités, langues
+kraj|country|197|204
+pochodzić z|be from|198|+être de
+Polska|Poland|199|205
+Hiszpania|Spain|200|214
+Niemcy|Germany|201|212
+Anglia|England|202|211
+Francja|France|203|208
+Włochy|Italy|204|213
+Grecja|Greece|205|+la Grèce
+Rosja|Russia|206|215
+Ameryka|America|207|+l’Amérique
+Stany Zjednoczone|United States|208|218
+Meksyk|Mexico|209|+le Mexique
+Argentyna|Argentina|210|+l’Argentine
+mówić|speak|211|225
+wiedzieć, umieć|know|212|+savoir
+tłumaczyć (na inny język)|translate|213|226
+hiszpański (język)|Spanish (language)|214|+l’espagnol
+słownik|dictionary|215|+le dictionnaire
+język (mowa)|language|216|222
+język (obcy)|language|217|+la langue
+zagranica|abroad|218|221
+cudzoziemiec|foreigner|219|+l’étranger
+Polak|Pole|+el polaco|206
+polski|Polish|+polaco|207
+Francuz|Frenchman|+el francés|209
+francuski|French|+francés|210
+Belgia|Belgium|+Bélgica|216
+Szwajcaria|Switzerland|+Suiza|217
+amerykański|American|+americano|219
+Europa|Europe|+Europa|220
+francuski (język)|French (language)|+el francés|223
+polski (język)|Polish (language)|+el polaco|224
+#13|Kształty|shapes|las formas|les formes
+kształt|shape|220|227
+kwadrat|square|221|230
+koło, okrąg|circle|222|228
+okrągły|round|223|229
+prosty|straight|224|+droit
+płaski|flat|+plano|231
+#14|Kultura i sztuka|culture and art|la cultura y el arte|la culture et l’art
+kultura|culture|225|232
+muzeum|museum|226|+le musée
+obraz|painting|227|236
+malować|paint|228|238
+sztuka|art|229|+l’art
+rysować|draw|230|239
+fotografia|photography|231|234
+aparat fotograficzny|camera|232|+l’appareil photo
+kino|cinema|233|252
+film|film|234|250
+teatr|theatre|235|253
+aktor|actor|236|251
+tańczyć|dance|237|240
+muzyka|music|238|244
+klasyczny|classical|239|+classique
+słuchać|listen|240|248
+grać (na instrumencie)|play (an instrument)|241|+jouer
+fortepian|piano|242|247
+gitara|guitar|243|246
+zespół|band|244|+le groupe
+koncert|concert|245|254
+śpiewać|sing|246|241
+cud|wonder|247|+la merveille
+interesować się|be interested in|+interesarse|233
+zdjęcie|photo|+la foto|235
+świetny, genialny|great|+genial|237
+piosenkarz|singer|+el cantante|242
+sławny|famous|+famoso|243
+muzyk|musician|+el músico|245
+oglądać|watch|+mirar|249
+#15|Liczby|numbers|los números|les nombres
+liczyć|count|248|+compter
+numer|number|249|255
+ile|how many|250|+combien
+zero|zero|251|256
+jeden|one|252|257
+dwa|two|253|258
+trzy|three|254|259
+cztery|four|255|260
+pięć|five|256|261
+sześć|six|257|262
+siedem|seven|258|263
+osiem|eight|259|264
+dziewięć|nine|260|265
+dziesięć|ten|261|266
+jedenaście|eleven|262|267
+dwanaście|twelve|263|268
+trzynaście|thirteen|264|269
+czternaście|fourteen|265|270
+piętnaście|fifteen|266|271
+szesnaście|sixteen|267|272
+siedemnaście|seventeen|268|273
+osiemnaście|eighteen|269|274
+dziewiętnaście|nineteen|270|275
+dwadzieścia|twenty|271|276
+trzydzieści|thirty|272|277
+czterdzieści|forty|273|278
+pięćdziesiąt|fifty|274|279
+sześćdziesiąt|sixty|275|280
+siedemdziesiąt|seventy|276|281
+osiemdziesiąt|eighty|277|282
+dziewięćdziesiąt|ninety|278|283
+sto|one hundred|279|284
+dwieście|two hundred|280|+deux cents
+trzysta|three hundred|281|+trois cents
+czterysta|four hundred|282|+quatre cents
+pięćset|five hundred|283|+cinq cents
+sześćset|six hundred|284|+six cents
+siedemset|seven hundred|285|+sept cents
+osiemset|eight hundred|286|+huit cents
+dziewięćset|nine hundred|287|+neuf cents
+tysiąc|thousand|288|285
+milion|million|289|286
+miliard|billion|290|287
+raz (krotność)|time (occurrence)|+la vez|288
+#16|Media i technologia|media and technology|los medios y la tecnología|les médias et la technologie
+poczta|post|291|289
+list|letter|292|292
+kartka, karta|card|293|+la carte
+pocztowy|postal|294|290
+znaczek|stamp|295|293
+adres|address|296|+l’adresse
+wysyłać|send|297|297
+listonosz|postman|298|291
+telefon|telephone|299|+le téléphone
+dzwonić (telefonować)|phone|300|298
+słucham? (przez telefon)|hello? (on the phone)|301|+Allô ?
+telefoniczny|telephone (adj.)|302|+téléphonique
+gazeta|newspaper|303|304
+czasopismo|magazine|304|303
+radio|radio|305|306
+telewizor|TV set|306|307
+telewizja|television|307|308
+program|programme|308|+le programme
+komputer|computer|309|312
+internet|internet|310=Internet|+Internet
+wiadomość|message|311|302
+elektroniczny|electronic|312|+électronique
+koperta|envelope|+el sobre|294
+paczka|parcel|+el paquete|295
+adresować|address (a letter)|+poner la dirección|296
+komórka (telefon)|mobile phone|+el móvil|299
+aparat, urządzenie|device|+el aparato|300
+błąd|mistake|+el error|301
+informować|inform|+informar|305
+kanał (telewizyjny)|channel|+el canal|309
+magnetofon|tape recorder|+el magnetófono|310
+e-mail|e-mail|+el correo electrónico|311
+#17|Miary|measures|las medidas|les mesures
+metr|metre|313|+le mètre
+centymetr|centimetre|314|+le centimètre
+kilometr|kilometre|315|342
+gram|gram|316|+le gramme
+kilogram|kilogram|317|341
+tona|tonne|318|+la tonne
+pół|half|319|343
+lekki|light|320|332
+ciężki|heavy|321|333
+litr|litre|322|+le litre
+butelka|bottle|323|316
+pełny|full|324|339
+pusty|empty|325|338
+puszka|can|326|317
+paczka, opakowanie|packet|327|314
+kawałek|piece|328|313
+coś|something|329|318
+wszystko|everything|330|319
+nic|nothing|331|320
+duży|big|332|+grand
+mały|small|333|+petit
+dużo|a lot|334|323
+mało|little|335|326
+tylko|only|336|328
+długi|long|337|334
+krótki|short|338|335
+szeroki|wide|339|+large
+wąski|narrow|340|+étroit
+cały|whole|+todo|321
+dość, wystarczająco|enough|+bastante|322
+więcej|more|+más|324
+mniej|less|+menos|325
+kilka|a few|+algunos|327
+około|about|+aproximadamente|329
+niski|low|+bajo|330
+wysoki|high|+alto|331
+gruby|thick|+grueso|336
+cienki|thin|+fino|337
+za dużo, zbyt|too much|+demasiado|340
+pudełko|box|+la caja|315
+#18|Miasto|town|la ciudad|la ville
+miasto|town, city|341|348
+stolica|capital|342|346
+ulica|street|343|351
+plac|square|344|352
+centrum|centre|345|347
+dzielnica|district|346|+le quartier
+park|park|347|+le parc
+bank|bank|348|+la banque
+autobus|bus|349|355
+tramwaj|tram|350|354
+przystanek|stop|351|356
+metro|underground|352|358
+taksówka|taxi|353|357
+parkować|park|354|361
+most|bridge|355|364
+budować|build|356|+construire
+budynek|building|357|350
+nowoczesny|modern|358|349
+stary, zabytkowy|old, ancient|359|+ancien
+żyć|live|+vivir|344
+mieszkać|live, reside|+habitar|345
+hałas|noise|+el ruido|353
+stacja|station|+la estación|359
+bilet|ticket|+el billete|360
+parking|car park|+el aparcamiento|362
+przechodzić (przez ulicę)|cross|+cruzar|363
+#19|Moda|fashion|la moda|la mode
+ubranie|clothes|360|365
+nosić (ubranie)|wear|361|+porter
+sweter|jumper|362|369
+koszula|shirt|363|371
+spodnie|trousers|364|378
+skarpetka|sock|365|384
+dżinsy|jeans|366|379
+kurtka|jacket|367|377
+kieszeń|pocket|368|381
+bluzka|blouse|369|372
+spódnica|skirt|370|382
+sukienka|dress|371|383
+płaszcz|coat|372|376
+parasol|umbrella|373|+le parapluie
+kapelusz|hat|374|366
+but|shoe|375|385
+kozak (but)|boot|376|+la botte
+elegancki|elegant|377|397
+ubierać (kogoś)|dress|378|+habiller
+moda|fashion|379|396
+torebka|handbag|380|+le sac à main
+pierścionek|ring|381|391
+okulary|glasses|382|390
+zegarek|watch|383|+la montre
+świetny|great|384|+formidable
+zbyt, za bardzo|too (much)|385|+trop
+wkładać (ubranie)|put on|+ponerse|367
+zdejmować|take off|+quitarse|368
+koszulka|T-shirt|+la camiseta|370
+garnitur|suit|+el traje|373
+krawat|tie|+la corbata|374
+marynarka|jacket (suit)|+la chaqueta|375
+szorty|shorts|+los pantalones cortos|380
+ubierać się|get dressed|+vestirse|386
+rozbierać się|get undressed|+desvestirse|387
+ubrany|dressed|+vestido|388
+przebierać się|get changed|+cambiarse|389
+przymierzać|try on|+probarse|392
+rozmiar|size|+la talla|393
+mały|small|+pequeño|394
+duży|big|+grande|395
+okropny|horrible|+horrible|398
+#20|Mowa i komunikacja|speech and communication|el habla y la comunicación|la parole et la communication
+jak|how|386|411
+mówić, powiedzieć|say|387|402
+tak|yes|388|405
+nie|no|389|406
+że|that|390|400
+słowo|word|391|399
+znaczyć|mean|392|401
+zdanie|sentence|393|+la phrase
+przykład|example|394|410
+opisywać|describe|395|409
+literować|spell|396|413
+przedstawiać|introduce|397|415
+nazywać się|be called|398|412
+miło mi|pleased to meet you|399|420
+znać|know (someone)|400|414
+przyjemność|pleasure|401|+le plaisir
+pan|Mr, sir|402|416
+pani|Mrs, madam|403|417
+szanowny|dear (formal)|404|+cher
+znajdować, spotykać|find, meet|405|+trouver
+spotkanie, randka|appointment, date|406|+le rendez-vous
+dzień dobry|good morning|407|419
+dobry wieczór|good evening|408|425
+dobranoc|good night|409|427
+cześć|hi|410|+Salut !
+co słychać?|how are you?|411|422=Comment ça va ?
+wkrótce|soon|412|+bientôt
+do widzenia|goodbye|413|+Au revoir !
+miłego dnia|have a nice day|414|+Bonne journée !
+dziękuję|thank you|415|430
+nie ma za co|you’re welcome|416|431
+prosić|ask for|417|428
+proszę|please|418|429
+przepraszam|excuse me|419|+Pardon !
+przykro mi|I’m sorry|420|434
+szkoda|pity|421|+dommage
+mówić (rozmawiać)|speak|+hablar|403
+czy (w pytaniu)|question particle|-|404
+nie (przeczenie)|not|+no|407
+ależ tak (na przeczenie)|yes (contradicting)|+que sí|408
+panna|Miss|+señorita|418
+witać się|greet each other|+saludarse|421
+dobrze|well|+bien|423
+źle|badly|+mal|424
+zobaczyć się znowu|see again|+volver a verse|426
+wybaczać|excuse, forgive|+disculpar|432
+przebaczenie|forgiveness|+el perdón|433
+poważny (o sprawie)|serious|+grave|435
+nic nie szkodzi|never mind|+No pasa nada|436
+proszę (podając), oto|here you are|+aquí tienes|437
+drogi (bliski)|dear|+querido|438
+na zdrowie! (toast)|cheers!|+¡Salud!|439
+nawzajem|same to you|+¡Igualmente!|440
+#21|Natura|nature|la naturaleza|la nature
+przyroda|nature|422|441
+świat|world|423|445
+gwiazda|star|424|443
+Księżyc|Moon|425|444
+Ziemia|Earth|426|446
+woda|water|427|+l’eau
+ocean|ocean|428|447
+wyspa|island|429|454
+morze|sea|430|448
+rzeka|river|431|457
+jezioro|lake|432|453
+góra|mountain|433|456
+las|forest|434|455
+obserwować|observe|+observar|442
+brzeg|shore, edge|+la orilla|449
+plaża|beach|+la playa|450
+piasek|sand|+la arena|451
+kamień|stone|+la piedra|452
+teren|terrain|+el terreno|458
+#22|Nauka i edukacja|learning and education|el aprendizaje y la educación|l’apprentissage et l’éducation
+szkoła|school|435|459
+klasa (grupa uczniów)|class|436|464
+nauczyciel|teacher|437|470
+uczeń|pupil|438|460
+pilny|diligent|439|+appliqué
+leniwy|lazy|440|+paresseux
+studiować|study|441|497
+uniwersytet|university|442|498
+profesor|professor|443|500
+zajęcia|class (session)|444|+la séance
+przerwa|break|445|475
+uczęszczać|attend|446|+assister
+kurs|course|447|499
+lekcja|lesson|448|465
+temat|topic|449|466
+pisać|write|450|468
+tablica|blackboard|451|469
+kreda|chalk|452|467
+książka|book|453|478
+czytać|read|454|477
+tekst|text|455|+le texte
+o (czymś), na temat|about|456|+sur
+strona|page|457|481
+biblioteka|library|458|476
+uczyć się|learn|459|463
+łatwy|easy|460|486
+trudny|difficult|461|487
+rozumieć|understand|462|474
+powtarzać|repeat|463|482
+zadanie domowe|homework|464|495
+zeszyt|exercise book|465|479
+pokazywać|show|466|+montrer
+pytać|ask|467|+demander
+odpowiadać|answer|468|473
+wiedzieć|know|469|483
+zapominać|forget|470|496
+przygotowany|prepared|471|+préparé
+egzamin|exam|472|+l’examen
+błąd|mistake|473|+la faute
+dyskutować|discuss|474|+discuter
+ocena|mark|475|+la note
+przedmiot (szkolny)|subject|476|488
+ulubiony|favourite|477|+préféré
+matematyka|mathematics|478|490
+geografia|geography|479|491
+chemia|chemistry|480|492
+fizyka|physics|481|493
+historia|history|482|489
+biologia|biology|483|494
+kolega (ze szkoły)|classmate|484|+le camarade
+inteligencja|intelligence|485|+l’intelligence
+głupota, bzdura|nonsense|486|+la bêtise
+musieć|have to|487|+devoir
+trzeba|one must|488|+il faut
+błyskotliwy|brilliant|+brillante|461
+głupi|stupid|+tonto|462
+wyjaśniać|explain|+explicar|471
+pytanie|question|+la pregunta|472
+słownik|dictionary|+el diccionario|480
+sprawdzać|check|+controlar|484
+pomysł|idea|+la idea|485
+nauczycielka|teacher (female)|+la profesora|501
+#23|Odżywianie|food and nutrition|la alimentación|l’alimentation
+jeść śniadanie|have breakfast|489|+prendre le petit déjeuner
+głód|hunger|490|507
+żywność, pokarm|food|491|502
+chleb|bread|492|508
+bułka|bread roll|493|+le petit pain
+kroić|cut|494|519
+masło|butter|495|511
+miód|honey|496|513
+dżem|jam|497|512
+mleko|milk|498|535
+kakao|cocoa|499|+le cacao
+jogurt|yoghurt|500|+le yaourt
+ser|cheese|501|514
+twaróg|curd cheese|502|+le fromage blanc
+świeży|fresh|503|526
+śmietana|cream|504|531
+jajko|egg|505|515
+szynka|ham|506|516
+kiełbasa|sausage|507|518
+gotować|cook|508|530
+restauracja|restaurant|509|544
+jeść|eat|510|503
+jeść kolację|have dinner|511|506
+zupa|soup|512|520
+ryż|rice|513|521
+makaron|pasta|514|+les pâtes
+frytki|chips, fries|515|+les frites
+olej|oil|516|+l’huile
+ryba (jedzenie)|fish|517|+le poisson
+smażyć|fry|518|+faire frire
+mięso|meat|519|522
+owoce morza|seafood|520|+les fruits de mer
+paella|paella|521|+la paella
+sos|sauce|522|+la sauce
+sól|salt|523|523
+pieprz|pepper|524|524
+smaczny|tasty|525|+savoureux
+sałatka|salad|526|525
+smacznego!|enjoy your meal!|527|+Bon appétit !
+pragnienie|thirst|528|532
+pić|drink|529|533
+sok|juice|530|541
+mineralny|mineral|531|+minéral
+kawiarnia|café|532|546
+czekolada|chocolate|533|528
+tort, ciasto|cake|534|529
+słodki|sweet|535|+sucré
+ciastko|pastry|536|+la pâtisserie
+herbatnik|biscuit|537|+le biscuit
+lody|ice cream|538|527
+kawa|coffee|539|534
+czarna kawa|black coffee|540|+le café noir
+herbata|tea|541|536
+cukier|sugar|542|537
+bar|bar|543|+le bar
+tapa (przekąska)|tapa|544|+la tapa
+omlet|omelette|545|+l’omelette
+piwo|beer|546|543
+wino|wine|547|542
+białe wino|white wine|548|+le vin blanc
+jeść obiad|have lunch|+almorzar|504
+śniadanie|breakfast|+el desayuno|505
+bagietka|baguette|+la barra de pan|509
+rogalik|croissant|+el cruasán|510
+kanapka|sandwich|+el bocadillo|517
+woda|water|+el agua|538
+gazowany|sparkling|+con gas|539
+danie|dish|+el plato|540
+kawiarnia (lokal)|café|+el café|545
+posiłek|meal|+la comida|547
+apetyt|appetite|+el apetito|548
+pyszny|delicious|+delicioso|549
+#24|Opinie|opinions|las opiniones|les opinions
+opinia, zdanie|opinion|549|563
+pomysł|idea|550|+l’idée
+dlaczego|why|551|555
+ponieważ|because|552|556
+dlatego|that’s why|553|+c’est pourquoi
+i|and|554|553
+i (przed i-, hi-)|and (before i-)|555|-
+myśleć|think|556|550
+też, także|also|557|557
+też nie|neither|558|+non plus
+ale|but|559|558
+lecz, tylko|but (rather)|560|+mais plutôt
+lub|or|561|560
+lub (przed o-, ho-)|or (before o-)|562|-
+że|that|563|551
+jeśli|if|564|+si
+woleć|prefer|565|+préférer
+równy, taki sam|equal|566|559
+więcej, bardziej|more|567|+plus
+mniej|less|568|+moins
+możliwy|possible|569|554
+tak ... jak|as ... as|570|+aussi ... que
+tyle ... co|as much as|571|+autant que
+pewny|sure|572|572
+jasny, oczywisty|clear|573|+clair
+prawda|truth|574|+la vérité
+ważny|important|575|552
+ten sam|the same|+el mismo|561
+różny|different|+diferente|562
+zgoda!|agreed!|+¡De acuerdo!|564
+móc|can|+poder|565
+może|maybe|+quizás|566
+prawdziwy|true|+verdadero|567
+naprawdę|really|+de verdad|568
+fałszywy|false|+falso|569
+prawdopodobnie|probably|+probablemente|570
+więc|so|+entonces|571
+racja|right (being right)|+la razón|573
+wina, krzywda|wrong, fault|+la culpa|574
+zwłaszcza|especially|+sobre todo|575
+jak, jako|like, as|+como|576
+#25|Osoba|person|la persona|la personne
+być|be|576|577
+ja|I|577|+je
+ty|you|578|+tu
+on|he|579|+il
+ona|she|580|+elle
+pan, pani (forma grzecznościowa)|you (formal)|581|+vous
+my|we|582|+nous
+wy|you (plural)|583|+vous
+oni|they|584|+ils
+państwo (forma grzecznościowa)|you (formal plural)|585|+vous
+być (stan, położenie)|be (state)|586|-
+kto|who|587|592
+kobieta|woman|588|579
+mężczyzna|man|589|578
+chłopiec|boy|590|580
+osoba|person|591|586
+człowiek|human being|592|+l’être humain
+ludzie|people|593|587
+ktoś|someone|594|590
+nikt|nobody|595|+personne
+jakiś, któryś|some|596|+quelque
+żaden|none|597|+aucun
+inny|other|598|591
+każdy|each|599|588
+wszyscy|everybody|600|589
+dziewczynka, dziewczyna|girl|+la chica|581
+to|that, it|+eso|582
+jaki, który|which|+cuál|583
+ten|this|+este|584
+ta|this (fem.)|+esta|585
+mój|my|+mi|593
+twój|your|+tu|594
+jego, jej|his, her|+su|595
+nasz|our|+nuestro|596
+wasz, pański|your|+vuestro|597
+ich|their|+su|598
+#26|Państwo|the state|el Estado|l’État
+państwo|state|601|599
+wolność|freedom|602|+la liberté
+prezydent|president|603|600
+parlament|parliament|604|+le parlement
+minister|minister|605|+le ministre
+rządzić|govern|606|+gouverner
+naród|nation|607|603
+król|king|+el rey|601
+królowa|queen|+la reina|602
+granica|border|+la frontera|604
+#27|Podróże|travel|los viajes|les voyages
+podróżować|travel|608|609
+wakacje|holidays|609|605
+biuro podróży, agencja|agency|610|+l’agence
+rezerwować|book|611|+réserver
+hotel|hotel|612|613
+spędzać (czas)|spend (time)|613|615
+plecak|rucksack|614|+le sac à dos
+torba|bag|615|607
+walizka|suitcase|616|606
+bagaż|luggage|617|+les bagages
+gotowy|ready|618|+prêt
+granica|border|619|+la frontière
+paszport|passport|620|619
+mapa|map|621|+la carte
+wycieczka|trip, excursion|622|617
+kemping|campsite|623|+le camping
+namiot|tent|624|+la tente
+turystyka|tourism|625|+le tourisme
+informować|inform|626|+informer
+planować|plan|627|+planifier
+zwiedzać, odwiedzać|visit|628|620
+przewodnik|guide|629=el guía|+le guide
+zabytek, pomnik|monument|630|625
+sławny|famous|631|+célèbre
+odpoczywać|rest|632|+se reposer
+plaża|beach|633|+la plage
+brać, przyjmować|take|634|+prendre
+spokój|calm, peace|635|+le calme
+kąpać|bathe|636|+baigner
+przyjemny|pleasant|637|616
+witać, pozdrawiać|greet|638|+saluer
+wracać|come back|639|629
+podróż|journey|+el viaje|608
+droga, szosa|road|+la carretera|610
+wyjeżdżać|leave|+marcharse|611
+przyjeżdżać|arrive|+llegar|612
+spotykać|meet|+encontrar|614=rencontrer
+zagranica|abroad|+el extranjero|618
+agent|agent|+el agente|621
+turysta|tourist|+el turista|622
+grupa|group|+el grupo|623
+plan (miasta)|street map|+el plano|624
+muzeum|museum|+el museo|626
+zamek|castle|+el castillo|627
+wspaniały|magnificent|+magnífico|628
+pamiętać|remember|+acordarse|630
+#28|Pogoda|weather|el tiempo|le temps
+pogoda|weather|640|631
+słońce|sun|641|636
+upał|heat|642|+la chaleur
+gorący|hot|643|633
+zimny|cold|644|634
+padać (o deszczu)|rain|645|640
+deszcz|rain|646|+la pluie
+padać (o śniegu)|snow|647|638
+śnieg|snow|648|+la neige
+lód|ice|649|+la glace
+wiatr|wind|650|641
+powietrze|air|651|642
+niebo|sky|652|643
+chmura|cloud|653|639
+temperatura|temperature|654|+la température
+stopień|degree|655|646
+piękny (o pogodzie)|fine, beautiful|+bonito|632
+prognoza pogody|weather forecast|+el pronóstico del tiempo|635
+świecić|shine|+brillar|637
+pogodny, jasny|clear|+despejado|644
+ciemny, pochmurny|dark|+oscuro|645
+#29|Polityka|politics|la política|la politique
+polityka|politics|656|647
+partia|party|657|+le parti
+organizować|organise|658|650
+polityczny|political|+político|648
+proponować|propose|+proponer|649
+#30|Praca|work|el trabajo|le travail
+pracować|work|659|651
+zawód|profession|660|654
+robić|do, make|661|+faire
+sekretariat|secretary’s office|662|+le secrétariat
+biuro|office|663|+le bureau
+szef|boss|664|661
+dyrektor|director|665|+le directeur
+inżynier|engineer|666|656
+zarabiać|earn|667|658
+zmęczony|tired|668|660
+praca|work|+el trabajo|652
+trzeba, należy|be necessary|+hacer falta|653
+asystent|assistant|+el asistente|655
+pracowity|hard-working|+trabajador|657
+zajęty|busy|+ocupado|659
+kolega z pracy|colleague|+el colega|662
+zatrudnienie, posada|job|+el empleo|663
+#31|Prawo|law|el derecho|le droit
+kraść|steal|669|664
+złodziej|thief|670|+le voleur
+policja|police|671|668
+sąd|court|672|+le tribunal
+sędzia|judge|673|+le juge
+prawo|law|674|+le droit
+zabijać|kill|+matar|665
+martwy|dead|+muerto|666
+żywy|alive|+vivo|667
+więzienie|prison|+la cárcel|669
+prawnik|lawyer|+el jurista|670
+#32|Problemy społeczne|social problems|los problemas sociales|les problèmes sociaux
+problem|problem|675|671
+alkohol|alcohol|676|+l’alcool
+tytoń|tobacco|677|+le tabac
+narkotyk|drug|678|+la drogue
+sytuacja|situation|679|672
+bieda, ubóstwo|poverty|680|+la pauvreté
+bogactwo|wealth|681|+la richesse
+społeczeństwo|society|+la sociedad|673
+biedny|poor|+pobre|674
+bogaty|rich|+rico|675
+#33|Przedmioty|objects|los objetos|les objets
+rzecz|thing|682|676
+ołówek|pencil|683|679
+długopis|ballpoint pen|684|680
+pióro|fountain pen|685|+le stylo plume
+wymazywać, kasować|erase|686|+effacer
+linijka|ruler|687|+la règle
+portfel|wallet|688|692
+zostawiać|leave|689|691
+gubić, tracić|lose|690|683
+szukać|look for|691|684
+znajdować|find|692|685
+przynosić|bring|693|686
+nowy|new|694|695
+stary|old|695|694
+bawić się, grać|play|696|+jouer
+lalka|doll|697|678
+z (kimś, czymś)|with|698|689
+bez|without|699|690
+zabawka|toy|+el juguete|677
+parasol|umbrella|+el paraguas|681
+trzymać|hold|+sostener|682
+zabierać (ze sobą)|take away|+llevarse|687
+podawać, przekazywać|pass|+pasar|688
+nowiutki, fabrycznie nowy|brand new|+nuevo|693
+dawny, były|former|+antiguo|696
+karta, mapa|card, map|+la tarjeta|697
+zapałka|match|+la cerilla|698
+nożyczki|scissors|+las tijeras|699
+łańcuch|chain|+la cadena|700
+używać|use|+utilizar|701
+chodzić, działać (o urządzeniu)|walk, work|+funcionar|702
+#34|Religia|religion|la religión|la religion
+religia|religion|700|703
+wierzyć|believe|701|707
+Bóg|God|702|708
+święto, impreza|holiday, party|703|+la fête
+Boże Narodzenie|Christmas|704|711
+dekorować, ozdabiać|decorate|705|+décorer
+Święty Mikołaj|Father Christmas|706|+le Père Noël
+Wigilia|Christmas Eve|707|+la veille de Noël
+kolęda|Christmas carol|708|714
+anioł|angel|709|709
+diabeł|devil|710|710
+szopka (bożonarodzeniowa)|nativity scene|711|+la crèche
+kościół|church|712|704
+krzyż|cross|713|706
+msza|mass|714|+la messe
+ksiądz|priest|715|705
+król|king|716|+le roi
+Wielkanoc|Easter|717|712
+tradycja|tradition|+la tradición|713
+#35|Rodzina|family|la familia|la famille
+rodzina|family|718|715
+ojciec|father|719|716
+matka|mother|720|717
+rodzice|parents|721|724
+brat|brother|722|718
+rodzeństwo|siblings|723|+les frères et sœurs
+dziecko|child|724|725
+syn|son|725|720
+dzieci (potomstwo)|children|726|+les enfants
+starszy|older|727|+aîné
+młodszy|younger|728|+cadet
+dziadek|grandfather|729|723
+wnuk|grandson|730|+le petit-fils
+wujek|uncle|731|729
+mąż|husband|732|726
+żona, kobieta|wife, woman|733|727
+kończyć (lata)|turn (an age)|734|+avoir ... ans
+urodziny|birthday|735|731
+imieniny|name day|736|+la fête
+przyjęcie, święto|party|737|732
+zapraszać|invite|738|733
+odwiedzać|visit|739|+rendre visite
+gość|guest|740|734
+życzyć|wish|741|+souhaiter
+gratulować|congratulate|742|+féliciter
+niespodzianka|surprise|743|+la surprise
+dawać w prezencie|give (as a present)|744|+offrir
+dawać|give|745|+donner
+dostawać, otrzymywać|receive|746|737
+od (kogoś)|from|747|738
+dla|for|748|739
+razem|together|749|740
+siostra|sister|+la hermana|719
+córka|daughter|+la hija|721
+babcia|grandmother|+la abuela|722
+ciocia|aunt|+la tía|728
+kuzyn|cousin|+el primo|730
+życzenia|wishes|+los deseos|735
+prezent|present|+el regalo|736
+sam, samotny|alone|+solo|741
+stanu wolnego|single|+soltero|742
+brać ślub|get married|+casarse|743
+niemowlę|baby|+el bebé|744
+rodzić się|be born|+nacer|745
+umierać|die|+morir|746
+#36|Rośliny|plants|las plantas|les plantes
+drzewo|tree|750|747
+palma|palm tree|751|+le palmier
+kwiat|flower|752|750
+róża|rose|753|751
+sadzić|plant|754|+planter
+rosnąć|grow|755|+pousser
+trawa|grass|756|749
+ogród|garden|757|752
+warzywo|vegetable|758|753
+ziemniak|potato|759|+la pomme de terre
+marchewka|carrot|760|754
+ogórek|cucumber|761|757
+pomidor|tomato|762|756
+cebula|onion|763|755
+papryka|pepper (vegetable)|764|+le poivron
+owoc|fruit|765|759
+jabłko|apple|766|760
+gruszka|pear|767|761
+truskawka|strawberry|768|762
+winogrono|grape|769|+le raisin
+pomarańcza|orange|770|768
+cytryna|lemon|771|766
+banan|banana|772|767
+grzyb|mushroom|+la seta|748
+sałata|lettuce|+la lechuga|758
+śliwka|plum|+la ciruela|763
+czereśnia|cherry|+la cereza|764
+brzoskwinia|peach|+el melocotón|765
+#37|Ruch i położenie|movement and position|el movimiento y la posición|le mouvement et la position
+iść, jechać|go|773|769
+gdzie|where|774|773
+dokąd|where to|775|+où
+do (kierunek)|to|776|775
+tutaj|here|777|778
+tam|there|778|779
+bliski|near (adj.)|779|+proche
+daleki|distant|780|+lointain
+z tyłu, za|behind|781|790
+przed|in front of|782|789
+obok|next to|783|+à côté
+naprzeciwko|opposite|784|797
+między|between|785|798
+środek|middle|786|791
+prosto|straight on|787|799
+lewy|left|788|801
+wchodzić|go in|789|782
+wychodzić|go out|790|783
+z (skąd)|from|791|777
+przychodzić|come|792|780
+w (miejscu)|in|793|772
+zostawać|stay|794|771
+w domu|at home|795|+à la maison
+sadzać|seat (someone)|796|+asseoir
+siadać|sit down|797|787
+w, na (miejscu)|in, at|798|774
+kłaść, stawiać|put|799|784
+na (powierzchni)|on top|800|785
+pod|under|801|786
+wkładać (do środka)|put in|802|+mettre
+wyjmować|take out|803|+sortir
+wieszać|hang|804|+accrocher
+przez|through|805|+par
+wchodzić (na górę)|go up|806|804
+schodzić|go down|807|805
+na górze|upstairs, above|808|+en haut
+na dole|downstairs, below|809|+en bas
+wschód|east|810|811
+zachód|west|811|812
+północ|north|812|809
+południe|south|813|810
+chodzić (pieszo)|walk|+caminar|770
+u (kogoś)|at (someone’s place)|+en casa de|776
+wracać (do domu)|return home|+volver a casa|781
+spadać, upadać|fall|+caer|788
+bok, strona|side|+el lado|792
+gubić się|get lost|+perderse|793
+pytać|ask|+preguntar|794
+daleko|far|+lejos|795
+blisko|near|+cerca|796
+prawy|right|+derecho|800
+skręcać|turn|+girar|802
+przechodzić (obok), mijać|pass|+pasar|803
+nisko|low|+bajo|806
+wysoko|high|+alto|807
+wszędzie|everywhere|+en todas partes|808
+#38|Sport i czas wolny|sport and leisure|el deporte y el tiempo libre|le sport et les loisirs
+sport|sport|814|813
+piłka (mała)|ball|815|+la balle
+rzucać|throw|816|828
+łapać|catch|817|+attraper
+grać|play|818|826
+piłka nożna|football|819|829
+piłka (duża)|ball|820|827
+siatkówka|volleyball|821|831
+koszykówka|basketball|822|830
+drużyna|team|823|832
+mecz|match|824|+le match
+stadion|stadium|825|+le stade
+biegać|run|826|818
+ćwiczenie|exercise|827|+l’exercice
+słaby|weak|828|824
+siła|strength|829|+la force
+jeździć na nartach|ski|830|+skier
+tenis|tennis|831|833
+pływać|swim|832|816
+basen|swimming pool|833|817
+rower|bicycle|834|821
+interesować|interest|835|+intéresser
+spacerować|go for a walk|836|836
+nudzić|bore|837|+ennuyer
+karta (do gry)|playing card|838|+la carte à jouer
+szachy|chess|839|+les échecs
+podobać się, lubić|like|840|+plaire
+dyskoteka|disco|841|837
+bawić się|have fun|842|838
+ulubiony|favourite|+preferido|814
+narty|skis|+el esquí|815
+szybko|fast|+rápido|819
+powoli|slowly|+despacio|820
+trenować, ćwiczyć|practise|+practicar|822
+silny|strong|+fuerte|823
+gra|game|+el juego|825
+wolny|free|+libre|834
+odpoczywać|rest|+descansar|835
+nudny|boring|+aburrido|839
+hobby|hobby|+el pasatiempo|840
+#39|Substancje i materiały|substances and materials|las sustancias y los materiales|les substances et les matériaux
+drewno|wood|843|844
+szkło|glass|844|845
+metal|metal|845|+le métal
+srebro|silver|846|842
+złoto|gold|847|841
+skóra (materiał)|leather|848|+le cuir
+papier|paper|849|847
+plastik|plastic|850|846
+twardy|hard|851|849
+miękki|soft|852|850
+żelazo|iron|+el hierro|843
+gaz|gas|+el gas|848
+#40|Świat fantazji|the world of fantasy|el mundo de la fantasía|le monde imaginaire
+opowiadać|tell|853|851
+dziwny|strange|854|858
+czarownica|witch|855|+la sorcière
+książę|prince|856|854
+fantazja, wyobraźnia|fantasy|857|857
+historia, opowieść|story|+la historia|852
+smok|dragon|+el dragón|853
+czarodziej|wizard|+el brujo|855
+duch|ghost|+el fantasma|856
+#41|Transport|transport|el transporte|le transport
+prowadzić (samochód)|drive|858|+conduire
+powoli|slowly|859|+lentement
+szybko|quickly|860|+vite
+samochód|car|861|859
+motocykl|motorcycle|862|+la moto
+wolny, powolny|slow|863|873
+szybki|fast|864|874
+szosa, droga|road|865|864
+pieszo|on foot|866|+à pied
+dworzec, stacja|station|867|866
+bilet|ticket|868|867
+pociąg|train|869|865
+czekać|wait|870|868
+punktualny|punctual|871|876
+miejsce (siedzące)|seat|872|+la place
+wolny (niezajęty)|free|873|+libre
+zajęty|taken|874|+occupé
+uwaga!|attention!|875|877
+statek|ship|876|872
+port|port|877|869
+latać|fly|878|+voler
+samolot|plane|879|870
+pilot|pilot|880|871
+lotnisko|airport|881|+l’aéroport
+kierowca|driver|+el conductor|860
+wypadek|accident|+el accidente|861
+mechanik|mechanic|+el mecánico|862
+naprawiać|repair|+reparar|863
+wygodny|comfortable|+cómodo|875
+#42|Uczucia|feelings|los sentimientos|les sentiments
+przyjaciel|friend|882|882
+chcieć, kochać|want, love|883|+vouloir
+kochać|love|884|880
+całować|kiss|885|884
+nienawidzić|hate|886|891
+cieszyć się|be glad|887|+se réjouir
+szczęśliwy|happy|888|901
+żart|joke|889|+la blague
+śmiać się|laugh|890|896
+płakać|cry|891|895
+smutny|sad|892|897
+mieć nadzieję|hope|893|888
+strach|fear|894|902
+okropny|horrible|895|892
+zadowolony|pleased|+contento|878
+dumny|proud|+orgulloso|879
+miłość|love|+el amor|881
+przyjaciółka|friend (female)|+la amiga|883
+buziak|kiss|+el beso|885
+przyjemność|pleasure|+el placer|886
+uwielbiać|adore|+adorar|887
+ochota|desire|+las ganas|889
+woleć|prefer|+preferir|890
+złościć się|get angry|+enfadarse|893
+wściekły|furious|+furioso|894
+radosny|joyful|+alegre|898
+uśmiechać się|smile|+sonreír|899
+szczęście (fart)|luck|+la suerte|900
+zaskakiwać|surprise|+sorprender|903
+niespodzianka|surprise|+la sorpresa|904
+#43|Urząd|office (administration)|la oficina|le bureau administratif
+imię|first name|896|908
+nazwisko|surname|897|907
+narodowość|nationality|898|909
+płeć|sex|899|910
+urodzić się|be born|900|+naître
+miejsce|place|901|911
+umrzeć|die|902|+mourir
+data|date|903|912
+poprawny|correct|904|+correct
+fałszywy, błędny|false|905|+faux
+dokument|document|906|905
+formularz|form|907|913
+potrzebny, konieczny|necessary|908|920
+niestety|unfortunately|909|+malheureusement
+dokumenty, papiery|papers|+los papeles|906
+wypełniać|fill in|+rellenar|914
+litera|letter (of the alphabet)|+la letra|915
+podkreślać|underline|+subrayar|916
+zaznaczać (krzyżykiem)|tick|+marcar|917
+kratka, rubryka|box|+la casilla|918
+pieczątka|stamp|+el sello|919
+#44|Wieś|the countryside|el campo|la campagne
+wieś (tereny wiejskie)|countryside|910|921
+rolnik, chłop|farmer, peasant|911|+le paysan
+wioska|village|912|922
+pole|field|913|925
+traktor|tractor|914|+le tracteur
+droga (polna)|path|915|+le chemin
+spokojny|calm|+tranquilo|923
+gospodarstwo|farm|+la granja|924
+#45|Wojny i katastrofy|wars and disasters|las guerras y las catástrofes|les guerres et les catastrophes
+wojna|war|916|926
+pokój (brak wojny)|peace|917|927
+żołnierz|soldier|918|928
+strzelać|shoot|919|932
+pistolet|pistol|920|931
+bomba|bomb|921|933
+ogień|fire|922|937
+katastrofa|disaster|923|+la catastrophe
+niebezpieczeństwo|danger|924|+le danger
+bezpieczeństwo|safety|925|+la sécurité
+ostrożność|care, caution|926|+la prudence
+armia, wojsko|army|+el ejército|929
+bić|beat|+pegar|930
+niebezpieczny|dangerous|+peligroso|934
+bezpieczny|safe|+seguro|935
+ostrożny|careful|+prudente|936
+strażak|firefighter|+el bombero|938
+pomoc, ratunek|help, rescue|+el socorro|939
+#46|Wygląd|appearance|el aspecto|l’apparence
+wysoki|tall|927|943
+niski|short|928|944
+niż|than|929|+que
+młody|young|930|940
+stary|old|931|941
+ładny|pretty|932|945
+brzydki|ugly|933|946
+figura, sylwetka|figure|934|+la silhouette
+gruby|fat|935|947
+szczupły|slim|936|948
+włosy|hair|937|+les cheveux
+blondyn, jasnowłosy|blond|938|949
+brunet, ciemnowłosy|dark-haired|939|+brun
+szatyn|brown-haired|940|+châtain
+rudy|red-haired|941|950
+łysy|bald|942|+chauve
+broda|beard|943|953
+wąsy|moustache|944|952
+wiek|age|+la edad|942
+brązowy|brown|+marrón|951
+być podobnym|resemble|+parecerse|954
+#47|Zakupy i usługi|shopping and services|las compras y los servicios|les achats et les services
+sklep|shop|945|957
+kiosk|kiosk|946|963
+apteka|chemist’s|947|962
+księgarnia|bookshop|948|959
+sklep mięsny|butcher’s|949|+la boucherie
+sklep rybny|fishmonger’s|950|+la poissonnerie
+piekarnia|bakery|951|+la boulangerie
+cukiernia|cake shop|952|+la pâtisserie
+sklep obuwniczy|shoe shop|953|+le magasin de chaussures
+zegarmistrz (zakład)|watchmaker’s|954|+l’horlogerie
+otwierać|open|955|964
+zamykać|close|956|965
+targ|market|957|958
+kupować|buy|958|967
+sprzedawać|sell|959|969
+kasa|till|960|+la caisse
+sprzedawca|shop assistant|961|+le vendeur
+klient|customer|962|968
+potrzebować|need|963|+avoir besoin
+chcieć|want|964|966
+który|which|965|+lequel
+oglądać, patrzeć|look at|966|+regarder
+podobać się|please, like|967|973
+dużo|a lot|968|+beaucoup
+bardzo|very|969|971
+zadowolony|pleased|970|+content
+wymieniać|exchange|971|+échanger
+potrzeba|need|+la necesidad|955
+zakupy|shopping|+las compras|956
+piekarz|baker|+el panadero|960
+rzeźnik|butcher|+el carnicero|961
+wybierać|choose|+elegir|970
+darmowy|free|+gratuito|972
+nosić (ubranie)|wear|+llevar|974
+#48|Zdrowie|health|la salud|la santé
+żyć|live|972|+vivre
+zdrowy|healthy|973|+sain
+zdrowie|health|974|984
+chory|ill|975|985
+łamać|break|976|+casser
+lekarz|doctor|977|975
+wzywać|call|978|978
+pomoc (doraźna)|help, aid|979|+le secours
+szpital|hospital|980|981
+pielęgniarka|nurse|981|980
+pomagać|help|982|983
+dentysta|dentist|983=el dentista|976
+móc|can|984|+pouvoir
+zdarzać się|happen|985|+se passer
+dobrze|well|986|+bien
+źle|badly|987|+mal
+czuć|feel|988|987
+boleć|hurt|989|+avoir mal
+ból|pain|990|988
+kaszleć|cough|991|+tousser
+katar, przeziębienie|cold|992|+le rhume
+gorączka|fever|993|989
+termometr|thermometer|994|+le thermomètre
+grypa|flu|995|990
+lek, lekarstwo|medicine|996|992
+tabletka|tablet|997|+le comprimé
+aspiryna|aspirin|998|994
+palić|smoke|999|995
+papieros|cigarette|1000|996
+musieć|must|+deber|977
+karetka|ambulance|+la ambulancia|979
+pacjent|patient|+el paciente|982
+wizyta (umówiona)|appointment|+la cita|986
+złapać (chorobę)|catch|+coger|991
+przeciw|against|+contra|993
+#49|Zwierzęta|animals|los animales|les animaux
+zwierzę|animal|1001|997
+pies|dog|1002|1003
+kot|cat|1003|1004
+krowa|cow|1004|999
+byk|bull|1005|+le taureau
+koń|horse|1006|998
+owca|sheep|1007|1001
+świnia|pig|1008|1000
+mysz|mouse|1009|+la souris
+ryba|fish|1010|1008
+żaba|frog|1011|+la grenouille
+ptak|bird|1012|1005
+papuga|parrot|1013|+le perroquet
+kurczak|chicken|1014|+le poulet
+lis|fox|1015|+le renard
+wilk|wolf|1016|+le loup
+niedźwiedź|bear|1017|1009
+zoo|zoo|1018|1017
+dziki|wild|1019|+sauvage
+lew|lion|1020|1015
+tygrys|tiger|1021|1014
+słoń|elephant|1022|1016
+żyrafa|giraffe|1023|1013
+krokodyl|crocodile|1024|+le crocodile
+małpa|monkey|1025|1012
+koza|goat|+la cabra|1002
+kura|hen|+la gallina|1006
+mucha|fly|+la mosca|1007
+królik|rabbit|+el conejo|1010
+wąż|snake|+la serpiente|1011
+#50|Życie codzienne|everyday life|la vida cotidiana|la vie quotidienne
+talerz|plate|1026|1023
+łyżka|spoon|1027|1024
+widelec|fork|1028|1025
+nóż|knife|1029|1026
+szklanka|glass|1030|1027
+filiżanka, kubek|cup|1031|1028
+garnek|pot|1032|1021
+patelnia|frying pan|1033|1022
+przygotowywać|prepare|1034|1037
+porządek|order, tidiness|1035|1039
+brud|dirt|1036|+la saleté
+śmieci|rubbish|1037|+les ordures
+sprzątać, czyścić|clean|1038|+nettoyer
+myć, prać|wash|1039|1032
+lodówka|fridge|1040|1034
+robić|do, make|+hacer|1018
+sprzątanie|housework|+las tareas domésticas|1019
+kuchnia (gotowanie)|cooking|+la cocina|1020
+tłuc, rozbijać|break|+romper|1029
+brudzić się|get dirty|+ensuciarse|1030
+czysty|clean|+limpio|1031
+pralka|washing machine|+la lavadora|1033
+naczynia|dishes|+los platos|1035
+kosz (na śmieci)|bin|+la papelera|1036
+gotowy|ready|+listo|1038
+bałagan|mess|+el desorden|1040

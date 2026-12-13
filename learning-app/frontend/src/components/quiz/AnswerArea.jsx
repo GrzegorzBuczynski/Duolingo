@@ -4,7 +4,8 @@ import WordBlocks from './WordBlocks'
 import MatchingPairs from './MatchingPairs'
 import ListeningTyping from './ListeningTyping'
 
-export default function AnswerArea({ question, locked, onAnswer }) {
+/** onPairResult(question, indeksPary, zPomylka) - tylko pary; pozwala przesuwac karty w kontenerach. */
+export default function AnswerArea({ question, locked, onAnswer, onPairResult }) {
   if (question.type === 'multiple_choice') {
     return <MultipleChoice question={question} locked={locked} onSelect={onAnswer} />
   }
@@ -15,7 +16,14 @@ export default function AnswerArea({ question, locked, onAnswer }) {
     return <WordBlocks question={question} locked={locked} onAnswerChange={onAnswer} />
   }
   if (question.type === 'matching') {
-    return <MatchingPairs question={question} locked={locked} onAnswerChange={onAnswer} />
+    return (
+      <MatchingPairs
+        question={question}
+        locked={locked}
+        onAnswerChange={onAnswer}
+        onPairResult={onPairResult && ((index, missed) => onPairResult(question, index, missed))}
+      />
+    )
   }
   if (question.type === 'listening') {
     return <ListeningTyping question={question} locked={locked} onAnswerChange={onAnswer} />

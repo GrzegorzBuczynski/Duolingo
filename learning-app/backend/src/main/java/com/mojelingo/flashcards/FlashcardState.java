@@ -1,5 +1,7 @@
 package com.mojelingo.flashcards;
 
+import java.time.Instant;
+
 import com.mojelingo.user.User;
 
 import jakarta.persistence.Column;
@@ -13,8 +15,8 @@ import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 
 /**
- * Stan jednej fiszki uzytkownika (system Leitnera, box 1-5).
- * Kluczowana po stabilnym ID karty z pliku tresci - pozycja w talii nie ma znaczenia.
+ * Stan jednej fiszki uzytkownika (kontener 1-4, ostatni przebieg, w ktorym ja pokazano).
+ * Brak wiersza = karta nowa. Kluczowana po stabilnym ID karty z pliku tresci.
  */
 @Entity
 @Table(name = "flashcard_state", uniqueConstraints = @UniqueConstraint(columnNames = { "user_id", "deck_id",
@@ -38,6 +40,25 @@ public class FlashcardState {
     @Column(nullable = false)
     private int box;
 
+    @Column(name = "last_round", nullable = false)
+    private int lastRound;
+
+    @Column(nullable = false)
+    private boolean excluded;
+
+    @Column(name = "last_reviewed_at")
+    private Instant lastReviewedAt;
+
+    /** Nowa karta w K1, jeszcze nie pokazana w zadnym przebiegu. */
+    public static FlashcardState fresh(User user, String deckId, String cardId) {
+        FlashcardState s = new FlashcardState();
+        s.user = user;
+        s.deckId = deckId;
+        s.cardId = cardId;
+        s.box = 1;
+        return s;
+    }
+
     public Long getId() {
         return id;
     }
@@ -46,24 +67,12 @@ public class FlashcardState {
         return user;
     }
 
-    public void setUser(User user) {
-        this.user = user;
-    }
-
     public String getDeckId() {
         return deckId;
     }
 
-    public void setDeckId(String deckId) {
-        this.deckId = deckId;
-    }
-
     public String getCardId() {
         return cardId;
-    }
-
-    public void setCardId(String cardId) {
-        this.cardId = cardId;
     }
 
     public int getBox() {
@@ -72,5 +81,29 @@ public class FlashcardState {
 
     public void setBox(int box) {
         this.box = box;
+    }
+
+    public int getLastRound() {
+        return lastRound;
+    }
+
+    public void setLastRound(int lastRound) {
+        this.lastRound = lastRound;
+    }
+
+    public boolean isExcluded() {
+        return excluded;
+    }
+
+    public void setExcluded(boolean excluded) {
+        this.excluded = excluded;
+    }
+
+    public Instant getLastReviewedAt() {
+        return lastReviewedAt;
+    }
+
+    public void setLastReviewedAt(Instant lastReviewedAt) {
+        this.lastReviewedAt = lastReviewedAt;
     }
 }

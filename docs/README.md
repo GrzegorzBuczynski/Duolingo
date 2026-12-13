@@ -1,0 +1,33 @@
+# Dokumentacja MojeLingo — spis (poziom 1)
+
+Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
+
+1. **[`AGENTS.md`](../AGENTS.md)** — poziom 0: projekt w 5 liniach, stan, twarde zasady, mapa dokumentów.
+2. **Ten plik** — poziom 1: co jest w którym dokumencie i kiedy go czytać.
+3. **Dokumenty tematyczne** — poziom 2: każdy zaczyna się od bloku „W skrócie”; często wystarczy on sam.
+
+| Dokument | Zawartość | Czytaj, gdy… |
+|---|---|---|
+| [uruchamianie.md](uruchamianie.md) | tryby dev/prod, restarty, baza i kopie, typowe problemy, diagnostyka, testy (też Playwright) | uruchamiasz, coś „nie działa”, testujesz |
+| [zasady-kodu.md](zasady-kodu.md) | reguły frontendu i backendu, identyfikatory, lekcje z pracy agentów, git | zmieniasz strukturę kodu, dodajesz stronę/encję/endpoint |
+| [interfejs.md](interfejs.md) | ekrany, nawigacja, lista talii, fiszki, pary, lekcje, ustawienia, klucze `localStorage`, wygląd | zmieniasz UI albo pytanie brzmi „jak działa ekran X” |
+| [fiszki.md](fiszki.md) | kontenery i przebiegi, pary i wpisywanie wobec kontenerów, kod, API fiszek | zmieniasz logikę nauki lub API `/api/flashcards` |
+| [projekt.md](projekt.md) | cel, architektura, trasy, pakiety, treść, API ogólne, decyzje, plan, ograniczenia | planujesz kolejny etap albo zmieniasz architekturę |
+| [narzedzia/README.md](narzedzia/README.md) | przegląd CLI, wymagania, gdzie leżą dane | pierwszy raz używasz narzędzi |
+| [narzedzia/audio.md](narzedzia/audio.md) | okładki, konwersja AAC mono, manifest, serwowanie przez nginx, licencja | dodajesz/zmieniasz nagrania |
+| [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
+| [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie `deck_*` |
+| [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |
+
+## Najczęstsze zadania
+
+| Chcę… | Zobacz |
+|---|---|
+| uruchomić aplikację | [uruchamianie.md](uruchamianie.md#tryb-dev) |
+| sprawdzić zmianę w przeglądarce | [uruchamianie.md](uruchamianie.md#testy-ui-w-przeglądarce-playwright-w-kontenerze) |
+| dodać nowy ekran | [zasady-kodu.md](zasady-kodu.md#frontend-learning-appfrontendsrc) → [interfejs.md](interfejs.md#zasady-obowiązują-w-każdym-nowym-ekranie) |
+| dodać kolumnę w bazie | [zasady-kodu.md](zasady-kodu.md#backend-learning-appbackendsrcmainjavacommojelingo) (Flyway) |
+| dodać nowy zestaw nagrań | [narzedzia/audio.md](narzedzia/audio.md) → [narzedzia/slownictwo.md](narzedzia/slownictwo.md) |
+| dodać kurs „X z języka Y” | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#nowa-para-języków) |
+| poprawić tłumaczenie słowa | [narzedzia/slownictwo.md](narzedzia/slownictwo.md#poprawki-tłumaczeń) |
+| zrobić kopię bazy | [uruchamianie.md](uruchamianie.md#kopie-bazy) |

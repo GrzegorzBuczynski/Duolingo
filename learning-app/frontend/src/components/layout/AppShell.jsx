@@ -1,16 +1,18 @@
+import BottomNav from './BottomNav'
+
 /**
- * Wspolny szkielet widokow: kontener + topbar + przewijalny obszar tresci.
- * Kazda strona przekazuje tylko zawartosc topbara i panelu -
- * struktura istnieje w jednym miejscu, wiec nie moze sie rozjechac.
+ * Jedyna powloka widokow: kontener + topbar + przewijalny #view (+ dolna nawigacja).
+ * variant:
+ *   "tabs"    - topbar + dolna nawigacja (ekrany kursu, Postep, Profil)
+ *   "session" - tylko pasek sesji (lekcja, fiszki) - cala wysokosc na tresc
+ *   "bare"    - bez paskow (logowanie)
  */
-export default function AppShell({ topbarContent, children }) {
+export default function AppShell({ variant = 'tabs', topbar, children }) {
   return (
-    <div className="container">
-      <div className="header"><strong>MojeLingo</strong></div>
-      <div className="topbar">
-        <div className="topbar-content">{topbarContent}</div>
-      </div>
-      <section id="view" className="panel">{children}</section>
+    <div className={`container shell-${variant}`}>
+      {variant !== 'bare' && <header className="topbar">{topbar}</header>}
+      <main id="view">{children}</main>
+      {variant === 'tabs' && <BottomNav />}
     </div>
   )
 }

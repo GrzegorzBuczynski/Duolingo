@@ -1,11 +1,32 @@
 package com.mojelingo.content.dto;
 
 import java.util.List;
+import java.util.Optional;
 
+import com.fasterxml.jackson.annotation.JsonProperty;
+
+/**
+ * lang - jezyk nauki, sourceLang - jezyk, z ktorego sie uczymy (dla kursow slownictwa).
+ * vocab - zestawy slownictwa (content/vocab/<set>.json); ich talie sa dopisywane do decks przy starcie.
+ */
 public record CourseDto(
         String id,
         String name,
         String icon,
-        List<LessonSummary> lessons,
-        List<DeckSummary> decks) {
+        String lang,
+        String sourceLang,
+        List<UnitDto> path,
+        List<DeckSummary> decks,
+        @JsonProperty(access = JsonProperty.Access.WRITE_ONLY) List<String> vocab) {
+
+    public Optional<LessonSummary> findLesson(String lessonId) {
+        return path.stream()
+                .flatMap(unit -> unit.lessons().stream())
+                .filter(l -> l.id().equals(lessonId))
+                .findFirst();
+    }
+
+    public boolean hasDeck(String deckId) {
+        return decks.stream().anyMatch(d -> d.id().equals(deckId));
+    }
 }
