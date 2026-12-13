@@ -37,7 +37,9 @@
   → talie z plików i z zestawów słownictwa). **ID talii unikalne globalnie** — duplikat = backend nie wstanie.
 - **Schemat bazy wyłącznie przez Flyway** (`resources/db/migration/V<n>__opis.sql`), Hibernate `validate`.
   Nowa kolumna = nowa migracja; wykonanej migracji się nie edytuje.
-- **Użytkownik tylko z `user/CurrentUser.require()`** (dziś konto demo; logowanie podmieni wnętrze tej klasy).
+- **Użytkownik tylko z `user/CurrentUser.require()`** (konto zalogowane w sesji; bez logowania 401).
+  Nowe endpointy pod `/api/**` są automatycznie tylko dla zalogowanych; bez logowania tylko `/api/auth/**`.
+  POST/PUT/DELETE wymagają nagłówka CSRF — axios (`api/client.js`) dodaje go sam, `curl` musi odesłać `XSRF-TOKEN`.
 - Równoległe wywołania zmieniające stan talii szereguj blokadą wiersza (wzór: `DeckProgressRepository.lock`).
 - Strefa czasowa „dziś”: `app.timezone` (bean `Clock`, `config/TimeConfig`).
 - Adresy audio: prefiks `app.media-base-url` (`MEDIA_BASE_URL`) — nigdy na sztywno.

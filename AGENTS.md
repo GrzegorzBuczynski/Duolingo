@@ -9,7 +9,7 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 - Słownictwo jako pojęcia w wielu językach; kurs = para języków (np. francuski z hiszpańskiego).
 - React 18 + Vite (frontend) · Spring Boot 3.5 / Java 21 (backend) · PostgreSQL 15 · nginx (prod, audio).
 - Wszystko w Dockerze **pod WSL**, kod na `/mnt/d`; tryb dev na http://localhost:5173.
-- Właściciel jest dziś jedynym użytkownikiem (konto `demo`); plan: konta i 1000+ użytkowników.
+- Logowanie (sesja httpOnly, CSRF); właściciel ma konto z rolą `OWNER` (dawne `demo`); plan: 1000+ użytkowników.
 
 ## Stan (2026-12-13)
 
@@ -28,8 +28,9 @@ Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`]
 2. Po zmianie backendu lub treści: `... restart backend` (~20 s; treść czytana przy starcie).
 3. **Schemat bazy tylko przez Flyway** (nowa migracja `V<n>__opis.sql`; wykonanych nie edytuj).
 4. **ID kart, pojęć i talii są nietykalne** — postęp kluczuje się po nich ([zasady-kodu.md](docs/zasady-kodu.md#identyfikatory-postęp-użytkowników-się-po-nich-kluczuje)).
-5. **Baza = dane właściciela:** testy na kursie, którego właściciel nie używa (np. `fr_es`), kasowanie tylko po
-   dokładnym `course_id` / `deck_id`, przed migracją dump.
+5. **Baza = dane właściciela:** testy na osobnym koncie testowym i kursie, którego właściciel nie używa (np. `fr_es`),
+   kasowanie tylko po dokładnym `course_id` / `deck_id` / nazwie konta, przed migracją dump. Nigdy nie przejmuj
+   konta demo ani nie loguj się na konto właściciela ([uruchamianie.md](docs/uruchamianie.md#logowanie-w-testach)).
 6. Użytkownik w backendzie tylko z `CurrentUser.require()`; strony frontu tylko przez `AppShell`,
    pierwsza linia = tytuł + „← Wróć” po prawej; wybór kursu tylko na Nauce i Ścieżce.
 7. Treść: po zmianie talii `node tools/decks.js check`, po zmianie słownictwa

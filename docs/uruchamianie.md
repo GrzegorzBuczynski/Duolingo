@@ -111,6 +111,26 @@ docker run --rm -v "/mnt/d/Programowanie/MojeLingo Pro/learning-app/frontend:/sr
 cd learning-app && node tools/decks.js check && node tools/vocab.js check && node tools/course.js check
 ```
 
+### Logowanie w testach
+
+Aplikacja wymaga logowania. Do testów zakładaj **osobne konto testowe** (nigdy nie przejmuj konta demo
+i nie loguj się na konto właściciela), a po teście usuń je po dokładnej nazwie:
+
+```bash
+B=http://localhost:5173; J=/tmp/j.txt
+curl -s -o /dev/null -b $J -c $J $B/api/auth/status                       # ciasteczko XSRF-TOKEN
+X=$(grep XSRF-TOKEN $J | awk '{print $7}')
+curl -s -b $J -c $J -X POST -H 'Content-Type: application/json' -H "X-XSRF-TOKEN: $X" \
+  -d '{"username":"test_agent","password":"haslo-testowe-1","claimDemo":false}' $B/api/auth/register
+curl -s -b $J $B/api/users/me                                              # zalogowany
+# sprzatanie (psql): DELETE FROM spring_session WHERE principal_name='test_agent';
+#                    DELETE FROM users WHERE username='test_agent';  (najpierw usun jego postep, jesli byl)
+```
+
+W Playwright: wypełnij formularz `/login` (przełącz na „Załóż konto”, **odznacz** „Przejmij postępy”, jeśli widać).
+Konfiguracja: `APP_REGISTRATION_OPEN` (domyślnie `true`), `APP_CLAIM_DEMO` (`true`), `SESSION_COOKIE_SECURE`
+(`true` za HTTPS).
+
 ### Testy UI w przeglądarce (Playwright w kontenerze)
 
 Skrypt `.mjs` w dowolnym katalogu roboczym (np. `S=/mnt/c/.../shots`, wyniki w `$S/out`), aplikacja dev działająca:

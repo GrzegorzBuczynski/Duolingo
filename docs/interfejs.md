@@ -33,6 +33,7 @@ Lista talii (/c/:kurs/decks?mode=…)   ← „Fiszki|Pary|Wpisywanie” + Wró�
  ├─ pary    (/decks/:talia/pairs[?box=N])
  ├─ wpisywanie (/decks/:talia/type)
  └─ wyrzucone  (/decks/:talia/excluded)
+Logowanie (/login) — bez sesji każda strona prowadzi tutaj (`components/layout/AuthGate.jsx`)
 Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → Ustawienia (/profile/settings)
 ```
 
@@ -96,6 +97,14 @@ Postęp (/stats) — tylko aktualny kurs, kilka zdań · Profil (/profile) → U
 - **Słuchanie:** po wejściu gra zdanie; „🔊 Odtwórz”, „🐢 Wolniej”; kafelki słów (użyty zostaje jako blady ślad,
   dotknięcie ułożonego zwraca go). Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
 - Dźwięk: nagranie z `tools/tts.js`, a bez nagrania synteza mowy przeglądarki (`utils/speech.js`).
+
+## Logowanie
+
+- `/login`: „Zaloguj się” albo „Załóż konto” (link pod przyciskiem). Gdy istnieje konto sprzed logowania (demo),
+  ekran startuje od zakładania konta z zaznaczonym „Przejmij dotychczasowe postępy” — konto przejmuje dane
+  i zostaje właścicielem. Błędy z serwera pokazywane pod polami.
+- Sesja trwa 30 dni; wygasła sesja (401) przenosi na `/login`. „Wyloguj” w Profilu.
+- Kod: `pages/Login.jsx`, `api/authApi.js`, `api/client.js` (CSRF i przekierowanie na 401).
 
 ## Postęp
 

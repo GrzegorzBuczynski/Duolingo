@@ -2,35 +2,28 @@ package com.mojelingo.progress;
 
 import java.util.List;
 
-import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-import org.springframework.web.server.ResponseStatusException;
 
 import com.mojelingo.user.User;
-import com.mojelingo.user.UserRepository;
 
 @Service
 public class ProgressService {
 
     private final ProgressRepository progressRepository;
-    private final UserRepository userRepository;
 
-    public ProgressService(ProgressRepository progressRepository, UserRepository userRepository) {
+    public ProgressService(ProgressRepository progressRepository) {
         this.progressRepository = progressRepository;
-        this.userRepository = userRepository;
     }
 
-    public List<ProgressDto> getProgress(String username) {
-        User user = findUser(username);
+    public List<ProgressDto> getProgress(User user) {
         return progressRepository.findByUserId(user.getId()).stream()
                 .map(ProgressService::toDto)
                 .toList();
     }
 
     @Transactional
-    public ProgressDto save(String username, SaveProgressRequest request) {
-        User user = findUser(username);
+    public ProgressDto save(User user, SaveProgressRequest request) {
         Progress entry = progressRepository
                 .findByUserIdAndCourseIdAndLessonId(user.getId(), request.courseId(), request.lessonId())
                 .orElseGet(() -> {
@@ -46,13 +39,8 @@ public class ProgressService {
     }
 
     @Transactional
-    public void reset(String username) {
-        progressRepository.deleteByUserId(findUser(username).getId());
-    }
-
-    private User findUser(String username) {
-        return userRepository.findByUsername(username)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Brak użytkownika"));
+    public void reset(User user) {
+        progressRepository.deleteByUserId(user.getId());
     }
 
     private static ProgressDto toDto(Progress p) {

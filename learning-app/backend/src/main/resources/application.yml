@@ -1,5 +1,14 @@
 server:
   port: 8080
+  servlet:
+    session:
+      # Logowanie trzyma 30 dni (aplikacja do codziennej nauki); ciasteczko httpOnly, bez dostepu z JS
+      timeout: 30d
+      cookie:
+        http-only: true
+        same-site: lax
+        max-age: 30d
+        secure: ${SESSION_COOKIE_SECURE:false}
 
 spring:
   datasource:
@@ -12,6 +21,12 @@ spring:
     baseline-on-migrate: true
     baseline-version: 1
 
+  # Sesje w bazie (tabele z migracji V7) - restart serwera nie wylogowuje
+  session:
+    jdbc:
+      initialize-schema: never
+      cleanup-cron: "0 */30 * * * *"
+
   jpa:
     hibernate:
       ddl-auto: validate
@@ -22,3 +37,8 @@ app:
   timezone: Europe/Warsaw
   # Prefiks adresow nagran w kartach; serwuje je nginx (/media/), docelowo CDN - wtedy tylko zmiana tej wartosci
   media-base-url: ${MEDIA_BASE_URL:/media/}
+  auth:
+    # Zakladanie kont z ekranu logowania; na publicznym serwerze mozna wylaczyc (APP_REGISTRATION_OPEN=false)
+    registration-open: ${APP_REGISTRATION_OPEN:true}
+    # Pierwsza rejestracja moze przejac konto "demo" (postep sprzed logowania) - staje sie wlascicielem (OWNER)
+    claim-demo: ${APP_CLAIM_DEMO:true}

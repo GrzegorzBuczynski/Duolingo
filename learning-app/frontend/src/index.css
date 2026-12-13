@@ -1833,3 +1833,64 @@ button.box-btn:not(:disabled):hover {
     transition: none !important;
   }
 }
+
+/* Logowanie / rejestracja */
+.auth {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 360px;
+  margin: 40px auto 0;
+  padding: 0 16px;
+}
+
+.auth-logo {
+  font-size: 48px;
+  text-align: center;
+}
+
+.auth-title {
+  margin: 0 0 6px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.auth-field .text-input {
+  margin-bottom: 0;
+  font-size: 16px;
+}
+
+.auth-field .hint {
+  margin: 0;
+  font-weight: 400;
+}
+
+.auth-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.auth-check input {
+  margin-top: 3px;
+}
+
+.auth-switch {
+  padding: 6px;
+  border: none;
+  background: none;
+  color: var(--select);
+  font-size: 14px;
+  text-decoration: underline;
+}

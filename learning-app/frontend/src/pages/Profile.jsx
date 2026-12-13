@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { getUserMe } from '../api/userApi'
+import { logout } from '../api/authApi'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 
@@ -11,6 +12,11 @@ export default function Profile() {
     getUserMe().then(setMe).catch(() => setMe({ username: '?' }))
   }, [])
 
+  // Pelne przeladowanie: czysci dane poprzedniego konta trzymane w pamieci aplikacji
+  function signOut() {
+    logout().catch(() => {}).finally(() => window.location.assign('/login'))
+  }
+
   return (
     <AppShell topbar={<PageBar title="Profil" />}>
       <div className="stack">
@@ -18,7 +24,7 @@ export default function Profile() {
           <span className="avatar" aria-hidden="true">{me?.username?.[0]?.toUpperCase() ?? '·'}</span>
           <span className="profile-text">
             <strong>{me?.username ?? 'Ładowanie...'}</strong>
-            <small>Konto lokalne · logowanie pojawi się w kolejnym etapie</small>
+            <small>Zalogowano</small>
           </span>
         </div>
         <nav className="menu">
@@ -28,6 +34,7 @@ export default function Profile() {
             <span className="chev" aria-hidden="true">›</span>
           </Link>
         </nav>
+        <button className="btn" onClick={signOut}>Wyloguj</button>
       </div>
     </AppShell>
   )

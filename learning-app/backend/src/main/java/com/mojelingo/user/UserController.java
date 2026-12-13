@@ -11,18 +11,21 @@ import org.springframework.web.bind.annotation.RestController;
 public class UserController {
 
     private final UserService userService;
+    private final CurrentUser currentUser;
 
-    public UserController(UserService userService) {
+    public UserController(UserService userService, CurrentUser currentUser) {
         this.userService = userService;
+        this.currentUser = currentUser;
     }
 
     @GetMapping("/me")
     public UserMeDto me() {
-        return userService.getMe(DemoUserInitializer.DEMO_USERNAME);
+        User user = currentUser.require();
+        return new UserMeDto(user.getUsername(), user.getLastCourseId());
     }
 
     @PutMapping("/me/last-course")
     public UserMeDto setLastCourse(@RequestBody SaveLastCourseRequest request) {
-        return userService.setLastCourse(DemoUserInitializer.DEMO_USERNAME, request.courseId());
+        return userService.setLastCourse(currentUser.require(), request.courseId());
     }
 }

@@ -66,7 +66,8 @@ przez nginx z cache i migracje bazy.
 | `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, kolektory, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
 | `flashcards/` | `BoxPolicy` (reguły), `RoundPlanner` (plan przebiegu), serwisy sesji/odpowiedzi/statystyk, `FlashcardController`; encje `FlashcardState`, `DeckProgress` |
 | `progress/` | postęp lekcji (upsert w `ProgressService`) |
-| `user/` | `User`, `CurrentUser` (dziś konto demo — punkt podmiany przy logowaniu), `UserController` |
+| `user/` | `User` (hasło BCrypt, rola `OWNER`/`USER`), `CurrentUser` (konto z sesji), `UserController` |
+| `auth/` | `SecurityConfig` (sesja + CSRF dla SPA), `AuthController` (`/api/auth/*`: status, login, register, logout, media), `AuthService` (rejestracja, przejęcie konta demo), `LoginAttempts` |
 | `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
 
 Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`),
@@ -116,7 +117,8 @@ GET    /api/progress | PUT | DELETE                → postęp lekcji
 | 6 | Audio przez nginx, nazwy z hashem, cache na rok | RAM daje page cache; Spring nie obsługuje plików; łatwe przejście na CDN |
 | 7 | `AppShell` jako jedyna powłoka, kurs w adresie | spójny layout, działający przycisk „wstecz”, linki do talii |
 | 8 | `CurrentUser` jako jedyne źródło użytkownika | logowanie podmienia jedną klasę |
-| 9 | Sesja w ciasteczku httpOnly (planowane), nie JWT w localStorage | jedna domena za nginx; odporność na XSS, natychmiastowe wylogowanie |
+| 9 | Sesja w ciasteczku httpOnly w bazie (Spring Session JDBC, 30 dni), CSRF w ciasteczku `XSRF-TOKEN`; nie JWT w localStorage | jedna domena za nginx; odporność na XSS, natychmiastowe wylogowanie, restart serwera nie wylogowuje |
+| 13 | `/media/` za `auth_request`; nagrania FISZKI.pl tylko dla roli `OWNER`, nagrania TTS dla zalogowanych | licencja nagrań wydawcy tylko dla właściciela |
 | 10 | Fiszki i pary na jednych kontenerach (`track=CARDS`); wpisywanie na własnych (`TYPE`, od 2026-12-13) | rozpoznanie i wpisanie słowa to różne umiejętności — każda ma własny rytm powtórek |
 | 11 | Dokumentacja wielopoziomowa (AGENTS.md → docs/README.md → dokumenty z „W skrócie”) | agent po resecie kontekstu czyta tylko to, czego potrzebuje |
 | 12 | Kolektory jako manifesty podgrup (≤ 1000 kart), w kursie każde słowo raz | duże talie do codziennej nauki bez duplikowania danych; narzędzie `course.js` pilnuje spójności |
@@ -128,7 +130,7 @@ GET    /api/progress | PUT | DELETE                → postęp lekcji
 | 0 | Flyway, treść per kurs, wolumen bazy, `.env` | gotowe |
 | 1 | Nowy interfejs, nowe fiszki (kontenery, przebiegi, swipe, wyrzucanie), przypinanie talii, pary z kontenerami, doping | gotowe |
 | 2 | Audio (konwersja, nginx), słownictwo ES/FR, pary języków | gotowe; do zrobienia: tryb Słuchanie |
-| 3 | Konta: Spring Security, rejestracja/logowanie, konto demo → konto właściciela, ustawienia na serwerze, `/media/` tylko dla zalogowanych | następny |
+| 3 | Konta: Spring Security, rejestracja/logowanie, konto demo → konto właściciela, `/media/` tylko dla zalogowanych | gotowe (2026-12-13); do zrobienia: ustawienia i przypięcia na koncie |
 | 4 | Produkcja: VPS + HTTPS, kopie bazy, SMTP (weryfikacja e-mail, reset hasła) | — |
 
 Propozycja z makietami: https://claude.ai/artifact/UUqnCrN4vEM6FUHpw36WYh
@@ -138,7 +140,9 @@ Propozycja z makietami: https://claude.ai/artifact/UUqnCrN4vEM6FUHpw36WYh
 - Nagrania FISZKI.pl zawierają też polski lektor i zdania (10–14 s) — do podmiany na nagrania TTS
   (tylko słowo w języku nauki) przed publicznym udostępnieniem.
 - Teksty wygenerowane (PL, EN i brakujące ES/FR) warto przejrzeć — poprawki w `tools/vocab/slownictwo_1.txt`.
-- Ustawienia i przypięte talie są w przeglądarce (localStorage) — trafią na konto w etapie 3.
+- Ustawienia i przypięte talie są w przeglądarce (localStorage) — wspólne dla kont na tym samym urządzeniu;
+  do przeniesienia na konto.
+- Nazwy kont rozróżniają wielkość liter; blokada po 5 złych hasłach jest w pamięci procesu (restart ją czyści).
 - Wynik końcowy par (procent „z pierwszego podejścia”) nie uwzględnia błędnych prób — liczy je tylko
   przesuwanie kart w kontenerach.
 - Cache Vite na `/mnt/d`: po zmianach frontendu restart kontenera ([uruchamianie.md](uruchamianie.md)).
