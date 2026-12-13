@@ -67,7 +67,7 @@ export default function StoryListening() {
       {error && <p className="error-text">{error}</p>}
       {!questions && !error && <p className="empty">Ładowanie...</p>}
       {questions && (
-        <QuizView key={round} questions={questions} onComplete={complete} onExit={exit} exitLabel="← Wróć"
+        <QuizView key={round} questions={questions} onComplete={complete}
           restartLabel="Jeszcze raz" onRestart={() => setRound((r) => r + 1)} />
       )}
     </AppShell>

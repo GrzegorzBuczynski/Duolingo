@@ -17,7 +17,7 @@ const NUDGE_MS = 1800
  * onQuestionResult(question, poprawnie) - wynik pierwszego podejscia do pytania (np. do kontenerow wpisywania).
  * onExclude(question) - "Wyrzuc z nauki" (z potwierdzeniem); pytanie znika z rundy.
  */
-export default function QuizView({ questions, onComplete, onExit, exitLabel = '← Wróć', restartLabel = 'Powtórz', onRestart, onPairResult, onQuestionResult, onExclude }) {
+export default function QuizView({ questions, onComplete, restartLabel = 'Powtórz', onRestart, onPairResult, onQuestionResult, onExclude }) {
   const quiz = useQuiz(questions, onQuestionResult)
   const [confirmExclude, setConfirmExclude] = useState(false)
   const doneRef = useRef(false)
@@ -82,8 +82,8 @@ export default function QuizView({ questions, onComplete, onExit, exitLabel = '�
         <p>
           Dobre za 1. razem: <strong>{firstTry}/{total}</strong> · Dodatkowe powtórki: <strong>{repeats}</strong>
         </p>
+        {/* Wyjscie tylko przez "Wroc" w pierwszej linii */}
         <div className="row-actions">
-          <button className="btn" onClick={onExit}>{exitLabel}</button>
           <button className="btn primary" onClick={restart}>{restartLabel}</button>
         </div>
       </div>

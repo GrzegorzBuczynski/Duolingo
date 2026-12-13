@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useBack } from '../hooks/useBack'
 import { getLesson } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
+import { flatLessons, useCourse } from '../state/courses'
 import { loadQuizTypes } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
@@ -13,6 +14,14 @@ export default function Lesson() {
   const [lesson, setLesson] = useState(null)
   const [error, setError] = useState('')
   const exit = useBack(`/c/${courseId}/path`)
+  const navigate = useNavigate()
+  const { course } = useCourse(courseId)
+
+  // Kolejna lekcja sciezki (null dla ostatniej); zastepuje biezaca w historii - "Wroc" prowadzi na sciezke
+  const next = useMemo(() => {
+    const lessons = course ? flatLessons(course) : []
+    return lessons[lessons.findIndex((l) => l.id === lessonId) + 1] ?? null
+  }, [course, lessonId])
 
   useEffect(() => {
     setLesson(null)
@@ -49,9 +58,8 @@ export default function Lesson() {
           key={lessonId}
           questions={questions}
           onComplete={save}
-          onExit={exit}
-          exitLabel="← Wróć"
-          restartLabel="Powtórz lekcję"
+          restartLabel={next ? 'Następna lekcja' : 'Powtórz lekcję'}
+          onRestart={next ? () => navigate(`/c/${courseId}/lesson/${next.id}`, { replace: true }) : undefined}
         />
       )}
     </AppShell>

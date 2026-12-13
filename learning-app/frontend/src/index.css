@@ -1256,6 +1256,12 @@ button.box-btn:not(:disabled):hover {
   font-weight: bold;
 }
 
+.answer-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+}
+
 .text-input {
   width: 100%;
   padding: 15px;

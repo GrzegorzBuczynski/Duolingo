@@ -120,8 +120,6 @@ export default function Practice({ mode }) {
         <QuizView
           key={round}
           questions={questions}
-          onExit={exit}
-          exitLabel="← Wróć"
           restartLabel="Nowa runda"
           onRestart={() => setRound((r) => r + 1)}
           onPairResult={mode === 'pairs' ? pairResult : undefined}

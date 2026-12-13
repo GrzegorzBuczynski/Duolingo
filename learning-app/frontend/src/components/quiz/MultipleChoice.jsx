@@ -14,8 +14,7 @@ export default function MultipleChoice({ question, locked, onSelect }) {
       {question.options.map((option) => (
         <button
           key={option}
-          className="answer-btn"
-          style={option === selected ? { borderColor: '#b0b0b0' } : undefined}
+          className={`answer-btn ${option === selected ? 'selected' : ''}`}
           onClick={() => pick(option)}
         >
           {option}
