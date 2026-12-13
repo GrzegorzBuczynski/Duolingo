@@ -13,12 +13,12 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 
 ## Stan (2026-12-13)
 
-Gotowe: etapy 0–2 (Flyway, nowy UI, nowe fiszki, audio AAC, słownictwo ES/FR, pary języków, przypinanie talii,
-pary z kontenerami) — commit „upgrade”. Niezacommitowane: **kolektory** (Podstawy/Rozszerzenie, w angielskim też
-Więcej słów), postęp wspólny dla kursu (V5), scalone duplikaty (w kursie każde słowo raz), `tools/course.js`,
-naprawa par na końcu przebiegu, Wpisywanie z własnymi kontenerami (V6), uproszczony Postęp,
-Opowieści (czytanie ze słuchaniem) i Słuchanie (kafelki) z nagraniami TTS. Lista zadań właściciela: `rzeczy do zrobienia`.
-Następne do wyboru: tryb Słuchanie albo etap 3 (konta) → [`docs/projekt.md`](docs/projekt.md#5-plan).
+Gotowe i w gicie (gałąź `refactor/frontend-backend-split`): fiszki/pary/wpisywanie z kontenerami, kolektory
+z poziomami (Podstawy A1, Rozszerzenie A2, Więcej słów B1), **ścieżki z etapami A1…C2** generowane z kolektorów
+(`content/LevelPath.java`), opowieści z poziomem (FR 10, EN/ES po 2) i Słuchanie, konta i logowanie (V7),
+ustawienia na koncie (V8), reset postępu kursu, PWA, produkcja w Dockerze (RPi/VPS, `docs/wdrozenie.md`),
+własne nagrania wszystkich kursów (FR/ES — Piper, EN — Windows; `tools/tts.js`).
+Lista zadań właściciela: `rzeczy do zrobienia`; braki treści do zlecenia: [`docs/tracker.md`](docs/tracker.md).
 
 ## Twarde zasady (złamanie = zepsute dane albo „nie działa”)
 
