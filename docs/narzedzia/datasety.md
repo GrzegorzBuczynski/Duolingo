@@ -71,7 +71,7 @@ Uruchamiane z `learning-app/`.
 
 1. Kategoria: wiersz `#NN|PL|EN|ES|FR` w tabeli (nowy numer, istniejących nie zmieniaj).
 2. Dopisz `"<zestaw>/NN"` do `parts` właściwego manifestu w `content/collectors/` (miejsce na liście = kiedy
-   wejdą nowe słowa). Nowy kolektor: plik `{"title": "...", "parts": [...]}` + nazwa w `"collectors"` w `course.json`
+   wejdą nowe słowa). Nowy kolektor: plik `{"title": "...", "level": "B1", "parts": [...]}` (`level` = poziom słów A1…C2, widoczny przy nazwie; dziś Podstawy A1, Rozszerzenie A2, Więcej słów B1) + nazwa w `"collectors"` w `course.json`
    kursów, które mają go mieć.
 3. `node tools/course.js decks <kurs>` (podgląd) → `check` (limit, każda podgrupa w jednym kolektorze).
 

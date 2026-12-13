@@ -8,10 +8,12 @@ import java.util.Map;
  * glossary: klucz slowa (male litery, bez interpunkcji na brzegach) -> tlumaczenie i nagranie.
  * audio/audioSlow w pliku to sciezki w media/; w API - pelne adresy (albo null, gdy brak nagrania).
  */
+/** level - poziom CEFR (A1...C1), ten sam co poziom kolektorow slow. */
 public record StoryDto(
         String id,
         String title,
         String lang,
+        String level,
         List<Sentence> sentences,
         Map<String, Gloss> glossary) {
 

@@ -20,6 +20,7 @@ Opowieści służą dwóm trybom (kafelki na Nauce):
     "id": "en_story_1",
     "title": "Poranek Toma",
     "lang": "en",
+    "level": "A1",
     "sentences": [
         { "text": "Tom wakes up at seven o'clock.", "translation": "Tom budzi się o siódmej.",
           "audio": "en/tts/0bba96805d4f.m4a", "audioSlow": "en/tts/890ef388a4b6.m4a" }
@@ -34,8 +35,10 @@ Opowieści służą dwóm trybom (kafelki na Nauce):
 - **Klucz słowniczka** = słowo małymi literami bez interpunkcji na brzegach (`"Good` → `good`, `o'clock` zostaje,
   `’` → `'`). Regułę mają `tools/tts.js` (`wordKey`) i frontend (`components/story/words.js`) — zmieniaj obie naraz.
 - Tłumaczenie słowa piszemy **w kontekście zdania**, z podpowiedzią dla zwrotów („wake up – budzić się”).
+- `level` (wymagany, A1…C2) — poziom jak przy kolektorach słów; lista opowieści jest sortowana po poziomie
+  (w poziomie — kolejność z `course.json`), poziom widać przy tytule.
 - `audio`/`audioSlow` wpisuje narzędzie — nie edytuj ich ręcznie.
-- Dziś: po 2 przykładowe opowieści (A1, 6 zdań) w `english`, `es_pl`, `fr_pl`.
+- Dziś: `fr_pl` 10 (5×A1, 5×A2), `english` i `es_pl` po 2 (A1). Stan i braki: [tracker.md](../tracker.md); cel: 10 na kurs, docelowo 100.
 
 ## Nagrania (`tools/tts.js`)
 
@@ -58,9 +61,9 @@ node tools/tts.js stories [kurs]    # nowe nagrania (istniejące pliki są używ
 
 ## Nowa opowieść
 
-1. Plik `content/<kurs>/stories/<id>.json` (bez `audio`) + wpis w `"stories"` w `course.json`.
+1. Plik `content/<kurs>/stories/<id>.json` (z `level`, bez `audio`) + wpis w `"stories"` w `course.json`.
 2. `node tools/tts.js check <kurs>` — uzupełnij słowniczek, aż będzie „OK - brak bledow”.
-3. `node tools/tts.js stories <kurs>`, restart backendu (lista opowieści czytana przy starcie).
+3. `node tools/tts.js stories <kurs>`, `node tools/course.js tracker`, restart backendu (lista opowieści czytana przy starcie).
 
 ## Własne nagrania kart kursu (`cards`)
 

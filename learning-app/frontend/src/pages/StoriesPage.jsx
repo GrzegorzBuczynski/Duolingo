@@ -26,7 +26,7 @@ function StoriesList({ course, mode }) {
         <button key={s.id} className="deck-main story-item"
           onClick={() => navigate(`/c/${course.id}/stories/${s.id}${MODES[mode].path}`, { state: { title: s.title } })}>
           <span className="deck-title">
-            <strong>{s.title}</strong>
+            <strong>{s.level && <span className="level lead">{s.level}</span>}{s.title}</strong>
             <small>{done(s.id) ? '✓ ' : ''}{plural(s.sentenceCount, 'zdanie', 'zdania', 'zdań')}</small>
           </span>
         </button>

@@ -19,6 +19,7 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [narzedzia/slownictwo.md](narzedzia/slownictwo.md) | tabela pojęć, `vocab.js`, poprawki tłumaczeń, nowa para języków, nowy zestaw | zmieniasz słownictwo lub kursy językowe |
 | [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
 | [narzedzia/opowiesci.md](narzedzia/opowiesci.md) | format opowieści, słowniczek, nagrania `tts.js` (głosy Windows, wolne tempo) | dodajesz opowieść albo nagrania |
+| [tracker.md](tracker.md) | **generowany** (`node tools/course.js tracker`): co i ile ma każdy kurs — słowa i opowieści na poziom, nagrania, braki do zlecenia | planujesz lub zlecasz nową treść |
 | [narzedzia/datasety.md](narzedzia/datasety.md) | model treści (pojęcie → podgrupa → kolektor), zasady bez duplikatów, `course.js`, przepisy | dodajesz słowa, kategorie, kolektory albo scalasz duplikaty |
 | [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |
 

@@ -59,6 +59,9 @@ function storiesOf(courseId) {
   return (course.stories || []).map((s) => ({ id: s.id, file: path.join(CONTENT_DIR, courseId, s.file) }))
 }
 
+// Poziomy CEFR - jak Levels.ORDER w backendzie
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+
 function checkStory(courseId, story) {
   let errors = 0
   const data = JSON.parse(fs.readFileSync(story.file, 'utf8'))
@@ -69,6 +72,10 @@ function checkStory(courseId, story) {
   }
   if (!data.lang) {
     console.log(`[BLAD] ${courseId}/${sid}: brak pola lang`)
+    errors++
+  }
+  if (!LEVELS.includes(data.level)) {
+    console.log(`[BLAD] ${courseId}/${sid}: pole level musi byc jednym z ${LEVELS.join(', ')} (jest: ${data.level})`)
     errors++
   }
   const glossary = data.glossary || {}

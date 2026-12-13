@@ -34,7 +34,7 @@ public class StoryService {
         StoryDto raw = jsonLoader.read(ContentService.path(courseId, summary.file()), StoryDto.class);
         Map<String, StoryDto.Gloss> glossary = new LinkedHashMap<>();
         raw.glossary().forEach((key, g) -> glossary.put(key, new StoryDto.Gloss(g.t(), url(g.audio()))));
-        return new StoryDto(raw.id(), raw.title(), raw.lang(),
+        return new StoryDto(raw.id(), raw.title(), raw.lang(), raw.level(),
                 raw.sentences().stream()
                         .map(s -> new StoryDto.Sentence(s.text(), s.translation(), url(s.audio()), url(s.audioSlow())))
                         .toList(),

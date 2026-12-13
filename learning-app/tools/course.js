@@ -11,6 +11,9 @@
  *       usuwa z talii z pliku karty, ktore sa juz w innej podgrupie kursu (ten sam tyl + zgodny przod,
  *       albo para z pliku --map "stareId=noweId"); --sql zapisuje SQL przenoszacy postep na karty, ktore zostaja.
  *       Bez --write tylko raport.
+ *   node tools/course.js tracker                       - zapisuje docs/tracker.md: co i ile ma kazdy kurs
+ *                                                        (slowa i opowiesci na poziom, nagrania) wzgledem celow
+ *                                                        z tools/tracker-cele.json
  */
 const fs = require('fs')
 const path = require('path')
@@ -87,7 +90,7 @@ function loadCourse(courseId) {
     }
     const seen = new Set()
     const cards = parts.flatMap((p) => p.cards).filter((c) => !seen.has(c.id) && seen.add(c.id))
-    collectors.push({ name, id: `${courseId}-${name}`, title: manifest.title, parts, skipped, cards })
+    collectors.push({ name, id: `${courseId}-${name}`, title: manifest.title, level: manifest.level, parts, skipped, cards })
   }
   return { id: courseId, course, subgroups, collectors }
 }
@@ -304,6 +307,81 @@ function dedupe(courseId, deckId, opts) {
   }
 }
 
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+const TRACKER_FILE = path.join(__dirname, '..', '..', 'docs', 'tracker.md')
+
+// Co i ile ma kurs: slowa na poziom (kolektory z level), opowiesci na poziom, nagrania kart i opowiesci
+function courseStatus(courseId) {
+  const c = loadCourse(courseId)
+  const words = Object.fromEntries(LEVELS.map((l) => [l, 0]))
+  const noLevel = []
+  for (const col of c.collectors) {
+    if (LEVELS.includes(col.level)) words[col.level] += col.cards.length
+    else if (!col.missingFile) noLevel.push(col.title)
+  }
+  const cardIds = new Set(c.subgroups.flatMap((s) => s.cards.map((card) => card.id)))
+  const audioFile = path.join(CONTENT_DIR, courseId, 'audio.json')
+  const ownAudio = fs.existsSync(audioFile)
+    ? Object.keys(readJson(audioFile).cards || {}).filter((id) => cardIds.has(id)).length : 0
+  const stories = (c.course.stories || []).map((s) => {
+    const data = readJson(path.join(CONTENT_DIR, courseId, s.file))
+    return { title: data.title, level: data.level, sentences: data.sentences.length,
+      recorded: data.sentences.every((x) => x.audio) }
+  })
+  const lessons = (c.course.path || []).reduce((n, u) => n + u.lessons.length, 0)
+  return { c, words, noLevel, cards: cardIds.size, ownAudio, stories, lessons }
+}
+
+function tracker() {
+  const goals = readJson(path.join(__dirname, 'tracker-cele.json'))
+  const ids = (loadIndex().courses || []).filter((id) => !(goals.skip || []).includes(id))
+  const today = new Date().toISOString().slice(0, 10)
+  const out = [
+    '# Tracker treści kursów',
+    '',
+    `> Plik generowany: \`node tools/course.js tracker\` (z \`learning-app/\`), stan na ${today}. Nie edytuj ręcznie —`,
+    '> cele zmieniasz w `learning-app/tools/tracker-cele.json`, treść w kursach ([datasety.md](narzedzia/datasety.md),',
+    '> [opowiesci.md](narzedzia/opowiesci.md)). Poziom słów = pole `level` kolektora, poziom opowieści = `level` w pliku opowieści.',
+    '',
+    '## Podsumowanie',
+    '',
+    `| Kurs | Słowa | Opowieści (etap ${goals.stories.next} / cel ${goals.stories.goal}) | Nagrania kart | Lekcje ścieżki |`,
+    '|---|---|---|---|---|',
+  ]
+  const details = []
+  const todo = []
+  for (const id of ids) {
+    const s = courseStatus(id)
+    const name = `${s.c.course.name} (\`${id}\`)`
+    const wordsTotal = Object.values(s.words).reduce((a, b) => a + b, 0)
+    out.push(`| ${name} | ${wordsTotal} | ${s.stories.length} | ${s.ownAudio}/${s.cards} | ${s.lessons} |`)
+    details.push('', `## ${name}`, '', `${s.c.course.sourceLang} → ${s.c.course.lang}; kart w kursie: ${s.cards}.`, '',
+      '| Poziom | Słowa: jest / cel | Opowieści: jest / etap |', '|---|---|---|')
+    for (const l of LEVELS) {
+      const st = s.stories.filter((x) => x.level === l).length
+      const next = goals.stories.nextByLevel[l] ?? 0
+      details.push(`| ${l} | ${s.words[l]} / ${goals.words[l] ?? 0} | ${st} / ${next} |`)
+      const missW = (goals.words[l] ?? 0) - s.words[l]
+      const missS = next - st
+      if (missW > 0) todo.push(`- ${name}: słowa ${l} — brakuje ${missW}`)
+      if (missS > 0) todo.push(`- ${name}: opowieści ${l} — brakuje ${missS} (etap ${goals.stories.next})`)
+    }
+    if (s.noLevel.length) details.push('', `Kolektory bez poziomu: ${s.noLevel.join(', ')}.`)
+    if (s.stories.length) {
+      details.push('', 'Opowieści:', '')
+      for (const st of s.stories) {
+        details.push(`- ${st.level ?? '?'} · ${st.title} — ${st.sentences} zdań${st.recorded ? '' : ' (bez nagrań — głos przeglądarki)'}`)
+      }
+    }
+    if (s.ownAudio < s.cards) {
+      todo.push(`- ${name}: nagrania kart — ${s.cards - s.ownAudio} bez własnego nagrania (\`node tools/tts.js cards ${id}\`)`)
+    }
+  }
+  out.push(...details, '', '## Do zlecenia', '', ...(todo.length ? todo : ['- nic — wszystkie cele osiągnięte']), '')
+  fs.writeFileSync(TRACKER_FILE, out.join('\n'), 'utf8')
+  console.log(`Zapisano ${path.relative(process.cwd(), TRACKER_FILE)} (kursy: ${ids.length}, do zlecenia: ${todo.length})`)
+}
+
 function main() {
   const args = process.argv.slice(2)
   const opt = (name) => {
@@ -323,8 +401,9 @@ function main() {
     if (cmd === 'check') check(a, all)
     else if (cmd === 'decks' && a) decks(a)
     else if (cmd === 'dedupe' && a && b) dedupe(a, b, { map, sql, write })
+    else if (cmd === 'tracker') tracker()
     else {
-      console.log('Uzycie: node tools/course.js check [kurs] [--all] | decks <kurs> | dedupe <kurs> <talia> [--map plik] [--sql plik] [--write]')
+      console.log('Uzycie: node tools/course.js check [kurs] [--all] | decks <kurs> | dedupe <kurs> <talia> [--map plik] [--sql plik] [--write] | tracker')
       process.exitCode = 1
     }
   } catch (e) {

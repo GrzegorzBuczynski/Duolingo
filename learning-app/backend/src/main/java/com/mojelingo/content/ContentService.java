@@ -1,6 +1,7 @@
 package com.mojelingo.content;
 
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -14,6 +15,7 @@ import org.springframework.web.server.ResponseStatusException;
 import com.mojelingo.content.dto.CardAudioDto;
 import com.mojelingo.content.dto.CardDto;
 import com.mojelingo.content.dto.CollectorDto;
+import com.mojelingo.content.dto.Levels;
 import com.mojelingo.content.dto.CourseDto;
 import com.mojelingo.content.dto.CourseIndexDto;
 import com.mojelingo.content.dto.DeckDto;
@@ -81,7 +83,7 @@ public class ContentService {
                 List<CardDto> cards = collectorCards(parts, loadedDecks);
                 String id = courseId + "-" + name;
                 register(loadedDecks, id, new DeckDto(manifest.title(), raw.sourceLang(), raw.lang(), cards));
-                allDecks.add(new DeckSummary(id, manifest.title(), null, cards.size(), parts));
+                allDecks.add(new DeckSummary(id, manifest.title(), null, cards.size(), parts, manifest.level()));
             }
             allDecks.addAll(summaries);
             List<StorySummary> stories = new ArrayList<>();
@@ -90,8 +92,10 @@ public class ContentService {
                 if (!story.id().equals(data.id())) {
                     throw new IllegalStateException("Opowiesc " + story.file() + " ma id " + data.id());
                 }
-                stories.add(new StorySummary(story.id(), story.title(), story.file(), data.sentences().size()));
+                stories.add(new StorySummary(story.id(), story.title(), story.file(), data.sentences().size(),
+                        data.level()));
             }
+            stories.sort(Comparator.comparingInt(s -> Levels.rank(s.level()))); // stabilne: w poziomie kolejnosc z course.json
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
                     raw.path() == null ? List.of() : raw.path(), List.copyOf(allDecks), List.copyOf(stories),
                     raw.vocab(), raw.collectors()));

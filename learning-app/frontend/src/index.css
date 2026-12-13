@@ -679,6 +679,23 @@ button {
   color: var(--muted);
 }
 
+/* Poziom (A1...C1) przy kolektorze slow i opowiesci */
+.level {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: var(--primary-soft);
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  vertical-align: middle;
+}
+
+.level.lead {
+  margin: 0 8px 0 0;
+}
+
 /* Kolektor - talia zbiorcza: zielona obwodka i lekkie tlo */
 .deck-row.collector .deck-main {
   border-color: var(--primary);
