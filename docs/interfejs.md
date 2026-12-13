@@ -162,7 +162,7 @@ Słowa liczone z podgrup (kolektory to te same karty). Kod: `pages/Stats.jsx`.
 | Ścieżka: typy zadań | wszystkie | które typy zadań pojawiają się w lekcjach |
 | Maksimum kontenera 1 | 20 (1–100) | do ilu kart kontener 1 jest dopełniany nowymi na starcie przebiegu; − / + co 5 albo wpisanie wartości |
 | Następna karta pokazuje stronę, którą oglądałeś | wył. | po odpowiedzi kolejna karta nie wraca do przodu |
-| Dźwięki | włączone | włączone / tylko w zadaniach ze słuchu / wyłączone (ścieżka pomija zadania ze słuchu). Dotyczy dźwięków po kliknięciu (kafelki, pary, odpowiedzi, słowa opowieści) i automatycznych; przyciski 🔊 i ▶ oraz tryb Słuchanie działają zawsze |
+| Dźwięki | włączone | włączone / „Wycisz dźwięki w lekcjach ze ścieżki” (lekcje bez zadań ze słuchu i dźwięków; reszta aplikacji gra, także opowieści ze ścieżki) / „Wycisz wszystkie dźwięki”. Dotyczy dźwięków po kliknięciu (kafelki, pary, odpowiedzi, słowa opowieści) i automatycznych; przyciski 🔊 i ▶ oraz tryb Słuchanie działają zawsze |
 | Odtwarzaj nagranie po odwróceniu karty | wł. | automatycznie gra nagranie języka nauki |
 | Dane: Eksport / Import / Reset postępu kursu | — | plik JSON z postępem lekcji i ustawieniami; reset z potwierdzeniem — tylko bieżący kurs (wybrany na Nauce/Ścieżce): lekcje, opowieści, fiszki, pary, wpisywanie, wyrzucone karty |
 

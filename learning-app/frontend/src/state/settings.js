@@ -11,13 +11,14 @@ export const QUESTION_TYPES = [
   { type: 'listening', label: 'Słuchanie (audio)' },
 ]
 /**
- * Dzwieki: all - wszystkie; listening - tylko zadania ze sluchu; none - zadne, sciezka nie podaje zadan ze sluchu.
+ * Dzwieki: all - wszystkie; path - cisza w lekcjach sciezki (bez zadan ze sluchu i dzwiekow po kliknieciu),
+ * reszta aplikacji z dzwiekiem (takze opowiesci otwarte ze sciezki); none - cisza wszedzie.
  * Przyciski odtwarzania (glosnik, ▶) dzialaja zawsze - to swiadomy wybor uzytkownika.
  */
 export const SOUND_MODES = [
   { value: 'all', label: 'Włączone' },
-  { value: 'listening', label: 'Tylko w zadaniach ze słuchu' },
-  { value: 'none', label: 'Wyłączone', hint: 'lekcje ścieżki pomijają zadania ze słuchu' },
+  { value: 'path', label: 'Wycisz dźwięki w lekcjach ze ścieżki', hint: 'bez zadań ze słuchu; fiszki, pary i opowieści grają' },
+  { value: 'none', label: 'Wycisz wszystkie dźwięki', hint: 'ścieżka też bez zadań ze słuchu' },
 ]
 const ALL_TYPES = QUESTION_TYPES.map((q) => q.type)
 
@@ -43,7 +44,10 @@ export function loadSettings() {
   try {
     const raw = JSON.parse(localStorage.getItem(STORAGE_KEY))
     if (raw && Array.isArray(raw.types)) {
-      if (raw.version === SETTINGS_VERSION) return { ...DEFAULTS, ...raw }
+      if (raw.version === SETTINGS_VERSION) {
+        const sounds = SOUND_MODES.some((m) => m.value === raw.sounds) ? raw.sounds : raw.sounds ? 'path' : DEFAULTS.sounds
+        return { ...DEFAULTS, ...raw, sounds } // 'listening' (krotko istniejacy tryb) -> 'path'
+      }
       // v4 -> v5: dzienny limit nowych zastapila pojemnosc K1 (pole bez odpowiednika - domyslne)
       // v1 nie znala nowych typow - wlaczamy je; v2/v3 zachowuja wybor uzytkownika
       const types = (raw.version ?? 1) < 2 ? [...new Set([...raw.types, ...NEW_IN_V2])] : raw.types
@@ -76,14 +80,23 @@ export function updateSettings(patch) {
   return next
 }
 
-/** Dzwieki po kliknieciu i automatyczne (poza zadaniami ze sluchu). */
-export const effectsOn = () => loadSettings().sounds === 'all'
+/** Dzwieki po kliknieciu i automatyczne; inPathLesson - lekcja sciezki. */
+export function effectsOn(inPathLesson = false) {
+  const { sounds } = loadSettings()
+  return sounds === 'all' || (sounds === 'path' && !inPathLesson)
+}
 
-/** Czy pytanie lekcji jest wlaczone w ustawieniach; zdanie ze sluchu (word_blocks z audio) to bloki i sluchanie naraz. */
-export function questionEnabled(question) {
-  const { types, sounds } = loadSettings()
-  const listening = question.type === 'listening' || (question.type === 'word_blocks' && Boolean(question.audio))
-  return types.includes(question.type) && (!listening || (types.includes('listening') && sounds !== 'none'))
+/**
+ * Pytania lekcji sciezki wedlug ustawien: wlaczone typy, a przy wyciszonej sciezce bez zadan ze sluchu
+ * i bez nagran odpowiedzi, par i kafelkow. Zdanie ze sluchu (word_blocks z audio) to bloki i sluchanie naraz.
+ */
+export function pathQuestions(questions) {
+  const { types } = loadSettings()
+  const sound = effectsOn(true)
+  const isListening = (q) => q.type === 'listening' || (q.type === 'word_blocks' && Boolean(q.audio))
+  return questions
+    .filter((q) => types.includes(q.type) && (!isListening(q) || (sound && types.includes('listening'))))
+    .map((q) => (sound ? q : { ...q, optionAudio: undefined, pairAudio: undefined, blockAudio: undefined }))
 }
 
 export function loadCapacity() {

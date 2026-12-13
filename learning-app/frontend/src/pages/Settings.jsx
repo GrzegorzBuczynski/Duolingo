@@ -132,7 +132,7 @@ export default function Settings() {
           <Toggle id="keep-side" label="Następna karta pokazuje stronę, którą oglądałeś"
             checked={settings.keepFlippedSide} onChange={(on) => patch({ keepFlippedSide: on })} />
           <Toggle id="autoplay" label="Odtwarzaj nagranie po odwróceniu karty"
-            hint={settings.sounds === 'all' ? null : 'teraz bez dźwięku — patrz Dźwięki'}
+            hint={settings.sounds !== 'none' ? null : 'teraz bez dźwięku — patrz Dźwięki'}
             checked={settings.autoplayAudio} onChange={(on) => patch({ autoplayAudio: on })} />
         </section>
 

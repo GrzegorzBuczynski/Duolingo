@@ -5,7 +5,7 @@ import { getLesson } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
 import { flatLessons, pathItemRoute, useCourse } from '../state/courses'
 import { rememberPathItem } from '../state/pathView'
-import { questionEnabled } from '../state/settings'
+import { pathQuestions } from '../state/settings'
 import AppShell from '../components/layout/AppShell'
 import SessionBar from '../components/layout/SessionBar'
 import QuizView from '../components/quiz/QuizView'
@@ -38,7 +38,7 @@ export default function Lesson() {
   }, [courseId, lessonId])
 
   // Typy zadan i dzwieki wybiera uzytkownik w Profil > Ustawienia
-  const questions = useMemo(() => (lesson?.questions ?? []).filter(questionEnabled), [lesson])
+  const questions = useMemo(() => pathQuestions(lesson?.questions ?? []), [lesson])
 
   const save = useCallback((result) => {
     saveProgress(courseId, lessonId, true, result.accuracy)
