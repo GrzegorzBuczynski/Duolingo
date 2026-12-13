@@ -76,6 +76,8 @@ słowa, wpisywanie (2), słuchanie (1, nagranie karty). Po lekcji „Następna l
   żeby zmieścić się w całości (`components/quiz/FitText.jsx`).
 - Klik zaznacza słowo (niebieski), ponowny klik odznacza, klik innego w tej samej kolumnie przenosi
   zaznaczenie; można zaczynać od dowolnej kolumny.
+- **Dźwięk:** klik słowa (zaznaczenie) odtwarza jego nagranie (`pairAudio`, z nagrań kart); słowo bez nagrania
+  (np. polski przód) — cisza. Tak samo w parach lekcji ścieżki.
 - Poprawna para → zielona, zablokowana. **Błędna para** → oba słowa na ~0,65 s czerwone z drgnięciem,
   potem same się odznaczają (kliknięcia w tym czasie są ignorowane).
 - **Bez „Sprawdź”:** po ostatniej parze od razu doping i aktywne „Dalej”. „Dalej” jest widoczne cały czas;

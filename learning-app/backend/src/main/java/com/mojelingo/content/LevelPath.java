@@ -1,6 +1,7 @@
 package com.mojelingo.content;
 
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.HashMap;
@@ -114,7 +115,8 @@ final class LevelPath {
             List<CardDto> group = uniqueSides(order.subList(i, Math.min(i + MATCH_GROUP, order.size())));
             if (group.size() >= 2) {
                 out.add(new QuestionDto("matching", "Dopasuj pary", null, null, null,
-                        group.stream().map(c -> List.of(c.front(), c.back())).toList(), null, null, null, null, null));
+                        group.stream().map(c -> List.of(c.front(), c.back())).toList(), null, null, null, null, null,
+                        group.stream().map(c -> Arrays.asList(c.audioFront(), c.audioBack())).toList()));
             }
         }
         List<String> allBacks = deck.cards().stream().map(CardDto::back).distinct().toList();
@@ -129,15 +131,15 @@ final class LevelPath {
             options.add(card.back());
             Collections.shuffle(options, random);
             out.add(new QuestionDto("multiple_choice", "Jak jest '" + card.front() + "'?", options,
-                    JSON.textNode(card.back()), null, null, null, null, null, null, null));
+                    JSON.textNode(card.back()), null, null, null, null, null, null, null, null));
         }
         for (CardDto card : order.subList(0, Math.min(TYPING, order.size()))) {
             out.add(new QuestionDto("typing", card.front(), null, answers(card.back()), null, null, null, null,
-                    "Przetłumacz", null, null));
+                    "Przetłumacz", null, null, null));
         }
         order.stream().skip(TYPING).filter(c -> c.audioBack() != null).findFirst()
                 .ifPresent(c -> out.add(new QuestionDto("listening", "Odsłuchaj i wpisz, co słyszysz", null,
-                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang)));
+                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null)));
         return new LessonDto(lesson.title(), List.copyOf(out));
     }
 

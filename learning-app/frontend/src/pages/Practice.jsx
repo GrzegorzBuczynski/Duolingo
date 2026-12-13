@@ -54,6 +54,7 @@ function pairsQuestions(cards) {
     type: 'matching',
     question: 'Dopasuj pary',
     pairs: g.map((c) => [c.front, c.back]),
+    pairAudio: g.map((c) => [c.audioFront, c.audioBack]),
     cardIds: g.map((c) => c.cardId),
   }))
 }

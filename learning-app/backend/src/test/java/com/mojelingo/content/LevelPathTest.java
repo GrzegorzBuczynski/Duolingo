@@ -93,6 +93,10 @@ class LevelPathTest {
                 assertEquals(4, q.options().stream().distinct().count());
                 assertTrue(q.options().contains(q.correct().asText()));
             }
+            if (q.type().equals("matching")) {
+                assertEquals(q.pairs().size(), q.pairAudio().size());
+                assertTrue(q.pairAudio().stream().allMatch(a -> a.get(0) == null && a.get(1).startsWith("/media/fr/tts/")));
+            }
             if (q.type().equals("listening")) {
                 assertEquals("fr", q.lang());
                 assertTrue(q.audio().startsWith("/media/fr/tts/"));

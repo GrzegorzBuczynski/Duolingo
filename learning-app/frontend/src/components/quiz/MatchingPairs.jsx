@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import FitText from './FitText'
+import { speak, stopSpeech } from '../../utils/speech'
 
 const WRONG_MS = 650 // jak dlugo bledna para swieci na czerwono
 
@@ -16,6 +17,8 @@ function shuffle(items) {
  * Dopasuj pary. Klik zaznacza slowo, ponowny klik odznacza, klik innego w tej samej kolumnie
  * przenosi zaznaczenie; mozna zaczac od dowolnej kolumny. Gdy wybrane sa obie strony:
  * poprawna para zostaje dopasowana, bledna na chwile swieci na czerwono i sie odznacza.
+ * question.pairAudio (opcjonalnie): [[nagranieLewego, nagraniePrawego], ...] jak pairs - klik slowa je odtwarza
+ * (bez nagrania - cisza, np. polski przod karty).
  */
 export default function MatchingPairs({ question, locked, onAnswerChange, onPairResult }) {
   const [rights] = useState(() => shuffle(question.pairs.map(([, right]) => right)))
@@ -28,6 +31,18 @@ export default function MatchingPairs({ question, locked, onAnswerChange, onPair
   const missed = useRef({ left: new Set(), right: new Set() })
 
   useEffect(() => () => clearTimeout(timer.current), [])
+  useEffect(() => stopSpeech, [])
+
+  // slowo -> nagranie, osobno dla kolumn (ten sam tekst moze byc po obu stronach)
+  const [audioOf] = useState(() => {
+    const maps = [new Map(), new Map()]
+    question.pairs.forEach(([l, r], i) => {
+      const [a, b] = question.pairAudio?.[i] ?? []
+      if (a) maps[0].set(l, a)
+      if (b) maps[1].set(r, b)
+    })
+    return (word, isLeft) => maps[isLeft ? 0 : 1].get(word)
+  })
 
   const isMatched = (word, isLeft) => matched.some((m) => m[isLeft ? 0 : 1] === word)
 
@@ -59,8 +74,13 @@ export default function MatchingPairs({ question, locked, onAnswerChange, onPair
     const own = isLeft ? left : right
     const other = isLeft ? right : left
     const setOwn = isLeft ? setLeft : setRight
-    if (own === word) setOwn(null)
-    else if (other !== null) resolve(isLeft ? word : other, isLeft ? other : word)
+    if (own === word) {
+      setOwn(null)
+      return
+    }
+    const url = audioOf(word, isLeft)
+    if (url) speak({ url })
+    if (other !== null) resolve(isLeft ? word : other, isLeft ? other : word)
     else setOwn(word)
   }
 
