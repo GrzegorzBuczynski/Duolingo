@@ -236,7 +236,8 @@ function pickVoice(voiceLines, lang) {
  * Zwraca {created, cached}.
  */
 function synthesize(items, voice, lang, force, archiveDir) {
-  const tmpDir = path.join(os.tmpdir(), 'mojelingo-tts')
+  // osobny katalog na proces: rownolegle procesy nagrywaja te same teksty i kasowalyby sobie pliki
+  const tmpDir = path.join(os.tmpdir(), 'mojelingo-tts', String(process.pid))
   const todo = []
   const twins = [] // ten sam tekst co wczesniejsza pozycja - ten sam plik, nagrywany raz
   const queued = new Set()
@@ -274,13 +275,17 @@ function synthesize(items, voice, lang, force, archiveDir) {
     }
     for (const item of batch) {
       fs.mkdirSync(path.dirname(item.abs), { recursive: true })
+      // nazwa docelowa dopiero po udanej konwersji - przerwany proces nie zostawia ucietego nagrania
+      const part = `${item.abs}.${process.pid}.part`
       runFfmpeg(['-v', 'error', '-y', '-i', item.wav, '-ac', '1', '-c:a', 'aac', '-b:a', BITRATE,
-        '-map_metadata', '-1', '-movflags', '+faststart', item.abs])
+        '-map_metadata', '-1', '-movflags', '+faststart', '-f', 'ipod', part])
+      fs.renameSync(part, item.abs)
       fs.unlinkSync(item.wav)
       finish(item, archiveDir)
     }
     if (todo.length > BATCH) console.log(`  nagrano ${Math.min(i + BATCH, todo.length)}/${todo.length}`)
   }
+  fs.rmSync(tmpDir, { recursive: true, force: true })
   twins.forEach((item) => finish(item, archiveDir))
   return { created: todo.length, cached }
 }
