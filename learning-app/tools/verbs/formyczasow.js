@@ -54,7 +54,8 @@ const escape = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 /** Wyrazenie: forma w zdaniu, slowa po kolei, miedzy nimi najwyzej 3 inne ("have already done", "n'ai pas fait"). */
 function formPattern(form) {
   const text = form.split('|').pop().replace(/’/g, "'")
-  const words = text.split(' ').filter((w) => w !== '...').map((w) => {
+  const words = text.split(' ').filter((w) => w !== '...').map((w, i) => {
+    if (i && /[aeií]r$/.test(w)) return `${escape(w)}(?:me|te|se|nos|os|l[aeo]s?)?` // hiszpanskie "voy a dar" -> "voy a darte"
     if (w.includes('/')) return `(?:${w.split('/').map(escape).join('|')})`
     return escape(w).replace(/\\\(e\\\)/g, 'e?').replace(/\\\(es\\\)/g, '(?:es)?').replace(/\\\(s\\\)/g, 's?')
   })

@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni sprawdzili już hotel, zanim pojechali.",
+   "en": "They had checked the hotel before they travelled.",
+   "es": "Ellos ya habían controlado el hotel antes de viajar.",
+   "fr": "Ils avaient déjà contrôlé l'hôtel avant de partir."
+  },
+  "LIT": {
+   "pl": "Sprawdziła godzinę i pobiegła na dworzec.",
+   "en": "She checked the time and ran to the station.",
+   "es": "Controló la hora y corrió a la estación.",
+   "fr": "Elle contrôla l'heure et courut à la gare."
+  },
+  "IMPF": {
+   "pl": "Wczoraj wieczorem długo kontrolowałem rachunki.",
+   "en": "Yesterday evening I was checking the bills for a long time.",
+   "es": "Ayer por la noche controlaba las facturas durante mucho tiempo.",
+   "fr": "Hier soir, je contrôlais les factures pendant longtemps."
+  },
+  "PAST": {
+   "pl": "Wczoraj sprawdził wyniki egzaminu.",
+   "en": "Yesterday he checked the exam results.",
+   "es": "Ayer controló los resultados del examen.",
+   "fr": "Hier, il a contrôlé les résultats de l'examen."
+  },
+  "PERF": {
+   "pl": "Dzisiaj już sprawdziliśmy bagaż.",
+   "en": "We have already checked the luggage today.",
+   "es": "Hoy ya hemos controlado el equipaje.",
+   "fr": "Nous avons déjà contrôlé les bagages aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Zawsze sprawdzam drzwi przed wyjściem.",
+   "en": "I always check the door before leaving.",
+   "es": "Siempre controlo la puerta antes de salir.",
+   "fr": "Je contrôle toujours la porte avant de sortir."
+  },
+  "CONT": {
+   "pl": "Czy teraz sprawdzasz bilet?",
+   "en": "Are you checking the ticket now?",
+   "es": "¿Estás controlando el billete ahora?",
+   "fr": "Est-ce que tu contrôles le billet maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Jutro sprawdzę samochód przed wyjazdem.",
+   "en": "Tomorrow I am going to check the car before the trip.",
+   "es": "Mañana voy a controlar el coche antes del viaje.",
+   "fr": "Demain, je vais contrôler la voiture avant le voyage."
+  },
+  "FUT": {
+   "pl": "Po obiedzie sprawdzisz rozkład jazdy.",
+   "en": "You will check the timetable after lunch.",
+   "es": "Después de la comida controlarás el horario.",
+   "fr": "Après le déjeuner, tu contrôleras l'emploi du temps."
+  },
+  "COND": {
+   "pl": "Sprawdzilibyśmy trasę w internecie.",
+   "en": "We would check the route online.",
+   "es": "Controlaríamos la ruta por internet.",
+   "fr": "Nous contrôlerions l'itinéraire sur internet."
+  },
+  "COND2": {
+   "pl": "Sprawdzilibyście bilety, gdyby przyszedł kontroler.",
+   "en": "You would have checked the tickets if the inspector had come.",
+   "es": "Habríais controlado los billetes si hubiera venido el revisor.",
+   "fr": "Vous auriez contrôlé les billets si le contrôleur était venu."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś sprawdził drzwi.",
+   "en": "I want you to check the door.",
+   "es": "Quiero que controles la puerta.",
+   "fr": "Je veux que tu contrôles la porte."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żebyśmy sprawdzili listę.",
+   "en": "It was important that we checked the list.",
+   "es": "Era importante que controláramos la lista.",
+   "fr": "Il était important que nous ayons contrôlé la liste."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Sprawdziła godzinę i pobiegła na dworzec.",
+     "en": "She checked the time and ran to the station.",
+     "es": "Controló la hora y corrió a la estación.",
+     "fr": "Elle contrôla l'heure et courut à la gare."
+    },
     {
      "en": "Julia checked the schedule and felt a little uneasy.",
      "pl": "Julia sprawdziła rozkład jazdy i poczuła lekki niepokój.",
@@ -442,6 +527,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Sprawdziła godzinę i pobiegła na dworzec.",
+     "en": "She checked the time and ran to the station.",
+     "es": "Controló la hora y corrió a la estación.",
+     "fr": "Elle contrôla l'heure et courut à la gare."
+    }
+   ],
    "PRES": [
     {
      "es": "Bruno saluda y controla el número del bolso.",
@@ -451,7 +544,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj już sprawdziliśmy bagaż.",
+     "en": "We have already checked the luggage today.",
+     "es": "Hoy ya hemos controlado el equipaje.",
+     "fr": "Nous avons déjà contrôlé les bagages aujourd'hui."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Czy teraz sprawdzasz bilet?",
+     "en": "Are you checking the ticket now?",
+     "es": "¿Estás controlando el billete ahora?",
+     "fr": "Est-ce que tu contrôles le billet maintenant ?"
+    },
     {
      "fr": "Bruno salue et contrôle le numéro du sac.",
      "pl": "Bruno wita się i sprawdza numer torby.",
@@ -467,40 +574,95 @@
     "es": "artículo indefinido",
     "fr": "article indéfini"
    },
+   "after": {
+    "pl": "po",
+    "es": "después de",
+    "fr": "après"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
    "always": {
     "pl": "zawsze",
     "es": "siempre",
     "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
    },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
    "before": {
     "pl": "przed",
     "es": "antes de",
     "fr": "avant"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche",
+    "fr": "voiture"
+   },
+   "check": {
+    "pl": "sprawdzić",
+    "es": "comprobar",
+    "fr": "vérifier"
    },
    "checked": {
     "pl": "sprawdziła",
     "es": "revisó",
     "fr": "a vérifié"
    },
+   "checking": {
+    "pl": "sprawdzanie",
+    "es": "check: revisar",
+    "fr": "vérifier"
+   },
    "checks": {
     "pl": "sprawdza",
     "es": "comprueba",
     "fr": "carreaux (à carreaux)"
+   },
+   "come": {
+    "pl": "przyjechać",
+    "es": "venir",
+    "fr": "venir"
    },
    "day": {
     "pl": "dzień",
     "es": "día",
     "fr": "jour"
    },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
    "early": {
     "pl": "wcześnie",
     "es": "temprano",
     "fr": "tôt"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
+   },
+   "exam": {
+    "pl": "egzamin",
+    "es": "examen",
+    "fr": "examen"
    },
    "facts": {
     "pl": "fakty",
@@ -512,6 +674,61 @@
     "es": "sintió",
     "fr": "se sentait"
    },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "inspector": {
+    "pl": "inspektorka",
+    "es": "inspectora",
+    "fr": "inspectrice"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
    "judging": {
     "pl": "oceniając (judge)",
     "es": "juzgar (judge)",
@@ -521,6 +738,11 @@
     "pl": "Julia (imię)",
     "es": "Julia (nombre)",
     "fr": "Julia (prénom)"
+   },
+   "leaving": {
+    "pl": "wyjazdem",
+    "es": "marcharse",
+    "fr": "partir"
    },
    "left": {
     "pl": "zostawił",
@@ -537,15 +759,55 @@
     "es": "pequeño",
     "fr": "petit"
    },
+   "long": {
+    "pl": "długi",
+    "es": "largo",
+    "fr": "long"
+   },
+   "luggage": {
+    "pl": "bagaż",
+    "es": "equipaje",
+    "fr": "bagages"
+   },
+   "lunch": {
+    "pl": "obiad",
+    "es": "almuerzo",
+    "fr": "déjeuner"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "one": {
     "pl": "pewnego",
     "es": "un",
     "fr": "un"
    },
+   "online": {
+    "pl": "w internecie",
+    "es": "en internet",
+    "fr": "en ligne"
+   },
    "people": {
     "pl": "ludzie",
     "es": "la gente",
     "fr": "gens"
+   },
+   "ran": {
+    "pl": "pobiegł",
+    "es": "corrió",
+    "fr": "a couru"
+   },
+   "results": {
+    "pl": "wyniki",
+    "es": "resultados",
+    "fr": "résultats"
+   },
+   "route": {
+    "pl": "trasę",
+    "es": "ruta",
+    "fr": "itinéraire"
    },
    "saw": {
     "pl": "zobaczyła",
@@ -577,6 +839,11 @@
     "es": "personal",
     "fr": "personnel"
    },
+   "station": {
+    "pl": "dworzec",
+    "es": "estación",
+    "fr": "gare"
+   },
    "strange": {
     "pl": "dziwny",
     "es": "extraño",
@@ -602,15 +869,60 @@
     "es": "entonces",
     "fr": "alors"
    },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
    "thing": {
     "pl": "rzecz",
     "es": "cosa",
     "fr": "chose"
    },
+   "ticket": {
+    "pl": "bilet",
+    "es": "billete",
+    "fr": "billet"
+   },
+   "tickets": {
+    "pl": "bilety",
+    "es": "entradas / billetes",
+    "fr": "billets"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
    "timetable": {
     "pl": "rozkład jazdy",
     "es": "horario",
     "fr": "horaire"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "travelled": {
+    "pl": "podróżował",
+    "es": "viajó",
+    "fr": "voyageait"
+   },
+   "trip": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
    },
    "uneasy": {
     "pl": "niespokojna",
@@ -622,13 +934,72 @@
     "es": "muy",
     "fr": "très"
    },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
    "why": {
     "pl": "dlaczego",
     "es": "por qué",
     "fr": "pourquoi"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "billete": {
+    "pl": "bilet",
+    "fr": "billet"
+   },
+   "billetes": {
+    "pl": "bilety",
+    "fr": "billets / tickets"
+   },
    "bolso": {
     "pl": "torebka",
     "fr": "sac"
@@ -637,32 +1008,256 @@
     "pl": "Bruno (imię)",
     "fr": "Bruno (prénom)"
    },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "comida": {
+    "pl": "jedzenie",
+    "fr": "nourriture"
+   },
    "controla": {
     "pl": "sprawdza",
     "fr": "contrôle"
+   },
+   "controlaba": {
+    "pl": "sprawdzała",
+    "fr": "contrôlait"
+   },
+   "controlado": {
+    "pl": "kontrolowany",
+    "fr": "contrôlé"
+   },
+   "controlar": {
+    "pl": "kontrolować",
+    "fr": "contrôler"
+   },
+   "controles": {
+    "pl": "kontrole",
+    "fr": "contrôles"
+   },
+   "corrió": {
+    "pl": "pobiegł",
+    "fr": "courut"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
    },
    "del": {
     "pl": "z (de + el)",
     "fr": "du (de + el)"
    },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "equipaje": {
+    "pl": "bagaż",
+    "fr": "bagages"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "estación": {
+    "pl": "dworzec",
+    "fr": "gare"
+   },
+   "examen": {
+    "pl": "egzamin",
+    "fr": "examen"
+   },
+   "facturas": {
+    "pl": "faktury",
+    "fr": "factures"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "horario": {
+    "pl": "rozkład jazdy",
+    "fr": "horaire"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "internet": {
+    "pl": "internet",
+    "fr": "internet"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "lista": {
+    "pl": "lista",
+    "fr": "liste"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
    },
    "número": {
     "pl": "numer",
     "fr": "numéro"
    },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "resultados": {
+    "pl": "wyniki",
+    "fr": "résultats"
+   },
+   "revisor": {
+    "pl": "konduktor",
+    "fr": "contrôleur"
+   },
+   "ruta": {
+    "pl": "trasa",
+    "fr": "itinéraire"
+   },
+   "salir": {
+    "pl": "wyjść",
+    "fr": "sortir"
+   },
    "saluda": {
     "pl": "wita się",
     "fr": "salue"
    },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "venido": {
+    "pl": "przyszedł (imiesłów od venir)",
+    "fr": "venu (participe passé de venir)"
+   },
+   "viajar": {
+    "pl": "podróżować",
+    "fr": "voyager"
+   },
+   "viaje": {
+    "pl": "podróż",
+    "fr": "voyage"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
    "y": {
     "pl": "i",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
    }
   },
   "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "après": {
+    "pl": "po",
+    "es": "después de"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "bagages": {
+    "pl": "bagaż",
+    "es": "equipaje"
+   },
+   "billet": {
+    "pl": "bilet",
+    "es": "billete"
+   },
+   "billets": {
+    "pl": "bilety",
+    "es": "entradas"
+   },
    "bruno": {
     "pl": "Bruno (imię)",
     "es": "Bruno (nombre)"
@@ -671,21 +1266,153 @@
     "pl": "kontrola",
     "es": "control"
    },
+   "contrôler": {
+    "pl": "kontrolować",
+    "es": "controlar"
+   },
+   "contrôles": {
+    "pl": "kontrole",
+    "es": "controles"
+   },
+   "contrôleur": {
+    "pl": "konduktor",
+    "es": "revisor"
+   },
+   "contrôlé": {
+    "pl": "kontrolowany",
+    "es": "controlado"
+   },
+   "courut": {
+    "pl": "pobiegł",
+    "es": "corrió"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
    "du": {
     "pl": "de + le",
     "es": "del (de + le)"
+   },
+   "déjeuner": {
+    "pl": "lunch",
+    "es": "almuerzo"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est-ce": {
+    "pl": "est-ce que – cząstka pytająca (czy)",
+    "es": "est-ce que – partícula interrogativa (¿...?)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "factures": {
+    "pl": "faktury",
+    "es": "facturas"
+   },
+   "gare": {
+    "pl": "dworzec",
+    "es": "estación (de tren)"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "internet": {
+    "pl": "internet",
+    "es": "internet"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'examen": {
+    "pl": "egzamin",
+    "es": "el examen"
+   },
+   "l'heure": {
+    "pl": "godzina",
+    "es": "la hora"
+   },
+   "l'hôtel": {
+    "pl": "hotel",
+    "es": "el hotel"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
    "le": {
     "pl": "rodzajnik określony",
     "es": "artículo determinado"
    },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "liste": {
+    "pl": "lista",
+    "es": "lista"
+   },
+   "longtemps": {
+    "pl": "długo",
+    "es": "mucho tiempo"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
    "numéro": {
     "pl": "numer",
     "es": "número"
+   },
+   "partir": {
+    "pl": "wyjechać",
+    "es": "irse"
+   },
+   "pendant": {
+    "pl": "podczas",
+    "es": "durante"
+   },
+   "porte": {
+    "pl": "drzwi",
+    "es": "puerta"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "résultats": {
+    "pl": "wyniki",
+    "es": "resultados"
    },
    "sac": {
     "pl": "torba",
@@ -694,6 +1421,62 @@
    "salue": {
     "pl": "wita",
     "es": "saluda"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "sortir": {
+    "pl": "wyjść",
+    "es": "salir"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "temps": {
+    "pl": "czas",
+    "es": "tiempo"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "venu": {
+    "pl": "przyszedł",
+    "es": "venido, vino"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "voyage": {
+    "pl": "podróż",
+    "es": "viaje"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
    }
   }
  },
@@ -704,6 +1487,7 @@
    "checked": "en/tts/b1d35c6f296b.m4a",
    "have checked": "en/tts/4316b9383368.m4a",
    "has checked": "en/tts/f031073773eb.m4a",
+   "check": "en/tts/b941ecaae110.m4a",
    "checks": "en/tts/392e3e9c1fc6.m4a",
    "am going to check": "en/tts/7c42f88bf836.m4a",
    "are going to check": "en/tts/44e057f43430.m4a",
@@ -720,38 +1504,37 @@
    "That's why she checked the timetable and left very early.": "en/tts/59fa0c578bf8.m4a",
    "Then she checked the staff list and saw one strange thing.": "en/tts/5e04a52db333.m4a",
    "Since that day, Simon always checks the facts before judging people.": "en/tts/f7ad67f0c8fd.m4a",
-   "facts": "en/tts/6c4c82e9a2af.m4a",
-   "judging": "en/tts/3ec95cfd1823.m4a",
-   "julia": "en/tts/2283d1fb3ac3.m4a",
-   "left": "en/tts/18ce1b4e0b62.m4a",
-   "schedule": "en/tts/9d4608af8c2e.m4a",
-   "simon": "en/tts/3a288b334aef.m4a",
-   "staff": "en/tts/b56e5d38de16.m4a",
-   "that's": "en/tts/05cd333f100e.m4a",
-   "timetable": "en/tts/3306be269b8d.m4a",
-   "uneasy": "en/tts/f77928261d94.m4a",
-   "why": "en/tts/a50ed6585858.m4a",
-   "check": "en/tts/b941ecaae110.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "early": "en/tts/553d6140d8bf.m4a",
+   "facts": "en/tts/6c4c82e9a2af.m4a",
    "felt": "en/tts/365c5fde9977.m4a",
+   "judging": "en/tts/3ec95cfd1823.m4a",
+   "julia": "en/tts/2283d1fb3ac3.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
    "list": "en/tts/f43de9f93db6.m4a",
    "little": "en/tts/915caf88ae14.m4a",
    "one": "en/tts/773035adf4fd.m4a",
    "people": "en/tts/4da335980063.m4a",
    "saw": "en/tts/73c92cc9817f.m4a",
+   "schedule": "en/tts/9d4608af8c2e.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "simon": "en/tts/3a288b334aef.m4a",
    "since": "en/tts/2feda04d6fc3.m4a",
+   "staff": "en/tts/b56e5d38de16.m4a",
    "strange": "en/tts/048fc67d24c3.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
+   "that's": "en/tts/05cd333f100e.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
    "thing": "en/tts/32fd6bba7ee8.m4a",
-   "very": "en/tts/19f24c2c896c.m4a"
+   "timetable": "en/tts/3306be269b8d.m4a",
+   "uneasy": "en/tts/f77928261d94.m4a",
+   "very": "en/tts/19f24c2c896c.m4a",
+   "why": "en/tts/a50ed6585858.m4a"
   },
   "es": {
    "controlar": "es/tts/82e27458ebd7.m4a",
@@ -821,12 +1604,12 @@
    "controlarais": "es/tts/e17ffd9c7faa.m4a",
    "controlaran": "es/tts/e0d75b2ba93c.m4a",
    "Bruno saluda y controla el número del bolso.": "es/tts/b3903032ce1c.m4a",
-   "número": "es/tts/940085d567e4.m4a",
-   "saluda": "es/tts/5206d1258643.m4a",
    "bolso": "es/tts/b3cf1680f24c.m4a",
    "bruno": "es/tts/4b406e776c0d.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "número": "es/tts/940085d567e4.m4a",
+   "saluda": "es/tts/5206d1258643.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
@@ -894,12 +1677,12 @@
    "aient contrôlé": "fr/tts/c3ddca2c0598.m4a",
    "Bruno salue et contrôle le numéro du sac.": "fr/tts/50436925da16.m4a",
    "bruno": "fr/tts/b21acaf0bdf9.m4a",
-   "numéro": "fr/tts/62bac60c9743.m4a",
-   "salue": "fr/tts/af8edf951a18.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "sac": "fr/tts/160ca6c4fbc9.m4a"
+   "numéro": "fr/tts/62bac60c9743.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "salue": "fr/tts/af8edf951a18.m4a"
   }
  }
 }

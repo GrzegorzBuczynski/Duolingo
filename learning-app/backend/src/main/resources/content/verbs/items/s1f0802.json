@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ja skręciłem w lewo, zanim zobaczyłem znak.",
+   "en": "I had turned left before I saw the sign.",
+   "es": "Había girado a la izquierda antes de ver la señal.",
+   "fr": "J'avais tourné à gauche avant de voir le panneau."
+  },
+  "LIT": {
+   "pl": "Skręcił w lewo i zniknął.",
+   "en": "He turned left and disappeared.",
+   "es": "Giró a la izquierda y desapareció.",
+   "fr": "Il tourna à gauche et disparut."
+  },
+  "IMPF": {
+   "pl": "Oni skręcali w prawo, gdy zmieniło się światło.",
+   "en": "They were turning right when the light changed.",
+   "es": "Giraban a la derecha cuando cambió el semáforo.",
+   "fr": "Ils tournaient à droite quand le feu a changé."
+  },
+  "PAST": {
+   "pl": "My skręciliśmy w złą ulicę.",
+   "en": "We turned into the wrong street.",
+   "es": "Giramos hacia la calle equivocada.",
+   "fr": "Nous avons tourné dans la mauvaise rue."
+  },
+  "PERF": {
+   "pl": "Czy skręcałeś już dzisiaj w lewo?",
+   "en": "Have you already turned left today?",
+   "es": "¿Ya has girado a la izquierda hoy?",
+   "fr": "Tu as déjà tourné à gauche aujourd'hui ?"
+  },
+  "PRES": {
+   "pl": "Skręcam w prawo tutaj.",
+   "en": "I turn right here.",
+   "es": "Giro a la derecha aquí.",
+   "fr": "Je tourne à droite ici."
+  },
+  "CONT": {
+   "pl": "On właśnie skręca w lewo.",
+   "en": "He is turning left now.",
+   "es": "Está girando a la izquierda.",
+   "fr": "Il tourne à gauche maintenant."
+  },
+  "NEAR": {
+   "pl": "Zamierzamy zaraz skręcić w prawo.",
+   "en": "We are going to turn right soon.",
+   "es": "Vamos a girar a la derecha pronto.",
+   "fr": "Nous allons tourner à droite bientôt."
+  },
+  "FUT": {
+   "pl": "Wy skręcicie przy kościele.",
+   "en": "You will turn near the church.",
+   "es": "Giraréis junto a la iglesia.",
+   "fr": "Vous tournerez près de l'église."
+  },
+  "COND": {
+   "pl": "Skręciłbyś tutaj w lewo?",
+   "en": "Would you turn left here?",
+   "es": "¿Girarías aquí a la izquierda?",
+   "fr": "Est-ce que tu tournerais à gauche ici ?"
+  },
+  "COND2": {
+   "pl": "Skręciłbym tam, ale droga była zamknięta.",
+   "en": "I would have turned there, but the road was closed.",
+   "es": "Habría girado allí, pero la carretera estaba cerrada.",
+   "fr": "J'aurais tourné là, mais la route était fermée."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby on skręcił w prawo.",
+   "en": "I want him to turn right.",
+   "es": "Quiero que gire a la derecha.",
+   "fr": "Je veux qu'il tourne à droite."
+  },
+  "SUBJ2": {
+   "pl": "Wątpię, że skręciłeś w prawo wczoraj.",
+   "en": "I doubt that you turned right yesterday.",
+   "es": "Dudo que giraras a la derecha ayer.",
+   "fr": "Je doute que tu aies tourné à droite hier."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Skręcił w lewo i zniknął.",
+     "en": "He turned left and disappeared.",
+     "es": "Giró a la izquierda y desapareció.",
+     "fr": "Il tourna à gauche et disparut."
+    },
     {
      "en": "Olivia turned pale because she had never acted in her whole life.",
      "pl": "Olivia zbladła, ponieważ nigdy w życiu niczego nie grała.",
@@ -438,10 +523,24 @@
      "pl": "Symbol słońca, jak wyjaśnia, włącza ogrzewanie.",
      "es": "El símbolo del sol, explica, enciende la calefacción.",
      "fr": "Le symbole du soleil, il explique, allume le chauffage."
+    },
+    {
+     "en": "After the bridge, the siblings turn to the left-hand side.",
+     "pl": "Po moście rodzeństwo skręca w lewo.",
+     "es": "Después del puente, los hermanos doblan a la izquierda.",
+     "fr": "Après le pont, ils plient à gauche."
     }
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Skręcił w lewo i zniknął.",
+     "en": "He turned left and disappeared.",
+     "es": "Giró a la izquierda y desapareció.",
+     "fr": "Il tourna à gauche et disparut."
+    }
+   ],
    "PRES": [
     {
      "es": "El camino gira a la derecha entre los árboles.",
@@ -451,7 +550,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Czy skręcałeś już dzisiaj w lewo?",
+     "en": "Have you already turned left today?",
+     "es": "¿Ya has girado a la izquierda hoy?",
+     "fr": "Tu as déjà tourné à gauche aujourd'hui ?"
+    }
+   ],
    "PRES": [
+    {
+     "pl": "On właśnie skręca w lewo.",
+     "en": "He is turning left now.",
+     "es": "Está girando a la izquierda.",
+     "fr": "Il tourne à gauche maintenant."
+    },
     {
      "fr": "Le chemin tourne à droite entre les arbres.",
      "pl": "Ścieżka skręca w prawo między drzewami.",
@@ -472,10 +585,25 @@
     "es": "admite",
     "fr": "avoue"
    },
+   "after": {
+    "pl": "po",
+    "es": "después de",
+    "fr": "après"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
    },
    "assistant": {
     "pl": "asystent",
@@ -487,10 +615,50 @@
     "es": "porque",
     "fr": "parce que"
    },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
    "between": {
     "pl": "między",
     "es": "entre",
     "fr": "entre"
+   },
+   "bridge": {
+    "pl": "moście",
+    "es": "puente",
+    "fr": "pont"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "changed": {
+    "pl": "zmieniła",
+    "es": "cambió",
+    "fr": "a changé"
+   },
+   "church": {
+    "pl": "kościół",
+    "es": "iglesia",
+    "fr": "église"
+   },
+   "closed": {
+    "pl": "zamknięty",
+    "es": "cerró",
+    "fr": "a fermé"
+   },
+   "disappeared": {
+    "pl": "zniknął",
+    "es": "desapareció",
+    "fr": "a disparu"
+   },
+   "doubt": {
+    "pl": "wątpliwość",
+    "es": "duda",
+    "fr": "le doute"
    },
    "everything": {
     "pl": "wszystko",
@@ -502,10 +670,20 @@
     "es": "explica",
     "fr": "explique"
    },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
    "had": {
     "pl": "miał",
     "es": "tenía",
     "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -522,20 +700,70 @@
     "es": "su",
     "fr": "son, sa, ses"
    },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
    "in": {
     "pl": "w",
     "es": "en",
     "fr": "dans"
+   },
+   "into": {
+    "pl": "do",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "left": {
+    "pl": "zostawił",
+    "es": "dejó",
+    "fr": "a quitté"
+   },
+   "left-hand": {
+    "pl": "lewy (lewej strony)",
+    "es": "izquierdo",
+    "fr": "gauche"
    },
    "life": {
     "pl": "życie",
     "es": "vida",
     "fr": "vie"
    },
+   "light": {
+    "pl": "światło",
+    "es": "luz",
+    "fr": "lumière"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
    "never": {
     "pl": "nigdy",
     "es": "nunca",
     "fr": "jamais"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "olivia": {
     "pl": "Olivia (imię)",
@@ -562,10 +790,45 @@
     "es": "tener razón (be right)",
     "fr": "avoir raison (be right)"
    },
+   "road": {
+    "pl": "droga",
+    "es": "carretera",
+    "fr": "route"
+   },
+   "saw": {
+    "pl": "zobaczyła",
+    "es": "vio",
+    "fr": "a vu"
+   },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
+   },
+   "siblings": {
+    "pl": "rodzeństwo",
+    "es": "hermanos",
+    "fr": "frères et sœurs"
+   },
+   "side": {
+    "pl": "strona",
+    "es": "lado",
+    "fr": "côté"
+   },
+   "sign": {
+    "pl": "znak",
+    "es": "señal",
+    "fr": "signe"
+   },
+   "soon": {
+    "pl": "wkrótce",
+    "es": "pronto",
+    "fr": "bientôt"
+   },
+   "street": {
+    "pl": "ulica",
+    "es": "calle",
+    "fr": "rue"
    },
    "sun": {
     "pl": "słońce",
@@ -577,30 +840,115 @@
     "es": "símbolo",
     "fr": "symbole"
    },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
    },
    "trees": {
     "pl": "drzewa",
     "es": "árboles",
     "fr": "arbres"
    },
+   "turn": {
+    "pl": "kolej",
+    "es": "turno",
+    "fr": "le tour"
+   },
    "turned": {
     "pl": "odwrócił się",
     "es": "se convirtió",
     "fr": "s'est retourné"
+   },
+   "turning": {
+    "pl": "odwracało",
+    "es": "ponía",
+    "fr": "retourner (was turning – retournait)"
    },
    "turns": {
     "pl": "staje się",
     "es": "gira",
     "fr": "devient"
    },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
    "whole": {
     "pl": "cały",
     "es": "toda",
     "fr": "toute"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "wrong": {
+    "pl": "zła (nie ta)",
+    "es": "equivocado",
+    "fr": "mauvais"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
@@ -608,13 +956,57 @@
     "pl": "do",
     "fr": "à"
    },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "calle": {
+    "pl": "ulica",
+    "fr": "rue"
+   },
+   "cambió": {
+    "pl": "zmieniła",
+    "fr": "a changé"
+   },
    "camino": {
     "pl": "droga",
     "fr": "chemin"
    },
+   "carretera": {
+    "pl": "droga",
+    "fr": "route"
+   },
+   "cerrada": {
+    "pl": "zamknięta",
+    "fr": "fermée"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
    "derecha": {
     "pl": "prawo",
     "fr": "droite"
+   },
+   "desapareció": {
+    "pl": "zniknął",
+    "fr": "a disparu"
    },
    "el": {
     "pl": "rodzajnik męski",
@@ -624,9 +1016,61 @@
     "pl": "między",
     "fr": "entre"
    },
+   "equivocada": {
+    "pl": "zła (błędna)",
+    "fr": "mauvais (erroné)"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
    "gira": {
     "pl": "skręca",
     "fr": "tourne"
+   },
+   "giro": {
+    "pl": "zwrot akcji",
+    "fr": "giro inesperado – rebondissement"
+   },
+   "giró": {
+    "pl": "odwróciła się (girarse – odwracać się)",
+    "fr": "se tournèrent (girarse – se retourner)"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "hacia": {
+    "pl": "w kierunku",
+    "fr": "vers"
+   },
+   "has": {
+    "pl": "czas. pomocniczy (2 os. l.poj.)",
+    "fr": "auxiliaire (2ᵉ personne du singulier)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "iglesia": {
+    "pl": "kościół",
+    "fr": "église"
+   },
+   "izquierda": {
+    "pl": "lewo (lewa strona)",
+    "fr": "gauche"
+   },
+   "junto": {
+    "pl": "obok (junto a)",
+    "fr": "à côté (junto a)"
    },
    "la": {
     "pl": "rodzajnik żeński",
@@ -636,27 +1080,167 @@
     "pl": "rodzajnik męski l.mn.",
     "fr": "article masculin pluriel"
    },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "semáforo": {
+    "pl": "sygnalizacja świetlna",
+    "fr": "feu tricolore"
+   },
+   "señal": {
+    "pl": "sygnał",
+    "fr": "signal"
+   },
+   "vamos": {
+    "pl": "idziemy",
+    "fr": "allons"
+   },
+   "ver": {
+    "pl": "zobaczyć",
+    "fr": "voir"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
    "árboles": {
     "pl": "drzewa",
     "fr": "arbres"
    }
   },
   "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "allons": {
+    "pl": "idziemy (aller)",
+    "es": "vamos (aller)"
+   },
    "arbres": {
     "pl": "drzewa",
     "es": "árboles"
+   },
+   "as": {
+    "pl": "masz (avoir)",
+    "es": "tienes (avoir)"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
+   },
+   "changé": {
+    "pl": "zmienił",
+    "es": "cambió"
    },
    "chemin": {
     "pl": "droga",
     "es": "camino"
    },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "disparut": {
+    "pl": "zniknął",
+    "es": "desapareció"
+   },
+   "doute": {
+    "pl": "wątpliwość",
+    "es": "duda"
+   },
    "droite": {
     "pl": "prawa (strona); po prawej",
     "es": "derecha"
    },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
    "entre": {
     "pl": "między",
     "es": "entre"
+   },
+   "est-ce": {
+    "pl": "est-ce que – cząstka pytająca (czy)",
+    "es": "est-ce que – partícula interrogativa (¿...?)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fermée": {
+    "pl": "zamknięta",
+    "es": "cerrada"
+   },
+   "feu": {
+    "pl": "ogień",
+    "es": "fuego"
+   },
+   "gauche": {
+    "pl": "lewo",
+    "es": "izquierda"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'avais": {
+    "pl": "miałam",
+    "es": "tenía"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'église": {
+    "pl": "kościół",
+    "es": "la iglesia"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
    },
    "le": {
     "pl": "rodzajnik określony",
@@ -666,29 +1250,90 @@
     "pl": "rodzajnik liczby mnogiej",
     "es": "artículo plural"
    },
+   "là": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "mauvaise": {
+    "pl": "zła",
+    "es": "mala"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "panneau": {
+    "pl": "panel",
+    "es": "panel"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "route": {
+    "pl": "droga",
+    "es": "carretera"
+   },
+   "rue": {
+    "pl": "ulica",
+    "es": "calle"
+   },
+   "tourna": {
+    "pl": "tourner – obracać się; tourna – okrążył",
+    "es": "tourner – girar; tourna – dio una vuelta"
+   },
    "tourne": {
     "pl": "skręca",
     "es": "gira"
    },
+   "tourner": {
+    "pl": "kręcić (filmy)",
+    "es": "rodar (películas)"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "voir": {
+    "pl": "zobaczyć",
+    "es": "ver"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
    "à": {
     "pl": "do",
     "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
    }
   }
  },
  "audio": {
   "en": {
-   "Olivia turned pale because she had never acted in her whole life.": "en/tts/5c838ee525d6.m4a",
-   "The path turns right between the trees.": "en/tts/9de5009d4881.m4a",
-   "The assistant turns pale and admits everything.": "en/tts/2d7558f8ab87.m4a",
-   "The sun symbol, he explains, turns on the heating.": "en/tts/d8fd68710d62.m4a",
-   "acted": "en/tts/d113d49a725c.m4a",
-   "admits": "en/tts/cf6da2740836.m4a",
-   "assistant": "en/tts/9d317b8dbe01.m4a",
-   "heating": "en/tts/85b6080f16c9.m4a",
-   "pale": "en/tts/b4b3dba9f0b2.m4a",
-   "path": "en/tts/5eba72d1eecc.m4a",
-   "symbol": "en/tts/f5e34f52026a.m4a",
    "to turn": "en/tts/cea5c77fbcde.m4a",
    "had turned": "en/tts/d333a6faac04.m4a",
    "turned": "en/tts/50c4ac8c7d4e.m4a",
@@ -707,22 +1352,33 @@
    "am turning": "en/tts/82a451ad4a35.m4a",
    "are turning": "en/tts/7bb820ac38ae.m4a",
    "is turning": "en/tts/d841c5a03514.m4a",
+   "Olivia turned pale because she had never acted in her whole life.": "en/tts/5c838ee525d6.m4a",
+   "The path turns right between the trees.": "en/tts/9de5009d4881.m4a",
+   "The assistant turns pale and admits everything.": "en/tts/2d7558f8ab87.m4a",
+   "The sun symbol, he explains, turns on the heating.": "en/tts/d8fd68710d62.m4a",
+   "acted": "en/tts/d113d49a725c.m4a",
+   "admits": "en/tts/cf6da2740836.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "assistant": "en/tts/9d317b8dbe01.m4a",
    "because": "en/tts/436652023fd7.m4a",
    "between": "en/tts/1663569415f8.m4a",
    "everything": "en/tts/55db578ae716.m4a",
    "explains": "en/tts/508a51eec1ae.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "heating": "en/tts/85b6080f16c9.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "life": "en/tts/123c0e64db9a.m4a",
    "never": "en/tts/f6b288fe8dd2.m4a",
    "olivia": "en/tts/5f352693549a.m4a",
    "on": "en/tts/58b9801000b3.m4a",
+   "pale": "en/tts/b4b3dba9f0b2.m4a",
+   "path": "en/tts/5eba72d1eecc.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "sun": "en/tts/8e0c0e5672d5.m4a",
+   "symbol": "en/tts/f5e34f52026a.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "trees": "en/tts/62a09054dc52.m4a",
    "whole": "en/tts/e79270787e40.m4a"
@@ -795,9 +1451,9 @@
    "girarais": "es/tts/a5fb1e74fb92.m4a",
    "giraran": "es/tts/16133b32fbb9.m4a",
    "El camino gira a la derecha entre los árboles.": "es/tts/f5addaa904b2.m4a",
-   "derecha": "es/tts/7b057cdf26f6.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "camino": "es/tts/8c2494a8054d.m4a",
+   "derecha": "es/tts/7b057cdf26f6.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "entre": "es/tts/90aaacec35cd.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
@@ -868,9 +1524,9 @@
    "ayez tourné": "fr/tts/f5314ec1ba9c.m4a",
    "aient tourné": "fr/tts/4fe07c2b7de9.m4a",
    "Le chemin tourne à droite entre les arbres.": "fr/tts/5c3970404f08.m4a",
+   "arbres": "fr/tts/5873a671ff6c.m4a",
    "chemin": "fr/tts/de64a427db84.m4a",
    "droite": "fr/tts/6610b9d606d9.m4a",
-   "arbres": "fr/tts/5873a671ff6c.m4a",
    "entre": "fr/tts/24245844988f.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",

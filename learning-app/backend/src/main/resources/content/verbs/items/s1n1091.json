@@ -409,16 +409,751 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Już wybraliśmy hotel, zanim przyjechali.",
+   "en": "We had picked a hotel before they arrived.",
+   "es": "Ya habíamos elegido un hotel antes de que llegaran.",
+   "fr": "Nous avions déjà choisi un hôtel avant leur arrivée."
+  },
+  "LIT": {
+   "pl": "Wybrała najkrótszą drogę i zniknęła.",
+   "en": "She picked the shortest path and disappeared.",
+   "es": "Elegió el camino más corto y desapareció.",
+   "fr": "Elle choisit le chemin le plus court et disparut."
+  },
+  "IMPF": {
+   "pl": "Tego dnia wybierali nowy samochód.",
+   "en": "That day they were picking a new car.",
+   "es": "Aquel día elegían un coche nuevo.",
+   "fr": "Ce jour-là, ils choisissaient une nouvelle voiture."
+  },
+  "PAST": {
+   "pl": "Wczoraj wybrał jabłko.",
+   "en": "He picked an apple yesterday.",
+   "es": "Ayer eligió una manzana.",
+   "fr": "Hier, il a choisi une pomme."
+  },
+  "PERF": {
+   "pl": "Czy wybraliście już film?",
+   "en": "Have you picked a film yet?",
+   "es": "¿Ya habéis elegido una película?",
+   "fr": "Avez-vous déjà choisi un film ?"
+  },
+  "PRES": {
+   "pl": "Zawsze wybieram czekoladę.",
+   "en": "I always pick chocolate.",
+   "es": "Siempre elijo chocolate.",
+   "fr": "Je choisis toujours le chocolat."
+  },
+  "CONT": {
+   "pl": "Właśnie wybierasz prezent dla mamy.",
+   "en": "You are picking a present for Mum.",
+   "es": "Estás eligiendo un regalo para mamá.",
+   "fr": "Tu es en train de choisir un cadeau pour maman."
+  },
+  "NEAR": {
+   "pl": "Zaraz wybiorę pizzę.",
+   "en": "I am going to pick a pizza.",
+   "es": "Voy a elegir una pizza.",
+   "fr": "Je vais choisir une pizza."
+  },
+  "FUT": {
+   "pl": "Czy jutro wybierzesz kolor?",
+   "en": "Will you pick the colour tomorrow?",
+   "es": "¿Elegirás el color mañana?",
+   "fr": "Choisiras-tu la couleur demain ?"
+  },
+  "COND": {
+   "pl": "Wybralibyśmy ten sam hotel.",
+   "en": "We would pick the same hotel.",
+   "es": "Elegiríamos el mismo hotel.",
+   "fr": "Nous choisirions le même hôtel."
+  },
+  "COND2": {
+   "pl": "Gdyby mógł, wybrałby inny prezent.",
+   "en": "He would have picked a different present.",
+   "es": "Habría elegido un regalo diferente.",
+   "fr": "Il aurait choisi un cadeau différent."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żebyś wybrał dobrą opcję.",
+   "en": "It is important that you pick a good option.",
+   "es": "Es importante que elijas una buena opción.",
+   "fr": "Il est important que tu choisisses une bonne option."
+  },
+  "SUBJ2": {
+   "pl": "Wątpiłem, czy wybrali ten film.",
+   "en": "I doubted that they had picked this film.",
+   "es": "Dudaba que eligieran esta película.",
+   "fr": "Je doutais qu'ils aient choisi ce film."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Wybrała najkrótszą drogę i zniknęła.",
+     "en": "She picked the shortest path and disappeared.",
+     "es": "Elegió el camino más corto y desapareció.",
+     "fr": "Elle choisit le chemin le plus court et disparut."
+    }
+   ]
+  },
   "es": {},
   "fr": {}
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "apple": {
+    "pl": "jabłko",
+    "es": "manzana",
+    "fr": "pomme"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche",
+    "fr": "voiture"
+   },
+   "chocolate": {
+    "pl": "czekolady",
+    "es": "chocolate",
+    "fr": "chocolat"
+   },
+   "colour": {
+    "pl": "kolor",
+    "es": "color",
+    "fr": "couleur"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "different": {
+    "pl": "różne",
+    "es": "diferente",
+    "fr": "différent"
+   },
+   "disappeared": {
+    "pl": "zniknął",
+    "es": "desapareció",
+    "fr": "a disparu"
+   },
+   "doubted": {
+    "pl": "wątpił",
+    "es": "había dudado",
+    "fr": "doutait"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "good": {
+    "pl": "dobry",
+    "es": "bueno",
+    "fr": "bon"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "mum": {
+    "pl": "mama",
+    "es": "mamá",
+    "fr": "maman"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "option": {
+    "pl": "opcja",
+    "es": "opción",
+    "fr": "option"
+   },
+   "path": {
+    "pl": "ścieżka",
+    "es": "camino",
+    "fr": "chemin"
+   },
+   "pick": {
+    "pl": "podnieść",
+    "es": "recoger",
+    "fr": "ramasser"
+   },
+   "picked": {
+    "pl": "picked – zerwane (were picked)",
+    "es": "picked – recoger (were picked – fueron recogidas)",
+    "fr": "picked – cueillies (were picked)"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "es": "la pizza",
+    "fr": "pizza"
+   },
+   "present": {
+    "pl": "prezent",
+    "es": "regalo",
+    "fr": "cadeau"
+   },
+   "same": {
+    "pl": "ten sam",
+    "es": "mismo",
+    "fr": "même"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shortest": {
+    "pl": "najkrótsze",
+    "es": "el más corto",
+    "fr": "le plus court"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jednak",
+    "es": "sin embargo",
+    "fr": "pourtant"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "cet"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "buena": {
+    "pl": "dobra",
+    "fr": "bonne"
+   },
+   "camino": {
+    "pl": "droga",
+    "fr": "chemin"
+   },
+   "chocolate": {
+    "pl": "czekolada",
+    "fr": "chocolat"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "color": {
+    "pl": "kolor",
+    "fr": "couleur"
+   },
+   "corto": {
+    "pl": "krótki",
+    "fr": "court"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "desapareció": {
+    "pl": "zniknął",
+    "fr": "a disparu"
+   },
+   "diferente": {
+    "pl": "inne, inaczej",
+    "fr": "différent"
+   },
+   "dudaba": {
+    "pl": "wahała się",
+    "fr": "hésitait"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "elegido": {
+    "pl": "wybrał",
+    "fr": "choisi"
+   },
+   "elegir": {
+    "pl": "wybrać",
+    "fr": "choisir"
+   },
+   "eligió": {
+    "pl": "wybrał",
+    "fr": "a choisi"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "manzana": {
+    "pl": "jabłko",
+    "fr": "pomme"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau"
+   },
+   "opción": {
+    "pl": "opcja",
+    "fr": "option"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "fr": "pizza"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "regalo": {
+    "pl": "prezent",
+    "fr": "cadeau"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aient": {
+    "pl": "mieli (tryb łączący)",
+    "es": "hubieran (subjuntivo, auxiliar avoir)"
+   },
+   "arrivée": {
+    "pl": "przybycie",
+    "es": "llegada"
+   },
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avions": {
+    "pl": "mieliśmy (tu: avions su – wiedzieliśmy)",
+    "es": "habíamos (aquí: avions su – hubiéramos sabido)"
+   },
+   "bonne": {
+    "pl": "dobra",
+    "es": "buena"
+   },
+   "cadeau": {
+    "pl": "prezent",
+    "es": "regalo"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chemin": {
+    "pl": "droga",
+    "es": "camino"
+   },
+   "chocolat": {
+    "pl": "czekolada",
+    "es": "chocolate"
+   },
+   "choisi": {
+    "pl": "wybrał",
+    "es": "elegido"
+   },
+   "choisir": {
+    "pl": "wybrać",
+    "es": "elegir"
+   },
+   "choisit": {
+    "pl": "wybiera",
+    "es": "elige"
+   },
+   "couleur": {
+    "pl": "kolor",
+    "es": "color"
+   },
+   "court": {
+    "pl": "krótki",
+    "es": "corre"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "différent": {
+    "pl": "inny",
+    "es": "diferente"
+   },
+   "disparut": {
+    "pl": "zniknął",
+    "es": "desapareció"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "hôtel": {
+    "pl": "hotel",
+    "es": "hotel"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour-là": {
+    "pl": "tamten dzień",
+    "es": "ese día"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "leur": {
+    "pl": "ich",
+    "es": "su (de ellos)"
+   },
+   "maman": {
+    "pl": "mama",
+    "es": "mamá"
+   },
+   "même": {
+    "pl": "nawet",
+    "es": "incluso"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelle": {
+    "pl": "nowa",
+    "es": "nueva"
+   },
+   "option": {
+    "pl": "opcja",
+    "es": "opción"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "es": "pizza"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "pomme": {
+    "pl": "jabłko",
+    "es": "la manzana"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche"
+   }
+  }
  },
  "audio": {
   "en": {

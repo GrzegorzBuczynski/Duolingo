@@ -1754,51 +1754,39 @@ button.box-btn:not(:disabled):not(.active):hover {
   font-size: 14px;
 }
 
-/* Ramka z przykladami: strony jedna na drugiej (stala wysokosc), pod nimi przelacznik */
-.verb-examples {
-  padding: 8px 12px 6px;
+/* Dwie zakladki czasu: Odmiana / Przyklady */
+.verb-tabs {
+  display: flex;
+  padding: 3px;
+  border-radius: var(--radius);
+  background: var(--border);
+}
+
+.verb-tabs button {
+  flex: 1;
+  min-height: 36px;
+  border: none;
+  border-radius: calc(var(--radius) - 3px);
+  background: none;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.verb-tabs .on {
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 700;
+}
+
+.verb-example {
+  padding: 8px 12px;
   border: 2px solid var(--border);
   border-radius: var(--radius);
 }
 
-.verb-pages {
-  display: grid;
-}
-
-.verb-pages > div {
-  grid-area: 1 / 1;
-  min-width: 0;
-}
-
-.verb-pages > .off {
-  visibility: hidden;
-}
-
-.verb-examples .story-text {
+.verb-example .story-text {
   font-size: 18px;
   line-height: 1.6;
-}
-
-.verb-pager {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  color: var(--muted);
-}
-
-.verb-pager button {
-  width: 44px;
-  height: 36px;
-  border: none;
-  background: none;
-  color: var(--select);
-  font-size: 26px;
-  line-height: 1;
-}
-
-.verb-pager button:disabled {
-  color: var(--border);
 }
 
 .verb-translation {

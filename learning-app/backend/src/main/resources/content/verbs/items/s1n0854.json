@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni strząsnęli piasek z butów.",
+   "en": "They had shaken the sand off their shoes.",
+   "es": "Habían sacudido la arena de sus zapatos.",
+   "fr": "Ils avaient secoué le sable de leurs chaussures."
+  },
+  "LIT": {
+   "pl": "Wiatr wstrząsnął starymi drzwiami.",
+   "en": "The wind shook the old door.",
+   "es": "El viento sacudió la vieja puerta.",
+   "fr": "Le vent secoua la vieille porte."
+  },
+  "IMPF": {
+   "pl": "Ona trzepała ręcznikiem przy basenie.",
+   "en": "She was shaking the towel by the pool.",
+   "es": "Sacudía la toalla junto a la piscina.",
+   "fr": "Elle secouait la serviette près de la piscine."
+  },
+  "PAST": {
+   "pl": "On wstrząsnął pudełkiem wczoraj.",
+   "en": "He shook the box yesterday.",
+   "es": "Sacudió la caja ayer.",
+   "fr": "Il a secoué la boîte hier."
+  },
+  "PERF": {
+   "pl": "Wstrząsaliśmy tym drzewem wiele razy.",
+   "en": "We have shaken the tree many times.",
+   "es": "Hemos sacudido el árbol muchas veces.",
+   "fr": "Nous avons secoué l'arbre beaucoup de fois."
+  },
+  "PRES": {
+   "pl": "Trzęsiesz dywanem co sobotę.",
+   "en": "You shake the rug every Saturday.",
+   "es": "Sacudes la alfombra todos los sábados.",
+   "fr": "Tu secoues le tapis tous les samedis."
+  },
+  "CONT": {
+   "pl": "Wstrząsam butelką z sokiem.",
+   "en": "I am shaking the bottle of juice.",
+   "es": "Estoy sacudiendo la botella de zumo.",
+   "fr": "Je suis en train de secouer la bouteille de jus."
+  },
+  "NEAR": {
+   "pl": "Będziecie trząść tym kocem?",
+   "en": "Are you going to shake the blanket?",
+   "es": "¿Vais a sacudir la manta?",
+   "fr": "Vous allez secouer la couverture ?"
+  },
+  "FUT": {
+   "pl": "Wstrząsnę sokiem, zanim go wypiję.",
+   "en": "I will shake the juice before I drink it.",
+   "es": "Sacudiré el zumo antes de beberlo.",
+   "fr": "Je secouerai le jus avant de le boire."
+  },
+  "COND": {
+   "pl": "Ona wstrząsnęłaby prześcieradłem, gdyby było mokre.",
+   "en": "She would shake the sheet if it were wet.",
+   "es": "Sacudiría la sábana si estuviera mojada.",
+   "fr": "Elle secouerait le drap s'il était mouillé."
+  },
+  "COND2": {
+   "pl": "Wstrząsnęlibyśmy walizką, bo była zablokowana.",
+   "en": "We would have shaken the suitcase because it was stuck.",
+   "es": "Habríamos sacudido la maleta porque estaba atascada.",
+   "fr": "Nous aurions secoué la valise parce qu'elle était bloquée."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś wstrząsnął drinkiem.",
+   "en": "I want you to shake the cocktail.",
+   "es": "Quiero que sacudas el cóctel.",
+   "fr": "Je veux que tu secoues le cocktail."
+  },
+  "SUBJ2": {
+   "pl": "Było zaskakujące, że oni tak mocno wstrząsnęli poduszką.",
+   "en": "It was surprising that they had shaken the pillow so hard.",
+   "es": "Era sorprendente que sacudieran la almohada con tanta fuerza.",
+   "fr": "C'était surprenant qu'ils aient secoué l'oreiller avec tant de force."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Wiatr wstrząsnął starymi drzwiami.",
+     "en": "The wind shook the old door.",
+     "es": "El viento sacudió la vieja puerta.",
+     "fr": "Le vent secoua la vieille porte."
+    },
     {
      "en": "At the beginning his voice shook, but then he felt comfortable.",
      "pl": "Na początku jego głos drżał, ale później poczuł się swobodnie.",
@@ -433,8 +518,26 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Wiatr wstrząsnął starymi drzwiami.",
+     "en": "The wind shook the old door.",
+     "es": "El viento sacudió la vieja puerta.",
+     "fr": "Le vent secoua la vieille porte."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Wstrząsaliśmy tym drzewem wiele razy.",
+     "en": "We have shaken the tree many times.",
+     "es": "Hemos sacudido el árbol muchas veces.",
+     "fr": "Nous avons secoué l'arbre beaucoup de fois."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
@@ -442,6 +545,16 @@
     "pl": "chociaż",
     "es": "aunque",
     "fr": "bien que"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
    },
    "as": {
     "pl": "jako",
@@ -453,15 +566,50 @@
     "es": "en",
     "fr": "à"
    },
+   "because": {
+    "pl": "ponieważ",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
    "beginning": {
     "pl": "początek",
     "es": "principio",
     "fr": "début"
    },
+   "blanket": {
+    "pl": "koc",
+    "es": "manta",
+    "fr": "couverture"
+   },
+   "bottle": {
+    "pl": "butelka",
+    "es": "botella",
+    "fr": "bouteille"
+   },
+   "box": {
+    "pl": "pudełko",
+    "es": "caja",
+    "fr": "boîte"
+   },
    "but": {
     "pl": "ale",
     "es": "pero",
     "fr": "mais"
+   },
+   "by": {
+    "pl": "przez",
+    "es": "por",
+    "fr": "par"
+   },
+   "cocktail": {
+    "pl": "koktajl",
+    "es": "cóctel",
+    "fr": "cocktail"
    },
    "comfortable": {
     "pl": "wygodny",
@@ -477,6 +625,16 @@
     "pl": "drzwi",
     "es": "puerta",
     "fr": "porte"
+   },
+   "drink": {
+    "pl": "piją",
+    "es": "beben",
+    "fr": "boivent"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
    },
    "father's": {
     "pl": "ojca",
@@ -498,6 +656,16 @@
     "es": "principal",
     "fr": "devant (in front of)"
    },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
    "hand": {
     "pl": "dłoń",
     "es": "mano",
@@ -507,6 +675,16 @@
     "pl": "ręce",
     "es": "manos",
     "fr": "mains"
+   },
+   "hard": {
+    "pl": "mocno",
+    "es": "duro",
+    "fr": "dur"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -518,20 +696,55 @@
     "es": "su",
     "fr": "son"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
     "pl": "w",
     "es": "en",
     "fr": "dans"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "juice": {
+    "pl": "sok",
+    "es": "el zumo",
+    "fr": "jus"
    },
    "knowing": {
     "pl": "wiedząc (know – wiedzieć)",
     "es": "sabiendo (know – saber)",
     "fr": "sachant (know – savoir)"
    },
+   "many": {
+    "pl": "wiele",
+    "es": "muchos",
+    "fr": "beaucoup de"
+   },
    "of": {
     "pl": "o",
     "es": "de",
     "fr": "de"
+   },
+   "off": {
+    "pl": "zgaszone",
+    "es": "apagadas",
+    "fr": "éteintes"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
    },
    "owner": {
     "pl": "właściciel",
@@ -543,39 +756,600 @@
     "es": "pintor",
     "fr": "peintre"
    },
+   "pillow": {
+    "pl": "poduszka",
+    "es": "la almohada",
+    "fr": "oreiller"
+   },
+   "pool": {
+    "pl": "basen",
+    "es": "piscina",
+    "fr": "piscine"
+   },
+   "sand": {
+    "pl": "piasek",
+    "es": "arena",
+    "fr": "sable"
+   },
+   "saturday": {
+    "pl": "sobota",
+    "es": "sábado",
+    "fr": "samedi"
+   },
+   "shake": {
+    "pl": "trząść się",
+    "es": "temblar",
+    "fr": "trembler / secouer"
+   },
+   "shaken": {
+    "pl": "poruszony, wzruszony",
+    "es": "conmovido",
+    "fr": "troublé, bouleversé"
+   },
+   "shaking": {
+    "pl": "drżały",
+    "es": "temblorosos (shaking – que tiemblan)",
+    "fr": "tremblaient (shake – trembler)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "sheet": {
+    "pl": "prześcieradło",
+    "es": "sábana",
+    "fr": "drap"
+   },
+   "shoes": {
+    "pl": "buty",
+    "es": "zapatos",
+    "fr": "chaussures"
+   },
    "shook": {
     "pl": "uścisnął",
     "es": "temblaba (shake)",
     "fr": "tremblait (trembler)"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
    },
    "spoke": {
     "pl": "mówił",
     "es": "hablaba",
     "fr": "parlait"
    },
+   "stuck": {
+    "pl": "zakleszczony",
+    "es": "atascado, atascada",
+    "fr": "coincé"
+   },
+   "suitcase": {
+    "pl": "walizka",
+    "es": "maleta",
+    "fr": "valise"
+   },
+   "surprising": {
+    "pl": "zaskakujący",
+    "es": "sorprendente",
+    "fr": "surprenant"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
+   },
+   "their": {
+    "pl": "ich",
+    "es": "sus",
+    "fr": "leur"
    },
    "then": {
     "pl": "potem",
     "es": "entonces",
     "fr": "alors"
    },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
    "thomas": {
     "pl": "Thomas (imię)",
     "es": "Thomas (nombre)",
     "fr": "Thomas (prénom)"
    },
+   "times": {
+    "pl": "razy",
+    "es": "veces",
+    "fr": "fois"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "towel": {
+    "pl": "ręcznik",
+    "es": "toalla",
+    "fr": "serviette"
+   },
+   "tree": {
+    "pl": "drzewo",
+    "es": "árbol",
+    "fr": "arbre"
+   },
    "voice": {
     "pl": "głos",
     "es": "voz",
     "fr": "voix"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "wet": {
+    "pl": "mokrej",
+    "es": "mojado",
+    "fr": "mouillé"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "wind": {
+    "pl": "wiatr",
+    "es": "viento",
+    "fr": "vent"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "alfombra": {
+    "pl": "dywan",
+    "fr": "tapis"
+   },
+   "almohada": {
+    "pl": "poduszka",
+    "fr": "oreiller"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "arena": {
+    "pl": "piasek",
+    "fr": "sable"
+   },
+   "atascada": {
+    "pl": "zakleszczona",
+    "fr": "coincée"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "botella": {
+    "pl": "butelka",
+    "fr": "bouteille"
+   },
+   "caja": {
+    "pl": "pudełko",
+    "fr": "boîte"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cóctel": {
+    "pl": "koktajl",
+    "fr": "cocktail"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "estoy": {
+    "pl": "jestem (z estar)",
+    "fr": "je suis (avec estar)"
+   },
+   "estuviera": {
+    "pl": "był (podjuntor estar)",
+    "fr": "soit (subjonctif de estar)"
+   },
+   "fuerza": {
+    "pl": "siła",
+    "fr": "force"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "junto": {
+    "pl": "obok (junto a)",
+    "fr": "à côté (junto a)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "maleta": {
+    "pl": "walizka",
+    "fr": "valise"
+   },
+   "manta": {
+    "pl": "koc",
+    "fr": "couverture"
+   },
+   "mojada": {
+    "pl": "mokrej",
+    "fr": "mouillée"
+   },
+   "muchas": {
+    "pl": "wiele",
+    "fr": "beaucoup de"
+   },
+   "piscina": {
+    "pl": "basen",
+    "fr": "piscine"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sorprendente": {
+    "pl": "zaskakujący",
+    "fr": "surprenant"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "sábados": {
+    "pl": "soboty",
+    "fr": "samedis"
+   },
+   "sábana": {
+    "pl": "prześcieradło",
+    "fr": "drap"
+   },
+   "tanta": {
+    "pl": "taką",
+    "fr": "tant (de)"
+   },
+   "toalla": {
+    "pl": "ręcznik",
+    "fr": "serviette"
+   },
+   "todos": {
+    "pl": "wszyscy",
+    "fr": "tous"
+   },
+   "veces": {
+    "pl": "razy",
+    "fr": "fois"
+   },
+   "vieja": {
+    "pl": "stara",
+    "fr": "vieille"
+   },
+   "viento": {
+    "pl": "wiatr",
+    "fr": "vent"
+   },
+   "zapatos": {
+    "pl": "buty",
+    "fr": "chaussures"
+   },
+   "zumo": {
+    "pl": "sok",
+    "fr": "jus"
+   },
+   "árbol": {
+    "pl": "drzewo",
+    "fr": "arbre"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aient": {
+    "pl": "mieli (tryb łączący)",
+    "es": "hubieran (subjuntivo, auxiliar avoir)"
+   },
+   "aurions": {
+    "pl": "aurions invité – zaprosilibyśmy",
+    "es": "habríamos (aurions invité – habríamos invitado)"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "boire": {
+    "pl": "pić",
+    "es": "beber"
+   },
+   "bouteille": {
+    "pl": "butelka",
+    "es": "botella"
+   },
+   "boîte": {
+    "pl": "pudełko",
+    "es": "caja"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era"
+   },
+   "chaussures": {
+    "pl": "buty",
+    "es": "zapatos"
+   },
+   "couverture": {
+    "pl": "koc",
+    "es": "manta"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "drap": {
+    "pl": "prześcieradło",
+    "es": "sábana"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "fois": {
+    "pl": "raz",
+    "es": "vez"
+   },
+   "force": {
+    "pl": "siła",
+    "es": "fuerza"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jus": {
+    "pl": "sok",
+    "es": "zumo"
+   },
+   "l'arbre": {
+    "pl": "drzewo",
+    "es": "el árbol"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "leurs": {
+    "pl": "ich",
+    "es": "sus"
+   },
+   "mouillé": {
+    "pl": "mokry",
+    "es": "mojado"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parce": {
+    "pl": "ponieważ (parce que)",
+    "es": "porque (parce que)"
+   },
+   "piscine": {
+    "pl": "basen",
+    "es": "piscina"
+   },
+   "porte": {
+    "pl": "drzwi",
+    "es": "puerta"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "s'il": {
+    "pl": "jeśli on",
+    "es": "si él"
+   },
+   "sable": {
+    "pl": "piasek",
+    "es": "arena"
+   },
+   "samedis": {
+    "pl": "soboty",
+    "es": "sábados"
+   },
+   "serviette": {
+    "pl": "ręcznik",
+    "es": "toalla"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "surprenant": {
+    "pl": "zaskakujący",
+    "es": "sorprendente"
+   },
+   "tant": {
+    "pl": "tyle",
+    "es": "tanto"
+   },
+   "tapis": {
+    "pl": "mata (f), tu: mata do ćwiczeń",
+    "es": "colchoneta, aquí: colchoneta de entrenamiento"
+   },
+   "tous": {
+    "pl": "wszyscy",
+    "es": "todos"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "valise": {
+    "pl": "walizka",
+    "es": "maleta"
+   },
+   "vent": {
+    "pl": "wiatr",
+    "es": "viento"
+   },
+   "vieille": {
+    "pl": "stara",
+    "es": "vieja"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -600,24 +1374,24 @@
    "At the beginning his voice shook, but then he felt comfortable.": "en/tts/5fe826f8109d.m4a",
    "In front of the door, Thomas firmly shook his father's hand.": "en/tts/21e409a6cdb8.m4a",
    "The owner denied knowing the painter, although his hands shook as he spoke.": "en/tts/9bcae355e3e3.m4a",
-   "beginning": "en/tts/711f3afeb270.m4a",
-   "denied": "en/tts/1a9f294bbedc.m4a",
-   "father's": "en/tts/19e89bd50e50.m4a",
-   "firmly": "en/tts/58cb7ae09e2d.m4a",
-   "knowing": "en/tts/a1453773730c.m4a",
    "although": "en/tts/f532ec7a563c.m4a",
    "as": "en/tts/19f5483ac769.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "beginning": "en/tts/711f3afeb270.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
    "comfortable": "en/tts/125ac141a987.m4a",
+   "denied": "en/tts/1a9f294bbedc.m4a",
    "door": "en/tts/a825a0202b3f.m4a",
+   "father's": "en/tts/19e89bd50e50.m4a",
    "felt": "en/tts/365c5fde9977.m4a",
+   "firmly": "en/tts/58cb7ae09e2d.m4a",
    "front": "en/tts/3e36d518a8ed.m4a",
    "hand": "en/tts/cf0de9c94d3e.m4a",
    "hands": "en/tts/02b944e9bd44.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "knowing": "en/tts/a1453773730c.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "owner": "en/tts/84ee018674fa.m4a",
    "painter": "en/tts/4b79ecb53455.m4a",

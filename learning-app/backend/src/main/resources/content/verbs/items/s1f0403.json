@@ -409,16 +409,876 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona już mówiła po angielsku, kiedy przyjechała.",
+   "en": "She had already spoken English when she arrived.",
+   "es": "Ya había hablado inglés cuando llegó.",
+   "fr": "Elle avait déjà parlé anglais quand elle est arrivée."
+  },
+  "LIT": {
+   "pl": "Powiedział, a wszyscy zamilkli.",
+   "en": "He spoke and everyone fell silent.",
+   "es": "Habló y todos callaron.",
+   "fr": "Il parla et tout le monde se tut."
+  },
+  "IMPF": {
+   "pl": "Wczoraj o dziewiątej mówili o wakacjach.",
+   "en": "Yesterday at nine they were speaking about the holidays.",
+   "es": "Ayer a las nueve hablaban de las vacaciones.",
+   "fr": "Hier à neuf heures, ils parlaient des vacances."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku rozmawialiśmy z nauczycielem.",
+   "en": "Last year we spoke with the teacher.",
+   "es": "El año pasado hablamos con el profesor.",
+   "fr": "L'année dernière, nous avons parlé avec le professeur."
+  },
+  "PERF": {
+   "pl": "On już mówił z lekarzem.",
+   "en": "He has already spoken with the doctor.",
+   "es": "Ya ha hablado con el médico.",
+   "fr": "Il a déjà parlé avec le médecin."
+  },
+  "PRES": {
+   "pl": "Zawsze mówię szczerze.",
+   "en": "I always speak frankly.",
+   "es": "Siempre hablo francamente.",
+   "fr": "Je parle toujours franchement."
+  },
+  "CONT": {
+   "pl": "Mówisz teraz przez telefon?",
+   "en": "Are you speaking on the phone now?",
+   "es": "¿Estás hablando por teléfono ahora?",
+   "fr": "Tu parles au téléphone en ce moment ?"
+  },
+  "NEAR": {
+   "pl": "Zaraz będziecie rozmawiać z dyrektorem.",
+   "en": "You are going to speak with the director.",
+   "es": "Vais a hablar con el director.",
+   "fr": "Vous allez parler au directeur."
+  },
+  "FUT": {
+   "pl": "Jutro będę mówił na zebraniu.",
+   "en": "I will speak at the meeting tomorrow.",
+   "es": "Mañana hablaré en la reunión.",
+   "fr": "Demain, je parlerai à la réunion."
+  },
+  "COND": {
+   "pl": "Rozmawiałbyś z nim po polsku?",
+   "en": "Would you speak with him in Polish?",
+   "es": "¿Hablarías con él en polaco?",
+   "fr": "Parlerais-tu avec lui en polonais ?"
+  },
+  "COND2": {
+   "pl": "Rozmawialibyśmy dłużej tego wieczoru.",
+   "en": "We would have spoken longer that evening.",
+   "es": "Habríamos hablado más tiempo esa tarde.",
+   "fr": "Nous aurions parlé plus longtemps ce soir-là."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żeby mówili powoli.",
+   "en": "It is important that they speak slowly.",
+   "es": "Es importante que hablen despacio.",
+   "fr": "Il est important qu'ils parlent lentement."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że rozmawiała z nami.",
+   "en": "I was glad that she had spoken with us.",
+   "es": "Estaba contento de que hablara con nosotros.",
+   "fr": "J'étais content qu'elle ait parlé avec nous."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Powiedział, a wszyscy zamilkli.",
+     "en": "He spoke and everyone fell silent.",
+     "es": "Habló y todos callaron.",
+     "fr": "Il parla et tout le monde se tut."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Powiedział, a wszyscy zamilkli.",
+     "en": "He spoke and everyone fell silent.",
+     "es": "Habló y todos callaron.",
+     "fr": "Il parla et tout le monde se tut."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "On już mówił z lekarzem.",
+     "en": "He has already spoken with the doctor.",
+     "es": "Ya ha hablado con el médico.",
+     "fr": "Il a déjà parlé avec le médecin."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Mówisz teraz przez telefon?",
+     "en": "Are you speaking on the phone now?",
+     "es": "¿Estás hablando por teléfono ahora?",
+     "fr": "Tu parles au téléphone en ce moment ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "director": {
+    "pl": "dyrektor",
+    "es": "director",
+    "fr": "directeur"
+   },
+   "doctor": {
+    "pl": "lekarz",
+    "es": "médico",
+    "fr": "médecin"
+   },
+   "english": {
+    "pl": "angielski",
+    "es": "inglés",
+    "fr": "anglais"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
+   },
+   "everyone": {
+    "pl": "wszyscy",
+    "es": "todos",
+    "fr": "tout le monde"
+   },
+   "fell": {
+    "pl": "upadł",
+    "es": "cayó",
+    "fr": "est tombé"
+   },
+   "frankly": {
+    "pl": "szczerze mówiąc",
+    "es": "francamente",
+    "fr": "franchement"
+   },
+   "glad": {
+    "pl": "zadowolony",
+    "es": "contento",
+    "fr": "content"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "holidays": {
+    "pl": "wakacje",
+    "es": "las vacaciones",
+    "fr": "vacances"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "longer": {
+    "pl": "dłużej",
+    "es": "más tiempo",
+    "fr": "plus longtemps"
+   },
+   "meeting": {
+    "pl": "spotkanie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "nine": {
+    "pl": "dziewięć",
+    "es": "nueve",
+    "fr": "neuf"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "polish": {
+    "pl": "polski",
+    "es": "polaco",
+    "fr": "polonais"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "silent": {
+    "pl": "cichy",
+    "es": "silencioso",
+    "fr": "silencieux"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "speak": {
+    "pl": "mówić",
+    "es": "hablar",
+    "fr": "parler"
+   },
+   "speaking": {
+    "pl": "mówieniem",
+    "es": "hablar",
+    "fr": "parler"
+   },
+   "spoke": {
+    "pl": "mówił",
+    "es": "hablaba",
+    "fr": "parlait"
+   },
+   "spoken": {
+    "pl": "mówili",
+    "es": "hablado",
+    "fr": "parlé"
+   },
+   "teacher": {
+    "pl": "nauczycielka",
+    "es": "profesora",
+    "fr": "professeur"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "us": {
+    "pl": "nam",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "année"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "année"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "contento": {
+    "pl": "zadowolony",
+    "fr": "content"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "despacio": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "director": {
+    "pl": "dyrektor",
+    "fr": "directeur"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "francamente": {
+    "pl": "szczerze mówiąc",
+    "fr": "franchement"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "hablaban": {
+    "pl": "rozmawiali",
+    "fr": "parlaient"
+   },
+   "hablado": {
+    "pl": "mówili (hablar)",
+    "fr": "parlé (hablar)"
+   },
+   "hablando": {
+    "pl": "mówiąc",
+    "fr": "parlant (hablar)"
+   },
+   "hablar": {
+    "pl": "mówić",
+    "fr": "parler"
+   },
+   "hablara": {
+    "pl": "powiedział (tryb łączący)",
+    "fr": "parlât (subjonctif)"
+   },
+   "hablo": {
+    "pl": "rozmawiam",
+    "fr": "je parle"
+   },
+   "habló": {
+    "pl": "mówił",
+    "fr": "a parlé"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "inglés": {
+    "pl": "angielski",
+    "fr": "anglais"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "llegó": {
+    "pl": "dotarł",
+    "fr": "est arrivé"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "médico": {
+    "pl": "lekarz",
+    "fr": "médecin"
+   },
+   "nosotros": {
+    "pl": "my / nami",
+    "fr": "nous"
+   },
+   "nueve": {
+    "pl": "dziewięć",
+    "fr": "neuf"
+   },
+   "pasado": {
+    "pl": "zeszły",
+    "fr": "dernier"
+   },
+   "polaco": {
+    "pl": "polski (język)",
+    "fr": "polonais (langue)"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "profesor": {
+    "pl": "nauczyciel",
+    "fr": "professeur"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "reunión": {
+    "pl": "spotkanie",
+    "fr": "réunion"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todos": {
+    "pl": "wszyscy",
+    "fr": "tous"
+   },
+   "vacaciones": {
+    "pl": "wakacje",
+    "fr": "vacances"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ait": {
+    "pl": "ma (tryb łączący)",
+    "es": "haya (subjuntivo)"
+   },
+   "anglais": {
+    "pl": "po angielsku",
+    "es": "inglés"
+   },
+   "arrivée": {
+    "pl": "przybycie",
+    "es": "llegada"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aurions": {
+    "pl": "aurions invité – zaprosilibyśmy",
+    "es": "habríamos (aurions invité – habríamos invitado)"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dernière": {
+    "pl": "ostatnia",
+    "es": "última"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "directeur": {
+    "pl": "dyrektor",
+    "es": "director"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "franchement": {
+    "pl": "szczerze",
+    "es": "francamente"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "j'étais": {
+    "pl": "byłem",
+    "es": "estaba (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok",
+    "es": "el año"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lentement": {
+    "pl": "powoli",
+    "es": "lentamente"
+   },
+   "longtemps": {
+    "pl": "długo",
+    "es": "mucho tiempo"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "monde": {
+    "pl": "świat",
+    "es": "mundo"
+   },
+   "médecin": {
+    "pl": "lekarz",
+    "es": "médico"
+   },
+   "neuf": {
+    "pl": "nowiutki",
+    "es": "nuevo"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parla": {
+    "pl": "mówił (passé simple)",
+    "es": "habló (passé simple)"
+   },
+   "parlaient": {
+    "pl": "rozmawiali",
+    "es": "hablaban"
+   },
+   "parle": {
+    "pl": "mówi",
+    "es": "habla"
+   },
+   "parlent": {
+    "pl": "rozmawiają",
+    "es": "hablan"
+   },
+   "parler": {
+    "pl": "mówić",
+    "es": "hablar"
+   },
+   "parlé": {
+    "pl": "rozmawiali",
+    "es": "hablado"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "polonais": {
+    "pl": "polski",
+    "es": "polaco"
+   },
+   "professeur": {
+    "pl": "nauczyciel",
+    "es": "profesor"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "réunion": {
+    "pl": "spotkanie",
+    "es": "reunión"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "soir-là": {
+    "pl": "tego wieczoru",
+    "es": "esa noche (ce soir-là)"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "vacances": {
+    "pl": "wakacje",
+    "es": "vacaciones"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {

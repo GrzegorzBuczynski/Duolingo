@@ -430,6 +430,18 @@
      "pl": "Starsza kobieta zaproponowała jej kawałek domowego ciasta.",
      "es": "Una señora mayor le ofreció un trozo de tarta casera.",
      "fr": "Une femme âgée lui a proposé un morceau de gâteau maison."
+    },
+    {
+     "en": "The young man offered to assist Paul with the deliveries.",
+     "pl": "Młody mężczyzna zaproponował Paulowi, że mu pomoże podczas dostaw.",
+     "es": "El joven propuso a Paul ayudarle durante las entregas.",
+     "fr": "Le jeune homme a proposé à Paul de l'aider pendant les livraisons."
+    },
+    {
+     "en": "Hugo offered to assist the dude in exchange for a good steak.",
+     "pl": "Hugo zaproponował typowi, że mu pomoże w zamian za dobry stek.",
+     "es": "Hugo se ofreció a ayudar al tío a cambio de un buen filete.",
+     "fr": "Hugo a proposé au mec de l'aider, en échange d'un bon steak."
     }
    ],
    "PRES": [
@@ -469,6 +481,11 @@
      "es": "El monje le ofreció un pastel caliente y le mostró las callejuelas.",
      "pl": "Mnich poczęstował go ciepłym ciastem z nadzieniem i pokazał mu uliczki.",
      "fr": "Le moine lui a offert une tourte chaude et lui a montré les ruelles."
+    },
+    {
+     "es": "Incluso el vecino deportivo, que hace footing al alba, ofreció su ayuda.",
+     "pl": "Nawet wysportowany sąsiad, który o świcie biega, zaoferował swoją pomoc.",
+     "fr": "Même le voisin sportif, qui fait son jogging à l'aube, a apporté son aide."
     }
    ],
    "PRES": [
@@ -503,6 +520,11 @@
     "es": "y",
     "fr": "et"
    },
+   "assist": {
+    "pl": "pomóc",
+    "es": "ayudar",
+    "fr": "aider"
+   },
    "bread": {
     "pl": "chleb",
     "es": "pan",
@@ -528,15 +550,40 @@
     "es": "trato",
     "fr": "marché"
    },
+   "deliveries": {
+    "pl": "dostawy",
+    "es": "entregas",
+    "fr": "livraisons"
+   },
+   "dude": {
+    "pl": "typ",
+    "es": "el tío (tipo)",
+    "fr": "mec"
+   },
    "elderly": {
     "pl": "w podeszłym wieku",
     "es": "mayor",
     "fr": "âgé"
    },
+   "exchange": {
+    "pl": "in exchange for – w zamian za",
+    "es": "in exchange for – a cambio de",
+    "fr": "in exchange for – en échange de"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
    "garlic": {
     "pl": "czosnek",
     "es": "ajo",
     "fr": "ail"
+   },
+   "good": {
+    "pl": "dobry",
+    "es": "bueno",
+    "fr": "bon"
    },
    "grilled": {
     "pl": "grillowany",
@@ -558,10 +605,25 @@
     "es": "casero",
     "fr": "fait maison"
    },
+   "hugo": {
+    "pl": "Hugo (imię)",
+    "es": "Hugo (nombre)",
+    "fr": "Hugo (prénom)"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
    "lemonade": {
     "pl": "lemoniada",
     "es": "limonada",
     "fr": "limonade"
+   },
+   "man": {
+    "pl": "mężczyzna",
+    "es": "hombre",
+    "fr": "homme"
    },
    "menu": {
     "pl": "menu",
@@ -588,6 +650,11 @@
     "es": "ofrece",
     "fr": "offre"
    },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)",
+    "fr": "Paul (prénom)"
+   },
    "piece": {
     "pl": "kawałek",
     "es": "trozo",
@@ -608,6 +675,11 @@
     "es": "algunas",
     "fr": "quelques"
    },
+   "steak": {
+    "pl": "stek",
+    "es": "el filete",
+    "fr": "steak"
+   },
    "thank": {
     "pl": "podziękować",
     "es": "agradecer",
@@ -623,6 +695,11 @@
     "es": "a",
     "fr": "à"
    },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
    "woman": {
     "pl": "kobieta",
     "es": "mujer",
@@ -632,12 +709,25 @@
     "pl": "napisany",
     "es": "escrito",
     "fr": "écrit"
+   },
+   "young": {
+    "pl": "młody",
+    "es": "joven",
+    "fr": "jeune"
    }
   },
   "es": {
    "a": {
     "pl": "do",
     "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "alba": {
+    "pl": "świt",
+    "fr": "aube (al alba – à l'aube)"
    },
    "amable": {
     "pl": "miły",
@@ -646,6 +736,10 @@
    "amistad": {
     "pl": "przyjaźń",
     "fr": "amitié"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
    },
    "caliente": {
     "pl": "gorący",
@@ -679,6 +773,10 @@
     "pl": "z",
     "fr": "de"
    },
+   "deportivo": {
+    "pl": "wysportowany",
+    "fr": "sportif"
+   },
    "divertido": {
     "pl": "zabawny",
     "fr": "amusant"
@@ -707,9 +805,21 @@
     "pl": "zapasowy",
     "fr": "supplémentaire"
    },
+   "footing": {
+    "pl": "trucht, jogging",
+    "fr": "footing, jogging"
+   },
    "gato": {
     "pl": "kot",
     "fr": "chat"
+   },
+   "hace": {
+    "pl": "robi",
+    "fr": "fait"
+   },
+   "incluso": {
+    "pl": "nawet",
+    "fr": "même"
    },
    "jamón": {
     "pl": "szynka",
@@ -859,6 +969,10 @@
     "pl": "rodzajnik nieokreślony",
     "fr": "une"
    },
+   "vecino": {
+    "pl": "sąsiad",
+    "fr": "voisin"
+   },
    "y": {
     "pl": "i",
     "fr": "et"
@@ -874,6 +988,7 @@
   "en": {
    "to offer": "en/tts/f9aac22a39ad.m4a",
    "had offered": "en/tts/9a1ea733ba45.m4a",
+   "offered": "en/tts/f2a61dc31ff2.m4a",
    "have offered": "en/tts/20abd1660402.m4a",
    "has offered": "en/tts/8d1aa9724093.m4a",
    "offer": "en/tts/ac1b64e09611.m4a",
@@ -893,27 +1008,26 @@
    "To thank him, Damien offered a cake and some music.": "en/tts/e70d977ec128.m4a",
    "An elderly woman offered her a piece of homemade cake.": "en/tts/f2562d573364.m4a",
    "The menu offers grilled garlic bread and lemonade.": "en/tts/a43c6d040979.m4a",
-   "damien": "en/tts/9cadad87cf84.m4a",
-   "garlic": "en/tts/414f87c14862.m4a",
-   "grilled": "en/tts/8a26dbaeb84b.m4a",
-   "homemade": "en/tts/981c07919cae.m4a",
-   "menu": "en/tts/c7e61bc869c7.m4a",
-   "piece": "en/tts/7ce15723f4db.m4a",
-   "serious": "en/tts/6e78d2ea2d1f.m4a",
-   "offered": "en/tts/f2a61dc31ff2.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "bread": "en/tts/79bfe22edf8a.m4a",
    "cake": "en/tts/021908a570f7.m4a",
    "coach": "en/tts/bea8eba8d893.m4a",
+   "damien": "en/tts/9cadad87cf84.m4a",
    "deal": "en/tts/73fe1a8e6cd9.m4a",
    "elderly": "en/tts/40723343ebdf.m4a",
+   "garlic": "en/tts/414f87c14862.m4a",
+   "grilled": "en/tts/8a26dbaeb84b.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
+   "homemade": "en/tts/981c07919cae.m4a",
    "lemonade": "en/tts/168900662b9a.m4a",
+   "menu": "en/tts/c7e61bc869c7.m4a",
    "music": "en/tts/6b00f4ef444f.m4a",
    "of": "en/tts/9429daefc494.m4a",
+   "piece": "en/tts/7ce15723f4db.m4a",
+   "serious": "en/tts/6e78d2ea2d1f.m4a",
    "so": "en/tts/eea444251607.m4a",
    "some": "en/tts/42100ca8fee0.m4a",
    "thank": "en/tts/74e3b5dbaa63.m4a",
@@ -929,9 +1043,11 @@
    "habíamos ofrecido": "es/tts/bfd6fe86fb1e.m4a",
    "habíais ofrecido": "es/tts/60c2e8004690.m4a",
    "habían ofrecido": "es/tts/3d717b589935.m4a",
+   "ofrecía": "es/tts/d82e63460881.m4a",
    "ofrecías": "es/tts/b890fde1d798.m4a",
    "ofrecíamos": "es/tts/a9e38b26321d.m4a",
    "ofrecíais": "es/tts/75dcda58c260.m4a",
+   "ofrecían": "es/tts/17de20d34a3d.m4a",
    "ofrecí": "es/tts/f2c91580930a.m4a",
    "ofreciste": "es/tts/4bfb0c2b387f.m4a",
    "ofreció": "es/tts/e0a18e3ad3d1.m4a",
@@ -988,36 +1104,33 @@
    "ofreciéramos": "es/tts/1a121ff83188.m4a",
    "ofrecierais": "es/tts/e8480f38cfc8.m4a",
    "ofrecieran": "es/tts/d715c46b223b.m4a",
+   "Según ella, ese gato traía la amistad a todos los que le ofrecían leche.": "es/tts/04eed5856d67.m4a",
+   "Sin embargo, esa clínica ofrecía la seguridad y la calma que él necesitaba.": "es/tts/116a11f789ca.m4a",
    "Una señora mayor le ofreció un trozo de tarta casera.": "es/tts/197c0eefd724.m4a",
    "Mia lo notó y le ofreció su jersey extra con una sonrisa amable.": "es/tts/78ea1f406130.m4a",
    "El monje le ofreció un pastel caliente y le mostró las callejuelas.": "es/tts/134dc8407489.m4a",
    "Sus padres le ofrecen un regalo divertido.": "es/tts/3079d9fb7c78.m4a",
    "Ella le muestra la carretera y le ofrece un trozo de jamón.": "es/tts/112c41b99bc7.m4a",
-   "callejuelas": "es/tts/a8c965ee6853.m4a",
-   "divertido": "es/tts/c07d61d4fa42.m4a",
-   "extra": "es/tts/7dcc39a475a9.m4a",
-   "jamón": "es/tts/81cbb7f33f40.m4a",
-   "monje": "es/tts/53cff30bf45d.m4a",
-   "ofrecía": "es/tts/d82e63460881.m4a",
-   "ofrecían": "es/tts/17de20d34a3d.m4a",
-   "Según ella, ese gato traía la amistad a todos los que le ofrecían leche.": "es/tts/04eed5856d67.m4a",
-   "Sin embargo, esa clínica ofrecía la seguridad y la calma que él necesitaba.": "es/tts/116a11f789ca.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "amable": "es/tts/e25e35155916.m4a",
    "amistad": "es/tts/18b2c782fc29.m4a",
    "caliente": "es/tts/f77f334fb865.m4a",
+   "callejuelas": "es/tts/a8c965ee6853.m4a",
    "calma": "es/tts/64dda8d00a62.m4a",
    "carretera": "es/tts/bd11d021d2c5.m4a",
    "casera": "es/tts/77ea90ea58a7.m4a",
    "clínica": "es/tts/7662da77700b.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "divertido": "es/tts/c07d61d4fa42.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "embargo": "es/tts/55eb9bdf61af.m4a",
    "esa": "es/tts/5337f9227419.m4a",
    "ese": "es/tts/aac2b96bd803.m4a",
+   "extra": "es/tts/7dcc39a475a9.m4a",
    "gato": "es/tts/a91152707cda.m4a",
+   "jamón": "es/tts/81cbb7f33f40.m4a",
    "jersey": "es/tts/cbd87696084e.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
@@ -1027,6 +1140,7 @@
    "los": "es/tts/6ade7ad581fc.m4a",
    "mayor": "es/tts/6ba63c23d792.m4a",
    "mia": "es/tts/564ffc7d47a8.m4a",
+   "monje": "es/tts/53cff30bf45d.m4a",
    "mostró": "es/tts/28b740fd69f3.m4a",
    "muestra": "es/tts/83b522230915.m4a",
    "necesitaba": "es/tts/c85a3c4e2075.m4a",

@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Paliliście na balkonie, zanim przyszli goście.",
+   "en": "You had smoked on the balcony before the guests arrived.",
+   "es": "Vosotros habíais fumado en el balcón antes de que llegaran los invitados.",
+   "fr": "Vous aviez fumé sur le balcon avant que les invités arrivent."
+  },
+  "LIT": {
+   "pl": "Zapaliła papierosa i pomyślała o starym domu.",
+   "en": "She smoked a cigarette and thought about the old house.",
+   "es": "Fumó un cigarrillo y pensó en la casa antigua.",
+   "fr": "Elle fuma une cigarette et pensa à la vieille maison."
+  },
+  "IMPF": {
+   "pl": "Oni palili, gdy rozmawialiśmy.",
+   "en": "They were smoking while we were talking.",
+   "es": "Ellos fumaban mientras hablábamos.",
+   "fr": "Ils fumaient pendant que nous parlions."
+  },
+  "PAST": {
+   "pl": "Wczoraj paliliśmy na tarasie.",
+   "en": "We smoked on the terrace yesterday.",
+   "es": "Ayer fumamos en la terraza.",
+   "fr": "Hier, nous avons fumé sur la terrasse."
+  },
+  "PERF": {
+   "pl": "Czy już paliłeś dzisiaj?",
+   "en": "Have you already smoked today?",
+   "es": "¿Ya has fumado hoy?",
+   "fr": "Tu as déjà fumé aujourd'hui ?"
+  },
+  "PRES": {
+   "pl": "Palę mniej niż kiedyś.",
+   "en": "I smoke less than before.",
+   "es": "Fumo menos que antes.",
+   "fr": "Je fume moins qu'avant."
+  },
+  "CONT": {
+   "pl": "On pali papierosa w ogrodzie.",
+   "en": "He is smoking a cigarette in the garden.",
+   "es": "Él está fumando un cigarrillo en el jardín.",
+   "fr": "Il fume une cigarette dans le jardin."
+  },
+  "NEAR": {
+   "pl": "Nie będę palić na imprezie.",
+   "en": "I am not going to smoke at the party.",
+   "es": "No voy a fumar en la fiesta.",
+   "fr": "Je ne vais pas fumer à la fête."
+  },
+  "FUT": {
+   "pl": "Czy będziesz palić mniej w przyszłym roku?",
+   "en": "Will you smoke less next year?",
+   "es": "¿Fumarás menos el año que viene?",
+   "fr": "Est-ce que tu fumeras moins l'année prochaine ?"
+  },
+  "COND": {
+   "pl": "Palilibyśmy w ogrodzie, ale jest zimno.",
+   "en": "We would smoke in the garden, but it is cold.",
+   "es": "Fumaríamos en el jardín, pero hace frío.",
+   "fr": "Nous fumerions dans le jardin, mais il fait froid."
+  },
+  "COND2": {
+   "pl": "Oni paliliby mniej, gdyby mieli pieniądze.",
+   "en": "They would have smoked less if they had had money.",
+   "es": "Habrían fumado menos si hubieran tenido dinero.",
+   "fr": "Ils auraient fumé moins s'ils avaient eu de l'argent."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś nie palił przy dzieciach.",
+   "en": "I want you not to smoke near the children.",
+   "es": "Quiero que no fumes cerca de los niños.",
+   "fr": "Je veux que tu ne fumes pas près des enfants."
+  },
+  "SUBJ2": {
+   "pl": "Nie chciał, żebym zapalił w domu.",
+   "en": "He did not want me to smoke in the house.",
+   "es": "No quería que fumara en casa.",
+   "fr": "Il ne voulait pas que j'aie fumé dans la maison."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Zapaliła papierosa i pomyślała o starym domu.",
+     "en": "She smoked a cigarette and thought about the old house.",
+     "es": "Fumó un cigarrillo y pensó en la casa antigua.",
+     "fr": "Elle fuma une cigarette et pensa à la vieille maison."
+    }
+   ],
    "PRES": [
     {
      "en": "His neighbour, don Ramiro, always smokes at the window.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Zapaliła papierosa i pomyślała o starym domu.",
+     "en": "She smoked a cigarette and thought about the old house.",
+     "es": "Fumó un cigarrillo y pensó en la casa antigua.",
+     "fr": "Elle fuma une cigarette et pensa à la vieille maison."
+    }
+   ],
    "PRES": [
     {
      "es": "Su vecino, don Ramiro, siempre fuma en la ventana.",
@@ -431,7 +526,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Czy już paliłeś dzisiaj?",
+     "en": "Have you already smoked today?",
+     "es": "¿Ya has fumado hoy?",
+     "fr": "Tu as déjà fumé aujourd'hui ?"
+    }
+   ],
    "PRES": [
+    {
+     "pl": "On pali papierosa w ogrodzie.",
+     "en": "He is smoking a cigarette in the garden.",
+     "es": "Él está fumando un cigarrillo en el jardín.",
+     "fr": "Il fume une cigarette dans le jardin."
+    },
     {
      "fr": "Son voisin, don Ramiro, fume toujours à la fenêtre.",
      "pl": "Jego sąsiad, don Ramiro, zawsze pali przy oknie.",
@@ -442,72 +551,465 @@
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
    "always": {
     "pl": "zawsze",
     "es": "siempre",
     "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
    },
    "at": {
     "pl": "na",
     "es": "en",
     "fr": "à"
    },
+   "balcony": {
+    "pl": "balkon",
+    "es": "balcón",
+    "fr": "balcon"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "children": {
+    "pl": "dzieci",
+    "es": "niños",
+    "fr": "enfants"
+   },
+   "cigarette": {
+    "pl": "papierosowe",
+    "es": "de tabaco (cigarette butts – colillas)",
+    "fr": "cigarette"
+   },
+   "cold": {
+    "pl": "zimny",
+    "es": "frío",
+    "fr": "froid"
+   },
+   "did": {
+    "pl": "robił",
+    "es": "hacía",
+    "fr": "faisait"
+   },
    "don": {
     "pl": "don (hiszpański tytuł grzecznościowy)",
     "es": "don (título español)",
     "fr": "don (titre espagnol)"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
    },
    "his": {
     "pl": "jego",
     "es": "su",
     "fr": "son"
    },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "less": {
+    "pl": "mniej",
+    "es": "menos",
+    "fr": "moins"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
    "neighbour": {
     "pl": "sąsiad",
     "es": "vecino",
     "fr": "voisin"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "party": {
+    "pl": "impreza",
+    "es": "fiesta",
+    "fr": "fête"
    },
    "ramiro": {
     "pl": "Ramiro (imię)",
     "es": "Ramiro (nombre)",
     "fr": "Ramiro (prénom)"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "smoke": {
+    "pl": "dym",
+    "es": "humo",
+    "fr": "fumée"
+   },
    "smokes": {
     "pl": "pali",
     "es": "fuma",
     "fr": "fume"
+   },
+   "smoking": {
+    "pl": "dymiącym",
+    "es": "humeador; humeante",
+    "fr": "fumant"
+   },
+   "talking": {
+    "pl": "rozmawiając",
+    "es": "hablando",
+    "fr": "parlant"
+   },
+   "terrace": {
+    "pl": "taras",
+    "es": "terraza",
+    "fr": "terrasse"
+   },
+   "than": {
+    "pl": "niż",
+    "es": "que (comparativo)",
+    "fr": "que"
    },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
    },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "thought": {
+    "pl": "pomyślał",
+    "es": "pensó",
+    "fr": "pensait"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
    "window": {
     "pl": "okno",
     "es": "ventana",
     "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "année"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "antigua": {
+    "pl": "stara",
+    "fr": "ancienne"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "année"
+   },
+   "balcón": {
+    "pl": "balkon",
+    "fr": "balcon"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "dinero": {
+    "pl": "pieniądze",
+    "fr": "argent"
+   },
    "don": {
     "pl": "don (zwrot grzecznościowy)",
     "fr": "don (titre de respect espagnol)"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
    },
    "en": {
     "pl": "w",
     "fr": "dans"
    },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "fiesta": {
+    "pl": "impreza",
+    "fr": "fête"
+   },
+   "frío": {
+    "pl": "zimny",
+    "fr": "froid"
+   },
    "fuma": {
     "pl": "pali",
     "fr": "fume"
+   },
+   "habrían": {
+    "pl": "by się (habrían reencontrado)",
+    "fr": "ne se seraient (habrían reencontrado)"
+   },
+   "hace": {
+    "pl": "robi",
+    "fr": "fait"
+   },
+   "has": {
+    "pl": "czas. pomocniczy (2 os. l.poj.)",
+    "fr": "auxiliaire (2ᵉ personne du singulier)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "hubieran": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "invitados": {
+    "pl": "goście",
+    "fr": "invités"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
    },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
    },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "menos": {
+    "pl": "mniej",
+    "fr": "moins"
+   },
+   "mientras": {
+    "pl": "podczas gdy",
+    "fr": "pendant que"
+   },
+   "niños": {
+    "pl": "dzieci",
+    "fr": "enfants"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "pensó": {
+    "pl": "pomyślał",
+    "fr": "pensa"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "quería": {
+    "pl": "chciał",
+    "fr": "voulait"
+   },
    "ramiro": {
     "pl": "Ramiro (imię)",
     "fr": "Ramiro (nombre)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
    },
    "siempre": {
     "pl": "zawsze",
@@ -517,6 +1019,18 @@
     "pl": "jego",
     "fr": "son, sa"
    },
+   "tenido": {
+    "pl": "przeszedł (miał)",
+    "fr": "eu"
+   },
+   "terraza": {
+    "pl": "taras",
+    "fr": "terrasse"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
    "vecino": {
     "pl": "sąsiad",
     "fr": "voisin"
@@ -524,40 +1038,268 @@
    "ventana": {
     "pl": "okno",
     "fr": "fenêtre"
+   },
+   "viene": {
+    "pl": "przychodzi (venir)",
+    "fr": "vient (venir)"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
    }
   },
   "fr": {
+   "arrivent": {
+    "pl": "przychodzą",
+    "es": "llegan"
+   },
+   "as": {
+    "pl": "masz (avoir)",
+    "es": "tienes (avoir)"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "auraient": {
+    "pl": "tryb warunkowy (avoir)",
+    "es": "condicional (avoir)"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "balcon": {
+    "pl": "balkon",
+    "es": "balcón"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
    "don": {
     "pl": "don (tytuł)",
     "es": "don (título)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "enfants": {
+    "pl": "dzieci",
+    "es": "niños"
+   },
+   "est-ce": {
+    "pl": "est-ce que – cząstka pytająca (czy)",
+    "es": "est-ce que – partícula interrogativa (¿...?)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "eu": {
+    "pl": "miała (avoir)",
+    "es": "tuvo (avoir)"
+   },
+   "fait": {
+    "pl": "robi",
+    "es": "hace"
    },
    "fenêtre": {
     "pl": "okno",
     "es": "ventana"
    },
+   "froid": {
+    "pl": "zimny",
+    "es": "frío"
+   },
    "fume": {
     "pl": "pali",
     "es": "fuma"
+   },
+   "fumé": {
+    "pl": "dymił",
+    "es": "echó humo"
+   },
+   "fête": {
+    "pl": "impreza",
+    "es": "fiesta"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok",
+    "es": "el año"
+   },
+   "l'argent": {
+    "pl": "pieniądze",
+    "es": "el dinero"
    },
    "la": {
     "pl": "rodzajnik żeński",
     "es": "artículo femenino"
    },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "moins": {
+    "pl": "mniej",
+    "es": "menos"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "pendant": {
+    "pl": "podczas",
+    "es": "durante"
+   },
+   "pensa": {
+    "pl": "pomyślał",
+    "es": "pensó"
+   },
+   "prochaine": {
+    "pl": "przyszły",
+    "es": "próxima"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "qu'avant": {
+    "pl": "niż wcześniej",
+    "es": "que antes"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
    "ramiro": {
     "pl": "Ramiro (imię)",
     "es": "Ramiro (nombre)"
+   },
+   "s'ils": {
+    "pl": "gdyby oni",
+    "es": "si ellos (hubieran)"
    },
    "son": {
     "pl": "jego",
     "es": "su"
    },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "terrasse": {
+    "pl": "tarasie",
+    "es": "terraza"
+   },
    "toujours": {
     "pl": "zawsze",
     "es": "siempre"
    },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vieille": {
+    "pl": "stara",
+    "es": "vieja"
+   },
    "voisin": {
     "pl": "sąsiad",
     "es": "vecino"
+   },
+   "voulait": {
+    "pl": "chciał",
+    "es": "quería"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
    },
    "à": {
     "pl": "do",
@@ -586,12 +1328,12 @@
    "are smoking": "en/tts/f095e9d388b6.m4a",
    "is smoking": "en/tts/8f64a6756377.m4a",
    "His neighbour, don Ramiro, always smokes at the window.": "en/tts/c1f85df040e0.m4a",
-   "don": "en/tts/562d593812e9.m4a",
-   "ramiro": "en/tts/efd9206de3f3.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "don": "en/tts/562d593812e9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
    "neighbour": "en/tts/52def2e18ad2.m4a",
+   "ramiro": "en/tts/efd9206de3f3.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "window": "en/tts/40a8346d19c8.m4a"
   },

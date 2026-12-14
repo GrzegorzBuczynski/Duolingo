@@ -278,14 +278,455 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni byli w Paryżu przed tą podróżą.",
+   "en": "They had been to Paris before that trip.",
+   "es": "Ellos habían estado en París antes de ese viaje."
+  },
+  "IMPF": {
+   "pl": "Byliśmy szczęśliwi w tamtym domu.",
+   "en": "We were happy in that house.",
+   "es": "Estábamos felices en aquella casa."
+  },
+  "PAST": {
+   "pl": "On był chory wczoraj.",
+   "en": "He was ill yesterday.",
+   "es": "Él estuvo enfermo ayer."
+  },
+  "PERF": {
+   "pl": "Byliście kiedyś w Madrycie?",
+   "en": "Have you ever been to Madrid?",
+   "es": "¿Habéis estado alguna vez en Madrid?"
+  },
+  "PRES": {
+   "pl": "Jestem teraz w domu.",
+   "en": "I am at home now.",
+   "es": "Estoy en casa ahora."
+  },
+  "NEAR": {
+   "pl": "Będę w domu dziś wieczorem.",
+   "en": "I am going to be at home tonight.",
+   "es": "Voy a estar en casa esta noche."
+  },
+  "FUT": {
+   "pl": "Będziesz jutro w szkole?",
+   "en": "Will you be at school tomorrow?",
+   "es": "¿Estarás mañana en la escuela?"
+  },
+  "COND": {
+   "pl": "Ona byłaby tutaj szczęśliwa.",
+   "en": "She would be happy here.",
+   "es": "Ella estaría feliz aquí."
+  },
+  "COND2": {
+   "pl": "Bylibyśmy na imprezie z wami.",
+   "en": "We would have been at the party with you.",
+   "es": "Habríamos estado en la fiesta con vosotros."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyście byli spokojni.",
+   "en": "I want you to be calm.",
+   "es": "Quiero que estéis tranquilos."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żeby oni tam byli.",
+   "en": "It was important that they were there.",
+   "es": "Era importante que ellos estuvieran allí."
+  }
+ },
  "more": {
   "en": {},
   "es": {}
  },
  "glossary": {
-  "en": {},
-  "es": {}
+  "en": {
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "be": {
+    "pl": "być",
+    "es": "ser",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "był",
+    "es": "sido",
+    "fr": "été"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "calm": {
+    "pl": "spokojny",
+    "es": "tranquilo",
+    "fr": "calme"
+   },
+   "ever": {
+    "pl": "kiedykolwiek",
+    "es": "alguna vez",
+    "fr": "jamais"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "happy": {
+    "pl": "szczęśliwa",
+    "es": "feliz",
+    "fr": "heureux"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "ill": {
+    "pl": "chory",
+    "es": "enfermo",
+    "fr": "malade"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)",
+    "fr": "Madrid (ville)"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "paris": {
+    "pl": "Paryż (miasto)",
+    "es": "París (ciudad)",
+    "fr": "Paris (ville)"
+   },
+   "party": {
+    "pl": "impreza",
+    "es": "fiesta",
+    "fr": "fête"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
+   "trip": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "alguna": {
+    "pl": "jakaś",
+    "fr": "aucune / quelconque"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aquella": {
+    "pl": "tamta",
+    "fr": "cette"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "enfermo": {
+    "pl": "chory",
+    "fr": "malade"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "escuela": {
+    "pl": "szkoła",
+    "fr": "école"
+   },
+   "ese": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "estado": {
+    "pl": "stan",
+    "fr": "état"
+   },
+   "estar": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estaría": {
+    "pl": "byłaby (tryb warunkowy)",
+    "fr": "serait (conditionnel)"
+   },
+   "estoy": {
+    "pl": "jestem (z estar)",
+    "fr": "je suis (avec estar)"
+   },
+   "estuvieran": {
+    "pl": "były (tryb łączący)",
+    "fr": "fussent (subjonctif imparfait)"
+   },
+   "estuvo": {
+    "pl": "był",
+    "fr": "il fut (passé simple de « estar »)"
+   },
+   "felices": {
+    "pl": "szczęśliwi",
+    "fr": "heureux"
+   },
+   "feliz": {
+    "pl": "szczęśliwa",
+    "fr": "heureux"
+   },
+   "fiesta": {
+    "pl": "impreza",
+    "fr": "fête"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "fr": "Madrid (ville)"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "parís": {
+    "pl": "Paryż (miasto)",
+    "fr": "Paris (ville)"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "tranquilos": {
+    "pl": "spokojnych",
+    "fr": "calmes"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "viaje": {
+    "pl": "podróż",
+    "fr": "voyage"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -312,6 +753,7 @@
    "habíamos estado": "es/tts/4134e34921f6.m4a",
    "habíais estado": "es/tts/eefce3535f49.m4a",
    "habían estado": "es/tts/f7581d732ce9.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
    "estabas": "es/tts/4730349e361b.m4a",
    "estábamos": "es/tts/ada0db133c74.m4a",
    "estabais": "es/tts/54429634b864.m4a",
@@ -330,6 +772,7 @@
    "han estado": "es/tts/1be8932c91d0.m4a",
    "estoy": "es/tts/48b839d1eada.m4a",
    "estás": "es/tts/da97c354ab6c.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
    "estamos": "es/tts/8750ae59889c.m4a",
    "estáis": "es/tts/815389cd090e.m4a",
    "están": "es/tts/52fc73446979.m4a",
@@ -364,9 +807,7 @@
    "estuvieras": "es/tts/3bb8dfdb7f42.m4a",
    "estuviéramos": "es/tts/b8c9f229a100.m4a",
    "estuvierais": "es/tts/0526f0f50c18.m4a",
-   "estuvieran": "es/tts/b636239cd13c.m4a",
-   "estaba": "es/tts/bbdb152ff5f7.m4a",
-   "está": "es/tts/8a94a7a7fe06.m4a"
+   "estuvieran": "es/tts/b636239cd13c.m4a"
   }
  }
 }

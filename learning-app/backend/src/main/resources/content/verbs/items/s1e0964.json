@@ -385,16 +385,856 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona chciała zostać lekarzem, zanim zaczęła studiować prawo.",
+   "en": "She had wanted to become a doctor before she studied law.",
+   "es": "Había querido ser médica antes de estudiar derecho.",
+   "fr": "Elle avait voulu devenir médecin avant d'étudier le droit."
+  },
+  "LIT": {
+   "pl": "Król chciał większego zamku.",
+   "en": "The king wanted a bigger castle.",
+   "es": "El rey quiso un castillo más grande.",
+   "fr": "Le roi voulut un château plus grand."
+  },
+  "IMPF": {
+   "pl": "Oni chcieli kupić dom nad morzem.",
+   "en": "They wanted to buy a house by the sea.",
+   "es": "Querían comprar una casa junto al mar.",
+   "fr": "Ils voulaient acheter une maison au bord de la mer."
+  },
+  "PAST": {
+   "pl": "On chciał rower na urodziny.",
+   "en": "He wanted a bike for his birthday.",
+   "es": "Quiso una bici para su cumpleaños.",
+   "fr": "Il a voulu un vélo pour son anniversaire."
+  },
+  "PERF": {
+   "pl": "Czy zawsze chcieliście tu mieszkać?",
+   "en": "Have you always wanted to live here?",
+   "es": "¿Siempre habéis querido vivir aquí?",
+   "fr": "Est-ce que vous avez toujours voulu habiter ici ?"
+  },
+  "PRES": {
+   "pl": "Chcę kawę, proszę.",
+   "en": "I want a coffee, please.",
+   "es": "Quiero un café, por favor.",
+   "fr": "Je veux un café, s'il vous plaît."
+  },
+  "NEAR": {
+   "pl": "Ona będzie chciała przekąskę po lekcjach.",
+   "en": "She is going to want a snack after school.",
+   "es": "Va a querer una merienda después del colegio.",
+   "fr": "Elle va vouloir un goûter après l'école."
+  },
+  "FUT": {
+   "pl": "Będziemy chcieli więcej czasu w muzeum.",
+   "en": "We will want more time in the museum.",
+   "es": "Querremos más tiempo en el museo.",
+   "fr": "Nous voudrons plus de temps au musée."
+  },
+  "COND": {
+   "pl": "Chciałbyś kawy czy herbaty?",
+   "en": "Would you want coffee or tea?",
+   "es": "¿Querrías café o té?",
+   "fr": "Voudrais-tu un café ou un thé ?"
+  },
+  "COND2": {
+   "pl": "Oni chcieliby byli iść na koncert.",
+   "en": "They would have wanted to go to the concert.",
+   "es": "Habrían querido ir al concierto.",
+   "fr": "Ils auraient voulu aller au concert."
+  },
+  "SUBJ": {
+   "pl": "Cieszę się, że chcesz pomóc.",
+   "en": "I am glad that you want to help.",
+   "es": "Me alegro de que quieras ayudar.",
+   "fr": "Je suis content que tu veuilles aider."
+  },
+  "SUBJ2": {
+   "pl": "Ona cieszyła się, że chcieliśmy ją odwiedzić.",
+   "en": "She was happy that we wanted to visit her.",
+   "es": "Estaba contenta de que quisiéramos visitarla.",
+   "fr": "Elle était contente que nous ayons voulu lui rendre visite."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Król chciał większego zamku.",
+     "en": "The king wanted a bigger castle.",
+     "es": "El rey quiso un castillo más grande.",
+     "fr": "Le roi voulut un château plus grand."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Król chciał większego zamku.",
+     "en": "The king wanted a bigger castle.",
+     "es": "El rey quiso un castillo más grande.",
+     "fr": "Le roi voulut un château plus grand."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy zawsze chcieliście tu mieszkać?",
+     "en": "Have you always wanted to live here?",
+     "es": "¿Siempre habéis querido vivir aquí?",
+     "fr": "Est-ce que vous avez toujours voulu habiter ici ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "after": {
+    "pl": "po",
+    "es": "después de",
+    "fr": "après"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "become": {
+    "pl": "stała się",
+    "es": "convertirse",
+    "fr": "devenir"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "bigger": {
+    "pl": "większe",
+    "es": "más grande",
+    "fr": "plus grand"
+   },
+   "bike": {
+    "pl": "rower",
+    "es": "bicicleta",
+    "fr": "vélo"
+   },
+   "birthday": {
+    "pl": "urodziny",
+    "es": "cumpleaños",
+    "fr": "anniversaire"
+   },
+   "buy": {
+    "pl": "kupić",
+    "es": "comprar",
+    "fr": "acheter"
+   },
+   "by": {
+    "pl": "przez",
+    "es": "por",
+    "fr": "par"
+   },
+   "castle": {
+    "pl": "zamek",
+    "es": "castillo",
+    "fr": "château"
+   },
+   "coffee": {
+    "pl": "kawa",
+    "es": "café",
+    "fr": "café"
+   },
+   "concert": {
+    "pl": "koncert",
+    "es": "concierto",
+    "fr": "concert"
+   },
+   "doctor": {
+    "pl": "lekarz",
+    "es": "médico",
+    "fr": "médecin"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "glad": {
+    "pl": "zadowolony",
+    "es": "contento",
+    "fr": "content"
+   },
+   "go": {
+    "pl": "iść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "happy": {
+    "pl": "szczęśliwa",
+    "es": "feliz",
+    "fr": "heureux"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "help": {
+    "pl": "pomóc",
+    "es": "ayudar",
+    "fr": "aider"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
+   "law": {
+    "pl": "prawo",
+    "es": "derecho",
+    "fr": "droit"
+   },
+   "live": {
+    "pl": "żyć",
+    "es": "vivir",
+    "fr": "vivre"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "museum": {
+    "pl": "muzeum",
+    "es": "museo",
+    "fr": "musée"
+   },
+   "or": {
+    "pl": "albo",
+    "es": "o",
+    "fr": "ou"
+   },
+   "please": {
+    "pl": "proszę",
+    "es": "por favor",
+    "fr": "s'il vous plaît"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "sea": {
+    "pl": "morze",
+    "es": "mar",
+    "fr": "mer"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "snack": {
+    "pl": "przekąska",
+    "es": "tentempié",
+    "fr": "en-cas"
+   },
+   "studied": {
+    "pl": "studiowała",
+    "es": "estudió",
+    "fr": "a étudié"
+   },
+   "tea": {
+    "pl": "herbata",
+    "es": "té",
+    "fr": "thé"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "visit": {
+    "pl": "odwiedzić",
+    "es": "visitar",
+    "fr": "visiter"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "wanted": {
+    "pl": "chciał",
+    "es": "quería",
+    "fr": "voulait"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "ayudar": {
+    "pl": "pomagać",
+    "fr": "aider"
+   },
+   "bici": {
+    "pl": "rower",
+    "fr": "vélo"
+   },
+   "café": {
+    "pl": "kawa",
+    "fr": "café"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "castillo": {
+    "pl": "zamek",
+    "fr": "château"
+   },
+   "colegio": {
+    "pl": "szkoła",
+    "fr": "école"
+   },
+   "comprar": {
+    "pl": "kupić",
+    "fr": "acheter"
+   },
+   "concierto": {
+    "pl": "koncert",
+    "fr": "concert"
+   },
+   "contenta": {
+    "pl": "zadowolona",
+    "fr": "contente"
+   },
+   "cumpleaños": {
+    "pl": "urodziny",
+    "fr": "anniversaire"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "derecho": {
+    "pl": "prawo (el derecho)",
+    "fr": "droit"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "estudiar": {
+    "pl": "studiować",
+    "fr": "étudier"
+   },
+   "favor": {
+    "pl": "por favor – proszę",
+    "fr": "por favor – s'il vous plaît"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "habrían": {
+    "pl": "by się (habrían reencontrado)",
+    "fr": "ne se seraient (habrían reencontrado)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "ir": {
+    "pl": "iść",
+    "fr": "aller"
+   },
+   "junto": {
+    "pl": "obok (junto a)",
+    "fr": "à côté (junto a)"
+   },
+   "mar": {
+    "pl": "morze",
+    "fr": "mer"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "museo": {
+    "pl": "muzeum",
+    "fr": "musée"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "médica": {
+    "pl": "medyczna",
+    "fr": "médicale"
+   },
+   "o": {
+    "pl": "albo",
+    "fr": "ou"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "querido": {
+    "pl": "lubiany",
+    "fr": "aimé"
+   },
+   "querían": {
+    "pl": "chcieli",
+    "fr": "ils voulaient"
+   },
+   "quiso": {
+    "pl": "chciał",
+    "fr": "a voulu"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "ser": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "té": {
+    "pl": "herbata",
+    "fr": "thé"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
+   },
+   "vivir": {
+    "pl": "żyć",
+    "fr": "vivre"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "acheter": {
+    "pl": "kupić",
+    "es": "comprar"
+   },
+   "aider": {
+    "pl": "pomagać",
+    "es": "ayudar"
+   },
+   "aller": {
+    "pl": "pójść",
+    "es": "ir"
+   },
+   "anniversaire": {
+    "pl": "urodziny",
+    "es": "cumpleaños"
+   },
+   "après": {
+    "pl": "po",
+    "es": "después de"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "auraient": {
+    "pl": "tryb warunkowy (avoir)",
+    "es": "condicional (avoir)"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avez": {
+    "pl": "macie",
+    "es": "han"
+   },
+   "bord": {
+    "pl": "brzeg",
+    "es": "orilla"
+   },
+   "café": {
+    "pl": "kawa",
+    "es": "café"
+   },
+   "château": {
+    "pl": "zamek",
+    "es": "castillo"
+   },
+   "concert": {
+    "pl": "koncert",
+    "es": "concierto"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "contente": {
+    "pl": "zadowolona",
+    "es": "contenta"
+   },
+   "d'étudier": {
+    "pl": "studiować",
+    "es": "estudiar"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "devenir": {
+    "pl": "zostać",
+    "es": "llegar a ser"
+   },
+   "droit": {
+    "pl": "prawo",
+    "es": "derecho"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est-ce": {
+    "pl": "est-ce que – cząstka pytająca (czy)",
+    "es": "est-ce que – partícula interrogativa (¿...?)"
+   },
+   "goûter": {
+    "pl": "spróbować",
+    "es": "probar"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'école": {
+    "pl": "szkoła",
+    "es": "la escuela"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "mer": {
+    "pl": "morze",
+    "es": "mar"
+   },
+   "musée": {
+    "pl": "muzeum",
+    "es": "museo"
+   },
+   "médecin": {
+    "pl": "lekarz",
+    "es": "médico"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "ou": {
+    "pl": "lub",
+    "es": "o"
+   },
+   "plaît": {
+    "pl": "podoba się",
+    "es": "gusta"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "rendre": {
+    "pl": "oddać",
+    "es": "devolver"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "s'il": {
+    "pl": "jeśli on",
+    "es": "si él"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "temps": {
+    "pl": "czas",
+    "es": "tiempo"
+   },
+   "thé": {
+    "pl": "herbata",
+    "es": "té"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "visite": {
+    "pl": "wizyta",
+    "es": "visita"
+   },
+   "voulaient": {
+    "pl": "chcieli",
+    "es": "querían"
+   },
+   "vouloir": {
+    "pl": "en vouloir à – mieć za złe",
+    "es": "en vouloir à – tenerle rencor"
+   },
+   "voulu": {
+    "pl": "chciała",
+    "es": "querido"
+   },
+   "voulut": {
+    "pl": "chciał",
+    "es": "quiso"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bicicleta"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {

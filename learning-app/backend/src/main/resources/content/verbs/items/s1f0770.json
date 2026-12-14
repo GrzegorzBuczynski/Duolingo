@@ -409,9 +409,97 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni dużo przeszli przed obiadem.",
+   "en": "They had walked a lot before lunch.",
+   "es": "Ellos habían caminado mucho antes del almuerzo.",
+   "fr": "Ils avaient beaucoup marché avant le déjeuner."
+  },
+  "LIT": {
+   "pl": "Szedłem długo przez las.",
+   "en": "I walked long through the forest.",
+   "es": "Caminé durante horas por el bosque.",
+   "fr": "Je marchai longtemps dans la forêt."
+  },
+  "IMPF": {
+   "pl": "Szedliście powoli plażą.",
+   "en": "You were walking slowly along the beach.",
+   "es": "Vosotros caminabais lentamente por la playa.",
+   "fr": "Vous marchiez lentement le long de la plage."
+  },
+  "PAST": {
+   "pl": "On przeszedł wczoraj dwa kilometry.",
+   "en": "He walked two kilometres yesterday.",
+   "es": "Él caminó dos kilómetros ayer.",
+   "fr": "Il a marché deux kilomètres hier."
+  },
+  "PERF": {
+   "pl": "Dziśmy dużo przeszliśmy.",
+   "en": "We have walked a lot today.",
+   "es": "Hoy hemos caminado mucho.",
+   "fr": "Nous avons beaucoup marché aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Codziennie chodzę do szkoły pieszo.",
+   "en": "I walk to school every day.",
+   "es": "Camino a la escuela todos los días.",
+   "fr": "Je marche jusqu'à l'école tous les jours."
+  },
+  "CONT": {
+   "pl": "Idziesz bardzo szybko.",
+   "en": "You are walking very fast.",
+   "es": "Estás caminando muy rápido.",
+   "fr": "Tu marches très vite."
+  },
+  "NEAR": {
+   "pl": "Ona zamierza pójść na spacer po południu.",
+   "en": "She is going to walk this afternoon.",
+   "es": "Ella va a caminar esta tarde.",
+   "fr": "Elle va marcher cet après-midi."
+  },
+  "FUT": {
+   "pl": "Pójdziecie jutro pieszo na plac.",
+   "en": "You will walk to the square tomorrow.",
+   "es": "Caminaréis a la plaza mañana.",
+   "fr": "Vous marcherez jusqu'à la place demain."
+  },
+  "COND": {
+   "pl": "Chodziłbym z tobą po parku.",
+   "en": "I would walk with you in the park.",
+   "es": "Caminaría contigo por el parque.",
+   "fr": "Je marcherais avec toi dans le parc."
+  },
+  "COND2": {
+   "pl": "Przeszlibyśmy więcej, ale zaczęło padać.",
+   "en": "We would have walked more, but it started to rain.",
+   "es": "Habríamos caminado más, pero empezó a llover.",
+   "fr": "Nous aurions marché plus longtemps, mais il a commencé à pleuvoir."
+  },
+  "SUBJ": {
+   "pl": "Ważne jest, żebyś chodził codziennie.",
+   "en": "It is important that you walk every day.",
+   "es": "Es importante que camines cada día.",
+   "fr": "Il est important que tu marches chaque jour."
+  },
+  "SUBJ2": {
+   "pl": "Nie myślałem, że oni tyle przeszli.",
+   "en": "I did not think that they had walked so much.",
+   "es": "No pensaba que caminaran tanto.",
+   "fr": "Je ne pensais pas qu'ils aient marché autant."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Szedłem długo przez las.",
+     "en": "I walked long through the forest.",
+     "es": "Caminé durante horas por el bosque.",
+     "fr": "Je marchai longtemps dans la forêt."
+    }
+   ]
+  },
   "es": {
    "IMPF": [
     {
@@ -431,6 +519,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Szedłem długo przez las.",
+     "en": "I walked long through the forest.",
+     "es": "Caminé durante horas por el bosque.",
+     "fr": "Je marchai longtemps dans la forêt."
+    },
     {
      "es": "Al día siguiente caminó rápido hacia el lago.",
      "pl": "Następnego dnia szybko ruszył w stronę jeziora.",
@@ -462,13 +556,321 @@
      "es": "Benito camina hacia la colina muy contento.",
      "pl": "Benito bardzo zadowolony idzie w stronę wzgórza.",
      "fr": "Benito marche vers la colline très content."
+    },
+    {
+     "es": "Después camina mucho porque va al servicio.",
+     "pl": "Potem dużo chodzi, bo idzie do toalety.",
+     "fr": "Ensuite il marche beaucoup parce qu'il va aux toilettes."
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dziśmy dużo przeszliśmy.",
+     "en": "We have walked a lot today.",
+     "es": "Hoy hemos caminado mucho.",
+     "fr": "Nous avons beaucoup marché aujourd'hui."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Idziesz bardzo szybko.",
+     "en": "You are walking very fast.",
+     "es": "Estás caminando muy rápido.",
+     "fr": "Tu marches très vite."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "afternoon": {
+    "pl": "popołudnie",
+    "es": "tarde",
+    "fr": "après-midi"
+   },
+   "along": {
+    "pl": "wzdłuż",
+    "es": "a lo largo de",
+    "fr": "le long de"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "beach": {
+    "pl": "plaża",
+    "es": "playa",
+    "fr": "plage"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "did": {
+    "pl": "robił",
+    "es": "hacía",
+    "fr": "faisait"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "fast": {
+    "pl": "szybko",
+    "es": "rápido",
+    "fr": "vite"
+   },
+   "forest": {
+    "pl": "las",
+    "es": "bosque",
+    "fr": "forêt"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "kilometres": {
+    "pl": "kilometry",
+    "es": "kilómetros",
+    "fr": "kilomètres"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo",
+    "fr": "long"
+   },
+   "lot": {
+    "pl": "dużo (a lot of)",
+    "es": "mucho (a lot)",
+    "fr": "beaucoup (a lot of)"
+   },
+   "lunch": {
+    "pl": "obiad",
+    "es": "almuerzo",
+    "fr": "déjeuner"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "much": {
+    "pl": "dużo",
+    "es": "mucho",
+    "fr": "beaucoup"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "park": {
+    "pl": "park",
+    "es": "parque",
+    "fr": "parc"
+   },
+   "rain": {
+    "pl": "deszcz",
+    "es": "lluvia",
+    "fr": "pluie"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "square": {
+    "pl": "plac",
+    "es": "plaza",
+    "fr": "place"
+   },
+   "started": {
+    "pl": "zaczęła",
+    "es": "empezó",
+    "fr": "a commencé"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "think": {
+    "pl": "myśleć",
+    "es": "pensar",
+    "fr": "penser"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "through": {
+    "pl": "przez",
+    "es": "a través de",
+    "fr": "à travers"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "walk": {
+    "pl": "chodzić",
+    "es": "caminar",
+    "fr": "marcher"
+   },
+   "walked": {
+    "pl": "szedł",
+    "es": "caminó",
+    "fr": "a marché"
+   },
+   "walking": {
+    "pl": "szedł",
+    "es": "paseos",
+    "fr": "marche"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
   "es": {
    "a": {
     "pl": "do",
@@ -482,17 +884,37 @@
     "pl": "do (a + el)",
     "fr": "au (à + le)"
    },
+   "almuerzo": {
+    "pl": "lunch",
+    "fr": "déjeuner"
+   },
    "animales": {
     "pl": "zwierzęta",
     "fr": "animaux"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
    },
    "así": {
     "pl": "tak",
     "fr": "ainsi"
    },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "benito": {
     "pl": "Benito (imię)",
     "fr": "Benito (prénom)"
+   },
+   "bosque": {
+    "pl": "las",
+    "fr": "forêt"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
    },
    "camina": {
     "pl": "idzie (pieszo)",
@@ -505,6 +927,18 @@
    "caminan": {
     "pl": "idą, maszerują",
     "fr": "marchent"
+   },
+   "caminando": {
+    "pl": "idąc",
+    "fr": "en marchant"
+   },
+   "caminar": {
+    "pl": "chodzić",
+    "fr": "marcher"
+   },
+   "camino": {
+    "pl": "droga",
+    "fr": "chemin"
    },
    "caminó": {
     "pl": "szedł",
@@ -542,13 +976,25 @@
     "pl": "powoli",
     "fr": "lentement"
    },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
    "dos": {
     "pl": "dwa",
     "fr": "deux"
    },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
    "día": {
     "pl": "dzień",
     "fr": "jour"
+   },
+   "días": {
+    "pl": "dni",
+    "fr": "jours"
    },
    "echó": {
     "pl": "polał",
@@ -558,9 +1004,33 @@
     "pl": "rodzajnik męski",
     "fr": "article masculin"
    },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "empezó": {
+    "pl": "zaczęła",
+    "fr": "a commencé"
+   },
    "entre": {
     "pl": "między",
     "fr": "entre"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "escuela": {
+    "pl": "szkoła",
+    "fr": "école"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
    },
    "famoso": {
     "pl": "słynny",
@@ -586,6 +1056,14 @@
     "pl": "wielki",
     "fr": "grand"
    },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
    "hacia": {
     "pl": "w kierunku",
     "fr": "vers"
@@ -594,9 +1072,29 @@
     "pl": "aż do",
     "fr": "jusqu'à"
    },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "horas": {
+    "pl": "godziny",
+    "fr": "heures"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
    "jardín": {
     "pl": "ogród",
     "fr": "jardin"
+   },
+   "kilómetros": {
+    "pl": "kilometrów",
+    "fr": "kilomètres"
    },
    "la": {
     "pl": "rodzajnik żeński",
@@ -610,6 +1108,14 @@
     "pl": "rodzajnik żeński l.mn.",
     "fr": "article féminin pluriel"
    },
+   "lentamente": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "llover": {
+    "pl": "padać (o deszczu)",
+    "fr": "pleuvoir"
+   },
    "los": {
     "pl": "rodzajnik męski l.mn.",
     "fr": "article masculin pluriel"
@@ -622,13 +1128,25 @@
     "pl": "podczas gdy",
     "fr": "pendant que"
    },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
    "muy": {
     "pl": "bardzo",
     "fr": "très"
    },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
    "natural": {
     "pl": "naturalny",
     "fr": "naturelle"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
    },
    "osadamente": {
     "pl": "odważnie",
@@ -638,6 +1156,14 @@
     "pl": "park",
     "fr": "parc"
    },
+   "pensaba": {
+    "pl": "myślał",
+    "fr": "pensait"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
    "pescador": {
     "pl": "rybak",
     "fr": "pêcheur"
@@ -646,9 +1172,17 @@
     "pl": "plaża",
     "fr": "plage"
    },
+   "plaza": {
+    "pl": "plac",
+    "fr": "place"
+   },
    "por": {
     "pl": "przez",
     "fr": "par"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
    },
    "prisa": {
     "pl": "pośpiech",
@@ -670,6 +1204,10 @@
     "pl": "szybko",
     "fr": "vite"
    },
+   "servicio": {
+    "pl": "obsługa",
+    "fr": "service"
+   },
    "siguiente": {
     "pl": "następny",
     "fr": "suivant"
@@ -686,6 +1224,18 @@
     "pl": "sobota",
     "fr": "samedi"
    },
+   "tanto": {
+    "pl": "tak bardzo",
+    "fr": "tant, tellement"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "todos": {
+    "pl": "wszyscy",
+    "fr": "tous"
+   },
    "un": {
     "pl": "jeden",
     "fr": "un"
@@ -693,6 +1243,10 @@
    "una": {
     "pl": "rodzajnik nieokreślony",
     "fr": "une"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
    },
    "vistazo": {
     "pl": "vistazo – rzut oka",
@@ -709,9 +1263,258 @@
    "árboles": {
     "pl": "drzewa",
     "fr": "arbres"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aient": {
+    "pl": "mieli (tryb łączący)",
+    "es": "hubieran (subjuntivo, auxiliar avoir)"
+   },
+   "après-midi": {
+    "pl": "popołudnie",
+    "es": "tarde"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "aurions": {
+    "pl": "aurions invité – zaprosilibyśmy",
+    "es": "habríamos (aurions invité – habríamos invitado)"
+   },
+   "autant": {
+    "pl": "tyle, tak wielką",
+    "es": "tanto, tanta"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "commencé": {
+    "pl": "zaczął",
+    "es": "empezado"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deux": {
+    "pl": "dwa",
+    "es": "dos"
+   },
+   "déjeuner": {
+    "pl": "lunch",
+    "es": "almuerzo"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "forêt": {
+    "pl": "las",
+    "es": "bosque"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "jours": {
+    "pl": "dni",
+    "es": "días"
+   },
+   "jusqu'à": {
+    "pl": "aż do",
+    "es": "hasta"
+   },
+   "kilomètres": {
+    "pl": "kilometry",
+    "es": "kilómetros"
+   },
+   "l'école": {
+    "pl": "szkoła",
+    "es": "la escuela"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lentement": {
+    "pl": "powoli",
+    "es": "lentamente"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo"
+   },
+   "longtemps": {
+    "pl": "długo",
+    "es": "mucho tiempo"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "marche": {
+    "pl": "idzie",
+    "es": "camina"
+   },
+   "marcher": {
+    "pl": "iść",
+    "es": "caminar"
+   },
+   "marches": {
+    "pl": "stopnie, schody",
+    "es": "escalones, peldaños"
+   },
+   "marché": {
+    "pl": "targ",
+    "es": "mercado"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parc": {
+    "pl": "park",
+    "es": "parque"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "place": {
+    "pl": "plac",
+    "es": "plaza"
+   },
+   "plage": {
+    "pl": "plaża",
+    "es": "playa"
+   },
+   "pleuvoir": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "toi": {
+    "pl": "ty (forma akcentowana)",
+    "es": "ti (forma tónica)"
+   },
+   "tous": {
+    "pl": "wszyscy",
+    "es": "todos"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "vite": {
+    "pl": "szybko",
+    "es": "rápido"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -810,62 +1613,62 @@
    "Zoe camina por un gran parque silencioso.": "es/tts/1c232592b554.m4a",
    "Los dos animales caminan por la carretera.": "es/tts/35c26854908a.m4a",
    "Benito camina hacia la colina muy contento.": "es/tts/66c9e6beb89b.m4a",
-   "animales": "es/tts/10a570a55531.m4a",
-   "benito": "es/tts/0a5363642c3d.m4a",
-   "ciervo": "es/tts/e39bb32df26e.m4a",
-   "colina": "es/tts/05eea96ef138.m4a",
-   "echó": "es/tts/5f53f0b98b5d.m4a",
-   "gorda": "es/tts/3faebfe9c667.m4a",
-   "lago": "es/tts/369e2955483f.m4a",
-   "natural": "es/tts/d06263d9cc3b.m4a",
-   "osadamente": "es/tts/074ff934c562.m4a",
-   "profundamente": "es/tts/7e74836772ef.m4a",
-   "silencioso": "es/tts/568a37913d00.m4a",
-   "sábado": "es/tts/f0d08c682ebc.m4a",
-   "vistazo": "es/tts/0c9d6bf27810.m4a",
-   "árboles": "es/tts/17781fa69f42.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "animales": "es/tts/10a570a55531.m4a",
    "así": "es/tts/f022a3dbcaf0.m4a",
+   "benito": "es/tts/0a5363642c3d.m4a",
    "carretera": "es/tts/bd11d021d2c5.m4a",
    "castillo": "es/tts/6610151a5410.m4a",
+   "ciervo": "es/tts/e39bb32df26e.m4a",
+   "colina": "es/tts/05eea96ef138.m4a",
    "contento": "es/tts/01dc0f8b2aa1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "despacio": "es/tts/0ea009245baf.m4a",
    "dos": "es/tts/b496f8c2f023.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
+   "echó": "es/tts/5f53f0b98b5d.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "entre": "es/tts/90aaacec35cd.m4a",
    "famoso": "es/tts/44bff1c8b6e2.m4a",
    "feliz": "es/tts/77b92e8dfce2.m4a",
    "flores": "es/tts/2f722e7cc0c6.m4a",
    "gallina": "es/tts/a02c7e1af5e5.m4a",
+   "gorda": "es/tts/3faebfe9c667.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
    "hacia": "es/tts/6e717dfba5a6.m4a",
    "hasta": "es/tts/2255427a9705.m4a",
    "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "lago": "es/tts/369e2955483f.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "mientras": "es/tts/f5c3b8e1da89.m4a",
    "muy": "es/tts/14510ea18f9b.m4a",
+   "natural": "es/tts/d06263d9cc3b.m4a",
+   "osadamente": "es/tts/074ff934c562.m4a",
    "parque": "es/tts/9f0d73328077.m4a",
    "pescador": "es/tts/70cc83d86670.m4a",
    "playa": "es/tts/474d47ba57ff.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "prisa": "es/tts/92794fc459c2.m4a",
+   "profundamente": "es/tts/7e74836772ef.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "respiró": "es/tts/e84d2459ef6b.m4a",
    "rápido": "es/tts/ec79abfa4f44.m4a",
    "siguiente": "es/tts/538077ba1c56.m4a",
+   "silencioso": "es/tts/568a37913d00.m4a",
    "sin": "es/tts/a07bb65be366.m4a",
+   "sábado": "es/tts/f0d08c682ebc.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vistazo": "es/tts/0c9d6bf27810.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
-   "zoe": "es/tts/05d3248efa8b.m4a"
+   "zoe": "es/tts/05d3248efa8b.m4a",
+   "árboles": "es/tts/17781fa69f42.m4a"
   },
   "fr": {
    "marcher": "fr/tts/c4b0ea2ba567.m4a",

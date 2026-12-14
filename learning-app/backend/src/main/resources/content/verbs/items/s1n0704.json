@@ -409,16 +409,721 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wy zagłosowaliście przed nami.",
+   "en": "You had voted before us.",
+   "es": "Vosotros habíais votado antes que nosotros.",
+   "fr": "Vous aviez voté avant nous."
+  },
+  "LIT": {
+   "pl": "On zagłosował po raz pierwszy w 1980 roku.",
+   "en": "He voted for the first time in 1980.",
+   "es": "Él votó por primera vez en 1980.",
+   "fr": "Il vota pour la première fois en 1980."
+  },
+  "IMPF": {
+   "pl": "Głosowali, kiedy zgasło światło.",
+   "en": "They were voting when the lights went out.",
+   "es": "Votaban cuando se fue la luz.",
+   "fr": "Ils votaient quand la lumière s'est éteinte."
+  },
+  "PAST": {
+   "pl": "On głosował w zeszłym miesiącu.",
+   "en": "He voted last month.",
+   "es": "Él votó el mes pasado.",
+   "fr": "Il a voté le mois dernier."
+  },
+  "PERF": {
+   "pl": "Już dziś zagłosowaliśmy.",
+   "en": "We have already voted today.",
+   "es": "Ya hemos votado hoy.",
+   "fr": "Nous avons déjà voté aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Co roku głosuję w wyborach.",
+   "en": "I vote in the elections every year.",
+   "es": "Cada año voto en las elecciones.",
+   "fr": "Je vote aux élections chaque année."
+  },
+  "CONT": {
+   "pl": "Czy właśnie teraz głosujesz?",
+   "en": "Are you voting right now?",
+   "es": "¿Estás votando ahora mismo?",
+   "fr": "Tu votes en ce moment ?"
+  },
+  "NEAR": {
+   "pl": "Jutro rano zamierzamy zagłosować.",
+   "en": "We are going to vote tomorrow morning.",
+   "es": "Mañana por la mañana vamos a votar.",
+   "fr": "Demain matin, nous allons voter."
+  },
+  "FUT": {
+   "pl": "Zagłosujesz w przyszłym tygodniu?",
+   "en": "Will you vote next week?",
+   "es": "¿Votarás la próxima semana?",
+   "fr": "Voteras-tu la semaine prochaine ?"
+  },
+  "COND": {
+   "pl": "Głosowałbym na tę partię.",
+   "en": "I would vote for that party.",
+   "es": "Votaría por ese partido.",
+   "fr": "Je voterais pour ce parti."
+  },
+  "COND2": {
+   "pl": "Oni zagłosowaliby, ale punkt był zamknięty.",
+   "en": "They would have voted, but the office was closed.",
+   "es": "Ellos habrían votado, pero el centro estaba cerrado.",
+   "fr": "Ils auraient voté, mais le bureau était fermé."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żebyś jutro zagłosował.",
+   "en": "It is important that you vote tomorrow.",
+   "es": "Es importante que votes mañana.",
+   "fr": "Il est important que tu votes demain."
+  },
+  "SUBJ2": {
+   "pl": "Czekałem, aż zagłosujesz w wyborach.",
+   "en": "I was waiting for you to vote in the election.",
+   "es": "Esperaba que votaras en las elecciones.",
+   "fr": "J'attendais que tu aies voté aux élections."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "On zagłosował po raz pierwszy w 1980 roku.",
+     "en": "He voted for the first time in 1980.",
+     "es": "Él votó por primera vez en 1980.",
+     "fr": "Il vota pour la première fois en 1980."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "On zagłosował po raz pierwszy w 1980 roku.",
+     "en": "He voted for the first time in 1980.",
+     "es": "Él votó por primera vez en 1980.",
+     "fr": "Il vota pour la première fois en 1980."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Już dziś zagłosowaliśmy.",
+     "en": "We have already voted today.",
+     "es": "Ya hemos votado hoy.",
+     "fr": "Nous avons déjà voté aujourd'hui."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Czy właśnie teraz głosujesz?",
+     "en": "Are you voting right now?",
+     "es": "¿Estás votando ahora mismo?",
+     "fr": "Tu votes en ce moment ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "closed": {
+    "pl": "zamknięty",
+    "es": "cerró",
+    "fr": "a fermé"
+   },
+   "elections": {
+    "pl": "wybory",
+    "es": "elecciones",
+    "fr": "élections"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "lights": {
+    "pl": "światła",
+    "es": "luces",
+    "fr": "lumières"
+   },
+   "month": {
+    "pl": "miesiąc",
+    "es": "mes",
+    "fr": "mois"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "office": {
+    "pl": "biuro",
+    "es": "oficina",
+    "fr": "bureau"
+   },
+   "out": {
+    "pl": "na zewnątrz",
+    "es": "fuera, hacia fuera",
+    "fr": "dehors"
+   },
+   "party": {
+    "pl": "impreza",
+    "es": "fiesta",
+    "fr": "fête"
+   },
+   "right": {
+    "pl": "ma rację",
+    "es": "tener razón (be right)",
+    "fr": "avoir raison (be right)"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "us": {
+    "pl": "nam",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "vote": {
+    "pl": "głosowanie",
+    "es": "votación",
+    "fr": "vote"
+   },
+   "waiting": {
+    "pl": "czekała",
+    "es": "esperaba",
+    "fr": "attendait"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "week": {
+    "pl": "tydzień",
+    "es": "semana",
+    "fr": "semaine"
+   },
+   "went": {
+    "pl": "poszedł",
+    "es": "fue",
+    "fr": "est allé"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "année"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "année"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "centro": {
+    "pl": "centrum",
+    "fr": "centre"
+   },
+   "cerrado": {
+    "pl": "zamknęła się (cerrarse)",
+    "fr": "fermé"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "elecciones": {
+    "pl": "wybory",
+    "fr": "élections"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "ese": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "esperaba": {
+    "pl": "czekała",
+    "fr": "attendait"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "fue": {
+    "pl": "był",
+    "fr": "fut"
+   },
+   "habrían": {
+    "pl": "by się (habrían reencontrado)",
+    "fr": "ne se seraient (habrían reencontrado)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "luz": {
+    "pl": "światło",
+    "fr": "lumière"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mes": {
+    "pl": "miesiąc",
+    "fr": "mois"
+   },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
+   },
+   "nosotros": {
+    "pl": "my / nami",
+    "fr": "nous"
+   },
+   "partido": {
+    "pl": "mecz",
+    "fr": "match"
+   },
+   "pasado": {
+    "pl": "zeszły",
+    "fr": "dernier"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "primera": {
+    "pl": "pierwsza",
+    "fr": "première"
+   },
+   "próxima": {
+    "pl": "następna",
+    "fr": "prochaine"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
+   },
+   "vamos": {
+    "pl": "idziemy",
+    "fr": "allons"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "voto": {
+    "pl": "ślubowanie, przysięga",
+    "fr": "vœu"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "allons": {
+    "pl": "idziemy (aller)",
+    "es": "vamos (aller)"
+   },
+   "année": {
+    "pl": "rok",
+    "es": "año"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "auraient": {
+    "pl": "tryb warunkowy (avoir)",
+    "es": "condicional (avoir)"
+   },
+   "aux": {
+    "pl": "do (à + les)",
+    "es": "a los (à + les)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "bureau": {
+    "pl": "biuro",
+    "es": "oficina"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dernier": {
+    "pl": "zeszły",
+    "es": "último"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "fermé": {
+    "pl": "zamknęła się (fermer)",
+    "es": "cerrado"
+   },
+   "fois": {
+    "pl": "raz",
+    "es": "vez"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lumière": {
+    "pl": "światło",
+    "es": "luz"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "mois": {
+    "pl": "miesiąc",
+    "es": "mes"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parti": {
+    "pl": "odszedł",
+    "es": "marchado (se fue)"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "première": {
+    "pl": "pierwsza",
+    "es": "primera"
+   },
+   "prochaine": {
+    "pl": "przyszły",
+    "es": "próxima"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "s'est": {
+    "pl": "się (czasownik zwrotny)",
+    "es": "se (verbo reflexivo)"
+   },
+   "semaine": {
+    "pl": "tydzień",
+    "es": "semana"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vote": {
+    "pl": "głosowanie",
+    "es": "votación"
+   },
+   "voter": {
+    "pl": "głosować (faire voter – przeforsować)",
+    "es": "votar (faire voter – hacer aprobar)"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "élections": {
+    "pl": "wybory",
+    "es": "elecciones"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   },
+   "éteinte": {
+    "pl": "zgasła",
+    "es": "apagada (se apagó)"
+   }
+  }
  },
  "audio": {
   "en": {

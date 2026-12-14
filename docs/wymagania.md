@@ -47,8 +47,8 @@
 ## Czasowniki (2026-12-14)
 
 - Osobny kafelek na Nauce: lista czasowników z wyborem poziomów jak w Opowieściach.
-- Widok czasownika: odmiana przez osoby w jednym czasie, obok odpowiednik w języku źródłowym, pod spodem przykłady użycia.
-  Gdy nie mieszczą się pod odmianą: strony w samej ramce przykładów, odmiana zostaje w miejscu.
+- Widok czasownika: odmiana przez osoby w jednym czasie, obok odpowiednik w języku źródłowym, przykłady użycia na osobnej
+  zakładce: w każdym czasie przyciski „Odmiana” i „Przykłady” (razem nie mieszczą się na telefonie).
   Start od czasu teraźniejszego; strzałki przy dolnej krawędzi: w lewo kolejne czasy przeszłe, w prawo przyszłe, potem tryb
   przypuszczający i łączący.
 - W przykładach klik słowa = dymek z tłumaczeniem i dźwięk słowa.

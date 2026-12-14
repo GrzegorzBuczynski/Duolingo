@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Weszliście przed nami.",
+   "en": "You had gone in before us.",
+   "es": "Habíais entrado antes que nosotros.",
+   "fr": "Vous étiez entrés avant nous."
+  },
+  "LIT": {
+   "pl": "Weszła do ciemnej wieży.",
+   "en": "She went into the dark tower.",
+   "es": "Entró en la torre oscura.",
+   "fr": "Elle entra dans la tour sombre."
+  },
+  "IMPF": {
+   "pl": "Wchodzili, gdy zadzwonił dzwonek.",
+   "en": "They were going in when the bell rang.",
+   "es": "Entraban cuando sonó el timbre.",
+   "fr": "Ils entraient quand la cloche a sonné."
+  },
+  "PAST": {
+   "pl": "Wszedłem do środka i usiadłem.",
+   "en": "I went in and sat down.",
+   "es": "Entré y me senté.",
+   "fr": "Je suis entré et je me suis assis."
+  },
+  "PERF": {
+   "pl": "On już wszedł do środka.",
+   "en": "He has already gone in.",
+   "es": "Él ya ha entrado.",
+   "fr": "Il est déjà entré."
+  },
+  "PRES": {
+   "pl": "Wchodzi bez pukania.",
+   "en": "He goes in without knocking.",
+   "es": "Entra sin llamar.",
+   "fr": "Il entre sans frapper."
+  },
+  "CONT": {
+   "pl": "Kot wchodzi przez okno.",
+   "en": "The cat is going in through the window.",
+   "es": "El gato está entrando por la ventana.",
+   "fr": "Le chat entre par la fenêtre."
+  },
+  "NEAR": {
+   "pl": "Zaraz wejdziemy do środka.",
+   "en": "We are going to go in now.",
+   "es": "Vamos a entrar ahora.",
+   "fr": "Nous allons entrer maintenant."
+  },
+  "FUT": {
+   "pl": "Wejdziesz pierwszy, dobrze?",
+   "en": "You will go in first, okay?",
+   "es": "Entrarás primero, ¿vale?",
+   "fr": "Tu entreras le premier, d'accord ?"
+  },
+  "COND": {
+   "pl": "Weszlibyśmy z tobą.",
+   "en": "We would go in with you.",
+   "es": "Entraríamos contigo.",
+   "fr": "Nous entrerions avec toi."
+  },
+  "COND2": {
+   "pl": "Weszlibyście z biletem.",
+   "en": "You would have gone in with a ticket.",
+   "es": "Habríais entrado con billete.",
+   "fr": "Vous seriez entrés avec un billet."
+  },
+  "SUBJ": {
+   "pl": "Ochroniarz nie chce, żeby tu weszli.",
+   "en": "The guard does not want them to go in here.",
+   "es": "El guardia no quiere que entren aquí.",
+   "fr": "Le gardien ne veut pas qu'ils entrent ici."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyła się, że wszedłem z nią.",
+   "en": "She was happy that I had gone in with her.",
+   "es": "Estaba contenta de que yo entrara con ella.",
+   "fr": "Elle était contente que je sois entré avec elle."
+  }
+ },
  "more": {
   "en": {},
   "es": {
@@ -426,6 +505,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Weszła do ciemnej wieży.",
+     "en": "She went into the dark tower.",
+     "es": "Entró en la torre oscura.",
+     "fr": "Elle entra dans la tour sombre."
+    },
     {
      "es": "Una noche de primavera, una inundación entró en la zona.",
      "pl": "Pewnej wiosennej nocy powódź wtargnęła na ten obszar.",
@@ -457,6 +542,11 @@
      "es": "Lucy entra y encuentra a su tío.",
      "pl": "Lucy wchodzi i spotyka wujka.",
      "fr": "Lucy entre et rencontre son oncle."
+    },
+    {
+     "es": "Thomas entra en un café pequeño.",
+     "pl": "Thomas wchodzi do małej kawiarni.",
+     "fr": "Thomas entre dans un petit café."
     }
    ],
    "SUBJ2": [
@@ -477,6 +567,12 @@
    ],
    "PAST": [
     {
+     "pl": "On już wszedł do środka.",
+     "en": "He has already gone in.",
+     "es": "Él ya ha entrado.",
+     "fr": "Il est déjà entré."
+    },
+    {
      "fr": "Une nuit de printemps, une inondation est entrée dans la zone.",
      "pl": "Pewnej wiosennej nocy powódź wtargnęła na ten obszar.",
      "es": "Una noche de primavera, una inundación entró en la zona."
@@ -493,6 +589,12 @@
     }
    ],
    "PRES": [
+    {
+     "pl": "Kot wchodzi przez okno.",
+     "en": "The cat is going in through the window.",
+     "es": "El gato está entrando por la ventana.",
+     "fr": "Le chat entre par la fenêtre."
+    },
     {
      "fr": "Pablo entre dans un petit café.",
      "pl": "Pablo wchodzi do małej kawiarni.",
@@ -512,7 +614,273 @@
   }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "bell": {
+    "pl": "Bell (nazwisko)",
+    "es": "Bell (apellido)",
+    "fr": "Bell (nom)"
+   },
+   "cat": {
+    "pl": "kot",
+    "es": "gato",
+    "fr": "chat"
+   },
+   "dark": {
+    "pl": "ciemne",
+    "es": "oscura",
+    "fr": "sombre"
+   },
+   "does": {
+    "pl": "robi",
+    "es": "hace",
+    "fr": "fait"
+   },
+   "down": {
+    "pl": "w dół",
+    "es": "abajo",
+    "fr": "en bas"
+   },
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "go": {
+    "pl": "iść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "goes": {
+    "pl": "idzie",
+    "es": "va",
+    "fr": "va"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "gone": {
+    "pl": "wyjechać (go)",
+    "es": "irse (go)",
+    "fr": "partir (go)"
+   },
+   "guard": {
+    "pl": "dozorca",
+    "es": "guardia",
+    "fr": "gardien"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "happy": {
+    "pl": "szczęśliwa",
+    "es": "feliz",
+    "fr": "heureux"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "into": {
+    "pl": "do",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "rang": {
+    "pl": "zadzwonił",
+    "es": "sonó (sonar)",
+    "fr": "a sonné"
+   },
+   "sat": {
+    "pl": "siedział",
+    "es": "se sentaba",
+    "fr": "s'asseyait"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "through": {
+    "pl": "przez",
+    "es": "a través de",
+    "fr": "à travers"
+   },
+   "ticket": {
+    "pl": "bilet",
+    "es": "billete",
+    "fr": "billet"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tower": {
+    "pl": "wieża",
+    "es": "torre",
+    "fr": "tour"
+   },
+   "us": {
+    "pl": "nam",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "poszedł",
+    "es": "fue",
+    "fr": "est allé"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
   "es": {
    "a": {
     "pl": "do",
@@ -522,6 +890,10 @@
     "pl": "woda",
     "fr": "eau"
    },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
    "allí": {
     "pl": "tam",
     "fr": "là"
@@ -530,9 +902,21 @@
     "pl": "wokół",
     "fr": "autour"
    },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
    "aquel": {
     "pl": "tamten",
     "fr": "cet"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "billete": {
+    "pl": "bilet",
+    "fr": "billet"
    },
    "café": {
     "pl": "kawa",
@@ -554,9 +938,21 @@
     "pl": "jedzenie",
     "fr": "nourriture"
    },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "contenta": {
+    "pl": "zadowolona",
+    "fr": "contente"
+   },
    "corneja": {
     "pl": "wrona",
     "fr": "corneille"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
    },
    "de": {
     "pl": "z",
@@ -598,6 +994,10 @@
     "pl": "rodzajnik męski",
     "fr": "article masculin"
    },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
    "en": {
     "pl": "w",
     "fr": "dans"
@@ -614,6 +1014,14 @@
     "pl": "wchodziła (entrar)",
     "fr": "entrait"
    },
+   "entrado": {
+    "pl": "wszedł",
+    "fr": "entré"
+   },
+   "entrar": {
+    "pl": "wejść",
+    "fr": "entrer"
+   },
    "entrara": {
     "pl": "wchodził (tryb łączący)",
     "fr": "entre (subjonctif)"
@@ -622,9 +1030,21 @@
     "pl": "wszedł",
     "fr": "entra"
    },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
    "exterior": {
     "pl": "zewnętrzne",
     "fr": "extérieur"
+   },
+   "gato": {
+    "pl": "kot",
+    "fr": "chat"
    },
    "gente": {
     "pl": "ludzie",
@@ -633,6 +1053,14 @@
    "gran": {
     "pl": "wielki",
     "fr": "grand"
+   },
+   "guardia": {
+    "pl": "strażnik",
+    "fr": "gardien"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
    },
    "hablaba": {
     "pl": "mówił",
@@ -658,9 +1086,17 @@
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
    },
+   "llamar": {
+    "pl": "dzwonić",
+    "fr": "appeler"
+   },
    "lucy": {
     "pl": "Lucy (imię)",
     "fr": "Lucy (prénom)"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
    },
    "mira": {
     "pl": "patrzy",
@@ -686,6 +1122,14 @@
     "pl": "noc",
     "fr": "nuit"
    },
+   "nosotros": {
+    "pl": "my / nami",
+    "fr": "nous"
+   },
+   "oscura": {
+    "pl": "ciemna",
+    "fr": "sombre"
+   },
    "pablo": {
     "pl": "Pablo (imię)",
     "fr": "Pablo (prénom)"
@@ -706,6 +1150,10 @@
     "pl": "wiosna",
     "fr": "printemps"
    },
+   "primero": {
+    "pl": "najpierw",
+    "fr": "d'abord"
+   },
    "pub": {
     "pl": "pub",
     "fr": "pub"
@@ -714,9 +1162,21 @@
     "pl": "że",
     "fr": "que"
    },
+   "quiere": {
+    "pl": "chce",
+    "fr": "veut"
+   },
    "ruidosamente": {
     "pl": "hałaśliwie, głośno",
     "fr": "bruyamment"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "sonó": {
+    "pl": "zadzwonił",
+    "fr": "a sonné"
    },
    "su": {
     "pl": "jego",
@@ -726,9 +1186,17 @@
     "pl": "bęben",
     "fr": "tambour"
    },
+   "thomas": {
+    "pl": "Thomas (imię)",
+    "fr": "Thomas (prénom)"
+   },
    "todo": {
     "pl": "wszystko",
     "fr": "tout"
+   },
+   "torre": {
+    "pl": "wieża",
+    "fr": "tour"
    },
    "tranquila": {
     "pl": "spokojna",
@@ -750,19 +1218,67 @@
     "pl": "rodzajnik nieokreślony",
     "fr": "une"
    },
+   "vale": {
+    "pl": "jest warte",
+    "fr": "vaut"
+   },
+   "vamos": {
+    "pl": "idziemy",
+    "fr": "allons"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
    "y": {
     "pl": "i",
     "fr": "et"
    },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "yo": {
+    "pl": "ja",
+    "fr": "je"
+   },
    "zona": {
     "pl": "obszar",
     "fr": "zone"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
    }
   },
   "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "allons": {
+    "pl": "idziemy (aller)",
+    "es": "vamos (aller)"
+   },
    "allumées": {
     "pl": "zapaliły się",
     "es": "encendidas (se sont allumées – se encendieron)"
+   },
+   "assis": {
+    "pl": "siedząc",
+    "es": "sentado"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "billet": {
+    "pl": "bilet",
+    "es": "billete"
    },
    "bruyamment": {
     "pl": "hałaśliwie",
@@ -771,6 +1287,22 @@
    "café": {
     "pl": "kawa",
     "es": "café"
+   },
+   "chat": {
+    "pl": "kot",
+    "es": "gato"
+   },
+   "cloche": {
+    "pl": "dzwon",
+    "es": "campana"
+   },
+   "contente": {
+    "pl": "zadowolona",
+    "es": "contenta"
+   },
+   "d'accord": {
+    "pl": "dobrze, w porządku",
+    "es": "vale, de acuerdo"
    },
    "dans": {
     "pl": "w",
@@ -788,6 +1320,14 @@
     "pl": "de + le",
     "es": "del (de + le)"
    },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
    "entra": {
     "pl": "weszła",
     "es": "entró"
@@ -795,6 +1335,14 @@
    "entre": {
     "pl": "między",
     "es": "entre"
+   },
+   "entrent": {
+    "pl": "entrer – wchodzą",
+    "es": "entrer – entran"
+   },
+   "entrer": {
+    "pl": "wejść",
+    "es": "entrar"
    },
    "entré": {
     "pl": "wszedł",
@@ -816,9 +1364,21 @@
     "pl": "i",
     "es": "y"
    },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "frapper": {
+    "pl": "uderzać, bić",
+    "es": "golpear"
+   },
    "frères": {
     "pl": "bracia",
     "es": "hermanos"
+   },
+   "gardien": {
+    "pl": "strażnik",
+    "es": "guardián"
    },
    "gens": {
     "pl": "ludzie",
@@ -832,13 +1392,25 @@
     "pl": "mężczyzna",
     "es": "hombre"
    },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
    "inondation": {
     "pl": "powódź",
     "es": "inundación"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
    },
    "la": {
     "pl": "rodzajnik żeński",
@@ -860,9 +1432,25 @@
     "pl": "światła",
     "es": "luces"
    },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
    "matin": {
     "pl": "ranek",
     "es": "mañana"
+   },
+   "me": {
+    "pl": "mi / mnie",
+    "es": "me"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
    },
    "nuit": {
     "pl": "noc",
@@ -880,9 +1468,17 @@
     "pl": "Pablo (imię)",
     "es": "Pablo (nombre)"
    },
+   "par": {
+    "pl": "przez",
+    "es": "por"
+   },
    "parlaient": {
     "pl": "rozmawiali",
     "es": "hablaban"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
    },
    "peine": {
     "pl": "kara",
@@ -896,6 +1492,10 @@
     "pl": "mógł",
     "es": "podía"
    },
+   "premier": {
+    "pl": "pierwszy",
+    "es": "primero"
+   },
    "printemps": {
     "pl": "wiosna",
     "es": "primavera"
@@ -903,6 +1503,18 @@
    "pub": {
     "pl": "pub",
     "es": "pub"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
    },
    "qui": {
     "pl": "który",
@@ -916,6 +1528,10 @@
     "pl": "oddychać",
     "es": "respirar"
    },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
    "se": {
     "pl": "się",
     "es": "se"
@@ -928,9 +1544,17 @@
     "pl": "wieczór",
     "es": "noche, tarde"
    },
+   "sombre": {
+    "pl": "ciemnym",
+    "es": "oscuro"
+   },
    "son": {
     "pl": "jego",
     "es": "su"
+   },
+   "sonné": {
+    "pl": "zadzwonił",
+    "es": "sonó"
    },
    "sont": {
     "pl": "są",
@@ -940,6 +1564,10 @@
     "pl": "nagle",
     "es": "de repente"
    },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
    "sœurs": {
     "pl": "siostry",
     "es": "hermanas"
@@ -947,6 +1575,18 @@
    "thomas": {
     "pl": "Thomas (imię)",
     "es": "Thomas (nombre)"
+   },
+   "toi": {
+    "pl": "ty (forma akcentowana)",
+    "es": "ti (forma tónica)"
+   },
+   "tour": {
+    "pl": "wieża",
+    "es": "torre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "un": {
     "pl": "rodzajnik nieokreślony",
@@ -956,9 +1596,17 @@
     "pl": "rodzajnik nieokreślony (żeński)",
     "es": "artículo indefinido (femenino)"
    },
+   "veut": {
+    "pl": "chce",
+    "es": "quiere"
+   },
    "vieil": {
     "pl": "stary",
     "es": "viejo (delante de vocal)"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
    },
    "zone": {
     "pl": "strefa",
@@ -967,6 +1615,10 @@
    "à": {
     "pl": "do",
     "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
    }
   }
  },
@@ -992,17 +1644,20 @@
    "is going in": "en/tts/d46111d1c277.m4a"
   },
   "es": {
+   "entrar": "es/tts/1287aa022779.m4a",
    "había entrado": "es/tts/8c56677717b4.m4a",
    "habías entrado": "es/tts/b5c23e52bf7b.m4a",
    "habíamos entrado": "es/tts/55e273003d47.m4a",
    "habíais entrado": "es/tts/cf8c599c6f80.m4a",
    "habían entrado": "es/tts/fcd528d8dca8.m4a",
+   "entraba": "es/tts/0c0369f8af3f.m4a",
    "entrabas": "es/tts/6c9f98c4ca8e.m4a",
    "entrábamos": "es/tts/224e847ae093.m4a",
    "entrabais": "es/tts/4391d74ba1fe.m4a",
    "entraban": "es/tts/7d9286724f1d.m4a",
    "entré": "es/tts/3d5a70e8b6c5.m4a",
    "entraste": "es/tts/0d41bf53f2b6.m4a",
+   "entró": "es/tts/896fb7c9badb.m4a",
    "entramos": "es/tts/b9f53ad7b1a9.m4a",
    "entrasteis": "es/tts/806b2d7fc9e9.m4a",
    "entraron": "es/tts/50c363f16a5d.m4a",
@@ -1014,6 +1669,7 @@
    "han entrado": "es/tts/8a020666ab89.m4a",
    "entro": "es/tts/badb1c009b56.m4a",
    "entras": "es/tts/36385a790d06.m4a",
+   "entra": "es/tts/004424686b08.m4a",
    "entráis": "es/tts/f97e4ce86113.m4a",
    "entran": "es/tts/37fc7c388929.m4a",
    "estoy entrando": "es/tts/4f6740a24b1b.m4a",
@@ -1044,6 +1700,7 @@
    "habríamos entrado": "es/tts/9d6243ea6298.m4a",
    "habríais entrado": "es/tts/588d1a843650.m4a",
    "habrían entrado": "es/tts/5f497701b68a.m4a",
+   "entre": "es/tts/90aaacec35cd.m4a",
    "entres": "es/tts/b060e4d11d7d.m4a",
    "entremos": "es/tts/0f437be93c7d.m4a",
    "entréis": "es/tts/7a7716298ec6.m4a",
@@ -1053,29 +1710,15 @@
    "entráramos": "es/tts/82349d310f94.m4a",
    "entrarais": "es/tts/0dba8225301a.m4a",
    "entraran": "es/tts/2d3b0ea6d3a2.m4a",
+   "El calor del exterior entraba en la casa y no dejaba dormir a nadie.": "es/tts/26d0c944e3cf.m4a",
    "Una gran corneja entraba allí, cogía la comida y devastaba todo alrededor.": "es/tts/9255e21cffa3.m4a",
    "Una noche de primavera, una inundación entró en la zona.": "es/tts/426df41ab159.m4a",
+   "Por la noche, entró en un pub donde la gente hablaba ruidosamente.": "es/tts/b2c47f7b0453.m4a",
    "Entró en el agua tranquila y nadó directamente hacia el horizonte.": "es/tts/86390d605f90.m4a",
    "Pablo entra en un café pequeño.": "es/tts/8e7c58c80e8b.m4a",
-   "Después de aquel día triste, no permitía que nadie entrara en el jardín.": "es/tts/46e0aa5e8923.m4a",
-   "cogía": "es/tts/d0f3bfe214e9.m4a",
-   "corneja": "es/tts/2cfa2b094488.m4a",
-   "devastaba": "es/tts/bdc18bda20b2.m4a",
-   "directamente": "es/tts/56ccd81f4d5c.m4a",
-   "horizonte": "es/tts/c2fd86c03f68.m4a",
-   "inundación": "es/tts/669ca425b304.m4a",
-   "nadó": "es/tts/89389c509eee.m4a",
-   "permitía": "es/tts/f031e6a3fa52.m4a",
-   "triste": "es/tts/2420ab8af35f.m4a",
-   "entrar": "es/tts/1287aa022779.m4a",
-   "entraba": "es/tts/0c0369f8af3f.m4a",
-   "entró": "es/tts/896fb7c9badb.m4a",
-   "entra": "es/tts/004424686b08.m4a",
-   "entre": "es/tts/90aaacec35cd.m4a",
-   "El calor del exterior entraba en la casa y no dejaba dormir a nadie.": "es/tts/26d0c944e3cf.m4a",
-   "Por la noche, entró en un pub donde la gente hablaba ruidosamente.": "es/tts/b2c47f7b0453.m4a",
    "La mujer entra y mira el tambor.": "es/tts/27ec4d6e5033.m4a",
    "Lucy entra y encuentra a su tío.": "es/tts/4b6a8ac816e1.m4a",
+   "Después de aquel día triste, no permitía que nadie entrara en el jardín.": "es/tts/46e0aa5e8923.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
    "allí": "es/tts/26322c630c66.m4a",
@@ -1084,11 +1727,15 @@
    "café": "es/tts/9157448a2eae.m4a",
    "calor": "es/tts/b5c5fdecfd57.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cogía": "es/tts/d0f3bfe214e9.m4a",
    "comida": "es/tts/435da6c0226b.m4a",
+   "corneja": "es/tts/2cfa2b094488.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "dejaba": "es/tts/648558143db9.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "devastaba": "es/tts/bdc18bda20b2.m4a",
+   "directamente": "es/tts/56ccd81f4d5c.m4a",
    "donde": "es/tts/ece62d1b7731.m4a",
    "dormir": "es/tts/1ac8736473f6.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
@@ -1100,16 +1747,20 @@
    "gran": "es/tts/0fdd39fe0665.m4a",
    "hablaba": "es/tts/28b2906c19aa.m4a",
    "hacia": "es/tts/6e717dfba5a6.m4a",
+   "horizonte": "es/tts/c2fd86c03f68.m4a",
+   "inundación": "es/tts/669ca425b304.m4a",
    "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "lucy": "es/tts/f31f28286d62.m4a",
    "mira": "es/tts/73e08cbaecb3.m4a",
    "mujer": "es/tts/17a8a9844fd3.m4a",
    "nadie": "es/tts/13b44cc03efd.m4a",
+   "nadó": "es/tts/89389c509eee.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "pablo": "es/tts/1149ef7075f2.m4a",
    "pequeño": "es/tts/144a29923480.m4a",
+   "permitía": "es/tts/f031e6a3fa52.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "primavera": "es/tts/a7eb6f4c7a37.m4a",
    "pub": "es/tts/162d0808ddcb.m4a",
@@ -1119,6 +1770,7 @@
    "tambor": "es/tts/a64b4f46635f.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "tranquila": "es/tts/3c039f7fa9a8.m4a",
+   "triste": "es/tts/2420ab8af35f.m4a",
    "tío": "es/tts/dc5b3bf161d3.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
@@ -1149,8 +1801,10 @@
    "sommes entré(e)s": "fr/tts/ad26b71a7064.m4a",
    "êtes entré(e)(s)": "fr/tts/40b41ea86470.m4a",
    "sont entré(e)s": "fr/tts/cf6b08c2fd5c.m4a",
+   "entre": "fr/tts/24245844988f.m4a",
    "entres": "fr/tts/2a3c0a8de777.m4a",
    "entrons": "fr/tts/4661496a8985.m4a",
+   "entrez": "fr/tts/0a9aa7642066.m4a",
    "entrent": "fr/tts/0c7d3a615a00.m4a",
    "suis en train d'entrer": "fr/tts/bc2df549b340.m4a",
    "es en train d'entrer": "fr/tts/944009df6a7a.m4a",
@@ -1188,20 +1842,11 @@
    "À deux heures du matin entra un vieil homme qui pouvait à peine respirer.": "fr/tts/cfc6524dd6de.m4a",
    "Une nuit de printemps, une inondation est entrée dans la zone.": "fr/tts/e5af087d8326.m4a",
    "Soudain, les lumières se sont allumées et ses frères et sœurs sont entrés.": "fr/tts/dde2a701e77b.m4a",
+   "Le soir, il est entré dans un pub où les gens parlaient bruyamment.": "fr/tts/610a19a294e6.m4a",
    "Pablo entre dans un petit café.": "fr/tts/1ee00fad4687.m4a",
    "Thomas entre dans un petit café.": "fr/tts/a0eb58d3da27.m4a",
-   "allumées": "fr/tts/503499638e45.m4a",
-   "entrée": "fr/tts/4e4ea8ce9cb7.m4a",
-   "entrés": "fr/tts/6d9ab3e66d93.m4a",
-   "inondation": "fr/tts/e17494591460.m4a",
-   "lumières": "fr/tts/2837e2ce442d.m4a",
-   "respirer": "fr/tts/19bba316f083.m4a",
-   "sœurs": "fr/tts/b2590359b7ba.m4a",
-   "zone": "fr/tts/a881144d4493.m4a",
-   "entre": "fr/tts/24245844988f.m4a",
-   "entrez": "fr/tts/0a9aa7642066.m4a",
-   "Le soir, il est entré dans un pub où les gens parlaient bruyamment.": "fr/tts/610a19a294e6.m4a",
    "Lucy entre et rencontre son oncle.": "fr/tts/60bc23d68f11.m4a",
+   "allumées": "fr/tts/503499638e45.m4a",
    "bruyamment": "fr/tts/51d53b7bd590.m4a",
    "café": "fr/tts/053891f3a999.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
@@ -1209,6 +1854,8 @@
    "deux": "fr/tts/a849b6ae3077.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
    "entré": "fr/tts/967a029b95c2.m4a",
+   "entrée": "fr/tts/4e4ea8ce9cb7.m4a",
+   "entrés": "fr/tts/6d9ab3e66d93.m4a",
    "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "frères": "fr/tts/8eca775bff78.m4a",
@@ -1216,10 +1863,12 @@
    "heures": "fr/tts/af442728c366.m4a",
    "homme": "fr/tts/d0a2c22879c6.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "inondation": "fr/tts/e17494591460.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
    "lucy": "fr/tts/a4e30d721c65.m4a",
+   "lumières": "fr/tts/2837e2ce442d.m4a",
    "matin": "fr/tts/318824213110.m4a",
    "nuit": "fr/tts/b49670cdb4d4.m4a",
    "oncle": "fr/tts/7fb71c496c8f.m4a",
@@ -1233,16 +1882,19 @@
    "pub": "fr/tts/02525d8cc801.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
    "rencontre": "fr/tts/f3848d5431d9.m4a",
+   "respirer": "fr/tts/19bba316f083.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "sont": "fr/tts/e93474af4de4.m4a",
    "soudain": "fr/tts/87a2154d6623.m4a",
+   "sœurs": "fr/tts/b2590359b7ba.m4a",
    "thomas": "fr/tts/d119ecd707cd.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
    "vieil": "fr/tts/baa357f8c959.m4a",
+   "zone": "fr/tts/a881144d4493.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

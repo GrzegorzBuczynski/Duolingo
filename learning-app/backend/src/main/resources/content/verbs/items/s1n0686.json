@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wiatr wiał mocno przed deszczem.",
+   "en": "The wind had blown hard before the rain.",
+   "es": "El viento había soplado antes de la lluvia.",
+   "fr": "Le vent avait soufflé fort avant la pluie."
+  },
+  "LIT": {
+   "pl": "Wiatr wiał całą noc.",
+   "en": "The wind blew all night.",
+   "es": "El viento sopló toda la noche.",
+   "fr": "Le vent souffla toute la nuit."
+  },
+  "IMPF": {
+   "pl": "Wiatr wiał, kiedy przyjechaliśmy.",
+   "en": "The wind was blowing when we arrived.",
+   "es": "El viento soplaba cuando llegamos.",
+   "fr": "Le vent soufflait quand nous sommes arrivés."
+  },
+  "PAST": {
+   "pl": "Wiatr wiał wczoraj cały dzień.",
+   "en": "The wind blew all day yesterday.",
+   "es": "El viento sopló todo el día ayer.",
+   "fr": "Le vent a soufflé toute la journée hier."
+  },
+  "PERF": {
+   "pl": "Dziś wiatr wiał bardzo mocno.",
+   "en": "The wind has blown very hard today.",
+   "es": "Hoy el viento ha soplado muy fuerte.",
+   "fr": "Aujourd'hui, le vent a soufflé très fort."
+  },
+  "PRES": {
+   "pl": "Wiatr wieje dziś mocno.",
+   "en": "The wind blows hard today.",
+   "es": "El viento sopla fuerte hoy.",
+   "fr": "Le vent souffle fort aujourd'hui."
+  },
+  "CONT": {
+   "pl": "Teraz wiatr wieje mocniej.",
+   "en": "The wind is blowing harder now.",
+   "es": "El viento está soplando más fuerte ahora.",
+   "fr": "Le vent souffle plus fort maintenant."
+  },
+  "NEAR": {
+   "pl": "Wiatr zaraz mocno zawieje.",
+   "en": "The wind is going to blow hard soon.",
+   "es": "El viento va a soplar fuerte pronto.",
+   "fr": "Le vent va bientôt souffler fort."
+  },
+  "FUT": {
+   "pl": "Wiatr będzie wiał też jutro.",
+   "en": "The wind will blow tomorrow too.",
+   "es": "El viento soplará también mañana.",
+   "fr": "Le vent soufflera demain aussi."
+  },
+  "COND": {
+   "pl": "Wiatr wiałby mocniej podczas burzy.",
+   "en": "The wind would blow harder in a storm.",
+   "es": "El viento soplaría más fuerte con tormenta.",
+   "fr": "Le vent soufflerait plus fort avec une tempête."
+  },
+  "COND2": {
+   "pl": "Wiatr zawiałby mój kapelusz.",
+   "en": "The wind would have blown my hat away.",
+   "es": "El viento habría soplado mi sombrero.",
+   "fr": "Le vent aurait soufflé mon chapeau."
+  },
+  "SUBJ": {
+   "pl": "Trzeba, żeby jutro wiatr wiał słabiej.",
+   "en": "The wind needs to blow less tomorrow.",
+   "es": "Es necesario que el viento sople menos mañana.",
+   "fr": "Il faut que le vent souffle moins demain."
+  },
+  "SUBJ2": {
+   "pl": "Wątpiłem, że wiatr tak mocno powiał.",
+   "en": "I doubted the wind had blown so hard.",
+   "es": "Dudaba que el viento soplara tan fuerte.",
+   "fr": "Je doutais que le vent ait soufflé fort."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Wiatr wiał całą noc.",
+     "en": "The wind blew all night.",
+     "es": "El viento sopló toda la noche.",
+     "fr": "Le vent souffla toute la nuit."
+    }
+   ],
    "PRES": [
     {
      "en": "The wind blows hard on the water.",
@@ -428,6 +515,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Wiatr wiał całą noc.",
+     "en": "The wind blew all night.",
+     "es": "El viento sopló toda la noche.",
+     "fr": "Le vent souffla toute la nuit."
+    }
+   ],
    "PRES": [
     {
      "es": "El viento sopla fuerte sobre el agua.",
@@ -449,7 +544,21 @@
      "es": "Sin embargo, el sábado amaneció con una brisa suave y un cielo azul."
     }
    ],
+   "PAST": [
+    {
+     "pl": "Dziś wiatr wiał bardzo mocno.",
+     "en": "The wind has blown very hard today.",
+     "es": "Hoy el viento ha soplado muy fuerte.",
+     "fr": "Aujourd'hui, le vent a soufflé très fort."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Teraz wiatr wieje mocniej.",
+     "en": "The wind is blowing harder now.",
+     "es": "El viento está soplando más fuerte ahora.",
+     "fr": "Le vent souffle plus fort maintenant."
+    },
     {
      "fr": "Le vent souffle fort sur l'eau.",
      "pl": "Wiatr mocno wieje nad wodą.",
@@ -465,30 +574,145 @@
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "away": {
+    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
+    "es": "lejos",
+    "fr": "loin"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "blow": {
+    "pl": "uderzenie",
+    "es": "golpe",
+    "fr": "coup"
    },
    "blows": {
     "pl": "wieje",
     "es": "sopla",
     "fr": "souffle"
    },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "doubted": {
+    "pl": "wątpił",
+    "es": "había dudado",
+    "fr": "doutait"
+   },
    "gently": {
     "pl": "delikatnie",
     "es": "suavemente",
     "fr": "doucement"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
    },
    "hard": {
     "pl": "mocno",
     "es": "duro",
     "fr": "dur"
    },
+   "harder": {
+    "pl": "trudniejsza",
+    "es": "más dura",
+    "fr": "plus difficile"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "hat": {
+    "pl": "kapelusz",
+    "es": "sombrero",
+    "fr": "chapeau"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "less": {
+    "pl": "mniej",
+    "es": "menos",
+    "fr": "moins"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "needs": {
+    "pl": "potrzebuje",
+    "es": "necesita",
+    "fr": "avoir besoin de"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "on": {
     "pl": "na",
     "es": "en",
     "fr": "sur"
+   },
+   "rain": {
+    "pl": "deszcz",
+    "es": "lluvia",
+    "fr": "pluie"
    },
    "road": {
     "pl": "droga",
@@ -500,6 +724,21 @@
     "es": "brilla",
     "fr": "brille"
    },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "soon": {
+    "pl": "wkrótce",
+    "es": "pronto",
+    "fr": "bientôt"
+   },
+   "storm": {
+    "pl": "burza",
+    "es": "tormenta",
+    "fr": "tempête"
+   },
    "sun": {
     "pl": "słońce",
     "es": "sol",
@@ -510,21 +749,92 @@
     "es": "artículo definido",
     "fr": "article défini"
    },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "too": {
+    "pl": "zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
    "water": {
     "pl": "woda",
     "es": "agua",
     "fr": "eau"
    },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
    "wind": {
     "pl": "wiatr",
     "es": "viento",
     "fr": "vent"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
    }
   },
   "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
    "agua": {
     "pl": "woda",
     "fr": "eau"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
    },
    "brilla": {
     "pl": "świeci",
@@ -534,6 +844,26 @@
     "pl": "droga",
     "fr": "route"
    },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "dudaba": {
+    "pl": "wahała się",
+    "fr": "hésitait"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
@@ -542,13 +872,77 @@
     "pl": "w",
     "fr": "dans"
    },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
    "fuerte": {
     "pl": "silny",
     "fr": "fort"
    },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
+   },
+   "lluvia": {
+    "pl": "deszcz",
+    "fr": "pluie"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "menos": {
+    "pl": "mniej",
+    "fr": "moins"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "necesario": {
+    "pl": "konieczne",
+    "fr": "nécessaire"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
    },
    "sobre": {
     "pl": "o",
@@ -558,6 +952,10 @@
     "pl": "słońce",
     "fr": "soleil"
    },
+   "sombrero": {
+    "pl": "kapelusz",
+    "fr": "chapeau"
+   },
    "sopla": {
     "pl": "wieje",
     "fr": "souffle"
@@ -565,6 +963,30 @@
    "suavemente": {
     "pl": "łagodnie, delikatnie",
     "fr": "doucement"
+   },
+   "también": {
+    "pl": "też",
+    "fr": "aussi"
+   },
+   "tan": {
+    "pl": "tak",
+    "fr": "si, tellement"
+   },
+   "toda": {
+    "pl": "cała",
+    "fr": "toute"
+   },
+   "todo": {
+    "pl": "wszystko",
+    "fr": "tout"
+   },
+   "tormenta": {
+    "pl": "burza",
+    "fr": "orage"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
    },
    "viento": {
     "pl": "wiatr",
@@ -576,6 +998,46 @@
    }
   },
   "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ait": {
+    "pl": "ma (tryb łączący)",
+    "es": "haya (subjuntivo)"
+   },
+   "arrivés": {
+    "pl": "przyjechali",
+    "es": "llegaron"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "aussi": {
+    "pl": "też",
+    "es": "también"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
+   },
    "bleu": {
     "pl": "niebieski",
     "es": "azul"
@@ -588,9 +1050,17 @@
     "pl": "bryza",
     "es": "brisa"
    },
+   "chapeau": {
+    "pl": "kapelusz",
+    "es": "sombrero"
+   },
    "ciel": {
     "pl": "niebo",
     "es": "cielo"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
    },
    "douce": {
     "pl": "miękka",
@@ -604,9 +1074,29 @@
     "pl": "i",
     "es": "y"
    },
+   "faut": {
+    "pl": "trzeba (il faut)",
+    "es": "hay que (il faut)"
+   },
    "fort": {
     "pl": "głośno",
     "es": "fuerte"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "journée": {
+    "pl": "dzień",
+    "es": "día (entero)"
    },
    "l'eau": {
     "pl": "woda",
@@ -620,13 +1110,49 @@
     "pl": "rodzajnik określony",
     "es": "artículo determinado"
    },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
    "matin": {
     "pl": "ranek",
     "es": "mañana"
    },
+   "moins": {
+    "pl": "mniej",
+    "es": "menos"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nuit": {
+    "pl": "noc",
+    "es": "noche"
+   },
    "néanmoins": {
     "pl": "jednak, mimo to",
     "es": "sin embargo"
+   },
+   "pluie": {
+    "pl": "deszcz",
+    "es": "lluvia"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
    },
    "route": {
     "pl": "droga",
@@ -639,6 +1165,10 @@
    "soleil": {
     "pl": "słońce",
     "es": "sol"
+   },
+   "sommes": {
+    "pl": "są (my)",
+    "es": "estamos (nosotros)"
    },
    "soufflait": {
     "pl": "wiała",
@@ -656,6 +1186,18 @@
     "pl": "na",
     "es": "sobre"
    },
+   "tempête": {
+    "pl": "burza",
+    "es": "tormenta"
+   },
+   "toute": {
+    "pl": "cała",
+    "es": "toda"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
    "un": {
     "pl": "rodzajnik nieokreślony",
     "es": "artículo indefinido"
@@ -663,6 +1205,10 @@
    "une": {
     "pl": "rodzajnik nieokreślony (żeński)",
     "es": "artículo indefinido (femenino)"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
    },
    "vent": {
     "pl": "wiatr",
@@ -690,12 +1236,12 @@
    "are blowing": "en/tts/2bdebe6ac17e.m4a",
    "The wind blows hard on the water.": "en/tts/44c67e5ebbfa.m4a",
    "On the road, the wind blows gently and the sun shines.": "en/tts/f4c284c1011e.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
    "gently": "en/tts/f2bbd5ae8b2a.m4a",
    "hard": "en/tts/11a65eb375eb.m4a",
-   "shines": "en/tts/1457c6c92191.m4a",
-   "and": "en/tts/9ecdfd42716c.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "road": "en/tts/a87c243c9ccb.m4a",
+   "shines": "en/tts/1457c6c92191.m4a",
    "sun": "en/tts/8e0c0e5672d5.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "water": "en/tts/7508ef12b723.m4a",
@@ -729,7 +1275,6 @@
    "soplaran": "es/tts/e725a9fdc266.m4a",
    "El viento sopla fuerte sobre el agua.": "es/tts/a941aeb3cb07.m4a",
    "En la carretera, el viento sopla suavemente y el sol brilla.": "es/tts/dc14ec53155f.m4a",
-   "suavemente": "es/tts/462c139e22c2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
    "brilla": "es/tts/edae63aceec5.m4a",
    "carretera": "es/tts/bd11d021d2c5.m4a",
@@ -739,6 +1284,7 @@
    "la": "es/tts/9416d4f35ecb.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
    "sol": "es/tts/e94776c34dea.m4a",
+   "suavemente": "es/tts/462c139e22c2.m4a",
    "viento": "es/tts/32325a87c885.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
@@ -769,19 +1315,19 @@
    "Néanmoins, samedi matin, une brise douce soufflait sous un ciel bleu.": "fr/tts/ae43e1a7a2fd.m4a",
    "Le vent souffle fort sur l'eau.": "fr/tts/70cd59df610e.m4a",
    "Sur la route, le vent souffle doucement et le soleil brille.": "fr/tts/74952cf1cac9.m4a",
-   "brise": "fr/tts/d4d8208f8fe6.m4a",
-   "ciel": "fr/tts/546c3c47f0af.m4a",
-   "doucement": "fr/tts/ed4a50ab4c87.m4a",
-   "néanmoins": "fr/tts/f3c1232c3073.m4a",
    "bleu": "fr/tts/91ac19d74ae3.m4a",
    "brille": "fr/tts/da4c93538e26.m4a",
+   "brise": "fr/tts/d4d8208f8fe6.m4a",
+   "ciel": "fr/tts/546c3c47f0af.m4a",
    "douce": "fr/tts/e373a64ccb79.m4a",
+   "doucement": "fr/tts/ed4a50ab4c87.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "fort": "fr/tts/62a0f0654db2.m4a",
    "l'eau": "fr/tts/b83e80c4e894.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "matin": "fr/tts/318824213110.m4a",
+   "néanmoins": "fr/tts/f3c1232c3073.m4a",
    "route": "fr/tts/845e2a975cfc.m4a",
    "samedi": "fr/tts/8653a4c2033e.m4a",
    "soleil": "fr/tts/4d9f75e716da.m4a",

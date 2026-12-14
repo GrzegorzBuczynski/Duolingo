@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oszczędziliście dużo, zanim otworzyliście sklep.",
+   "en": "You had saved a lot before you opened the shop.",
+   "es": "Habíais ahorrado mucho antes de abrir la tienda.",
+   "fr": "Vous aviez économisé beaucoup avant d'ouvrir le magasin."
+  },
+  "LIT": {
+   "pl": "Stary rybak zaoszczędził i kupił małą łódkę.",
+   "en": "The old fisherman saved and bought a little boat.",
+   "es": "El viejo pescador ahorró y compró un barquito.",
+   "fr": "Le vieux pêcheur économisa et acheta une petite barque."
+  },
+  "IMPF": {
+   "pl": "Ona oszczędzała na wakacje przez cały rok.",
+   "en": "She was saving for the holiday all year.",
+   "es": "Ella ahorraba para las vacaciones todo el año.",
+   "fr": "Elle économisait pour les vacances toute l'année."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku oszczędziłeś sto euro.",
+   "en": "Last year you saved one hundred euros.",
+   "es": "El año pasado ahorraste cien euros.",
+   "fr": "L'année dernière, tu as économisé cent euros."
+  },
+  "PERF": {
+   "pl": "Oni już oszczędzili tysiąc euro.",
+   "en": "They have already saved a thousand euros.",
+   "es": "Ya han ahorrado mil euros.",
+   "fr": "Ils ont déjà économisé mille euros."
+  },
+  "PRES": {
+   "pl": "Oszczędzamy co miesiąc trochę pieniędzy.",
+   "en": "We save a little money every month.",
+   "es": "Ahorramos un poco de dinero cada mes.",
+   "fr": "Nous économisons un peu d'argent chaque mois."
+  },
+  "CONT": {
+   "pl": "Teraz oszczędzam na nowy rower.",
+   "en": "I am saving for a new bike now.",
+   "es": "Ahora estoy ahorrando para una bici nueva.",
+   "fr": "Je suis en train d'économiser pour un nouveau vélo."
+  },
+  "NEAR": {
+   "pl": "Ona zamierza oszczędzać na nowe buty.",
+   "en": "She is going to save for new shoes.",
+   "es": "Ella va a ahorrar para zapatos nuevos.",
+   "fr": "Elle va économiser pour de nouvelles chaussures."
+  },
+  "FUT": {
+   "pl": "W ciągu roku oszczędzisz wystarczająco.",
+   "en": "You will save enough in a year.",
+   "es": "Ahorrarás lo suficiente en un año.",
+   "fr": "Tu économiseras assez en un an."
+  },
+  "COND": {
+   "pl": "Oszczędzałbym więcej, gdybym miał lepszą pracę.",
+   "en": "I would save more if I had a better job.",
+   "es": "Ahorraría más si tuviera un trabajo mejor.",
+   "fr": "J'économiserais plus si j'avais un meilleur travail."
+  },
+  "COND2": {
+   "pl": "Oszczędzilibyśmy więcej, ale wydaliśmy wszystko.",
+   "en": "We would have saved more, but we spent everything.",
+   "es": "Habríamos ahorrado más, pero lo gastamos todo.",
+   "fr": "Nous aurions économisé plus, mais nous avons tout dépensé."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby on oszczędzał więcej pieniędzy.",
+   "en": "I want him to save more money.",
+   "es": "Quiero que él ahorre más dinero.",
+   "fr": "Je veux qu'il économise plus d'argent."
+  },
+  "SUBJ2": {
+   "pl": "To było konieczne, że oszczędzaliśmy co miesiąc.",
+   "en": "It was necessary that we saved money every month.",
+   "es": "Era necesario que ahorráramos dinero cada mes.",
+   "fr": "Il était nécessaire que nous ayons économisé de l'argent chaque mois."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Stary rybak zaoszczędził i kupił małą łódkę.",
+     "en": "The old fisherman saved and bought a little boat.",
+     "es": "El viejo pescador ahorró y compró un barquito.",
+     "fr": "Le vieux pêcheur économisa et acheta une petite barque."
+    }
+   ],
    "PRES": [
     {
      "en": "Luckily, the software saves the folders automatically.",
@@ -434,6 +521,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Stary rybak zaoszczędził i kupił małą łódkę.",
+     "en": "The old fisherman saved and bought a little boat.",
+     "es": "El viejo pescador ahorró y compró un barquito.",
+     "fr": "Le vieux pêcheur économisa et acheta une petite barque."
+    }
+   ],
    "PRES": [
     {
      "es": "Cada mes ahorra la mayor parte de su paga para una guitarra nueva.",
@@ -442,7 +537,16 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Oni już oszczędzili tysiąc euro.",
+     "en": "They have already saved a thousand euros.",
+     "es": "Ya han ahorrado mil euros.",
+     "fr": "Ils ont déjà économisé mille euros."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
@@ -450,6 +554,26 @@
     "pl": "nieokreślony rodzajnik",
     "es": "artículo indefinido",
     "fr": "article indéfini"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
    },
    "automatically": {
     "pl": "automatycznie",
@@ -466,15 +590,65 @@
     "es": "playa",
     "fr": "plage"
    },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "better": {
+    "pl": "lepiej",
+    "es": "mejor",
+    "fr": "mieux"
+   },
+   "bike": {
+    "pl": "rower",
+    "es": "bicicleta",
+    "fr": "vélo"
+   },
+   "boat": {
+    "pl": "łódź",
+    "es": "barco",
+    "fr": "bateau"
+   },
+   "bought": {
+    "pl": "kupił",
+    "es": "compró",
+    "fr": "a acheté"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
    "danger": {
     "pl": "niebezpieczeństwo",
     "es": "peligro",
     "fr": "danger"
    },
+   "enough": {
+    "pl": "wystarczająco",
+    "es": "suficiente",
+    "fr": "assez"
+   },
+   "euros": {
+    "pl": "euro",
+    "es": "euros",
+    "fr": "euros"
+   },
    "every": {
     "pl": "każdy",
     "es": "cada",
     "fr": "chaque"
+   },
+   "everything": {
+    "pl": "wszystko",
+    "es": "todo",
+    "fr": "tout"
+   },
+   "fisherman": {
+    "pl": "rybak",
+    "es": "pescador",
+    "fr": "pêcheur"
    },
    "folders": {
     "pl": "foldery",
@@ -486,25 +660,100 @@
     "es": "para",
     "fr": "pour"
    },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
    "guitar": {
     "pl": "gitara",
     "es": "guitarra",
     "fr": "guitare"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
    "his": {
     "pl": "jego",
     "es": "su",
     "fr": "son"
    },
+   "holiday": {
+    "pl": "wakacje",
+    "es": "vacaciones",
+    "fr": "vacances"
+   },
+   "hundred": {
+    "pl": "sto",
+    "es": "cien",
+    "fr": "cent"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "job": {
+    "pl": "praca",
+    "es": "trabajo",
+    "fr": "travail"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
    "lives": {
     "pl": "mieszka",
     "es": "vive",
     "fr": "habite"
+   },
+   "lot": {
+    "pl": "dużo (a lot of)",
+    "es": "mucho (a lot)",
+    "fr": "beaucoup (a lot of)"
    },
    "luckily": {
     "pl": "na szczęście",
@@ -521,45 +770,105 @@
     "es": "mes",
     "fr": "mois"
    },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
    "most": {
     "pl": "najbardziej",
     "es": "más",
     "fr": "le plus"
+   },
+   "necessary": {
+    "pl": "konieczne",
+    "es": "necesario",
+    "fr": "nécessaire"
    },
    "new": {
     "pl": "nowy",
     "es": "nuevo",
     "fr": "nouveau"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "of": {
     "pl": "o",
     "es": "de",
     "fr": "de"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
    },
    "on": {
     "pl": "na",
     "es": "en",
     "fr": "sur"
    },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "opened": {
+    "pl": "otworzył",
+    "es": "abrió",
+    "fr": "a ouvert"
+   },
    "pocket": {
     "pl": "kieszeń",
     "es": "bolsillo",
     "fr": "poche"
+   },
+   "save": {
+    "pl": "uratować",
+    "es": "salvar",
+    "fr": "sauver"
+   },
+   "saved": {
+    "pl": "uratowany",
+    "es": "salvado",
+    "fr": "sauvé"
    },
    "saves": {
     "pl": "zapisywać",
     "es": "guardar",
     "fr": "enregistre (sauvegarder)"
    },
+   "saving": {
+    "pl": "zapisaniu",
+    "es": "guardar",
+    "fr": "avoir enregistré"
+   },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "shoes": {
+    "pl": "buty",
+    "es": "zapatos",
+    "fr": "chaussures"
+   },
+   "shop": {
+    "pl": "sklep",
+    "es": "tienda",
+    "fr": "magasin"
+   },
    "software": {
     "pl": "oprogramowanie",
     "es": "software",
     "fr": "logiciel"
+   },
+   "spent": {
+    "pl": "spędził",
+    "es": "pasó",
+    "fr": "passait"
    },
    "that": {
     "pl": "że",
@@ -571,44 +880,198 @@
     "es": "artículo definido",
     "fr": "article défini"
    },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "thousand": {
+    "pl": "tysiąc",
+    "es": "mil",
+    "fr": "mille"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
    "understood": {
     "pl": "zrozumiał",
     "es": "comprendió",
     "fr": "a compris"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "année"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "abrir": {
+    "pl": "otworzyć",
+    "fr": "ouvrir"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
    "ahorra": {
     "pl": "odkłada (oszczędza)",
     "fr": "épargne (économise)"
+   },
+   "ahorrado": {
+    "pl": "odłożyła (había ahorrado)",
+    "fr": "économisé (había ahorrado)"
+   },
+   "ahorrando": {
+    "pl": "oszczędzając",
+    "fr": "économisant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "année"
+   },
+   "bici": {
+    "pl": "rower",
+    "fr": "vélo"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
+   "cien": {
+    "pl": "sto",
+    "fr": "cent"
+   },
+   "compró": {
+    "pl": "kupił",
+    "fr": "a acheté"
+   },
    "de": {
     "pl": "z",
     "fr": "de"
+   },
+   "dinero": {
+    "pl": "pieniądze",
+    "fr": "argent"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "estoy": {
+    "pl": "jestem (z estar)",
+    "fr": "je suis (avec estar)"
+   },
+   "euros": {
+    "pl": "euro",
+    "fr": "euros"
    },
    "guitarra": {
     "pl": "gitara",
     "fr": "guitare"
    },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
    },
    "mayor": {
     "pl": "starszy",
     "fr": "plus grande"
    },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
+   },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
+   "mil": {
+    "pl": "tysiąc",
+    "fr": "mille"
+   },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "necesario": {
+    "pl": "konieczne",
+    "fr": "nécessaire"
+   },
    "nueva": {
     "pl": "nowa",
     "fr": "nouvelle"
+   },
+   "nuevos": {
+    "pl": "nowe",
+    "fr": "nouveaux"
    },
    "paga": {
     "pl": "płaci",
@@ -622,16 +1085,345 @@
     "pl": "część",
     "fr": "partie"
    },
+   "pasado": {
+    "pl": "zeszły",
+    "fr": "dernier"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pescador": {
+    "pl": "rybak",
+    "fr": "pêcheur"
+   },
+   "poco": {
+    "pl": "trochę",
+    "fr": "un peu"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
    "su": {
     "pl": "jego",
     "fr": "son, sa"
    },
+   "suficiente": {
+    "pl": "wystarczająco",
+    "fr": "suffisant"
+   },
+   "tienda": {
+    "pl": "sklep",
+    "fr": "magasin"
+   },
+   "todo": {
+    "pl": "wszystko",
+    "fr": "tout"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   },
+   "tuviera": {
+    "pl": "miał (tryb łączący)",
+    "fr": "avait (subjonctif imparfait)"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
    "una": {
     "pl": "rodzajnik nieokreślony",
     "fr": "une"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
+   },
+   "vacaciones": {
+    "pl": "wakacje",
+    "fr": "vacances"
+   },
+   "viejo": {
+    "pl": "stary",
+    "fr": "vieux"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "zapatos": {
+    "pl": "buty",
+    "fr": "chaussures"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
    }
   },
-  "fr": {}
+  "fr": {
+   "acheta": {
+    "pl": "kupiła (acheter)",
+    "es": "compró (acheter)"
+   },
+   "an": {
+    "pl": "rok",
+    "es": "año"
+   },
+   "as": {
+    "pl": "masz (avoir)",
+    "es": "tienes (avoir)"
+   },
+   "assez": {
+    "pl": "dość",
+    "es": "bastante"
+   },
+   "aurions": {
+    "pl": "aurions invité – zaprosilibyśmy",
+    "es": "habríamos (aurions invité – habríamos invitado)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "cent": {
+    "pl": "sto",
+    "es": "cien"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "chaussures": {
+    "pl": "buty",
+    "es": "zapatos"
+   },
+   "d'argent": {
+    "pl": "pieniędzy",
+    "es": "dinero"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia",
+    "es": "última"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "dépensé": {
+    "pl": "dépenser – wydane",
+    "es": "dépenser – gastado"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "euros": {
+    "pl": "euro",
+    "es": "euros"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'avais": {
+    "pl": "miałam",
+    "es": "tenía"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok",
+    "es": "el año"
+   },
+   "l'argent": {
+    "pl": "pieniądze",
+    "es": "el dinero"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "meilleur": {
+    "pl": "najlepszy",
+    "es": "mejor"
+   },
+   "mille": {
+    "pl": "tysiąc",
+    "es": "mil"
+   },
+   "mois": {
+    "pl": "miesiąc",
+    "es": "mes"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveau": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "nouvelles": {
+    "pl": "nowe",
+    "es": "nuevas"
+   },
+   "nécessaire": {
+    "pl": "konieczny",
+    "es": "necesario"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "peu": {
+    "pl": "mało",
+    "es": "poco"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "pêcheur": {
+    "pl": "rybak",
+    "es": "pescador"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "toute": {
+    "pl": "cała",
+    "es": "toda"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "travail": {
+    "pl": "praca",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "vacances": {
+    "pl": "wakacje",
+    "es": "vacaciones"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bicicleta"
+   },
+   "économisait": {
+    "pl": "odkładał, oszczędzał",
+    "es": "ahorraba"
+   },
+   "économise": {
+    "pl": "odkłada, oszczędza",
+    "es": "ahorra"
+   },
+   "économisé": {
+    "pl": "odłożone",
+    "es": "ahorrado"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -656,28 +1448,28 @@
    "Luckily, the software saves the folders automatically.": "en/tts/0899f1c977d1.m4a",
    "Every month he saves most of his pocket money for a new guitar.": "en/tts/1bffe2f0e2e0.m4a",
    "On the beach she understood that awareness of danger saves lives.": "en/tts/c7e1d70c6824.m4a",
+   "a": "en/tts/714d685ab288.m4a",
    "automatically": "en/tts/6544112ab62e.m4a",
    "awareness": "en/tts/943c1d8dbb80.m4a",
    "beach": "en/tts/bcc433191195.m4a",
    "danger": "en/tts/d40edfbe44cb.m4a",
-   "folders": "en/tts/c2b9353b26bd.m4a",
-   "guitar": "en/tts/6a2181947ffc.m4a",
-   "luckily": "en/tts/ce24eb7b2849.m4a",
-   "month": "en/tts/9ed7d9091ba2.m4a",
-   "most": "en/tts/72256237a3bf.m4a",
-   "new": "en/tts/e46a6c60c331.m4a",
-   "software": "en/tts/2eabad494942.m4a",
-   "a": "en/tts/714d685ab288.m4a",
    "every": "en/tts/211066daa8aa.m4a",
+   "folders": "en/tts/c2b9353b26bd.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "guitar": "en/tts/6a2181947ffc.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
    "lives": "en/tts/8bb67e096469.m4a",
+   "luckily": "en/tts/ce24eb7b2849.m4a",
    "money": "en/tts/903cf8866804.m4a",
+   "month": "en/tts/9ed7d9091ba2.m4a",
+   "most": "en/tts/72256237a3bf.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "pocket": "en/tts/fbe348c825a9.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "software": "en/tts/2eabad494942.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "understood": "en/tts/70289e82643d.m4a"
@@ -750,16 +1542,16 @@
    "ahorrarais": "es/tts/baed9315ebeb.m4a",
    "ahorraran": "es/tts/f4c5e79e72b1.m4a",
    "Cada mes ahorra la mayor parte de su paga para una guitarra nueva.": "es/tts/a45b04506bb7.m4a",
-   "guitarra": "es/tts/58b56be6f071.m4a",
-   "mayor": "es/tts/6ba63c23d792.m4a",
-   "parte": "es/tts/d5b14290e5e3.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "guitarra": "es/tts/58b56be6f071.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "mayor": "es/tts/6ba63c23d792.m4a",
    "mes": "es/tts/1a17ebc4a349.m4a",
    "nueva": "es/tts/62c72fbb11b2.m4a",
    "paga": "es/tts/fd0e9215d8ab.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "parte": "es/tts/d5b14290e5e3.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "una": "es/tts/1d958126de4a.m4a"
   },

@@ -385,10 +385,100 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy przyjechaliśmy, jej syn już się urodził.",
+   "en": "When we arrived, her son had already been born.",
+   "es": "Cuando llegamos, su hijo ya había nacido.",
+   "fr": "Quand nous sommes arrivés, son fils était déjà né."
+  },
+  "LIT": {
+   "pl": "Pewnego letniego dnia urodziła się dziewczynka.",
+   "en": "One summer day, a little girl was born.",
+   "es": "Un día de verano nació una niña.",
+   "fr": "Une petite fille naquit un jour d'été."
+  },
+  "IMPF": {
+   "pl": "Kiedyś ludzie rodzili się w domu.",
+   "en": "In those days, people were born at home.",
+   "es": "Antes, la gente nacía en casa.",
+   "fr": "Autrefois, les gens naissaient à la maison."
+  },
+  "PAST": {
+   "pl": "Urodziłem się w 2000 roku.",
+   "en": "I was born in 2000.",
+   "es": "Nací en el año 2000.",
+   "fr": "Je suis né en 2000."
+  },
+  "PERF": {
+   "pl": "Dzisiaj urodziło nam się dziecko!",
+   "en": "Our baby has been born today!",
+   "es": "¡Hoy ha nacido nuestro bebé!",
+   "fr": "Notre bébé est né aujourd'hui !"
+  },
+  "PRES": {
+   "pl": "Nie pamiętasz dnia, w którym się rodzisz.",
+   "en": "You do not remember the day you are born.",
+   "es": "No recuerdas el día en que naces.",
+   "fr": "Tu ne te souviens pas du jour où tu nais."
+  },
+  "NEAR": {
+   "pl": "Nasze dziecko wkrótce się urodzi.",
+   "en": "Our baby is going to be born soon.",
+   "es": "Nuestro bebé va a nacer pronto.",
+   "fr": "Notre bébé va naître bientôt."
+  },
+  "FUT": {
+   "pl": "Twoje dziecko urodzi się wiosną.",
+   "en": "Your baby will be born in spring.",
+   "es": "Tu bebé nacerá en primavera.",
+   "fr": "Ton bébé naîtra au printemps."
+  },
+  "COND": {
+   "pl": "Gdybym mógł wybierać, urodziłbym się w Hiszpanii.",
+   "en": "If I could choose, I would be born in Spain.",
+   "es": "Si pudiera elegir, nacería en España.",
+   "fr": "Si je pouvais choisir, je naîtrais en Espagne."
+  },
+  "COND2": {
+   "pl": "Gdyby zostali, urodziłaby się w Rzymie.",
+   "en": "If they had stayed, she would have been born in Rome.",
+   "es": "Si se hubieran quedado, habría nacido en Roma.",
+   "fr": "S'ils étaient restés, elle serait née à Rome."
+  },
+  "SUBJ": {
+   "pl": "Ważne jest, żeby dziecko urodziło się w szpitalu.",
+   "en": "It is important that the baby is born in the hospital.",
+   "es": "Es importante que el bebé nazca en el hospital.",
+   "fr": "Il est important que le bébé naisse à l'hôpital."
+  },
+  "SUBJ2": {
+   "pl": "Wątpię, żeby urodziła się w tej wiosce.",
+   "en": "I doubt she was born in that village.",
+   "es": "Dudo que naciera en ese pueblo.",
+   "fr": "Je doute qu'elle soit née dans ce village."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Pewnego letniego dnia urodziła się dziewczynka.",
+     "en": "One summer day, a little girl was born.",
+     "es": "Un día de verano nació una niña.",
+     "fr": "Une petite fille naquit un jour d'été."
+    }
+   ]
+  },
   "es": {
+   "PAST": [
+    {
+     "pl": "Pewnego letniego dnia urodziła się dziewczynka.",
+     "en": "One summer day, a little girl was born.",
+     "es": "Un día de verano nació una niña.",
+     "fr": "Une petite fille naquit un jour d'été."
+    }
+   ],
    "NEAR": [
     {
      "es": "Ella viene a ayudar, porque el bebé va a nacer.",
@@ -398,6 +488,14 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj urodziło nam się dziecko!",
+     "en": "Our baby has been born today!",
+     "es": "¡Hoy ha nacido nuestro bebé!",
+     "fr": "Notre bébé est né aujourd'hui !"
+    }
+   ],
    "NEAR": [
     {
      "fr": "Elle vient aider, car le bébé va naître.",
@@ -408,49 +506,515 @@
   }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "baby": {
+    "pl": "niemowlę, dziecko",
+    "es": "el bebé",
+    "fr": "bébé"
+   },
+   "be": {
+    "pl": "być",
+    "es": "ser",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "był",
+    "es": "sido",
+    "fr": "été"
+   },
+   "born": {
+    "pl": "rodzi się",
+    "es": "nacido",
+    "fr": "naissait"
+   },
+   "choose": {
+    "pl": "wybrać",
+    "es": "elegir",
+    "fr": "choisir"
+   },
+   "could": {
+    "pl": "mógł",
+    "es": "podía",
+    "fr": "pouvait"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "days": {
+    "pl": "dni",
+    "es": "días",
+    "fr": "jours"
+   },
+   "do": {
+    "pl": "zrobić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "doubt": {
+    "pl": "wątpliwość",
+    "es": "duda",
+    "fr": "le doute"
+   },
+   "girl": {
+    "pl": "dziewczynka",
+    "es": "chica",
+    "fr": "fille"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "hospital": {
+    "pl": "szpital",
+    "es": "hospital",
+    "fr": "hôpital"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "our": {
+    "pl": "nasze",
+    "es": "nuestro",
+    "fr": "notre"
+   },
+   "people": {
+    "pl": "ludzie",
+    "es": "la gente",
+    "fr": "gens"
+   },
+   "remember": {
+    "pl": "zapamięta",
+    "es": "recordar",
+    "fr": "se souvenir de"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "son": {
+    "pl": "syn",
+    "es": "hijo",
+    "fr": "fils"
+   },
+   "soon": {
+    "pl": "wkrótce",
+    "es": "pronto",
+    "fr": "bientôt"
+   },
+   "spain": {
+    "pl": "Hiszpania",
+    "es": "España",
+    "fr": "l'Espagne"
+   },
+   "spring": {
+    "pl": "wiosna",
+    "es": "primavera",
+    "fr": "printemps"
+   },
+   "stayed": {
+    "pl": "została",
+    "es": "se quedó",
+    "fr": "est resté"
+   },
+   "summer": {
+    "pl": "lato",
+    "es": "verano",
+    "fr": "été"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "those": {
+    "pl": "te",
+    "es": "aquellos",
+    "fr": "ces"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo",
+    "fr": "village"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   },
+   "your": {
+    "pl": "twoje",
+    "es": "tu",
+    "fr": "tes"
+   }
+  },
   "es": {
    "a": {
     "pl": "do",
     "fr": "à"
    },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
    "ayudar": {
     "pl": "pomagać",
     "fr": "aider"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "année"
    },
    "bebé": {
     "pl": "niemowlę, dziecko",
     "fr": "bébé"
    },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
+   },
+   "elegir": {
+    "pl": "wybrać",
+    "fr": "choisir"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "ese": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "españa": {
+    "pl": "Hiszpania",
+    "fr": "Espagne"
+   },
+   "gente": {
+    "pl": "ludzie",
+    "fr": "gens"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "hijo": {
+    "pl": "syn",
+    "fr": "fils"
+   },
+   "hospital": {
+    "pl": "szpital",
+    "fr": "hôpital"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "hubieran": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
    "nacer": {
     "pl": "urodzić się",
     "fr": "naître"
+   },
+   "nacido": {
+    "pl": "narodził się",
+    "fr": "née (était née)"
+   },
+   "nacía": {
+    "pl": "rodzi się (nacer)",
+    "fr": "naissait (nacer)"
+   },
+   "niña": {
+    "pl": "dziewczynka",
+    "fr": "enfant"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "nuestro": {
+    "pl": "nasz",
+    "fr": "notre"
    },
    "porque": {
     "pl": "ponieważ",
     "fr": "parce que"
    },
+   "primavera": {
+    "pl": "wiosna",
+    "fr": "printemps"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "pudiera": {
+    "pl": "mogło (podjuntor poder)",
+    "fr": "puisse (subjonctif de poder)"
+   },
+   "pueblo": {
+    "pl": "miasteczko",
+    "fr": "village"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "quedado": {
+    "pl": "zostać (zawieruszyć się, zostać gdzieś)",
+    "fr": "rester (être resté quelque part)"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tu": {
+    "pl": "twoje",
+    "fr": "ton, ta"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
    "va": {
     "pl": "idzie",
     "fr": "va (aller)"
    },
+   "verano": {
+    "pl": "lato",
+    "fr": "été"
+   },
    "viene": {
     "pl": "przychodzi (venir)",
     "fr": "vient (venir)"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
    }
   },
   "fr": {
    "aider": {
     "pl": "pomagać",
     "es": "ayudar"
+   },
+   "arrivés": {
+    "pl": "przyjechali",
+    "es": "llegaron"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "autrefois": {
+    "pl": "kiedyś",
+    "es": "antiguamente, antes"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
    },
    "bébé": {
     "pl": "dziecko, niemowlę",
@@ -460,17 +1024,197 @@
     "pl": "ponieważ",
     "es": "porque"
    },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "choisir": {
+    "pl": "wybrać",
+    "es": "elegir"
+   },
+   "d'été": {
+    "pl": "letni",
+    "es": "de verano (de + été)"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "doute": {
+    "pl": "wątpliwość",
+    "es": "duda"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
    "elle": {
     "pl": "ona",
     "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "fille": {
+    "pl": "dziewczyna",
+    "es": "hija"
+   },
+   "fils": {
+    "pl": "syn",
+    "es": "hijo"
+   },
+   "gens": {
+    "pl": "ludzie",
+    "es": "gente"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "l'hôpital": {
+    "pl": "szpital",
+    "es": "el hospital"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
    },
    "le": {
     "pl": "rodzajnik określony",
     "es": "artículo determinado"
    },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
    "naître": {
     "pl": "urodzić się",
     "es": "nacer"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "né": {
+    "pl": "zrodzony",
+    "es": "nacido"
+   },
+   "née": {
+    "pl": "powstała (être né)",
+    "es": "nacida (être né)"
+   },
+   "où": {
+    "pl": "gdzie",
+    "es": "donde"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "printemps": {
+    "pl": "wiosna",
+    "es": "primavera"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "restés": {
+    "pl": "pozostały",
+    "es": "quedado / permanecido"
+   },
+   "s'ils": {
+    "pl": "gdyby oni",
+    "es": "si ellos (hubieran)"
+   },
+   "serait": {
+    "pl": "byłaby",
+    "es": "sería (condicional)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "soit": {
+    "pl": "jest (tryb łączący)",
+    "es": "sea (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "są (my)",
+    "es": "estamos (nosotros)"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "te": {
+    "pl": "się",
+    "es": "te"
+   },
+   "ton": {
+    "pl": "ton",
+    "es": "tono"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
    },
    "va": {
     "pl": "idzie",
@@ -479,6 +1223,22 @@
    "vient": {
     "pl": "przychodzi",
     "es": "viene"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "étaient": {
+    "pl": "były",
+    "es": "eran"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
    }
   }
  },
@@ -563,8 +1323,8 @@
    "nacierais": "es/tts/e2c130a625e5.m4a",
    "nacieran": "es/tts/c5553fc5e96f.m4a",
    "Ella viene a ayudar, porque el bebé va a nacer.": "es/tts/5d1a10526012.m4a",
-   "ayudar": "es/tts/3855c7591a90.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ayudar": "es/tts/3855c7591a90.m4a",
    "bebé": "es/tts/6d31c1807ed8.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
@@ -638,11 +1398,11 @@
    "Elle vient aider, car le bébé va naître.": "fr/tts/6ca8244ab62d.m4a",
    "aider": "fr/tts/75af02d0378a.m4a",
    "bébé": "fr/tts/02a3dbc10ad1.m4a",
-   "vient": "fr/tts/9fcf83b0d64a.m4a",
    "car": "fr/tts/f54f191431f7.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "va": "fr/tts/e869473c73e3.m4a"
+   "va": "fr/tts/e869473c73e3.m4a",
+   "vient": "fr/tts/9fcf83b0d64a.m4a"
   }
  }
 }

@@ -409,16 +409,713 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ubrali się, zanim przyszli goście.",
+   "en": "They had got dressed before the guests arrived.",
+   "es": "Se habían vestido antes de llegar los invitados.",
+   "fr": "Ils s'étaient habillés avant l'arrivée des invités."
+  },
+  "LIT": {
+   "pl": "Ubrała się szybko i wyszła.",
+   "en": "She got dressed quickly and left.",
+   "es": "Se vistió deprisa y salió.",
+   "fr": "Elle s'habilla vite et sortit."
+  },
+  "IMPF": {
+   "pl": "Ubieraliście się powoli tego ranka.",
+   "en": "You were getting dressed slowly that morning.",
+   "es": "Os vestíais despacio esa mañana.",
+   "fr": "Vous vous habilliez lentement ce matin-là."
+  },
+  "PAST": {
+   "pl": "Wczoraj ubrał się w pięć minut.",
+   "en": "He got dressed in five minutes yesterday.",
+   "es": "Ayer se vistió en cinco minutos.",
+   "fr": "Hier, il s'est habillé en cinq minutes."
+  },
+  "PERF": {
+   "pl": "Już się ubraliśmy.",
+   "en": "We have already got dressed.",
+   "es": "Ya nos hemos vestido.",
+   "fr": "Nous nous sommes déjà habillés."
+  },
+  "PRES": {
+   "pl": "Ubieram się szybko rano.",
+   "en": "I get dressed quickly in the morning.",
+   "es": "Me visto rápido por la mañana.",
+   "fr": "Je m'habille vite le matin."
+  },
+  "CONT": {
+   "pl": "Już się ubierasz?",
+   "en": "Are you getting dressed already?",
+   "es": "¿Ya te estás vistiendo?",
+   "fr": "Tu t'habilles déjà ?"
+  },
+  "NEAR": {
+   "pl": "Zaraz się ubiorę.",
+   "en": "I am going to get dressed now.",
+   "es": "Voy a vestirme ahora.",
+   "fr": "Je vais m'habiller tout de suite."
+  },
+  "FUT": {
+   "pl": "Jutro ubraszysz się szybko.",
+   "en": "You will get dressed quickly tomorrow.",
+   "es": "Te vestirás rápido mañana.",
+   "fr": "Tu t'habilleras vite demain."
+  },
+  "COND": {
+   "pl": "Zimą ubrałaby się cieplej.",
+   "en": "She would get dressed more warmly in winter.",
+   "es": "Se vestiría más abrigada en invierno.",
+   "fr": "Elle s'habillerait plus chaud en hiver."
+  },
+  "COND2": {
+   "pl": "Ubralibyśmy się wcześniej.",
+   "en": "We would have got dressed earlier.",
+   "es": "Nos habríamos vestido antes.",
+   "fr": "Nous nous serions habillés plus tôt."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś ładnie się ubrał.",
+   "en": "I want you to get dressed nicely.",
+   "es": "Quiero que te vistas elegante.",
+   "fr": "Je veux que tu t'habilles bien."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żeby się ubrał przed zdjęciem.",
+   "en": "It was important for him to get dressed before the photo.",
+   "es": "Era importante que se vistiera antes de la foto.",
+   "fr": "Il était important qu'il se soit habillé avant la photo."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Ubrała się szybko i wyszła.",
+     "en": "She got dressed quickly and left.",
+     "es": "Se vistió deprisa y salió.",
+     "fr": "Elle s'habilla vite et sortit."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Ubrała się szybko i wyszła.",
+     "en": "She got dressed quickly and left.",
+     "es": "Se vistió deprisa y salió.",
+     "fr": "Elle s'habilla vite et sortit."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Już się ubraliśmy.",
+     "en": "We have already got dressed.",
+     "es": "Ya nos hemos vestido.",
+     "fr": "Nous nous sommes déjà habillés."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Już się ubierasz?",
+     "en": "Are you getting dressed already?",
+     "es": "¿Ya te estás vistiendo?",
+     "fr": "Tu t'habilles déjà ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "dressed": {
+    "pl": "ubrany",
+    "es": "se vestía",
+    "fr": "s'habillait"
+   },
+   "earlier": {
+    "pl": "wcześniej",
+    "es": "antes",
+    "fr": "plus tôt"
+   },
+   "five": {
+    "pl": "pięć",
+    "es": "cinco",
+    "fr": "cinq"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "get": {
+    "pl": "dostają",
+    "es": "reciben",
+    "fr": "get hurt – se blesser"
+   },
+   "getting": {
+    "pl": "getting – stawać się (get distracted – dać się rozproszyć)",
+    "es": "getting – volverse (get distracted – distraerse)",
+    "fr": "getting – devenir (get distracted – se laisser distraire)"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "got": {
+    "pl": "dostał",
+    "es": "consiguió",
+    "fr": "a obtenu"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "left": {
+    "pl": "zostawił",
+    "es": "dejó",
+    "fr": "a quitté"
+   },
+   "minutes": {
+    "pl": "minut",
+    "es": "minutos",
+    "fr": "minutes"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "nicely": {
+    "pl": "ładnie",
+    "es": "bien",
+    "fr": "bien (joliment)"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "photo": {
+    "pl": "zdjęcie",
+    "es": "foto",
+    "fr": "photo"
+   },
+   "quickly": {
+    "pl": "szybko",
+    "es": "rápidamente",
+    "fr": "vite"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "warmly": {
+    "pl": "ciepło",
+    "es": "cálidamente",
+    "fr": "chaleureusement"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "winter": {
+    "pl": "zima",
+    "es": "invierno",
+    "fr": "hiver"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "cinco": {
+    "pl": "pięć",
+    "fr": "cinq"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "deprisa": {
+    "pl": "szybko",
+    "fr": "vite, rapidement"
+   },
+   "despacio": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "elegante": {
+    "pl": "elegancki",
+    "fr": "élégant"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "foto": {
+    "pl": "zdjęcie",
+    "fr": "photo"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "invierno": {
+    "pl": "zima",
+    "fr": "hiver"
+   },
+   "invitados": {
+    "pl": "goście",
+    "fr": "invités"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "llegar": {
+    "pl": "dotrzeć",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "minutos": {
+    "pl": "minuty",
+    "fr": "minutes"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "nos": {
+    "pl": "nam",
+    "fr": "nous"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "rápido": {
+    "pl": "szybko",
+    "fr": "vite"
+   },
+   "salió": {
+    "pl": "wyszedł",
+    "fr": "sortit"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "te": {
+    "pl": "cię",
+    "fr": "te"
+   },
+   "vestido": {
+    "pl": "sukienka",
+    "fr": "robe"
+   },
+   "vistas": {
+    "pl": "widoki",
+    "fr": "vues"
+   },
+   "visto": {
+    "pl": "widziany",
+    "fr": "vu (participe)"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
+  "fr": {
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "es": "bien"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaud": {
+    "pl": "ciepły",
+    "es": "caliente"
+   },
+   "cinq": {
+    "pl": "pięć",
+    "es": "cinco"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "habillé": {
+    "pl": "ubrany",
+    "es": "vestido"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "hiver": {
+    "pl": "zima",
+    "es": "invierno"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'arrivée": {
+    "pl": "pojawienia się (arrivée – przybycie)",
+    "es": "la llegada (jusqu'à l'arrivée de – hasta que llegó)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lentement": {
+    "pl": "powoli",
+    "es": "lentamente"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "matin-là": {
+    "pl": "tamtego ranka",
+    "es": "aquella mañana"
+   },
+   "minutes": {
+    "pl": "minuty",
+    "es": "minutos"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "photo": {
+    "pl": "zdjęcie",
+    "es": "foto"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "s'est": {
+    "pl": "się (czasownik zwrotny)",
+    "es": "se (verbo reflexivo)"
+   },
+   "s'étaient": {
+    "pl": "się (posiłkowy czasu zwrotnego)",
+    "es": "se (auxiliar del tiempo reflexivo)"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "soit": {
+    "pl": "jest (tryb łączący)",
+    "es": "sea (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "są (my)",
+    "es": "estamos (nosotros)"
+   },
+   "sortit": {
+    "pl": "wyszła",
+    "es": "salió"
+   },
+   "suite": {
+    "pl": "tout de suite – natychmiast",
+    "es": "tout de suite – enseguida"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vite": {
+    "pl": "szybko",
+    "es": "rápido"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {

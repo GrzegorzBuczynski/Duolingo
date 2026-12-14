@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wy zadzwoniliście do nas przed imprezą.",
+   "en": "You had phoned us before the party.",
+   "es": "Habíais llamado antes de la fiesta.",
+   "fr": "Vous aviez téléphoné avant la fête."
+  },
+  "LIT": {
+   "pl": "Wtedy zadzwonił do matki z miasta.",
+   "en": "Then he phoned his mother from the city.",
+   "es": "Entonces llamó a su madre desde la ciudad.",
+   "fr": "Alors il téléphona à sa mère depuis la ville."
+  },
+  "IMPF": {
+   "pl": "Dzwoniliśmy do mamy, gdy zgasło światło.",
+   "en": "We were phoning our mother when the lights went out.",
+   "es": "Llamábamos a mamá cuando se fue la luz.",
+   "fr": "Nous téléphonions à maman quand la lumière s'est éteinte."
+  },
+  "PAST": {
+   "pl": "Oni zadzwonili do nas wczoraj z Londynu.",
+   "en": "They phoned us from London yesterday.",
+   "es": "Ayer nos llamaron desde Londres.",
+   "fr": "Ils nous ont téléphoné de Londres hier."
+  },
+  "PERF": {
+   "pl": "Ona zadzwoniła już dziś do lekarza.",
+   "en": "She has already phoned the doctor today.",
+   "es": "Hoy ya ha llamado al médico.",
+   "fr": "Elle a déjà téléphoné au médecin aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Ja dzwonię do babci w każdą niedzielę.",
+   "en": "I phone my grandma every Sunday.",
+   "es": "Llamo a mi abuela todos los domingos.",
+   "fr": "Je téléphone à ma grand-mère tous les dimanches."
+  },
+  "CONT": {
+   "pl": "Ty właśnie teraz dzwonisz do kolegi.",
+   "en": "You are phoning your friend now.",
+   "es": "Estás llamando a tu amigo ahora.",
+   "fr": "Tu téléphones à ton ami en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zamierzam wieczorem zadzwonić do brata.",
+   "en": "I am going to phone my brother tonight.",
+   "es": "Voy a llamar a mi hermano esta noche.",
+   "fr": "Je vais téléphoner à mon frère ce soir."
+  },
+  "FUT": {
+   "pl": "Ty zadzwonisz do mnie jutro, mam nadzieję.",
+   "en": "You will phone me tomorrow, I hope.",
+   "es": "Me llamarás mañana, espero.",
+   "fr": "Tu me téléphoneras demain, j'espère."
+  },
+  "COND": {
+   "pl": "Ona zadzwoniłaby do ciebie, gdyby miała czas.",
+   "en": "She would phone you if she had time.",
+   "es": "Ella te llamaría si tuviera tiempo.",
+   "fr": "Elle te téléphonerait si elle avait le temps."
+  },
+  "COND2": {
+   "pl": "Wy zadzwonilibyście, ale zapomnieliście.",
+   "en": "You would have phoned me, but you forgot.",
+   "es": "Habríais llamado, pero lo olvidasteis.",
+   "fr": "Vous auriez téléphoné, mais vous avez oublié."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby oni zadzwonili jutro.",
+   "en": "I want them to phone me tomorrow.",
+   "es": "Quiero que llamen mañana.",
+   "fr": "Je veux qu'ils téléphonent demain."
+  },
+  "SUBJ2": {
+   "pl": "Chociaż dzwoniliśmy do hotelu, nikt nie odpowiadał.",
+   "en": "Although we phoned the hotel, nobody answered.",
+   "es": "Aunque llamáramos al hotel, nadie contestó.",
+   "fr": "Bien que nous ayons téléphoné à l'hôtel, personne n'a répondu."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Wtedy zadzwonił do matki z miasta.",
+     "en": "Then he phoned his mother from the city.",
+     "es": "Entonces llamó a su madre desde la ciudad.",
+     "fr": "Alors il téléphona à sa mère depuis la ville."
+    }
+   ],
    "PRES": [
     {
      "en": "He phones Giulia and they talk a lot.",
@@ -427,9 +514,24 @@
     }
    ]
   },
-  "es": {},
+  "es": {
+   "PAST": [
+    {
+     "pl": "Wtedy zadzwonił do matki z miasta.",
+     "en": "Then he phoned his mother from the city.",
+     "es": "Entonces llamó a su madre desde la ciudad.",
+     "fr": "Alors il téléphona à sa mère depuis la ville."
+    }
+   ]
+  },
   "fr": {
    "PAST": [
+    {
+     "pl": "Ona zadzwoniła już dziś do lekarza.",
+     "en": "She has already phoned the doctor today.",
+     "es": "Hoy ya ha llamado al médico.",
+     "fr": "Elle a déjà téléphoné au médecin aujourd'hui."
+    },
     {
      "fr": "Alors, il a téléphoné à sa voisine.",
      "pl": "Wtedy zadzwonił do sąsiadki.",
@@ -447,6 +549,12 @@
     }
    ],
    "PRES": [
+    {
+     "pl": "Ty właśnie teraz dzwonisz do kolegi.",
+     "en": "You are phoning your friend now.",
+     "es": "Estás llamando a tu amigo ahora.",
+     "fr": "Tu téléphones à ton ami en ce moment."
+    },
     {
      "fr": "Il téléphone à Giulia et ils parlent beaucoup.",
      "pl": "On dzwoni do Giulii i dużo rozmawiają.",
@@ -467,25 +575,120 @@
     "es": "artículo indefinido",
     "fr": "article indéfini"
    },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "although": {
+    "pl": "chociaż",
+    "es": "aunque",
+    "fr": "bien que"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "answered": {
+    "pl": "odpowiedział",
+    "es": "respondió",
+    "fr": "a répondu"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "brother": {
+    "pl": "brat",
+    "es": "hermano",
+    "fr": "frère"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
    },
    "delighted": {
     "pl": "zachwycone",
     "es": "encantado",
     "fr": "ravie"
    },
+   "doctor": {
+    "pl": "lekarz",
+    "es": "médico",
+    "fr": "médecin"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "forgot": {
+    "pl": "zapomniał",
+    "es": "olvidó",
+    "fr": "a oublié"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
    "giulia": {
     "pl": "Giulia (imię)",
     "es": "Giulia (nombre)",
     "fr": "Giulia (prénom)"
    },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "grandma": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "grand-mère"
+   },
    "grandmother": {
     "pl": "babcia",
     "es": "abuela",
     "fr": "grand-mère"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -507,15 +710,90 @@
     "es": "esperanza",
     "fr": "espoir"
    },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
    "hugo": {
     "pl": "Hugo (imię)",
     "es": "Hugo (nombre)",
     "fr": "Hugo (prénom)"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "lights": {
+    "pl": "światła",
+    "es": "luces",
+    "fr": "lumières"
+   },
+   "london": {
+    "pl": "Londyn (miasto)",
+    "es": "Londres (ciudad)",
+    "fr": "Londres (ville)"
+   },
    "lot": {
     "pl": "dużo (a lot of)",
     "es": "mucho (a lot)",
     "fr": "beaucoup (a lot of)"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "mother": {
+    "pl": "mama",
+    "es": "madre",
+    "fr": "mère"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "nobody": {
+    "pl": "nikt",
+    "es": "nadie",
+    "fr": "personne"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "our": {
+    "pl": "nasze",
+    "es": "nuestro",
+    "fr": "notre"
+   },
+   "out": {
+    "pl": "na zewnątrz",
+    "es": "fuera, hacia fuera",
+    "fr": "dehors"
+   },
+   "party": {
+    "pl": "impreza",
+    "es": "fiesta",
+    "fr": "fête"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "phoned": {
+    "pl": "zadzwonił do",
+    "es": "llamó por teléfono a",
+    "fr": "a téléphoné à"
    },
    "phones": {
     "pl": "dzwoni",
@@ -527,28 +805,349 @@
     "es": "compartir",
     "fr": "partager"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "sunday": {
+    "pl": "niedziela",
+    "es": "domingo",
+    "fr": "dimanche"
+   },
    "talk": {
     "pl": "rozmawiają",
     "es": "hablan",
     "fr": "parlent"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
    },
    "they": {
     "pl": "oni",
     "es": "ellos",
     "fr": "ils"
    },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
    "to": {
     "pl": "do",
     "es": "a",
     "fr": "à"
    },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
+   "us": {
+    "pl": "nam",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "poszedł",
+    "es": "fue",
+    "fr": "est allé"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
    "with": {
     "pl": "z",
     "es": "con",
     "fr": "avec"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   },
+   "your": {
+    "pl": "twoje",
+    "es": "tu",
+    "fr": "tes"
    }
   },
-  "es": {},
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "amigo": {
+    "pl": "przyjaciel",
+    "fr": "ami"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aunque": {
+    "pl": "chociaż",
+    "fr": "bien que"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "contestó": {
+    "pl": "odparła",
+    "fr": "répondit"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "desde": {
+    "pl": "od",
+    "fr": "depuis"
+   },
+   "domingos": {
+    "pl": "niedziele",
+    "fr": "dimanches"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "espero": {
+    "pl": "mam nadzieję (esperar – mieć nadzieję)",
+    "fr": "j'espère (esperar – espérer)"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "fiesta": {
+    "pl": "impreza",
+    "fr": "fête"
+   },
+   "fue": {
+    "pl": "był",
+    "fr": "fut"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "hermano": {
+    "pl": "brat",
+    "fr": "frère"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "llamado": {
+    "pl": "zwany",
+    "fr": "nommé"
+   },
+   "llamar": {
+    "pl": "dzwonić",
+    "fr": "appeler"
+   },
+   "llamaría": {
+    "pl": "zadzwoni (tryb warunkowy)",
+    "fr": "appellerait (conditionnel)"
+   },
+   "llamo": {
+    "pl": "nazywam (się)",
+    "fr": "je m'appelle"
+   },
+   "llamó": {
+    "pl": "zadzwonił",
+    "fr": "a appelé"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "londres": {
+    "pl": "Londyn (miasto)",
+    "fr": "Londres (ville)"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "luz": {
+    "pl": "światło",
+    "fr": "lumière"
+   },
+   "madre": {
+    "pl": "matka",
+    "fr": "mère"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "médico": {
+    "pl": "lekarz",
+    "fr": "médecin"
+   },
+   "nadie": {
+    "pl": "nikt",
+    "fr": "personne"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "nos": {
+    "pl": "nam",
+    "fr": "nous"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "te": {
+    "pl": "cię",
+    "fr": "te"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todos": {
+    "pl": "wszyscy",
+    "fr": "tous"
+   },
+   "tu": {
+    "pl": "twoje",
+    "fr": "ton, ta"
+   },
+   "tuviera": {
+    "pl": "miał (tryb łączący)",
+    "fr": "avait (subjonctif imparfait)"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
   "fr": {
    "a": {
     "pl": "ma",
@@ -558,6 +1157,30 @@
     "pl": "wtedy",
     "es": "entonces"
    },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avez": {
+    "pl": "macie",
+    "es": "han"
+   },
    "beaucoup": {
     "pl": "dużo",
     "es": "mucho"
@@ -566,17 +1189,45 @@
     "pl": "Bernard (nazwisko)",
     "es": "Bernard (apellido)"
    },
+   "bien": {
+    "pl": "dobrze",
+    "es": "bien"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
    "de": {
     "pl": "przyimek de",
     "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "depuis": {
+    "pl": "od",
+    "es": "desde"
    },
    "deux": {
     "pl": "dwa",
     "es": "dos"
    },
+   "dimanches": {
+    "pl": "niedziele",
+    "es": "domingos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
    "elle": {
     "pl": "ona",
     "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
    },
    "espoir": {
     "pl": "nadzieja",
@@ -590,6 +1241,14 @@
     "pl": "kobieta",
     "es": "mujer"
    },
+   "frère": {
+    "pl": "brat",
+    "es": "hermano"
+   },
+   "fête": {
+    "pl": "impreza",
+    "es": "fiesta"
+   },
    "giulia": {
     "pl": "Giulia (imię)",
     "es": "Giulia (nombre)"
@@ -597,6 +1256,10 @@
    "grand-mère": {
     "pl": "babcia",
     "es": "abuela"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "hugo": {
     "pl": "Hugo (imię)",
@@ -610,21 +1273,97 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'espère": {
+    "pl": "mam nadzieję",
+    "es": "espero"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "jours": {
     "pl": "dni",
     "es": "días"
+   },
+   "l'hôtel": {
+    "pl": "hotel",
+    "es": "el hotel"
    },
    "la": {
     "pl": "rodzajnik żeński",
     "es": "artículo femenino"
    },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "londres": {
+    "pl": "Londyn (miasto)",
+    "es": "Londres (ciudad)"
+   },
+   "lumière": {
+    "pl": "światło",
+    "es": "luz"
+   },
    "m'a": {
     "pl": "mnie + ma (zaimek + avoir)",
     "es": "me + ha (pronombre + avoir)"
    },
+   "ma": {
+    "pl": "moja",
+    "es": "mi"
+   },
    "madame": {
     "pl": "pani",
     "es": "señora"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "maman": {
+    "pl": "mama",
+    "es": "mamá"
+   },
+   "me": {
+    "pl": "mi / mnie",
+    "es": "me"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "mère": {
+    "pl": "matka",
+    "es": "madre"
+   },
+   "médecin": {
+    "pl": "lekarz",
+    "es": "médico"
+   },
+   "n'a": {
+    "pl": "nie ma",
+    "es": "no (negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "oublié": {
+    "pl": "zapomniał",
+    "es": "olvidado"
    },
    "parlent": {
     "pl": "rozmawiają",
@@ -633,6 +1372,10 @@
    "partager": {
     "pl": "dzielić się",
     "es": "compartir"
+   },
+   "personne": {
+    "pl": "nikt",
+    "es": "nadie"
    },
    "petite-fille": {
     "pl": "wnuczka",
@@ -646,6 +1389,18 @@
     "pl": "dla",
     "es": "para"
    },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
    "qui": {
     "pl": "który",
     "es": "que"
@@ -654,13 +1409,29 @@
     "pl": "zachwycony",
     "es": "encantado"
    },
+   "répondu": {
+    "pl": "odpowiedział",
+    "es": "respondió"
+   },
    "s'appelle": {
     "pl": "ma na imię",
     "es": "se llama"
    },
+   "s'est": {
+    "pl": "się (czasownik zwrotny)",
+    "es": "se (verbo reflexivo)"
+   },
    "sa": {
     "pl": "swoją",
     "es": "su"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
    },
    "son": {
     "pl": "jego",
@@ -670,21 +1441,65 @@
     "pl": "późno",
     "es": "tarde"
    },
+   "te": {
+    "pl": "się",
+    "es": "te"
+   },
+   "temps": {
+    "pl": "czas",
+    "es": "tiempo"
+   },
+   "ton": {
+    "pl": "ton",
+    "es": "tono"
+   },
+   "tous": {
+    "pl": "wszyscy",
+    "es": "todos"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphona": {
+    "pl": "zadzwonił",
+    "es": "llamó por teléfono"
+   },
    "téléphone": {
     "pl": "telefon",
     "es": "teléfono"
+   },
+   "téléphones": {
+    "pl": "telefony",
+    "es": "teléfonos"
    },
    "téléphoné": {
     "pl": "zadzwoniła",
     "es": "llamó (por teléfono)"
    },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
    "voisine": {
     "pl": "sąsiadka",
     "es": "vecina"
    },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
    "à": {
     "pl": "do",
     "es": "a"
+   },
+   "éteinte": {
+    "pl": "zgasła",
+    "es": "apagada (se apagó)"
    }
   }
  },
@@ -695,6 +1510,7 @@
    "phoned": "en/tts/9ac811128c34.m4a",
    "have phoned": "en/tts/93000bf83c55.m4a",
    "has phoned": "en/tts/83c94717dcd9.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
    "phones": "en/tts/2c9cb7ff0b91.m4a",
    "am going to phone": "en/tts/05c7cf716022.m4a",
    "are going to phone": "en/tts/e3f94099395d.m4a",
@@ -709,20 +1525,19 @@
    "is phoning": "en/tts/25889c260dd1.m4a",
    "He phones Giulia and they talk a lot.": "en/tts/f57bd63593dd.m4a",
    "Delighted, Hugo phones his grandmother to share his hope with her.": "en/tts/55f26f8674df.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
    "delighted": "en/tts/6181ecc97d88.m4a",
    "giulia": "en/tts/b178b1192898.m4a",
    "grandmother": "en/tts/88f74dfe38c0.m4a",
-   "hope": "en/tts/12c0ce1b3be7.m4a",
-   "hugo": "en/tts/076128996a4b.m4a",
-   "share": "en/tts/7717eec0ae73.m4a",
-   "talk": "en/tts/ad676d64b8d9.m4a",
-   "phone": "en/tts/5ed69cf6b02a.m4a",
-   "a": "en/tts/714d685ab288.m4a",
-   "and": "en/tts/9ecdfd42716c.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "hope": "en/tts/12c0ce1b3be7.m4a",
+   "hugo": "en/tts/076128996a4b.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
+   "share": "en/tts/7717eec0ae73.m4a",
+   "talk": "en/tts/ad676d64b8d9.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "with": "en/tts/d8fb5a994a11.m4a"
@@ -819,6 +1634,7 @@
    "avons téléphoné": "fr/tts/a2f9d8d9880b.m4a",
    "avez téléphoné": "fr/tts/99fa04a34837.m4a",
    "ont téléphoné": "fr/tts/1123a69ee12d.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "téléphones": "fr/tts/3cdc7bed5b4b.m4a",
    "téléphonons": "fr/tts/a4922bce6502.m4a",
    "téléphonez": "fr/tts/e329bf6072f3.m4a",
@@ -862,38 +1678,37 @@
    "Elle a alors téléphoné à sa voisine, qui s'appelle Madame Bernard.": "fr/tts/eee6c2c17122.m4a",
    "Il téléphone à Giulia et ils parlent beaucoup.": "fr/tts/b3104b9f6cac.m4a",
    "Ravi, Hugo téléphone à sa grand-mère pour partager son espoir.": "fr/tts/c0a35e759430.m4a",
-   "bernard": "fr/tts/e10c035fd40d.m4a",
-   "espoir": "fr/tts/f833321e3e99.m4a",
-   "giulia": "fr/tts/16a125dd60eb.m4a",
-   "hugo": "fr/tts/a4d2a81d5461.m4a",
-   "m'a": "fr/tts/de0127bd55a3.m4a",
-   "madame": "fr/tts/ebf94e9f4803.m4a",
-   "partager": "fr/tts/c7d50001553c.m4a",
-   "petite-fille": "fr/tts/8450e7ab5a50.m4a",
-   "ravi": "fr/tts/5111d988082c.m4a",
-   "s'appelle": "fr/tts/867b6c2d37fc.m4a",
-   "téléphoné": "fr/tts/de9514c044eb.m4a",
-   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "alors": "fr/tts/04ea69526227.m4a",
    "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bernard": "fr/tts/e10c035fd40d.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
    "deux": "fr/tts/a849b6ae3077.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "espoir": "fr/tts/f833321e3e99.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "femme": "fr/tts/75e9061d332b.m4a",
+   "giulia": "fr/tts/16a125dd60eb.m4a",
    "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hugo": "fr/tts/a4d2a81d5461.m4a",
    "il": "fr/tts/263db663dbef.m4a",
    "ils": "fr/tts/c9a95b123570.m4a",
    "jours": "fr/tts/a04d8816fd4c.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "madame": "fr/tts/ebf94e9f4803.m4a",
    "parlent": "fr/tts/8b9464a8959b.m4a",
+   "partager": "fr/tts/c7d50001553c.m4a",
+   "petite-fille": "fr/tts/8450e7ab5a50.m4a",
    "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
+   "ravi": "fr/tts/5111d988082c.m4a",
+   "s'appelle": "fr/tts/867b6c2d37fc.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "tard": "fr/tts/ed9a89830c10.m4a",
+   "téléphoné": "fr/tts/de9514c044eb.m4a",
    "voisine": "fr/tts/c0d3033ebbf2.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }

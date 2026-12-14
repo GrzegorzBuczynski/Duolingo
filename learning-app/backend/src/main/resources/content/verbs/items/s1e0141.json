@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Umyli naczynia, kiedy przyjechałem.",
+   "en": "They had washed the dishes when I arrived.",
+   "es": "Habían lavado los platos cuando llegué.",
+   "fr": "Ils avaient lavé la vaisselle quand je suis arrivé."
+  },
+  "LIT": {
+   "pl": "Umyła zatem naczynia i uśmiechnęła się.",
+   "en": "She washed the dishes and smiled.",
+   "es": "Lavó los platos y sonrió.",
+   "fr": "Elle lava la vaisselle et sourit."
+  },
+  "IMPF": {
+   "pl": "Wczoraj wieczorem myliście podłogę.",
+   "en": "You were washing the floor last night.",
+   "es": "Anoche lavabais el suelo.",
+   "fr": "Vous laviez le sol hier soir."
+  },
+  "PAST": {
+   "pl": "Wczoraj umył okna w kuchni.",
+   "en": "Yesterday he washed the windows in the kitchen.",
+   "es": "Ayer lavó las ventanas de la cocina.",
+   "fr": "Hier, il a lavé les fenêtres de la cuisine."
+  },
+  "PERF": {
+   "pl": "Dzisiaj umyliśmy już całą podłogę.",
+   "en": "Today we have already washed the whole floor.",
+   "es": "Hoy ya hemos lavado todo el suelo.",
+   "fr": "Nous avons déjà lavé tout le sol aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Mczę ręce przed każdym posiłkiem.",
+   "en": "I wash my hands before every meal.",
+   "es": "Me lavo las manos antes de cada comida.",
+   "fr": "Je me lave les mains avant chaque repas."
+  },
+  "CONT": {
+   "pl": "Czy myjesz teraz samochód?",
+   "en": "Are you washing the car right now?",
+   "es": "¿Estás lavando el coche ahora mismo?",
+   "fr": "Est-ce que tu laves la voiture en ce moment ?"
+  },
+  "NEAR": {
+   "pl": "Zaraz zamierzam umyć naczynia.",
+   "en": "I am going to wash the dishes right now.",
+   "es": "Voy a lavar los platos ahora mismo.",
+   "fr": "Je vais laver la vaisselle tout de suite."
+  },
+  "FUT": {
+   "pl": "Umyjesz jutro rower?",
+   "en": "Will you wash the bike tomorrow?",
+   "es": "¿Lavarás la bici mañana?",
+   "fr": "Est-ce que tu laveras le vélo demain ?"
+  },
+  "COND": {
+   "pl": "Umylibyśmy okna, ale pada deszcz.",
+   "en": "We would wash the windows, but it is raining.",
+   "es": "Lavaríamos las ventanas, pero está lloviendo.",
+   "fr": "Nous laverions les fenêtres, mais il pleut."
+  },
+  "COND2": {
+   "pl": "Umylibyście samochód, gdyby nie padało.",
+   "en": "You would have washed the car if it had not rained.",
+   "es": "Habríais lavado el coche si no hubiera llovido.",
+   "fr": "Vous auriez lavé la voiture s'il n'avait pas plu."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby umyli podłogę.",
+   "en": "I want them to wash the floor.",
+   "es": "Quiero que laven el suelo.",
+   "fr": "Je veux qu'ils lavent le sol."
+  },
+  "SUBJ2": {
+   "pl": "Nikt nie wierzył, że umyłem okna.",
+   "en": "Nobody believed that I had washed the windows.",
+   "es": "Nadie creía que lavara las ventanas.",
+   "fr": "Personne ne croyait que j'aie lavé les fenêtres."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Umyła zatem naczynia i uśmiechnęła się.",
+     "en": "She washed the dishes and smiled.",
+     "es": "Lavó los platos y sonrió.",
+     "fr": "Elle lava la vaisselle et sourit."
+    }
+   ],
    "PRES": [
     {
      "en": "She washes the window and looks out.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Umyła zatem naczynia i uśmiechnęła się.",
+     "en": "She washed the dishes and smiled.",
+     "es": "Lavó los platos y sonrió.",
+     "fr": "Elle lava la vaisselle et sourit."
+    }
+   ],
    "PRES": [
     {
      "es": "Ella lava la ventana y mira hacia fuera.",
@@ -431,7 +526,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj umyliśmy już całą podłogę.",
+     "en": "Today we have already washed the whole floor.",
+     "es": "Hoy ya hemos lavado todo el suelo.",
+     "fr": "Nous avons déjà lavé tout le sol aujourd'hui."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Czy myjesz teraz samochód?",
+     "en": "Are you washing the car right now?",
+     "es": "¿Estás lavando el coche ahora mismo?",
+     "fr": "Est-ce que tu laves la voiture en ce moment ?"
+    },
     {
      "fr": "Elle lave la fenêtre et regarde dehors.",
      "pl": "Myje okno i patrzy na zewnątrz.",
@@ -442,84 +551,569 @@
  },
  "glossary": {
   "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "believed": {
+    "pl": "wierzył",
+    "es": "creía",
+    "fr": "croyait"
+   },
+   "bike": {
+    "pl": "rower",
+    "es": "bicicleta",
+    "fr": "vélo"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche",
+    "fr": "voiture"
+   },
+   "dishes": {
+    "pl": "naczynia",
+    "es": "platos",
+    "fr": "plats"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "floor": {
+    "pl": "piętro",
+    "es": "piso",
+    "fr": "étage"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "hands": {
+    "pl": "ręce",
+    "es": "manos",
+    "fr": "mains"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
    },
    "looks": {
     "pl": "patrzy",
     "es": "mira",
     "fr": "regarde"
    },
+   "meal": {
+    "pl": "posiłek",
+    "es": "comida",
+    "fr": "repas"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "nobody": {
+    "pl": "nikt",
+    "es": "nadie",
+    "fr": "personne"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "out": {
     "pl": "na zewnątrz",
     "es": "fuera, hacia fuera",
     "fr": "dehors"
+   },
+   "rained": {
+    "pl": "padało",
+    "es": "llovió",
+    "fr": "il a plu"
+   },
+   "raining": {
+    "pl": "pada (deszcz)",
+    "es": "lloviendo (it is raining – llueve / está lloviendo)",
+    "fr": "il pleut (pleuvoir)"
+   },
+   "right": {
+    "pl": "ma rację",
+    "es": "tener razón (be right)",
+    "fr": "avoir raison (be right)"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "smiled": {
+    "pl": "uśmiechnął się",
+    "es": "sonrió",
+    "fr": "a souri"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
+   },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "wash": {
+    "pl": "umyć",
+    "es": "lavar",
+    "fr": "laver"
+   },
+   "washed": {
+    "pl": "umyła",
+    "es": "lavó",
+    "fr": "lavé"
    },
    "washes": {
     "pl": "myje się",
     "es": "se lava",
     "fr": "se lave"
    },
+   "washing": {
+    "pl": "prając (wash – prać)",
+    "es": "al lavar (wash – lavar)",
+    "fr": "en lavant (wash – laver)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "whole": {
+    "pl": "cały",
+    "es": "toda",
+    "fr": "toute"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
    "window": {
     "pl": "okno",
     "es": "ventana",
     "fr": "fenêtre"
+   },
+   "windows": {
+    "pl": "okna",
+    "es": "ventanas",
+    "fr": "fenêtres"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "anoche": {
+    "pl": "wczoraj wieczorem",
+    "fr": "hier soir"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bici": {
+    "pl": "rower",
+    "fr": "vélo"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "comida": {
+    "pl": "jedzenie",
+    "fr": "nourriture"
+   },
+   "creía": {
+    "pl": "wierzył",
+    "fr": "croyait"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
    "ella": {
     "pl": "ona",
     "fr": "elle"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
    },
    "fuera": {
     "pl": "był (tryb łączący)",
     "fr": "était (subjonctif)"
    },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
    "hacia": {
     "pl": "w kierunku",
     "fr": "vers"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
    },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
    },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
    "lava": {
     "pl": "myje",
     "fr": "lave (laver)"
+   },
+   "lavado": {
+    "pl": "lavado de platos – zmywanie naczyń",
+    "fr": "lavado de platos – la vaisselle (faire la vaisselle)"
+   },
+   "lavar": {
+    "pl": "prania (lavar – prać)",
+    "fr": "laver"
+   },
+   "lavó": {
+    "pl": "umyła",
+    "fr": "lava, avait lavé"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "manos": {
+    "pl": "ręce",
+    "fr": "mains"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
    },
    "mira": {
     "pl": "patrzy",
     "fr": "regarde"
    },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
+   },
+   "nadie": {
+    "pl": "nikt",
+    "fr": "personne"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "platos": {
+    "pl": "naczynia",
+    "fr": "plats"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sonrió": {
+    "pl": "uśmiechnął się",
+    "fr": "a souri"
+   },
+   "suelo": {
+    "pl": "podłoga",
+    "fr": "sol"
+   },
+   "todo": {
+    "pl": "wszystko",
+    "fr": "tout"
+   },
    "ventana": {
     "pl": "okno",
     "fr": "fenêtre"
    },
+   "ventanas": {
+    "pl": "okna",
+    "fr": "fenêtres"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
    "y": {
     "pl": "i",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
    }
   },
   "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "arrivé": {
+    "pl": "dotarł",
+    "es": "llegó"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "croyait": {
+    "pl": "wierzył",
+    "es": "creía"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
    "dehors": {
     "pl": "na zewnątrz",
     "es": "afuera"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
    "elle": {
     "pl": "ona",
     "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "est-ce": {
+    "pl": "est-ce que – cząstka pytająca (czy)",
+    "es": "est-ce que – partícula interrogativa (¿...?)"
    },
    "et": {
     "pl": "i",
@@ -529,6 +1123,26 @@
     "pl": "okno",
     "es": "ventana"
    },
+   "fenêtres": {
+    "pl": "okna",
+    "es": "ventanas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "la": {
     "pl": "rodzajnik żeński",
     "es": "artículo femenino"
@@ -537,9 +1151,133 @@
     "pl": "myje",
     "es": "se lava (se laver: lavarse)"
    },
+   "lavé": {
+    "pl": "uprał",
+    "es": "lavado, lavó"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mains": {
+    "pl": "ręce",
+    "es": "manos"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "me": {
+    "pl": "mi / mnie",
+    "es": "me"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "n'avait": {
+    "pl": "nie miał",
+    "es": "no había"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "personne": {
+    "pl": "nikt",
+    "es": "nadie"
+   },
+   "pleut": {
+    "pl": "pada (o deszczu)",
+    "es": "llueve (del verbo pleuvoir)"
+   },
+   "plu": {
+    "pl": "padało",
+    "es": "llovido"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
    "regarde": {
     "pl": "patrzy na",
     "es": "mira"
+   },
+   "repas": {
+    "pl": "posiłek",
+    "es": "comida"
+   },
+   "s'il": {
+    "pl": "jeśli on",
+    "es": "si él"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "sol": {
+    "pl": "podłoga",
+    "es": "suelo"
+   },
+   "sourit": {
+    "pl": "uśmiecha się",
+    "es": "sonríe"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "suite": {
+    "pl": "tout de suite – natychmiast",
+    "es": "tout de suite – enseguida"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vaisselle": {
+    "pl": "naczynia",
+    "es": "platos, vajilla"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bicicleta"
    }
   }
  },
@@ -564,12 +1302,12 @@
    "are washing": "en/tts/21f66d59cb9e.m4a",
    "is washing": "en/tts/8cfb003dbc9f.m4a",
    "She washes the window and looks out.": "en/tts/e71f81178d05.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
    "looks": "en/tts/bc16c7164d1e.m4a",
    "out": "en/tts/ea5e94e05b01.m4a",
-   "window": "en/tts/40a8346d19c8.m4a",
-   "and": "en/tts/9ecdfd42716c.m4a",
    "she": "en/tts/ba88166c0592.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "the": "en/tts/7b71b96a4758.m4a",
+   "window": "en/tts/40a8346d19c8.m4a"
   },
   "es": {
    "lavar": "es/tts/02b0fb59caa0.m4a",
@@ -639,12 +1377,12 @@
    "lavarais": "es/tts/ed759d6910f8.m4a",
    "lavaran": "es/tts/e39d72eb7664.m4a",
    "Ella lava la ventana y mira hacia fuera.": "es/tts/931dc31ccba1.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
    "fuera": "es/tts/356c4e1bc1cd.m4a",
    "hacia": "es/tts/6e717dfba5a6.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
    "mira": "es/tts/73e08cbaecb3.m4a",
    "ventana": "es/tts/b45eec53a8db.m4a",
-   "ella": "es/tts/ff8b48dc3c6a.m4a",
-   "la": "es/tts/9416d4f35ecb.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
@@ -712,11 +1450,11 @@
    "aient lavé": "fr/tts/c894cc1741e3.m4a",
    "Elle lave la fenêtre et regarde dehors.": "fr/tts/5e6cb4941724.m4a",
    "dehors": "fr/tts/bad39310b26f.m4a",
-   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
-   "regarde": "fr/tts/5a4619c29bcf.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "la": "fr/tts/b3e7a576a576.m4a"
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "regarde": "fr/tts/5a4619c29bcf.m4a"
   }
  }
 }

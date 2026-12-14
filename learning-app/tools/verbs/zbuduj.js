@@ -14,7 +14,7 @@ const { storyExamples, verbSentences } = require('./zopowiesci')
 
 const OUT = path.join(__dirname, '..', '..', 'backend', 'src', 'main', 'resources', 'content', 'verbs')
 const ITEMS = path.join(OUT, 'items')
-const PAGES = 3 // przykladow na czas (strony ramki z przykladami)
+const PER_TENSE = 5 // przykladow na czas
 const LEVELS = ['A1', 'A2', 'B1', 'B2']
 const RELATED = { en: { PAST: ['LIT'] }, es: { PAST: ['LIT'] }, fr: { PAST: ['PERF'], PRES: ['CONT'] } }
 // B1.1, B2.1, B2.2 to nadmiar slow poziomu - na liscie czasownikow nie rozroznia sie ich
@@ -34,20 +34,20 @@ const oldAudio = (id) => (fs.existsSync(itemFile(id)) ? readJson(itemFile(id)).a
 const sentencesOf = (item, lang) => [...Object.values(item.examples), ...Object.values(item.more?.[lang] ?? {}).flat()]
 
 /**
- * Dalsze strony przykladow: slot -> zdania. Najpierw zdania znaczen, ktorych jezyk nie pokazuje osobno, jesli maja forme
+ * Dalsze przyklady: slot -> zdania. Najpierw zdania znaczen, ktorych jezyk nie pokazuje osobno, jesli maja forme
  * tego czasu (fr: PERF i CONT pod passe compose i present), potem zdania z opowiesci.
  */
-function morePages(it, lang, shown, own, stories) {
+function moreExamples(it, lang, shown, own, stories) {
   const slots = shown.map((t) => t.slot)
-  const found = storyExamples(stories, it, lang, slots, TARGETS[lang], PAGES)
+  const found = storyExamples(stories, it, lang, slots, TARGETS[lang], PER_TENSE)
   const out = {}
   for (const slot of slots) {
     if (!it.forms[lang][slot]) continue
     const related = (RELATED[lang][slot] ?? []).map((s) => own[s]).filter((s) => s?.[lang] && hasForm(s[lang], it.forms[lang][slot]))
     const texts = new Set(own[slot] ? [own[slot][lang]] : [])
-    const pages = [...related, ...(found[slot] ?? [])].filter((s) => !texts.has(s[lang]) && texts.add(s[lang]))
-      .slice(0, PAGES - (own[slot] ? 1 : 0))
-    if (pages.length) out[slot] = pages
+    const list = [...related, ...(found[slot] ?? [])].filter((s) => !texts.has(s[lang]) && texts.add(s[lang]))
+      .slice(0, PER_TENSE - (own[slot] ? 1 : 0))
+    if (list.length) out[slot] = list
   }
   return out
 }
@@ -89,7 +89,7 @@ function build(items, examples, glossary, fallback = {}) {
     const item = { id: verb.id, level: baseLevel(verb.level), texts, forms: shown, examples: {}, more: {}, glossary: {} }
     for (const slot of SLOTS) if (own[slot]) item.examples[slot] = own[slot]
     for (const lang of langs) {
-      item.more[lang] = morePages(it, lang, names[lang], item.examples, stories)
+      item.more[lang] = moreExamples(it, lang, names[lang], item.examples, stories)
       const words = new Set(sentencesOf(item, lang).flatMap((s) => (s[lang] || '').split(/\s+/).map(wordKey)).filter(Boolean))
       item.glossary[lang] = Object.fromEntries([...words].sort().map((w) => [w, glossary[lang]?.[w] ?? fallback[lang]?.[w]]).filter(([, t]) => t))
     }

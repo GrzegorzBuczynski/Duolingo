@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Rozmawiałeś z nią, zanim przyjechała.",
+   "en": "You had talked with her before she arrived.",
+   "es": "Habías hablado con ella antes de que llegara.",
+   "fr": "Tu avais parlé avec elle avant qu'elle arrive."
+  },
+  "LIT": {
+   "pl": "Rozmawiał z królem przez całą godzinę.",
+   "en": "He talked with the king for a whole hour.",
+   "es": "Habló con el rey durante una hora.",
+   "fr": "Il parla avec le roi une heure entière."
+  },
+  "IMPF": {
+   "pl": "Dzieci głośno rozmawiały, kiedy weszłem.",
+   "en": "The children were talking loudly when I entered.",
+   "es": "Los niños hablaban alto cuando entré.",
+   "fr": "Les enfants parlaient fort quand je suis entré."
+  },
+  "PAST": {
+   "pl": "Wczoraj godzinę rozmawiałem z babcią.",
+   "en": "Yesterday I talked with my grandma.",
+   "es": "Ayer hablé con mi abuela.",
+   "fr": "Hier, j'ai parlé avec ma grand-mère."
+  },
+  "PERF": {
+   "pl": "Ona już rozmawiała z kierownikiem.",
+   "en": "She has already talked to the manager.",
+   "es": "Ella ya ha hablado con el jefe.",
+   "fr": "Elle a déjà parlé au directeur."
+  },
+  "PRES": {
+   "pl": "Rozmawiamy często po polsku.",
+   "en": "We often talk in Polish.",
+   "es": "Hablamos a menudo en polaco.",
+   "fr": "Nous parlons souvent en polonais."
+  },
+  "CONT": {
+   "pl": "Teraz rozmawiasz z nauczycielem.",
+   "en": "You are talking with the teacher now.",
+   "es": "Ahora estás hablando con el profesor.",
+   "fr": "Tu es en train de parler au professeur."
+  },
+  "NEAR": {
+   "pl": "Zamierzam wkrótce z nią porozmawiać.",
+   "en": "I am going to talk with her soon.",
+   "es": "Voy a hablar con ella pronto.",
+   "fr": "Je vais bientôt parler avec elle."
+  },
+  "FUT": {
+   "pl": "Jutro porozmawiacie z nami o tym.",
+   "en": "You will talk with us about it tomorrow.",
+   "es": "Mañana hablaréis con nosotros de esto.",
+   "fr": "Vous parlerez avec nous de cela demain."
+  },
+  "COND": {
+   "pl": "Oni chętnie by z tobą porozmawiali.",
+   "en": "They would gladly talk with you.",
+   "es": "Ellos hablarían encantados contigo.",
+   "fr": "Ils parleraient volontiers avec toi."
+  },
+  "COND2": {
+   "pl": "Wczoraj chętnie porozmawialibyśmy dłużej.",
+   "en": "We would have talked longer yesterday.",
+   "es": "Ayer habríamos hablado más tiempo.",
+   "fr": "Hier, nous aurions parlé plus longtemps."
+  },
+  "SUBJ": {
+   "pl": "Musisz porozmawiać ze siostrą.",
+   "en": "You have to talk with your sister.",
+   "es": "Es necesario que hables con tu hermana.",
+   "fr": "Il faut que tu parles avec ta sœur."
+  },
+  "SUBJ2": {
+   "pl": "Przykro mi, że tak rozmawiał.",
+   "en": "I am sorry that he talked like that.",
+   "es": "Siento que hablara así.",
+   "fr": "Je regrette qu'il ait parlé ainsi."
+  }
+ },
  "more": {
   "en": {
    "IMPF": [
@@ -421,6 +500,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Rozmawiał z królem przez całą godzinę.",
+     "en": "He talked with the king for a whole hour.",
+     "es": "Habló con el rey durante una hora.",
+     "fr": "Il parla avec le roi une heure entière."
+    },
     {
      "en": "There they talked about the neighbors and their plans for the summer.",
      "pl": "Tam rozmawiali o sąsiadach i o swoich planach na lato.",
@@ -458,6 +543,12 @@
      "pl": "W Nowym Jorku rozmawia z każdym.",
      "es": "En Nueva York habla con cualquiera.",
      "fr": "À New York, il parle avec n'importe qui."
+    },
+    {
+     "en": "They talk about the price of the rooms.",
+     "pl": "Rozmawiają o cenie pokoi.",
+     "es": "Ellos hablan del precio de los cuartos.",
+     "fr": "Ils parlent du prix des chambres."
     }
    ],
    "CONT": [
@@ -491,8 +582,26 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Rozmawiał z królem przez całą godzinę.",
+     "en": "He talked with the king for a whole hour.",
+     "es": "Habló con el rey durante una hora.",
+     "fr": "Il parla avec le roi une heure entière."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Ona już rozmawiała z kierownikiem.",
+     "en": "She has already talked to the manager.",
+     "es": "Ella ya ha hablado con el jefe.",
+     "fr": "Elle a déjà parlé au directeur."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
@@ -511,15 +620,40 @@
     "es": "otra vez",
     "fr": "de nouveau"
    },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
    "at": {
     "pl": "na",
     "es": "en",
     "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
    },
    "boy": {
     "pl": "chłopiec",
@@ -550,6 +684,11 @@
     "pl": "zmieniła",
     "es": "cambió",
     "fr": "a changé"
+   },
+   "children": {
+    "pl": "dzieci",
+    "es": "niños",
+    "fr": "enfants"
    },
    "coffee": {
     "pl": "kawa",
@@ -611,6 +750,36 @@
     "es": "amigos",
     "fr": "amis"
    },
+   "gladly": {
+    "pl": "chętnie",
+    "es": "de buen grado, con gusto",
+    "fr": "volontiers"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "grandma": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "grand-mère"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
    "he": {
     "pl": "on",
     "es": "él",
@@ -625,6 +794,11 @@
     "pl": "jego",
     "es": "su",
     "fr": "son"
+   },
+   "hour": {
+    "pl": "godzina",
+    "es": "hora",
+    "fr": "heure"
    },
    "hours": {
     "pl": "godziny",
@@ -651,10 +825,35 @@
     "es": "es",
     "fr": "est"
    },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
    "light": {
     "pl": "światło",
     "es": "luz",
     "fr": "lumière"
+   },
+   "like": {
+    "pl": "jak",
+    "es": "como",
+    "fr": "comme"
+   },
+   "longer": {
+    "pl": "dłużej",
+    "es": "más tiempo",
+    "fr": "plus longtemps"
+   },
+   "loudly": {
+    "pl": "głośno",
+    "es": "en voz alta",
+    "fr": "fort"
    },
    "manager": {
     "pl": "kierownik",
@@ -686,6 +885,11 @@
     "es": "ruidosamente",
     "fr": "bruyamment"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "nurse": {
     "pl": "pielęgniarka",
     "es": "enfermera",
@@ -695,6 +899,11 @@
     "pl": "o",
     "es": "de",
     "fr": "de"
+   },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
    },
    "other": {
     "pl": "inne",
@@ -716,10 +925,20 @@
     "es": "planes",
     "fr": "projets"
    },
+   "polish": {
+    "pl": "polski",
+    "es": "polaco",
+    "fr": "polonais"
+   },
    "poor": {
     "pl": "biedny",
     "es": "pobre",
     "fr": "pauvre"
+   },
+   "price": {
+    "pl": "cena",
+    "es": "precio",
+    "fr": "prix"
    },
    "pub": {
     "pl": "pub",
@@ -730,6 +949,11 @@
     "pl": "cicho",
     "es": "tranquilamente",
     "fr": "tranquillement"
+   },
+   "rooms": {
+    "pl": "pokoje",
+    "es": "habitaciones",
+    "fr": "chambres"
    },
    "said": {
     "pl": "powiedział",
@@ -746,10 +970,25 @@
     "es": "ella",
     "fr": "elle"
    },
+   "sister": {
+    "pl": "siostra",
+    "es": "hermana",
+    "fr": "sœur"
+   },
    "smiled": {
     "pl": "uśmiechnął się",
     "es": "sonrió",
     "fr": "a souri"
+   },
+   "soon": {
+    "pl": "wkrótce",
+    "es": "pronto",
+    "fr": "bientôt"
+   },
+   "sorry": {
+    "pl": "przepraszam",
+    "es": "lo siento",
+    "fr": "désolée"
    },
    "summer": {
     "pl": "lato",
@@ -775,6 +1014,11 @@
     "pl": "rozmawia",
     "es": "habla",
     "fr": "parle"
+   },
+   "teacher": {
+    "pl": "nauczycielka",
+    "es": "profesora",
+    "fr": "professeur"
    },
    "that": {
     "pl": "że",
@@ -836,10 +1080,25 @@
     "es": "dos",
     "fr": "deux"
    },
+   "us": {
+    "pl": "nam",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
    "were": {
     "pl": "były",
     "es": "eran",
     "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "where": {
     "pl": "gdzie",
@@ -850,6 +1109,11 @@
     "pl": "który",
     "es": "que",
     "fr": "qui"
+   },
+   "whole": {
+    "pl": "cały",
+    "es": "toda",
+    "fr": "toute"
    },
    "will": {
     "pl": "będzie (czas przyszły)",
@@ -866,14 +1130,463 @@
     "es": "-ría (condicional)",
     "fr": "serait (conditionnel)"
    },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
    "york": {
     "pl": "York (miasto)",
     "es": "York (ciudad)",
     "fr": "York (ville)"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   },
+   "your": {
+    "pl": "twoje",
+    "es": "tu",
+    "fr": "tes"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "alto": {
+    "pl": "wysoki",
+    "fr": "haut"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "así": {
+    "pl": "tak",
+    "fr": "ainsi"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "esto": {
+    "pl": "to",
+    "fr": "cela"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "hablaban": {
+    "pl": "rozmawiali",
+    "fr": "parlaient"
+   },
+   "hablado": {
+    "pl": "mówili (hablar)",
+    "fr": "parlé (hablar)"
+   },
+   "hablando": {
+    "pl": "mówiąc",
+    "fr": "parlant (hablar)"
+   },
+   "hablar": {
+    "pl": "mówić",
+    "fr": "parler"
+   },
+   "hablara": {
+    "pl": "powiedział (tryb łączący)",
+    "fr": "parlât (subjonctif)"
+   },
+   "hablarían": {
+    "pl": "rozmawialiby",
+    "fr": "parleraient"
+   },
+   "hablé": {
+    "pl": "porozmawiałam",
+    "fr": "j'ai parlé"
+   },
+   "habló": {
+    "pl": "mówił",
+    "fr": "a parlé"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "jefe": {
+    "pl": "szef",
+    "fr": "chef"
+   },
+   "llegara": {
+    "pl": "przyjdzie (tryb łączący)",
+    "fr": "arriverait (subjonctif)"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "menudo": {
+    "pl": "a menudo – często",
+    "fr": "a menudo – souvent"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "necesario": {
+    "pl": "konieczne",
+    "fr": "nécessaire"
+   },
+   "niños": {
+    "pl": "dzieci",
+    "fr": "enfants"
+   },
+   "nosotros": {
+    "pl": "my / nami",
+    "fr": "nous"
+   },
+   "polaco": {
+    "pl": "polski (język)",
+    "fr": "polonais (langue)"
+   },
+   "profesor": {
+    "pl": "nauczyciel",
+    "fr": "professeur"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "siento": {
+    "pl": "czuję (sentirse – czuć się)",
+    "fr": "je me sens (sentirse – se sentir)"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "tu": {
+    "pl": "twoje",
+    "fr": "ton, ta"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ainsi": {
+    "pl": "tak",
+    "es": "así"
+   },
+   "ait": {
+    "pl": "ma (tryb łączący)",
+    "es": "haya (subjuntivo)"
+   },
+   "arrive": {
+    "pl": "przychodzi",
+    "es": "llega"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aurions": {
+    "pl": "aurions invité – zaprosilibyśmy",
+    "es": "habríamos (aurions invité – habríamos invitado)"
+   },
+   "avais": {
+    "pl": "miałeś",
+    "es": "tenías / habías"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "directeur": {
+    "pl": "dyrektor",
+    "es": "director"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "enfants": {
+    "pl": "dzieci",
+    "es": "niños"
+   },
+   "entière": {
+    "pl": "cała",
+    "es": "entera"
+   },
+   "entré": {
+    "pl": "wszedł",
+    "es": "entró"
+   },
+   "faut": {
+    "pl": "trzeba (il faut)",
+    "es": "hay que (il faut)"
+   },
+   "fort": {
+    "pl": "głośno",
+    "es": "fuerte"
+   },
+   "grand-mère": {
+    "pl": "babcia",
+    "es": "abuela"
+   },
+   "heure": {
+    "pl": "godzina",
+    "es": "hora"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'ai": {
+    "pl": "mam",
+    "es": "tengo"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "longtemps": {
+    "pl": "długo",
+    "es": "mucho tiempo"
+   },
+   "ma": {
+    "pl": "moja",
+    "es": "mi"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parla": {
+    "pl": "mówił (passé simple)",
+    "es": "habló (passé simple)"
+   },
+   "parlaient": {
+    "pl": "rozmawiali",
+    "es": "hablaban"
+   },
+   "parler": {
+    "pl": "mówić",
+    "es": "hablar"
+   },
+   "parlé": {
+    "pl": "rozmawiali",
+    "es": "hablado"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "polonais": {
+    "pl": "polski",
+    "es": "polaco"
+   },
+   "professeur": {
+    "pl": "nauczyciel",
+    "es": "profesor"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "regrette": {
+    "pl": "żałuje",
+    "es": "lamenta"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
+   "ta": {
+    "pl": "twoje",
+    "es": "tu"
+   },
+   "toi": {
+    "pl": "ty (forma akcentowana)",
+    "es": "ti (forma tónica)"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "volontiers": {
+    "pl": "chętnie",
+    "es": "con gusto (de buena gana)"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -882,6 +1595,7 @@
    "talked": "en/tts/5c33a7c23831.m4a",
    "have talked": "en/tts/12fc0d1b01bc.m4a",
    "has talked": "en/tts/21de7b27a19a.m4a",
+   "talk": "en/tts/ad676d64b8d9.m4a",
    "talks": "en/tts/bb17da38bbfc.m4a",
    "am going to talk": "en/tts/505469b39fd0.m4a",
    "are going to talk": "en/tts/1d5f58601310.m4a",
@@ -905,34 +1619,23 @@
    "My mum is drinking coffee and talking to her friend.": "en/tts/4fac40eacabc.m4a",
    "Tomorrow they will talk about his dream again at her house.": "en/tts/cb711952c3ad.m4a",
    "But Tom smiled and said that they would finally talk to each other.": "en/tts/a30f11ee1696.m4a",
-   "break": "en/tts/4f0c4440e275.m4a",
-   "by": "en/tts/7d28336a5eff.m4a",
-   "candle": "en/tts/3ea64b05c9f8.m4a",
-   "dream": "en/tts/9e3689ac7c6f.m4a",
-   "drinking": "en/tts/f3892bebbaac.m4a",
-   "entered": "en/tts/42deb0ff0041.m4a",
-   "hours": "en/tts/8ed88b49be47.m4a",
-   "manager": "en/tts/99d103a6c00f.m4a",
-   "neighbors": "en/tts/4dc7f9e7985c.m4a",
-   "noisily": "en/tts/80abd679370b.m4a",
-   "poor": "en/tts/556772c64390.m4a",
-   "pub": "en/tts/77b538608071.m4a",
-   "their": "en/tts/b1acbd76f218.m4a",
-   "toby": "en/tts/6ec1f5c1dfca.m4a",
-   "tourist": "en/tts/ec80dff356fa.m4a",
-   "york": "en/tts/75afa25b12a2.m4a",
-   "talk": "en/tts/ad676d64b8d9.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "about": "en/tts/688722a467b2.m4a",
    "again": "en/tts/fbb5fd67a4c3.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "boy": "en/tts/5adb761bfb23.m4a",
+   "break": "en/tts/4f0c4440e275.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "candle": "en/tts/3ea64b05c9f8.m4a",
    "changed": "en/tts/464eb3d81acb.m4a",
    "coffee": "en/tts/4d8a5f9d49c7.m4a",
    "diet": "en/tts/a90bdb01fc5f.m4a",
+   "dream": "en/tts/9e3689ac7c6f.m4a",
+   "drinking": "en/tts/f3892bebbaac.m4a",
    "each": "en/tts/f3aeab8aecc3.m4a",
+   "entered": "en/tts/42deb0ff0041.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "everyone": "en/tts/78ad997072a0.m4a",
    "finally": "en/tts/a4bb793ebe3a.m4a",
@@ -942,20 +1645,26 @@
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "hours": "en/tts/8ed88b49be47.m4a",
    "house": "en/tts/34d318df1a63.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "light": "en/tts/d8e186bdc7f7.m4a",
+   "manager": "en/tts/99d103a6c00f.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
+   "neighbors": "en/tts/4dc7f9e7985c.m4a",
    "new": "en/tts/e46a6c60c331.m4a",
+   "noisily": "en/tts/80abd679370b.m4a",
    "nurse": "en/tts/b25e85ab303e.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "other": "en/tts/d0cb9e3894fe.m4a",
    "painter": "en/tts/4b79ecb53455.m4a",
    "people": "en/tts/4da335980063.m4a",
    "plans": "en/tts/2fefb0ab728d.m4a",
+   "poor": "en/tts/556772c64390.m4a",
+   "pub": "en/tts/77b538608071.m4a",
    "quietly": "en/tts/f841cabe440d.m4a",
    "said": "en/tts/094d41662475.m4a",
    "sees": "en/tts/bcbf1a29a777.m4a",
@@ -965,19 +1674,23 @@
    "talking": "en/tts/7120372a701b.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "their": "en/tts/b1acbd76f218.m4a",
    "there": "en/tts/9c0ebb3779b5.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "toby": "en/tts/6ec1f5c1dfca.m4a",
    "tom": "en/tts/f671cd79de78.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "tourist": "en/tts/ec80dff356fa.m4a",
    "two": "en/tts/b2b71eec9223.m4a",
    "were": "en/tts/73035781558e.m4a",
    "where": "en/tts/1a134c4da651.m4a",
    "who": "en/tts/6b2db165990d.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
-   "would": "en/tts/006058baabf0.m4a"
+   "would": "en/tts/006058baabf0.m4a",
+   "york": "en/tts/75afa25b12a2.m4a"
   },
   "es": {
    "hablar": "es/tts/3e50f6649d00.m4a",

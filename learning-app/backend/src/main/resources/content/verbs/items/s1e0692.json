@@ -409,16 +409,943 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni znaleźli klucze, zanim wróciliśmy.",
+   "en": "They had found the keys before we returned.",
+   "es": "Ellos habían encontrado las llaves antes de que volviéramos.",
+   "fr": "Ils avaient trouvé les clés avant que nous ne rentrions."
+  },
+  "LIT": {
+   "pl": "Znalazła skarb pod starym mostem.",
+   "en": "She found a treasure under the old bridge.",
+   "es": "Encontró un tesoro bajo el puente viejo.",
+   "fr": "Elle trouva un trésor sous le vieux pont."
+  },
+  "IMPF": {
+   "pl": "Zawsze znajdowaliście czas na grę.",
+   "en": "You were always finding time for a game.",
+   "es": "Siempre encontrabais tiempo para el juego.",
+   "fr": "Vous trouviez toujours du temps pour le jeu."
+  },
+  "PAST": {
+   "pl": "Wczoraj on znalazł portfel w autobusie.",
+   "en": "He found a wallet on the bus yesterday.",
+   "es": "Ayer encontró una cartera en el autobús.",
+   "fr": "Hier, il a trouvé un portefeuille dans le bus."
+  },
+  "PERF": {
+   "pl": "Dzisiaj znaleźliśmy nową restaurację.",
+   "en": "We have found a new restaurant today.",
+   "es": "Hoy hemos encontrado un restaurante nuevo.",
+   "fr": "Nous avons trouvé un nouveau restaurant aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Ja zawsze znajduję dobre grzyby w tym lesie.",
+   "en": "I always find good mushrooms in this forest.",
+   "es": "Siempre encuentro setas buenas en este bosque.",
+   "fr": "Je trouve toujours de bons champignons dans cette forêt."
+  },
+  "CONT": {
+   "pl": "Ty właśnie znajdujesz właściwe słowo w słowniku.",
+   "en": "You are finding the right word in the dictionary right now.",
+   "es": "Ahora mismo estás encontrando la palabra correcta en el diccionario.",
+   "fr": "Tu es en train de trouver le bon mot dans le dictionnaire."
+  },
+  "NEAR": {
+   "pl": "Zaraz znajdę twoje klucze.",
+   "en": "I am going to find your keys soon.",
+   "es": "Voy a encontrar tus llaves enseguida.",
+   "fr": "Je vais trouver tes clés tout de suite."
+  },
+  "FUT": {
+   "pl": "Jutro ty znajdziesz lepszą pracę.",
+   "en": "You will find a better job tomorrow.",
+   "es": "Mañana encontrarás un trabajo mejor.",
+   "fr": "Demain, tu trouveras un meilleur emploi."
+  },
+  "COND": {
+   "pl": "My znaleźlibyśmy dom szybciej z mapą.",
+   "en": "We would find the house faster with a map.",
+   "es": "Encontraríamos la casa más rápido con un mapa.",
+   "fr": "Nous trouverions la maison plus vite avec une carte."
+  },
+  "COND2": {
+   "pl": "Wy znaleźlibyście drogę, gdybyście mieli mapę.",
+   "en": "You would have found the way if you had had a map.",
+   "es": "Habríais encontrado el camino si hubierais tenido un mapa.",
+   "fr": "Vous auriez trouvé le chemin si vous aviez eu une carte."
+  },
+  "SUBJ": {
+   "pl": "Mam nadzieję, że on wkrótce znajdzie mieszkanie.",
+   "en": "I hope he finds a flat soon.",
+   "es": "Espero que encuentre pronto un piso.",
+   "fr": "J'espère qu'il trouve un appartement bientôt."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyliśmy się, że znaleźliśmy właściwą drogę.",
+   "en": "We were happy that we had found the right way.",
+   "es": "Nos alegraba que encontráramos el camino correcto.",
+   "fr": "Nous étions contents que nous ayons trouvé le bon chemin."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Znalazła skarb pod starym mostem.",
+     "en": "She found a treasure under the old bridge.",
+     "es": "Encontró un tesoro bajo el puente viejo.",
+     "fr": "Elle trouva un trésor sous le vieux pont."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Znalazła skarb pod starym mostem.",
+     "en": "She found a treasure under the old bridge.",
+     "es": "Encontró un tesoro bajo el puente viejo.",
+     "fr": "Elle trouva un trésor sous le vieux pont."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj znaleźliśmy nową restaurację.",
+     "en": "We have found a new restaurant today.",
+     "es": "Hoy hemos encontrado un restaurante nuevo.",
+     "fr": "Nous avons trouvé un nouveau restaurant aujourd'hui."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "better": {
+    "pl": "lepiej",
+    "es": "mejor",
+    "fr": "mieux"
+   },
+   "bridge": {
+    "pl": "moście",
+    "es": "puente",
+    "fr": "pont"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús",
+    "fr": "bus"
+   },
+   "faster": {
+    "pl": "szybciej",
+    "es": "más rápido",
+    "fr": "plus vite"
+   },
+   "find": {
+    "pl": "znaleźć",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
+   "finding": {
+    "pl": "odkrycie",
+    "es": "hallazgo",
+    "fr": "résultat"
+   },
+   "finds": {
+    "pl": "znajduje",
+    "es": "encuentra",
+    "fr": "trouve"
+   },
+   "flat": {
+    "pl": "mieszkanie",
+    "es": "piso",
+    "fr": "appartement"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "forest": {
+    "pl": "las",
+    "es": "bosque",
+    "fr": "forêt"
+   },
+   "found": {
+    "pl": "znalazł",
+    "es": "encontró",
+    "fr": "a trouvé"
+   },
+   "game": {
+    "pl": "mecz",
+    "es": "partido",
+    "fr": "match"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "good": {
+    "pl": "dobry",
+    "es": "bueno",
+    "fr": "bon"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "happy": {
+    "pl": "szczęśliwa",
+    "es": "feliz",
+    "fr": "heureux"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "hope": {
+    "pl": "nadziei",
+    "es": "esperanza",
+    "fr": "espoir"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "job": {
+    "pl": "praca",
+    "es": "trabajo",
+    "fr": "travail"
+   },
+   "keys": {
+    "pl": "key – klucze",
+    "es": "key – llaves",
+    "fr": "key – les clés"
+   },
+   "map": {
+    "pl": "mapa",
+    "es": "mapa",
+    "fr": "carte"
+   },
+   "mushrooms": {
+    "pl": "grzyby",
+    "es": "setas",
+    "fr": "champignons"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "restaurant": {
+    "pl": "restauracja",
+    "es": "restaurante",
+    "fr": "restaurant"
+   },
+   "returned": {
+    "pl": "wrócił",
+    "es": "volvió",
+    "fr": "est retourné"
+   },
+   "right": {
+    "pl": "ma rację",
+    "es": "tener razón (be right)",
+    "fr": "avoir raison (be right)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "soon": {
+    "pl": "wkrótce",
+    "es": "pronto",
+    "fr": "bientôt"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "treasure": {
+    "pl": "skarb",
+    "es": "tesoro",
+    "fr": "trésor"
+   },
+   "under": {
+    "pl": "pod",
+    "es": "bajo",
+    "fr": "sous"
+   },
+   "wallet": {
+    "pl": "portfel",
+    "es": "cartera",
+    "fr": "portefeuille"
+   },
+   "way": {
+    "pl": "sposób",
+    "es": "manera",
+    "fr": "manière"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "word": {
+    "pl": "słowo",
+    "es": "palabra",
+    "fr": "mot"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   },
+   "your": {
+    "pl": "twoje",
+    "es": "tu",
+    "fr": "tes"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "autobús": {
+    "pl": "autobus",
+    "fr": "bus"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bajo": {
+    "pl": "pod",
+    "fr": "sous"
+   },
+   "bosque": {
+    "pl": "las",
+    "fr": "forêt"
+   },
+   "buenas": {
+    "pl": "dobre",
+    "fr": "bonnes"
+   },
+   "camino": {
+    "pl": "droga",
+    "fr": "chemin"
+   },
+   "cartera": {
+    "pl": "portfel",
+    "fr": "portefeuille"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "correcto": {
+    "pl": "poprawne",
+    "fr": "correct"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "encontrado": {
+    "pl": "znalazła",
+    "fr": "trouvé"
+   },
+   "encontrar": {
+    "pl": "znaleźć",
+    "fr": "trouver"
+   },
+   "encontró": {
+    "pl": "znalazł",
+    "fr": "a trouvé"
+   },
+   "encuentre": {
+    "pl": "znajdzie (tryb łączący)",
+    "fr": "trouve (subjuntivo – subjonctif)"
+   },
+   "encuentro": {
+    "pl": "spotkanie",
+    "fr": "rencontre"
+   },
+   "enseguida": {
+    "pl": "od razu",
+    "fr": "tout de suite"
+   },
+   "espero": {
+    "pl": "mam nadzieję (esperar – mieć nadzieję)",
+    "fr": "j'espère (esperar – espérer)"
+   },
+   "este": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "juego": {
+    "pl": "gra",
+    "fr": "jeu"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "llaves": {
+    "pl": "klucze",
+    "fr": "clés"
+   },
+   "mapa": {
+    "pl": "mapa",
+    "fr": "carte"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
+   },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "nos": {
+    "pl": "nam",
+    "fr": "nous"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau"
+   },
+   "palabra": {
+    "pl": "słowo",
+    "fr": "mot"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "piso": {
+    "pl": "mieszkanie",
+    "fr": "appartement"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "puente": {
+    "pl": "most",
+    "fr": "pont"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "restaurante": {
+    "pl": "restauracja",
+    "fr": "restaurant"
+   },
+   "rápido": {
+    "pl": "szybko",
+    "fr": "vite"
+   },
+   "setas": {
+    "pl": "grzyby",
+    "fr": "champignons"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "tenido": {
+    "pl": "przeszedł (miał)",
+    "fr": "eu"
+   },
+   "tesoro": {
+    "pl": "skarb",
+    "fr": "trésor"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   },
+   "tus": {
+    "pl": "swoje",
+    "fr": "tes"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "viejo": {
+    "pl": "stary",
+    "fr": "vieux"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "appartement": {
+    "pl": "mieszkanie",
+    "es": "piso, apartamento"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
+   },
+   "bon": {
+    "pl": "dobry",
+    "es": "bueno"
+   },
+   "bons": {
+    "pl": "dobrzy",
+    "es": "buenos"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús"
+   },
+   "carte": {
+    "pl": "mapa",
+    "es": "mapa"
+   },
+   "cette": {
+    "pl": "ta",
+    "es": "esta"
+   },
+   "champignons": {
+    "pl": "grzyby",
+    "es": "setas, champiñones"
+   },
+   "chemin": {
+    "pl": "droga",
+    "es": "camino"
+   },
+   "clés": {
+    "pl": "klucze",
+    "es": "llaves"
+   },
+   "contents": {
+    "pl": "zadowoleni",
+    "es": "contentos"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "emploi": {
+    "pl": "posada, zatrudnienie",
+    "es": "empleo, puesto de trabajo"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "eu": {
+    "pl": "miała (avoir)",
+    "es": "tuvo (avoir)"
+   },
+   "forêt": {
+    "pl": "las",
+    "es": "bosque"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'espère": {
+    "pl": "mam nadzieję",
+    "es": "espero"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jeu": {
+    "pl": "gra",
+    "es": "juego"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "meilleur": {
+    "pl": "najlepszy",
+    "es": "mejor"
+   },
+   "mot": {
+    "pl": "słowo",
+    "es": "palabra"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveau": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "pont": {
+    "pl": "most",
+    "es": "puente"
+   },
+   "portefeuille": {
+    "pl": "portfel",
+    "es": "cartera"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "restaurant": {
+    "pl": "restauracja",
+    "es": "restaurante"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "sous": {
+    "pl": "pod",
+    "es": "bajo"
+   },
+   "suite": {
+    "pl": "tout de suite – natychmiast",
+    "es": "tout de suite – enseguida"
+   },
+   "temps": {
+    "pl": "czas",
+    "es": "tiempo"
+   },
+   "tes": {
+    "pl": "twoje",
+    "es": "tus"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "trouva": {
+    "pl": "znalazł",
+    "es": "encontró"
+   },
+   "trouve": {
+    "pl": "znajduje",
+    "es": "encuentra"
+   },
+   "trouver": {
+    "pl": "znaleźć",
+    "es": "encontrar"
+   },
+   "trouvé": {
+    "pl": "znalazł",
+    "es": "encontrado"
+   },
+   "trésor": {
+    "pl": "skarb",
+    "es": "tesoro"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo"
+   },
+   "vite": {
+    "pl": "szybko",
+    "es": "rápido"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   }
+  }
  },
  "audio": {
   "en": {

@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Usiedliście, zanim zaczął się film.",
+   "en": "You had sat down before the film started.",
+   "es": "Os habíais sentado antes de empezar la película.",
+   "fr": "Vous vous étiez assis avant de commencer le film."
+  },
+  "LIT": {
+   "pl": "Goście usiedli przy długim stole.",
+   "en": "The guests sat down at the long table.",
+   "es": "Los invitados se sentaron a la mesa larga.",
+   "fr": "Les invités s'assirent à la grande table."
+  },
+  "IMPF": {
+   "pl": "Siadałem tam, gdy zadzwonił telefon.",
+   "en": "I was sitting there when the phone rang.",
+   "es": "Me sentaba allí cuando sonó el teléfono.",
+   "fr": "Je m'assoyais là quand le téléphone a sonné."
+  },
+  "PAST": {
+   "pl": "Wczoraj usiadł na kanapie.",
+   "en": "He sat on the sofa yesterday.",
+   "es": "Ayer se sentó en el sofá.",
+   "fr": "Hier, il s'est assis sur le canapé."
+  },
+  "PERF": {
+   "pl": "Ona już usiadła przy stole.",
+   "en": "She has already sat down at the table.",
+   "es": "Ya se ha sentado a la mesa.",
+   "fr": "Elle s'est déjà assise à la table."
+  },
+  "PRES": {
+   "pl": "Siadam przy oknie każdego poranka.",
+   "en": "I sit by the window every morning.",
+   "es": "Me siento junto a la ventana cada mañana.",
+   "fr": "Je m'assois près de la fenêtre chaque matin."
+  },
+  "CONT": {
+   "pl": "Właśnie siadasz obok mnie.",
+   "en": "You are sitting down next to me now.",
+   "es": "Te estás sentando a mi lado.",
+   "fr": "Tu t'assois à côté de moi."
+  },
+  "NEAR": {
+   "pl": "Zaraz usiądę obok ciebie.",
+   "en": "I am going to sit near you.",
+   "es": "Voy a sentarme cerca de ti.",
+   "fr": "Je vais m'asseoir près de toi."
+  },
+  "FUT": {
+   "pl": "Jutro usiądziesz obok mnie.",
+   "en": "You will sit next to me tomorrow.",
+   "es": "Mañana te sentarás a mi lado.",
+   "fr": "Demain, tu t'assoiras à côté de moi."
+  },
+  "COND": {
+   "pl": "On usiadłby tutaj chętnie.",
+   "en": "He would gladly sit here.",
+   "es": "Él se sentaría aquí con gusto.",
+   "fr": "Il s'assoirait ici avec plaisir."
+  },
+  "COND2": {
+   "pl": "Usiedlibyśmy razem, ale autobus był pełny.",
+   "en": "We would have sat together, but the bus was full.",
+   "es": "Nos habríamos sentado juntos, pero el autobús estaba lleno.",
+   "fr": "Nous nous serions assis ensemble, mais le bus était plein."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby usiedli obok mnie.",
+   "en": "I want them to sit next to me.",
+   "es": "Quiero que se sienten a mi lado.",
+   "fr": "Je veux qu'ils s'assoient à côté de moi."
+  },
+  "SUBJ2": {
+   "pl": "Było dziwne, że usiedli w kuchni.",
+   "en": "It was strange that they sat in the kitchen.",
+   "es": "Era extraño que se sentaran en la cocina.",
+   "fr": "C'était étrange qu'ils se soient assis dans la cuisine."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Goście usiedli przy długim stole.",
+     "en": "The guests sat down at the long table.",
+     "es": "Los invitados se sentaron a la mesa larga.",
+     "fr": "Les invités s'assirent à la grande table."
+    },
     {
      "en": "She sat in a comfortable seat in front of the stage.",
      "pl": "Usiadła na wygodnym miejscu przed sceną.",
@@ -450,11 +535,43 @@
      "pl": "Emma siada między Tomem a Kate.",
      "es": "Emma se sienta entre Tom y Kate.",
      "fr": "Emma s'assied entre Tom et Kate."
+    },
+    {
+     "en": "Nina sits behind her desk in class.",
+     "pl": "Nina siedzi za swoim biurkiem w klasie.",
+     "es": "Nina está detrás de su escritorio en clase.",
+     "fr": "Nina est assise derrière son bureau en classe."
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Goście usiedli przy długim stole.",
+     "en": "The guests sat down at the long table.",
+     "es": "Los invitados se sentaron a la mesa larga.",
+     "fr": "Les invités s'assirent à la grande table."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Ona już usiadła przy stole.",
+     "en": "She has already sat down at the table.",
+     "es": "Ya se ha sentado a la mesa.",
+     "fr": "Elle s'est déjà assise à la table."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie siadasz obok mnie.",
+     "en": "You are sitting down next to me now.",
+     "es": "Te estás sentando a mi lado.",
+     "fr": "Tu t'assois à côté de moi."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
@@ -468,10 +585,40 @@
     "es": "todos",
     "fr": "tous"
    },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "behind": {
+    "pl": "za",
+    "es": "detrás de",
+    "fr": "derrière"
    },
    "between": {
     "pl": "między",
@@ -483,15 +630,45 @@
     "es": "grande",
     "fr": "grand"
    },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús",
+    "fr": "bus"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "by": {
+    "pl": "przez",
+    "es": "por",
+    "fr": "par"
+   },
    "cat": {
     "pl": "kot",
     "es": "gato",
     "fr": "chat"
    },
+   "class": {
+    "pl": "klasa",
+    "es": "clase",
+    "fr": "classe"
+   },
    "comfortable": {
     "pl": "wygodny",
     "es": "cómodo",
     "fr": "confortable"
+   },
+   "desk": {
+    "pl": "biurko",
+    "es": "escritorio",
+    "fr": "bureau"
+   },
+   "down": {
+    "pl": "w dół",
+    "es": "abajo",
+    "fr": "en bas"
    },
    "emma": {
     "pl": "Emma (imię)",
@@ -503,10 +680,20 @@
     "es": "tarde",
     "fr": "soir"
    },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
    "expected": {
     "pl": "oczekiwali",
     "es": "esperaba",
     "fr": "s'attendait à"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
    },
    "fisherman's": {
     "pl": "rybaka",
@@ -523,6 +710,21 @@
     "es": "principal",
     "fr": "devant (in front of)"
    },
+   "full": {
+    "pl": "pełen",
+    "es": "lleno",
+    "fr": "plein"
+   },
+   "gladly": {
+    "pl": "chętnie",
+    "es": "de buen grado, con gusto",
+    "fr": "volontiers"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
    "greg's": {
     "pl": "Grega",
     "es": "de Greg",
@@ -533,10 +735,30 @@
     "es": "suelo",
     "fr": "sol"
    },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
    "hall": {
     "pl": "sala",
     "es": "sala",
     "fr": "salle"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -548,20 +770,80 @@
     "es": "ayudar",
     "fr": "aider"
    },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
    "his": {
     "pl": "jego",
     "es": "su",
     "fr": "son"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
    },
    "in": {
     "pl": "w",
     "es": "en",
     "fr": "dans"
    },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
    "kate": {
     "pl": "Kate (imię)",
     "es": "Kate (nombre)",
     "fr": "Kate (prénom)"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo",
+    "fr": "long"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "nina": {
+    "pl": "Nina (imię)",
+    "es": "Nina (nombre)",
+    "fr": "Nina (prénom)"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "of": {
     "pl": "o",
@@ -583,6 +865,16 @@
     "es": "bolígrafo",
     "fr": "stylo"
    },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "rang": {
+    "pl": "zadzwonił",
+    "es": "sonó (sonar)",
+    "fr": "a sonné"
+   },
    "sat": {
     "pl": "siedział",
     "es": "se sentaba",
@@ -603,46 +895,579 @@
     "es": "ella",
     "fr": "elle"
    },
+   "sit": {
+    "pl": "siadają",
+    "es": "se sientan",
+    "fr": "s'asseyent"
+   },
    "sits": {
     "pl": "siedzi",
     "es": "se sienta",
     "fr": "s'assoit"
+   },
+   "sitting": {
+    "pl": "siedząc",
+    "es": "sentado",
+    "fr": "assis"
    },
    "small": {
     "pl": "mały",
     "es": "pequeño",
     "fr": "petit"
    },
+   "sofa": {
+    "pl": "kanapa",
+    "es": "sofá",
+    "fr": "canapé"
+   },
    "stage": {
     "pl": "scena",
     "es": "escenario",
     "fr": "scène"
+   },
+   "started": {
+    "pl": "zaczęła",
+    "es": "empezó",
+    "fr": "a commencé"
+   },
+   "strange": {
+    "pl": "dziwny",
+    "es": "extraño",
+    "fr": "étrange"
    },
    "table": {
     "pl": "stół",
     "es": "mesa",
     "fr": "table"
    },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
    },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "together": {
+    "pl": "razem",
+    "es": "juntos",
+    "fr": "ensemble"
+   },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)",
     "fr": "Tom (prénom)"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "autobús": {
+    "pl": "autobus",
+    "fr": "bus"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "empezar": {
+    "pl": "zacząć",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "extraño": {
+    "pl": "dziwny",
+    "fr": "étrange"
+   },
+   "gusto": {
+    "pl": "przyjemność",
+    "fr": "plaisir"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "habríamos": {
+    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
+    "fr": "nous aurions (conditionnel)"
+   },
+   "invitados": {
+    "pl": "goście",
+    "fr": "invités"
+   },
+   "junto": {
+    "pl": "obok (junto a)",
+    "fr": "à côté (junto a)"
+   },
+   "juntos": {
+    "pl": "razem",
+    "fr": "ensemble"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lado": {
+    "pl": "strona, bok",
+    "fr": "côté"
+   },
+   "larga": {
+    "pl": "długa",
+    "fr": "longue"
+   },
+   "lleno": {
+    "pl": "pełen",
+    "fr": "plein"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "mesa": {
+    "pl": "stół",
+    "fr": "table"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "nos": {
+    "pl": "nam",
+    "fr": "nous"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "sentaba": {
+    "pl": "siadała",
+    "fr": "s'asseyait"
+   },
+   "sentado": {
+    "pl": "siedząc",
+    "fr": "assis"
+   },
+   "sentaron": {
+    "pl": "usiedli",
+    "fr": "s'assirent"
+   },
+   "sentó": {
+    "pl": "usiadł",
+    "fr": "s'est assis"
+   },
+   "sienten": {
+    "pl": "czują (se sienten – czują się)",
+    "fr": "sentent (se sienten – ils se sentent)"
+   },
+   "siento": {
+    "pl": "czuję (sentirse – czuć się)",
+    "fr": "je me sens (sentirse – se sentir)"
+   },
+   "sofá": {
+    "pl": "kanapa",
+    "fr": "canapé"
+   },
+   "sonó": {
+    "pl": "zadzwonił",
+    "fr": "a sonné"
+   },
+   "te": {
+    "pl": "cię",
+    "fr": "te"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "assis": {
+    "pl": "siedząc",
+    "es": "sentado"
+   },
+   "assise": {
+    "pl": "usiadła",
+    "es": "sentada"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era"
+   },
+   "canapé": {
+    "pl": "kanapa",
+    "es": "sofá"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "commencer": {
+    "pl": "zacząć",
+    "es": "empezar"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "côté": {
+    "pl": "strona",
+    "es": "lado"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "ensemble": {
+    "pl": "razem",
+    "es": "juntos"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "grande": {
+    "pl": "wielka",
+    "es": "grande"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "là": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "moi": {
+    "pl": "mnie",
+    "es": "mí"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "plaisir": {
+    "pl": "przyjemność",
+    "es": "placer"
+   },
+   "plein": {
+    "pl": "pełen",
+    "es": "lleno"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "s'assirent": {
+    "pl": "s'asseoir – usiadły",
+    "es": "s'asseoir – se sentaron"
+   },
+   "s'est": {
+    "pl": "się (czasownik zwrotny)",
+    "es": "se (verbo reflexivo)"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "soient": {
+    "pl": "są (subjonctif)",
+    "es": "sean (subjuntivo)"
+   },
+   "sonné": {
+    "pl": "zadzwonił",
+    "es": "sonó"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa"
+   },
+   "toi": {
+    "pl": "ty (forma akcentowana)",
+    "es": "ti (forma tónica)"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   },
+   "étrange": {
+    "pl": "dziwny",
+    "es": "extraño"
+   }
+  }
  },
  "audio": {
   "en": {
    "to sit": "en/tts/706b86747361.m4a",
    "had sat": "en/tts/00c8137996fc.m4a",
+   "sat": "en/tts/fa8b6273bed7.m4a",
    "have sat": "en/tts/6775aef4be93.m4a",
    "has sat": "en/tts/6a90a3309c6c.m4a",
+   "sit": "en/tts/1fca9dfd7565.m4a",
    "sits": "en/tts/543f39d48eed.m4a",
    "am going to sit": "en/tts/6e241f4a1ef2.m4a",
    "are going to sit": "en/tts/77b14ca32139.m4a",
@@ -661,11 +1486,6 @@
    "His cat sits on the table.": "en/tts/296f8980609c.m4a",
    "A small fly sits on Greg's pen.": "en/tts/ecc080bd6644.m4a",
    "Emma sits between Tom and Kate.": "en/tts/b6d251f3139c.m4a",
-   "fisherman's": "en/tts/ddbd84416db4.m4a",
-   "greg's": "en/tts/b444a4cc0a33.m4a",
-   "hall": "en/tts/f31c9ea0bcb3.m4a",
-   "sat": "en/tts/fa8b6273bed7.m4a",
-   "sit": "en/tts/1fca9dfd7565.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
@@ -676,9 +1496,12 @@
    "emma": "en/tts/775cadbfe39c.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "expected": "en/tts/332c9658b44e.m4a",
+   "fisherman's": "en/tts/ddbd84416db4.m4a",
    "fly": "en/tts/5b2bdeeca5f7.m4a",
    "front": "en/tts/3e36d518a8ed.m4a",
+   "greg's": "en/tts/b444a4cc0a33.m4a",
    "ground": "en/tts/354e72b5c9c0.m4a",
+   "hall": "en/tts/f31c9ea0bcb3.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "help": "en/tts/da69a79f188d.m4a",
    "his": "en/tts/6d10857b8e80.m4a",

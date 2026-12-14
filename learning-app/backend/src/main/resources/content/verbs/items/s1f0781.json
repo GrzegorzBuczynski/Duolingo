@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni wrócili do domu przed burzą.",
+   "en": "They had returned home before the storm.",
+   "es": "Habían vuelto a casa antes de la tormenta.",
+   "fr": "Ils étaient rentrés avant la tempête."
+  },
+  "LIT": {
+   "pl": "Wróciłem do domu po zmroku.",
+   "en": "I returned home at dusk.",
+   "es": "Volví a casa al anochecer.",
+   "fr": "Je rentrai à la maison au crépuscule."
+  },
+  "IMPF": {
+   "pl": "Wracaliście do domu, gdy zaczęło padać.",
+   "en": "You were returning home when it started to rain.",
+   "es": "Volvíais a casa cuando empezó a llover.",
+   "fr": "Vous rentriez quand il a commencé à pleuvoir."
+  },
+  "PAST": {
+   "pl": "On wrócił do domu wczoraj wieczorem.",
+   "en": "He returned home yesterday evening.",
+   "es": "Volvió a casa ayer por la tarde.",
+   "fr": "Il est rentré hier soir."
+  },
+  "PERF": {
+   "pl": "My już wróciliśmy do domu.",
+   "en": "We have already returned home.",
+   "es": "Ya hemos vuelto a casa.",
+   "fr": "Nous sommes déjà rentrés."
+  },
+  "PRES": {
+   "pl": "Wracam do domu o szóstej.",
+   "en": "I return home at six o'clock.",
+   "es": "Vuelvo a casa a las seis.",
+   "fr": "Je rentre à la maison à six heures."
+  },
+  "CONT": {
+   "pl": "Wracasz teraz do domu?",
+   "en": "Are you returning home now?",
+   "es": "¿Estás volviendo a casa ahora?",
+   "fr": "Tu rentres à la maison maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Zamierzasz wrócić do domu dziś wieczorem.",
+   "en": "You are going to return home tonight.",
+   "es": "Vas a volver a casa esta noche.",
+   "fr": "Tu vas rentrer à la maison ce soir."
+  },
+  "FUT": {
+   "pl": "Ona wróci do domu w niedzielę.",
+   "en": "She will return home on Sunday.",
+   "es": "Volverá a casa el domingo.",
+   "fr": "Elle rentrera à la maison dimanche."
+  },
+  "COND": {
+   "pl": "My wrócilibyśmy do domu wcześniej.",
+   "en": "We would return home earlier.",
+   "es": "Volveríamos a casa antes.",
+   "fr": "Nous rentrerions à la maison plus tôt."
+  },
+  "COND2": {
+   "pl": "Oni wróciliby do domu na czas.",
+   "en": "They would have returned home on time.",
+   "es": "Habrían vuelto a casa a tiempo.",
+   "fr": "Ils seraient rentrés à la maison à temps."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś wrócił do domu.",
+   "en": "I want you to return home.",
+   "es": "Quiero que vuelvas a casa.",
+   "fr": "Je veux que tu rentres à la maison."
+  },
+  "SUBJ2": {
+   "pl": "Dziwne, że wróciłem do domu tak późno.",
+   "en": "It is strange that I returned home so late.",
+   "es": "Era raro que volviera a casa tan tarde.",
+   "fr": "C'est étrange que je sois rentré si tard."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Wróciłem do domu po zmroku.",
+     "en": "I returned home at dusk.",
+     "es": "Volví a casa al anochecer.",
+     "fr": "Je rentrai à la maison au crépuscule."
+    }
+   ],
    "PRES": [
     {
      "en": "She returns home late, but she is very glad.",
@@ -423,6 +510,12 @@
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Wróciłem do domu po zmroku.",
+     "en": "I returned home at dusk.",
+     "es": "Volví a casa al anochecer.",
+     "fr": "Je rentrai à la maison au crépuscule."
+    },
     {
      "es": "Volvimos a casa muy cansados pero contentos.",
      "pl": "Wróciliśmy do domu bardzo zmęczeni, ale zadowoleni.",
@@ -449,6 +542,11 @@
      "es": "La oveja y el cerdo vuelven a casa.",
      "pl": "Owca i świnia wracają do domu.",
      "fr": "Le mouton et le cochon rentrent à la maison."
+    },
+    {
+     "es": "Tom pasa la noche en el hotel y vuelve a casa por la mañana.",
+     "pl": "Tom spędza noc w hotelu i wraca rano.",
+     "fr": "Tom passe la nuit à l'hôtel et rentre le matin."
     }
    ]
   },
@@ -461,6 +559,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "My już wróciliśmy do domu.",
+     "en": "We have already returned home.",
+     "es": "Ya hemos vuelto a casa.",
+     "fr": "Nous sommes déjà rentrés."
+    },
     {
      "fr": "Hier soir, Pierre est rentré tard.",
      "pl": "Wczoraj wieczorem Pierre wrócił późno.",
@@ -478,6 +582,12 @@
     }
    ],
    "PRES": [
+    {
+     "pl": "Wracasz teraz do domu?",
+     "en": "Are you returning home now?",
+     "es": "¿Estás volviendo a casa ahora?",
+     "fr": "Tu rentres à la maison maintenant ?"
+    },
     {
      "fr": "Désolée, maman, je rentre tard…",
      "pl": "Przykro mi, mamo, wracam późno…",
@@ -505,30 +615,130 @@
  },
  "glossary": {
   "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
    "but": {
     "pl": "ale",
     "es": "pero",
     "fr": "mais"
+   },
+   "dusk": {
+    "pl": "zmierzch",
+    "es": "anochecer",
+    "fr": "crépuscule"
+   },
+   "earlier": {
+    "pl": "wcześniej",
+    "es": "antes",
+    "fr": "plus tôt"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
    },
    "glad": {
     "pl": "zadowolony",
     "es": "contento",
     "fr": "content"
    },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
    "home": {
     "pl": "do domu",
     "es": "a casa",
     "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
    },
    "is": {
     "pl": "jest",
     "es": "es",
     "fr": "est"
    },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
    "late": {
     "pl": "późno",
     "es": "tarde",
     "fr": "tard"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "o'clock": {
+    "pl": "godzina",
+    "es": "en punto (la hora)",
+    "fr": "heures"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "rain": {
+    "pl": "deszcz",
+    "es": "lluvia",
+    "fr": "pluie"
+   },
+   "return": {
+    "pl": "wróci",
+    "es": "volver",
+    "fr": "revenir"
+   },
+   "returned": {
+    "pl": "wrócił",
+    "es": "volvió",
+    "fr": "est retourné"
+   },
+   "returning": {
+    "pl": "powrót",
+    "es": "volver",
+    "fr": "de revenir"
    },
    "returns": {
     "pl": "wraca",
@@ -540,16 +750,136 @@
     "es": "ella",
     "fr": "elle"
    },
+   "six": {
+    "pl": "sześć",
+    "es": "seis",
+    "fr": "six"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "started": {
+    "pl": "zaczęła",
+    "es": "empezó",
+    "fr": "a commencé"
+   },
+   "storm": {
+    "pl": "burza",
+    "es": "tormenta",
+    "fr": "tempête"
+   },
+   "strange": {
+    "pl": "dziwny",
+    "es": "extraño",
+    "fr": "étrange"
+   },
+   "sunday": {
+    "pl": "niedziela",
+    "es": "domingo",
+    "fr": "dimanche"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
    "very": {
     "pl": "bardzo",
     "es": "muy",
     "fr": "très"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
    "a": {
     "pl": "do",
     "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "anochecer": {
+    "pl": "o zmroku (al anochecer)",
+    "fr": "à la nuit tombée (al anochecer)"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
    },
    "cansados": {
     "pl": "zmęczone",
@@ -571,21 +901,61 @@
     "pl": "zadowoleni",
     "fr": "contents"
    },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
    "desde": {
     "pl": "od",
     "fr": "depuis"
+   },
+   "domingo": {
+    "pl": "niedziela",
+    "fr": "dimanche"
    },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
    },
+   "empezó": {
+    "pl": "zaczęła",
+    "fr": "a commencé"
+   },
    "en": {
     "pl": "w",
     "fr": "dans"
    },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
    "felices": {
     "pl": "szczęśliwi",
     "fr": "heureux"
+   },
+   "habrían": {
+    "pl": "by się (habrían reencontrado)",
+    "fr": "ne se seraient (habrían reencontrado)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
    },
    "isabel": {
     "pl": "Isabel (imię)",
@@ -594,6 +964,18 @@
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "llover": {
+    "pl": "padać (o deszczu)",
+    "fr": "pleuvoir"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
    },
    "metro": {
     "pl": "metro",
@@ -607,9 +989,17 @@
     "pl": "bardzo",
     "fr": "très"
    },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
    "oveja": {
     "pl": "owca",
     "fr": "mouton"
+   },
+   "pasa": {
+    "pl": "spędza",
+    "fr": "passe"
    },
    "pasado": {
     "pl": "zeszły",
@@ -623,13 +1013,49 @@
     "pl": "plaża",
     "fr": "plage"
    },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
    "pronto": {
     "pl": "wkrótce",
     "fr": "bientôt"
    },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "raro": {
+    "pl": "dziwny",
+    "fr": "étrange"
+   },
+   "seis": {
+    "pl": "sześć",
+    "fr": "six"
+   },
    "solo": {
     "pl": "tylko",
     "fr": "seulement"
+   },
+   "tan": {
+    "pl": "tak",
+    "fr": "si, tellement"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   },
+   "tormenta": {
+    "pl": "burza",
+    "fr": "orage"
    },
    "verano": {
     "pl": "lato",
@@ -643,13 +1069,37 @@
     "pl": "wracamy",
     "fr": "rentrons"
    },
+   "volver": {
+    "pl": "wrócić",
+    "fr": "revenir"
+   },
+   "volverá": {
+    "pl": "wróci (volver)",
+    "fr": "reviendra (volver)"
+   },
+   "volviendo": {
+    "pl": "volverse – stawać się",
+    "fr": "volverse – devenir"
+   },
+   "volviera": {
+    "pl": "volver – wróci (tryb łączący)",
+    "fr": "volver – revienne (subjonctif)"
+   },
    "volvimos": {
     "pl": "wróciliśmy (volver – wracać)",
     "fr": "nous sommes rentrés (volver – rentrer)"
    },
+   "volvió": {
+    "pl": "wrócił",
+    "fr": "retourna"
+   },
    "volví": {
     "pl": "wróciłem",
     "fr": "je suis rentré"
+   },
+   "vuelto": {
+    "pl": "stała się (volverse)",
+    "fr": "revenue"
    },
    "vuelve": {
     "pl": "wraca",
@@ -662,6 +1112,10 @@
    "y": {
     "pl": "i",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
    }
   },
   "fr": {
@@ -677,6 +1131,10 @@
     "pl": "Anna (imię)",
     "es": "Anna (nombre)"
    },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
    "avant": {
     "pl": "przed",
     "es": "antes"
@@ -684,6 +1142,10 @@
    "bernard": {
     "pl": "Bernard (nazwisko)",
     "es": "Bernard (apellido)"
+   },
+   "c'est": {
+    "pl": "to jest",
+    "es": "es / esto es"
    },
    "ce": {
     "pl": "ten",
@@ -693,9 +1155,21 @@
     "pl": "u",
     "es": "en casa de"
    },
+   "commencé": {
+    "pl": "zaczął",
+    "es": "empezado"
+   },
    "contents": {
     "pl": "zadowoleni",
     "es": "contentos"
+   },
+   "crépuscule": {
+    "pl": "zmierzch",
+    "es": "anochecer/crepúsculo"
+   },
+   "dimanche": {
+    "pl": "niedziela",
+    "es": "domingo"
    },
    "dit": {
     "pl": "powiedział",
@@ -704,6 +1178,10 @@
    "du": {
     "pl": "de + le",
     "es": "del (de + le)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "désolée": {
     "pl": "przykro mi (forma żeńska)",
@@ -737,6 +1215,14 @@
     "pl": "wczoraj",
     "es": "ayer"
    },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -752,6 +1238,10 @@
    "madame": {
     "pl": "pani",
     "es": "señora"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
    },
    "mais": {
     "pl": "ale",
@@ -793,6 +1283,14 @@
     "pl": "kamień",
     "es": "piedra"
    },
+   "pleuvoir": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
    "poche": {
     "pl": "kieszeń",
     "es": "bolsillo"
@@ -821,6 +1319,10 @@
     "pl": "wraca",
     "es": "vuelve (a casa)"
    },
+   "rentrer": {
+    "pl": "wracać",
+    "es": "volver"
+   },
    "rentrera": {
     "pl": "wróci",
     "es": "volvería"
@@ -836,6 +1338,18 @@
    "sa": {
     "pl": "swoją",
     "es": "su"
+   },
+   "seraient": {
+    "pl": "byłyby (tryb warunkowy)",
+    "es": "serían (condicional)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "six": {
+    "pl": "sześć",
+    "es": "seis"
    },
    "soir": {
     "pl": "wieczór",
@@ -853,6 +1367,14 @@
     "pl": "późno",
     "es": "tarde"
    },
+   "temps": {
+    "pl": "czas",
+    "es": "tiempo"
+   },
+   "tempête": {
+    "pl": "burza",
+    "es": "tormenta"
+   },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
@@ -865,17 +1387,37 @@
     "pl": "bardzo",
     "es": "muy"
    },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano"
+   },
    "vide": {
     "pl": "pusty",
     "es": "vacío"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
    },
    "à": {
     "pl": "do",
     "es": "a"
    },
+   "étaient": {
+    "pl": "były",
+    "es": "eran"
+   },
    "était": {
     "pl": "był",
     "es": "era"
+   },
+   "étrange": {
+    "pl": "dziwny",
+    "es": "extraño"
    }
   }
  },
@@ -982,19 +1524,19 @@
    "Pronto volvemos a casa felices.": "es/tts/44478aa6cd8f.m4a",
    "Isabel vuelve a casa en el metro.": "es/tts/d3aba4b4e470.m4a",
    "La oveja y el cerdo vuelven a casa.": "es/tts/77ad32b85047.m4a",
-   "cansados": "es/tts/0222bf03d14d.m4a",
-   "cerdo": "es/tts/ccb06457731c.m4a",
-   "contentos": "es/tts/db3ee3f4e2dc.m4a",
-   "felices": "es/tts/d8fc4238836c.m4a",
-   "metro": "es/tts/add35edbb950.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "cansados": "es/tts/0222bf03d14d.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cerdo": "es/tts/ccb06457731c.m4a",
    "coche": "es/tts/1318baea465a.m4a",
+   "contentos": "es/tts/db3ee3f4e2dc.m4a",
    "desde": "es/tts/67d6c65e2731.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "felices": "es/tts/d8fc4238836c.m4a",
    "isabel": "es/tts/b1a8f05439fa.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "metro": "es/tts/add35edbb950.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "muy": "es/tts/14510ea18f9b.m4a",
    "oveja": "es/tts/f6cbc2e29136.m4a",
@@ -1036,6 +1578,7 @@
    "sommes rentré(e)s": "fr/tts/bcdb8ae486e6.m4a",
    "êtes rentré(e)(s)": "fr/tts/3286a0193ce6.m4a",
    "sont rentré(e)s": "fr/tts/a41db2d527bb.m4a",
+   "rentre": "fr/tts/c2a182b37de3.m4a",
    "rentres": "fr/tts/05be5f43e131.m4a",
    "rentrons": "fr/tts/2fc2ce20e2ed.m4a",
    "rentrez": "fr/tts/59507f794553.m4a",
@@ -1081,17 +1624,9 @@
    "Paul paie et rentre à la maison.": "fr/tts/8e84952c15df.m4a",
    "Anna paie et rentre à la maison.": "fr/tts/6d08d94d6108.m4a",
    "Madame Bernard lui a dit qu'elle rentrera avant neuf heures du soir.": "fr/tts/0f2e06a8f139.m4a",
-   "anna": "fr/tts/e094414fca42.m4a",
-   "désolée": "fr/tts/d0bdd5b35693.m4a",
-   "fatigués": "fr/tts/7d98c6377d48.m4a",
-   "heureusement": "fr/tts/027efac8f01d.m4a",
-   "meilleur": "fr/tts/851a067ab126.m4a",
-   "remarqué": "fr/tts/ead6347e62c5.m4a",
-   "rentrés": "fr/tts/05aa70e10be1.m4a",
-   "vide": "fr/tts/044d6fabe49a.m4a",
-   "rentre": "fr/tts/c2a182b37de3.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "ami": "fr/tts/4e3708a438f4.m4a",
+   "anna": "fr/tts/e094414fca42.m4a",
    "avant": "fr/tts/2bd08ebe3db7.m4a",
    "bernard": "fr/tts/e10c035fd40d.m4a",
    "ce": "fr/tts/e12b42478882.m4a",
@@ -1099,10 +1634,13 @@
    "contents": "fr/tts/297bea4bbebb.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "désolée": "fr/tts/d0bdd5b35693.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "fatigués": "fr/tts/7d98c6377d48.m4a",
    "heures": "fr/tts/af442728c366.m4a",
+   "heureusement": "fr/tts/027efac8f01d.m4a",
    "hier": "fr/tts/0ca9ed1317e1.m4a",
    "je": "fr/tts/0c7fbd4fc62f.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
@@ -1111,6 +1649,7 @@
    "mais": "fr/tts/ed007a8efd2a.m4a",
    "maison": "fr/tts/31763cf33933.m4a",
    "maman": "fr/tts/b5cc28faa260.m4a",
+   "meilleur": "fr/tts/851a067ab126.m4a",
    "moment": "fr/tts/557e91e145d2.m4a",
    "neuf": "fr/tts/597b28a8a542.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
@@ -1121,7 +1660,9 @@
    "qu'elle": "fr/tts/4afcf5574fc7.m4a",
    "quand": "fr/tts/f035fe99212f.m4a",
    "que": "fr/tts/2af00b49fabd.m4a",
+   "remarqué": "fr/tts/ead6347e62c5.m4a",
    "rentré": "fr/tts/f3600fdf0934.m4a",
+   "rentrés": "fr/tts/05aa70e10be1.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "sommes": "fr/tts/496d84c943ac.m4a",
@@ -1130,6 +1671,7 @@
    "tom": "fr/tts/3e62ae997c14.m4a",
    "travail": "fr/tts/90ad29dd4ddb.m4a",
    "très": "fr/tts/4adcbd03ebae.m4a",
+   "vide": "fr/tts/044d6fabe49a.m4a",
    "à": "fr/tts/699ce4d45287.m4a",
    "était": "fr/tts/557ef2a82082.m4a"
   }

@@ -133,8 +133,8 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   przycisk „Poziomy” jak w Opowieściach (osobny wybór: `hiddenVerbLevels`, na początku tylko najłatwiejszy poziom).
   Po powrocie z czasownika lista jest przewinięta do niego.
 - **Odmiana** (`components/verbs/VerbView.jsx`): jeden czas na ekranie: nazwa, osoby z odpowiednikiem w języku źródłowym
-  (dotknięcie wiersza odtwarza formę), pod spodem ramka z przykładami (dymki słów, odtwarzanie, tłumaczenie): jedno zdanie na
-  stronę, najwyżej 3, przełącznik „‹ 1 z 3 ›” w ramce zmienia tylko jej treść, a wysokość ramki jest stała. Strzałki przy dolnej krawędzi z nazwą
+  (dotknięcie wiersza odtwarza formę), przyciski „Odmiana” i „Przykłady” pod nazwą czasu: na drugiej
+  zakładce do 5 zdań (dymki słów, odtwarzanie, tłumaczenie). Wybrana zakładka zostaje przy zmianie czasu. Strzałki przy dolnej krawędzi z nazwą
   sąsiedniego czasu: w lewo czasy przeszłe, w prawo „teraz” (EN, ES), przyszłe, przypuszczający i łączący (ES, FR).
 - **Z opowieści:** dymek czasownika ma przycisk „Odmiana” (pole `verb` słowniczka). Otwiera ten sam widok jako warstwę nad
   opowieścią, w pierwszym czasie, do którego pasuje forma (`components/verbs/verbForms.js`), z zaznaczonym wierszem.

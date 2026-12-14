@@ -385,10 +385,89 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wiedziała, że nigdy wcześniej tak nie kochała.",
+   "en": "She knew she had never loved like that.",
+   "es": "Sabía que nunca había amado así.",
+   "fr": "Elle savait qu'elle n'avait jamais aimé ainsi."
+  },
+  "LIT": {
+   "pl": "Książę kochał ją bardziej niż własne królestwo.",
+   "en": "The prince loved her more than his kingdom.",
+   "es": "El príncipe la amó más que a su reino.",
+   "fr": "Le prince l'aima plus que son royaume."
+  },
+  "IMPF": {
+   "pl": "Czy kochaliście ten ogród?",
+   "en": "Did you love that garden?",
+   "es": "¿Amabais ese jardín?",
+   "fr": "Aimiez-vous ce jardin ?"
+  },
+  "PAST": {
+   "pl": "Kochaliśmy nasz stary dom przez wiele lat.",
+   "en": "We loved our old house for many years.",
+   "es": "Amamos nuestra casa antigua durante años.",
+   "fr": "Nous avons aimé notre vieille maison pendant des années."
+  },
+  "PERF": {
+   "pl": "Zawsze cię kochałam.",
+   "en": "I have always loved you.",
+   "es": "Siempre te he amado.",
+   "fr": "Je t'ai toujours aimée."
+  },
+  "PRES": {
+   "pl": "Oni kochają długie spacery po plaży.",
+   "en": "They love long walks on the beach.",
+   "es": "Aman los paseos largos por la playa.",
+   "fr": "Ils aiment les longues promenades sur la plage."
+  },
+  "NEAR": {
+   "pl": "Pokochasz to miasto!",
+   "en": "You are going to love this city!",
+   "es": "¡Vas a amar esta ciudad!",
+   "fr": "Tu vas aimer cette ville !"
+  },
+  "FUT": {
+   "pl": "Zawsze będziemy kochać to miejsce.",
+   "en": "We will always love this place.",
+   "es": "Siempre amaremos este lugar.",
+   "fr": "Nous aimerons toujours cet endroit."
+  },
+  "COND": {
+   "pl": "Nasza kotka od razu by cię pokochała.",
+   "en": "Our cat would love you at once.",
+   "es": "Nuestra gata te amaría enseguida.",
+   "fr": "Notre chatte t'aimerait tout de suite."
+  },
+  "COND2": {
+   "pl": "Gdyby wtedy pojechali, pokochaliby to miasteczko.",
+   "en": "They would have loved this town if they had visited.",
+   "es": "Si hubieran ido, habrían amado este pueblo.",
+   "fr": "S'ils y étaient allés, ils auraient aimé ce village."
+  },
+  "SUBJ": {
+   "pl": "Nie sądzę, żeby cię kochała.",
+   "en": "I do not think that she loves you.",
+   "es": "No creo que te ame.",
+   "fr": "Je ne crois pas qu'elle t'aime."
+  },
+  "SUBJ2": {
+   "pl": "Nie myślałem, że ona mnie kocha.",
+   "en": "I did not think that she loved me.",
+   "es": "No pensaba que ella me amara.",
+   "fr": "Je ne pensais pas qu'elle m'ait aimé."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Książę kochał ją bardziej niż własne królestwo.",
+     "en": "The prince loved her more than his kingdom.",
+     "es": "El príncipe la amó más que a su reino.",
+     "fr": "Le prince l'aima plus que son royaume."
+    },
     {
      "en": "He loved fried food and sweet desserts.",
      "pl": "Uwielbiał smażone potrawy i słodkie desery.",
@@ -426,6 +505,12 @@
      "pl": "Giulia uwielbia ten spokój i tę ciszę.",
      "es": "Giulia adora esta tranquilidad y esta paz.",
      "fr": "Giulia adore ce calme et cette paix."
+    },
+    {
+     "en": "She loves to dance in front of the stage.",
+     "pl": "Uwielbia tańczyć przed sceną.",
+     "es": "Ella adora bailar delante del escenario.",
+     "fr": "Elle adore danser devant la scène."
     }
    ]
   },
@@ -440,6 +525,14 @@
      "es": "Cuando el periodista le preguntó por qué amaba esa vida, ella sonrió.",
      "pl": "Kiedy dziennikarz zapytał ją, dlaczego kocha to życie, uśmiechnęła się.",
      "fr": "Quand le journaliste lui a demandé pourquoi elle aimait cette vie, elle a souri."
+    }
+   ],
+   "PAST": [
+    {
+     "pl": "Książę kochał ją bardziej niż własne królestwo.",
+     "en": "The prince loved her more than his kingdom.",
+     "es": "El príncipe la amó más que a su reino.",
+     "fr": "Le prince l'aima plus que son royaume."
     }
    ],
    "PRES": [
@@ -457,6 +550,11 @@
      "es": "Soy ingeniero y amo mi trabajo.",
      "pl": "Jestem inżynierem i kocham swoją pracę.",
      "fr": "Je suis ingénieur et j'aime mon travail."
+    },
+    {
+     "es": "Habla inglés porque ama este idioma.",
+     "pl": "Mówi po angielsku, bo kocha ten język.",
+     "fr": "Elle parle anglais parce qu'elle aime cette langue."
     }
    ]
   },
@@ -476,6 +574,11 @@
      "fr": "Fiona a quinze ans et aime le sport.",
      "pl": "Fiona ma piętnaście lat i kocha sport.",
      "es": "Fiona tiene quince años y ama el deporte."
+    },
+    {
+     "fr": "Je suis ingénieur et j'aime mon travail.",
+     "pl": "Jestem inżynierem i kocham swoją pracę.",
+     "es": "Soy ingeniero y amo mi trabajo."
     }
    ]
   }
@@ -492,10 +595,30 @@
     "es": "Adam (nombre)",
     "fr": "Adam (prénom)"
    },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "beach": {
+    "pl": "plaża",
+    "es": "playa",
+    "fr": "plage"
    },
    "because": {
     "pl": "ponieważ",
@@ -522,20 +645,45 @@
     "es": "cambió",
     "fr": "a changé"
    },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
    "clara": {
     "pl": "Clara (imię)",
     "es": "Clara (nombre)",
     "fr": "Clara (prénom)"
+   },
+   "dance": {
+    "pl": "tańczyć",
+    "es": "bailar",
+    "fr": "danser"
    },
    "desserts": {
     "pl": "desery",
     "es": "postres",
     "fr": "desserts"
    },
+   "did": {
+    "pl": "robił",
+    "es": "hacía",
+    "fr": "faisait"
+   },
+   "do": {
+    "pl": "zrobić",
+    "es": "hacer",
+    "fr": "faire"
+   },
    "food": {
     "pl": "jedzenie",
     "es": "comida",
     "fr": "nourriture"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
    },
    "forest": {
     "pl": "las",
@@ -547,10 +695,35 @@
     "es": "frió",
     "fr": "a fait frire"
    },
+   "front": {
+    "pl": "przed (in front of)",
+    "es": "principal",
+    "fr": "devant (in front of)"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
    "giulia": {
     "pl": "Giulia (imię)",
     "es": "Giulia (nombre)",
     "fr": "Giulia (prénom)"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -567,9 +740,19 @@
     "es": "senderismo (go hiking – ir de senderismo)",
     "fr": "randonnée (faire de la randonnée)"
    },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
    "home": {
     "pl": "do domu",
     "es": "a casa",
+    "fr": "maison"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
     "fr": "maison"
    },
    "i": {
@@ -577,10 +760,35 @@
     "es": "yo",
     "fr": "je"
    },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
     "pl": "w",
     "es": "en",
     "fr": "dans"
+   },
+   "kingdom": {
+    "pl": "królestwo",
+    "es": "reino",
+    "fr": "royaume"
+   },
+   "knew": {
+    "pl": "wiedział",
+    "es": "sabía",
+    "fr": "savait"
+   },
+   "like": {
+    "pl": "jak",
+    "es": "como",
+    "fr": "comme"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo",
+    "fr": "long"
    },
    "lot": {
     "pl": "dużo (a lot of)",
@@ -607,6 +815,21 @@
     "es": "Léa (nombre)",
     "fr": "Léa (prénom)"
    },
+   "many": {
+    "pl": "wiele",
+    "es": "muchos",
+    "fr": "beaucoup de"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
    "mushrooms": {
     "pl": "grzyby",
     "es": "setas",
@@ -617,20 +840,65 @@
     "es": "mi",
     "fr": "mon, ma, mes"
    },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
    "new": {
     "pl": "nowy",
     "es": "nuevo",
     "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
    },
    "often": {
     "pl": "często",
     "es": "a menudo",
     "fr": "souvent"
    },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "once": {
+    "pl": "kiedyś",
+    "es": "una vez",
+    "fr": "autrefois"
+   },
+   "our": {
+    "pl": "nasze",
+    "es": "nuestro",
+    "fr": "notre"
+   },
    "peace": {
     "pl": "spokój",
     "es": "paz",
     "fr": "paix"
+   },
+   "place": {
+    "pl": "miejsce",
+    "es": "lugar",
+    "fr": "endroit"
+   },
+   "prince": {
+    "pl": "książę",
+    "es": "príncipe",
+    "fr": "prince"
    },
    "readers": {
     "pl": "czytelnicy",
@@ -642,6 +910,16 @@
     "es": "habitación",
     "fr": "chambre"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "stage": {
+    "pl": "scena",
+    "es": "escenario",
+    "fr": "scène"
+   },
    "stories": {
     "pl": "historie",
     "es": "historias",
@@ -652,20 +930,85 @@
     "es": "dulce",
     "fr": "doux"
    },
+   "than": {
+    "pl": "niż",
+    "es": "que (comparativo)",
+    "fr": "que"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
    "the": {
     "pl": "rodzajnik określony",
     "es": "artículo definido",
     "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "think": {
+    "pl": "myśleć",
+    "es": "pensar",
+    "fr": "penser"
    },
    "this": {
     "pl": "ten",
     "es": "este",
     "fr": "ce"
    },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "town": {
+    "pl": "miasteczko",
+    "es": "pueblo",
+    "fr": "ville"
+   },
+   "visited": {
+    "pl": "odwiedził",
+    "es": "visitó",
+    "fr": "visitait"
+   },
+   "walks": {
+    "pl": "idzie",
+    "es": "camina",
+    "fr": "marche"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
    "went": {
     "pl": "poszedł",
     "es": "fue",
     "fr": "est allé"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "ans"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
@@ -689,9 +1032,33 @@
     "pl": "kocham",
     "fr": "j'aime, j'adore"
    },
+   "antigua": {
+    "pl": "stara",
+    "fr": "ancienne"
+   },
+   "así": {
+    "pl": "tak",
+    "fr": "ainsi"
+   },
+   "años": {
+    "pl": "lata",
+    "fr": "ans"
+   },
    "bosque": {
     "pl": "las",
     "fr": "forêt"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "creo": {
+    "pl": "uważam",
+    "fr": "je crois"
    },
    "cuando": {
     "pl": "kiedy",
@@ -705,6 +1072,10 @@
     "pl": "z",
     "fr": "de"
    },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
@@ -713,25 +1084,81 @@
     "pl": "ona",
     "fr": "elle"
    },
+   "enseguida": {
+    "pl": "od razu",
+    "fr": "tout de suite"
+   },
    "esa": {
     "pl": "ta",
     "fr": "cette"
+   },
+   "ese": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "este": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "habla": {
+    "pl": "mówi",
+    "fr": "parle"
+   },
+   "habrían": {
+    "pl": "by się (habrían reencontrado)",
+    "fr": "ne se seraient (habrían reencontrado)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "he": {
+    "pl": "(haber – czasownik posiłkowy; he leído – przeczytałam)",
+    "fr": "(haber – auxiliaire ; he leído – j'ai lu)"
    },
    "hermana": {
     "pl": "siostra",
     "fr": "sœur"
    },
+   "hubieran": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
    "iba": {
     "pl": "miał (zamiar)",
     "fr": "allait"
+   },
+   "idioma": {
+    "pl": "język",
+    "fr": "langue"
+   },
+   "ido": {
+    "pl": "ha ido – wyjechał",
+    "fr": "ha ido – est parti"
    },
    "ingeniero": {
     "pl": "inżynier",
     "fr": "ingénieur"
    },
+   "inglés": {
+    "pl": "angielski",
+    "fr": "anglais"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
+   },
+   "largos": {
+    "pl": "długie",
+    "fr": "longs"
    },
    "las": {
     "pl": "rodzajnik żeński l.mn.",
@@ -741,6 +1168,18 @@
     "pl": "mu",
     "fr": "lui"
    },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "lugar": {
+    "pl": "miejsce",
+    "fr": "endroit"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
    "menudo": {
     "pl": "a menudo – często",
     "fr": "a menudo – souvent"
@@ -749,13 +1188,41 @@
     "pl": "mój",
     "fr": "mon, ma"
    },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
    "música": {
     "pl": "muzyka",
     "fr": "musique"
    },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "nuestra": {
+    "pl": "nasza",
+    "fr": "notre (féminin)"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "paseos": {
+    "pl": "spacerach",
+    "fr": "promenades (marches)"
+   },
+   "pensaba": {
+    "pl": "myślał",
+    "fr": "pensait"
+   },
    "periodista": {
     "pl": "dziennikarz",
     "fr": "journaliste"
+   },
+   "playa": {
+    "pl": "plaża",
+    "fr": "plage"
    },
    "por": {
     "pl": "przez",
@@ -769,9 +1236,29 @@
     "pl": "zapytał",
     "fr": "a demandé"
    },
+   "príncipe": {
+    "pl": "książę",
+    "fr": "prince"
+   },
+   "pueblo": {
+    "pl": "miasteczko",
+    "fr": "village"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
    "qué": {
     "pl": "co",
     "fr": "ce qui"
+   },
+   "reino": {
+    "pl": "królestwo",
+    "fr": "royaume"
+   },
+   "sabía": {
+    "pl": "wiedział",
+    "fr": "savait"
    },
    "senderismo": {
     "pl": "wędrówka piesza",
@@ -781,6 +1268,14 @@
     "pl": "grzyby",
     "fr": "champignons"
    },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
    "sonrió": {
     "pl": "uśmiechnął się",
     "fr": "a souri"
@@ -788,6 +1283,14 @@
    "soy": {
     "pl": "jestem",
     "fr": "je suis"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "te": {
+    "pl": "cię",
+    "fr": "te"
    },
    "trabajo": {
     "pl": "praca",
@@ -811,17 +1314,69 @@
     "pl": "kocha",
     "es": "ama"
    },
+   "aimé": {
+    "pl": "lubiany; kochany",
+    "es": "querido"
+   },
+   "ainsi": {
+    "pl": "tak",
+    "es": "así"
+   },
+   "allés": {
+    "pl": "pojechali (sont allés chez)",
+    "es": "fueron (sont allés chez)"
+   },
+   "années": {
+    "pl": "lata",
+    "es": "años"
+   },
    "ans": {
     "pl": "lata",
     "es": "años"
+   },
+   "auraient": {
+    "pl": "tryb warunkowy (avoir)",
+    "es": "condicional (avoir)"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
    },
    "beaucoup": {
     "pl": "dużo",
     "es": "mucho"
    },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cette": {
+    "pl": "ta",
+    "es": "esta"
+   },
    "chat": {
     "pl": "kot",
     "es": "gato"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "endroit": {
+    "pl": "miejsce",
+    "es": "lugar"
    },
    "et": {
     "pl": "i",
@@ -831,6 +1386,30 @@
     "pl": "Fiona (imię)",
     "es": "Fiona (nombre)"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "ingénieur": {
+    "pl": "inżynier",
+    "es": "ingeniero"
+   },
+   "j'aime": {
+    "pl": "lubię",
+    "es": "me gusta"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "la": {
     "pl": "rodzajnik żeński",
     "es": "artículo femenino"
@@ -838,6 +1417,14 @@
    "le": {
     "pl": "rodzajnik określony",
     "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "longues": {
+    "pl": "długie",
+    "es": "largos"
    },
    "léa": {
     "pl": "Léa (imię)",
@@ -847,13 +1434,77 @@
     "pl": "moja",
     "es": "mi"
    },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
    "musique": {
     "pl": "muzyka",
     "es": "música"
    },
+   "n'avait": {
+    "pl": "nie miał",
+    "es": "no había"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "pendant": {
+    "pl": "podczas",
+    "es": "durante"
+   },
+   "plage": {
+    "pl": "plaża",
+    "es": "playa"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "prince": {
+    "pl": "książę",
+    "es": "príncipe"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
    "quinze": {
     "pl": "piętnaście",
     "es": "quince"
+   },
+   "royaume": {
+    "pl": "królestwo",
+    "es": "reino"
+   },
+   "s'ils": {
+    "pl": "gdyby oni",
+    "es": "si ellos (hubieran)"
+   },
+   "savait": {
+    "pl": "wiedział",
+    "es": "sabía"
    },
    "son": {
     "pl": "jego",
@@ -863,9 +1514,57 @@
     "pl": "sport",
     "es": "deporte"
    },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "suite": {
+    "pl": "tout de suite – natychmiast",
+    "es": "tout de suite – enseguida"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
    "sœur": {
     "pl": "siostra",
     "es": "hermana"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "travail": {
+    "pl": "praca",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vieille": {
+    "pl": "stara",
+    "es": "vieja"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "y": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "étaient": {
+    "pl": "były",
+    "es": "eran"
    }
   }
  },
@@ -873,8 +1572,11 @@
   "en": {
    "to love": "en/tts/ffebdf055889.m4a",
    "had loved": "en/tts/bdc241c6d06d.m4a",
+   "loved": "en/tts/dda5bb4a4a8d.m4a",
    "have loved": "en/tts/ed0d65c562db.m4a",
    "has loved": "en/tts/cd097aa5f82e.m4a",
+   "love": "en/tts/7c01e5d38108.m4a",
+   "loves": "en/tts/a5e01d73c84b.m4a",
    "am going to love": "en/tts/a0e6b3e6d101.m4a",
    "are going to love": "en/tts/d2f7b7bc81d0.m4a",
    "is going to love": "en/tts/00ec74771319.m4a",
@@ -883,21 +1585,10 @@
    "would have loved": "en/tts/861d66c65036.m4a",
    "He loved fried food and sweet desserts.": "en/tts/2d6d6b2e5e7d.m4a",
    "Adam loved mushrooms because he often went hiking in the forest.": "en/tts/730912fb57be.m4a",
+   "Clara came home changed, and her readers loved the new stories.": "en/tts/0c6573424c04.m4a",
    "I love my room!": "en/tts/5e564c61631d.m4a",
    "Léa loves her cat a lot.": "en/tts/09696cce7a79.m4a",
    "Giulia loves this calm and this peace.": "en/tts/e5355ff337dc.m4a",
-   "desserts": "en/tts/49b99dfaa13c.m4a",
-   "food": "en/tts/8382fa6d7743.m4a",
-   "forest": "en/tts/bb79cb9e35c7.m4a",
-   "fried": "en/tts/fa1b2d7d120b.m4a",
-   "hiking": "en/tts/69dda055e8ab.m4a",
-   "mushrooms": "en/tts/792c4e2921c9.m4a",
-   "peace": "en/tts/901bc944eaad.m4a",
-   "sweet": "en/tts/e2ec491098cf.m4a",
-   "loved": "en/tts/dda5bb4a4a8d.m4a",
-   "love": "en/tts/7c01e5d38108.m4a",
-   "loves": "en/tts/a5e01d73c84b.m4a",
-   "Clara came home changed, and her readers loved the new stories.": "en/tts/0c6573424c04.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "adam": "en/tts/3f4145ed0762.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
@@ -907,20 +1598,28 @@
    "cat": "en/tts/c449caec9ca1.m4a",
    "changed": "en/tts/464eb3d81acb.m4a",
    "clara": "en/tts/b69dcc121c69.m4a",
+   "desserts": "en/tts/49b99dfaa13c.m4a",
+   "food": "en/tts/8382fa6d7743.m4a",
+   "forest": "en/tts/bb79cb9e35c7.m4a",
+   "fried": "en/tts/fa1b2d7d120b.m4a",
    "giulia": "en/tts/b178b1192898.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
+   "hiking": "en/tts/69dda055e8ab.m4a",
    "home": "en/tts/8f0684e0edcc.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
    "léa": "en/tts/693526d463d6.m4a",
+   "mushrooms": "en/tts/792c4e2921c9.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "new": "en/tts/e46a6c60c331.m4a",
    "often": "en/tts/161662829025.m4a",
+   "peace": "en/tts/901bc944eaad.m4a",
    "readers": "en/tts/6aa90d28acea.m4a",
    "room": "en/tts/57acf859bfd5.m4a",
    "stories": "en/tts/54e061b5e7b1.m4a",
+   "sweet": "en/tts/e2ec491098cf.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
    "went": "en/tts/02e0d661c971.m4a"
@@ -951,6 +1650,7 @@
    "han amado": "es/tts/180f715397f6.m4a",
    "amo": "es/tts/4ddcd508ef39.m4a",
    "amas": "es/tts/2c9e6096f9b0.m4a",
+   "ama": "es/tts/9c624fa24998.m4a",
    "amáis": "es/tts/5b78c3f9d8df.m4a",
    "aman": "es/tts/65cb2e1f5286.m4a",
    "voy a amar": "es/tts/dfc0e951ab71.m4a",
@@ -990,11 +1690,6 @@
    "¡Amo mi cuarto!": "es/tts/b1d7da35af65.m4a",
    "Mi hermana ama la música.": "es/tts/ba0ec82918fd.m4a",
    "Soy ingeniero y amo mi trabajo.": "es/tts/06635e9b894c.m4a",
-   "ingeniero": "es/tts/2a9c68858025.m4a",
-   "periodista": "es/tts/4ca9e77ff06a.m4a",
-   "senderismo": "es/tts/8b48b5f4383d.m4a",
-   "setas": "es/tts/50964a41f6c5.m4a",
-   "ama": "es/tts/9c624fa24998.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "adam": "es/tts/a98720b66468.m4a",
    "bosque": "es/tts/d1678503a7ee.m4a",
@@ -1006,16 +1701,20 @@
    "esa": "es/tts/5337f9227419.m4a",
    "hermana": "es/tts/9d669adfc56b.m4a",
    "iba": "es/tts/26abbbd6fe10.m4a",
+   "ingeniero": "es/tts/2a9c68858025.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
    "menudo": "es/tts/77584304d60c.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "música": "es/tts/1784777ebaae.m4a",
+   "periodista": "es/tts/4ca9e77ff06a.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "porque": "es/tts/06cb5908915f.m4a",
    "preguntó": "es/tts/ea208e7855c8.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
+   "senderismo": "es/tts/8b48b5f4383d.m4a",
+   "setas": "es/tts/50964a41f6c5.m4a",
    "sonrió": "es/tts/e06c0c55b5ba.m4a",
    "soy": "es/tts/02392d1f96fe.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
@@ -1046,6 +1745,7 @@
    "avons aimé": "fr/tts/052936742523.m4a",
    "avez aimé": "fr/tts/0c432b111736.m4a",
    "ont aimé": "fr/tts/61ce22712eea.m4a",
+   "aime": "fr/tts/9d7f8fec782d.m4a",
    "aimes": "fr/tts/5273ab2bfcd2.m4a",
    "aimons": "fr/tts/bdeb2ea66587.m4a",
    "aimez": "fr/tts/75288bf3114b.m4a",
@@ -1087,14 +1787,12 @@
    "Ma sœur aime la musique.": "fr/tts/97cb485137dc.m4a",
    "Léa aime beaucoup son chat.": "fr/tts/8d95ccabb17e.m4a",
    "Fiona a quinze ans et aime le sport.": "fr/tts/45fd1b43a2a7.m4a",
-   "fiona": "fr/tts/f5c3185be52c.m4a",
-   "sport": "fr/tts/82143046fe04.m4a",
-   "aime": "fr/tts/9d7f8fec782d.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "ans": "fr/tts/b06ec3727b34.m4a",
    "beaucoup": "fr/tts/412b59b3bfae.m4a",
    "chat": "fr/tts/e00a5ac95613.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "fiona": "fr/tts/f5c3185be52c.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "léa": "fr/tts/a38c00afa5a7.m4a",
@@ -1102,6 +1800,7 @@
    "musique": "fr/tts/a6b5e17a6ded.m4a",
    "quinze": "fr/tts/332516be047f.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "sport": "fr/tts/82143046fe04.m4a",
    "sœur": "fr/tts/254489f8c5ac.m4a"
   }
  }

@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona już się ruszyła, kiedy ja przyszedłem.",
+   "en": "She had already moved when I arrived.",
+   "es": "Ya se había movido cuando llegué.",
+   "fr": "Elle avait déjà bougé quand je suis arrivé."
+  },
+  "LIT": {
+   "pl": "Wtedy zając ruszył i zniknął w trawie.",
+   "en": "Then the hare moved and disappeared into the grass.",
+   "es": "Entonces la liebre se movió y desapareció en la hierba.",
+   "fr": "Alors le lièvre bougea et disparut dans l'herbe."
+  },
+  "IMPF": {
+   "pl": "Wy ruszaliście się bardzo powoli.",
+   "en": "You were moving very slowly.",
+   "es": "Os movíais muy despacio.",
+   "fr": "Vous bougiez très lentement."
+  },
+  "PAST": {
+   "pl": "Wczoraj my ruszyliśmy kanapę w salonie.",
+   "en": "We moved the sofa in the living room yesterday.",
+   "es": "Ayer movimos el sofá del salón.",
+   "fr": "Hier, nous avons bougé le canapé du salon."
+  },
+  "PERF": {
+   "pl": "Czy ty już się ruszyłeś?",
+   "en": "Have you moved yet?",
+   "es": "¿Ya te has movido?",
+   "fr": "Tu as déjà bougé ?"
+  },
+  "PRES": {
+   "pl": "Ja ruszam się w rytm muzyki.",
+   "en": "I move to the music.",
+   "es": "Me muevo al ritmo de la música.",
+   "fr": "Je bouge au rythme de la musique."
+  },
+  "CONT": {
+   "pl": "Ty właśnie ruszasz ten stół.",
+   "en": "You are moving the table right now.",
+   "es": "Ahora mismo estás moviendo la mesa.",
+   "fr": "Tu bouges la table en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zaraz ruszę kanapę, żeby posprzątać.",
+   "en": "I am going to move the sofa to clean there.",
+   "es": "Voy a mover el sofá para limpiar allí.",
+   "fr": "Je vais bouger le canapé pour nettoyer là."
+  },
+  "FUT": {
+   "pl": "Ty jutro ruszysz ten duży stół.",
+   "en": "You will move that big table tomorrow.",
+   "es": "Mañana moverás esa mesa grande.",
+   "fr": "Demain, tu bougeras cette grande table."
+  },
+  "COND": {
+   "pl": "Ja bym się ruszył, ale jestem zmęczony.",
+   "en": "I would move, but I am tired.",
+   "es": "Me movería, pero estoy cansado.",
+   "fr": "Je bougerais, mais je suis fatigué."
+  },
+  "COND2": {
+   "pl": "On by ruszył szafę, gdyby był silniejszy.",
+   "en": "He would have moved the wardrobe if he had been stronger.",
+   "es": "Habría movido el armario si hubiera sido más fuerte.",
+   "fr": "Il aurait bougé l'armoire s'il avait été plus fort."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś się ruszył, bo spóźniamy się na pociąg.",
+   "en": "I want you to move because we are late for the train.",
+   "es": "Quiero que te muevas, porque llegamos tarde al tren.",
+   "fr": "Je veux que tu bouges, parce que nous sommes en retard pour le train."
+  },
+  "SUBJ2": {
+   "pl": "Było mi miło, że ty się ruszyłeś.",
+   "en": "It made me happy that you moved.",
+   "es": "Me alegró que te movieras.",
+   "fr": "Cela m'a fait plaisir que tu aies bougé."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -437,6 +516,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Wtedy zając ruszył i zniknął w trawie.",
+     "en": "Then the hare moved and disappeared into the grass.",
+     "es": "Entonces la liebre se movió y desapareció en la hierba.",
+     "fr": "Alors le lièvre bougea et disparut dans l'herbe."
+    },
     {
      "en": "Zoé moved into a small apartment near a big oak.",
      "pl": "Zoé przeprowadziła się do małego mieszkania przy dużym dębie.",
@@ -485,8 +570,34 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Wtedy zając ruszył i zniknął w trawie.",
+     "en": "Then the hare moved and disappeared into the grass.",
+     "es": "Entonces la liebre se movió y desapareció en la hierba.",
+     "fr": "Alors le lièvre bougea et disparut dans l'herbe."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy ty już się ruszyłeś?",
+     "en": "Have you moved yet?",
+     "es": "¿Ya te has movido?",
+     "fr": "Tu as déjà bougé ?"
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Ty właśnie ruszasz ten stół.",
+     "en": "You are moving the table right now.",
+     "es": "Ahora mismo estás moviendo la mesa.",
+     "fr": "Tu bouges la table en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
@@ -499,6 +610,16 @@
     "pl": "Adama",
     "es": "de Adam (posesivo)",
     "fr": "d'Adam (génitif possessif)"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
    },
    "an": {
     "pl": "nieokreślony rodzajnik",
@@ -515,6 +636,16 @@
     "es": "apartamento",
     "fr": "appartement"
    },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
    "avenue": {
     "pl": "aleja",
     "es": "avenida",
@@ -524,6 +655,16 @@
     "pl": "balkon",
     "es": "balcón",
     "fr": "balcon"
+   },
+   "because": {
+    "pl": "ponieważ",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "been": {
+    "pl": "był",
+    "es": "sido",
+    "fr": "été"
    },
    "belgium": {
     "pl": "Belgia (kraj)",
@@ -540,6 +681,11 @@
     "es": "manta",
     "fr": "couverture"
    },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
    "car": {
     "pl": "samochód",
     "es": "coche",
@@ -550,6 +696,11 @@
     "es": "Carmen (nombre)",
     "fr": "Carmen (prénom)"
    },
+   "clean": {
+    "pl": "czyste",
+    "es": "limpio",
+    "fr": "propre"
+   },
    "creature": {
     "pl": "stworzenie",
     "es": "criatura",
@@ -559,6 +710,11 @@
     "pl": "przygnębiona",
     "es": "deprimida",
     "fr": "déprimée"
+   },
+   "disappeared": {
+    "pl": "zniknął",
+    "es": "desapareció",
+    "fr": "a disparu"
    },
    "felt": {
     "pl": "poczuł",
@@ -580,6 +736,11 @@
     "es": "piso",
     "fr": "étage"
    },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
    "garden": {
     "pl": "ogród",
     "es": "jardín",
@@ -595,15 +756,30 @@
     "es": "Grace (nombre)",
     "fr": "Grace (prénom)"
    },
+   "grass": {
+    "pl": "trawa",
+    "es": "césped",
+    "fr": "herbe"
+   },
    "had": {
     "pl": "miał",
     "es": "tenía",
     "fr": "avait"
    },
+   "happy": {
+    "pl": "szczęśliwa",
+    "es": "feliz",
+    "fr": "heureux"
+   },
    "has": {
     "pl": "ma",
     "es": "tiene",
     "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -625,6 +801,21 @@
     "es": "casa",
     "fr": "maison"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
    "into": {
     "pl": "do",
     "es": "en",
@@ -634,6 +825,11 @@
     "pl": "jest",
     "es": "es",
     "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
    },
    "just": {
     "pl": "właśnie",
@@ -650,6 +846,11 @@
     "es": "pasado",
     "fr": "dernier"
    },
+   "late": {
+    "pl": "późno",
+    "es": "tarde",
+    "fr": "tard"
+   },
    "later": {
     "pl": "później",
     "es": "más tarde",
@@ -660,15 +861,30 @@
     "es": "como",
     "fr": "comme"
    },
+   "living": {
+    "pl": "mieszkający",
+    "es": "vivir",
+    "fr": "vivant"
+   },
    "léo": {
     "pl": "Léo (imię)",
     "es": "Léo (nombre)",
     "fr": "Léo (prénom)"
    },
+   "made": {
+    "pl": "sprawiła",
+    "es": "hizo",
+    "fr": "a fait"
+   },
    "maple": {
     "pl": "Maple (w nazwie ulicy)",
     "es": "Maple (en nombre de calle)",
     "fr": "Maple (nom de rue)"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
    },
    "month": {
     "pl": "miesiąc",
@@ -695,6 +911,11 @@
     "es": "moviéndose / merodeando",
     "fr": "se déplaçant"
    },
+   "music": {
+    "pl": "muzyka",
+    "es": "música",
+    "fr": "musique"
+   },
    "near": {
     "pl": "blisko",
     "es": "cerca de",
@@ -714,6 +935,11 @@
     "pl": "Nina (imię)",
     "es": "Nina (nombre)",
     "fr": "Nina (prénom)"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "oak": {
     "pl": "dąb",
@@ -745,6 +971,16 @@
     "es": "alquiló",
     "fr": "louèrent"
    },
+   "right": {
+    "pl": "ma rację",
+    "es": "tener razón (be right)",
+    "fr": "avoir raison (be right)"
+   },
+   "room": {
+    "pl": "pokój",
+    "es": "habitación",
+    "fr": "chambre"
+   },
    "she": {
     "pl": "ona",
     "es": "ella",
@@ -765,6 +1001,11 @@
     "es": "pequeño",
     "fr": "petit"
    },
+   "sofa": {
+    "pl": "kanapa",
+    "es": "sofá",
+    "fr": "canapé"
+   },
    "sophie": {
     "pl": "Sophie (imię)",
     "es": "Sophie (nombre)",
@@ -774,6 +1015,16 @@
     "pl": "wiosna",
     "es": "primavera",
     "fr": "printemps"
+   },
+   "stronger": {
+    "pl": "silniejsza",
+    "es": "más fuerte",
+    "fr": "plus forte"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa",
+    "fr": "table"
    },
    "that": {
     "pl": "że",
@@ -785,10 +1036,35 @@
     "es": "artículo definido",
     "fr": "article défini"
    },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "tired": {
+    "pl": "zmęczona",
+    "es": "cansada",
+    "fr": "fatiguée"
+   },
    "to": {
     "pl": "do",
     "es": "a",
     "fr": "à"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren",
+    "fr": "train"
    },
    "trembles": {
     "pl": "drży",
@@ -800,6 +1076,21 @@
     "es": "bajo",
     "fr": "sous"
    },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "want": {
+    "pl": "chcą",
+    "es": "quieren",
+    "fr": "veulent"
+   },
+   "wardrobe": {
+    "pl": "szafa",
+    "es": "armario",
+    "fr": "armoire"
+   },
    "was": {
     "pl": "był",
     "es": "era",
@@ -810,10 +1101,50 @@
     "es": "agua",
     "fr": "eau"
    },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
    "with": {
     "pl": "z",
     "es": "con",
     "fr": "avec"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jednak",
+    "es": "sin embargo",
+    "fr": "pourtant"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    },
    "zoe": {
     "pl": "Zoe (imię)",
@@ -831,8 +1162,462 @@
     "fr": "Zoé (prénom)"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ahora": {
+    "pl": "teraz",
+    "fr": "maintenant"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "alegró": {
+    "pl": "ucieszyła się",
+    "fr": "s'est réjouie"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "armario": {
+    "pl": "szafie",
+    "fr": "armoire"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "cansado": {
+    "pl": "zmęczony",
+    "fr": "fatigué"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "desapareció": {
+    "pl": "zniknął",
+    "fr": "a disparu"
+   },
+   "despacio": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "estoy": {
+    "pl": "jestem (z estar)",
+    "fr": "je suis (avec estar)"
+   },
+   "fuerte": {
+    "pl": "silny",
+    "fr": "fort"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "czas. pomocniczy (2 os. l.poj.)",
+    "fr": "auxiliaire (2ᵉ personne du singulier)"
+   },
+   "hierba": {
+    "pl": "trawa",
+    "fr": "herbe"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "limpiar": {
+    "pl": "czyścić",
+    "fr": "nettoyer"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "mesa": {
+    "pl": "stół",
+    "fr": "table"
+   },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
+   },
+   "mover": {
+    "pl": "ruszyć",
+    "fr": "déplacer"
+   },
+   "movió": {
+    "pl": "ruszył (się)",
+    "fr": "bougea (se déplaça)"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "música": {
+    "pl": "muzyka",
+    "fr": "musique"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "ritmo": {
+    "pl": "rytm",
+    "fr": "rythme"
+   },
+   "salón": {
+    "pl": "salon",
+    "fr": "salon"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sido": {
+    "pl": "był (imiesłów od ser)",
+    "fr": "été"
+   },
+   "sofá": {
+    "pl": "kanapa",
+    "fr": "canapé"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "te": {
+    "pl": "cię",
+    "fr": "te"
+   },
+   "tren": {
+    "pl": "pociąg",
+    "fr": "train"
+   },
+   "voy": {
+    "pl": "idę (ir – iść)",
+    "fr": "je vais (ir – aller)"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
+  "fr": {
+   "alors": {
+    "pl": "wtedy",
+    "es": "entonces"
+   },
+   "arrivé": {
+    "pl": "dotarł",
+    "es": "llegó"
+   },
+   "as": {
+    "pl": "masz (avoir)",
+    "es": "tienes (avoir)"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "bouge": {
+    "pl": "rusza",
+    "es": "se mueve"
+   },
+   "bougea": {
+    "pl": "bouger – ruszyć się; bougea – poruszył się",
+    "es": "bouger – moverse; bougea – se movió"
+   },
+   "bouger": {
+    "pl": "poruszyć",
+    "es": "mover"
+   },
+   "canapé": {
+    "pl": "kanapa",
+    "es": "sofá"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
+   },
+   "cette": {
+    "pl": "ta",
+    "es": "esta"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "disparut": {
+    "pl": "zniknął",
+    "es": "desapareció"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fait": {
+    "pl": "robi",
+    "es": "hace"
+   },
+   "fatigué": {
+    "pl": "zmęczony",
+    "es": "cansado"
+   },
+   "fort": {
+    "pl": "głośno",
+    "es": "fuerte"
+   },
+   "grande": {
+    "pl": "wielka",
+    "es": "grande"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'armoire": {
+    "pl": "szafie",
+    "es": "el armario"
+   },
+   "l'herbe": {
+    "pl": "trawa",
+    "es": "hierba"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lentement": {
+    "pl": "powoli",
+    "es": "lentamente"
+   },
+   "là": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "m'a": {
+    "pl": "mnie + ma (zaimek + avoir)",
+    "es": "me + ha (pronombre + avoir)"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "musique": {
+    "pl": "muzyka",
+    "es": "música"
+   },
+   "nettoyer": {
+    "pl": "posprzątać",
+    "es": "limpiar"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "parce": {
+    "pl": "ponieważ (parce que)",
+    "es": "porque (parce que)"
+   },
+   "plaisir": {
+    "pl": "przyjemność",
+    "es": "placer"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "retard": {
+    "pl": "spóźnienie",
+    "es": "retraso"
+   },
+   "rythme": {
+    "pl": "rytm",
+    "es": "ritmo"
+   },
+   "s'il": {
+    "pl": "jeśli on",
+    "es": "si él"
+   },
+   "salon": {
+    "pl": "salon",
+    "es": "salón"
+   },
+   "sommes": {
+    "pl": "są (my)",
+    "es": "estamos (nosotros)"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "idę",
+    "es": "voy"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "été": {
+    "pl": "lato",
+    "es": "sido (participio de être)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -864,34 +1649,27 @@
    "Karim moves into a new apartment with a small car park.": "en/tts/b3670fed3dec.m4a",
    "The creature moves slowly and Sophie trembles under her blanket.": "en/tts/5ec01f659b64.m4a",
    "Léo is going to move to Belgium next month.": "en/tts/c99149591f79.m4a",
-   "adam's": "en/tts/821ff7f94454.m4a",
-   "avenue": "en/tts/7c43a0d0705d.m4a",
-   "belgium": "en/tts/ccaa98d407ed.m4a",
-   "blanket": "en/tts/cd253d0925a0.m4a",
-   "carmen": "en/tts/f608791f64b7.m4a",
-   "creature": "en/tts/81115c42d76f.m4a",
-   "depressed": "en/tts/a57f6b9129ec.m4a",
-   "fifth": "en/tts/5d1c180ed20e.m4a",
-   "grace": "en/tts/25d3254b145d.m4a",
-   "just": "en/tts/9ea11cc65032.m4a",
-   "moving": "en/tts/211d431a509f.m4a",
-   "oak": "en/tts/f22acad3285e.m4a",
-   "professional": "en/tts/823972206fa3.m4a",
-   "rented": "en/tts/4d113af3b4d2.m4a",
-   "trembles": "en/tts/326f81015946.m4a",
-   "zoé": "en/tts/fbabd7648388.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "adam's": "en/tts/821ff7f94454.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "apartment": "en/tts/9df9ba5881d6.m4a",
+   "avenue": "en/tts/7c43a0d0705d.m4a",
    "balcony": "en/tts/c57aa20e3592.m4a",
+   "belgium": "en/tts/ccaa98d407ed.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "blanket": "en/tts/cd253d0925a0.m4a",
    "car": "en/tts/1bd9e9d89354.m4a",
+   "carmen": "en/tts/f608791f64b7.m4a",
+   "creature": "en/tts/81115c42d76f.m4a",
+   "depressed": "en/tts/a57f6b9129ec.m4a",
    "felt": "en/tts/365c5fde9977.m4a",
+   "fifth": "en/tts/5d1c180ed20e.m4a",
    "flat": "en/tts/9bcd2310b5bf.m4a",
    "floor": "en/tts/482924144a10.m4a",
    "garden": "en/tts/77ab264938dd.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "grace": "en/tts/25d3254b145d.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "has": "en/tts/16d721f3adc9.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -900,6 +1678,7 @@
    "house": "en/tts/34d318df1a63.m4a",
    "into": "en/tts/cf3135c4d4c8.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "just": "en/tts/9ea11cc65032.m4a",
    "karim": "en/tts/4392e0235327.m4a",
    "last": "en/tts/e6f0e70b1eb3.m4a",
    "later": "en/tts/7741bd1098d2.m4a",
@@ -907,13 +1686,17 @@
    "léo": "en/tts/371b8a82772b.m4a",
    "maple": "en/tts/c4b4a8848a3b.m4a",
    "month": "en/tts/9ed7d9091ba2.m4a",
+   "moving": "en/tts/211d431a509f.m4a",
    "near": "en/tts/668b06ab275c.m4a",
    "new": "en/tts/e46a6c60c331.m4a",
    "next": "en/tts/7327c7e20728.m4a",
    "nina": "en/tts/bfed6131049b.m4a",
+   "oak": "en/tts/f22acad3285e.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "park": "en/tts/731e0554ded5.m4a",
+   "professional": "en/tts/823972206fa3.m4a",
    "real": "en/tts/337c68d836dc.m4a",
+   "rented": "en/tts/4d113af3b4d2.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "since": "en/tts/2feda04d6fc3.m4a",
    "slowly": "en/tts/958c8f9a043c.m4a",
@@ -923,14 +1706,17 @@
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "trembles": "en/tts/326f81015946.m4a",
    "under": "en/tts/3fd998778109.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "water": "en/tts/7508ef12b723.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
    "zoe": "en/tts/08de6f6194cc.m4a",
-   "zosia": "en/tts/3912a4b42119.m4a"
+   "zosia": "en/tts/3912a4b42119.m4a",
+   "zoé": "en/tts/fbabd7648388.m4a"
   },
   "es": {
+   "mover": "es/tts/8df73efc70b2.m4a",
    "había movido": "es/tts/2cfd6652a8af.m4a",
    "habías movido": "es/tts/faa7858c2a1d.m4a",
    "habíamos movido": "es/tts/286a61c7870a.m4a",
@@ -996,8 +1782,7 @@
    "movieras": "es/tts/00c76daa6ffe.m4a",
    "moviéramos": "es/tts/5ce2db8d3785.m4a",
    "movierais": "es/tts/13adb2501bd8.m4a",
-   "movieran": "es/tts/f9e675214a53.m4a",
-   "mover": "es/tts/8df73efc70b2.m4a"
+   "movieran": "es/tts/f9e675214a53.m4a"
   },
   "fr": {
    "bouger": "fr/tts/35f4d730e172.m4a",

@@ -385,34 +385,827 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni pochodzili z tej wsi, zanim się przeprowadzili.",
+   "en": "They had been from this village before they moved away.",
+   "es": "Ellos habían sido de este pueblo antes de mudarse.",
+   "fr": "Ils avaient été de ce village avant de déménager."
+  },
+  "LIT": {
+   "pl": "W tej bajce pochodziłem z dalekiego królestwa.",
+   "en": "In this story I was from a faraway kingdom.",
+   "es": "En este cuento fui de un reino lejano.",
+   "fr": "Dans ce conte je fus d'un royaume lointain."
+  },
+  "IMPF": {
+   "pl": "Ona pochodziła z bogatej rodziny.",
+   "en": "She was from a rich family.",
+   "es": "Era de una familia rica.",
+   "fr": "Elle était d'une famille riche."
+  },
+  "PAST": {
+   "pl": "On pochodził z Norwegii, zanim się wyprowadził.",
+   "en": "He was from Norway before he moved away.",
+   "es": "Él fue de Noruega antes de mudarse.",
+   "fr": "Il a été de Norvège avant de partir."
+  },
+  "PERF": {
+   "pl": "My zawsze pochodziliśmy z tej okolicy.",
+   "en": "We have always been from this area.",
+   "es": "Siempre hemos sido de esta zona.",
+   "fr": "Nous avons toujours été de ce quartier."
+  },
+  "PRES": {
+   "pl": "Pochodzę z Polski.",
+   "en": "I am from Poland.",
+   "es": "Soy de Polonia.",
+   "fr": "Je suis de Pologne."
+  },
+  "NEAR": {
+   "pl": "Nowa bohaterka będzie pochodzić z Lizbony.",
+   "en": "The new heroine is going to be from Lisbon.",
+   "es": "La nueva protagonista va a ser de Lisboa.",
+   "fr": "La nouvelle héroïne va être de Lisbonne."
+  },
+  "FUT": {
+   "pl": "W scenariuszu będziemy pochodzić z Krakowa.",
+   "en": "In the script we will be from Kraków.",
+   "es": "En el guion seremos de Cracovia.",
+   "fr": "Dans le scénario nous serons de Cracovia."
+  },
+  "COND": {
+   "pl": "Gdybym mógł wybrać, pochodziłbym z Sewilli.",
+   "en": "If I could choose, I would be from Seville.",
+   "es": "Si pudiera elegir, sería de Sevilla.",
+   "fr": "Si je pouvais choisir, je serais de Séville."
+  },
+  "COND2": {
+   "pl": "Gdyby nie przeprowadzka, ty byś pochodził z Gdańska.",
+   "en": "Without the move, you would have been from Gdańsk.",
+   "es": "Sin la mudanza, habrías sido de Gdansk.",
+   "fr": "Sans le déménagement, tu aurais été de Gdansk."
+  },
+  "SUBJ": {
+   "pl": "Cieszy mnie, że pochodzicie z Madrytu.",
+   "en": "I am glad that you are from Madrid.",
+   "es": "Me alegra que seáis de Madrid.",
+   "fr": "Je suis content que vous soyez de Madrid."
+  },
+  "SUBJ2": {
+   "pl": "Nie wierzyłem, że oni pochodzili z Marsylii.",
+   "en": "I did not believe that they were from Marseille.",
+   "es": "No creía que fueran de Marsella.",
+   "fr": "Je ne croyais pas qu'ils aient été de Marseille."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "W tej bajce pochodziłem z dalekiego królestwa.",
+     "en": "In this story I was from a faraway kingdom.",
+     "es": "En este cuento fui de un reino lejano.",
+     "fr": "Dans ce conte je fus d'un royaume lointain."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "W tej bajce pochodziłem z dalekiego królestwa.",
+     "en": "In this story I was from a faraway kingdom.",
+     "es": "En este cuento fui de un reino lejano.",
+     "fr": "Dans ce conte je fus d'un royaume lointain."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "My zawsze pochodziliśmy z tej okolicy.",
+     "en": "We have always been from this area.",
+     "es": "Siempre hemos sido de esta zona.",
+     "fr": "Nous avons toujours été de ce quartier."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "area": {
+    "pl": "teren",
+    "es": "zona",
+    "fr": "zone"
+   },
+   "away": {
+    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
+    "es": "lejos",
+    "fr": "loin"
+   },
+   "be": {
+    "pl": "być",
+    "es": "ser",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "był",
+    "es": "sido",
+    "fr": "été"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "believe": {
+    "pl": "wierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
+   "choose": {
+    "pl": "wybrać",
+    "es": "elegir",
+    "fr": "choisir"
+   },
+   "could": {
+    "pl": "mógł",
+    "es": "podía",
+    "fr": "pouvait"
+   },
+   "did": {
+    "pl": "robił",
+    "es": "hacía",
+    "fr": "faisait"
+   },
+   "family": {
+    "pl": "rodzina",
+    "es": "familia",
+    "fr": "famille"
+   },
+   "faraway": {
+    "pl": "odległy",
+    "es": "lejano",
+    "fr": "lointain"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "glad": {
+    "pl": "zadowolony",
+    "es": "contento",
+    "fr": "content"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "heroine": {
+    "pl": "bohaterka",
+    "es": "heroína",
+    "fr": "héroïne"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "kingdom": {
+    "pl": "królestwo",
+    "es": "reino",
+    "fr": "royaume"
+   },
+   "kraków": {
+    "pl": "Kraków (miasto)",
+    "es": "Kraków (ciudad)",
+    "fr": "Cracovie (ville)"
+   },
+   "lisbon": {
+    "pl": "Lizbona (miasto)",
+    "es": "Lisboa (ciudad)",
+    "fr": "Lisbonne (ville)"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)",
+    "fr": "Madrid (ville)"
+   },
+   "move": {
+    "pl": "przeprowadzić się (się)",
+    "es": "mudarse",
+    "fr": "déménager"
+   },
+   "moved": {
+    "pl": "przeprowadziła się",
+    "es": "se mudó",
+    "fr": "emménager"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "norway": {
+    "pl": "Norwegia (kraj)",
+    "es": "Noruega (país)",
+    "fr": "la Norvège (pays)"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "poland": {
+    "pl": "Polska",
+    "es": "Polonia",
+    "fr": "la Pologne"
+   },
+   "rich": {
+    "pl": "bogaty",
+    "es": "rico",
+    "fr": "riche"
+   },
+   "script": {
+    "pl": "scenariusz",
+    "es": "guion",
+    "fr": "scénario"
+   },
+   "seville": {
+    "pl": "Sewilla (miasto)",
+    "es": "Sevilla (ciudad)",
+    "fr": "Séville (ville)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "story": {
+    "pl": "historia",
+    "es": "historia",
+    "fr": "histoire"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo",
+    "fr": "village"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "były",
+    "es": "eran",
+    "fr": "étaient"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "creía": {
+    "pl": "wierzył",
+    "fr": "croyait"
+   },
+   "cuento": {
+    "pl": "opowieść",
+    "fr": "histoire"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "elegir": {
+    "pl": "wybrać",
+    "fr": "choisir"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "eux"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "este": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "familia": {
+    "pl": "rodzina",
+    "fr": "famille"
+   },
+   "fue": {
+    "pl": "był",
+    "fr": "fut"
+   },
+   "fueran": {
+    "pl": "były (tryb łączący)",
+    "fr": "étaient (subjonctif)"
+   },
+   "fui": {
+    "pl": "pojechałem",
+    "fr": "je suis allé"
+   },
+   "gdansk": {
+    "pl": "Gdańsk (miasto)",
+    "fr": "Gdańsk (ville)"
+   },
+   "guion": {
+    "pl": "scenariusz",
+    "fr": "scénario"
+   },
+   "habrías": {
+    "pl": "byś (habrías entendido – zrozumiałabyś)",
+    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+   },
+   "habían": {
+    "pl": "mieli (czas zaprzeszły)",
+    "fr": "avaient (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lejano": {
+    "pl": "daleki",
+    "fr": "lointain"
+   },
+   "lisboa": {
+    "pl": "Lizbona (miasto)",
+    "fr": "Lisbonne (ville)"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "fr": "Madrid (ville)"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "mudanza": {
+    "pl": "przeprowadzka",
+    "fr": "déménagement"
+   },
+   "mudarse": {
+    "pl": "wprowadzić się",
+    "fr": "déménager"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "noruega": {
+    "pl": "Norwegia (kraj)",
+    "fr": "la Norvège (pays)"
+   },
+   "nueva": {
+    "pl": "nowa",
+    "fr": "nouvelle"
+   },
+   "polonia": {
+    "pl": "Polska",
+    "fr": "Pologne"
+   },
+   "protagonista": {
+    "pl": "bohater",
+    "fr": "protagoniste"
+   },
+   "pudiera": {
+    "pl": "mogło (podjuntor poder)",
+    "fr": "puisse (subjonctif de poder)"
+   },
+   "pueblo": {
+    "pl": "miasteczko",
+    "fr": "village"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "reino": {
+    "pl": "królestwo",
+    "fr": "royaume"
+   },
+   "rica": {
+    "pl": "bogata",
+    "fr": "riche"
+   },
+   "ser": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "sería": {
+    "pl": "byłaby",
+    "fr": "serait"
+   },
+   "sevilla": {
+    "pl": "Sewilla (miasto)",
+    "fr": "Séville (ville)"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sido": {
+    "pl": "był (imiesłów od ser)",
+    "fr": "été"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "soy": {
+    "pl": "jestem",
+    "fr": "je suis"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
+   },
+   "zona": {
+    "pl": "obszar",
+    "fr": "zone"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aient": {
+    "pl": "mieli (tryb łączący)",
+    "es": "hubieran (subjuntivo, auxiliar avoir)"
+   },
+   "aurais": {
+    "pl": "miałbyś",
+    "es": "habría / tendrías"
+   },
+   "avaient": {
+    "pl": "mieli (avoir)",
+    "es": "habían (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "choisir": {
+    "pl": "wybrać",
+    "es": "elegir"
+   },
+   "conte": {
+    "pl": "opowieść",
+    "es": "cuento"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "d'un": {
+    "pl": "jakiegoś (de + un)",
+    "es": "de un (de + un)"
+   },
+   "d'une": {
+    "pl": "o jakiejś",
+    "es": "de una"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "déménagement": {
+    "pl": "przeprowadzka",
+    "es": "mudanza"
+   },
+   "déménager": {
+    "pl": "wyprowadzić się",
+    "es": "mudarse"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "famille": {
+    "pl": "rodzina",
+    "es": "familia"
+   },
+   "gdansk": {
+    "pl": "Gdańsk (miasto)",
+    "es": "Gdansk (ciudad)"
+   },
+   "héroïne": {
+    "pl": "bohaterka",
+    "es": "heroína"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lisbonne": {
+    "pl": "Lisbonne – Lizbona (miasto)",
+    "es": "Lisbonne – Lisboa (ciudad)"
+   },
+   "lointain": {
+    "pl": "daleki",
+    "es": "lejano"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "norvège": {
+    "pl": "Norwegia (kraj)",
+    "es": "Noruega (país)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelle": {
+    "pl": "nowa",
+    "es": "nueva"
+   },
+   "partir": {
+    "pl": "wyjechać",
+    "es": "irse"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "pologne": {
+    "pl": "Polska",
+    "es": "Polonia"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quartier": {
+    "pl": "dzielnica",
+    "es": "barrio"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "riche": {
+    "pl": "bogaty",
+    "es": "rico"
+   },
+   "royaume": {
+    "pl": "królestwo",
+    "es": "reino"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "scénario": {
+    "pl": "scenariusz",
+    "es": "guion"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "soyez": {
+    "pl": "bądźcie, bądź (être)",
+    "es": "sean, sé (être)"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
+   },
+   "séville": {
+    "pl": "Sewilla (miasto)",
+    "es": "Sevilla (ciudad)"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   },
+   "été": {
+    "pl": "lato",
+    "es": "sido (participio de être)"
+   },
+   "être": {
+    "pl": "być",
+    "es": "ser"
+   }
+  }
  },
  "audio": {
   "en": {
    "to be from": "en/tts/af031fd6af4a.m4a",
    "had been": "en/tts/8b7022fdc10b.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "have been": "en/tts/f42e265d9a51.m4a",
    "has been": "en/tts/9fe40c080d11.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
    "am going to be": "en/tts/5200be488c2c.m4a",
    "are going to be": "en/tts/4295f4e21970.m4a",
    "is going to be": "en/tts/fa98533e84c0.m4a",
    "will be": "en/tts/ee5d6ec95c08.m4a",
    "would be": "en/tts/5ecad636a421.m4a",
-   "would have been": "en/tts/d1d1de000ace.m4a",
-   "was": "en/tts/558a123d259a.m4a",
-   "were": "en/tts/73035781558e.m4a",
-   "am": "en/tts/0404d55093fd.m4a",
-   "are": "en/tts/3abca4d16fdd.m4a",
-   "is": "en/tts/0a936df9e4ce.m4a"
+   "would have been": "en/tts/d1d1de000ace.m4a"
   },
   "es": {
    "ser de": "es/tts/399949f930aa.m4a",
@@ -421,12 +1214,14 @@
    "habíamos sido": "es/tts/5eea1d27e5b6.m4a",
    "habíais sido": "es/tts/f889b8401e0d.m4a",
    "habían sido": "es/tts/8560357ab828.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
    "eras": "es/tts/e201c4eed683.m4a",
    "éramos": "es/tts/1885a39772a7.m4a",
    "erais": "es/tts/430b2df68eb9.m4a",
    "eran": "es/tts/a1c2fdf60f73.m4a",
    "fui": "es/tts/0e36dab08adb.m4a",
    "fuiste": "es/tts/3949b407350a.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
    "fuimos": "es/tts/1da631308a71.m4a",
    "fuisteis": "es/tts/d9849ec01b29.m4a",
    "fueron": "es/tts/de350833add2.m4a",
@@ -438,8 +1233,10 @@
    "han sido": "es/tts/8e81c32d582d.m4a",
    "soy": "es/tts/02392d1f96fe.m4a",
    "eres": "es/tts/ceb3334ee301.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
    "somos": "es/tts/a684eb0e7698.m4a",
    "sois": "es/tts/8128889c5fcd.m4a",
+   "son": "es/tts/77b8b361c5b4.m4a",
    "voy a ser": "es/tts/b352f2a05555.m4a",
    "vas a ser": "es/tts/15852d54abe8.m4a",
    "va a ser": "es/tts/570c234277f5.m4a",
@@ -467,15 +1264,11 @@
    "seamos": "es/tts/69583dd6d74c.m4a",
    "seáis": "es/tts/fe08ff285665.m4a",
    "sean": "es/tts/f5aab3c528be.m4a",
+   "fuera": "es/tts/356c4e1bc1cd.m4a",
    "fueras": "es/tts/b81a308cb21b.m4a",
    "fuéramos": "es/tts/28ce6a1e5b46.m4a",
    "fuerais": "es/tts/eab3e1f457e5.m4a",
-   "fueran": "es/tts/b7a796c7ba79.m4a",
-   "era": "es/tts/d3a7d7a38c82.m4a",
-   "fue": "es/tts/17e5466a5aef.m4a",
-   "es": "es/tts/6ff5b4ba4c99.m4a",
-   "son": "es/tts/77b8b361c5b4.m4a",
-   "fuera": "es/tts/356c4e1bc1cd.m4a"
+   "fueran": "es/tts/b7a796c7ba79.m4a"
   },
   "fr": {
    "être de": "fr/tts/cbf1244a0e76.m4a",
@@ -490,6 +1283,7 @@
    "fûtes": "fr/tts/2659e08f00a6.m4a",
    "furent": "fr/tts/9f9b7a0c97d9.m4a",
    "étais": "fr/tts/13de887eb46c.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
    "étions": "fr/tts/55b47d0fc312.m4a",
    "étiez": "fr/tts/2bd088490269.m4a",
    "étaient": "fr/tts/3316b47c2f40.m4a",
@@ -499,7 +1293,10 @@
    "avons été": "fr/tts/fe7fe8bfbace.m4a",
    "avez été": "fr/tts/9d6e5341fa16.m4a",
    "ont été": "fr/tts/2a9da31064c6.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
    "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
    "êtes": "fr/tts/4a6a22a2e660.m4a",
    "sont": "fr/tts/e93474af4de4.m4a",
    "suis en train d'être": "fr/tts/f152995f6911.m4a",
@@ -534,17 +1331,13 @@
    "soit": "fr/tts/4b722c5606f0.m4a",
    "soyons": "fr/tts/577a05869351.m4a",
    "soyez": "fr/tts/7d708ad4a3a6.m4a",
+   "soient": "fr/tts/824b9f244e88.m4a",
    "aie été": "fr/tts/083c50d427cb.m4a",
    "aies été": "fr/tts/83f1750c86f5.m4a",
    "ait été": "fr/tts/ad19196c0954.m4a",
    "ayons été": "fr/tts/61e4c560263f.m4a",
    "ayez été": "fr/tts/9d5b22800966.m4a",
-   "aient été": "fr/tts/d20e6586eea5.m4a",
-   "était": "fr/tts/557ef2a82082.m4a",
-   "suis": "fr/tts/6d5a35181455.m4a",
-   "est": "fr/tts/b6b58ebc7413.m4a",
-   "sommes": "fr/tts/496d84c943ac.m4a",
-   "soient": "fr/tts/824b9f244e88.m4a"
+   "aient été": "fr/tts/d20e6586eea5.m4a"
   }
  }
 }

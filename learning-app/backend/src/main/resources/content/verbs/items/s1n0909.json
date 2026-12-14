@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Przed finałem wygrałeś już dwa mecze.",
+   "en": "You had already won two matches before the final.",
+   "es": "Ya habías ganado dos partidos antes de la final.",
+   "fr": "Tu avais déjà gagné deux matchs avant la finale."
+  },
+  "LIT": {
+   "pl": "Wtedy król wygrał wielką wojnę.",
+   "en": "Then the king won the great war.",
+   "es": "Entonces el rey ganó la gran guerra.",
+   "fr": "Alors le roi gagna la grande guerre."
+  },
+  "IMPF": {
+   "pl": "Wczoraj cały dzień wygrywałem turniej.",
+   "en": "Yesterday I was winning the tournament all day.",
+   "es": "Ayer ganaba el torneo todo el día.",
+   "fr": "Hier, je gagnais le tournoi toute la journée."
+  },
+  "PAST": {
+   "pl": "Ona wygrała ten mecz wczoraj.",
+   "en": "She won the match yesterday.",
+   "es": "Ella ganó el partido ayer.",
+   "fr": "Elle a gagné le match hier."
+  },
+  "PERF": {
+   "pl": "Nigdy nie wygraliśmy tego turnieju.",
+   "en": "We have never won this tournament.",
+   "es": "Nunca hemos ganado este torneo.",
+   "fr": "Nous n'avons jamais gagné ce tournoi."
+  },
+  "PRES": {
+   "pl": "Wygrywam prawie każdą partię.",
+   "en": "I win almost every game.",
+   "es": "Gano casi todas las partidas.",
+   "fr": "Je gagne presque toutes les parties."
+  },
+  "CONT": {
+   "pl": "Ty właśnie teraz wygrywasz!",
+   "en": "You are winning right now!",
+   "es": "¡Estás ganando ahora mismo!",
+   "fr": "Tu es en train de gagner !"
+  },
+  "NEAR": {
+   "pl": "Zaraz wygramy ten mecz.",
+   "en": "We are going to win this match.",
+   "es": "Vamos a ganar este partido.",
+   "fr": "Nous allons gagner ce match."
+  },
+  "FUT": {
+   "pl": "Jutro wygracie ten turniej!",
+   "en": "You will win the tournament tomorrow.",
+   "es": "¡Mañana ganaréis el torneo!",
+   "fr": "Vous gagnerez le tournoi demain."
+  },
+  "COND": {
+   "pl": "On wygrałby dzisiaj ten mecz.",
+   "en": "He would win the match today.",
+   "es": "Hoy ganaría el partido.",
+   "fr": "Aujourd'hui, il gagnerait le match."
+  },
+  "COND2": {
+   "pl": "Z odrobiną szczęścia bym wygrał.",
+   "en": "I would have won with a little luck.",
+   "es": "Con un poco de suerte, habría ganado.",
+   "fr": "Avec un peu de chance, j'aurais gagné."
+  },
+  "SUBJ": {
+   "pl": "Mam nadzieję, że wygrasz ten finał.",
+   "en": "I hope that you win the final.",
+   "es": "Espero que ganes la final.",
+   "fr": "J'espère que tu gagnes la finale."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że wygrałeś ten mecz.",
+   "en": "I am glad that you won the match.",
+   "es": "Me alegra que ganaras el partido.",
+   "fr": "Je suis content que tu aies gagné le match."
+  }
+ },
  "more": {
   "en": {
    "PERF": [
@@ -429,6 +508,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Wtedy król wygrał wielką wojnę.",
+     "en": "Then the king won the great war.",
+     "es": "Entonces el rey ganó la gran guerra.",
+     "fr": "Alors le roi gagna la grande guerre."
+    },
     {
      "en": "In the end we won three to two.",
      "pl": "Na koniec wygraliśmy trzy do dwóch.",
@@ -459,6 +544,12 @@
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Wtedy król wygrał wielką wojnę.",
+     "en": "Then the king won the great war.",
+     "es": "Entonces el rey ganó la gran guerra.",
+     "fr": "Alors le roi gagna la grande guerre."
+    },
     {
      "es": "Poco a poco, Diego ganó más control de su nuevo trabajo.",
      "pl": "Stopniowo Diego zyskiwał większą kontrolę nad swoją nową pracą.",
@@ -504,6 +595,12 @@
   },
   "fr": {
    "PAST": [
+    {
+     "pl": "Nigdy nie wygraliśmy tego turnieju.",
+     "en": "We have never won this tournament.",
+     "es": "Nunca hemos ganado este torneo.",
+     "fr": "Nous n'avons jamais gagné ce tournoi."
+    },
     {
      "fr": "À la fin, nous avons gagné trois à deux.",
      "pl": "Na koniec wygraliśmy trzy do dwóch.",
@@ -558,15 +655,45 @@
     "es": "después de",
     "fr": "après"
    },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "almost": {
+    "pl": "prawie",
+    "es": "casi",
+    "fr": "presque"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "jestem",
+    "es": "estoy",
+    "fr": "suis"
+   },
    "and": {
     "pl": "i",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
    "at": {
     "pl": "na",
     "es": "en",
     "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
    },
    "big": {
     "pl": "duży",
@@ -583,10 +710,20 @@
     "es": "vitorea",
     "fr": "acclame"
    },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
    "end": {
     "pl": "koniec",
     "es": "final",
     "fr": "fin"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
    },
    "everybody": {
     "pl": "wszyscy",
@@ -597,6 +734,11 @@
     "pl": "luty",
     "es": "febrero",
     "fr": "février"
+   },
+   "final": {
+    "pl": "końcowy",
+    "es": "final",
+    "fr": "final"
    },
    "first": {
     "pl": "pierwszy",
@@ -613,15 +755,45 @@
     "es": "libertad",
     "fr": "liberté"
    },
+   "game": {
+    "pl": "mecz",
+    "es": "partido",
+    "fr": "match"
+   },
+   "glad": {
+    "pl": "zadowolony",
+    "es": "contento",
+    "fr": "content"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
    "grandson": {
     "pl": "wnuk",
     "es": "nieto",
     "fr": "petit-fils"
    },
+   "great": {
+    "pl": "wielki",
+    "es": "gran",
+    "fr": "grande"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
    "has": {
     "pl": "ma",
     "es": "tiene",
     "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
    },
    "he": {
     "pl": "on",
@@ -638,15 +810,50 @@
     "es": "su",
     "fr": "son"
    },
+   "hope": {
+    "pl": "nadziei",
+    "es": "esperanza",
+    "fr": "espoir"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
    "in": {
     "pl": "w",
     "es": "en",
     "fr": "dans"
    },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "luck": {
+    "pl": "szczęście",
+    "es": "suerte",
+    "fr": "chance"
+   },
    "many": {
     "pl": "wiele",
     "es": "muchos",
     "fr": "beaucoup de"
+   },
+   "match": {
+    "pl": "mecz",
+    "es": "partido",
+    "fr": "match"
+   },
+   "matches": {
+    "pl": "zapałek",
+    "es": "cerillas",
+    "fr": "des allumettes"
    },
    "medal": {
     "pl": "medal",
@@ -663,6 +870,16 @@
     "es": "más",
     "fr": "plus"
    },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "players": {
     "pl": "zawodniczki",
     "es": "jugadoras",
@@ -677,6 +894,11 @@
     "pl": "wyścig",
     "es": "carrera",
     "fr": "course"
+   },
+   "right": {
+    "pl": "ma rację",
+    "es": "tener razón (be right)",
+    "fr": "avoir raison (be right)"
    },
    "she": {
     "pl": "ona",
@@ -708,6 +930,11 @@
     "es": "entonces",
     "fr": "alors"
    },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
    "three": {
     "pl": "trzy",
     "es": "tres",
@@ -717,6 +944,16 @@
     "pl": "do",
     "es": "a",
     "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
    },
    "tournament": {
     "pl": "turniej",
@@ -738,6 +975,11 @@
     "es": "comprendió",
     "fr": "a compris"
    },
+   "war": {
+    "pl": "wojna",
+    "es": "guerra",
+    "fr": "guerre"
+   },
    "was": {
     "pl": "był",
     "es": "era",
@@ -747,6 +989,16 @@
     "pl": "my",
     "es": "nosotros",
     "fr": "nous"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "win": {
+    "pl": "wygrać",
+    "es": "ganar",
+    "fr": "gagner"
    },
    "winning": {
     "pl": "wygranej",
@@ -758,6 +1010,11 @@
     "es": "gana",
     "fr": "gagne"
    },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
    "won": {
     "pl": "wygrał",
     "es": "ganó",
@@ -767,6 +1024,21 @@
     "pl": "wart",
     "es": "valía",
     "fr": "vaut"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
    }
   },
   "es": {
@@ -782,6 +1054,14 @@
     "pl": "teraz",
     "fr": "maintenant"
    },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "camille": {
     "pl": "Camille (imię)",
     "fr": "Camille (prénom)"
@@ -789,6 +1069,10 @@
    "campeonato": {
     "pl": "mistrzostw",
     "fr": "championnat"
+   },
+   "casi": {
+    "pl": "prawie",
+    "fr": "presque"
    },
    "con": {
     "pl": "z",
@@ -814,6 +1098,14 @@
     "pl": "powiedział",
     "fr": "a dit"
    },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
@@ -830,17 +1122,41 @@
     "pl": "rozumie",
     "fr": "comprend"
    },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
    "equipo": {
     "pl": "zespół",
     "fr": "équipe"
+   },
+   "espero": {
+    "pl": "mam nadzieję (esperar – mieć nadzieję)",
+    "fr": "j'espère (esperar – espérer)"
+   },
+   "este": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "final": {
+    "pl": "koniec",
+    "fr": "fin"
    },
    "gana": {
     "pl": "wygrywa",
     "fr": "gagne"
    },
+   "ganaba": {
+    "pl": "wygrałby",
+    "fr": "gagnait (s'il gagnait)"
+   },
    "ganado": {
     "pl": "wygrał (ganar)",
     "fr": "gagné (había ganado)"
+   },
+   "ganar": {
+    "pl": "wygrać",
+    "fr": "gagner"
    },
    "ganaría": {
     "pl": "wygrałaby",
@@ -854,9 +1170,29 @@
     "pl": "gruby",
     "fr": "gros"
    },
+   "gran": {
+    "pl": "wielki",
+    "fr": "grand"
+   },
+   "guerra": {
+    "pl": "wojna",
+    "fr": "guerre"
+   },
    "ha": {
     "pl": "ma (czasownik pomocniczy)",
     "fr": "a (auxiliaire)"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "hemos": {
+    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
+    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
    },
    "incluso": {
     "pl": "nawet",
@@ -882,6 +1218,14 @@
     "pl": "loteria",
     "fr": "loterie"
    },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
    "medalla": {
     "pl": "medal",
     "fr": "médaille"
@@ -889,6 +1233,10 @@
    "meses": {
     "pl": "miesiące",
     "fr": "mois"
+   },
+   "mismo": {
+    "pl": "sam",
+    "fr": "même"
    },
    "muchos": {
     "pl": "wielu",
@@ -914,9 +1262,17 @@
     "pl": "nowy",
     "fr": "nouveau"
    },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
    "orgullo": {
     "pl": "duma",
     "fr": "fierté"
+   },
+   "partido": {
+    "pl": "mecz",
+    "fr": "match"
    },
    "pero": {
     "pl": "ale",
@@ -942,6 +1298,10 @@
     "pl": "oddychaj / oddycha",
     "fr": "respire"
    },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
    "seria": {
     "pl": "poważna",
     "fr": "sérieuse"
@@ -954,6 +1314,10 @@
     "pl": "jego",
     "fr": "son, sa"
    },
+   "suerte": {
+    "pl": "szczęście",
+    "fr": "chance"
+   },
    "tarta": {
     "pl": "tort",
     "fr": "gâteau"
@@ -961,6 +1325,14 @@
    "terminó": {
     "pl": "skończyła",
     "fr": "s'est terminé"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "todo": {
+    "pl": "wszystko",
+    "fr": "tout"
    },
    "todos": {
     "pl": "wszyscy",
@@ -978,6 +1350,10 @@
     "pl": "jeden",
     "fr": "un"
    },
+   "vamos": {
+    "pl": "idziemy",
+    "fr": "allons"
+   },
    "vitorean": {
     "pl": "wiwatują",
     "fr": "acclament (vitoriar – acclamer)"
@@ -989,6 +1365,10 @@
    "y": {
     "pl": "i",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
    }
   },
   "fr": {
@@ -1004,9 +1384,33 @@
     "pl": "Adrien (imię)",
     "es": "Adrien (nombre)"
    },
+   "allons": {
+    "pl": "idziemy (aller)",
+    "es": "vamos (aller)"
+   },
+   "alors": {
+    "pl": "wtedy",
+    "es": "entonces"
+   },
    "après": {
     "pl": "po",
     "es": "después de"
+   },
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "avais": {
+    "pl": "miałeś",
+    "es": "tenías / habías"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
    },
    "avons": {
     "pl": "mieliśmy (czasownik avoir)",
@@ -1015,6 +1419,18 @@
    "camille": {
     "pl": "Camille (imię)",
     "es": "Camille (nombre)"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chance": {
+    "pl": "szansa",
+    "es": "suerte"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
    },
    "contrôle": {
     "pl": "kontrola",
@@ -1036,6 +1452,10 @@
     "pl": "przyimek de",
     "es": "de"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
    "des": {
     "pl": "rodzajnik nieokreślony l.mn.",
     "es": "artículo indefinido plural"
@@ -1055,6 +1475,10 @@
    "donnant": {
     "pl": "dając",
     "es": "dando"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "elle": {
     "pl": "ona",
@@ -1076,9 +1500,21 @@
     "pl": "koniec",
     "es": "final"
    },
+   "finale": {
+    "pl": "finał",
+    "es": "final"
+   },
+   "gagna": {
+    "pl": "wygrał",
+    "es": "ganó"
+   },
    "gagne": {
     "pl": "wygrywa",
     "es": "gana"
+   },
+   "gagner": {
+    "pl": "wygrać",
+    "es": "ganar"
    },
    "gagnerait": {
     "pl": "wygrałaby",
@@ -1096,13 +1532,41 @@
     "pl": "babcia",
     "es": "abuela"
    },
+   "grande": {
+    "pl": "wielka",
+    "es": "grande"
+   },
+   "guerre": {
+    "pl": "wojna",
+    "es": "guerra"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "j'espère": {
+    "pl": "mam nadzieję",
+    "es": "espero"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "joueuses": {
     "pl": "zawodniczki",
     "es": "jugadoras"
+   },
+   "journée": {
+    "pl": "dzień",
+    "es": "día (entero)"
    },
    "l'équipe": {
     "pl": "zespół",
@@ -1123,6 +1587,10 @@
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
+   },
+   "match": {
+    "pl": "mecz",
+    "es": "partido"
    },
    "moi": {
     "pl": "mnie",
@@ -1152,6 +1620,10 @@
     "pl": "nowy",
     "es": "nuevo"
    },
+   "parties": {
+    "pl": "części",
+    "es": "partes"
+   },
    "peu": {
     "pl": "mało",
     "es": "poco"
@@ -1168,6 +1640,10 @@
     "pl": "pierwsza",
     "es": "primera"
    },
+   "presque": {
+    "pl": "prawie",
+    "es": "casi"
+   },
    "que": {
     "pl": "że",
     "es": "que"
@@ -1175,6 +1651,10 @@
    "respire": {
     "pl": "oddychaj",
     "es": "respira"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
    },
    "sa": {
     "pl": "swoją",
@@ -1187,6 +1667,10 @@
    "son": {
     "pl": "jego",
     "es": "su"
+   },
+   "suis": {
+    "pl": "jestem",
+    "es": "soy/estoy"
    },
    "supplémentaires": {
     "pl": "dodatkowe",
@@ -1208,6 +1692,18 @@
     "pl": "wszystko",
     "es": "todo"
    },
+   "toute": {
+    "pl": "cała",
+    "es": "toda"
+   },
+   "toutes": {
+    "pl": "wszystkie",
+    "es": "todas"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
    "travail": {
     "pl": "praca",
     "es": "trabajo"
@@ -1216,9 +1712,17 @@
     "pl": "trzy",
     "es": "tres"
    },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
    "un": {
     "pl": "rodzajnik nieokreślony",
     "es": "artículo indefinido"
+   },
+   "vous": {
+    "pl": "wy",
+    "es": "ustedes"
    },
    "à": {
     "pl": "do",
@@ -1252,23 +1756,19 @@
    "After many months, he won his first medal at a tournament.": "en/tts/5fead5ca9174.m4a",
    "In February she wins her first race!": "en/tts/94f983f5a1e1.m4a",
    "Camille's team wins and everybody cheers for the players.": "en/tts/bb648ea5b82a.m4a",
-   "camille's": "en/tts/8161846d71cb.m4a",
-   "cheers": "en/tts/1114add3880c.m4a",
-   "february": "en/tts/99325bde1444.m4a",
-   "freedom": "en/tts/c13c0e41bd7a.m4a",
-   "medal": "en/tts/4aea3897d011.m4a",
-   "players": "en/tts/5f53e709e676.m4a",
-   "tournament": "en/tts/73a7216200f5.m4a",
-   "winning": "en/tts/a8db29d78802.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "camille's": "en/tts/8161846d71cb.m4a",
+   "cheers": "en/tts/1114add3880c.m4a",
    "end": "en/tts/764cd01a25e6.m4a",
    "everybody": "en/tts/6d5bdb327b16.m4a",
+   "february": "en/tts/99325bde1444.m4a",
    "first": "en/tts/4843d44bace4.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "freedom": "en/tts/c13c0e41bd7a.m4a",
    "grandson": "en/tts/12ff9f2a5822.m4a",
    "has": "en/tts/16d721f3adc9.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -1276,8 +1776,10 @@
    "his": "en/tts/6d10857b8e80.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "many": "en/tts/d20722091198.m4a",
+   "medal": "en/tts/4aea3897d011.m4a",
    "months": "en/tts/b4fe616cd4d6.m4a",
    "more": "en/tts/d1dabb7a8faa.m4a",
+   "players": "en/tts/5f53e709e676.m4a",
    "prize": "en/tts/4ff1b31c8505.m4a",
    "race": "en/tts/301d8106ef03.m4a",
    "she": "en/tts/ba88166c0592.m4a",
@@ -1288,11 +1790,13 @@
    "then": "en/tts/93e76da41afb.m4a",
    "three": "en/tts/8ab4037462c6.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tournament": "en/tts/73a7216200f5.m4a",
    "two": "en/tts/b2b71eec9223.m4a",
    "understands": "en/tts/66ccd2fa2079.m4a",
    "understood": "en/tts/70289e82643d.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
+   "winning": "en/tts/a8db29d78802.m4a",
    "worth": "en/tts/11627872d873.m4a"
   },
   "es": {
@@ -1369,26 +1873,13 @@
    "Ahora ella respira, intenta y gana.": "es/tts/821c62421bf6.m4a",
    "El equipo de Camille gana y todos vitorean a las jugadoras.": "es/tts/8ba7665466f7.m4a",
    "La abuela dijo con voz seria que la tarta ganaría incluso sin mí.": "es/tts/0d7c91439b9d.m4a",
-   "campeonato": "es/tts/309061b1d32c.m4a",
-   "control": "es/tts/2fe590ea317e.m4a",
-   "ganado": "es/tts/ca345d803c39.m4a",
-   "gordo": "es/tts/2d8fb88ed58e.m4a",
-   "intenta": "es/tts/f3095aeb1b31.m4a",
-   "jugadoras": "es/tts/39c5791f23be.m4a",
-   "lotería": "es/tts/66ede42935e9.m4a",
-   "medalla": "es/tts/a7b9bd0f3b3d.m4a",
-   "mí": "es/tts/625fb6325917.m4a",
-   "nieto": "es/tts/c13d22b8293a.m4a",
-   "orgullo": "es/tts/b101388bd270.m4a",
-   "respira": "es/tts/53792da9d923.m4a",
-   "seria": "es/tts/dd9840b633b9.m4a",
-   "torneo": "es/tts/d3c971114b98.m4a",
-   "vitorean": "es/tts/95200d1583de.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "camille": "es/tts/8316a3e0c041.m4a",
+   "campeonato": "es/tts/309061b1d32c.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "control": "es/tts/2fe590ea317e.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
    "diego": "es/tts/abeee62e7579.m4a",
@@ -1398,27 +1889,40 @@
    "en": "es/tts/d1aea7899263.m4a",
    "entiende": "es/tts/c400e94f509b.m4a",
    "equipo": "es/tts/fee7813a7f34.m4a",
+   "ganado": "es/tts/ca345d803c39.m4a",
+   "gordo": "es/tts/2d8fb88ed58e.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "incluso": "es/tts/83df245f02f0.m4a",
+   "intenta": "es/tts/f3095aeb1b31.m4a",
+   "jugadoras": "es/tts/39c5791f23be.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "lotería": "es/tts/66ede42935e9.m4a",
+   "medalla": "es/tts/a7b9bd0f3b3d.m4a",
    "meses": "es/tts/a8ec4c73a80f.m4a",
    "muchos": "es/tts/3e67cdb811a2.m4a",
    "más": "es/tts/b570fad831cb.m4a",
+   "mí": "es/tts/625fb6325917.m4a",
+   "nieto": "es/tts/c13d22b8293a.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "nuevo": "es/tts/9251f177f693.m4a",
+   "orgullo": "es/tts/b101388bd270.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "poco": "es/tts/303a7e17ec88.m4a",
    "premio": "es/tts/a9dad239038c.m4a",
    "primera": "es/tts/1b77b12b4b69.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "respira": "es/tts/53792da9d923.m4a",
+   "seria": "es/tts/dd9840b633b9.m4a",
    "sin": "es/tts/a07bb65be366.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "tarta": "es/tts/95df6388df13.m4a",
    "terminó": "es/tts/753497c94782.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
+   "torneo": "es/tts/d3c971114b98.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "vitorean": "es/tts/95200d1583de.m4a",
    "voz": "es/tts/a4ab0dbd4a3e.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
@@ -1492,38 +1996,32 @@
    "L'équipe de Camille gagne et tout le monde acclame les joueuses.": "fr/tts/ac2d346722a9.m4a",
    "Adrien gagne un peu d'argent en donnant des cours supplémentaires.": "fr/tts/c5402b50f4e6.m4a",
    "Grand-mère a dit que la tarte gagnerait même sans moi.": "fr/tts/de840aee9c0c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
    "acclame": "fr/tts/b8f2bde3d3ae.m4a",
    "adrien": "fr/tts/b5d860c11a77.m4a",
-   "d'argent": "fr/tts/fa8e9d08121e.m4a",
-   "donnant": "fr/tts/e47478e97cd5.m4a",
-   "essaie": "fr/tts/23fc2ed6e0ee.m4a",
-   "gagné": "fr/tts/e9a38d4fd0ad.m4a",
-   "graduellement": "fr/tts/f0a0a04f37e8.m4a",
-   "joueuses": "fr/tts/45d6017efb47.m4a",
-   "monde": "fr/tts/845d6c30a6d7.m4a",
-   "médaille": "fr/tts/6f2123f11bae.m4a",
-   "plusieurs": "fr/tts/229abc976f9a.m4a",
-   "respire": "fr/tts/daf39384ef14.m4a",
-   "supplémentaires": "fr/tts/64a0d71cc719.m4a",
-   "tournoi": "fr/tts/7db158e0e080.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "après": "fr/tts/6364ba6c9f90.m4a",
    "avons": "fr/tts/97cb76f8d7c2.m4a",
    "camille": "fr/tts/ab13e9d7fa61.m4a",
    "contrôle": "fr/tts/e0ee41fa27b2.m4a",
    "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "d'argent": "fr/tts/fa8e9d08121e.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
    "des": "fr/tts/68e6c5f1e802.m4a",
    "deux": "fr/tts/a849b6ae3077.m4a",
    "diego": "fr/tts/e6981071b865.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
+   "donnant": "fr/tts/e47478e97cd5.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "en": "fr/tts/dfb18faab84a.m4a",
+   "essaie": "fr/tts/23fc2ed6e0ee.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "fin": "fr/tts/5cc0f4f6291d.m4a",
+   "gagné": "fr/tts/e9a38d4fd0ad.m4a",
+   "graduellement": "fr/tts/f0a0a04f37e8.m4a",
    "grand-mère": "fr/tts/c6281365b6aa.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "joueuses": "fr/tts/45d6017efb47.m4a",
    "l'équipe": "fr/tts/93c644773cda.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
@@ -1531,18 +2029,24 @@
    "maintenant": "fr/tts/2b4b98226033.m4a",
    "moi": "fr/tts/a2aa207e743b.m4a",
    "mois": "fr/tts/0c869b3d7a67.m4a",
+   "monde": "fr/tts/845d6c30a6d7.m4a",
+   "médaille": "fr/tts/6f2123f11bae.m4a",
    "même": "fr/tts/0acb18f9ed3c.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
    "nouveau": "fr/tts/1b05d3361211.m4a",
    "peu": "fr/tts/74729f472e29.m4a",
    "plus": "fr/tts/2519710e399d.m4a",
+   "plusieurs": "fr/tts/229abc976f9a.m4a",
    "première": "fr/tts/d1313c8080cd.m4a",
    "que": "fr/tts/2af00b49fabd.m4a",
+   "respire": "fr/tts/daf39384ef14.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "sans": "fr/tts/2b65650e5220.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "supplémentaires": "fr/tts/64a0d71cc719.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
    "tarte": "fr/tts/c8b9dc50ecb6.m4a",
+   "tournoi": "fr/tts/7db158e0e080.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
    "travail": "fr/tts/90ad29dd4ddb.m4a",
    "trois": "fr/tts/0234f78b6ea9.m4a",
