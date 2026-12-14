@@ -429,10 +429,10 @@
    "fr": "Vous gariez la camionnette quand la police est arrivée."
   },
   "PAST": {
-   "pl": "Wczoraj on zaparkował w złej ulicy.",
+   "pl": "Wczoraj on zaparkował na złej ulicy.",
    "en": "He parked in the wrong street yesterday.",
    "es": "Aparcó en la calle equivocada ayer.",
-   "fr": "Il a garé dans la mauvaise rue hier."
+   "fr": "Hier, il a garé sa voiture dans la mauvaise rue."
   },
   "PERF": {
    "pl": "Parkowaliśmy na tym parkingu wiele razy.",
@@ -447,7 +447,7 @@
    "fr": "Je gare la voiture devant le bureau."
   },
   "CONT": {
-   "pl": "Właśnie teraz parkujesz samochód?",
+   "pl": "Czy teraz parkujesz samochód?",
    "en": "Are you parking the car right now?",
    "es": "¿Estás aparcando el coche ahora mismo?",
    "fr": "Tu es en train de garer la voiture ?"
@@ -459,7 +459,7 @@
    "fr": "Tu vas garer la voiture derrière la gare."
   },
   "FUT": {
-   "pl": "Ona zaparkuje blisko wejścia jutro.",
+   "pl": "Ona jutro zaparkuje blisko wejścia.",
    "en": "She will park near the entrance tomorrow.",
    "es": "Aparcará cerca de la entrada mañana.",
    "fr": "Elle garera la voiture près de l'entrée demain."
@@ -475,6 +475,18 @@
    "en": "You would have parked there if it were free.",
    "es": "Habríais aparcado allí si fuera gratis.",
    "fr": "Vous auriez garé là si c'était gratuit."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś zaparkował przed budynkiem.",
+   "en": "I want you to park in front of the building.",
+   "es": "Quiero que aparques delante del edificio.",
+   "fr": "Je veux que tu gares la voiture devant l'immeuble."
+  },
+  "SUBJ2": {
+   "pl": "Nie podobało mi się, że zaparkował tu samochód.",
+   "en": "I did not like that he parked the car here.",
+   "es": "No me gustó que aparcara el coche aquí.",
+   "fr": "Je n'ai pas aimé qu'il ait garé la voiture ici."
   }
  },
  "more": {
@@ -534,34 +546,39 @@
  "glossary": {
   "en": {
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "began": {
-    "pl": "zaczął",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "behind": {
     "pl": "za",
     "es": "detrás de",
     "fr": "derrière"
+   },
+   "building": {
+    "pl": "budynek, gmach",
+    "es": "edificio",
+    "fr": "bâtiment, immeuble"
    },
    "but": {
     "pl": "ale",
@@ -570,12 +587,12 @@
    },
    "car": {
     "pl": "samochód",
-    "es": "coche",
+    "es": "coche, auto",
     "fr": "voiture"
    },
    "cars": {
     "pl": "samochody",
-    "es": "coches",
+    "es": "coches, autos",
     "fr": "voitures"
    },
    "castle": {
@@ -598,6 +615,11 @@
     "es": "concierto",
     "fr": "concert"
    },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
    "entrance": {
     "pl": "wejście",
     "es": "entrada",
@@ -609,44 +631,49 @@
     "fr": "cher"
    },
    "free": {
-    "pl": "wolny",
-    "es": "libre",
-    "fr": "libre"
+    "pl": "darmowy, wolny",
+    "es": "gratis, libre",
+    "fr": "gratuit, libre"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "front": {
-    "pl": "przed (in front of)",
-    "es": "principal",
-    "fr": "devant (in front of)"
+    "pl": "przód, przed",
+    "es": "frente, delante de",
+    "fr": "devant, face"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "here": {
+    "pl": "tu, tutaj",
+    "es": "aquí",
+    "fr": "ici"
+   },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -654,39 +681,49 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "like": {
+    "pl": "lubić, tak, jak",
+    "es": "gustar, como",
+    "fr": "aimer, comme"
    },
    "many": {
-    "pl": "wiele",
-    "es": "muchos",
-    "fr": "beaucoup de"
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
    },
    "now": {
     "pl": "teraz",
@@ -694,7 +731,7 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
@@ -705,23 +742,28 @@
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "park": {
-    "pl": "park",
-    "es": "parque",
-    "fr": "parc"
+    "pl": "parkować",
+    "es": "aparcar",
+    "fr": "garer"
+   },
+   "parked": {
+    "pl": "parkować",
+    "es": "aparcar",
+    "fr": "garer"
    },
    "parking": {
-    "pl": "parking",
-    "es": "aparcamiento",
-    "fr": "parking"
+    "pl": "parkować",
+    "es": "aparcar",
+    "fr": "garer"
    },
    "parks": {
-    "pl": "parkuje",
-    "es": "aparca",
-    "fr": "gare (garer)"
+    "pl": "parkować",
+    "es": "aparcar",
+    "fr": "garer"
    },
    "police": {
     "pl": "policja",
@@ -729,9 +771,9 @@
     "fr": "police"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -739,44 +781,49 @@
     "fr": "elle"
    },
    "station": {
-    "pl": "dworzec",
+    "pl": "dworzec, stacja",
     "es": "estación",
-    "fr": "gare"
+    "fr": "gare, station"
    },
    "street": {
     "pl": "ulica",
     "es": "calle",
     "fr": "rue"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "times": {
-    "pl": "razy",
+    "pl": "razy, czasy",
     "es": "veces",
     "fr": "fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tom": {
     "pl": "Tom (imię)",
@@ -789,9 +836,14 @@
     "fr": "demain"
    },
    "van": {
-    "pl": "furgonetka",
+    "pl": "furgonetka, bus",
     "es": "furgoneta",
-    "fr": "camionnette"
+    "fr": "camionnette, fourgon"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -799,9 +851,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -809,19 +861,19 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "wrong": {
-    "pl": "zła (nie ta)",
-    "es": "equivocado",
-    "fr": "mauvais"
+    "pl": "zły, błędny",
+    "es": "equivocado, mal",
+    "fr": "faux, mauvais"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -829,39 +881,83 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "allí": {
     "pl": "tam",
-    "fr": "là"
+    "fr": "là, là-bas"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aparca": {
-    "pl": "parkuje",
-    "fr": "gare"
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparcabais": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparcado": {
+    "pl": "parkować",
+    "fr": "garer"
    },
    "aparcamiento": {
     "pl": "parking",
     "fr": "parking"
    },
+   "aparcando": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
    "aparcar": {
     "pl": "parkować",
-    "fr": "se garer"
+    "fr": "garer"
+   },
+   "aparcara": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparcará": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparcaríamos": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparco": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparcó": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparques": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aparqué": {
+    "pl": "parkować",
+    "fr": "garer"
+   },
+   "aquí": {
+    "pl": "tu, tutaj",
+    "fr": "ici"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -873,19 +969,19 @@
    },
    "caro": {
     "pl": "drogi",
-    "fr": "cher"
+    "fr": "cher, coûteux"
    },
    "castillo": {
     "pl": "zamek",
     "fr": "château"
    },
    "centro": {
-    "pl": "centrum",
+    "pl": "centrum, środek",
     "fr": "centre"
    },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "coche": {
     "pl": "samochód",
@@ -900,104 +996,132 @@
     "fr": "concert"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "delante": {
-    "pl": "przed (delante de)",
-    "fr": "devant (delante de)"
+    "pl": "przed, naprzeciw",
+    "fr": "devant"
    },
    "detrás": {
-    "pl": "za",
+    "pl": "za, z tyłu",
     "fr": "derrière"
    },
+   "edificio": {
+    "pl": "budynek, gmach",
+    "fr": "bâtiment, immeuble"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "empezara": {
-    "pl": "empezar – zaczął się (tryb łączący)",
-    "fr": "empezar – commence (subjonctif)"
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entrada": {
-    "pl": "wejście",
+    "pl": "wejście, wstęp",
     "fr": "entrée"
    },
    "equivocada": {
-    "pl": "zła (błędna)",
-    "fr": "mauvais (erroné)"
+    "pl": "błędna, pomyłkowa",
+    "fr": "fausse, erronée"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "estación": {
-    "pl": "dworzec",
-    "fr": "gare"
+    "pl": "stacja, dworzec",
+    "fr": "gare, station"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "fuera": {
-    "pl": "był (tryb łączący)",
-    "fr": "était (subjonctif)"
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
    },
    "furgoneta": {
-    "pl": "furgonetka",
-    "fr": "camionnette"
+    "pl": "bus, furgonetka",
+    "fr": "camionnette, fourgon"
+   },
+   "gratis": {
+    "pl": "za darmo, bezpłatnie",
+    "fr": "gratuitement, gratuitement"
+   },
+   "gustó": {
+    "pl": "podobać się, gustować",
+    "fr": "plaire (passé)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "lejos": {
     "pl": "daleko",
     "fr": "loin"
    },
    "llegó": {
-    "pl": "dotarł",
-    "fr": "est arrivé"
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "muchas": {
-    "pl": "wiele",
-    "fr": "beaucoup de"
+    "pl": "wiele, dużo",
+    "fr": "beaucoup de, nombreuses"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
    },
    "oficina": {
     "pl": "biuro",
@@ -1012,77 +1136,97 @@
     "fr": "police"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tom": {
     "pl": "Tom (imię)",
     "fr": "Tom (prénom)"
    },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
    "veces": {
-    "pl": "razy",
+    "pl": "razy, razy (l.mn. od vez)",
     "fr": "fois"
    },
    "viejo": {
-    "pl": "stary",
-    "fr": "vieux"
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aimé": {
+    "pl": "lubić, kochać",
+    "es": "gustar, amar"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "arrivée": {
-    "pl": "przybycie",
+    "pl": "przybycie, przyjazd",
     "es": "llegada"
    },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bureau": {
-    "pl": "biuro",
-    "es": "oficina"
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
    },
    "c'est": {
-    "pl": "to jest",
-    "es": "es / esto es"
+    "pl": "to jest, to",
+    "es": "es, esto es"
    },
    "c'était": {
     "pl": "to było",
-    "es": "era"
+    "es": "era, fue"
    },
    "camionnette": {
     "pl": "furgonetka",
     "es": "furgoneta"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "centre": {
     "pl": "centrum",
     "es": "centro"
    },
    "cher": {
-    "pl": "drogo",
+    "pl": "drogi, kosztowny",
     "es": "caro"
    },
    "château": {
@@ -1094,11 +1238,11 @@
     "es": "concierto"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1106,52 +1250,84 @@
     "es": "mañana"
    },
    "derrière": {
-    "pl": "za",
+    "pl": "za, z tyłu",
     "es": "detrás de"
    },
    "devant": {
     "pl": "przed",
-    "es": "delante de"
+    "es": "delante de, ante"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "début": {
     "pl": "początek",
-    "es": "principio"
+    "es": "principio, comienzo"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
    },
+   "garai": {
+    "pl": "parkować",
+    "es": "aparcar"
+   },
    "gare": {
-    "pl": "dworzec",
-    "es": "estación (de tren)"
+    "pl": "parkować",
+    "es": "aparcar"
    },
    "garer": {
-    "pl": "se garer – parkować",
-    "es": "se garer – aparcar"
+    "pl": "parkować",
+    "es": "aparcar"
+   },
+   "garera": {
+    "pl": "parkować",
+    "es": "aparcar"
+   },
+   "garerions": {
+    "pl": "parkować",
+    "es": "aparcar"
+   },
+   "gares": {
+    "pl": "parkować",
+    "es": "aparcar"
+   },
+   "gariez": {
+    "pl": "parkować",
+    "es": "aparcar"
+   },
+   "garé": {
+    "pl": "parkować",
+    "es": "aparcar"
    },
    "gratuit": {
-    "pl": "darmowy",
-    "es": "gratuito"
+    "pl": "darmowy, bezpłatny",
+    "es": "gratis, gratuito"
    },
    "hier": {
     "pl": "wczoraj",
     "es": "ayer"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
    },
    "il": {
     "pl": "on",
@@ -1169,37 +1345,45 @@
     "pl": "wejście",
     "es": "la entrada"
    },
+   "l'immeuble": {
+    "pl": "budynek, kamienica",
+    "es": "edificio"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "loin": {
     "pl": "daleko",
     "es": "lejos"
    },
    "là": {
-    "pl": "tam",
-    "es": "allí"
+    "pl": "tam, tu",
+    "es": "allí, ahí"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "mauvaise": {
-    "pl": "zła",
-    "es": "mala"
+    "pl": "zła, zły",
+    "es": "mala, malo"
+   },
+   "n'ai": {
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "nous": {
     "pl": "my",
@@ -1207,51 +1391,71 @@
    },
    "parking": {
     "pl": "parking",
-    "es": "aparcamiento"
+    "es": "aparcamiento, parking"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "plusieurs": {
-    "pl": "kilka",
-    "es": "varios"
+    "pl": "kilka, wielu",
+    "es": "varios, varios"
    },
    "police": {
     "pl": "policja",
     "es": "policía"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
    },
    "rue": {
     "pl": "ulica",
     "es": "calle"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vieille": {
     "pl": "stara",
@@ -1259,19 +1463,19 @@
    },
    "vieux": {
     "pl": "stary",
-    "es": "viejo"
+    "es": "viejo, antiguo"
    },
    "voiture": {
     "pl": "samochód",
-    "es": "coche"
+    "es": "coche, carro"
    },
    "voitures": {
     "pl": "samochody",
-    "es": "coches"
+    "es": "coches, autos"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    }
   }
  },
@@ -1294,15 +1498,6 @@
    "am parking": "en/tts/a4e8aa8f1d78.m4a",
    "are parking": "en/tts/cd5c9ae25d36.m4a",
    "is parking": "en/tts/2ab773957248.m4a",
-   "Tom parks his car away from the center.": "en/tts/b767345cbc17.m4a",
-   "cars": "en/tts/db79972e3449.m4a",
-   "center": "en/tts/d7d68252e2b9.m4a",
-   "centre": "en/tts/072a5a864581.m4a",
-   "entrance": "en/tts/22f95773ddbe.m4a",
-   "free": "en/tts/ed44a0180f09.m4a",
-   "office": "en/tts/9d27b28e7807.m4a",
-   "parking": "en/tts/089be260a337.m4a",
-   "van": "en/tts/fe6dbef8f165.m4a",
    "They had parked the cars before the concert began.": "en/tts/c009336bf00b.m4a",
    "I parked my old car near the old castle.": "en/tts/2cf15af34a00.m4a",
    "You were parking the van when the police arrived.": "en/tts/81246f704de8.m4a",
@@ -1314,6 +1509,19 @@
    "She will park near the entrance tomorrow.": "en/tts/9585377f2b45.m4a",
    "We would park in the centre, but it is expensive.": "en/tts/034e4ee25be7.m4a",
    "You would have parked there if it were free.": "en/tts/e19034785485.m4a",
+   "I want you to park in front of the building.": "en/tts/72cfdfd6b6bd.m4a",
+   "I did not like that he parked the car here.": "en/tts/8e1a46c635ed.m4a",
+   "Tom parks his car away from the center.": "en/tts/b767345cbc17.m4a",
+   "building": "en/tts/b9fdeead0635.m4a",
+   "cars": "en/tts/db79972e3449.m4a",
+   "center": "en/tts/d7d68252e2b9.m4a",
+   "centre": "en/tts/072a5a864581.m4a",
+   "entrance": "en/tts/22f95773ddbe.m4a",
+   "free": "en/tts/ed44a0180f09.m4a",
+   "here": "en/tts/e49f0a9937ad.m4a",
+   "office": "en/tts/9d27b28e7807.m4a",
+   "parking": "en/tts/089be260a337.m4a",
+   "van": "en/tts/fe6dbef8f165.m4a",
    "park": "en/tts/731e0554ded5.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
@@ -1325,6 +1533,7 @@
    "car": "en/tts/1bd9e9d89354.m4a",
    "castle": "en/tts/4d0c63878619.m4a",
    "concert": "en/tts/4e04298086e5.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
    "expensive": "en/tts/3a4018d2f7d0.m4a",
    "from": "en/tts/7495922c08ea.m4a",
    "front": "en/tts/3e36d518a8ed.m4a",
@@ -1338,9 +1547,11 @@
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "like": "en/tts/5d1abfa968c9.m4a",
    "many": "en/tts/d20722091198.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "near": "en/tts/668b06ab275c.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
@@ -1349,6 +1560,7 @@
    "she": "en/tts/ba88166c0592.m4a",
    "station": "en/tts/7184c4cd65c6.m4a",
    "street": "en/tts/ddf1e40791f7.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "there": "en/tts/9c0ebb3779b5.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
@@ -1357,6 +1569,7 @@
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "tom": "en/tts/f671cd79de78.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
@@ -1433,16 +1646,6 @@
    "aparcáramos": "es/tts/718da6d27734.m4a",
    "aparcarais": "es/tts/4bd24e6314c2.m4a",
    "aparcaran": "es/tts/16b54c45965d.m4a",
-   "Tom aparca su coche lejos del centro.": "es/tts/ec34c31b734b.m4a",
-   "aparcamiento": "es/tts/280c085fa435.m4a",
-   "caro": "es/tts/b8cdf0a71c5e.m4a",
-   "coches": "es/tts/0aaeb21d9ed1.m4a",
-   "delante": "es/tts/c43d94c741b1.m4a",
-   "estación": "es/tts/c9623af15779.m4a",
-   "furgoneta": "es/tts/0b508f241732.m4a",
-   "lejos": "es/tts/c2a84e860959.m4a",
-   "llegó": "es/tts/840a23d24a1e.m4a",
-   "tom": "es/tts/18b604f47c51.m4a",
    "Habían aparcado los coches antes de que empezara el concierto.": "es/tts/bf46be1d6a1a.m4a",
    "Aparqué mi coche viejo cerca del viejo castillo.": "es/tts/7f26dd055bc1.m4a",
    "Aparcabais la furgoneta cuando llegó la policía.": "es/tts/2ac66d82c377.m4a",
@@ -1454,6 +1657,22 @@
    "Aparcará cerca de la entrada mañana.": "es/tts/5c07a8e34787.m4a",
    "Aparcaríamos en el centro, pero es caro.": "es/tts/5793785b4d9d.m4a",
    "Habríais aparcado allí si fuera gratis.": "es/tts/5b280c745ca7.m4a",
+   "Quiero que aparques delante del edificio.": "es/tts/06e62615c17c.m4a",
+   "No me gustó que aparcara el coche aquí.": "es/tts/297ea4e6e3ac.m4a",
+   "Tom aparca su coche lejos del centro.": "es/tts/ec34c31b734b.m4a",
+   "aparcado": "es/tts/065814077bbc.m4a",
+   "aparcamiento": "es/tts/280c085fa435.m4a",
+   "aparcando": "es/tts/ad95e6c226d6.m4a",
+   "aquí": "es/tts/c279256f977c.m4a",
+   "caro": "es/tts/b8cdf0a71c5e.m4a",
+   "coches": "es/tts/0aaeb21d9ed1.m4a",
+   "delante": "es/tts/c43d94c741b1.m4a",
+   "edificio": "es/tts/738d2e7a5ad3.m4a",
+   "estación": "es/tts/c9623af15779.m4a",
+   "furgoneta": "es/tts/0b508f241732.m4a",
+   "gratis": "es/tts/b9d28ba15f00.m4a",
+   "lejos": "es/tts/c2a84e860959.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "allí": "es/tts/26322c630c66.m4a",
@@ -1476,21 +1695,29 @@
    "equivocada": "es/tts/d774adacb96b.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "fuera": "es/tts/356c4e1bc1cd.m4a",
+   "gustó": "es/tts/92ce3ee1f07a.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llegó": "es/tts/840a23d24a1e.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
    "muchas": "es/tts/01b04af7be28.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
    "oficina": "es/tts/b3bdbdd3f546.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "policía": "es/tts/4d4b7fbec6ed.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "veces": "es/tts/b085983711c0.m4a",
    "viejo": "es/tts/6ac5f54420dc.m4a"
   },
@@ -1518,7 +1745,6 @@
    "avons garé": "fr/tts/8006bf0b4995.m4a",
    "avez garé": "fr/tts/3790be8bbb66.m4a",
    "ont garé": "fr/tts/9fa9156cc770.m4a",
-   "gare": "fr/tts/60c349956704.m4a",
    "gares": "fr/tts/2135256a39a6.m4a",
    "garons": "fr/tts/df9d3ccdaf17.m4a",
    "garez": "fr/tts/9edcc62da1c2.m4a",
@@ -1557,13 +1783,91 @@
    "ayons garé": "fr/tts/36c0436fe269.m4a",
    "ayez garé": "fr/tts/02ca7db36db0.m4a",
    "aient garé": "fr/tts/d0be42d78968.m4a",
+   "Ils avaient garé les voitures avant le début du concert.": "fr/tts/5ded71b2cc44.m4a",
+   "Je garai ma vieille voiture près du vieux château.": "fr/tts/9a8df2cb4e45.m4a",
+   "Vous gariez la camionnette quand la police est arrivée.": "fr/tts/4f9b38f89e5e.m4a",
+   "Hier, il a garé sa voiture dans la mauvaise rue.": "fr/tts/10a1604c359e.m4a",
+   "Nous avons garé la voiture sur ce parking plusieurs fois.": "fr/tts/1e6f717f2c00.m4a",
+   "Je gare la voiture devant le bureau.": "fr/tts/e9f718a1837d.m4a",
+   "Tu es en train de garer la voiture ?": "fr/tts/2ff75db7741b.m4a",
+   "Tu vas garer la voiture derrière la gare.": "fr/tts/9e5bd1953965.m4a",
+   "Elle garera la voiture près de l'entrée demain.": "fr/tts/9d78a8f201a6.m4a",
+   "Nous garerions dans le centre, mais c'est cher.": "fr/tts/f7d67c3a6c05.m4a",
+   "Vous auriez garé là si c'était gratuit.": "fr/tts/75f46c3feed4.m4a",
+   "Je veux que tu gares la voiture devant l'immeuble.": "fr/tts/018ab5ac2f98.m4a",
+   "Je n'ai pas aimé qu'il ait garé la voiture ici.": "fr/tts/eadc0df9f4a8.m4a",
    "Tom gare sa voiture loin du centre.": "fr/tts/a67929cea332.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "camionnette": "fr/tts/b3e1beee0326.m4a",
    "centre": "fr/tts/4dd73cb800fc.m4a",
-   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "garé": "fr/tts/863673483049.m4a",
+   "gratuit": "fr/tts/1a9e2464e1c8.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "l'entrée": "fr/tts/d104ef736c94.m4a",
+   "l'immeuble": "fr/tts/433c7d86fd49.m4a",
    "loin": "fr/tts/60499741e32c.m4a",
-   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "parking": "fr/tts/9ff83ba8b5fa.m4a",
+   "plusieurs": "fr/tts/229abc976f9a.m4a",
    "tom": "fr/tts/3e62ae997c14.m4a",
-   "voiture": "fr/tts/bef3c9fce343.m4a"
+   "vieille": "fr/tts/62787bdfc103.m4a",
+   "voitures": "fr/tts/6ff81ae84104.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aimé": "fr/tts/f9b0e0537606.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "c'est": "fr/tts/4e62205f1b98.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cher": "fr/tts/1512907a962f.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
+   "concert": "fr/tts/1ab6eac62a43.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "derrière": "fr/tts/3812cb6775f6.m4a",
+   "devant": "fr/tts/211d2f2a4dc7.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "là": "fr/tts/04a8d572ecd4.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "mauvaise": "fr/tts/9277d1be3bf4.m4a",
+   "n'ai": "fr/tts/d8c64d456d12.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "police": "fr/tts/914abb6dbcce.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rue": "fr/tts/2f9af3b1d50d.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

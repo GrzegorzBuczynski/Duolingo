@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy przyszedłem, już wydrukował raport.",
+   "en": "When I arrived, he had already printed the report.",
+   "es": "Cuando llegué, ya había imprimido el informe.",
+   "fr": "Quand je suis arrivé, il avait déjà imprimé le rapport."
+  },
+  "LIT": {
+   "pl": "Potem wydrukował list i poszedł do miasta.",
+   "en": "Then he printed the letter and went to town.",
+   "es": "Entonces imprimió la carta y fue al pueblo.",
+   "fr": "Puis il imprima la lettre et alla au village."
+  },
+  "IMPF": {
+   "pl": "Ona drukowała list, kiedy zadzwoniłem.",
+   "en": "She was printing the letter when I rang.",
+   "es": "Ella imprimía la carta cuando llamé.",
+   "fr": "Elle imprimait la lettre quand j'ai appelé."
+  },
+  "PAST": {
+   "pl": "Wczoraj wydrukowałem raport dla szefa.",
+   "en": "I printed the report for my boss yesterday.",
+   "es": "Ayer imprimí el informe para mi jefe.",
+   "fr": "Hier j'ai imprimé le rapport pour mon chef."
+  },
+  "PERF": {
+   "pl": "Już wydrukowałem twoje bilety.",
+   "en": "I have already printed your tickets.",
+   "es": "Ya he imprimido tus billetes.",
+   "fr": "J'ai déjà imprimé tes billets."
+  },
+  "PRES": {
+   "pl": "Drukujemy dokumenty w pracy.",
+   "en": "We print documents at work.",
+   "es": "Imprimimos documentos en el trabajo.",
+   "fr": "Nous imprimons des documents au travail."
+  },
+  "CONT": {
+   "pl": "Właśnie drukujesz zdjęcie.",
+   "en": "You are printing the photo now.",
+   "es": "Estás imprimiendo la foto ahora.",
+   "fr": "Tu imprimes la photo en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zamierzam wydrukować bilety dzisiaj wieczorem.",
+   "en": "I am going to print the tickets tonight.",
+   "es": "Voy a imprimir los billetes esta noche.",
+   "fr": "Je vais imprimer les billets ce soir."
+  },
+  "FUT": {
+   "pl": "Jutro wydrukujemy program.",
+   "en": "We will print the programme tomorrow.",
+   "es": "Imprimiremos el programa mañana.",
+   "fr": "Nous imprimerons le programme demain."
+  },
+  "COND": {
+   "pl": "Wydrukowałbyś mi ten dokument?",
+   "en": "Would you print this document for me?",
+   "es": "¿Imprimirías este documento para mí?",
+   "fr": "Est-ce que tu imprimerais ce document pour moi ?"
+  },
+  "COND2": {
+   "pl": "Wydrukowalibyśmy plakat, gdyby drukarka działała.",
+   "en": "We would have printed the poster if the printer had worked.",
+   "es": "Habríamos imprimido el cartel si la impresora hubiera funcionado.",
+   "fr": "Nous aurions imprimé l'affiche si l'imprimante avait fonctionné."
+  },
+  "SUBJ": {
+   "pl": "Konieczne, żebyście wydrukowali listę.",
+   "en": "It is necessary that you print the list.",
+   "es": "Es necesario que imprimáis la lista.",
+   "fr": "Il faut que vous imprimiez la liste."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żebyś wydrukował dokumenty przed spotkaniem.",
+   "en": "It was important that you had printed the documents before the meeting.",
+   "es": "Era importante que imprimieras los documentos antes de la reunión.",
+   "fr": "C'était important que tu aies imprimé les documents avant la réunion."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Potem wydrukował list i poszedł do miasta.",
+     "en": "Then he printed the letter and went to town.",
+     "es": "Entonces imprimió la carta y fue al pueblo.",
+     "fr": "Puis il imprima la lettre et alla au village."
+    }
+   ],
    "PRES": [
     {
      "en": "She prints the photos for a little album.",
@@ -423,6 +510,12 @@
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Potem wydrukował list i poszedł do miasta.",
+     "en": "Then he printed the letter and went to town.",
+     "es": "Entonces imprimió la carta y fue al pueblo.",
+     "fr": "Puis il imprima la lettre et alla au village."
+    },
     {
      "es": "En la biblioteca encontró información útil e imprimió las páginas.",
      "pl": "W bibliotece znalazł pomocne informacje i wydrukował strony.",
@@ -440,12 +533,24 @@
   "fr": {
    "PAST": [
     {
+     "pl": "Już wydrukowałem twoje bilety.",
+     "en": "I have already printed your tickets.",
+     "es": "Ya he imprimido tus billetes.",
+     "fr": "J'ai déjà imprimé tes billets."
+    },
+    {
      "fr": "À la bibliothèque, il a trouvé et imprimé des informations utiles.",
      "pl": "W bibliotece znalazł pomocne informacje i je wydrukował.",
      "es": "En la biblioteca encontró información útil e imprimió las páginas."
     }
    ],
    "PRES": [
+    {
+     "pl": "Właśnie drukujesz zdjęcie.",
+     "en": "You are printing the photo now.",
+     "es": "Estás imprimiendo la foto ahora.",
+     "fr": "Tu imprimes la photo en ce moment."
+    },
     {
      "fr": "Elle imprime les photos pour un petit album.",
      "pl": "Drukuje zdjęcia do małego albumu.",
@@ -457,106 +562,612 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "album": {
-    "pl": "album",
+    "pl": "album, płyta",
     "es": "álbum",
     "fr": "album"
    },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "boss": {
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento",
+    "fr": "document"
+   },
+   "documents": {
+    "pl": "dokumenty",
+    "es": "documentos",
+    "fr": "documents"
+   },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "letter": {
+    "pl": "list",
+    "es": "carta",
+    "fr": "lettre"
+   },
+   "list": {
+    "pl": "lista",
+    "es": "lista",
+    "fr": "liste"
+   },
    "little": {
-    "pl": "mały",
-    "es": "pequeño",
-    "fr": "petit"
+    "pl": "mały, trochę",
+    "es": "pequeño, poco",
+    "fr": "petit, peu"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "necessary": {
+    "pl": "konieczny, potrzebny",
+    "es": "necesario",
+    "fr": "nécessaire"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "photo": {
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía",
+    "fr": "photo"
    },
    "photos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "es": "fotos",
     "fr": "photos"
    },
+   "poster": {
+    "pl": "plakat",
+    "es": "póster, cartel",
+    "fr": "affiche, poster"
+   },
+   "print": {
+    "pl": "drukować",
+    "es": "imprimir",
+    "fr": "imprimer"
+   },
+   "printed": {
+    "pl": "drukować",
+    "es": "imprimir",
+    "fr": "imprimer"
+   },
+   "printer": {
+    "pl": "drukarka",
+    "es": "impresora",
+    "fr": "imprimante"
+   },
+   "printing": {
+    "pl": "drukować",
+    "es": "imprimir",
+    "fr": "imprimer"
+   },
    "prints": {
-    "pl": "drukuje",
-    "es": "imprime",
-    "fr": "imprime"
+    "pl": "drukować",
+    "es": "imprimir",
+    "fr": "imprimer"
+   },
+   "programme": {
+    "pl": "program",
+    "es": "programa",
+    "fr": "programme"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
+   },
+   "report": {
+    "pl": "raport, sprawozdanie",
+    "es": "informe",
+    "fr": "rapport"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "tickets": {
+    "pl": "bilety",
+    "es": "billetes, entradas",
+    "fr": "billets, tickets"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem, dziś nocą",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
+   "town": {
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
+    "fr": "ville"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "worked": {
+    "pl": "pracować, działać",
+    "es": "trabajar, funcionar",
+    "fr": "travailler, fonctionner"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "biblioteca": {
     "pl": "biblioteka",
     "fr": "bibliothèque"
    },
+   "billetes": {
+    "pl": "bilety, banknoty",
+    "fr": "billets, billets (argent)"
+   },
+   "carta": {
+    "pl": "list, karta",
+    "fr": "lettre, carte"
+   },
+   "cartel": {
+    "pl": "plakat, tablica",
+    "fr": "affiche, panneau"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "documento": {
+    "pl": "dokument",
+    "fr": "document"
+   },
+   "documentos": {
+    "pl": "dokumenty",
+    "fr": "documents"
+   },
    "e": {
-    "pl": "i (przed i-)",
-    "fr": "et (devant i-)"
+    "pl": "i",
+    "fr": "et"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "encontró": {
-    "pl": "znalazł",
-    "fr": "a trouvé"
+    "pl": "znaleźć, znajdować",
+    "fr": "trouver (il/elle)"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "foto": {
+    "pl": "zdjęcie, fotografia",
+    "fr": "photo"
    },
    "fotos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "fr": "photos"
    },
+   "fue": {
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
+   },
+   "funcionado": {
+    "pl": "działać, funkcjonować",
+    "fr": "fonctionner, marcher"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "impresora": {
+    "pl": "drukarka",
+    "fr": "imprimante"
+   },
    "imprime": {
-    "pl": "drukuje",
-    "fr": "imprime"
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimido": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimiendo": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimieras": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimimos": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimir": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimiremos": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimirías": {
+    "pl": "drukować",
+    "fr": "imprimer"
    },
    "imprimió": {
-    "pl": "wydrukował",
-    "fr": "il a imprimé"
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimáis": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimí": {
+    "pl": "drukować",
+    "fr": "imprimer"
+   },
+   "imprimía": {
+    "pl": "drukować",
+    "fr": "imprimer"
    },
    "información": {
-    "pl": "informacja",
-    "fr": "information"
+    "pl": "informacja, informacje",
+    "fr": "information, informations"
+   },
+   "informe": {
+    "pl": "raport, sprawozdanie",
+    "fr": "rapport"
+   },
+   "jefe": {
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "lista": {
+    "pl": "lista",
+    "fr": "liste"
+   },
+   "llamé": {
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mí": {
+    "pl": "mnie, mi",
+    "fr": "moi"
+   },
+   "necesario": {
+    "pl": "potrzebny, konieczny",
+    "fr": "nécessaire"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pequeño": {
     "pl": "mały",
     "fr": "petit"
    },
+   "programa": {
+    "pl": "program",
+    "fr": "programme"
+   },
+   "pueblo": {
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
+   },
    "páginas": {
     "pl": "strony",
     "fr": "pages"
    },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tus": {
+    "pl": "twoje",
+    "fr": "tes"
+   },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "álbum": {
     "pl": "album",
@@ -569,80 +1180,308 @@
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
    "album": {
-    "pl": "album",
+    "pl": "album, płyta",
     "es": "álbum"
+   },
+   "alla": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "appelé": {
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
    },
    "bibliothèque": {
     "pl": "biblioteka",
     "es": "biblioteca"
    },
+   "billets": {
+    "pl": "banknoty, bilety",
+    "es": "billetes"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chef": {
+    "pl": "szef, przywódca",
+    "es": "jefe"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento"
+   },
+   "documents": {
+    "pl": "dokumenty",
+    "es": "documentos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
    "et": {
     "pl": "i",
     "es": "y"
+   },
+   "faut": {
+    "pl": "trzeba, być koniecznym (il faut)",
+    "es": "hacer falta, ser necesario (il faut)"
+   },
+   "fonctionné": {
+    "pl": "działać, zadziałać",
+    "es": "funcionar"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "imprima": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimait": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
    "imprime": {
-    "pl": "drukuje",
-    "es": "imprime"
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimer": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimerais": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimerons": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimes": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimiez": {
+    "pl": "drukować",
+    "es": "imprimir"
+   },
+   "imprimons": {
+    "pl": "drukować",
+    "es": "imprimir"
    },
    "imprimé": {
-    "pl": "wydrukowany",
-    "es": "impreso"
+    "pl": "drukować",
+    "es": "imprimir"
    },
    "informations": {
     "pl": "informacje",
-    "es": "información"
+    "es": "informaciones, datos"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'affiche": {
+    "pl": "plakat",
+    "es": "el cartel, el póster"
+   },
+   "l'imprimante": {
+    "pl": "drukarka",
+    "es": "la impresora"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lettre": {
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "liste": {
+    "pl": "lista",
+    "es": "lista"
+   },
+   "moi": {
+    "pl": "ja, mnie",
+    "es": "mí, yo"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
    },
    "petit": {
-    "pl": "mały",
+    "pl": "mały, niewielki",
     "es": "pequeño"
+   },
+   "photo": {
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía"
    },
    "photos": {
     "pl": "zdjęcia",
     "es": "fotos"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "programme": {
+    "pl": "program",
+    "es": "programa"
+   },
+   "puis": {
+    "pl": "potem, następnie",
+    "es": "luego, después"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapport": {
+    "pl": "raport",
+    "es": "informe"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "tes": {
+    "pl": "twoje",
+    "es": "tus"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
    },
    "trouvé": {
-    "pl": "znalazł",
-    "es": "encontrado"
+    "pl": "znaleźć",
+    "es": "encontrar"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "utiles": {
     "pl": "przydatne",
     "es": "útiles"
    },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo, aldea"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -666,14 +1505,79 @@
    "am printing": "en/tts/077a3bc3f7ce.m4a",
    "are printing": "en/tts/403b322d0876.m4a",
    "is printing": "en/tts/60e0b1728870.m4a",
+   "When I arrived, he had already printed the report.": "en/tts/11f6fcb7ea54.m4a",
+   "Then he printed the letter and went to town.": "en/tts/5af8e3cff909.m4a",
+   "She was printing the letter when I rang.": "en/tts/8726e1b3364c.m4a",
+   "I printed the report for my boss yesterday.": "en/tts/d4615de6ddc0.m4a",
+   "I have already printed your tickets.": "en/tts/d9630d825298.m4a",
+   "We print documents at work.": "en/tts/9e2b27b684fd.m4a",
+   "You are printing the photo now.": "en/tts/9220c5013f42.m4a",
+   "I am going to print the tickets tonight.": "en/tts/ee5357c63206.m4a",
+   "We will print the programme tomorrow.": "en/tts/58be0ed4dba3.m4a",
+   "Would you print this document for me?": "en/tts/2ee302ec5000.m4a",
+   "We would have printed the poster if the printer had worked.": "en/tts/8b160696a88d.m4a",
+   "It is necessary that you print the list.": "en/tts/65909510456c.m4a",
+   "It was important that you had printed the documents before the meeting.": "en/tts/4fe25cae5307.m4a",
    "She prints the photos for a little album.": "en/tts/69a79f9ff7a3.m4a",
+   "printing": "en/tts/e62eea7ca02b.m4a",
+   "programme": "en/tts/51b3605954a4.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "album": "en/tts/ac43801d9949.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "document": "en/tts/62d38000becf.m4a",
+   "documents": "en/tts/086586a86257.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "letter": "en/tts/dbe4307beeeb.m4a",
+   "list": "en/tts/f43de9f93db6.m4a",
    "little": "en/tts/915caf88ae14.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "necessary": "en/tts/9a0bc164d794.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "photo": "en/tts/4391ce9efe8a.m4a",
    "photos": "en/tts/0701aaf5603e.m4a",
+   "poster": "en/tts/9df3796f3b87.m4a",
+   "printer": "en/tts/4c963d8d0d69.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
+   "report": "en/tts/d631845a0040.m4a",
    "she": "en/tts/ba88166c0592.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "tickets": "en/tts/31e1470e4f5e.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "tonight": "en/tts/593585b94ce2.m4a",
+   "town": "en/tts/66419330c0e6.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "worked": "en/tts/79b6ce2ca324.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "imprimir": "es/tts/93cea1254514.m4a",
@@ -742,22 +1646,86 @@
    "imprimiéramos": "es/tts/2a1c9f8759ad.m4a",
    "imprimierais": "es/tts/7cf48da050c7.m4a",
    "imprimieran": "es/tts/347db4cae2d7.m4a",
+   "Cuando llegué, ya había imprimido el informe.": "es/tts/442827a275cb.m4a",
+   "Entonces imprimió la carta y fue al pueblo.": "es/tts/f1778c19bd8f.m4a",
+   "Ella imprimía la carta cuando llamé.": "es/tts/1ecf4a53ca8a.m4a",
+   "Ayer imprimí el informe para mi jefe.": "es/tts/e3cdbe5fe5c2.m4a",
+   "Ya he imprimido tus billetes.": "es/tts/2e8c45e6e6a2.m4a",
+   "Imprimimos documentos en el trabajo.": "es/tts/31fd952b1dab.m4a",
+   "Estás imprimiendo la foto ahora.": "es/tts/3864bc76cbfb.m4a",
+   "Voy a imprimir los billetes esta noche.": "es/tts/3623ea0b3120.m4a",
+   "Imprimiremos el programa mañana.": "es/tts/6c8061d1079d.m4a",
+   "¿Imprimirías este documento para mí?": "es/tts/50da9127c521.m4a",
+   "Habríamos imprimido el cartel si la impresora hubiera funcionado.": "es/tts/20c51ba3e657.m4a",
+   "Es necesario que imprimáis la lista.": "es/tts/9f5acc1395d0.m4a",
+   "Era importante que imprimieras los documentos antes de la reunión.": "es/tts/282ae906c182.m4a",
    "En la biblioteca encontró información útil e imprimió las páginas.": "es/tts/8a6360fa4028.m4a",
    "Ella imprime las fotos para un álbum pequeño.": "es/tts/402c1c5ee930.m4a",
+   "imprimido": "es/tts/46edd86ec0de.m4a",
+   "imprimiendo": "es/tts/aed425b7e5cd.m4a",
    "información": "es/tts/c5b7ecb6b0a0.m4a",
-   "páginas": "es/tts/5253644110ae.m4a",
    "útil": "es/tts/bab118360b5d.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "biblioteca": "es/tts/8613b6e9b481.m4a",
+   "billetes": "es/tts/046cf703d136.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "cartel": "es/tts/25c3f6782200.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "documento": "es/tts/759dd795ee2f.m4a",
+   "documentos": "es/tts/1f809f21f7e3.m4a",
    "e": "es/tts/8a9ccebdaa47.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "encontró": "es/tts/021d2f3a3b9d.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "foto": "es/tts/d329b84595ae.m4a",
    "fotos": "es/tts/ab14b15f1326.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
+   "funcionado": "es/tts/497725f0803f.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "impresora": "es/tts/6f30b13ecbe3.m4a",
+   "informe": "es/tts/e661bae5d861.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "lista": "es/tts/3be31dec98a5.m4a",
+   "llamé": "es/tts/94c1087d6ef9.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mí": "es/tts/625fb6325917.m4a",
+   "necesario": "es/tts/5c26a92b71c4.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
    "para": "es/tts/95891f770908.m4a",
    "pequeño": "es/tts/144a29923480.m4a",
+   "programa": "es/tts/b61a827eced7.m4a",
+   "pueblo": "es/tts/e5cab4a8a7e6.m4a",
+   "páginas": "es/tts/5253644110ae.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tus": "es/tts/22b9e641aa34.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
    "álbum": "es/tts/5171b37cef23.m4a"
   },
   "fr": {
@@ -823,25 +1791,87 @@
    "ayons imprimé": "fr/tts/010fb9cfbae2.m4a",
    "ayez imprimé": "fr/tts/09f3ad2dbcc3.m4a",
    "aient imprimé": "fr/tts/31a2383ce5b9.m4a",
+   "Quand je suis arrivé, il avait déjà imprimé le rapport.": "fr/tts/266145d8e333.m4a",
+   "Puis il imprima la lettre et alla au village.": "fr/tts/964f8ed90ee4.m4a",
+   "Elle imprimait la lettre quand j'ai appelé.": "fr/tts/f6742433e93e.m4a",
+   "Hier j'ai imprimé le rapport pour mon chef.": "fr/tts/dfee2e003cc2.m4a",
+   "J'ai déjà imprimé tes billets.": "fr/tts/7d607446462a.m4a",
+   "Nous imprimons des documents au travail.": "fr/tts/770d6cb9d58e.m4a",
+   "Tu imprimes la photo en ce moment.": "fr/tts/135fc0b6b58e.m4a",
+   "Je vais imprimer les billets ce soir.": "fr/tts/731ac7b7a8d3.m4a",
+   "Nous imprimerons le programme demain.": "fr/tts/2d54e476f868.m4a",
+   "Est-ce que tu imprimerais ce document pour moi ?": "fr/tts/3a10a5600db2.m4a",
+   "Nous aurions imprimé l'affiche si l'imprimante avait fonctionné.": "fr/tts/ebac9525cae0.m4a",
+   "Il faut que vous imprimiez la liste.": "fr/tts/b92dadb322fd.m4a",
+   "C'était important que tu aies imprimé les documents avant la réunion.": "fr/tts/1709ca7f2e86.m4a",
    "À la bibliothèque, il a trouvé et imprimé des informations utiles.": "fr/tts/7d3092a75af5.m4a",
    "Elle imprime les photos pour un petit album.": "fr/tts/553c39455555.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "album": "fr/tts/c4df47d08445.m4a",
-   "bibliothèque": "fr/tts/15e1cdea705c.m4a",
-   "des": "fr/tts/68e6c5f1e802.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
-   "il": "fr/tts/263db663dbef.m4a",
    "imprimé": "fr/tts/39170a3a4d0f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "album": "fr/tts/c4df47d08445.m4a",
+   "alla": "fr/tts/320c9e2e56d5.m4a",
+   "appelé": "fr/tts/346d4631be26.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bibliothèque": "fr/tts/15e1cdea705c.m4a",
+   "billets": "fr/tts/fbee40ee4d75.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "document": "fr/tts/8d3e8a87fac0.m4a",
+   "documents": "fr/tts/f8e2b6eb6dbb.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "faut": "fr/tts/d00378e3be83.m4a",
+   "fonctionné": "fr/tts/0127c70b6d2a.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
    "informations": "fr/tts/804ac2b87db5.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'affiche": "fr/tts/e5c3fc26c293.m4a",
+   "l'imprimante": "fr/tts/cb625c52d6c4.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "liste": "fr/tts/a4d03280e30f.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "photo": "fr/tts/419f3f1a19c7.m4a",
    "photos": "fr/tts/35645c0fb5e7.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "programme": "fr/tts/6004b58f4072.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapport": "fr/tts/e2e4c313b0e8.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
    "trouvé": "fr/tts/9154151a44b1.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "utiles": "fr/tts/244938355516.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

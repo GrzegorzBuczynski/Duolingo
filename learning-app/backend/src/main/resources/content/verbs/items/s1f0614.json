@@ -452,6 +452,12 @@
    "es": "¿Estás encontrando a la profesora ahora mismo?",
    "fr": "Tu rencontres la professeure en ce moment ?"
   },
+  "NEAR": {
+   "pl": "Spotkam się z kolegą po szkole.",
+   "en": "I am going to meet my friend after school.",
+   "es": "Voy a encontrar a mi amigo después de las clases.",
+   "fr": "Je vais rencontrer mon ami après les cours."
+  },
   "FUT": {
    "pl": "On spotka nas po pracy.",
    "en": "He will meet us after work.",
@@ -459,10 +465,16 @@
    "fr": "Il nous rencontrera après le travail."
   },
   "COND": {
-   "pl": "Wy spotkalibyście go w niedzielę?",
-   "en": "Would you meet him on Sunday?",
+   "pl": "Wy spotkalibyście Jana w niedzielę?",
+   "en": "Would you meet Juan on Sunday?",
    "es": "¿Encontraríais a Juan el domingo?",
    "fr": "Est-ce que vous rencontreriez Jean dimanche ?"
+  },
+  "COND2": {
+   "pl": "Spotkalibyśmy Marię w parku, ale padał deszcz.",
+   "en": "We would have met Marie in the park, but it rained.",
+   "es": "Habríamos encontrado a María en el parque, pero llovió.",
+   "fr": "Nous aurions rencontré Marie au parc, mais il a plu."
   },
   "SUBJ": {
    "pl": "Ważne, żebyś jutro spotkał swoją kuzynkę.",
@@ -527,6 +539,16 @@
      "en": "We have already met our new neighbour.",
      "es": "Ya hemos encontrado a nuestro nuevo vecino.",
      "fr": "Nous avons déjà rencontré notre nouveau voisin."
+    },
+    {
+     "fr": "Thomas a rencontré ses collègues pendant la pause de dix heures.",
+     "pl": "Thomas poznał swoich współpracowników w trakcie przerwy o dziesiątej.",
+     "es": "Thomas conoció a sus compañeros durante la pausa de las diez."
+    },
+    {
+     "fr": "Dans le train, il a rencontré Marta, une institutrice d'une petite ville.",
+     "pl": "W pociągu poznał Martę, nauczycielkę z małego miasteczka.",
+     "es": "En el tren conoció a Marta, una maestra de un pueblo pequeño."
     }
    ],
    "PRES": [
@@ -540,6 +562,11 @@
      "fr": "Lucy entre et rencontre son oncle.",
      "pl": "Lucy wchodzi i spotyka wujka.",
      "es": "Lucy entra y encuentra a su tío."
+    },
+    {
+     "fr": "Là il rencontre Bruno et lui serre la main.",
+     "pl": "Tam poznaje Brunona i ściska mu dłoń.",
+     "es": "Allí conoce a Bruno y le da la mano."
     }
    ]
   }
@@ -547,27 +574,32 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
    "again": {
-    "pl": "znowu",
-    "es": "otra vez",
-    "fr": "de nouveau"
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
    },
    "already": {
     "pl": "już",
     "es": "ya",
     "fr": "déjà"
    },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
@@ -577,57 +609,62 @@
     "fr": "Anna (prénom)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "break": {
-    "pl": "przerwa",
-    "es": "descanso",
-    "fr": "pause"
+    "pl": "łamać, zepsuć",
+    "es": "romper, partir",
+    "fr": "casser, briser"
    },
    "bruno": {
     "pl": "Bruno (imię)",
     "es": "Bruno (nombre)",
     "fr": "Bruno (prénom)"
    },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "client": {
-    "pl": "klient",
+    "pl": "klient, klientka",
     "es": "cliente",
-    "fr": "client"
+    "fr": "client, cliente"
    },
    "colleagues": {
-    "pl": "koledzy",
+    "pl": "koledzy, współpracownicy",
     "es": "colegas",
     "fr": "collègues"
    },
    "cousin": {
-    "pl": "kuzynka",
-    "es": "prima",
-    "fr": "cousine"
+    "pl": "kuzyn, kuzynka",
+    "es": "primo, prima",
+    "fr": "cousin, cousine"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "director": {
-    "pl": "dyrektor",
+    "pl": "dyrektor, reżyser",
     "es": "director",
-    "fr": "directeur"
+    "fr": "directeur, réalisateur"
    },
    "during": {
-    "pl": "podczas",
+    "pl": "podczas, w trakcie",
     "es": "durante",
     "fr": "pendant"
    },
@@ -637,34 +674,39 @@
     "fr": "forêt"
    },
    "found": {
-    "pl": "znalazł",
-    "es": "encontró",
-    "fr": "a trouvé"
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
    },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
    },
    "gives": {
-    "pl": "daje",
-    "es": "da",
-    "fr": "donne"
+    "pl": "dawać",
+    "es": "dar",
+    "fr": "donner"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hand": {
-    "pl": "dłoń",
+    "pl": "ręka",
     "es": "mano",
     "fr": "main"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -672,14 +714,14 @@
     "fr": "il"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -687,37 +729,42 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "juan": {
+    "pl": "Juan (imię)",
+    "es": "Juan (nombre)",
+    "fr": "Juan (prénom)"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
@@ -726,30 +773,40 @@
     "es": "María (nombre)",
     "fr": "Maria (prénom)"
    },
+   "marie": {
+    "pl": "Marie (imię)",
+    "es": "Marie (nombre)",
+    "fr": "Marie (prénom)"
+   },
    "maybe": {
-    "pl": "może",
-    "es": "quizá, tal vez",
+    "pl": "może, być może",
+    "es": "quizás, tal vez",
     "fr": "peut-être"
    },
    "meet": {
-    "pl": "spotkać",
-    "es": "reunirse",
+    "pl": "spotykać",
+    "es": "encontrar",
     "fr": "rencontrer"
    },
    "meeting": {
-    "pl": "spotkanie",
-    "es": "reunión",
-    "fr": "réunion"
+    "pl": "spotykać",
+    "es": "encontrar",
+    "fr": "rencontrer"
    },
    "meets": {
-    "pl": "spotyka",
-    "es": "encuentra",
-    "fr": "rencontre"
+    "pl": "spotykać",
+    "es": "encontrar",
+    "fr": "rencontrer"
    },
    "met": {
-    "pl": "spotkał",
-    "es": "conoció",
-    "fr": "a rencontré"
+    "pl": "spotykać",
+    "es": "encontrar",
+    "fr": "rencontrer"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "nadia": {
     "pl": "Nadia (imię)",
@@ -757,13 +814,13 @@
     "fr": "Nadia (prénom)"
    },
    "neighbour": {
-    "pl": "sąsiad",
-    "es": "vecino",
-    "fr": "voisin"
+    "pl": "sąsiad, sąsiadka",
+    "es": "vecino, vecina",
+    "fr": "voisin, voisine"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "new": {
@@ -777,9 +834,9 @@
     "fr": "ne... pas"
    },
    "note": {
-    "pl": "karteczka",
-    "es": "nota",
-    "fr": "mot (courte note)"
+    "pl": "karteczka, notatka",
+    "es": "nota, billete",
+    "fr": "petit mot, note"
    },
    "now": {
     "pl": "teraz",
@@ -787,9 +844,9 @@
     "fr": "maintenant"
    },
    "o'clock": {
-    "pl": "godzina",
+    "pl": "godzina (o godzinie)",
     "es": "en punto (la hora)",
-    "fr": "heures"
+    "fr": "heure (à ... heures)"
    },
    "often": {
     "pl": "często",
@@ -798,28 +855,38 @@
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "park": {
     "pl": "park",
     "es": "parque",
     "fr": "parc"
    },
+   "rained": {
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
+   },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
    },
    "she": {
     "pl": "ona",
@@ -832,9 +899,9 @@
     "fr": "dimanche"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "ten": {
     "pl": "dziesięć",
@@ -842,34 +909,39 @@
     "fr": "dix"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "think": {
-    "pl": "myśleć",
-    "es": "pensar",
-    "fr": "penser"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "thomas": {
     "pl": "Thomas (imię)",
     "es": "Thomas (nombre)",
     "fr": "Thomas (prénom)"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -877,7 +949,7 @@
     "fr": "demain"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
@@ -887,9 +959,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -897,56 +969,56 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "wise": {
-    "pl": "mądra",
-    "es": "sabia",
-    "fr": "sage"
+    "pl": "mądry",
+    "es": "sabio",
+    "fr": "sage, savant"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
    },
    "ana": {
@@ -954,44 +1026,48 @@
     "fr": "Ana (prénom)"
    },
    "anciano": {
-    "pl": "starzec",
-    "fr": "vieil homme"
+    "pl": "starzec, starszy mężczyzna",
+    "fr": "vieillard, vieil homme"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "bosque": {
     "pl": "las",
     "fr": "forêt"
    },
+   "clases": {
+    "pl": "zajęcia, lekcje",
+    "fr": "cours, leçons"
+   },
    "cliente": {
-    "pl": "klient",
-    "fr": "client"
+    "pl": "klient, klientka",
+    "fr": "client, cliente"
    },
    "creía": {
-    "pl": "wierzył",
-    "fr": "croyait"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "director": {
     "pl": "dyrektor",
@@ -1002,8 +1078,8 @@
     "fr": "dimanche"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -1011,46 +1087,78 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encontrabais": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
    },
    "encontrado": {
-    "pl": "znalazła",
-    "fr": "trouvé"
+    "pl": "spotykać",
+    "fr": "rencontrer"
+   },
+   "encontrando": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
+   },
+   "encontrar": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
+   },
+   "encontraran": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
    },
    "encontrará": {
-    "pl": "znajdzie",
-    "fr": "trouvera"
+    "pl": "spotykać",
+    "fr": "rencontrer"
+   },
+   "encontraríais": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
    },
    "encontró": {
-    "pl": "znalazł",
-    "fr": "a trouvé"
+    "pl": "spotykać",
+    "fr": "rencontrer"
+   },
+   "encuentres": {
+    "pl": "spotykać",
+    "fr": "rencontrer"
    },
    "encuentro": {
-    "pl": "spotkanie",
-    "fr": "rencontre"
+    "pl": "spotykać",
+    "fr": "rencontrer"
    },
    "entró": {
-    "pl": "wszedł",
-    "fr": "entra"
+    "pl": "wchodzić, wejść",
+    "fr": "entrer"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "juan": {
@@ -1058,31 +1166,43 @@
     "fr": "Juan (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llovió": {
+    "pl": "padać (deszcz), spadł deszcz",
+    "fr": "pleuvoir, il a plu"
    },
    "maría": {
     "pl": "María (imię)",
     "fr": "María (prénom)"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nuestro": {
@@ -1091,15 +1211,19 @@
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "parque": {
     "pl": "park",
     "fr": "parc"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
    },
    "prima": {
     "pl": "kuzynka",
@@ -1107,56 +1231,60 @@
    },
    "profesora": {
     "pl": "nauczycielka",
-    "fr": "professeure"
+    "fr": "professeure, maîtresse"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "reunión": {
-    "pl": "spotkanie",
+    "pl": "spotkanie, zebranie",
     "fr": "réunion"
    },
    "sabio": {
-    "pl": "uczony",
-    "fr": "sage"
+    "pl": "mądry",
+    "fr": "sage, savant"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "vecino": {
     "pl": "sąsiad",
     "fr": "voisin"
    },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aient": {
-    "pl": "mieli (tryb łączący)",
-    "es": "hubieran (subjuntivo, auxiliar avoir)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
    },
    "ami": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "es": "amigo"
    },
    "anna": {
@@ -1164,48 +1292,72 @@
     "es": "Anna (nombre)"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bruno": {
+    "pl": "Bruno (imię)",
+    "es": "Bruno (nombre)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "client": {
     "pl": "klient",
     "es": "cliente"
    },
+   "collègues": {
+    "pl": "koledzy, współpracownicy",
+    "es": "colegas"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
    "cousine": {
     "pl": "kuzynka",
     "es": "prima"
    },
+   "d'une": {
+    "pl": "z jakiejś (jednej)",
+    "es": "de una"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "dimanche": {
     "pl": "niedziela",
@@ -1214,6 +1366,10 @@
    "directeur": {
     "pl": "dyrektor",
     "es": "director"
+   },
+   "dix": {
+    "pl": "dziesięć",
+    "es": "diez"
    },
    "déjà": {
     "pl": "już",
@@ -1224,39 +1380,43 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "entre": {
-    "pl": "między",
-    "es": "entre"
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
    },
    "entré": {
-    "pl": "wszedł",
-    "es": "entró"
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "faut": {
-    "pl": "trzeba (il faut)",
-    "es": "hay que (il faut)"
+    "pl": "trzeba, być koniecznym (il faut)",
+    "es": "hacer falta, ser necesario (il faut)"
    },
    "forêt": {
     "pl": "las",
     "es": "bosque"
    },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
    "homme": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre"
    },
    "il": {
@@ -1267,41 +1427,77 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "institutrice": {
+    "pl": "nauczycielka",
+    "es": "maestra"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "jean": {
-    "pl": "dżinsy",
-    "es": "vaqueros"
+    "pl": "Jean (imię)",
+    "es": "Jean (nombre)"
    },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lucy": {
     "pl": "Lucy (imię)",
     "es": "Lucy (nombre)"
    },
+   "lui": {
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "là": {
+    "pl": "tam, tu",
+    "es": "allí, ahí"
+   },
+   "main": {
+    "pl": "ręka, dłoń",
+    "es": "mano"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
    "maria": {
     "pl": "Maria (imię)",
     "es": "María (nombre)"
    },
+   "marie": {
+    "pl": "Marie (imię)",
+    "es": "Marie (nombre)"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)"
+   },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "notre": {
     "pl": "nasz",
@@ -1328,11 +1524,31 @@
     "es": "parque"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pause": {
+    "pl": "pauza, przerwa",
+    "es": "pausa, descanso"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "pensais": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "plu": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
    },
    "professeure": {
-    "pl": "nauczycielka",
+    "pl": "profesorka, nauczycielka",
     "es": "profesora"
    },
    "qu'ils": {
@@ -1344,43 +1560,79 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rencontra": {
-    "pl": "poznał",
-    "es": "conoció"
+    "pl": "spotykać",
+    "es": "encontrar"
    },
    "rencontre": {
-    "pl": "spotkanie",
-    "es": "encuentro"
+    "pl": "spotykać",
+    "es": "encontrar"
+   },
+   "rencontrer": {
+    "pl": "spotykać",
+    "es": "encontrar"
+   },
+   "rencontrera": {
+    "pl": "spotykać",
+    "es": "encontrar"
+   },
+   "rencontreriez": {
+    "pl": "spotykać",
+    "es": "encontrar"
+   },
+   "rencontres": {
+    "pl": "spotykać",
+    "es": "encontrar"
+   },
+   "rencontriez": {
+    "pl": "spotykać",
+    "es": "encontrar"
    },
    "rencontré": {
-    "pl": "poznał",
-    "es": "conoció"
+    "pl": "spotykać",
+    "es": "encontrar"
    },
    "réunion": {
-    "pl": "spotkanie",
+    "pl": "spotkanie, zebranie",
     "es": "reunión"
    },
    "sage": {
-    "pl": "mądra",
-    "es": "sabia"
+    "pl": "mądry, rozsądny, mądrze",
+    "es": "sabio, sensato"
+   },
+   "serre": {
+    "pl": "ściskać, przytulać",
+    "es": "abrazar, apretar"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
     "es": "tu"
    },
+   "thomas": {
+    "pl": "Tomasz (imię)",
+    "es": "Tomás (nombre)"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -1388,20 +1640,32 @@
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "vieil": {
     "pl": "stary",
-    "es": "viejo (delante de vocal)"
+    "es": "viejo, anciano"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
    },
    "voisin": {
     "pl": "sąsiad",
     "es": "vecino"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    }
   }
  },
@@ -1411,7 +1675,6 @@
    "had met": "en/tts/f0015942feb4.m4a",
    "have met": "en/tts/b9a0b0f42246.m4a",
    "has met": "en/tts/21c10bf6577a.m4a",
-   "meet": "en/tts/7aaf5c0ebfc9.m4a",
    "meets": "en/tts/45f43381e234.m4a",
    "am going to meet": "en/tts/4f3e90b50b3e.m4a",
    "are going to meet": "en/tts/cd6fa7fb3b3d.m4a",
@@ -1424,10 +1687,6 @@
    "am meeting": "en/tts/147ef5916eb7.m4a",
    "are meeting": "en/tts/b35e7db6dc94.m4a",
    "is meeting": "en/tts/9b40d491741c.m4a",
-   "Thomas met his colleagues during the ten o'clock break.": "en/tts/198e42248cfa.m4a",
-   "There he meets Bruno and gives him his hand.": "en/tts/d647744abd9b.m4a",
-   "client": "en/tts/08fe3fb623cd.m4a",
-   "gives": "en/tts/80315186f12f.m4a",
    "They had met the new client before the meeting.": "en/tts/38160bb3f6a3.m4a",
    "She met a wise old man in the forest.": "en/tts/abc86abe6253.m4a",
    "You were meeting Maria when the director came in.": "en/tts/2ec8963866eb.m4a",
@@ -1435,22 +1694,32 @@
    "We have already met our new neighbour.": "en/tts/3586c7cc6efa.m4a",
    "I often meet Anna in the park.": "en/tts/876921aec441.m4a",
    "Are you meeting the teacher right now?": "en/tts/8f2925120731.m4a",
+   "I am going to meet my friend after school.": "en/tts/fb2a9659cdb6.m4a",
    "He will meet us after work.": "en/tts/cc796333290f.m4a",
-   "Would you meet him on Sunday?": "en/tts/ce7fdc9b401d.m4a",
+   "Would you meet Juan on Sunday?": "en/tts/be8a7abfb1f5.m4a",
+   "We would have met Marie in the park, but it rained.": "en/tts/9847ebe148d4.m4a",
    "It is important that you meet your cousin tomorrow.": "en/tts/02b52caa9564.m4a",
    "I did not think that they had met the director.": "en/tts/3a9bf4005fe6.m4a",
+   "Thomas met his colleagues during the ten o'clock break.": "en/tts/198e42248cfa.m4a",
+   "There he meets Bruno and gives him his hand.": "en/tts/d647744abd9b.m4a",
+   "client": "en/tts/08fe3fb623cd.m4a",
+   "gives": "en/tts/80315186f12f.m4a",
+   "marie": "en/tts/569f5b563486.m4a",
    "met": "en/tts/8d0c118704a1.m4a",
+   "meet": "en/tts/7aaf5c0ebfc9.m4a",
    "If Nadia had not found the note, maybe they would never have met again.": "en/tts/8ae45396d017.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "again": "en/tts/fbb5fd67a4c3.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "anna": "en/tts/103b40edc9ef.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "break": "en/tts/4f0c4440e275.m4a",
    "bruno": "en/tts/84095b0f34a0.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
    "came": "en/tts/5a6ecdef4498.m4a",
    "colleagues": "en/tts/f9e141f3d52d.m4a",
    "cousin": "en/tts/d001c1ca0f96.m4a",
@@ -1460,6 +1729,7 @@
    "forest": "en/tts/bb79cb9e35c7.m4a",
    "found": "en/tts/c7f207b838c0.m4a",
    "friend": "en/tts/9f910d787bd4.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "hand": "en/tts/cf0de9c94d3e.m4a",
    "have": "en/tts/d34534463957.m4a",
@@ -1472,11 +1742,13 @@
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "juan": "en/tts/5bd23ebe02d4.m4a",
    "last": "en/tts/e6f0e70b1eb3.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "maria": "en/tts/c6ae5d7451bb.m4a",
    "maybe": "en/tts/0e25b643c2aa.m4a",
    "meeting": "en/tts/d7aa669be281.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "nadia": "en/tts/792184772e91.m4a",
    "neighbour": "en/tts/52def2e18ad2.m4a",
    "never": "en/tts/f6b288fe8dd2.m4a",
@@ -1490,7 +1762,9 @@
    "on": "en/tts/58b9801000b3.m4a",
    "our": "en/tts/df715eab84b7.m4a",
    "park": "en/tts/731e0554ded5.m4a",
+   "rained": "en/tts/417b263672bf.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "sunday": "en/tts/2a77db85b3d6.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
@@ -1501,6 +1775,7 @@
    "they": "en/tts/0dd1d155a4b7.m4a",
    "think": "en/tts/b7d855abcb4e.m4a",
    "thomas": "en/tts/15e90b3fb410.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "us": "en/tts/fcfcd1e631e6.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
@@ -1515,7 +1790,6 @@
    "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
-   "maría": "es/tts/310eee09af60.m4a",
    "Ellos habían encontrado al nuevo cliente antes de la reunión.": "es/tts/d89ee971c98a.m4a",
    "Ella encontró a un anciano sabio en el bosque.": "es/tts/45dcf93ee6ef.m4a",
    "Encontrabais a María cuando entró el director.": "es/tts/e7ca46d0f652.m4a",
@@ -1523,10 +1797,15 @@
    "Ya hemos encontrado a nuestro nuevo vecino.": "es/tts/0b5c89385bf4.m4a",
    "A menudo encuentro a Ana en el parque.": "es/tts/d253963f4ae0.m4a",
    "¿Estás encontrando a la profesora ahora mismo?": "es/tts/6a8ea57ae9bc.m4a",
+   "Voy a encontrar a mi amigo después de las clases.": "es/tts/02bf0cefe20c.m4a",
    "Él nos encontrará después del trabajo.": "es/tts/40da5fa6ff69.m4a",
    "¿Encontraríais a Juan el domingo?": "es/tts/66cf6c3beff3.m4a",
+   "Habríamos encontrado a María en el parque, pero llovió.": "es/tts/b3f0bf1509d0.m4a",
    "Es importante que encuentres a tu prima mañana.": "es/tts/22efe84e80dc.m4a",
    "No creía que ellos encontraran al director.": "es/tts/ae82d1d273bb.m4a",
+   "clases": "es/tts/7d0fc4e7fc3c.m4a",
+   "llovió": "es/tts/4d501b6bd768.m4a",
+   "maría": "es/tts/310eee09af60.m4a",
    "encontrar": "es/tts/685c3935a2fc.m4a",
    "había encontrado": "es/tts/eeaba59a3530.m4a",
    "habías encontrado": "es/tts/20bc3bd82f54.m4a",
@@ -1615,15 +1894,20 @@
    "ellos": "es/tts/3dfc3bcdda3e.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "encontrado": "es/tts/d8633b5fe689.m4a",
+   "encontrando": "es/tts/b5cdc584747c.m4a",
    "entró": "es/tts/896fb7c9badb.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
    "juan": "es/tts/d0098419273e.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
@@ -1631,6 +1915,7 @@
    "nuevo": "es/tts/9251f177f693.m4a",
    "parque": "es/tts/9f0d73328077.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
    "prima": "es/tts/d20d9e35f65e.m4a",
    "profesora": "es/tts/1a7020407813.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
@@ -1640,6 +1925,7 @@
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "vecino": "es/tts/e1830b3124ec.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
@@ -1706,12 +1992,114 @@
    "ayons rencontré": "fr/tts/7e9ce60431cc.m4a",
    "ayez rencontré": "fr/tts/4578476f8a3b.m4a",
    "aient rencontré": "fr/tts/d96d85e1dc77.m4a",
+   "Ils avaient rencontré le nouveau client avant la réunion.": "fr/tts/ec2508230598.m4a",
+   "Elle rencontra un vieil homme sage dans la forêt.": "fr/tts/9e8cec2ab473.m4a",
+   "Vous rencontriez Maria quand le directeur est entré.": "fr/tts/93fe89b07fdd.m4a",
+   "Il a rencontré un nouvel ami l'année dernière.": "fr/tts/556dc36a6163.m4a",
+   "Nous avons déjà rencontré notre nouveau voisin.": "fr/tts/a3eb16e70dff.m4a",
+   "Je rencontre souvent Anna au parc.": "fr/tts/96d4e8208f73.m4a",
+   "Tu rencontres la professeure en ce moment ?": "fr/tts/ca789389ba95.m4a",
+   "Je vais rencontrer mon ami après les cours.": "fr/tts/967b300470c8.m4a",
+   "Il nous rencontrera après le travail.": "fr/tts/082be60b76fa.m4a",
+   "Est-ce que vous rencontreriez Jean dimanche ?": "fr/tts/d7b180f76f84.m4a",
+   "Nous aurions rencontré Marie au parc, mais il a plu.": "fr/tts/3843e56e9f28.m4a",
+   "Il faut que tu rencontres ta cousine demain.": "fr/tts/9d2fdc34f581.m4a",
+   "Je ne pensais pas qu'ils aient rencontré le directeur.": "fr/tts/3dd3de5cabff.m4a",
+   "Thomas a rencontré ses collègues pendant la pause de dix heures.": "fr/tts/68786f0ce0c9.m4a",
+   "Dans le train, il a rencontré Marta, une institutrice d'une petite ville.": "fr/tts/646619e23a25.m4a",
    "Lucy entre et rencontre son oncle.": "fr/tts/60bc23d68f11.m4a",
+   "Là il rencontre Bruno et lui serre la main.": "fr/tts/7914519b9807.m4a",
+   "institutrice": "fr/tts/0dba7778f594.m4a",
+   "main": "fr/tts/0c940153e5af.m4a",
+   "nouvel": "fr/tts/37f90ccc2a61.m4a",
+   "pause": "fr/tts/7208bb5df5da.m4a",
+   "rencontré": "fr/tts/da66caa76f4a.m4a",
+   "serre": "fr/tts/e8e3bd675a3c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "anna": "fr/tts/e094414fca42.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bruno": "fr/tts/b21acaf0bdf9.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "collègues": "fr/tts/5635d40d3311.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "cousine": "fr/tts/25460ab89542.m4a",
+   "d'une": "fr/tts/a3327224dd98.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "dimanche": "fr/tts/f7b2f87bf3c6.m4a",
+   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "dix": "fr/tts/f221a94211df.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "entre": "fr/tts/24245844988f.m4a",
+   "entré": "fr/tts/967a029b95c2.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "faut": "fr/tts/d00378e3be83.m4a",
+   "forêt": "fr/tts/ade50ac5c2b3.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "homme": "fr/tts/d0a2c22879c6.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jean": "fr/tts/34681c33df6d.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "lucy": "fr/tts/a4e30d721c65.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "là": "fr/tts/04a8d572ecd4.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maria": "fr/tts/8991b340abbd.m4a",
+   "marie": "fr/tts/1849441cc463.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
    "oncle": "fr/tts/7fb71c496c8f.m4a",
-   "son": "fr/tts/463e51b6e257.m4a"
+   "parc": "fr/tts/db33d04a94ed.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "pensais": "fr/tts/aa3d8bfd2518.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "plu": "fr/tts/fc88931e23c1.m4a",
+   "professeure": "fr/tts/2e8a430ab906.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "sage": "fr/tts/ad467d20a50a.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "thomas": "fr/tts/d119ecd707cd.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vieil": "fr/tts/baa357f8c959.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

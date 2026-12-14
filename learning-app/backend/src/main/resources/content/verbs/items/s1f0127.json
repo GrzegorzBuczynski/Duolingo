@@ -437,8 +437,14 @@
   "PERF": {
    "pl": "Ja już wziąłem lekarstwo dzisiaj.",
    "en": "I have already taken my medicine today.",
-   "es": "Ya he tomado mi medicina hoy.",
+   "es": "Ya he tomado mi medicamento hoy.",
    "fr": "J'ai déjà pris mon médicament aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Codziennie biorę leki rano.",
+   "en": "I take my medicine every morning.",
+   "es": "Todos los días tomo mi medicamento por la mañana.",
+   "fr": "Je prends mon médicament tous les matins."
   },
   "CONT": {
    "pl": "Ty bierzesz teraz jabłko ze stołu.",
@@ -477,7 +483,7 @@
    "fr": "Il est important que je prenne les clés."
   },
   "SUBJ2": {
-   "pl": "Wątpiłem, że wy wzięliście mój klucz.",
+   "pl": "Wątpiłem, żebyście wzięli mój klucz.",
    "en": "I doubted that you had taken my key.",
    "es": "Dudaba que vosotros tomarais mi llave.",
    "fr": "Je doutais que vous ayez pris ma clé."
@@ -557,12 +563,6 @@
      "pl": "Potem jedzie pociągiem do swojego kuzyna.",
      "es": "Luego ella toma un tren para ir a casa de su primo.",
      "fr": "Puis elle prend le train pour aller chez son cousin."
-    },
-    {
-     "en": "He takes some medicine to feel better.",
-     "pl": "Bierze lek, żeby poczuć się lepiej.",
-     "es": "Toma un medicamento para sentirse mejor.",
-     "fr": "Il prend un médicament pour aller mieux."
     }
    ],
    "NEAR": [
@@ -604,6 +604,13 @@
      "es": "Había tomado el tarro para endulzar una tarta sorpresa.",
      "pl": "Wzięła słoik, żeby posłodzić tartę niespodziankę.",
      "fr": "Elle avait pris le pot pour sucrer une tarte surprise."
+    }
+   ],
+   "IMPF": [
+    {
+     "es": "El viernes pasado, Léa tomaba el tren para volver a casa de sus padres.",
+     "pl": "W zeszły piątek Léa jechała pociągiem, żeby wrócić do rodziców.",
+     "fr": "Vendredi dernier, Léa prenait le train pour retourner chez ses parents."
     }
    ],
    "PAST": [
@@ -649,11 +656,6 @@
      "es": "Sofía termina su baño y toma la toalla.",
      "pl": "Sofía kończy kąpiel i bierze ręcznik.",
      "fr": "Sofía finit son bain et prend la serviette."
-    },
-    {
-     "es": "Toma un medicamento para sentirse mejor.",
-     "pl": "Bierze lek, żeby poczuć się lepiej.",
-     "fr": "Il prend un médicament pour aller mieux."
     }
    ],
    "NEAR": [
@@ -691,11 +693,6 @@
    ],
    "IMPF": [
     {
-     "fr": "Pendant qu'elle prenait son petit déjeuner, quelqu'un a frappé à sa porte.",
-     "pl": "Kiedy jadła śniadanie, ktoś zapukał do drzwi jej domu.",
-     "es": "Mientras desayunaba, alguien golpeó la puerta de su casa."
-    },
-    {
      "fr": "Vendredi dernier, Léa prenait le train pour retourner chez ses parents.",
      "pl": "W zeszły piątek Léa jechała pociągiem, żeby wrócić do rodziców.",
      "es": "El viernes pasado, Léa tomaba el tren para volver a casa de sus padres."
@@ -710,8 +707,13 @@
     {
      "pl": "Ja już wziąłem lekarstwo dzisiaj.",
      "en": "I have already taken my medicine today.",
-     "es": "Ya he tomado mi medicina hoy.",
+     "es": "Ya he tomado mi medicamento hoy.",
      "fr": "J'ai déjà pris mon médicament aujourd'hui."
+    },
+    {
+     "fr": "Nous avons pris le train pour Nice.",
+     "pl": "Pojechaliśmy pociągiem do Nicei.",
+     "es": "Cogimos el tren a Niza."
     },
     {
      "fr": "Jules a pris un stylo bleu et il a signé.",
@@ -722,11 +724,6 @@
      "fr": "Marta a pris beaucoup de photos sur la plage.",
      "pl": "Marta zrobiła dużo zdjęć na plaży.",
      "es": "Marta tomó muchas fotos en la playa."
-    },
-    {
-     "fr": "Lundi, elle a pris un taxi jusqu'au grand studio de cinéma.",
-     "pl": "W poniedziałek pojechała taksówką do wielkiego studia filmowego.",
-     "es": "El lunes tomó un taxi al gran estudio de cine."
     }
    ],
    "PRES": [
@@ -750,11 +747,6 @@
      "fr": "Elle prend un bonbon rouge sur la table.",
      "pl": "Bierze czerwony cukierek ze stołu.",
      "es": "Toma un caramelo rojo de la mesa."
-    },
-    {
-     "fr": "Il prend un médicament pour aller mieux.",
-     "pl": "Bierze lek, żeby poczuć się lepiej.",
-     "es": "Toma un medicamento para sentirse mejor."
     }
    ],
    "NEAR": [
@@ -769,19 +761,19 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "accidentally": {
-    "pl": "przypadkowo",
+    "pl": "przypadkowo, przez przypadek",
     "es": "accidentalmente, por accidente",
-    "fr": "accidentellement, par erreur"
+    "fr": "accidentellement, par accident"
    },
    "again": {
-    "pl": "znowu",
-    "es": "otra vez",
-    "fr": "de nouveau"
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
    },
    "airport": {
     "pl": "lotnisko",
@@ -794,12 +786,12 @@
     "fr": "déjà"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
@@ -809,14 +801,14 @@
     "fr": "pomme"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "back": {
-    "pl": "z powrotem",
-    "es": "de vuelta",
-    "fr": "de retour"
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
    },
    "beach": {
     "pl": "plaża",
@@ -824,17 +816,12 @@
     "fr": "plage"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
-   },
-   "better": {
-    "pl": "lepiej",
-    "es": "mejor",
-    "fr": "mieux"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bigger": {
-    "pl": "większe",
+    "pl": "większy",
     "es": "más grande",
     "fr": "plus grand"
    },
@@ -844,9 +831,9 @@
     "fr": "bus"
    },
    "camera": {
-    "pl": "kamera",
+    "pl": "aparat, kamera",
     "es": "cámara",
-    "fr": "caméra"
+    "fr": "appareil photo, caméra"
    },
    "candy": {
     "pl": "cukierek",
@@ -854,19 +841,19 @@
     "fr": "bonbon"
    },
    "colleagues": {
-    "pl": "koledzy",
+    "pl": "koledzy, współpracownicy",
     "es": "colegas",
     "fr": "collègues"
    },
    "cousin": {
-    "pl": "kuzynka",
-    "es": "prima",
-    "fr": "cousine"
+    "pl": "kuzyn, kuzynka",
+    "es": "primo, prima",
+    "fr": "cousin, cousine"
    },
    "decided": {
-    "pl": "postanowił",
-    "es": "decidió",
-    "fr": "a décidé"
+    "pl": "decydować, zdecydować",
+    "es": "decidir",
+    "fr": "décider"
    },
    "door": {
     "pl": "drzwi",
@@ -874,29 +861,29 @@
     "fr": "porte"
    },
    "doubted": {
-    "pl": "wątpił",
-    "es": "había dudado",
-    "fr": "doutait"
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
    },
    "driving": {
-    "pl": "jazda",
-    "es": "conduciendo",
-    "fr": "conduite"
+    "pl": "prowadzić, jechać (autem)",
+    "es": "conducir",
+    "fr": "conduire"
    },
    "elderly": {
-    "pl": "w podeszłym wieku",
-    "es": "mayor",
-    "fr": "âgé"
+    "pl": "starsi, osoby starsze",
+    "es": "mayores, ancianos",
+    "fr": "personnes âgées, aînés"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
    },
    "fatou": {
     "pl": "Fatou (imię)",
     "es": "Fatou (nombre)",
     "fr": "Fatou (prénom)"
-   },
-   "feel": {
-    "pl": "czuć się",
-    "es": "sentirse",
-    "fr": "se sentir"
    },
    "friday": {
     "pl": "piątek",
@@ -904,29 +891,29 @@
     "fr": "vendredi"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "go": {
-    "pl": "iść",
+    "pl": "iść, chodzić, jechać",
     "es": "ir",
     "fr": "aller"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -935,13 +922,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -949,69 +936,69 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "instead": {
-    "pl": "zamiast tego",
-    "es": "en cambio",
-    "fr": "au lieu de cela"
+    "pl": "zamiast",
+    "es": "en lugar de",
+    "fr": "au lieu de"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "jar": {
     "pl": "słoik",
-    "es": "tarro",
-    "fr": "pot"
+    "es": "frasco, tarro",
+    "fr": "bocal, pot"
    },
    "key": {
     "pl": "klucz",
-    "es": "la llave",
+    "es": "llave",
     "fr": "clé"
    },
    "keys": {
-    "pl": "key – klucze",
-    "es": "key – llaves",
-    "fr": "key – les clés"
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
    },
    "lady": {
-    "pl": "pani",
-    "es": "señora",
-    "fr": "dame"
+    "pl": "pani, dama",
+    "es": "señora, dama",
+    "fr": "dame, madame"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "leaving": {
-    "pl": "wyjazdem",
-    "es": "marcharse",
+    "pl": "wyjeżdżać, odchodzić",
+    "es": "irse, salir",
     "fr": "partir"
    },
    "loudly": {
     "pl": "głośno",
-    "es": "en voz alta",
-    "fr": "fort"
+    "es": "en voz alta, ruidosamente",
+    "fr": "fort, bruyamment"
    },
    "lyon": {
     "pl": "Lyon (miasto)",
@@ -1024,9 +1011,9 @@
     "fr": "Léa (prénom)"
    },
    "many": {
-    "pl": "wiele",
-    "es": "muchos",
-    "fr": "beaucoup de"
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
    },
    "marta": {
     "pl": "Marta (imię)",
@@ -1034,9 +1021,9 @@
     "fr": "Marta (prénom)"
    },
    "medicine": {
-    "pl": "leki",
+    "pl": "medycyna",
     "es": "medicina",
-    "fr": "médicament"
+    "fr": "médecine"
    },
    "monday": {
     "pl": "poniedziałek",
@@ -1054,29 +1041,29 @@
     "fr": "plus"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "nice": {
-    "pl": "ładny",
-    "es": "simpática",
-    "fr": "agréable"
+    "pl": "ładny, miły",
+    "es": "bonito, agradable",
+    "fr": "joli, gentil"
    },
    "nicolas": {
     "pl": "Nicolas (imię)",
@@ -1094,22 +1081,22 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "opened": {
-    "pl": "otworzył",
-    "es": "abrió",
-    "fr": "a ouvert"
+    "pl": "otwierać, otworzyć",
+    "es": "abrir",
+    "fr": "ouvrir"
    },
    "own": {
-    "pl": "własne",
+    "pl": "własny",
     "es": "propio",
     "fr": "propre"
    },
@@ -1119,7 +1106,7 @@
     "fr": "parents"
    },
    "part": {
-    "pl": "część",
+    "pl": "część, część (raty)",
     "es": "parte",
     "fr": "partie"
    },
@@ -1134,28 +1121,28 @@
     "fr": "téléphone"
    },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto",
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía",
     "fr": "photo"
    },
    "photos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "es": "fotos",
     "fr": "photos"
    },
    "rained": {
-    "pl": "padało",
-    "es": "llovió",
-    "fr": "il a plu"
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
    },
    "rang": {
-    "pl": "zadzwonił",
-    "es": "sonó (sonar)",
-    "fr": "a sonné"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "red": {
-    "pl": "czerwony",
-    "es": "rojo",
+    "pl": "czerwony, czerwona",
+    "es": "rojo, roja",
     "fr": "rouge"
    },
    "school": {
@@ -1171,22 +1158,17 @@
    "shower": {
     "pl": "prysznic",
     "es": "ducha",
-    "fr": "la douche"
+    "fr": "douche"
    },
    "similar": {
-    "pl": "podobną",
-    "es": "parecido",
-    "fr": "pareil"
+    "pl": "podobny",
+    "es": "similar, parecido",
+    "fr": "similaire, semblable"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
-   },
-   "some": {
-    "pl": "kilka",
-    "es": "algunas",
-    "fr": "quelques"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "sophie": {
     "pl": "Sophie (imię)",
@@ -1194,44 +1176,49 @@
     "fr": "Sophie (prénom)"
    },
    "spoken": {
-    "pl": "mówili",
-    "es": "hablado",
-    "fr": "parlé"
+    "pl": "mówić, rozmawiać",
+    "es": "hablar",
+    "fr": "parler"
    },
    "surprise": {
-    "pl": "niespodzianka",
-    "es": "sorpresa",
-    "fr": "surprise"
+    "pl": "zaskakiwać, zaskoczyć",
+    "es": "sorprender",
+    "fr": "surprendre"
    },
    "sweeten": {
     "pl": "posłodzić",
     "es": "sweeten – endulzar",
     "fr": "sweeten – sucrer"
    },
+   "sword": {
+    "pl": "miecz",
+    "es": "espada",
+    "fr": "épée"
+   },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
    "take": {
-    "pl": "zabierają",
-    "es": "se llevan",
+    "pl": "brać",
+    "es": "tomar",
     "fr": "prendre"
    },
    "taken": {
-    "pl": "wzięte",
-    "es": "sacado / tomado",
-    "fr": "pris"
+    "pl": "brać",
+    "es": "tomar",
+    "fr": "prendre"
    },
    "takes": {
-    "pl": "bierze",
-    "es": "toma",
-    "fr": "prend"
+    "pl": "brać",
+    "es": "tomar",
+    "fr": "prendre"
    },
    "taking": {
-    "pl": "dostarczał (had been taking)",
-    "es": "tomando",
-    "fr": "apportait / portait (had been taking)"
+    "pl": "brać",
+    "es": "tomar",
+    "fr": "prendre"
    },
    "tart": {
     "pl": "tarta",
@@ -1244,58 +1231,58 @@
     "fr": "taxi"
    },
    "test": {
-    "pl": "test",
-    "es": "prueba",
-    "fr": "test"
+    "pl": "test, egzamin, sprawdzian",
+    "es": "examen, prueba",
+    "fr": "test, examen"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
    "took": {
-    "pl": "wziął",
-    "es": "tomó",
-    "fr": "a pris"
+    "pl": "brać",
+    "es": "tomar",
+    "fr": "prendre"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
    "train": {
@@ -1304,19 +1291,19 @@
     "fr": "train"
    },
    "trip": {
-    "pl": "podróż",
+    "pl": "podróż, wycieczka",
     "es": "viaje",
     "fr": "voyage"
    },
    "umbrella": {
     "pl": "parasol",
-    "es": "parasol",
-    "fr": "parasol"
+    "es": "paraguas",
+    "fr": "parapluie"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1329,29 +1316,29 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1359,19 +1346,19 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abrí": {
-    "pl": "otworzyłem",
-    "fr": "j'ai ouvert"
+    "pl": "otwierać, otwierać (okno)",
+    "fr": "ouvrir"
    },
    "abuela": {
     "pl": "babcia",
@@ -1382,39 +1369,43 @@
     "fr": "aéroport"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "autobús": {
     "pl": "autobus",
-    "fr": "bus"
+    "fr": "bus, autobus"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "baño": {
-    "pl": "łazienka",
-    "fr": "salle de bains"
+    "pl": "kąpiel, łazienka",
+    "fr": "bain, salle de bain"
    },
    "bendición": {
     "pl": "błogosławieństwo",
     "fr": "bénédiction"
    },
    "caramelo": {
-    "pl": "cukierek",
-    "fr": "bonbon"
+    "pl": "cukierek, karmel",
+    "fr": "bonbon, caramel"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
    },
    "centro": {
-    "pl": "centrum",
+    "pl": "centrum, środek",
     "fr": "centre"
    },
    "cine": {
@@ -1422,36 +1413,40 @@
     "fr": "cinéma"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cámara": {
-    "pl": "kamera",
-    "fr": "caméra"
+    "pl": "aparat, kamera",
+    "fr": "appareil photo, caméra"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "dio": {
-    "pl": "dał",
-    "fr": "a donné"
+    "pl": "dawać, dać",
+    "fr": "donner"
    },
    "ducha": {
-    "pl": "ducharse – brać prysznic",
-    "fr": "ducharse – se doucher, prendre une douche"
+    "pl": "prysznic",
+    "fr": "douche"
    },
    "dudaba": {
-    "pl": "wahała się",
-    "fr": "hésitait"
+    "pl": "wątpić",
+    "fr": "douter"
+   },
+   "días": {
+    "pl": "dni",
+    "fr": "jours"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -1459,66 +1454,78 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "endulzar": {
     "pl": "posłodzić",
     "fr": "sucrer"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "espada": {
+    "pl": "miecz",
+    "fr": "épée"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estudio": {
-    "pl": "studio",
-    "fr": "étude"
+    "pl": "uczyć się, studiować",
+    "fr": "étudier"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "fatou": {
     "pl": "Fatou (imię)",
     "fr": "Fatou (prénom)"
    },
    "foto": {
-    "pl": "zdjęcie",
+    "pl": "zdjęcie, fotografia",
     "fr": "photo"
    },
    "fotos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "fr": "photos"
    },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "he": {
-    "pl": "(haber – czasownik posiłkowy; he leído – przeczytałam)",
-    "fr": "(haber – auxiliaire ; he leído – j'ai lu)"
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubieran": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "juliette": {
@@ -1526,16 +1533,16 @@
     "fr": "Juliette (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "llave": {
     "pl": "klucz",
@@ -1545,9 +1552,17 @@
     "pl": "klucze",
     "fr": "clés"
    },
+   "lloviera": {
+    "pl": "padać (deszcz)",
+    "fr": "pleuvoir"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
    "luego": {
-    "pl": "potem",
-    "fr": "puis"
+    "pl": "potem, później",
+    "fr": "ensuite, puis"
    },
    "lunes": {
     "pl": "poniedziałek",
@@ -1557,8 +1572,12 @@
     "pl": "Lyon (miasto)",
     "fr": "Lyon (ville)"
    },
+   "léa": {
+    "pl": "Léa (imię)",
+    "fr": "Léa (prénom)"
+   },
    "mano": {
-    "pl": "dłoń",
+    "pl": "ręka, dłoń",
     "fr": "main"
    },
    "manzana": {
@@ -1570,75 +1589,75 @@
     "fr": "Marta (prénom)"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "medicamento": {
-    "pl": "lek",
+    "pl": "lek, lekarstwo",
     "fr": "médicament"
-   },
-   "medicina": {
-    "pl": "lekarstwo",
-    "fr": "médicament"
-   },
-   "mejor": {
-    "pl": "lepiej",
-    "fr": "meilleur"
    },
    "mesa": {
     "pl": "stół",
     "fr": "table"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "muchas": {
-    "pl": "wiele",
-    "fr": "beaucoup de"
+    "pl": "wiele, dużo",
+    "fr": "beaucoup de, nombreuses"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "padres": {
+    "pl": "rodzice",
+    "fr": "parents"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "paraguas": {
-    "pl": "parasole",
-    "fr": "parapluies"
+    "pl": "parasol",
+    "fr": "parapluie"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "playa": {
     "pl": "plaża",
     "fr": "plage"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "puerta": {
     "pl": "drzwi",
     "fr": "porte"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "rojo": {
     "pl": "czerwony",
     "fr": "rouge"
    },
    "salir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "fr": "sortir"
    },
-   "sentirse": {
-    "pl": "czuć się",
-    "fr": "se sentir"
-   },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "sofía": {
@@ -1646,28 +1665,32 @@
     "fr": "Sofía (prénom)"
    },
    "sonó": {
-    "pl": "zadzwonił",
-    "fr": "a sonné"
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
    },
    "sophie": {
     "pl": "Sophie (imię)",
     "fr": "Sophie (prénom)"
    },
    "sorpresa": {
-    "pl": "niespodzianka",
+    "pl": "niespodzianka, zaskoczenie",
     "fr": "surprise"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "sus": {
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "tarro": {
-    "pl": "słoik",
-    "fr": "pot"
+    "pl": "słoik, słój",
+    "fr": "pot, bocal"
    },
    "tarta": {
-    "pl": "tort",
-    "fr": "gâteau"
+    "pl": "tort, ciasto",
+    "fr": "gâteau, tarte"
    },
    "taxi": {
     "pl": "taksówka",
@@ -1678,12 +1701,12 @@
     "fr": "téléphone"
    },
    "tenido": {
-    "pl": "przeszedł (miał)",
-    "fr": "eu"
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
    },
    "termina": {
-    "pl": "kończy",
-    "fr": "finit"
+    "pl": "kończyć",
+    "fr": "finir"
    },
    "tiempo": {
     "pl": "czas",
@@ -1693,79 +1716,119 @@
     "pl": "ręcznik",
     "fr": "serviette"
    },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
    "toma": {
-    "pl": "bierze",
-    "fr": "prend"
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomaba": {
-    "pl": "trzymał",
-    "fr": "tenait"
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomado": {
-    "pl": "wzięła",
-    "fr": "avait pris"
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomando": {
-    "pl": "pijąc",
-    "fr": "en prenant"
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomar": {
-    "pl": "brać, przyjmować (leki)",
-    "fr": "prendre (des médicaments)"
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tomarais": {
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomaron": {
-    "pl": "wzięli, pojechali (tomaron el tren)",
-    "fr": "ils ont pris (tomaron el tren – ils ont pris le train)"
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tomarás": {
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tomaríamos": {
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tome": {
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tomo": {
+    "pl": "brać",
+    "fr": "prendre"
+   },
+   "tomé": {
+    "pl": "brać",
+    "fr": "prendre"
    },
    "tomó": {
-    "pl": "wzięła (pociąg)",
-    "fr": "prit"
+    "pl": "brać",
+    "fr": "prendre"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tren": {
     "pl": "pociąg",
     "fr": "train"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "van": {
-    "pl": "jadą, wyjeżdżają (ir)",
-    "fr": "vont (aller)"
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
+   "volver": {
+    "pl": "wracać, wrócić",
+    "fr": "revenir, rentrer"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "accidentellement": {
     "pl": "przypadkowo",
@@ -1775,69 +1838,73 @@
     "pl": "aktorka",
     "es": "actriz"
    },
-   "aller": {
-    "pl": "pójść",
-    "es": "ir"
-   },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
    },
    "bleu": {
     "pl": "niebieski",
     "es": "azul"
    },
    "bonbon": {
-    "pl": "cukierek",
-    "es": "caramelo"
+    "pl": "cukierek, słodycz",
+    "es": "caramelo, golosina"
    },
    "bus": {
     "pl": "autobus",
-    "es": "autobús"
+    "es": "autobús, bus"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "centre-ville": {
     "pl": "centrum miasta",
-    "es": "centro de la ciudad"
+    "es": "centro (de la ciudad)"
    },
    "chez": {
-    "pl": "u",
+    "pl": "u, w domu",
     "es": "en casa de"
-   },
-   "cinéma": {
-    "pl": "kino",
-    "es": "cine"
    },
    "clé": {
     "pl": "klucz",
-    "es": "llave"
+    "es": "llave, clave"
    },
    "clés": {
     "pl": "klucze",
@@ -1848,32 +1915,32 @@
     "es": "prima"
    },
    "célèbre": {
-    "pl": "słynny",
-    "es": "famoso"
+    "pl": "słynny, znany",
+    "es": "célebre, famoso"
    },
    "dame": {
-    "pl": "pani",
-    "es": "señora"
+    "pl": "dama, pani",
+    "es": "dama, señora"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "dernier": {
-    "pl": "zeszły",
+    "pl": "ostatni, ubiegły",
     "es": "último"
    },
    "douche": {
-    "pl": "se doucher – brać prysznic",
-    "es": "se doucher – ducharse"
+    "pl": "brać prysznic, prysznic",
+    "es": "ducharse, ducha"
+   },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
-   },
-   "déjeuner": {
-    "pl": "lunch",
-    "es": "almuerzo"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "déjà": {
     "pl": "już",
@@ -1888,32 +1955,24 @@
     "es": "Emma (nombre)"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "eu": {
-    "pl": "miała (avoir)",
-    "es": "tuvo (avoir)"
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
    },
    "fast-food": {
     "pl": "fast-food (bar szybkiej obsługi)",
     "es": "restaurante de comida rápida"
-   },
-   "frappé": {
-    "pl": "zapukał",
-    "es": "golpeó"
-   },
-   "grand": {
-    "pl": "duży",
-    "es": "grande"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1928,12 +1987,16 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'ouvris": {
+    "pl": "otworzyć (ja)",
+    "es": "abrir (yo)"
    },
    "je": {
     "pl": "ja",
@@ -1948,8 +2011,8 @@
     "es": "Juliette (nombre)"
    },
    "jusqu'au": {
-    "pl": "aż do",
-    "es": "hasta el"
+    "pl": "do, aż do",
+    "es": "hasta"
    },
    "l'avion": {
     "pl": "samolot",
@@ -1957,27 +2020,27 @@
    },
    "l'aéroport": {
     "pl": "lotnisko",
-    "es": "el aeropuerto"
+    "es": "aeropuerto"
+   },
+   "l'épée": {
+    "pl": "miecz",
+    "es": "la espada"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lendemain": {
-    "pl": "następnego dnia",
+    "pl": "następny dzień, jutro (dzień po)",
     "es": "día siguiente"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
-   },
-   "lundi": {
-    "pl": "poniedziałek",
-    "es": "lunes"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lyon": {
     "pl": "Lyon (miasto)",
@@ -1988,7 +2051,7 @@
     "es": "Léa (nombre)"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "madrid": {
@@ -2000,19 +2063,19 @@
     "es": "Marta (nombre)"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
+   },
+   "matins": {
+    "pl": "poranki",
+    "es": "mañanas"
    },
    "met": {
     "pl": "zakłada (mettre)",
     "es": "se pone (mettre)"
    },
-   "mieux": {
-    "pl": "lepiej",
-    "es": "mejor"
-   },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -2020,8 +2083,12 @@
     "es": "mi"
    },
    "médicament": {
-    "pl": "lek",
-    "es": "medicamento"
+    "pl": "lekarstwo, medykament",
+    "es": "medicamento, medicina"
+   },
+   "nice": {
+    "pl": "Nicea (miasto)",
+    "es": "Niza (ciudad)"
    },
    "nord": {
     "pl": "północ",
@@ -2032,8 +2099,8 @@
     "es": "nosotros"
    },
    "ont": {
-    "pl": "mają (czasownik pomocniczy)",
-    "es": "han (auxiliar avoir)"
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
    },
    "parapluie": {
     "pl": "parasol",
@@ -2047,124 +2114,120 @@
     "pl": "paszport",
     "es": "pasaporte"
    },
-   "pendant": {
-    "pl": "podczas",
-    "es": "durante"
-   },
-   "petit": {
-    "pl": "mały",
-    "es": "pequeño"
-   },
    "photos": {
     "pl": "zdjęcia",
     "es": "fotos"
    },
    "place": {
-    "pl": "plac",
-    "es": "plaza"
+    "pl": "miejsce, plac",
+    "es": "sitio, plaza"
    },
    "plage": {
     "pl": "plaża",
     "es": "playa"
    },
    "pleuvait": {
-    "pl": "padało (pleuvoir – padać)",
-    "es": "llovía (pleuvoir – llover)"
+    "pl": "padać (deszcz)",
+    "es": "llover"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pomme": {
     "pl": "jabłko",
-    "es": "la manzana"
+    "es": "manzana"
    },
    "porte": {
-    "pl": "drzwi",
-    "es": "puerta"
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
    },
    "pot": {
-    "pl": "słoik",
-    "es": "tarro"
+    "pl": "doniczka, garnek",
+    "es": "maceta, olla"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "prenait": {
-    "pl": "jechała (prenait le train)",
-    "es": "tomaba"
+    "pl": "brać",
+    "es": "tomar"
    },
    "prend": {
-    "pl": "bierze",
-    "es": "toma"
+    "pl": "brać",
+    "es": "tomar"
+   },
+   "prendras": {
+    "pl": "brać",
+    "es": "tomar"
    },
    "prendre": {
-    "pl": "brać, wziąć",
-    "es": "tomar, coger"
+    "pl": "brać",
+    "es": "tomar"
+   },
+   "prendrions": {
+    "pl": "brać",
+    "es": "tomar"
    },
    "prends": {
-    "pl": "weźmiesz",
-    "es": "tomas/coges"
+    "pl": "brać",
+    "es": "tomar"
+   },
+   "prenne": {
+    "pl": "brać",
+    "es": "tomar"
    },
    "pris": {
-    "pl": "wziął",
-    "es": "cogió"
+    "pl": "brać",
+    "es": "tomar"
    },
    "prit": {
-    "pl": "wziął (prendre)",
-    "es": "tomó / cogió"
+    "pl": "brać",
+    "es": "tomar"
    },
    "puis": {
-    "pl": "potem",
-    "es": "luego"
-   },
-   "qu'elle": {
-    "pl": "że ona",
-    "es": "que ella"
+    "pl": "potem, następnie",
+    "es": "luego, después"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
-   "quelqu'un": {
-    "pl": "ktoś",
-    "es": "alguien"
-   },
    "retourner": {
-    "pl": "wrócić",
-    "es": "volver"
+    "pl": "odwracać, przewracać, wracać",
+    "es": "dar la vuelta, volver"
    },
    "rival": {
-    "pl": "rywal",
-    "es": "rival"
+    "pl": "rywale, przeciwnik",
+    "es": "rival, adversario"
    },
    "rouge": {
-    "pl": "czerwony",
-    "es": "rojo"
+    "pl": "czerwony, czerwone",
+    "es": "rojo, roja"
    },
    "roula": {
-    "pl": "pojechała",
-    "es": "condujo"
+    "pl": "toczyć (się), jechać",
+    "es": "rodar, hacer rodar"
    },
    "région": {
-    "pl": "region",
-    "es": "región"
+    "pl": "region, okolica",
+    "es": "región, zona"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
    "s'ils": {
-    "pl": "gdyby oni",
-    "es": "si ellos (hubieran)"
+    "pl": "jeśli oni",
+    "es": "si ellos"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "samedi": {
@@ -2172,7 +2235,7 @@
     "es": "sábado"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "sien": {
@@ -2180,35 +2243,31 @@
     "es": "suyo"
    },
    "signé": {
-    "pl": "podpisany",
-    "es": "firmado"
+    "pl": "podpisać, podpisany",
+    "es": "firmar, firmado"
    },
    "soir-là": {
     "pl": "tego wieczoru",
-    "es": "esa noche (ce soir-là)"
+    "es": "esa noche"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sonné": {
-    "pl": "zadzwonił",
-    "es": "sonó"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
    },
    "sophie": {
     "pl": "Sophie (imię)",
     "es": "Sophie (nombre)"
    },
    "sortir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "es": "salir"
    },
-   "studio": {
-    "pl": "studio",
-    "es": "estudio"
-   },
    "stylo": {
-    "pl": "długopis",
+    "pl": "długopis, pióro",
     "es": "bolígrafo"
    },
    "sucrer": {
@@ -2216,23 +2275,23 @@
     "es": "endulzar"
    },
    "suivant": {
-    "pl": "następny",
+    "pl": "następny, kolejny",
     "es": "siguiente"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "surprise": {
-    "pl": "niespodzianka",
-    "es": "sorpresa"
+    "pl": "zaskoczona, zdziwiona",
+    "es": "sorprendida"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa"
    },
    "tarte": {
-    "pl": "tartę",
+    "pl": "tarta, placek",
     "es": "tarta"
    },
    "taxi": {
@@ -2240,15 +2299,19 @@
     "es": "taxi"
    },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
    },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -2260,43 +2323,47 @@
     "es": "teléfono"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "va": {
-    "pl": "idzie",
-    "es": "va"
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "vendredi": {
     "pl": "piątek",
     "es": "viernes"
    },
    "vers": {
-    "pl": "w stronę",
-    "es": "hacia"
+    "pl": "do, w stronę",
+    "es": "hacia, a"
    },
    "volant": {
-    "pl": "kierownica",
-    "es": "volante (de dirección)"
+    "pl": "leciwy, lecąc",
+    "es": "volando"
+   },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "vêtements": {
-    "pl": "ubrania",
+    "pl": "ubrania, odzież",
     "es": "ropa"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "âgée": {
-    "pl": "starsza",
+    "pl": "w podeszłym wieku, starsza",
     "es": "mayor, de edad avanzada"
    }
   }
@@ -2319,6 +2386,19 @@
    "am taking": "en/tts/22b7bd84c91c.m4a",
    "are taking": "en/tts/82758b32274c.m4a",
    "is taking": "en/tts/4f19deb06d9c.m4a",
+   "You had taken an umbrella before leaving.": "en/tts/7b841cbad5be.m4a",
+   "I took the sword and opened the door.": "en/tts/88cbed5b2dd4.m4a",
+   "He was taking a shower when the phone rang.": "en/tts/c7aec8f329b4.m4a",
+   "They took a taxi to the airport yesterday.": "en/tts/44f5c1dce0c0.m4a",
+   "I have already taken my medicine today.": "en/tts/5088d52e4a93.m4a",
+   "I take my medicine every morning.": "en/tts/608039b82d27.m4a",
+   "You are taking an apple from the table now.": "en/tts/7152d57db010.m4a",
+   "They are going to take the bus to town.": "en/tts/c7cbbfef3d2b.m4a",
+   "You will take my umbrella to work.": "en/tts/75d23b461934.m4a",
+   "We would take a taxi if it rained.": "en/tts/eb4c37e14d57.m4a",
+   "They would have taken more if they had had time.": "en/tts/fb214bb1fb6d.m4a",
+   "It is important that I take the keys.": "en/tts/bfa205e195dd.m4a",
+   "I doubted that you had taken my key.": "en/tts/19ef98ebb0c6.m4a",
    "She had taken the jar to sweeten a surprise tart.": "en/tts/83113662cdf3.m4a",
    "An elderly lady had accidentally taken his passport instead of her own.": "en/tts/4f8c7eb44a22.m4a",
    "Last Friday, Léa was taking the train to go back to her parents.": "en/tts/b51405680369.m4a",
@@ -2329,7 +2409,6 @@
    "Fatou takes a photo with her camera.": "en/tts/ed8aa199b4c2.m4a",
    "She takes a red candy from the table.": "en/tts/d0ea1920001b.m4a",
    "Then she takes a train to her cousin.": "en/tts/3791f47643ad.m4a",
-   "He takes some medicine to feel better.": "en/tts/8ee95d7b10ee.m4a",
    "This morning, Sophie is going to take the train to Lyon.": "en/tts/2d8745e2510e.m4a",
    "Next month she will take her driving test in a bigger town.": "en/tts/e2264ff6f955.m4a",
    "Nicolas decided that, next year, he would take a similar trip again.": "en/tts/78e76cc7c77d.m4a",
@@ -2348,7 +2427,6 @@
    "driving": "en/tts/05e11b4fb830.m4a",
    "elderly": "en/tts/40723343ebdf.m4a",
    "fatou": "en/tts/849572298fb3.m4a",
-   "feel": "en/tts/be6109a81246.m4a",
    "go": "en/tts/95054be6031f.m4a",
    "instead": "en/tts/37aabc58b1b4.m4a",
    "jar": "en/tts/4da320ec7b5a.m4a",
@@ -2359,7 +2437,6 @@
    "loudly": "en/tts/38ac39adc635.m4a",
    "lyon": "en/tts/443c68c316b3.m4a",
    "medicine": "en/tts/2622c106c4ea.m4a",
-   "monday": "en/tts/8e9d7bf30d15.m4a",
    "nice": "en/tts/223cea2ab837.m4a",
    "nicolas": "en/tts/d6a4ff8834b5.m4a",
    "own": "en/tts/29f102ac89d7.m4a",
@@ -2370,14 +2447,13 @@
    "photos": "en/tts/0701aaf5603e.m4a",
    "rained": "en/tts/417b263672bf.m4a",
    "red": "en/tts/f50e322555f4.m4a",
-   "school": "en/tts/7f2e537ae7d7.m4a",
    "shower": "en/tts/dc673fd3c62a.m4a",
    "similar": "en/tts/fda0694ff107.m4a",
-   "some": "en/tts/42100ca8fee0.m4a",
    "sophie": "en/tts/957d70d7a16b.m4a",
    "spoken": "en/tts/1665fa1685c3.m4a",
    "surprise": "en/tts/e950a5370661.m4a",
    "sweeten": "en/tts/7093d7ba012c.m4a",
+   "sword": "en/tts/63ad7f3abbbb.m4a",
    "table": "en/tts/c30a62b420ec.m4a",
    "taken": "en/tts/8d99395c412d.m4a",
    "taking": "en/tts/9140f074ba18.m4a",
@@ -2386,18 +2462,6 @@
    "test": "en/tts/3c1dd7197744.m4a",
    "trip": "en/tts/919cc1475e20.m4a",
    "umbrella": "en/tts/86b7c361e05e.m4a",
-   "You had taken an umbrella before leaving.": "en/tts/7b841cbad5be.m4a",
-   "I took the sword and opened the door.": "en/tts/88cbed5b2dd4.m4a",
-   "He was taking a shower when the phone rang.": "en/tts/c7aec8f329b4.m4a",
-   "They took a taxi to the airport yesterday.": "en/tts/44f5c1dce0c0.m4a",
-   "I have already taken my medicine today.": "en/tts/5088d52e4a93.m4a",
-   "You are taking an apple from the table now.": "en/tts/7152d57db010.m4a",
-   "They are going to take the bus to town.": "en/tts/c7cbbfef3d2b.m4a",
-   "You will take my umbrella to work.": "en/tts/75d23b461934.m4a",
-   "We would take a taxi if it rained.": "en/tts/eb4c37e14d57.m4a",
-   "They would have taken more if they had had time.": "en/tts/fb214bb1fb6d.m4a",
-   "It is important that I take the keys.": "en/tts/bfa205e195dd.m4a",
-   "I doubted that you had taken my key.": "en/tts/19ef98ebb0c6.m4a",
    "take": "en/tts/8ec78aba3bb6.m4a",
    "takes": "en/tts/042b54045ba8.m4a",
    "a": "en/tts/714d685ab288.m4a",
@@ -2408,9 +2472,9 @@
    "back": "en/tts/b869194563ef.m4a",
    "beach": "en/tts/bcc433191195.m4a",
    "before": "en/tts/66a411ca9632.m4a",
-   "better": "en/tts/03b768cf8b08.m4a",
    "bus": "en/tts/e8b8ca702ac7.m4a",
    "door": "en/tts/a825a0202b3f.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
    "friday": "en/tts/ee194f0becb0.m4a",
    "from": "en/tts/7495922c08ea.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
@@ -2429,6 +2493,7 @@
    "léa": "en/tts/693526d463d6.m4a",
    "many": "en/tts/d20722091198.m4a",
    "marta": "en/tts/c1907d838487.m4a",
+   "monday": "en/tts/8e9d7bf30d15.m4a",
    "month": "en/tts/9ed7d9091ba2.m4a",
    "more": "en/tts/d1dabb7a8faa.m4a",
    "morning": "en/tts/6d2622c7d919.m4a",
@@ -2442,6 +2507,7 @@
    "opened": "en/tts/c5d1ff1691a5.m4a",
    "phone": "en/tts/5ed69cf6b02a.m4a",
    "rang": "en/tts/40e12736d286.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "so": "en/tts/eea444251607.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
@@ -2530,14 +2596,27 @@
    "tomáramos": "es/tts/e2d7bd202f07.m4a",
    "tomarais": "es/tts/72bbaaa0429e.m4a",
    "tomaran": "es/tts/990edd9bd54d.m4a",
+   "Vosotros habíais tomado un paraguas antes de salir.": "es/tts/c43f7bdc04b7.m4a",
+   "Tomé la espada y abrí la puerta.": "es/tts/88f23bd71fc3.m4a",
+   "Él tomaba una ducha cuando sonó el teléfono.": "es/tts/bcaa258ad2ac.m4a",
+   "Ellos tomaron un taxi al aeropuerto ayer.": "es/tts/deb4d7d20dd8.m4a",
+   "Ya he tomado mi medicamento hoy.": "es/tts/c2aaf683db06.m4a",
+   "Todos los días tomo mi medicamento por la mañana.": "es/tts/54fedc86ca2f.m4a",
+   "Estás tomando una manzana de la mesa ahora mismo.": "es/tts/b0d8245e12cf.m4a",
+   "Ellos van a tomar el autobús al centro.": "es/tts/9b9d64726a84.m4a",
+   "Tomarás mi paraguas para el trabajo.": "es/tts/cec44d645fca.m4a",
+   "Tomaríamos un taxi si lloviera.": "es/tts/2d282b503a6c.m4a",
+   "Habrían tomado más si hubieran tenido tiempo.": "es/tts/052a3c026cde.m4a",
+   "Es importante que yo tome las llaves.": "es/tts/95e9a1fa0e44.m4a",
+   "Dudaba que vosotros tomarais mi llave.": "es/tts/040a5880f920.m4a",
    "Había tomado el tarro para endulzar una tarta sorpresa.": "es/tts/d424655a175d.m4a",
+   "El viernes pasado, Léa tomaba el tren para volver a casa de sus padres.": "es/tts/4e1d87ee0941.m4a",
    "Marta tomó muchas fotos en la playa.": "es/tts/30e28f29d479.m4a",
    "El lunes tomó un taxi al gran estudio de cine.": "es/tts/45be37d5a20d.m4a",
    "Su abuela tomó la mano de Juliette y le dio su bendición.": "es/tts/648016f1501a.m4a",
    "Luego ella toma el autobús.": "es/tts/683c4f8425ac.m4a",
    "Toma un caramelo rojo de la mesa.": "es/tts/c612d22ec812.m4a",
    "Fatou toma una foto con su cámara.": "es/tts/9f4cc4e77023.m4a",
-   "Toma un medicamento para sentirse mejor.": "es/tts/835c4c88febc.m4a",
    "Esta mañana, Sophie va a tomar el tren a Lyon.": "es/tts/cd33032ac7c9.m4a",
    "abrí": "es/tts/661ebbb68a7e.m4a",
    "bendición": "es/tts/f221a8c19e99.m4a",
@@ -2548,6 +2627,7 @@
    "ducha": "es/tts/15844fa9dc17.m4a",
    "dudaba": "es/tts/38c3a1e9befa.m4a",
    "endulzar": "es/tts/faf47450130b.m4a",
+   "espada": "es/tts/928b57104885.m4a",
    "estudio": "es/tts/133a068de12c.m4a",
    "fatou": "es/tts/84fec22bf0cb.m4a",
    "foto": "es/tts/d329b84595ae.m4a",
@@ -2556,19 +2636,19 @@
    "he": "es/tts/4eb26b3fee78.m4a",
    "juliette": "es/tts/a0008eacab6e.m4a",
    "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "lloviera": "es/tts/41cab6351875.m4a",
    "luego": "es/tts/7614dcc2b91c.m4a",
    "lyon": "es/tts/114b5bc7a9ac.m4a",
    "mano": "es/tts/d6a3dec55a60.m4a",
    "manzana": "es/tts/2652fb662dfc.m4a",
    "medicamento": "es/tts/da50c4978ac0.m4a",
-   "medicina": "es/tts/c60e4a5ae59b.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
+   "padres": "es/tts/c74c3eba439a.m4a",
    "paraguas": "es/tts/0366ad586d0e.m4a",
    "playa": "es/tts/474d47ba57ff.m4a",
    "rojo": "es/tts/2789f4a814e6.m4a",
    "salir": "es/tts/e2c6bc5356b8.m4a",
-   "sentirse": "es/tts/acfe8160ecd5.m4a",
    "sophie": "es/tts/1b5ec8c66cbe.m4a",
    "sorpresa": "es/tts/3e37b19b461e.m4a",
    "tarro": "es/tts/fe511afe64b4.m4a",
@@ -2577,18 +2657,6 @@
    "tomado": "es/tts/623d5080d409.m4a",
    "tomando": "es/tts/7b4d4257d624.m4a",
    "van": "es/tts/8d9771a5cd84.m4a",
-   "Vosotros habíais tomado un paraguas antes de salir.": "es/tts/c43f7bdc04b7.m4a",
-   "Tomé la espada y abrí la puerta.": "es/tts/88f23bd71fc3.m4a",
-   "Él tomaba una ducha cuando sonó el teléfono.": "es/tts/bcaa258ad2ac.m4a",
-   "Ellos tomaron un taxi al aeropuerto ayer.": "es/tts/deb4d7d20dd8.m4a",
-   "Ya he tomado mi medicina hoy.": "es/tts/13f08eae1b5b.m4a",
-   "Estás tomando una manzana de la mesa ahora mismo.": "es/tts/b0d8245e12cf.m4a",
-   "Ellos van a tomar el autobús al centro.": "es/tts/9b9d64726a84.m4a",
-   "Tomarás mi paraguas para el trabajo.": "es/tts/cec44d645fca.m4a",
-   "Tomaríamos un taxi si lloviera.": "es/tts/2d282b503a6c.m4a",
-   "Habrían tomado más si hubieran tenido tiempo.": "es/tts/052a3c026cde.m4a",
-   "Es importante que yo tome las llaves.": "es/tts/95e9a1fa0e44.m4a",
-   "Dudaba que vosotros tomarais mi llave.": "es/tts/040a5880f920.m4a",
    "tomas": "es/tts/f31df9b0cbb7.m4a",
    "toma": "es/tts/72af71db9d7e.m4a",
    "Sofía termina su baño y toma la toalla.": "es/tts/23e38210e717.m4a",
@@ -2601,18 +2669,22 @@
    "autobús": "es/tts/2cc916966cb0.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "baño": "es/tts/f5c2e7a8dc7f.m4a",
+   "casa": "es/tts/36882712a721.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "dio": "es/tts/5de266bca4c1.m4a",
+   "días": "es/tts/a0c8003bbfa0.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "ellos": "es/tts/3dfc3bcdda3e.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
    "había": "es/tts/4c0b601de720.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
    "hubieran": "es/tts/c4ef2aadb0d8.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
@@ -2620,37 +2692,44 @@
    "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
    "llave": "es/tts/5837dfb7de55.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "lunes": "es/tts/10081070029b.m4a",
+   "léa": "es/tts/d2d5850a258b.m4a",
    "marta": "es/tts/d339f358476d.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
-   "mejor": "es/tts/0da637234234.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "muchas": "es/tts/01b04af7be28.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
    "puerta": "es/tts/6508f7a07973.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "sofía": "es/tts/a4b20394d7d2.m4a",
    "sonó": "es/tts/ef219237451f.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
    "teléfono": "es/tts/802f752ef421.m4a",
    "tenido": "es/tts/942777aa4856.m4a",
    "termina": "es/tts/18413de633d4.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
    "toalla": "es/tts/ba6766183d5f.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "tren": "es/tts/983bd14cae4d.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "volver": "es/tts/8000912ce045.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "yo": "es/tts/2ab923a76cd7.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
-   "prendre": "fr/tts/2088271eddf8.m4a",
    "avais pris": "fr/tts/5c35d79554bd.m4a",
    "avait pris": "fr/tts/ab0d81431ddf.m4a",
    "avions pris": "fr/tts/ac85213a12b4.m4a",
@@ -2672,7 +2751,6 @@
    "avons pris": "fr/tts/95945b7ad498.m4a",
    "avez pris": "fr/tts/4fd60bcf81f9.m4a",
    "ont pris": "fr/tts/8169963b954f.m4a",
-   "prends": "fr/tts/a5781dc4de45.m4a",
    "prend": "fr/tts/3c00cfdf8ce5.m4a",
    "prenons": "fr/tts/71149210fdfa.m4a",
    "prenez": "fr/tts/c0435fda8339.m4a",
@@ -2713,105 +2791,160 @@
    "ayons pris": "fr/tts/926ca04e0635.m4a",
    "ayez pris": "fr/tts/727ff73c9856.m4a",
    "aient pris": "fr/tts/c8ba65592e55.m4a",
+   "Vous aviez pris le parapluie avant de sortir.": "fr/tts/1734b424917b.m4a",
+   "Je pris l'épée et j'ouvris la porte.": "fr/tts/578e594cfefc.m4a",
+   "Il prenait une douche quand le téléphone a sonné.": "fr/tts/22798e48d48f.m4a",
+   "Ils ont pris un taxi pour l'aéroport hier.": "fr/tts/0cdc5fe2dc03.m4a",
+   "J'ai déjà pris mon médicament aujourd'hui.": "fr/tts/15a963e20ee2.m4a",
+   "Je prends mon médicament tous les matins.": "fr/tts/77e0f550974d.m4a",
+   "Tu prends une pomme sur la table en ce moment.": "fr/tts/3ef6f5bbba83.m4a",
+   "Ils vont prendre le bus jusqu'au centre-ville.": "fr/tts/efd4f7f677fc.m4a",
+   "Tu prendras mon parapluie au travail.": "fr/tts/3876903e7cd0.m4a",
+   "Nous prendrions un taxi s'il pleuvait.": "fr/tts/ca028401f746.m4a",
+   "Ils auraient pris plus s'ils avaient eu le temps.": "fr/tts/38e3d1aea812.m4a",
+   "Il est important que je prenne les clés.": "fr/tts/1927fb7af1c4.m4a",
+   "Je doutais que vous ayez pris ma clé.": "fr/tts/9e1da97356dd.m4a",
    "Elle avait pris le pot pour sucrer une tarte surprise.": "fr/tts/ac2b940934db.m4a",
    "Une dame âgée avait accidentellement pris son passeport à la place du sien.": "fr/tts/2935d6fd2a7a.m4a",
    "Le samedi suivant, Juliette prit le train vers sa région du nord.": "fr/tts/83759534ccf9.m4a",
    "Le lendemain, elle prit le volant et roula jusqu'au fast-food de ce rival.": "fr/tts/38cb86951e56.m4a",
-   "Pendant qu'elle prenait son petit déjeuner, quelqu'un a frappé à sa porte.": "fr/tts/add4e300bec6.m4a",
    "Vendredi dernier, Léa prenait le train pour retourner chez ses parents.": "fr/tts/bfccd3250f11.m4a",
    "Sa cousine Emma, une actrice célèbre, prenait l'avion de Madrid ce soir-là.": "fr/tts/1e5d35d39f1c.m4a",
+   "Nous avons pris le train pour Nice.": "fr/tts/d1f815563d8b.m4a",
    "Jules a pris un stylo bleu et il a signé.": "fr/tts/ac8ee8003bed.m4a",
    "Marta a pris beaucoup de photos sur la plage.": "fr/tts/cefcf25d0ff9.m4a",
-   "Lundi, elle a pris un taxi jusqu'au grand studio de cinéma.": "fr/tts/09df13448ef3.m4a",
    "Puis elle prend le bus.": "fr/tts/a22fd39b2d45.m4a",
    "Il met ses vêtements et prend l'avion.": "fr/tts/369c70f41b02.m4a",
    "Elle prend un bonbon rouge sur la table.": "fr/tts/02fd62f70538.m4a",
    "Ce matin, Sophie va prendre le train pour Lyon.": "fr/tts/7f77e10d3aa0.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "accidentellement": "fr/tts/9368a7ed2488.m4a",
    "actrice": "fr/tts/6b803f66f7e9.m4a",
-   "avait": "fr/tts/a1dbb7a858a9.m4a",
-   "beaucoup": "fr/tts/412b59b3bfae.m4a",
    "bleu": "fr/tts/91ac19d74ae3.m4a",
    "bonbon": "fr/tts/f47806a1ea2f.m4a",
-   "bus": "fr/tts/465c98aefb9e.m4a",
-   "ce": "fr/tts/e12b42478882.m4a",
-   "chez": "fr/tts/adb5c1b3b398.m4a",
-   "cinéma": "fr/tts/8aa841781889.m4a",
+   "centre-ville": "fr/tts/ea5f090e4bcf.m4a",
+   "clé": "fr/tts/3a23e600ad80.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
    "cousine": "fr/tts/25460ab89542.m4a",
-   "célèbre": "fr/tts/5609a3af40ea.m4a",
    "dame": "fr/tts/da5147ced1c2.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
-   "dernier": "fr/tts/ec40ba354645.m4a",
-   "du": "fr/tts/ad86cc2bf8c6.m4a",
-   "déjeuner": "fr/tts/d02b301c37d4.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
+   "douche": "fr/tts/a7ac859a4425.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
    "emma": "fr/tts/8baac8715ee7.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
    "fast-food": "fr/tts/facbfe605ec2.m4a",
-   "frappé": "fr/tts/d8c779872514.m4a",
-   "grand": "fr/tts/17d990ce5964.m4a",
-   "il": "fr/tts/263db663dbef.m4a",
+   "j'ouvris": "fr/tts/aae494fb4fd4.m4a",
    "jules": "fr/tts/d1d2b2d5a36e.m4a",
    "juliette": "fr/tts/d826ea8b1d6b.m4a",
    "jusqu'au": "fr/tts/7903fe1eb057.m4a",
    "l'avion": "fr/tts/1ae27d4273f5.m4a",
-   "la": "fr/tts/b3e7a576a576.m4a",
-   "le": "fr/tts/3fe828f0ef39.m4a",
+   "l'aéroport": "fr/tts/36cbfe61dfe8.m4a",
+   "l'épée": "fr/tts/5fda6b03e0e5.m4a",
    "lendemain": "fr/tts/4c9f25b1e713.m4a",
-   "lundi": "fr/tts/3a7d0c525e2e.m4a",
    "lyon": "fr/tts/053322320d66.m4a",
-   "léa": "fr/tts/a38c00afa5a7.m4a",
-   "madrid": "fr/tts/b9af5f2bd59c.m4a",
-   "marta": "fr/tts/a520a086fe27.m4a",
-   "matin": "fr/tts/318824213110.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "matins": "fr/tts/a98feb3263d3.m4a",
    "met": "fr/tts/671e5ae1a634.m4a",
+   "médicament": "fr/tts/7679924f80c3.m4a",
+   "nice": "fr/tts/7858cda57c0d.m4a",
    "nord": "fr/tts/85a34bcf6185.m4a",
+   "parapluie": "fr/tts/400433f33e9e.m4a",
    "parents": "fr/tts/c93aeaba7dbd.m4a",
    "passeport": "fr/tts/99efde0864a4.m4a",
-   "pendant": "fr/tts/e43af3a82ae7.m4a",
-   "petit": "fr/tts/e8bb5ea65f08.m4a",
    "photos": "fr/tts/35645c0fb5e7.m4a",
    "place": "fr/tts/385e4a51c2b3.m4a",
    "plage": "fr/tts/c2ef9d8a888e.m4a",
-   "porte": "fr/tts/d06f586fb825.m4a",
+   "pleuvait": "fr/tts/da4d2015a5eb.m4a",
+   "pomme": "fr/tts/dab5cf2bf9df.m4a",
    "pot": "fr/tts/5e338ea6b302.m4a",
-   "pour": "fr/tts/665ff7b5234e.m4a",
-   "puis": "fr/tts/444f793d7cdf.m4a",
-   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
-   "quelqu'un": "fr/tts/c2dcd67e09fe.m4a",
    "retourner": "fr/tts/6be53d0cf8e2.m4a",
    "rival": "fr/tts/5ae54efa4b75.m4a",
    "rouge": "fr/tts/b1ff82ea43f8.m4a",
    "roula": "fr/tts/e21bdea0e2cd.m4a",
    "région": "fr/tts/51c7cc2e30df.m4a",
-   "sa": "fr/tts/fabfceb01b1c.m4a",
-   "samedi": "fr/tts/8653a4c2033e.m4a",
-   "ses": "fr/tts/5052088167bf.m4a",
    "sien": "fr/tts/ebff475e9c55.m4a",
    "signé": "fr/tts/5c4d7f0ab711.m4a",
    "soir-là": "fr/tts/4f32c26f4673.m4a",
-   "son": "fr/tts/463e51b6e257.m4a",
    "sophie": "fr/tts/4ef58d831156.m4a",
-   "studio": "fr/tts/32e03d1b1622.m4a",
+   "sortir": "fr/tts/9d7df3f28c1e.m4a",
    "stylo": "fr/tts/f94a026c2027.m4a",
    "sucrer": "fr/tts/481475c22580.m4a",
    "suivant": "fr/tts/436ffc693e52.m4a",
-   "sur": "fr/tts/360ecc69052a.m4a",
    "surprise": "fr/tts/fd7cfb8fa337.m4a",
    "table": "fr/tts/e1e61eeb2995.m4a",
    "tarte": "fr/tts/c8b9dc50ecb6.m4a",
    "taxi": "fr/tts/639214207837.m4a",
+   "vers": "fr/tts/47a2afd6706c.m4a",
+   "volant": "fr/tts/767a3f3e3a1f.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "vêtements": "fr/tts/ea33f8e9fcd4.m4a",
+   "âgée": "fr/tts/f1a2b9b254fd.m4a",
+   "prendre": "fr/tts/2088271eddf8.m4a",
+   "prends": "fr/tts/a5781dc4de45.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "célèbre": "fr/tts/5609a3af40ea.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "léa": "fr/tts/a38c00afa5a7.m4a",
+   "madrid": "fr/tts/b9af5f2bd59c.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "s'ils": "fr/tts/76b3f2a73071.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
    "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
    "va": "fr/tts/e869473c73e3.m4a",
    "vendredi": "fr/tts/94ad9c272949.m4a",
-   "vers": "fr/tts/47a2afd6706c.m4a",
-   "volant": "fr/tts/767a3f3e3a1f.m4a",
-   "vêtements": "fr/tts/ea33f8e9fcd4.m4a",
-   "à": "fr/tts/699ce4d45287.m4a",
-   "âgée": "fr/tts/f1a2b9b254fd.m4a"
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

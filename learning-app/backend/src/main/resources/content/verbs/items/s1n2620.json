@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Potwierdzili wszystko, zanim upłynął termin.",
+   "en": "They had confirmed everything before the deadline.",
+   "es": "Habían confirmado todo antes de la fecha límite.",
+   "fr": "Ils avaient tout confirmé avant la date limite."
+  },
+  "LIT": {
+   "pl": "Następnego ranka potwierdziłem wieści.",
+   "en": "The next morning, I confirmed the news.",
+   "es": "A la mañana siguiente, confirmé la noticia.",
+   "fr": "Le lendemain matin, je confirmai la nouvelle."
+  },
+  "IMPF": {
+   "pl": "Potwierdzaliście dane, gdy system się zawiesił.",
+   "en": "You were confirming the data when the system crashed.",
+   "es": "Confirmabais los datos cuando el sistema se bloqueó.",
+   "fr": "Vous confirmiez les données quand le système a planté."
+  },
+  "PAST": {
+   "pl": "Potwierdził spotkanie wczoraj rano.",
+   "en": "He confirmed the meeting yesterday morning.",
+   "es": "Confirmó la reunión ayer por la mañana.",
+   "fr": "Il a confirmé la réunion hier matin."
+  },
+  "PERF": {
+   "pl": "Potwierdziliśmy dziś datę dostawy.",
+   "en": "We have confirmed the delivery date today.",
+   "es": "Hoy hemos confirmado la fecha de entrega.",
+   "fr": "Nous avons confirmé la date de livraison aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Zawsze potwierdzam rezerwacje telefonicznie.",
+   "en": "I always confirm reservations by phone.",
+   "es": "Siempre confirmo las reservas por teléfono.",
+   "fr": "Je confirme toujours les réservations par téléphone."
+  },
+  "CONT": {
+   "pl": "Czy właśnie potwierdzasz zamówienie?",
+   "en": "Are you confirming the order right now?",
+   "es": "¿Estás confirmando el pedido ahora mismo?",
+   "fr": "Tu es en train de confirmer la commande ?"
+  },
+  "NEAR": {
+   "pl": "Zaraz potwierdzisz adres mailem.",
+   "en": "You are going to confirm the address by email.",
+   "es": "Vas a confirmar la dirección por correo.",
+   "fr": "Tu vas confirmer l'adresse par e-mail."
+  },
+  "FUT": {
+   "pl": "Potwierdzimy waszą wizytę jutro.",
+   "en": "We will confirm your appointment tomorrow.",
+   "es": "Confirmaremos vuestra cita mañana.",
+   "fr": "Nous confirmerons votre rendez-vous demain."
+  },
+  "COND": {
+   "pl": "Potwierdzilibyście mi te liczby?",
+   "en": "Would you confirm the figures for me?",
+   "es": "¿Me confirmaríais los números?",
+   "fr": "Me confirmeriez-vous les chiffres ?"
+  },
+  "COND2": {
+   "pl": "Potwierdziłby diagnozę ze specjalistą.",
+   "en": "He would have confirmed the diagnosis with a specialist.",
+   "es": "Habría confirmado el diagnóstico con un especialista.",
+   "fr": "Il aurait confirmé le diagnostic avec un spécialiste."
+  },
+  "SUBJ": {
+   "pl": "Ważne jest, żeby potwierdzili fakty.",
+   "en": "It is important that they confirm the facts.",
+   "es": "Es importante que confirmen los hechos.",
+   "fr": "Il est important qu'ils confirment les faits."
+  },
+  "SUBJ2": {
+   "pl": "Był zaskoczony, że tak szybko potwierdziła rezerwację.",
+   "en": "He was surprised that she had confirmed the booking so quickly.",
+   "es": "Estaba sorprendido de que confirmara la reserva tan rápido.",
+   "fr": "Il était étonné qu'elle ait confirmé la réservation si vite."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Następnego ranka potwierdziłem wieści.",
+     "en": "The next morning, I confirmed the news.",
+     "es": "A la mañana siguiente, confirmé la noticia.",
+     "fr": "Le lendemain matin, je confirmai la nouvelle."
+    }
+   ],
    "PRES": [
     {
      "en": "The next day, the police confirm that the referee is telling the truth.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Następnego ranka potwierdziłem wieści.",
+     "en": "The next morning, I confirmed the news.",
+     "es": "A la mañana siguiente, confirmé la noticia.",
+     "fr": "Le lendemain matin, je confirmai la nouvelle."
+    }
+   ],
    "PRES": [
     {
      "es": "Al día siguiente, la policía confirma que el árbitro dice la verdad.",
@@ -430,112 +525,1297 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Potwierdziliśmy dziś datę dostawy.",
+     "en": "We have confirmed the delivery date today.",
+     "es": "Hoy hemos confirmado la fecha de entrega.",
+     "fr": "Nous avons confirmé la date de livraison aujourd'hui."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "address": {
+    "pl": "adres",
+    "es": "dirección",
+    "fr": "adresse"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "appointment": {
+    "pl": "spotkanie, umówiony termin",
+    "es": "cita",
+    "fr": "rendez-vous"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "booking": {
+    "pl": "rezerwować",
+    "es": "reservar",
+    "fr": "réserver"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
+   },
    "confirm": {
     "pl": "potwierdzać",
     "es": "confirmar",
     "fr": "confirmer"
+   },
+   "confirmed": {
+    "pl": "potwierdzać",
+    "es": "confirmar",
+    "fr": "confirmer"
+   },
+   "confirming": {
+    "pl": "potwierdzać",
+    "es": "confirmar",
+    "fr": "confirmer"
+   },
+   "crashed": {
+    "pl": "zawiesić się, ulec awarii",
+    "es": "fallar, bloquearse",
+    "fr": "planter, tomber en panne"
+   },
+   "data": {
+    "pl": "dane",
+    "es": "datos",
+    "fr": "données"
+   },
+   "date": {
+    "pl": "data",
+    "es": "fecha",
+    "fr": "date"
    },
    "day": {
     "pl": "dzień",
     "es": "día",
     "fr": "jour"
    },
+   "deadline": {
+    "pl": "termin, ostateczny termin",
+    "es": "fecha límite, plazo",
+    "fr": "date limite, échéance"
+   },
+   "delivery": {
+    "pl": "dostawa, doręczenie",
+    "es": "entrega",
+    "fr": "livraison"
+   },
+   "diagnosis": {
+    "pl": "diagnoza",
+    "es": "diagnóstico",
+    "fr": "diagnostic"
+   },
+   "email": {
+    "pl": "e-mail",
+    "es": "correo electrónico",
+    "fr": "e-mail, courriel"
+   },
+   "everything": {
+    "pl": "wszystko",
+    "es": "todo",
+    "fr": "tout"
+   },
+   "facts": {
+    "pl": "fakty, fakty",
+    "es": "hechos",
+    "fr": "faits"
+   },
+   "figures": {
+    "pl": "dane liczbowe, liczby",
+    "es": "cifras",
+    "fr": "chiffres"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
    "is": {
-    "pl": "być",
-    "es": "ser",
-    "fr": "être"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "news": {
+    "pl": "wiadomości",
+    "es": "noticias",
+    "fr": "nouvelles"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "order": {
+    "pl": "zamówienie, porządek; rozkazywać",
+    "es": "pedido, orden; ordenar",
+    "fr": "commande, ordre; ordonner"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
    },
    "police": {
     "pl": "policja",
     "es": "policía",
     "fr": "police"
    },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
    "referee": {
     "pl": "sędzia",
     "es": "árbitro",
     "fr": "arbitre"
    },
+   "reservations": {
+    "pl": "rezerwacje",
+    "es": "reservas",
+    "fr": "réservations"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "specialist": {
+    "pl": "specjalista",
+    "es": "especialista",
+    "fr": "spécialiste"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
+   "system": {
+    "pl": "system",
+    "es": "sistema",
+    "fr": "système"
+   },
    "telling": {
-    "pl": "is telling – mówi",
-    "es": "diciéndose (telling himself)",
-    "fr": "dire"
+    "pl": "opowiadać, mówić",
+    "es": "contar, decir",
+    "fr": "raconter, dire"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
    },
    "truth": {
     "pl": "prawda",
     "es": "verdad",
     "fr": "vérité"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bloqueó": {
+    "pl": "blokować, zablokować",
+    "fr": "bloquer"
+   },
+   "cita": {
+    "pl": "spotkanie, randka",
+    "fr": "rendez-vous"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
    },
    "confirma": {
     "pl": "potwierdzać",
     "fr": "confirmer"
    },
+   "confirmabais": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmado": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmando": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmar": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmara": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmaremos": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmaríais": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmen": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmo": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmé": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "confirmó": {
+    "pl": "potwierdzać",
+    "fr": "confirmer"
+   },
+   "correo": {
+    "pl": "poczta, e-mail",
+    "fr": "courrier, courriel"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "datos": {
+    "pl": "dane",
+    "fr": "données"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "diagnóstico": {
+    "pl": "diagnoza",
+    "fr": "diagnostic"
+   },
    "dice": {
     "pl": "mówić, powiedzieć",
     "fr": "dire"
    },
+   "dirección": {
+    "pl": "adres, kierunek",
+    "fr": "adresse, direction"
+   },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "entrega": {
+    "pl": "dostawa, oddanie",
+    "fr": "livraison, remise"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "especialista": {
+    "pl": "specjalista, specjalistka",
+    "fr": "spécialiste"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fecha": {
+    "pl": "data, termin",
+    "fr": "date"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hechos": {
+    "pl": "fakty; zrobił",
+    "fr": "faits; fait"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "límite": {
+    "pl": "limit, granica",
+    "fr": "limite"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "noticia": {
+    "pl": "wiadomość, nowina",
+    "fr": "nouvelle, information"
+   },
+   "números": {
+    "pl": "numery, liczby",
+    "fr": "numéros, nombres"
+   },
+   "pedido": {
+    "pl": "prosić, poprosić",
+    "fr": "demander, prier"
    },
    "policía": {
     "pl": "policja",
     "fr": "police"
    },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "reserva": {
+    "pl": "rezerwat, rezerwa",
+    "fr": "réserve"
+   },
+   "reservas": {
+    "pl": "rezerwy, zapasy",
+    "fr": "réserves"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
    },
    "siguiente": {
-    "pl": "następny",
-    "fr": "suivant"
+    "pl": "następny, kolejny",
+    "fr": "suivant, suivant(e)"
+   },
+   "sistema": {
+    "pl": "system",
+    "fr": "système"
+   },
+   "sorprendido": {
+    "pl": "zaskoczony",
+    "fr": "surpris"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "verdad": {
     "pl": "prawda",
     "fr": "vérité"
    },
+   "vuestra": {
+    "pl": "wasza",
+    "fr": "votre"
+   },
    "árbitro": {
-    "pl": "sędzia",
+    "pl": "sędzia (sportowy)",
     "fr": "arbitre"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "chiffres": {
+    "pl": "cyfry, liczby",
+    "es": "cifras, números"
+   },
+   "commande": {
+    "pl": "zamówienie",
+    "es": "pedido"
+   },
+   "confirmai": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirme": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirment": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirmer": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirmeriez-vous": {
+    "pl": "potwierdzać (wy)",
+    "es": "confirmar (ustedes)"
+   },
+   "confirmerons": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirmiez": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "confirmé": {
+    "pl": "potwierdzać",
+    "es": "confirmar"
+   },
+   "date": {
+    "pl": "data",
+    "es": "fecha"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "diagnostic": {
+    "pl": "diagnoza",
+    "es": "diagnóstico"
+   },
+   "données": {
+    "pl": "dane",
+    "es": "datos"
+   },
+   "e-mail": {
+    "pl": "e-mail",
+    "es": "correo electrónico"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "faits": {
+    "pl": "fakty",
+    "es": "hechos"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'adresse": {
+    "pl": "adres",
+    "es": "la dirección"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lendemain": {
+    "pl": "następny dzień, jutro (dzień po)",
+    "es": "día siguiente"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "limite": {
+    "pl": "granica, limit",
+    "es": "límite"
+   },
+   "livraison": {
+    "pl": "dostawa, doręczenie",
+    "es": "entrega"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelle": {
+    "pl": "nowa, nowy",
+    "es": "nueva, nuevo"
+   },
+   "par": {
+    "pl": "przez, po",
+    "es": "por"
+   },
+   "planté": {
+    "pl": "sadzić, posadzić",
+    "es": "plantar"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "rendez-vous": {
+    "pl": "spotkanie, randka",
+    "es": "cita, reunión"
+   },
+   "réservation": {
+    "pl": "rezerwacja",
+    "es": "reserva"
+   },
+   "réservations": {
+    "pl": "rezerwacje",
+    "es": "reservas"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "spécialiste": {
+    "pl": "specjalista",
+    "es": "especialista"
+   },
+   "système": {
+    "pl": "system",
+    "es": "sistema"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "votre": {
+    "pl": "twój, wasz",
+    "es": "vuestro, su"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
+   },
+   "étonné": {
+    "pl": "zdziwiony, zaskoczony",
+    "es": "sorprendido, extrañado"
+   }
+  }
  },
  "audio": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "to confirm": "en/tts/f5e387fd286b.m4a",
+   "had confirmed": "en/tts/e0d28bb813ec.m4a",
+   "confirmed": "en/tts/e32c8afa1104.m4a",
+   "have confirmed": "en/tts/687303010459.m4a",
+   "has confirmed": "en/tts/d71afe9abcfe.m4a",
+   "confirms": "en/tts/a33c25b90f43.m4a",
+   "am going to confirm": "en/tts/88f7513a87db.m4a",
+   "are going to confirm": "en/tts/02e3fb405198.m4a",
+   "is going to confirm": "en/tts/782fad98707d.m4a",
+   "will confirm": "en/tts/14692e3c43c1.m4a",
+   "would confirm": "en/tts/b8a47972b982.m4a",
+   "would have confirmed": "en/tts/1a8370386f17.m4a",
+   "was confirming": "en/tts/12519c8894bc.m4a",
+   "were confirming": "en/tts/05cf77f699e0.m4a",
+   "am confirming": "en/tts/32a805bf9b25.m4a",
+   "are confirming": "en/tts/71b8df2aca27.m4a",
+   "is confirming": "en/tts/1b9c5f042c39.m4a",
+   "They had confirmed everything before the deadline.": "en/tts/45c46ab6bebe.m4a",
+   "The next morning, I confirmed the news.": "en/tts/566a19d99eea.m4a",
+   "You were confirming the data when the system crashed.": "en/tts/eaae9dc9102c.m4a",
+   "He confirmed the meeting yesterday morning.": "en/tts/1f5887dd6d15.m4a",
+   "We have confirmed the delivery date today.": "en/tts/b9e70f000d56.m4a",
+   "I always confirm reservations by phone.": "en/tts/842b9bf10def.m4a",
+   "Are you confirming the order right now?": "en/tts/95c401920879.m4a",
+   "You are going to confirm the address by email.": "en/tts/189502780768.m4a",
+   "We will confirm your appointment tomorrow.": "en/tts/cea600dc2012.m4a",
+   "Would you confirm the figures for me?": "en/tts/92125a2d8cdc.m4a",
+   "He would have confirmed the diagnosis with a specialist.": "en/tts/d5c04ea156e2.m4a",
+   "It is important that they confirm the facts.": "en/tts/66e7cd0fcb5b.m4a",
+   "He was surprised that she had confirmed the booking so quickly.": "en/tts/e857fe2cc5ae.m4a",
+   "confirming": "en/tts/f1f82e4c73ce.m4a",
+   "delivery": "en/tts/ec72c9c07ab1.m4a",
+   "diagnosis": "en/tts/b694ecec8efc.m4a",
+   "reservations": "en/tts/e8cb52dc4cf7.m4a",
+   "specialist": "en/tts/d0e8a7b53358.m4a",
+   "confirm": "en/tts/ee2ed83d5de1.m4a",
+   "The next day, the police confirm that the referee is telling the truth.": "en/tts/bdcaa8ed019b.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "address": "en/tts/265fb6cea839.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "appointment": "en/tts/39130574bcd1.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "booking": "en/tts/2c8088f8d7e5.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "crashed": "en/tts/752f1a041424.m4a",
+   "data": "en/tts/4ba0ebc6f451.m4a",
+   "date": "en/tts/62f4ffa1c8d4.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "deadline": "en/tts/43a620fd4bae.m4a",
+   "email": "en/tts/c7981ba52c63.m4a",
+   "everything": "en/tts/55db578ae716.m4a",
+   "facts": "en/tts/6c4c82e9a2af.m4a",
+   "figures": "en/tts/e977bdacdeca.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "news": "en/tts/338e9b16e286.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "order": "en/tts/a5606c0978bf.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "police": "en/tts/e03a10a75d80.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "referee": "en/tts/b9cba9cb983c.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
+   "system": "en/tts/d77a78a43139.m4a",
+   "telling": "en/tts/eb4870c521f7.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "truth": "en/tts/d20825b011bd.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
+  },
+  "es": {
+   "confirmar": "es/tts/70a920c2dfed.m4a",
+   "había confirmado": "es/tts/25907ce5563b.m4a",
+   "habías confirmado": "es/tts/bcc56b5f6420.m4a",
+   "habíamos confirmado": "es/tts/97ddfdd8f33a.m4a",
+   "habíais confirmado": "es/tts/b48b8ea8d456.m4a",
+   "habían confirmado": "es/tts/ea99603d98eb.m4a",
+   "confirmaba": "es/tts/9e065eb57ff1.m4a",
+   "confirmabas": "es/tts/86d0f4f000cf.m4a",
+   "confirmábamos": "es/tts/857370843b1b.m4a",
+   "confirmabais": "es/tts/414d0b6c9692.m4a",
+   "confirmaban": "es/tts/af13f2426cdb.m4a",
+   "confirmé": "es/tts/d7712a44a040.m4a",
+   "confirmaste": "es/tts/5c845b17b9eb.m4a",
+   "confirmó": "es/tts/fa766463f73e.m4a",
+   "confirmamos": "es/tts/8106ba69e4cc.m4a",
+   "confirmasteis": "es/tts/be81e2419e52.m4a",
+   "confirmaron": "es/tts/00ead8d559cb.m4a",
+   "he confirmado": "es/tts/4374b87113ce.m4a",
+   "has confirmado": "es/tts/a091d8eb94c0.m4a",
+   "ha confirmado": "es/tts/6c0b887f072e.m4a",
+   "hemos confirmado": "es/tts/794e24d5fdc9.m4a",
+   "habéis confirmado": "es/tts/a3779cde4238.m4a",
+   "han confirmado": "es/tts/e11334b193c6.m4a",
+   "confirmo": "es/tts/8fef1f932ceb.m4a",
+   "confirmas": "es/tts/67f32e254bad.m4a",
+   "confirma": "es/tts/9badfcf66956.m4a",
+   "confirmáis": "es/tts/c6c2f1218438.m4a",
+   "confirman": "es/tts/bfdb78ee6be8.m4a",
+   "estoy confirmando": "es/tts/f1f56772b681.m4a",
+   "estás confirmando": "es/tts/3a7581de0936.m4a",
+   "está confirmando": "es/tts/29072f6c2434.m4a",
+   "estamos confirmando": "es/tts/b5bbaa95607c.m4a",
+   "estáis confirmando": "es/tts/3217866dd402.m4a",
+   "están confirmando": "es/tts/6f71dd8dc885.m4a",
+   "voy a confirmar": "es/tts/684e080dba0a.m4a",
+   "vas a confirmar": "es/tts/4ed081233227.m4a",
+   "va a confirmar": "es/tts/455bcf4e39af.m4a",
+   "vamos a confirmar": "es/tts/7e66d0b32600.m4a",
+   "vais a confirmar": "es/tts/ee9b0f33687c.m4a",
+   "van a confirmar": "es/tts/0382d6afb034.m4a",
+   "confirmaré": "es/tts/3f9fc7929f0b.m4a",
+   "confirmarás": "es/tts/b023a9349971.m4a",
+   "confirmará": "es/tts/fbfae0ce32ba.m4a",
+   "confirmaremos": "es/tts/e28384e11f66.m4a",
+   "confirmaréis": "es/tts/cc4a11583d56.m4a",
+   "confirmarán": "es/tts/8825ed91e385.m4a",
+   "confirmaría": "es/tts/1f697e0a9042.m4a",
+   "confirmarías": "es/tts/1f822dd91f2c.m4a",
+   "confirmaríamos": "es/tts/4f750d931104.m4a",
+   "confirmaríais": "es/tts/517e3ab2fbf1.m4a",
+   "confirmarían": "es/tts/ba42afcecd8e.m4a",
+   "habría confirmado": "es/tts/830be52400e5.m4a",
+   "habrías confirmado": "es/tts/1daaffb86f3a.m4a",
+   "habríamos confirmado": "es/tts/796d67a61061.m4a",
+   "habríais confirmado": "es/tts/f615e848bb72.m4a",
+   "habrían confirmado": "es/tts/6ac551b29953.m4a",
+   "confirme": "es/tts/5ce292b35683.m4a",
+   "confirmes": "es/tts/6a0149d443ad.m4a",
+   "confirmemos": "es/tts/cbbd5d93aaa6.m4a",
+   "confirméis": "es/tts/4bc1ac838d61.m4a",
+   "confirmen": "es/tts/87187957e5d2.m4a",
+   "confirmara": "es/tts/7a8e7e0179bc.m4a",
+   "confirmaras": "es/tts/f90f586eee58.m4a",
+   "confirmáramos": "es/tts/b8c03be241d7.m4a",
+   "confirmarais": "es/tts/e7a424cae913.m4a",
+   "confirmaran": "es/tts/484233e19089.m4a",
+   "Habían confirmado todo antes de la fecha límite.": "es/tts/2e762464433b.m4a",
+   "A la mañana siguiente, confirmé la noticia.": "es/tts/e2bc4c490d66.m4a",
+   "Confirmabais los datos cuando el sistema se bloqueó.": "es/tts/8bc5ba4c0a86.m4a",
+   "Confirmó la reunión ayer por la mañana.": "es/tts/423a9df94ba1.m4a",
+   "Hoy hemos confirmado la fecha de entrega.": "es/tts/c9c4551f3465.m4a",
+   "Siempre confirmo las reservas por teléfono.": "es/tts/67935fd7fc73.m4a",
+   "¿Estás confirmando el pedido ahora mismo?": "es/tts/e94f9b30c1c2.m4a",
+   "Vas a confirmar la dirección por correo.": "es/tts/1ea451a2552f.m4a",
+   "Confirmaremos vuestra cita mañana.": "es/tts/7773929db3d0.m4a",
+   "¿Me confirmaríais los números?": "es/tts/33a05da35ffa.m4a",
+   "Habría confirmado el diagnóstico con un especialista.": "es/tts/b03c95761cf1.m4a",
+   "Es importante que confirmen los hechos.": "es/tts/91f443237013.m4a",
+   "Estaba sorprendido de que confirmara la reserva tan rápido.": "es/tts/8afbaf3d5c7e.m4a",
+   "Al día siguiente, la policía confirma que el árbitro dice la verdad.": "es/tts/b4b3f5d1aa00.m4a",
+   "bloqueó": "es/tts/5057f93f4b6d.m4a",
+   "confirmado": "es/tts/d2ee419baf6e.m4a",
+   "confirmando": "es/tts/7f92ebb9c2bb.m4a",
+   "diagnóstico": "es/tts/c269697dcae8.m4a",
+   "entrega": "es/tts/732e939ea1fe.m4a",
+   "especialista": "es/tts/5b4f41d27273.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "cita": "es/tts/6c909d1a9a97.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "correo": "es/tts/6b68fc55ea7a.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "datos": "es/tts/6f5e74546a6d.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dice": "es/tts/f3664af7f34d.m4a",
+   "dirección": "es/tts/5a084ca264ed.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fecha": "es/tts/94c940ebd7ee.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hechos": "es/tts/62a3d4dbead0.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "límite": "es/tts/c4c1ad7d9a12.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "noticia": "es/tts/099e40901e9d.m4a",
+   "números": "es/tts/b51ca7b194e1.m4a",
+   "pedido": "es/tts/83ee7f2140ef.m4a",
+   "policía": "es/tts/4d4b7fbec6ed.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "reserva": "es/tts/786894575736.m4a",
+   "reservas": "es/tts/4f48272d77cb.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "siguiente": "es/tts/538077ba1c56.m4a",
+   "sistema": "es/tts/a3fccecd391a.m4a",
+   "sorprendido": "es/tts/b8ba20b1a835.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "verdad": "es/tts/2c551d3e8e8f.m4a",
+   "vuestra": "es/tts/01f836c94ae5.m4a",
+   "árbitro": "es/tts/733000a14646.m4a"
+  },
+  "fr": {
+   "confirmer": "fr/tts/7b002b5583e2.m4a",
+   "avais confirmé": "fr/tts/485b1975f994.m4a",
+   "avait confirmé": "fr/tts/b62783cfed73.m4a",
+   "avions confirmé": "fr/tts/303db335aea5.m4a",
+   "aviez confirmé": "fr/tts/9dc319ffe0c3.m4a",
+   "avaient confirmé": "fr/tts/7e0cb16cb2cb.m4a",
+   "confirmai": "fr/tts/4bed40e88f3d.m4a",
+   "confirmas": "fr/tts/f214ba5c4bad.m4a",
+   "confirma": "fr/tts/31853f4b147c.m4a",
+   "confirmâmes": "fr/tts/86a3ca4a5574.m4a",
+   "confirmâtes": "fr/tts/03b3d590f821.m4a",
+   "confirmèrent": "fr/tts/7b8607ee23c6.m4a",
+   "confirmais": "fr/tts/f00f9452eb07.m4a",
+   "confirmait": "fr/tts/c32d922d8de2.m4a",
+   "confirmions": "fr/tts/a8b8291c7d08.m4a",
+   "confirmiez": "fr/tts/387132e1f2b6.m4a",
+   "confirmaient": "fr/tts/205575eb0f86.m4a",
+   "ai confirmé": "fr/tts/ee84c84e51a9.m4a",
+   "as confirmé": "fr/tts/5ddc300017aa.m4a",
+   "a confirmé": "fr/tts/b9f2fb9e7ef2.m4a",
+   "avons confirmé": "fr/tts/508006898e2c.m4a",
+   "avez confirmé": "fr/tts/67a7e36a4003.m4a",
+   "ont confirmé": "fr/tts/1c3dbaf1395f.m4a",
+   "confirme": "fr/tts/067bbe844ab5.m4a",
+   "confirmes": "fr/tts/a8d02b435562.m4a",
+   "confirmons": "fr/tts/69407c5ac27b.m4a",
+   "confirmez": "fr/tts/1574a7825c6a.m4a",
+   "confirment": "fr/tts/5f23bfb9f062.m4a",
+   "suis en train de confirmer": "fr/tts/a66b006e6e42.m4a",
+   "es en train de confirmer": "fr/tts/4b5348d6e321.m4a",
+   "est en train de confirmer": "fr/tts/63a265ea0a9f.m4a",
+   "sommes en train de confirmer": "fr/tts/7132aca26618.m4a",
+   "êtes en train de confirmer": "fr/tts/9528ac68debb.m4a",
+   "sont en train de confirmer": "fr/tts/b3cab0c47d6f.m4a",
+   "vais confirmer": "fr/tts/edabfb0122af.m4a",
+   "vas confirmer": "fr/tts/3a9f764d4388.m4a",
+   "va confirmer": "fr/tts/5c9f582d69af.m4a",
+   "allons confirmer": "fr/tts/c96dc841f426.m4a",
+   "allez confirmer": "fr/tts/c1cb89f231f6.m4a",
+   "vont confirmer": "fr/tts/63c0863a7a66.m4a",
+   "confirmerai": "fr/tts/90c18a5df47b.m4a",
+   "confirmeras": "fr/tts/2745ba141dd3.m4a",
+   "confirmera": "fr/tts/234931c7e131.m4a",
+   "confirmerons": "fr/tts/4caf573caabb.m4a",
+   "confirmerez": "fr/tts/813a2070e46f.m4a",
+   "confirmeront": "fr/tts/c409badd66a0.m4a",
+   "confirmerais": "fr/tts/1839e469ed6e.m4a",
+   "confirmerait": "fr/tts/4f7532248b4a.m4a",
+   "confirmerions": "fr/tts/1af4538433c5.m4a",
+   "confirmeriez": "fr/tts/14b447fa7c0b.m4a",
+   "confirmeraient": "fr/tts/2a49be8dbc78.m4a",
+   "aurais confirmé": "fr/tts/dd6072025a8f.m4a",
+   "aurait confirmé": "fr/tts/989d895061d0.m4a",
+   "aurions confirmé": "fr/tts/a41bca7c8926.m4a",
+   "auriez confirmé": "fr/tts/b59961516c6c.m4a",
+   "auraient confirmé": "fr/tts/c913c48469a2.m4a",
+   "aie confirmé": "fr/tts/e351d798ab80.m4a",
+   "aies confirmé": "fr/tts/17a2924dd746.m4a",
+   "ait confirmé": "fr/tts/9d5c1b77155f.m4a",
+   "ayons confirmé": "fr/tts/9814728718a9.m4a",
+   "ayez confirmé": "fr/tts/5cbe3917bb78.m4a",
+   "aient confirmé": "fr/tts/1f24553558dc.m4a",
+   "Ils avaient tout confirmé avant la date limite.": "fr/tts/f47abf1adb71.m4a",
+   "Le lendemain matin, je confirmai la nouvelle.": "fr/tts/67a46349292f.m4a",
+   "Vous confirmiez les données quand le système a planté.": "fr/tts/769fd87d8efe.m4a",
+   "Il a confirmé la réunion hier matin.": "fr/tts/3f88aa422e78.m4a",
+   "Nous avons confirmé la date de livraison aujourd'hui.": "fr/tts/a75bbd2c65ba.m4a",
+   "Je confirme toujours les réservations par téléphone.": "fr/tts/7298dd49ba20.m4a",
+   "Tu es en train de confirmer la commande ?": "fr/tts/52d07324aade.m4a",
+   "Tu vas confirmer l'adresse par e-mail.": "fr/tts/94edfd75d161.m4a",
+   "Nous confirmerons votre rendez-vous demain.": "fr/tts/e49d73127362.m4a",
+   "Me confirmeriez-vous les chiffres ?": "fr/tts/e73d5d0a8d4f.m4a",
+   "Il aurait confirmé le diagnostic avec un spécialiste.": "fr/tts/d1b5358f7b45.m4a",
+   "Il est important qu'ils confirment les faits.": "fr/tts/f09522b6fbd6.m4a",
+   "Il était étonné qu'elle ait confirmé la réservation si vite.": "fr/tts/cc8558b8d61e.m4a",
+   "confirmeriez-vous": "fr/tts/b30663c5c012.m4a",
+   "confirmé": "fr/tts/5347a361f003.m4a",
+   "diagnostic": "fr/tts/35854dfa357b.m4a",
+   "réservation": "fr/tts/164fe8120319.m4a",
+   "réservations": "fr/tts/5fb0b75ac8a9.m4a",
+   "spécialiste": "fr/tts/08dcef926a94.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "chiffres": "fr/tts/9c0ec9a5c335.m4a",
+   "commande": "fr/tts/a0292457dbc8.m4a",
+   "date": "fr/tts/de8cf1efd061.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "données": "fr/tts/e1a623cb5b8c.m4a",
+   "e-mail": "fr/tts/760360268086.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "faits": "fr/tts/27050cf12923.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'adresse": "fr/tts/a87312e2b4df.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lendemain": "fr/tts/4c9f25b1e713.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "limite": "fr/tts/654f47a5458f.m4a",
+   "livraison": "fr/tts/c1af4b882653.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvelle": "fr/tts/ba9c67781c17.m4a",
+   "par": "fr/tts/654b07c9444f.m4a",
+   "planté": "fr/tts/bf1002358ea0.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "rendez-vous": "fr/tts/a9e6f86120d4.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "système": "fr/tts/8ecb80790abb.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "votre": "fr/tts/c3b4fd9440f6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
+   "étonné": "fr/tts/a4615d1c2bdb.m4a"
+  }
  }
 }

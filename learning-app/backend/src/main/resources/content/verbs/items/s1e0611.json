@@ -410,6 +410,12 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "Zarezerwowaliśmy stolik, zanim przyszli.",
+   "en": "We had booked a table before they arrived.",
+   "es": "Habíamos reservado una mesa antes de que llegaran.",
+   "fr": "Nous avions réservé une table avant leur arrivée."
+  },
   "LIT": {
    "pl": "Ona zarezerwowała jedyny pokój w gospodzie.",
    "en": "She booked the only room in the inn.",
@@ -441,16 +447,16 @@
    "fr": "Je réserve toujours les billets sur internet."
   },
   "CONT": {
-   "pl": "Ty właśnie rezerwujesz pokój?",
-   "en": "Are you booking a room right now?",
-   "es": "¿Estás reservando una habitación ahora mismo?",
-   "fr": "Tu es en train de réserver une chambre ?"
+   "pl": "On właśnie teraz rezerwuje pokój.",
+   "en": "He is booking a room right now.",
+   "es": "Está reservando una habitación ahora mismo.",
+   "fr": "Il est en train de réserver une chambre."
   },
   "NEAR": {
-   "pl": "Zaraz zarezerwujemy bilety na pociąg.",
+   "pl": "Wkrótce zarezerwujemy bilety na pociąg.",
    "en": "We are going to book the train tickets soon.",
-   "es": "Vamos a reservar los billetes de tren ahora.",
-   "fr": "Nous allons réserver les billets de train maintenant."
+   "es": "Vamos a reservar los billetes de tren pronto.",
+   "fr": "Nous allons réserver les billets de train bientôt."
   },
   "FUT": {
    "pl": "Oni zarezerwują pokój z widokiem.",
@@ -520,13 +526,6 @@
      "pl": "Więc bez większego zastanowienia zarezerwował podróż na północny wschód kraju.",
      "fr": "Alors, sans réfléchir longtemps, il a réservé un voyage vers le nord-est du pays."
     }
-   ],
-   "PRES": [
-    {
-     "es": "Si el equipo recibe más dinero el próximo año, ampliará la reserva.",
-     "pl": "Jeśli zespół dostanie więcej pieniędzy w przyszłym roku, powiększy rezerwat.",
-     "fr": "Si l'équipe reçoit plus d'argent l'année prochaine, elle élargira la réserve."
-    }
    ]
   },
   "fr": {
@@ -543,9 +542,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "african": {
     "pl": "afrykański",
@@ -563,34 +562,44 @@
     "fr": "toujours"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "book": {
-    "pl": "książka",
-    "es": "libro",
-    "fr": "livre"
+    "pl": "rezerwować",
+    "es": "reservar",
+    "fr": "réserver"
    },
    "booked": {
-    "pl": "zarezerwował",
-    "es": "reservó",
-    "fr": "réserva"
+    "pl": "rezerwować",
+    "es": "reservar",
+    "fr": "réserver"
    },
    "booking": {
-    "pl": "rezerwacja",
-    "es": "reserva",
-    "fr": "réservation"
+    "pl": "rezerwować",
+    "es": "reservar",
+    "fr": "réserver"
    },
    "but": {
     "pl": "ale",
@@ -598,14 +607,14 @@
     "fr": "mais"
    },
    "come": {
-    "pl": "przyjechać",
+    "pl": "przychodzić, przyjść",
     "es": "venir",
     "fr": "venir"
    },
    "do": {
-    "pl": "zrobić",
-    "es": "hacer",
-    "fr": "faire"
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "dreamed": {
     "pl": "marzył",
@@ -613,9 +622,9 @@
     "fr": "rêvait"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "expensive": {
     "pl": "drogi",
@@ -623,34 +632,34 @@
     "fr": "cher"
    },
    "finally": {
-    "pl": "w końcu",
-    "es": "por fin",
-    "fr": "enfin"
+    "pl": "w końcu, nareszcie",
+    "es": "finalmente, por fin",
+    "fr": "enfin, finalement"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -668,24 +677,29 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "inn": {
+    "pl": "gospoda, zajazd",
+    "es": "posada",
+    "fr": "auberge"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "marek": {
     "pl": "Marek (imię)",
@@ -703,24 +717,24 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "online": {
-    "pl": "w internecie",
-    "es": "en internet",
-    "fr": "en ligne"
+    "pl": "online, przez internet",
+    "es": "en línea, por internet",
+    "fr": "en ligne, sur internet"
    },
    "only": {
-    "pl": "tylko",
-    "es": "solo",
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
     "fr": "seulement"
    },
    "phoned": {
-    "pl": "zadzwonił do",
-    "es": "llamó por teléfono a",
-    "fr": "a téléphoné à"
+    "pl": "dzwonić, telefonować",
+    "es": "llamar",
+    "fr": "appeler, téléphoner"
    },
    "restaurant": {
     "pl": "restauracja",
@@ -728,14 +742,14 @@
     "fr": "restaurant"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "room": {
-    "pl": "pokój",
-    "es": "habitación",
-    "fr": "chambre"
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
    },
    "rooms": {
     "pl": "pokoje",
@@ -758,54 +772,54 @@
     "fr": "elle"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "such": {
-    "pl": "taki",
-    "es": "tal",
-    "fr": "un tel"
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "think": {
-    "pl": "myśleć",
-    "es": "pensar",
-    "fr": "penser"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "tickets": {
     "pl": "bilety",
-    "es": "entradas / billetes",
-    "fr": "billets"
+    "es": "billetes, entradas",
+    "fr": "billets, tickets"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "train": {
     "pl": "pociąg",
@@ -813,19 +827,19 @@
     "fr": "train"
    },
    "trip": {
-    "pl": "podróż",
+    "pl": "podróż, wycieczka",
     "es": "viaje",
     "fr": "voyage"
    },
    "view": {
-    "pl": "widok",
-    "es": "vistas",
-    "fr": "vue"
+    "pl": "widok, pogląd",
+    "es": "vista, opinión",
+    "fr": "vue, opinion"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -833,9 +847,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -843,19 +857,19 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -863,114 +877,106 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
-   },
-   "ampliará": {
-    "pl": "powiększy (ampliar – powiększać)",
-    "fr": "élargira (ampliar – élargir)"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "así": {
-    "pl": "tak",
-    "fr": "ainsi"
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
-   },
-   "año": {
-    "pl": "rok",
-    "fr": "année"
    },
    "bibliotecario": {
     "pl": "bibliotekarz",
     "fr": "bibliothécaire"
    },
    "billetes": {
-    "pl": "bilety",
-    "fr": "billets / tickets"
+    "pl": "bilety, banknoty",
+    "fr": "billets, billets (argent)"
    },
    "caro": {
     "pl": "drogi",
-    "fr": "cher"
+    "fr": "cher, coûteux"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "creo": {
-    "pl": "uważam",
-    "fr": "je crois"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
-   },
-   "dinero": {
-    "pl": "pieniądze",
-    "fr": "argent"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
-   },
-   "equipo": {
-    "pl": "zespół",
-    "fr": "équipe"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habitaciones": {
-    "pl": "pokoi",
-    "fr": "chambres"
+    "pl": "pokoje, sale",
+    "fr": "chambres, salles"
    },
    "habitación": {
     "pl": "pokój",
     "fr": "chambre"
    },
    "habrías": {
-    "pl": "byś (habrías entendido – zrozumiałabyś)",
-    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
    },
    "hacia": {
-    "pl": "w kierunku",
+    "pl": "ku, w stronę",
     "fr": "vers"
    },
    "hotel": {
@@ -978,59 +984,63 @@
     "fr": "hôtel"
    },
    "hubieras": {
-    "pl": "gdybyś (hubieras visto – gdybyś widziała)",
-    "fr": "si tu avais (hubieras visto – si tu avais vu)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "internet": {
     "pl": "internet",
     "fr": "internet"
    },
    "junto": {
-    "pl": "obok (junto a)",
-    "fr": "à côté (junto a)"
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "llamaste": {
+    "pl": "wołać, dzwonić",
+    "fr": "appeler, téléphoner"
+   },
+   "llegaran": {
+    "pl": "przyjeżdżać, przybywać",
+    "fr": "arriver"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mesa": {
     "pl": "stół",
     "fr": "table"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
-   },
-   "más": {
-    "pl": "bardziej",
-    "fr": "plus"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "noreste": {
     "pl": "północny wschód",
     "fr": "nord-est"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "país": {
@@ -1046,47 +1056,75 @@
     "fr": "mais"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
-   "próximo": {
-    "pl": "następny",
-    "fr": "prochain"
+   "posada": {
+    "pl": "zajazd, karczma",
+    "fr": "auberge"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
-   "recibe": {
-    "pl": "dostaje",
-    "fr": "reçoit"
-   },
-   "reserva": {
-    "pl": "rezerwacja",
-    "fr": "réservation"
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "reservaba": {
-    "pl": "zostawiał (rezerwował)",
-    "fr": "réservait"
+    "pl": "rezerwować",
+    "fr": "réserver"
    },
    "reservado": {
-    "pl": "zarezerwowany (había reservado – zarezerwowała)",
-    "fr": "réservé (había reservado – elle avait réservé)"
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reservando": {
+    "pl": "rezerwować",
+    "fr": "réserver"
    },
    "reservar": {
     "pl": "rezerwować",
     "fr": "réserver"
    },
+   "reservara": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reservarán": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reservaría": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reserven": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reservo": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
+   "reservábamos": {
+    "pl": "rezerwować",
+    "fr": "réserver"
+   },
    "reservó": {
-    "pl": "zarezerwował",
-    "fr": "a réservé"
+    "pl": "rezerwować",
+    "fr": "réserver"
    },
    "restaurante": {
     "pl": "restauracja",
     "fr": "restaurant"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siempre": {
@@ -1102,97 +1140,117 @@
     "fr": "samedi"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "tren": {
     "pl": "pociąg",
     "fr": "train"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "venido": {
-    "pl": "przyszedł (imiesłów od venir)",
-    "fr": "venu (participe passé de venir)"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
    },
    "ventana": {
     "pl": "okno",
     "fr": "fenêtre"
    },
    "viaje": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "fr": "voyage"
    },
    "vistas": {
-    "pl": "widoki",
-    "fr": "vues"
+    "pl": "ubierać (ty, tryb łączący)",
+    "fr": "habiller (tu, subjonctif)"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "única": {
-    "pl": "jedyna",
-    "fr": "unique"
+    "pl": "jedyna, jedyny",
+    "fr": "seule, unique"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "llegada"
    },
    "as": {
-    "pl": "masz (avoir)",
-    "es": "tienes (avoir)"
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aurais": {
-    "pl": "miałbyś",
-    "es": "habría / tendrías"
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
    "billets": {
-    "pl": "bilety",
-    "es": "entradas"
+    "pl": "banknoty, bilety",
+    "es": "billetes"
    },
    "chambre": {
-    "pl": "pokój",
-    "es": "habitación"
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
    },
    "chambres": {
     "pl": "pokoje",
     "es": "habitaciones"
    },
    "cher": {
-    "pl": "drogo",
+    "pl": "drogi, kosztowny",
     "es": "caro"
    },
+   "crois": {
+    "pl": "wierzyć, sądzić",
+    "es": "creer"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "déjà": {
@@ -1204,16 +1262,16 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1240,48 +1298,48 @@
     "es": "yo"
    },
    "l'auberge": {
-    "pl": "hostel",
-    "es": "hostal"
+    "pl": "schronisko, gospoda",
+    "es": "el hostal, la posada"
    },
    "l'hôtel": {
     "pl": "hotel",
     "es": "el hotel"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
-   "maintenant": {
-    "pl": "teraz",
-    "es": "ahora"
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'elle": {
     "pl": "że ona",
@@ -1300,76 +1358,100 @@
     "es": "restaurante"
    },
    "réserva": {
-    "pl": "réserver – zarezerwował",
-    "es": "réserver – reservó"
+    "pl": "rezerwować",
+    "es": "reservar"
    },
    "réserve": {
-    "pl": "rezerwat",
-    "es": "reserva"
+    "pl": "rezerwować",
+    "es": "reservar"
+   },
+   "réservent": {
+    "pl": "rezerwować",
+    "es": "reservar"
    },
    "réserver": {
-    "pl": "rezerwacji",
+    "pl": "rezerwować",
+    "es": "reservar"
+   },
+   "réserverais": {
+    "pl": "rezerwować",
+    "es": "reservar"
+   },
+   "réserveront": {
+    "pl": "rezerwować",
+    "es": "reservar"
+   },
+   "réservions": {
+    "pl": "rezerwować",
     "es": "reservar"
    },
    "réservé": {
-    "pl": "zarezerwowała",
-    "es": "reservó"
+    "pl": "rezerwować",
+    "es": "reservar"
    },
    "samedi": {
     "pl": "sobota",
     "es": "sábado"
    },
    "seule": {
-    "pl": "jedyna",
-    "es": "sola"
+    "pl": "jedyna, sama",
+    "es": "única, sola"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "téléphoné": {
-    "pl": "zadzwoniła",
-    "es": "llamó (por teléfono)"
+    "pl": "telefonować, zadzwonić",
+    "es": "llamar, telefonear"
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "venu": {
-    "pl": "przyszedł",
-    "es": "venido, vino"
+    "pl": "przyjść, przyjechać (imiesłów)",
+    "es": "venir, venido (participio)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vue": {
     "pl": "widok",
     "es": "vista"
+   },
+   "étais": {
+    "pl": "być",
+    "es": "ser, estar"
    }
   }
  },
@@ -1391,23 +1473,26 @@
    "am booking": "en/tts/d0f30b7a32d4.m4a",
    "are booking": "en/tts/196c51876aca.m4a",
    "is booking": "en/tts/07eaec853111.m4a",
-   "Marek had always dreamed of an African safari, so he finally booked a trip.": "en/tts/13399d3d78f8.m4a",
-   "african": "en/tts/7972fed03bb2.m4a",
-   "booking": "en/tts/2c8088f8d7e5.m4a",
-   "marek": "en/tts/a855ff701bf0.m4a",
-   "safari": "en/tts/3456f869c852.m4a",
+   "We had booked a table before they arrived.": "en/tts/e981900f5165.m4a",
    "She booked the only room in the inn.": "en/tts/38b1a79cc22c.m4a",
    "When you phoned, we were booking rooms.": "en/tts/f57cb875d4fd.m4a",
    "He booked a table at the restaurant yesterday.": "en/tts/58bdc0835d6d.m4a",
    "Has she already booked the hotel?": "en/tts/cf52ae548a93.m4a",
    "I always book tickets online.": "en/tts/1ce1a51bef7c.m4a",
-   "Are you booking a room right now?": "en/tts/2f66b6cf25f6.m4a",
+   "He is booking a room right now.": "en/tts/b3502a1557e7.m4a",
    "We are going to book the train tickets soon.": "en/tts/94957505244b.m4a",
    "They will book a room with a view.": "en/tts/4c8e1b0414b5.m4a",
    "I would book the hotel, but it is expensive.": "en/tts/0ce71a4c428f.m4a",
    "If you had come earlier, you would have booked the tickets.": "en/tts/e95aa7c150c6.m4a",
    "I want them to book a table for Saturday.": "en/tts/9d18ed55eee1.m4a",
    "I do not think she booked such an expensive hotel.": "en/tts/a9a8fe53eb01.m4a",
+   "Marek had always dreamed of an African safari, so he finally booked a trip.": "en/tts/13399d3d78f8.m4a",
+   "african": "en/tts/7972fed03bb2.m4a",
+   "booking": "en/tts/2c8088f8d7e5.m4a",
+   "inn": "en/tts/278cd09354ee.m4a",
+   "marek": "en/tts/a855ff701bf0.m4a",
+   "safari": "en/tts/3456f869c852.m4a",
+   "view": "en/tts/6fb9e60faf75.m4a",
    "book": "en/tts/a63977104f80.m4a",
    "books": "en/tts/876d42d73ae0.m4a",
    "a": "en/tts/714d685ab288.m4a",
@@ -1415,7 +1500,9 @@
    "always": "en/tts/9aa7fcfda39c.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
    "come": "en/tts/b29b6db79076.m4a",
    "do": "en/tts/6843dbd751d1.m4a",
@@ -1459,7 +1546,6 @@
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "train": "en/tts/2b8eedfeb212.m4a",
    "trip": "en/tts/919cc1475e20.m4a",
-   "view": "en/tts/6fb9e60faf75.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
@@ -1537,34 +1623,33 @@
    "reserváramos": "es/tts/5bb15007c064.m4a",
    "reservarais": "es/tts/985b05944ff3.m4a",
    "reservaran": "es/tts/7dc6a190f236.m4a",
-   "El bibliotecario siempre le reservaba una mesa junto a la gran ventana.": "es/tts/81123757df40.m4a",
-   "Así que, sin pensarlo mucho, reservó un viaje hacia el noreste del país.": "es/tts/d3b509ce8792.m4a",
-   "Si el equipo recibe más dinero el próximo año, ampliará la reserva.": "es/tts/8c1804087467.m4a",
-   "ampliará": "es/tts/21da09bfea7b.m4a",
-   "bibliotecario": "es/tts/1fcb223ec038.m4a",
-   "habitaciones": "es/tts/bec572871e49.m4a",
-   "noreste": "es/tts/db977f1e69dc.m4a",
-   "pensarlo": "es/tts/d91f2a0bc644.m4a",
-   "recibe": "es/tts/8842794e4c77.m4a",
-   "reservado": "es/tts/0ddb19aef5c9.m4a",
+   "Habíamos reservado una mesa antes de que llegaran.": "es/tts/155de9023552.m4a",
    "Reservó la única habitación de la posada.": "es/tts/5116431f0536.m4a",
    "Cuando llamaste, reservábamos las habitaciones.": "es/tts/28458b1132c5.m4a",
    "Ayer reservó una mesa en el restaurante.": "es/tts/22323567b0c0.m4a",
    "¿Ya ha reservado el hotel?": "es/tts/0ad79e81b182.m4a",
    "Siempre reservo los billetes por internet.": "es/tts/5e40fe1aab20.m4a",
-   "¿Estás reservando una habitación ahora mismo?": "es/tts/5dfe84f6da4b.m4a",
-   "Vamos a reservar los billetes de tren ahora.": "es/tts/704aefc6d44a.m4a",
+   "Está reservando una habitación ahora mismo.": "es/tts/0f4f689cc747.m4a",
+   "Vamos a reservar los billetes de tren pronto.": "es/tts/76da426deeb2.m4a",
    "Reservarán una habitación con vistas.": "es/tts/3d07ae6cf933.m4a",
    "Reservaría el hotel, pero es caro.": "es/tts/f4c7b8694de9.m4a",
    "Si hubieras venido antes, habrías reservado los billetes.": "es/tts/9978e50f815c.m4a",
    "Quiero que reserven una mesa para el sábado.": "es/tts/acb76120c43a.m4a",
    "No creo que reservara un hotel tan caro.": "es/tts/2785ad89c561.m4a",
+   "El bibliotecario siempre le reservaba una mesa junto a la gran ventana.": "es/tts/81123757df40.m4a",
+   "Así que, sin pensarlo mucho, reservó un viaje hacia el noreste del país.": "es/tts/d3b509ce8792.m4a",
+   "bibliotecario": "es/tts/1fcb223ec038.m4a",
+   "habitaciones": "es/tts/bec572871e49.m4a",
+   "noreste": "es/tts/db977f1e69dc.m4a",
+   "pensarlo": "es/tts/d91f2a0bc644.m4a",
+   "posada": "es/tts/a70be90e3aaa.m4a",
+   "reservado": "es/tts/0ddb19aef5c9.m4a",
+   "reservando": "es/tts/dffb4bf13cd2.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "así": "es/tts/f022a3dbcaf0.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
-   "año": "es/tts/ad359cef494b.m4a",
    "billetes": "es/tts/046cf703d136.m4a",
    "caro": "es/tts/b8cdf0a71c5e.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
@@ -1572,15 +1657,15 @@
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
-   "dinero": "es/tts/3d39d128368b.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
-   "equipo": "es/tts/fee7813a7f34.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habitación": "es/tts/841652aa93db.m4a",
    "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
    "hacia": "es/tts/6e717dfba5a6.m4a",
    "hotel": "es/tts/125fe03fe0d1.m4a",
    "hubieras": "es/tts/2df19b520633.m4a",
@@ -1589,18 +1674,20 @@
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
+   "llamaste": "es/tts/4bac7250e49a.m4a",
+   "llegaran": "es/tts/f4a258b60994.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
    "mucho": "es/tts/196202287aeb.m4a",
-   "más": "es/tts/b570fad831cb.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "para": "es/tts/95891f770908.m4a",
    "país": "es/tts/f872df080fb7.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
-   "próximo": "es/tts/6bcacabb062c.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "restaurante": "es/tts/f0ec087baaf7.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
@@ -1680,7 +1767,80 @@
    "ait réservé": "fr/tts/c8cbb9d921c4.m4a",
    "ayons réservé": "fr/tts/9e49f3e1d2d1.m4a",
    "ayez réservé": "fr/tts/f510b74c51be.m4a",
-   "aient réservé": "fr/tts/781035f96f75.m4a"
+   "aient réservé": "fr/tts/781035f96f75.m4a",
+   "Nous avions réservé une table avant leur arrivée.": "fr/tts/f7bc02c3a3e7.m4a",
+   "Elle réserva la seule chambre de l'auberge.": "fr/tts/e1c76a506bcc.m4a",
+   "Quand tu as téléphoné, nous réservions les chambres.": "fr/tts/dfcdd56dff44.m4a",
+   "Hier, il a réservé une table au restaurant.": "fr/tts/afc2f5fe1e1d.m4a",
+   "Est-ce qu'elle a déjà réservé l'hôtel ?": "fr/tts/fd1ec30ef75e.m4a",
+   "Je réserve toujours les billets sur internet.": "fr/tts/d2a58f83ba75.m4a",
+   "Il est en train de réserver une chambre.": "fr/tts/5ebb9e2b9604.m4a",
+   "Nous allons réserver les billets de train bientôt.": "fr/tts/384743d9561d.m4a",
+   "Ils réserveront une chambre avec vue.": "fr/tts/23f4040ac3b0.m4a",
+   "Je réserverais l'hôtel, mais il est cher.": "fr/tts/d56921445c06.m4a",
+   "Si tu étais venu plus tôt, tu aurais réservé les billets.": "fr/tts/802ab4958956.m4a",
+   "Je veux qu'ils réservent une table pour samedi.": "fr/tts/143784d229a1.m4a",
+   "Je ne crois pas qu'elle ait réservé un hôtel si cher.": "fr/tts/85706dde8323.m4a",
+   "l'auberge": "fr/tts/803512deb6c9.m4a",
+   "réservé": "fr/tts/e3079f02c08f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "billets": "fr/tts/fbee40ee4d75.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "chambres": "fr/tts/3261c2364b2b.m4a",
+   "cher": "fr/tts/1512907a962f.m4a",
+   "crois": "fr/tts/11bf14a9ead2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "hôtel": "fr/tts/1347f4e2fbdd.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "internet": "fr/tts/37d74204267c.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'hôtel": "fr/tts/5770d884a42e.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "restaurant": "fr/tts/2c6affc2e050.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "seule": "fr/tts/a0d5d820530c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphoné": "fr/tts/de9514c044eb.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "venu": "fr/tts/729f2d84a0bb.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vue": "fr/tts/72b3b235af3c.m4a",
+   "étais": "fr/tts/13de887eb46c.m4a"
   }
  }
 }

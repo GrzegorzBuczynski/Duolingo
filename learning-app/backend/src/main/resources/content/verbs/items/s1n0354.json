@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy mama wróciła, on już błagał o pomoc.",
+   "en": "When mum returned, he had already begged for help.",
+   "es": "Cuando volvió mamá, ya había suplicado ayuda.",
+   "fr": "Quand maman est rentrée, il avait déjà supplié pour de l'aide."
+  },
+  "LIT": {
+   "pl": "Ona błagała króla o litość.",
+   "en": "She begged the king for mercy.",
+   "es": "Suplicó piedad al rey.",
+   "fr": "Elle supplia le roi d'avoir pitié."
+  },
+  "IMPF": {
+   "pl": "Oni błagali o jedzenie cały poranek.",
+   "en": "They were begging for food all morning.",
+   "es": "Suplicaban por comida toda la mañana.",
+   "fr": "Ils suppliaient pour de la nourriture toute la matinée."
+  },
+  "PAST": {
+   "pl": "Wczoraj ty błagałeś mamę o nowe buty.",
+   "en": "You begged your mother for new shoes yesterday.",
+   "es": "Ayer suplicaste a tu madre unos zapatos nuevos.",
+   "fr": "Hier, tu as supplié ta mère pour de nouvelles chaussures."
+  },
+  "PERF": {
+   "pl": "Ja już dziś trzy razy błagałem o pomoc.",
+   "en": "I have begged for help three times today.",
+   "es": "Hoy ya he suplicado ayuda tres veces.",
+   "fr": "Aujourd'hui, j'ai déjà supplié pour de l'aide trois fois."
+  },
+  "PRES": {
+   "pl": "Ona zawsze błaga o więcej słodyczy.",
+   "en": "She always begs for more sweets.",
+   "es": "Ella siempre suplica por más caramelos.",
+   "fr": "Elle supplie toujours pour plus de bonbons."
+  },
+  "CONT": {
+   "pl": "My właśnie błagamy go, żeby został.",
+   "en": "We are begging him to stay.",
+   "es": "Le estamos suplicando que se quede.",
+   "fr": "Nous le supplions de rester en ce moment."
+  },
+  "NEAR": {
+   "pl": "Wy zamierzacie błagać nauczyciela o drugą szansę?",
+   "en": "Are you going to beg the teacher for a second chance?",
+   "es": "¿Vais a suplicar al profesor una segunda oportunidad?",
+   "fr": "Vous allez supplier le professeur de vous donner une seconde chance ?"
+  },
+  "FUT": {
+   "pl": "Oni na pewno będą błagać o pomoc.",
+   "en": "They will certainly beg for help.",
+   "es": "Ellos seguramente suplicarán por ayuda.",
+   "fr": "Ils supplieront sûrement pour de l'aide."
+  },
+  "COND": {
+   "pl": "My też byśmy błagali, gdybyśmy byli głodni.",
+   "en": "We would beg too if we were hungry.",
+   "es": "Nosotros también suplicaríamos si tuviéramos hambre.",
+   "fr": "Nous supplierions aussi si nous avions faim."
+  },
+  "COND2": {
+   "pl": "Ja błagałbym o wybaczenie, gdybym przybył za późno.",
+   "en": "I would have begged for forgiveness if I had arrived too late.",
+   "es": "Yo habría suplicado perdón si hubiera llegado demasiado tarde.",
+   "fr": "J'aurais supplié pour le pardon si j'étais arrivé trop tard."
+  },
+  "SUBJ": {
+   "pl": "Ona chce, żebyś ty błagał ją o wybaczenie.",
+   "en": "She wants you to beg her for forgiveness.",
+   "es": "Ella quiere que le supliques perdón.",
+   "fr": "Elle veut que tu la supplies de te pardonner."
+  },
+  "SUBJ2": {
+   "pl": "Była zaskoczona, że tak go błagałem.",
+   "en": "She was surprised that I had begged him like that.",
+   "es": "Estaba sorprendida de que le suplicara así.",
+   "fr": "Elle était surprise que je l'aie supplié ainsi."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Ona błagała króla o litość.",
+     "en": "She begged the king for mercy.",
+     "es": "Suplicó piedad al rey.",
+     "fr": "Elle supplia le roi d'avoir pitié."
+    }
+   ],
    "PRES": [
     {
      "en": "Near the fountain, a dog begs for a bit of bread.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Ona błagała króla o litość.",
+     "en": "She begged the king for mercy.",
+     "es": "Suplicó piedad al rey.",
+     "fr": "Elle supplia le roi d'avoir pitié."
+    }
+   ],
    "PRES": [
     {
      "es": "Cerca de la fuente, un perro suplica un trozo de pan.",
@@ -431,7 +526,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Ja już dziś trzy razy błagałem o pomoc.",
+     "en": "I have begged for help three times today.",
+     "es": "Hoy ya he suplicado ayuda tres veces.",
+     "fr": "Aujourd'hui, j'ai déjà supplié pour de l'aide trois fois."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "My właśnie błagamy go, żeby został.",
+     "en": "We are begging him to stay.",
+     "es": "Le estamos suplicando que se quede.",
+     "fr": "Nous le supplions de rester en ce moment."
+    },
     {
      "fr": "Près de la fontaine, un chien supplie pour un morceau de pain.",
      "pl": "Obok fontanny pies błaga o kawałek chleba.",
@@ -443,134 +552,962 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "beg": {
+    "pl": "błagać",
+    "es": "suplicar",
+    "fr": "supplier"
+   },
+   "begged": {
+    "pl": "błagać",
+    "es": "suplicar",
+    "fr": "supplier"
+   },
+   "begging": {
+    "pl": "błagać",
+    "es": "suplicar",
+    "fr": "supplier"
    },
    "begs": {
-    "pl": "błaga",
-    "es": "suplica",
-    "fr": "supplie"
+    "pl": "błagać",
+    "es": "suplicar",
+    "fr": "supplier"
    },
    "bit": {
-    "pl": "kawałek",
-    "es": "un poco",
-    "fr": "morceau"
+    "pl": "chwilę, trochę",
+    "es": "un poco, un rato",
+    "fr": "un peu, un instant"
    },
    "bread": {
     "pl": "chleb",
     "es": "pan",
     "fr": "pain"
    },
+   "certainly": {
+    "pl": "na pewno, z pewnością",
+    "es": "seguramente, sin duda",
+    "fr": "certainement, sûrement"
+   },
+   "chance": {
+    "pl": "szansa, okazja",
+    "es": "oportunidad, posibilidad",
+    "fr": "chance, occasion"
+   },
    "dog": {
     "pl": "pies",
     "es": "perro",
     "fr": "chien"
    },
+   "food": {
+    "pl": "jedzenie, pożywienie",
+    "es": "comida",
+    "fr": "nourriture"
+   },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
+   },
+   "forgiveness": {
+    "pl": "przebaczenie, wybaczenie",
+    "es": "perdón, perdono",
+    "fr": "pardon, excuse"
    },
    "fountain": {
     "pl": "fontanna",
     "es": "fuente",
     "fr": "fontaine"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "him": {
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "hungry": {
+    "pl": "głodny",
+    "es": "hambriento, con hambre",
+    "fr": "affamé, avoir faim"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
+   "late": {
+    "pl": "późno, spóźniony",
+    "es": "tarde",
+    "fr": "tard, en retard"
+   },
+   "like": {
+    "pl": "lubić, tak, jak",
+    "es": "gustar, como",
+    "fr": "aimer, comme"
+   },
+   "mercy": {
+    "pl": "miłosierdzie, litość",
+    "es": "misericordia, piedad",
+    "fr": "miséricorde, pitié"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "mother": {
+    "pl": "matka, mama",
+    "es": "madre, mamá",
+    "fr": "mère, maman"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
+   },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
+   "returned": {
+    "pl": "wracać, wrócić, zwracać",
+    "es": "volver, regresar, devolver",
+    "fr": "revenir, retourner, rendre"
+   },
+   "second": {
+    "pl": "drugi, sekunda",
+    "es": "segundo",
+    "fr": "deuxième, seconde"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shoes": {
+    "pl": "buty",
+    "es": "zapatos",
+    "fr": "chaussures"
+   },
+   "stay": {
+    "pl": "zostawać, zostawać w domu",
+    "es": "quedarse, permanecer",
+    "fr": "rester"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
+   "sweets": {
+    "pl": "słodycze, cukierki",
+    "es": "dulces, golosinas",
+    "fr": "bonbons, sucreries"
+   },
+   "teacher": {
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "three": {
+    "pl": "trzy",
+    "es": "tres",
+    "fr": "trois"
+   },
+   "times": {
+    "pl": "razy, czasy",
+    "es": "veces",
+    "fr": "fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "wants": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "caramelos": {
+    "pl": "cukierki, landrynki",
+    "fr": "bonbons"
+   },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
+   },
+   "comida": {
+    "pl": "jedzenie, posiłek",
+    "fr": "nourriture, repas"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "demasiado": {
+    "pl": "zbyt, za bardzo",
+    "fr": "trop"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
    "fuente": {
-    "pl": "fontanna",
-    "fr": "fontaine"
+    "pl": "źródło, fontanna",
+    "fr": "source, fontaine"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hambre": {
+    "pl": "głód, głód (odczuwać)",
+    "fr": "faim"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "llegado": {
+    "pl": "przyjechać, przybyć",
+    "fr": "arriver"
+   },
+   "madre": {
+    "pl": "matka",
+    "fr": "mère"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nosotros": {
+    "pl": "my, nas",
+    "fr": "nous"
+   },
+   "nuevos": {
+    "pl": "nowe",
+    "fr": "neufs, nouveaux"
+   },
+   "oportunidad": {
+    "pl": "okazja, szansa",
+    "fr": "occasion, chance"
    },
    "pan": {
     "pl": "chleb",
     "fr": "pain"
    },
+   "perdón": {
+    "pl": "przebaczenie, wybaczyć",
+    "fr": "pardon, pardonner"
+   },
    "perro": {
     "pl": "pies",
     "fr": "chien"
    },
+   "piedad": {
+    "pl": "litość, miłosierdzie",
+    "fr": "pitié, miséricorde"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "profesor": {
+    "pl": "nauczyciel, profesor",
+    "fr": "professeur"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quede": {
+    "pl": "pasować, leżeć (na kimś)",
+    "fr": "aller (à quelqu'un), être"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "segunda": {
+    "pl": "druga",
+    "fr": "deuxième, seconde"
+   },
+   "seguramente": {
+    "pl": "zapewne, na pewno",
+    "fr": "sûrement, probablement"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sorprendida": {
+    "pl": "zaskoczona, zdziwiona",
+    "fr": "surprise, étonnée"
+   },
    "suplica": {
-    "pl": "błaga",
-    "fr": "supplie"
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicaban": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicado": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicando": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicar": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicara": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicarán": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicaríamos": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicaste": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "suplicó": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "supliques": {
+    "pl": "błagać",
+    "fr": "supplier"
+   },
+   "también": {
+    "pl": "też, również",
+    "fr": "aussi, également"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "tres": {
+    "pl": "trzy",
+    "fr": "trois"
    },
    "trozo": {
-    "pl": "kawałek",
-    "fr": "morceau"
+    "pl": "kawałek, kęs",
+    "fr": "morceau, bout"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "tuviéramos": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "unos": {
+    "pl": "kilka, jakieś (nieokreślony)",
+    "fr": "quelques, des"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
+   },
+   "volvió": {
+    "pl": "wracać, powracać",
+    "fr": "revenir, rentrer"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "yo": {
+    "pl": "ja",
+    "fr": "je, moi"
+   },
+   "zapatos": {
+    "pl": "buty",
+    "fr": "chaussures"
    }
   },
   "fr": {
+   "ainsi": {
+    "pl": "tak, w ten sposób",
+    "es": "así"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aussi": {
+    "pl": "też, również",
+    "es": "también"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "bonbons": {
+    "pl": "cukierki, słodycze",
+    "es": "caramelos, golosinas"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chance": {
+    "pl": "szczęście, szansa",
+    "es": "suerte, oportunidad"
+   },
+   "chaussures": {
+    "pl": "buty",
+    "es": "zapatos"
+   },
    "chien": {
     "pl": "pies",
     "es": "perro"
    },
+   "d'avoir": {
+    "pl": "mieć",
+    "es": "tener"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "donner": {
+    "pl": "dawać, dać",
+    "es": "dar"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "faim": {
+    "pl": "głód",
+    "es": "hambre"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
    },
    "fontaine": {
     "pl": "fontanna",
     "es": "fuente"
    },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'aurais": {
+    "pl": "mieć (ja, tryb warunkowy)",
+    "es": "haber (yo, condicional)"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'aide": {
+    "pl": "pomoc",
+    "es": "ayuda"
+   },
+   "l'aie": {
+    "pl": "mieć (go/jego)",
+    "es": "haber (lo)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
+   },
+   "matinée": {
+    "pl": "przedpołudnie",
+    "es": "la mañana"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
    },
    "morceau": {
-    "pl": "kawałek",
-    "es": "trozo"
+    "pl": "kawałek, kęs",
+    "es": "trozo, pedazo"
+   },
+   "mère": {
+    "pl": "matka, mama",
+    "es": "madre"
+   },
+   "nourriture": {
+    "pl": "jedzenie, pożywienie",
+    "es": "comida, alimento"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelles": {
+    "pl": "wiadomości, nowości",
+    "es": "noticias"
    },
    "pain": {
     "pl": "chleb",
     "es": "pan"
    },
+   "pardon": {
+    "pl": "przepraszam",
+    "es": "perdón"
+   },
+   "pardonner": {
+    "pl": "wybaczać, wybaczyć",
+    "es": "perdonar"
+   },
+   "pitié": {
+    "pl": "litość, miłosierdzie",
+    "es": "piedad, lástima"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "professeur": {
+    "pl": "nauczyciel, profesor",
+    "es": "profesor"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rentrée": {
+    "pl": "wrócić do domu, wrócić",
+    "es": "volver, regresar"
+   },
+   "rester": {
+    "pl": "zostać, pozostawać",
+    "es": "quedarse, permanecer"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "seconde": {
+    "pl": "druga, sekunda",
+    "es": "segunda, segundo"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "supplia": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "suppliaient": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
    "supplie": {
-    "pl": "supplier – błaga",
-    "es": "supplier – suplica, mendiga"
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplier": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplierions": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplieront": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplies": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplions": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "supplié": {
+    "pl": "błagać",
+    "es": "suplicar"
+   },
+   "surprise": {
+    "pl": "zaskoczona, zdziwiona",
+    "es": "sorprendida"
+   },
+   "sûrement": {
+    "pl": "na pewno, z pewnością",
+    "es": "seguramente, seguro"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "trois": {
+    "pl": "trzy",
+    "es": "tres"
+   },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -594,16 +1531,83 @@
    "am begging": "en/tts/b2c950b18eb0.m4a",
    "are begging": "en/tts/0f858b97b362.m4a",
    "is begging": "en/tts/11ab9d1bdbef.m4a",
+   "When mum returned, he had already begged for help.": "en/tts/b49577c1ac7e.m4a",
+   "She begged the king for mercy.": "en/tts/56b6db95a16e.m4a",
+   "They were begging for food all morning.": "en/tts/83b2c16bff48.m4a",
+   "You begged your mother for new shoes yesterday.": "en/tts/a172c737c37a.m4a",
+   "I have begged for help three times today.": "en/tts/c1db92970620.m4a",
+   "She always begs for more sweets.": "en/tts/4ae92fde5b21.m4a",
+   "We are begging him to stay.": "en/tts/ce7903f490d8.m4a",
+   "Are you going to beg the teacher for a second chance?": "en/tts/60000301b477.m4a",
+   "They will certainly beg for help.": "en/tts/1ef73c3f8c0a.m4a",
+   "We would beg too if we were hungry.": "en/tts/dcf67bc35767.m4a",
+   "I would have begged for forgiveness if I had arrived too late.": "en/tts/5605164f3dc3.m4a",
+   "She wants you to beg her for forgiveness.": "en/tts/c05d6ceadf30.m4a",
+   "She was surprised that I had begged him like that.": "en/tts/d2361925fc7b.m4a",
    "Near the fountain, a dog begs for a bit of bread.": "en/tts/442acdf4a01f.m4a",
+   "begging": "en/tts/8d1f14d1bfae.m4a",
+   "mercy": "en/tts/cd80e217bc6a.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "bit": "en/tts/2e4fe85dee60.m4a",
    "bread": "en/tts/79bfe22edf8a.m4a",
+   "certainly": "en/tts/5fa671779ca3.m4a",
+   "chance": "en/tts/1a7daee63f4f.m4a",
    "dog": "en/tts/41b7899376f4.m4a",
+   "food": "en/tts/8382fa6d7743.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "forgiveness": "en/tts/5baa9df80f63.m4a",
    "fountain": "en/tts/ceae7ae438b2.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "hungry": "en/tts/e2b330d70e38.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "king": "en/tts/bcd10cd93ca0.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
+   "like": "en/tts/5d1abfa968c9.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "mother": "en/tts/cb7899fd984e.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
    "near": "en/tts/668b06ab275c.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
    "of": "en/tts/9429daefc494.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "returned": "en/tts/7182c1159330.m4a",
+   "second": "en/tts/6ca793dbcc1c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "shoes": "en/tts/08f63fc6be6f.m4a",
+   "stay": "en/tts/91e46ec5bf77.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
+   "sweets": "en/tts/fa1be2b14623.m4a",
+   "teacher": "en/tts/182b8706bd7d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "three": "en/tts/8ab4037462c6.m4a",
+   "times": "en/tts/00f966994e36.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "suplicar": "es/tts/cf7f16dfda19.m4a",
@@ -672,15 +1676,86 @@
    "suplicáramos": "es/tts/94901ad831ac.m4a",
    "suplicarais": "es/tts/93f3a84c3bc5.m4a",
    "suplicaran": "es/tts/95210f239186.m4a",
+   "Cuando volvió mamá, ya había suplicado ayuda.": "es/tts/2b9872cf2c25.m4a",
+   "Suplicó piedad al rey.": "es/tts/49efda00e244.m4a",
+   "Suplicaban por comida toda la mañana.": "es/tts/175ef00f68b1.m4a",
+   "Ayer suplicaste a tu madre unos zapatos nuevos.": "es/tts/80222163d5a4.m4a",
+   "Hoy ya he suplicado ayuda tres veces.": "es/tts/44bb2c837644.m4a",
+   "Ella siempre suplica por más caramelos.": "es/tts/a6305c65852b.m4a",
+   "Le estamos suplicando que se quede.": "es/tts/ecda0ddc3737.m4a",
+   "¿Vais a suplicar al profesor una segunda oportunidad?": "es/tts/f8d15aef4f0d.m4a",
+   "Ellos seguramente suplicarán por ayuda.": "es/tts/0d1709d5cabe.m4a",
+   "Nosotros también suplicaríamos si tuviéramos hambre.": "es/tts/7fabe623d6ed.m4a",
+   "Yo habría suplicado perdón si hubiera llegado demasiado tarde.": "es/tts/f8083b0b0c9e.m4a",
+   "Ella quiere que le supliques perdón.": "es/tts/b139ec38a50f.m4a",
+   "Estaba sorprendida de que le suplicara así.": "es/tts/c0279581ee89.m4a",
    "Cerca de la fuente, un perro suplica un trozo de pan.": "es/tts/41c1d8970df9.m4a",
+   "caramelos": "es/tts/36ed91f929ce.m4a",
    "fuente": "es/tts/29830f0f21c1.m4a",
+   "piedad": "es/tts/45845216f8eb.m4a",
+   "seguramente": "es/tts/21fc1f9d9d79.m4a",
+   "suplicado": "es/tts/d57b6bb5b4bf.m4a",
+   "suplicando": "es/tts/34c4a298af7e.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
    "cerca": "es/tts/10aaca59ed2c.m4a",
+   "comida": "es/tts/435da6c0226b.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "demasiado": "es/tts/038147ca23ae.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hambre": "es/tts/abdd33135f8d.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "llegado": "es/tts/c54ec2fc0eac.m4a",
+   "madre": "es/tts/2284a07610bf.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nosotros": "es/tts/a1c4c65aa981.m4a",
+   "nuevos": "es/tts/608043ba7bb4.m4a",
+   "oportunidad": "es/tts/21f3d18516f3.m4a",
    "pan": "es/tts/1d6d3226a53b.m4a",
+   "perdón": "es/tts/0b8113d79227.m4a",
    "perro": "es/tts/87ad436e72aa.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "profesor": "es/tts/178dab42ed40.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quede": "es/tts/a4db6314a7bc.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "rey": "es/tts/0c368588bc23.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "segunda": "es/tts/3b10b1c2ca6f.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sorprendida": "es/tts/b0c2b57864bd.m4a",
+   "también": "es/tts/b01ae36917e4.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "tres": "es/tts/94a27c449a44.m4a",
    "trozo": "es/tts/e9ecb7c8bc5b.m4a",
-   "un": "es/tts/fc4940493590.m4a"
+   "tu": "es/tts/f54343f232f5.m4a",
+   "tuviéramos": "es/tts/87a122df8640.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "unos": "es/tts/147ce06db4f1.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "volvió": "es/tts/ec28e032c7d7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "yo": "es/tts/2ab923a76cd7.m4a",
+   "zapatos": "es/tts/9978168ec182.m4a"
   },
   "fr": {
    "supplier": "fr/tts/551163c5c76f.m4a",
@@ -745,16 +1820,93 @@
    "ayons supplié": "fr/tts/f8f14144086e.m4a",
    "ayez supplié": "fr/tts/17f9396cf731.m4a",
    "aient supplié": "fr/tts/b465bdeb3085.m4a",
+   "Quand maman est rentrée, il avait déjà supplié pour de l'aide.": "fr/tts/ba37a84a75de.m4a",
+   "Elle supplia le roi d'avoir pitié.": "fr/tts/cc503f893794.m4a",
+   "Ils suppliaient pour de la nourriture toute la matinée.": "fr/tts/1a0c61ab8a4d.m4a",
+   "Hier, tu as supplié ta mère pour de nouvelles chaussures.": "fr/tts/ff63190de9c9.m4a",
+   "Aujourd'hui, j'ai déjà supplié pour de l'aide trois fois.": "fr/tts/ad3160da7d4b.m4a",
+   "Elle supplie toujours pour plus de bonbons.": "fr/tts/427bc459be28.m4a",
+   "Nous le supplions de rester en ce moment.": "fr/tts/9fd5813994c7.m4a",
+   "Vous allez supplier le professeur de vous donner une seconde chance ?": "fr/tts/05f31a2db221.m4a",
+   "Ils supplieront sûrement pour de l'aide.": "fr/tts/d8df4974d515.m4a",
+   "Nous supplierions aussi si nous avions faim.": "fr/tts/890f3efc6097.m4a",
+   "J'aurais supplié pour le pardon si j'étais arrivé trop tard.": "fr/tts/225bcfab57be.m4a",
+   "Elle veut que tu la supplies de te pardonner.": "fr/tts/5d9d73ea38bd.m4a",
+   "Elle était surprise que je l'aie supplié ainsi.": "fr/tts/11dbd88fa2be.m4a",
    "Près de la fontaine, un chien supplie pour un morceau de pain.": "fr/tts/c60adf2f475c.m4a",
+   "d'avoir": "fr/tts/45b336ec2995.m4a",
+   "faim": "fr/tts/e99acdaa99f5.m4a",
+   "pitié": "fr/tts/8ef059f64264.m4a",
+   "supplié": "fr/tts/62f4074921ee.m4a",
+   "ainsi": "fr/tts/abde77ffb3b5.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aussi": "fr/tts/a46f0dc9b117.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "bonbons": "fr/tts/7c1b67f8865b.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chance": "fr/tts/2614d18b7cb0.m4a",
+   "chaussures": "fr/tts/e795208c4354.m4a",
    "chien": "fr/tts/0e59082e93ad.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "donner": "fr/tts/8177873b0a56.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
    "fontaine": "fr/tts/d33163dd4fc2.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'aurais": "fr/tts/8eecf43c5975.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'aide": "fr/tts/9cce7e09ef74.m4a",
+   "l'aie": "fr/tts/0243014b5806.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "matinée": "fr/tts/27f3d3beeaad.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "morceau": "fr/tts/c99b6419a061.m4a",
+   "mère": "fr/tts/b6b3ba11a945.m4a",
+   "nourriture": "fr/tts/3e20bc9e8470.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvelles": "fr/tts/f40227ad9028.m4a",
    "pain": "fr/tts/60c2b3efc62d.m4a",
+   "pardon": "fr/tts/238cc2e0cf32.m4a",
+   "pardonner": "fr/tts/c1cddf37a277.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
    "près": "fr/tts/143182852b98.m4a",
-   "un": "fr/tts/2d524cbc5554.m4a"
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentrée": "fr/tts/34675f87b6e6.m4a",
+   "rester": "fr/tts/a4826f1d4448.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "seconde": "fr/tts/fab3f6e97738.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "surprise": "fr/tts/fd7cfb8fa337.m4a",
+   "sûrement": "fr/tts/8a9879b16c4c.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

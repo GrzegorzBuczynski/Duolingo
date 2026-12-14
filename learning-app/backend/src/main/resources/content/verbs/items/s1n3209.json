@@ -385,10 +385,89 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni zasłużyli na szacunek, zanim go w końcu dostali.",
+   "en": "They had deserved respect before they finally got it.",
+   "es": "Ellos habían merecido el respeto antes de conseguirlo.",
+   "fr": "Ils avaient mérité le respect avant de l'obtenir."
+  },
+  "LIT": {
+   "pl": "Rycerz zasłużył na wdzięczność króla.",
+   "en": "The knight deserved the king's gratitude.",
+   "es": "El caballero mereció la gratitud del rey.",
+   "fr": "Le chevalier mérita la gratitude du roi."
+  },
+  "IMPF": {
+   "pl": "Ona zasługiwała na lepszą ocenę.",
+   "en": "She deserved a better mark.",
+   "es": "Ella merecía una nota mejor.",
+   "fr": "Elle méritait une meilleure note."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku zasłużyliśmy na nagrodę.",
+   "en": "We deserved a prize last year.",
+   "es": "El año pasado merecimos un premio.",
+   "fr": "L'année dernière, nous avons mérité un prix."
+  },
+  "PERF": {
+   "pl": "Czy kiedykolwiek zasłużyłeś na karę?",
+   "en": "Have you ever deserved a punishment?",
+   "es": "¿Has merecido alguna vez un castigo?",
+   "fr": "As-tu déjà mérité une punition ?"
+  },
+  "PRES": {
+   "pl": "Czy zasługuję na drugą szansę?",
+   "en": "Do I deserve a second chance?",
+   "es": "¿Merezco una segunda oportunidad?",
+   "fr": "Est-ce que je mérite une seconde chance ?"
+  },
+  "NEAR": {
+   "pl": "Po tym projekcie zasłużymy na długie wakacje.",
+   "en": "We are going to deserve a long holiday after this project.",
+   "es": "Vamos a merecer unas vacaciones largas después de este proyecto.",
+   "fr": "Nous allons mériter de longues vacances après ce projet."
+  },
+  "FUT": {
+   "pl": "Zasłużycie na uznanie, jeśli dokończycie tę pracę.",
+   "en": "You will deserve recognition if you finish this work.",
+   "es": "Mereceréis el reconocimiento si termináis este trabajo.",
+   "fr": "Vous mériterez la reconnaissance si vous terminez ce travail."
+  },
+  "COND": {
+   "pl": "Zasłużylibyśmy na więcej przy lepszym szefie.",
+   "en": "We would deserve more with a better boss.",
+   "es": "Mereceríamos más con un jefe mejor.",
+   "fr": "Nous mériterions plus avec un meilleur patron."
+  },
+  "COND2": {
+   "pl": "Zasłużyłbyś na awans, gdybyś skończył ten kurs.",
+   "en": "You would have deserved a promotion if you had finished the course.",
+   "es": "Habrías merecido un ascenso si hubieras terminado el curso.",
+   "fr": "Tu aurais mérité une promotion si tu avais terminé le cours."
+  },
+  "SUBJ": {
+   "pl": "Ważne jest, żeby on zasługiwał na zaufanie klientów.",
+   "en": "It is important that he deserves the trust of the clients.",
+   "es": "Es importante que él merezca la confianza de los clientes.",
+   "fr": "Il est important qu'il mérite la confiance des clients."
+  },
+  "SUBJ2": {
+   "pl": "Nikt nie wierzył, że zasłużył na taką nagrodę.",
+   "en": "Nobody believed that he deserved such an award.",
+   "es": "Nadie creía que mereciera un premio así.",
+   "fr": "Personne ne croyait qu'il ait mérité un tel prix."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Rycerz zasłużył na wdzięczność króla.",
+     "en": "The knight deserved the king's gratitude.",
+     "es": "El caballero mereció la gratitud del rey.",
+     "fr": "Le chevalier mérita la gratitude du roi."
+    },
     {
      "en": "The judge felt confident that this story deserved a second chance.",
      "pl": "Sędzia był pewien, że tamta historia zasługiwała na drugą szansę.",
@@ -397,7 +476,16 @@
     }
    ]
   },
-  "es": {},
+  "es": {
+   "PAST": [
+    {
+     "pl": "Rycerz zasłużył na wdzięczność króla.",
+     "en": "The knight deserved the king's gratitude.",
+     "es": "El caballero mereció la gratitud del rey.",
+     "fr": "Le chevalier mérita la gratitude du roi."
+    }
+   ]
+  },
   "fr": {
    "IMPF": [
     {
@@ -411,112 +499,1274 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "an": {
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "award": {
+    "pl": "nagroda",
+    "es": "premio",
+    "fr": "prix, récompense"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believed": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
+   "better": {
+    "pl": "lepszy, lepiej",
+    "es": "mejor",
+    "fr": "meilleur, mieux"
+   },
+   "boss": {
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
    },
    "chance": {
-    "pl": "szansa",
-    "es": "oportunidad",
-    "fr": "chance"
+    "pl": "szansa, okazja",
+    "es": "oportunidad, posibilidad",
+    "fr": "chance, occasion"
+   },
+   "clients": {
+    "pl": "klienci",
+    "es": "clientes",
+    "fr": "clients"
    },
    "confident": {
-    "pl": "pewny (czegoś), pewny siebie",
-    "es": "seguro (de algo)",
+    "pl": "pewny siebie, pewny",
+    "es": "seguro de sí mismo, seguro",
     "fr": "sûr de soi, confiant"
+   },
+   "course": {
+    "pl": "kurs",
+    "es": "curso",
+    "fr": "cours"
+   },
+   "deserve": {
+    "pl": "zasługiwać",
+    "es": "merecer",
+    "fr": "mériter"
    },
    "deserved": {
     "pl": "zasługiwać",
     "es": "merecer",
     "fr": "mériter"
    },
+   "deserves": {
+    "pl": "zasługiwać",
+    "es": "merecer",
+    "fr": "mériter"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "ever": {
+    "pl": "kiedykolwiek, w ogóle",
+    "es": "alguna vez, nunca",
+    "fr": "déjà, jamais"
+   },
    "felt": {
-    "pl": "czuć",
-    "es": "sentir",
-    "fr": "se sentir"
+    "pl": "czuć, poczuć",
+    "es": "sentir, sentirse",
+    "fr": "sentir, se sentir"
+   },
+   "finally": {
+    "pl": "w końcu, nareszcie",
+    "es": "finalmente, por fin",
+    "fr": "enfin, finalement"
+   },
+   "finish": {
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar",
+    "fr": "finir, terminer"
+   },
+   "finished": {
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar",
+    "fr": "finir, terminer"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "got": {
+    "pl": "dostawać, dostać; wstawać (get up)",
+    "es": "conseguir, obtener",
+    "fr": "obtenir"
+   },
+   "gratitude": {
+    "pl": "wdzięczność",
+    "es": "gratitud",
+    "fr": "gratitude"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "holiday": {
+    "pl": "wakacje, urlop, święto",
+    "es": "vacaciones, fiesta",
+    "fr": "vacances, fête"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "judge": {
-    "pl": "ocenić",
-    "es": "juez",
-    "fr": "juge"
+    "pl": "sędzia, oceniać",
+    "es": "juez, juzgar",
+    "fr": "juge, juger"
+   },
+   "king's": {
+    "pl": "króla (dopełniacz)",
+    "es": "del rey",
+    "fr": "du roi"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "long": {
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
+   },
+   "mark": {
+    "pl": "ocena",
+    "es": "nota, calificación",
+    "fr": "note"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "nobody": {
+    "pl": "nikt",
+    "es": "nadie",
+    "fr": "personne"
+   },
+   "of": {
+    "pl": "od, z (przyimek)",
+    "es": "de",
+    "fr": "de"
+   },
+   "prize": {
+    "pl": "nagroda",
+    "es": "premio",
+    "fr": "prix"
+   },
+   "project": {
+    "pl": "projekt",
+    "es": "proyecto",
+    "fr": "projet"
+   },
+   "promotion": {
+    "pl": "awans, promocja",
+    "es": "ascenso, promoción",
+    "fr": "promotion, avancement"
+   },
+   "punishment": {
+    "pl": "kara, kara (ukaranie)",
+    "es": "castigo",
+    "fr": "punition"
+   },
+   "recognition": {
+    "pl": "uznanie, rozpoznawalność",
+    "es": "reconocimiento",
+    "fr": "reconnaissance"
+   },
+   "respect": {
+    "pl": "szacunek, poszanowanie",
+    "es": "respeto",
+    "fr": "respect"
    },
    "second": {
-    "pl": "drugi",
+    "pl": "drugi, sekunda",
     "es": "segundo",
-    "fr": "deuxième"
+    "fr": "deuxième, seconde"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
    },
    "story": {
-    "pl": "historia",
-    "es": "historia",
-    "fr": "histoire"
+    "pl": "historia, opowieść",
+    "es": "historia, cuento",
+    "fr": "histoire, récit"
+   },
+   "such": {
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "trust": {
+    "pl": "ufać, zaufać",
+    "es": "confiar",
+    "fr": "faire confiance, croire"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "alguna": {
+    "pl": "jakaś, jakakolwiek",
+    "fr": "quelque, aucune"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ascenso": {
+    "pl": "awans",
+    "fr": "promotion"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "caballero": {
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "castigo": {
+    "pl": "kara",
+    "fr": "punition, châtiment"
+   },
+   "clientes": {
+    "pl": "klienci",
+    "fr": "clients"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "confianza": {
+    "pl": "zaufanie, pewność siebie",
+    "fr": "confiance"
+   },
+   "conseguirlo": {
+    "pl": "uzyskać to, zdobyć to",
+    "fr": "l'obtenir"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "curso": {
+    "pl": "kurs, rok szkolny",
+    "fr": "cours"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "gratitud": {
+    "pl": "wdzięczność",
+    "fr": "gratitude, reconnaissance"
+   },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "jefe": {
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "largas": {
+    "pl": "długie",
+    "fr": "longues"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mejor": {
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
+   },
+   "merecer": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "mereceréis": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "mereceríamos": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "merecido": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "mereciera": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "merecimos": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "mereció": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "merecía": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "merezca": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "merezco": {
+    "pl": "zasługiwać",
+    "fr": "mériter"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nadie": {
+    "pl": "nikt",
+    "fr": "personne"
+   },
+   "nota": {
+    "pl": "ocena, notatka",
+    "fr": "note, appréciation"
+   },
+   "oportunidad": {
+    "pl": "okazja, szansa",
+    "fr": "occasion, chance"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "premio": {
+    "pl": "nagroda, premia",
+    "fr": "prix, récompense"
+   },
+   "proyecto": {
+    "pl": "projekt",
+    "fr": "projet"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "reconocimiento": {
+    "pl": "uznanie, rozpoznanie",
+    "fr": "reconnaissance"
+   },
+   "respeto": {
+    "pl": "szacunek, poszanowanie",
+    "fr": "respect"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "segunda": {
+    "pl": "druga",
+    "fr": "deuxième, seconde"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "terminado": {
+    "pl": "kończyć, kończyć się",
+    "fr": "finir, terminer"
+   },
+   "termináis": {
+    "pl": "kończyć (wy)",
+    "fr": "terminer"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "unas": {
+    "pl": "kilka, jakieś",
+    "fr": "quelques"
+   },
+   "vacaciones": {
+    "pl": "wakacje, urlop",
+    "fr": "vacances"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vez": {
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
+   }
+  },
   "fr": {
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "as-tu": {
+    "pl": "ty (czy ty masz)",
+    "es": "tú (¿tú tienes?)"
+   },
+   "aurais": {
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avais": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chance": {
-    "pl": "szansa",
-    "es": "suerte"
+    "pl": "szczęście, szansa",
+    "es": "suerte, oportunidad"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
+   "clients": {
+    "pl": "klienci",
+    "es": "clientes"
+   },
+   "confiance": {
+    "pl": "zaufanie, wiara",
+    "es": "confianza"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
+   "croyait": {
+    "pl": "wierzyć, uważać",
+    "es": "creer"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "gratitude": {
+    "pl": "wdzięczność",
+    "es": "gratitud, agradecimiento"
    },
    "histoire": {
-    "pl": "historia",
-    "es": "historia"
+    "pl": "historia, opowieść",
+    "es": "historia, cuento"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
    },
    "juge": {
     "pl": "sędzia",
     "es": "juez"
    },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "l'obtenir": {
+    "pl": "uzyskać to, dostać to",
+    "es": "conseguirlo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "longues": {
+    "pl": "długie",
+    "es": "largas"
+   },
+   "meilleur": {
+    "pl": "lepszy",
+    "es": "mejor"
+   },
+   "meilleure": {
+    "pl": "lepsza",
+    "es": "mejor"
+   },
+   "mérita": {
+    "pl": "zasługiwać",
+    "es": "merecer"
    },
    "méritait": {
     "pl": "zasługiwać",
     "es": "merecer"
    },
+   "mérite": {
+    "pl": "zasługiwać",
+    "es": "merecer"
+   },
+   "mériter": {
+    "pl": "zasługiwać",
+    "es": "merecer"
+   },
+   "mériterez": {
+    "pl": "zasługiwać",
+    "es": "merecer"
+   },
+   "mériterions": {
+    "pl": "zasługiwać",
+    "es": "merecer"
+   },
+   "mérité": {
+    "pl": "zasługiwać",
+    "es": "merecer"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "note": {
+    "pl": "ocena, notatka",
+    "es": "nota"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "patron": {
+    "pl": "szef, właściciel",
+    "es": "jefe, patrón"
+   },
+   "personne": {
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "prix": {
+    "pl": "cena, nagroda",
+    "es": "precio, premio"
+   },
+   "projet": {
+    "pl": "projekt",
+    "es": "proyecto"
+   },
+   "promotion": {
+    "pl": "awans, promocja, przecena",
+    "es": "ascenso, promoción, oferta"
+   },
+   "punition": {
+    "pl": "kara, kara (ukaranie)",
+    "es": "castigo"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
+   "reconnaissance": {
+    "pl": "uznanie, wdzięczność",
+    "es": "reconocimiento, gratitud"
+   },
+   "respect": {
+    "pl": "szacunek, poszanowanie",
+    "es": "respeto"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
    "seconde": {
-    "pl": "druga",
-    "es": "segunda"
+    "pl": "druga, sekunda",
+    "es": "segunda, segundo"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "sûr": {
-    "pl": "pewny",
-    "es": "seguro"
+    "pl": "pewny, pewnie",
+    "es": "seguro, seguro que"
+   },
+   "tel": {
+    "pl": "taki, takiż",
+    "es": "tal, semejante"
+   },
+   "terminez": {
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar"
+   },
+   "terminé": {
+    "pl": "skończony, zakończony",
+    "es": "terminado, acabado"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vacances": {
+    "pl": "wakacje, urlop",
+    "es": "vacaciones"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "était": {
-    "pl": "być",
-    "es": "ser"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
  "audio": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "to deserve": "en/tts/31ce9cab7e85.m4a",
+   "had deserved": "en/tts/43d01859bdcf.m4a",
+   "deserved": "en/tts/da09b8c68fbf.m4a",
+   "have deserved": "en/tts/06e4101ba303.m4a",
+   "has deserved": "en/tts/02506ff1082f.m4a",
+   "deserves": "en/tts/50aae2f80376.m4a",
+   "am going to deserve": "en/tts/bfe65f894cd2.m4a",
+   "are going to deserve": "en/tts/70aca91c11a7.m4a",
+   "is going to deserve": "en/tts/2df17be88c74.m4a",
+   "will deserve": "en/tts/72339615aa72.m4a",
+   "would deserve": "en/tts/2504438226a5.m4a",
+   "would have deserved": "en/tts/eb8e884358bd.m4a",
+   "They had deserved respect before they finally got it.": "en/tts/8ed90965fb3a.m4a",
+   "The knight deserved the king's gratitude.": "en/tts/9e760ffc52ce.m4a",
+   "She deserved a better mark.": "en/tts/5b35b645169b.m4a",
+   "We deserved a prize last year.": "en/tts/ff57a77981b9.m4a",
+   "Have you ever deserved a punishment?": "en/tts/8bcbb4f506cd.m4a",
+   "Do I deserve a second chance?": "en/tts/f159450af7e4.m4a",
+   "We are going to deserve a long holiday after this project.": "en/tts/39cee4a70d65.m4a",
+   "You will deserve recognition if you finish this work.": "en/tts/d4c8ac395332.m4a",
+   "We would deserve more with a better boss.": "en/tts/ecee75c1a9f5.m4a",
+   "You would have deserved a promotion if you had finished the course.": "en/tts/9e22099d600d.m4a",
+   "It is important that he deserves the trust of the clients.": "en/tts/189e746e9d0f.m4a",
+   "Nobody believed that he deserved such an award.": "en/tts/8c09385e0328.m4a",
+   "The judge felt confident that this story deserved a second chance.": "en/tts/7a5e5b1810db.m4a",
+   "judge": "en/tts/6119f7f7b4fe.m4a",
+   "punishment": "en/tts/79a2e096e190.m4a",
+   "deserve": "en/tts/d93c982e3dad.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "award": "en/tts/58d17a7c0d32.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believed": "en/tts/a6f57983214a.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "chance": "en/tts/1a7daee63f4f.m4a",
+   "clients": "en/tts/c02099f72c0f.m4a",
+   "confident": "en/tts/7faa6dcf1d9d.m4a",
+   "course": "en/tts/2b3c7c8cb3f8.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "ever": "en/tts/68074ecfc292.m4a",
+   "felt": "en/tts/365c5fde9977.m4a",
+   "finally": "en/tts/a4bb793ebe3a.m4a",
+   "finish": "en/tts/52dd4534bd37.m4a",
+   "finished": "en/tts/28aa2dce1b01.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "got": "en/tts/bfab7935dcb2.m4a",
+   "gratitude": "en/tts/b06fe790d259.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "holiday": "en/tts/533424c279e6.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "king's": "en/tts/0f0236e6ae69.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "long": "en/tts/8a02dc5627fa.m4a",
+   "mark": "en/tts/e9533840551d.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "nobody": "en/tts/da8cb609b189.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "prize": "en/tts/4ff1b31c8505.m4a",
+   "project": "en/tts/813eb9bd90e3.m4a",
+   "promotion": "en/tts/b05fa0ae757f.m4a",
+   "recognition": "en/tts/84e3dc0e755a.m4a",
+   "respect": "en/tts/caac68744d63.m4a",
+   "second": "en/tts/6ca793dbcc1c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "story": "en/tts/2325cf4bfbf2.m4a",
+   "such": "en/tts/de1878e4d921.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "trust": "en/tts/f9bcfdd9511c.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
+  },
+  "es": {
+   "merecer": "es/tts/66e5c8e12344.m4a",
+   "había merecido": "es/tts/1cd3624ee877.m4a",
+   "habías merecido": "es/tts/39fa1979baa2.m4a",
+   "habíamos merecido": "es/tts/c2e2d36136f0.m4a",
+   "habíais merecido": "es/tts/db7b4c4b35cd.m4a",
+   "habían merecido": "es/tts/20b2ffe98c4d.m4a",
+   "merecía": "es/tts/8797bfeaa3cc.m4a",
+   "merecías": "es/tts/c339312561d9.m4a",
+   "merecíamos": "es/tts/ed6d17a07125.m4a",
+   "merecíais": "es/tts/c9d18ebb3490.m4a",
+   "merecían": "es/tts/8ff9cd1c9894.m4a",
+   "merecí": "es/tts/eecbf0b7780d.m4a",
+   "mereciste": "es/tts/2d9202d694da.m4a",
+   "mereció": "es/tts/856682d6035e.m4a",
+   "merecimos": "es/tts/29dec162c52d.m4a",
+   "merecisteis": "es/tts/cd7a490f0c75.m4a",
+   "merecieron": "es/tts/dcebc85badd6.m4a",
+   "he merecido": "es/tts/4bc3dca1f4b7.m4a",
+   "has merecido": "es/tts/7a995ba62899.m4a",
+   "ha merecido": "es/tts/9b870d620898.m4a",
+   "hemos merecido": "es/tts/c504e454f7a8.m4a",
+   "habéis merecido": "es/tts/90c624f07579.m4a",
+   "han merecido": "es/tts/cf91025fb3a1.m4a",
+   "merezco": "es/tts/0cbf37fb1359.m4a",
+   "merece": "es/tts/22e7fcbe43f3.m4a",
+   "merecemos": "es/tts/6b1185e82301.m4a",
+   "merecéis": "es/tts/4630b9b7d91e.m4a",
+   "merecen": "es/tts/58e53c9e42db.m4a",
+   "voy a merecer": "es/tts/48bc40a044c6.m4a",
+   "vas a merecer": "es/tts/861cb230aa0b.m4a",
+   "va a merecer": "es/tts/034f7c57c057.m4a",
+   "vamos a merecer": "es/tts/b40742a75be7.m4a",
+   "vais a merecer": "es/tts/9aec9834b9c1.m4a",
+   "van a merecer": "es/tts/9c55b4acc084.m4a",
+   "mereceré": "es/tts/18328358413a.m4a",
+   "merecerás": "es/tts/e17e402b2ee5.m4a",
+   "merecerá": "es/tts/3e8ddf25907f.m4a",
+   "mereceremos": "es/tts/36117cd94a9d.m4a",
+   "mereceréis": "es/tts/915b8c7a192d.m4a",
+   "merecerán": "es/tts/a4d6fd72faed.m4a",
+   "merecería": "es/tts/aad9a32bbafc.m4a",
+   "merecerías": "es/tts/e32563a7af00.m4a",
+   "mereceríamos": "es/tts/716965ed63f2.m4a",
+   "mereceríais": "es/tts/5f3cfc3375d8.m4a",
+   "merecerían": "es/tts/d0629971d091.m4a",
+   "habría merecido": "es/tts/20cabe6e909f.m4a",
+   "habrías merecido": "es/tts/ff7651684869.m4a",
+   "habríamos merecido": "es/tts/8b46c1024fb4.m4a",
+   "habríais merecido": "es/tts/7b16896bc91f.m4a",
+   "habrían merecido": "es/tts/97fded3b7fb0.m4a",
+   "merezca": "es/tts/ecf455764c44.m4a",
+   "merezcas": "es/tts/03319bd8201f.m4a",
+   "merezcamos": "es/tts/4cf82ce6eb76.m4a",
+   "merezcáis": "es/tts/c534248ea7f7.m4a",
+   "merezcan": "es/tts/a66bf06aadfc.m4a",
+   "mereciera": "es/tts/c377f219786f.m4a",
+   "merecieras": "es/tts/9d1bb5e10e23.m4a",
+   "mereciéramos": "es/tts/046257100e30.m4a",
+   "merecierais": "es/tts/6d9bca9069fb.m4a",
+   "merecieran": "es/tts/619f83bca1e5.m4a",
+   "Ellos habían merecido el respeto antes de conseguirlo.": "es/tts/c3fcf728a172.m4a",
+   "El caballero mereció la gratitud del rey.": "es/tts/1f6eaa7fa6b1.m4a",
+   "Ella merecía una nota mejor.": "es/tts/4e445c928a9a.m4a",
+   "El año pasado merecimos un premio.": "es/tts/d55f295e9fe5.m4a",
+   "¿Has merecido alguna vez un castigo?": "es/tts/039e371b1e16.m4a",
+   "¿Merezco una segunda oportunidad?": "es/tts/fb475e5f3780.m4a",
+   "Vamos a merecer unas vacaciones largas después de este proyecto.": "es/tts/95f7dbcdbb7a.m4a",
+   "Mereceréis el reconocimiento si termináis este trabajo.": "es/tts/bf7c0326ff67.m4a",
+   "Mereceríamos más con un jefe mejor.": "es/tts/e8ac1e8d3ff3.m4a",
+   "Habrías merecido un ascenso si hubieras terminado el curso.": "es/tts/d947fe1f09d5.m4a",
+   "Es importante que él merezca la confianza de los clientes.": "es/tts/9d3ef7cc5580.m4a",
+   "Nadie creía que mereciera un premio así.": "es/tts/55857c87b5ea.m4a",
+   "ascenso": "es/tts/a8cfe2b4492b.m4a",
+   "gratitud": "es/tts/5e2b1bd10716.m4a",
+   "largas": "es/tts/81487afeab53.m4a",
+   "merecido": "es/tts/d181cce7747d.m4a",
+   "mereces": "es/tts/511d0512519a.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "alguna": "es/tts/6a5c147d94ba.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "castigo": "es/tts/e00ec9d6cf65.m4a",
+   "clientes": "es/tts/4401393313b1.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "confianza": "es/tts/397b107c1979.m4a",
+   "conseguirlo": "es/tts/73f4ed2020c0.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "curso": "es/tts/d3536afc6d6a.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nadie": "es/tts/13b44cc03efd.m4a",
+   "nota": "es/tts/425c84761187.m4a",
+   "oportunidad": "es/tts/21f3d18516f3.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "premio": "es/tts/a9dad239038c.m4a",
+   "proyecto": "es/tts/380605b0c4e0.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "reconocimiento": "es/tts/6dbe55f6c087.m4a",
+   "respeto": "es/tts/ec0ec1932ff6.m4a",
+   "rey": "es/tts/0c368588bc23.m4a",
+   "segunda": "es/tts/3b10b1c2ca6f.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "terminado": "es/tts/4eec8b94a370.m4a",
+   "termináis": "es/tts/d08c5494f5bd.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "unas": "es/tts/f1882ee6b8a3.m4a",
+   "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
+  },
+  "fr": {
+   "mériter": "fr/tts/46592b1d7aae.m4a",
+   "avais mérité": "fr/tts/24c29ea946df.m4a",
+   "avait mérité": "fr/tts/6db4f144dd78.m4a",
+   "avions mérité": "fr/tts/b74ab1f9722d.m4a",
+   "aviez mérité": "fr/tts/ba6278d3d41e.m4a",
+   "avaient mérité": "fr/tts/85c3eb4510a8.m4a",
+   "méritai": "fr/tts/2228612fa7b9.m4a",
+   "méritas": "fr/tts/9d46fedb9a60.m4a",
+   "mérita": "fr/tts/d0b753835745.m4a",
+   "méritâmes": "fr/tts/7c0333b63f03.m4a",
+   "méritâtes": "fr/tts/10a5b483a401.m4a",
+   "méritèrent": "fr/tts/8c08a0a97653.m4a",
+   "méritais": "fr/tts/9283f4b358fc.m4a",
+   "méritait": "fr/tts/d8ebe68797cf.m4a",
+   "méritions": "fr/tts/e5decf8b2340.m4a",
+   "méritiez": "fr/tts/32fc14f23485.m4a",
+   "méritaient": "fr/tts/6a1c7927e3d4.m4a",
+   "ai mérité": "fr/tts/edd1d8bd39fd.m4a",
+   "as mérité": "fr/tts/9ea7adb48fa1.m4a",
+   "a mérité": "fr/tts/6718aee235e6.m4a",
+   "avons mérité": "fr/tts/022425004ccc.m4a",
+   "avez mérité": "fr/tts/c92ef01eb1fa.m4a",
+   "ont mérité": "fr/tts/e242a40846cf.m4a",
+   "mérite": "fr/tts/579e3ac1fb2e.m4a",
+   "méritons": "fr/tts/bb5d3a9a1578.m4a",
+   "méritez": "fr/tts/ffae37831b48.m4a",
+   "méritent": "fr/tts/5822e29f819c.m4a",
+   "suis en train de mériter": "fr/tts/ee0a243b7048.m4a",
+   "es en train de mériter": "fr/tts/b3fd2659148f.m4a",
+   "est en train de mériter": "fr/tts/5a9026f34336.m4a",
+   "sommes en train de mériter": "fr/tts/00e40c0c18ef.m4a",
+   "êtes en train de mériter": "fr/tts/70b2c0f8d687.m4a",
+   "sont en train de mériter": "fr/tts/8b2f03ca11bb.m4a",
+   "vais mériter": "fr/tts/6a8ef1a797c0.m4a",
+   "vas mériter": "fr/tts/bacfe9974adf.m4a",
+   "va mériter": "fr/tts/0c8e7cd4dd34.m4a",
+   "allons mériter": "fr/tts/7159023c242c.m4a",
+   "allez mériter": "fr/tts/252757a73a07.m4a",
+   "vont mériter": "fr/tts/bc82af081ef1.m4a",
+   "mériterai": "fr/tts/5f2a293188be.m4a",
+   "mériteras": "fr/tts/e0fddbdfcbb9.m4a",
+   "méritera": "fr/tts/7bb7da8d7d6f.m4a",
+   "mériterons": "fr/tts/d4bc59070c86.m4a",
+   "mériterez": "fr/tts/6cb1b5288c15.m4a",
+   "mériteront": "fr/tts/240e79cf7d65.m4a",
+   "mériterais": "fr/tts/a1d312e3e960.m4a",
+   "mériterait": "fr/tts/70c1cb1926ef.m4a",
+   "mériterions": "fr/tts/a002d988c4cc.m4a",
+   "mériteriez": "fr/tts/a93ed2982699.m4a",
+   "mériteraient": "fr/tts/b1b24c10b07e.m4a",
+   "aurais mérité": "fr/tts/898fd7d7d106.m4a",
+   "aurait mérité": "fr/tts/36a2f3348b07.m4a",
+   "aurions mérité": "fr/tts/35b0a29912f3.m4a",
+   "auriez mérité": "fr/tts/16c23921d896.m4a",
+   "auraient mérité": "fr/tts/b413662b55ba.m4a",
+   "aie mérité": "fr/tts/a1618bd3200c.m4a",
+   "aies mérité": "fr/tts/39ec0f0e4b85.m4a",
+   "ait mérité": "fr/tts/30e47c6231ed.m4a",
+   "ayons mérité": "fr/tts/ac5baa7c2520.m4a",
+   "ayez mérité": "fr/tts/82d083915148.m4a",
+   "aient mérité": "fr/tts/bff18cf695df.m4a",
+   "Ils avaient mérité le respect avant de l'obtenir.": "fr/tts/02360f797f7f.m4a",
+   "Le chevalier mérita la gratitude du roi.": "fr/tts/de6ff177cced.m4a",
+   "Elle méritait une meilleure note.": "fr/tts/3cb9f2af3967.m4a",
+   "L'année dernière, nous avons mérité un prix.": "fr/tts/07a504ddec88.m4a",
+   "As-tu déjà mérité une punition ?": "fr/tts/c453039aa3ac.m4a",
+   "Est-ce que je mérite une seconde chance ?": "fr/tts/9f2cfd0be2f0.m4a",
+   "Nous allons mériter de longues vacances après ce projet.": "fr/tts/1622c9e82b70.m4a",
+   "Vous mériterez la reconnaissance si vous terminez ce travail.": "fr/tts/59d4c99682aa.m4a",
+   "Nous mériterions plus avec un meilleur patron.": "fr/tts/f822e779d1c8.m4a",
+   "Tu aurais mérité une promotion si tu avais terminé le cours.": "fr/tts/b5a0d1fc1d79.m4a",
+   "Il est important qu'il mérite la confiance des clients.": "fr/tts/293620ddc838.m4a",
+   "Personne ne croyait qu'il ait mérité un tel prix.": "fr/tts/908aac0ff0cc.m4a",
+   "Le juge était sûr que cette histoire méritait une seconde chance.": "fr/tts/5b4eab645e59.m4a",
+   "juge": "fr/tts/fd0733546d3b.m4a",
+   "mérité": "fr/tts/b903879e1961.m4a",
+   "promotion": "fr/tts/9d287aa23cf0.m4a",
+   "punition": "fr/tts/8f369a9cc50f.m4a",
+   "terminez": "fr/tts/0a734a8a50f6.m4a",
+   "mérites": "fr/tts/5f5a9cc093ea.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "as-tu": "fr/tts/416bec575e14.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chance": "fr/tts/2614d18b7cb0.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "clients": "fr/tts/4c104d2c8917.m4a",
+   "confiance": "fr/tts/6d17caf9ea28.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "croyait": "fr/tts/3d6fccc5cad4.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "gratitude": "fr/tts/904851f2b41a.m4a",
+   "histoire": "fr/tts/b2948592bfad.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'obtenir": "fr/tts/ab3e0f45172d.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "longues": "fr/tts/e270a6d39715.m4a",
+   "meilleur": "fr/tts/851a067ab126.m4a",
+   "meilleure": "fr/tts/308fc7d4894c.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "note": "fr/tts/cc19dda031b4.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "patron": "fr/tts/62d93773c2a2.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "prix": "fr/tts/b1546336f359.m4a",
+   "projet": "fr/tts/dc8dfdd60b86.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "reconnaissance": "fr/tts/386215c8db06.m4a",
+   "respect": "fr/tts/e757c379d345.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "seconde": "fr/tts/fab3f6e97738.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sûr": "fr/tts/cbebd85e5dce.m4a",
+   "tel": "fr/tts/8e15d8fbbbe3.m4a",
+   "terminé": "fr/tts/e04552d7952d.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vacances": "fr/tts/19a0e1c46bcb.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
+  }
  }
 }

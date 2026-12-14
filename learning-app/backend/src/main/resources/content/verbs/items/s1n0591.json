@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni zdali sobie sprawę z prawdy przed zebraniem.",
+   "en": "They had realised the truth before the meeting.",
+   "es": "Se habían dado cuenta de la verdad antes de la reunión.",
+   "fr": "Ils s'étaient rendu compte de la vérité avant la réunion."
+  },
+  "LIT": {
+   "pl": "Nagle zdała sobie sprawę, że dom jest pusty.",
+   "en": "Suddenly she realised that the house was empty.",
+   "es": "De repente, se dio cuenta de que la casa estaba vacía.",
+   "fr": "Soudain, elle se rendit compte que la maison était vide."
+  },
+  "IMPF": {
+   "pl": "Cały czas zdawaliście sobie sprawę z problemu.",
+   "en": "You were realising the problem all the time.",
+   "es": "Todo el tiempo os dabais cuenta del problema.",
+   "fr": "Tout le temps, vous vous rendiez compte du problème."
+  },
+  "PAST": {
+   "pl": "Wczoraj zdał sobie sprawę ze swojego błędu.",
+   "en": "He realised his mistake yesterday.",
+   "es": "Ayer se dio cuenta de su error.",
+   "fr": "Hier, il s'est rendu compte de son erreur."
+  },
+  "PERF": {
+   "pl": "Nigdy nie zdawaliśmy sobie sprawy z niebezpieczeństwa.",
+   "en": "We have never realised the danger.",
+   "es": "Nunca nos hemos dado cuenta del peligro.",
+   "fr": "Nous ne nous sommes jamais rendu compte du danger."
+  },
+  "PRES": {
+   "pl": "Zdaję sobie sprawę, że jest późno.",
+   "en": "I realise that it is late.",
+   "es": "Me doy cuenta de que es tarde.",
+   "fr": "Je me rends compte qu'il est tard."
+  },
+  "CONT": {
+   "pl": "On właśnie zdaje sobie sprawę ze swojego błędu.",
+   "en": "He is realising his mistake right now.",
+   "es": "Ahora mismo se está dando cuenta de su error.",
+   "fr": "En ce moment, il se rend compte de son erreur."
+  },
+  "NEAR": {
+   "pl": "Wkrótce zdasz sobie sprawę z prawdy.",
+   "en": "You are going to realise the truth soon.",
+   "es": "Vas a darte cuenta de la verdad pronto.",
+   "fr": "Tu vas te rendre compte de la vérité bientôt."
+  },
+  "FUT": {
+   "pl": "Zdamy sobie sprawę z wartości czasu.",
+   "en": "We will realise the value of time.",
+   "es": "Nos daremos cuenta del valor del tiempo.",
+   "fr": "Nous nous rendrons compte de la valeur du temps."
+  },
+  "COND": {
+   "pl": "On szybko zdawałby sobie z tego sprawę.",
+   "en": "He would realise it quickly.",
+   "es": "Se daría cuenta enseguida.",
+   "fr": "Il se rendrait compte tout de suite."
+  },
+  "COND2": {
+   "pl": "Gdybyście czytali uważnie, zdalibyście sobie sprawę z błędu.",
+   "en": "You would have realised the mistake.",
+   "es": "Os habríais dado cuenta del error.",
+   "fr": "Vous vous seriez rendu compte de l'erreur."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby oni zdali sobie sprawę z tego.",
+   "en": "I want them to realise it.",
+   "es": "Quiero que se den cuenta de eso.",
+   "fr": "Je veux qu'ils se rendent compte de cela."
+  },
+  "SUBJ2": {
+   "pl": "Nikt nie wierzył, że tak szybko zdam sobie sprawę.",
+   "en": "Nobody believed that I would realise it so quickly.",
+   "es": "Nadie creía que me diera cuenta tan rápido.",
+   "fr": "Personne ne croyait que je me sois rendu compte si vite."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Nagle zdała sobie sprawę, że dom jest pusty.",
+     "en": "Suddenly she realised that the house was empty.",
+     "es": "De repente, se dio cuenta de que la casa estaba vacía.",
+     "fr": "Soudain, elle se rendit compte que la maison était vide."
+    }
+   ],
    "PRES": [
     {
      "en": "Sophie realises her silliness and blushes a lot.",
@@ -422,6 +509,19 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Nagle zdała sobie sprawę, że dom jest pusty.",
+     "en": "Suddenly she realised that the house was empty.",
+     "es": "De repente, se dio cuenta de que la casa estaba vacía.",
+     "fr": "Soudain, elle se rendit compte que la maison était vide."
+    },
+    {
+     "es": "Volvía a casa cuando se dio cuenta de que su bolsillo estaba vacío.",
+     "pl": "Wracała do domu, kiedy zauważyła, że jej kieszeń jest pusta.",
+     "fr": "Elle rentrait chez elle quand elle a remarqué que sa poche était vide."
+    }
+   ],
    "PRES": [
     {
      "es": "Sophie se da cuenta de su tontería y se pone muy roja.",
@@ -431,7 +531,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Nigdy nie zdawaliśmy sobie sprawy z niebezpieczeństwa.",
+     "en": "We have never realised the danger.",
+     "es": "Nunca nos hemos dado cuenta del peligro.",
+     "fr": "Nous ne nous sommes jamais rendu compte du danger."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "On właśnie zdaje sobie sprawę ze swojego błędu.",
+     "en": "He is realising his mistake right now.",
+     "es": "Ahora mismo se está dando cuenta de su error.",
+     "fr": "En ce moment, il se rend compte de son erreur."
+    },
     {
      "fr": "Sophie se rend compte de sa bêtise et rougit beaucoup.",
      "pl": "Sophie zdaje sobie sprawę ze swojej głupoty i mocno się rumieni.",
@@ -443,132 +557,828 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believed": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
    "blushes": {
-    "pl": "rumieni się",
-    "es": "se pone roja",
-    "fr": "rougit"
+    "pl": "rumienić się",
+    "es": "sonrojarse",
+    "fr": "rougir"
+   },
+   "danger": {
+    "pl": "niebezpieczeństwo",
+    "es": "peligro",
+    "fr": "danger"
+   },
+   "empty": {
+    "pl": "pusty",
+    "es": "vacío",
+    "fr": "vide"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
    },
    "her": {
     "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "his": {
+    "pl": "jego",
     "es": "su",
-    "fr": "son, sa, ses"
+    "fr": "son, sa"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "late": {
+    "pl": "późno, spóźniony",
+    "es": "tarde",
+    "fr": "tard, en retard"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "mistake": {
+    "pl": "błąd, pomyłka",
+    "es": "error, equivocación",
+    "fr": "erreur, faute"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "nobody": {
+    "pl": "nikt",
+    "es": "nadie",
+    "fr": "personne"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "of": {
+    "pl": "od, z (przyimek)",
+    "es": "de",
+    "fr": "de"
+   },
+   "problem": {
+    "pl": "problem",
+    "es": "problema",
+    "fr": "problème"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "realise": {
+    "pl": "zdawać sobie sprawę (z)",
+    "es": "darse cuenta de",
+    "fr": "se rendre compte de"
+   },
+   "realised": {
+    "pl": "zdawać sobie sprawę (z)",
+    "es": "darse cuenta de",
+    "fr": "se rendre compte de"
    },
    "realises": {
-    "pl": "zdaje sobie sprawę",
-    "es": "se da cuenta",
-    "fr": "se rend compte"
+    "pl": "zdawać sobie sprawę (z)",
+    "es": "darse cuenta de",
+    "fr": "se rendre compte de"
+   },
+   "realising": {
+    "pl": "zdawać sobie sprawę (z)",
+    "es": "darse cuenta de",
+    "fr": "se rendre compte de"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
    },
    "silliness": {
     "pl": "głupota",
     "es": "tontería",
     "fr": "bêtise"
    },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
    "sophie": {
     "pl": "Sophie (imię)",
     "es": "Sophie (nombre)",
     "fr": "Sophie (prénom)"
+   },
+   "suddenly": {
+    "pl": "nagle",
+    "es": "de repente",
+    "fr": "soudain"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "truth": {
+    "pl": "prawda",
+    "es": "verdad",
+    "fr": "vérité"
+   },
+   "value": {
+    "pl": "wartość, znaczenie",
+    "es": "valor, importancia",
+    "fr": "valeur, importance"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bolsillo": {
+    "pl": "kieszeń",
+    "fr": "poche"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "cuenta": {
-    "pl": "opowiada (contar)",
-    "fr": "raconte (contar)"
+    "pl": "rachunek, konto, liczyć",
+    "fr": "compte"
    },
    "da": {
-    "pl": "daje",
-    "fr": "donne"
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "dabais": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "dado": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "dando": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "daremos": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "darte": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "daría": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "den": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "diera": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "dio": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "doy": {
+    "pl": "zdawać sobie sprawę (z) (darse cuenta de)",
+    "fr": "se rendre compte de (darse cuenta de)"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "enseguida": {
+    "pl": "zaraz, natychmiast",
+    "fr": "tout de suite, immédiatement"
+   },
+   "error": {
+    "pl": "błąd, pomyłka",
+    "fr": "erreur"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela, ça"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
    },
    "muy": {
     "pl": "bardzo",
     "fr": "très"
    },
+   "nadie": {
+    "pl": "nikt",
+    "fr": "personne"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "peligro": {
+    "pl": "niebezpieczeństwo, zagrożenie",
+    "fr": "danger"
+   },
    "pone": {
-    "pl": "kładzie",
-    "fr": "met (mettre)"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "problema": {
+    "pl": "problem",
+    "fr": "problème"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "repente": {
+    "pl": "nagle (de repente)",
+    "fr": "soudain (de repente)"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
    },
    "roja": {
     "pl": "czerwona",
     "fr": "rouge"
    },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "sophie": {
     "pl": "Sophie (imię)",
     "fr": "Sophie (prénom)"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tontería": {
-    "pl": "głupota",
-    "fr": "bêtise"
+    "pl": "głupota, bzdura",
+    "fr": "bêtise, sottise"
+   },
+   "vacía": {
+    "pl": "pusta",
+    "fr": "vide"
+   },
+   "vacío": {
+    "pl": "pusty",
+    "fr": "vide"
+   },
+   "valor": {
+    "pl": "odwaga, wartość",
+    "fr": "courage, valeur"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "verdad": {
+    "pl": "prawda",
+    "fr": "vérité"
+   },
+   "volvía": {
+    "pl": "wracać",
+    "fr": "revenir"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    }
   },
   "fr": {
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "bêtise": {
-    "pl": "głupoty",
-    "es": "tontería"
+    "pl": "głupota, bzdura",
+    "es": "tontería, bobada"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
    },
    "compte": {
-    "pl": "konto",
-    "es": "cuenta"
+    "pl": "liczyć, rachunek",
+    "es": "contar, cuenta"
+   },
+   "croyait": {
+    "pl": "wierzyć, uważać",
+    "es": "creer"
+   },
+   "danger": {
+    "pl": "niebezpieczeństwo",
+    "es": "peligro"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "erreur": {
+    "pl": "błąd, pomyłka",
+    "es": "error"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'erreur": {
+    "pl": "błąd, pomyłka",
+    "es": "el error"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "personne": {
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
+   },
+   "problème": {
+    "pl": "problem, kłopot",
+    "es": "problema"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "rend": {
-    "pl": "oddaje",
-    "es": "devuelve"
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendent": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendiez": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendit": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendrait": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendre": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendrons": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rends": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
+   },
+   "rendu": {
+    "pl": "zdawać sobie sprawę (z) (se rendre compte de)",
+    "es": "darse cuenta de (se rendre compte de)"
    },
    "rougit": {
-    "pl": "rumieni się",
-    "es": "se pone roja"
+    "pl": "czerwienić się",
+    "es": "sonrojarse, enrojecer"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "s'est": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
+   },
+   "s'étaient": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
+   },
+   "seriez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
    },
    "sophie": {
     "pl": "Sophie (imię)",
     "es": "Sophie (nombre)"
+   },
+   "soudain": {
+    "pl": "nagle, znienacka",
+    "es": "de repente, de pronto"
+   },
+   "suite": {
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "valeur": {
+    "pl": "wartość",
+    "es": "valor"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vide": {
+    "pl": "pusty, pusta",
+    "es": "vacío, vacía"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "vérité": {
+    "pl": "prawda",
+    "es": "verdad"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -592,14 +1402,73 @@
    "am realising": "en/tts/14095dfb9ad7.m4a",
    "are realising": "en/tts/8afb95886729.m4a",
    "is realising": "en/tts/648b70f8ab91.m4a",
+   "They had realised the truth before the meeting.": "en/tts/208bca5705b4.m4a",
+   "Suddenly she realised that the house was empty.": "en/tts/7dbcbf96c8d6.m4a",
+   "You were realising the problem all the time.": "en/tts/b3c8fd5a6913.m4a",
+   "He realised his mistake yesterday.": "en/tts/e16caac0f5ca.m4a",
+   "We have never realised the danger.": "en/tts/f60a28ccf196.m4a",
+   "I realise that it is late.": "en/tts/7a51a701a885.m4a",
+   "He is realising his mistake right now.": "en/tts/608980b19aca.m4a",
+   "You are going to realise the truth soon.": "en/tts/976e04650bd4.m4a",
+   "We will realise the value of time.": "en/tts/1a4fa8b13f2f.m4a",
+   "He would realise it quickly.": "en/tts/558f2abc07f6.m4a",
+   "You would have realised the mistake.": "en/tts/6f30056ab041.m4a",
+   "I want them to realise it.": "en/tts/57b44a35d0ef.m4a",
+   "Nobody believed that I would realise it so quickly.": "en/tts/96d7ca18930b.m4a",
    "Sophie realises her silliness and blushes a lot.": "en/tts/788b41a8776c.m4a",
    "blushes": "en/tts/fbb5e210c6f3.m4a",
+   "realising": "en/tts/c6a480142056.m4a",
    "silliness": "en/tts/ec40dfe7c379.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believed": "en/tts/a6f57983214a.m4a",
+   "danger": "en/tts/d40edfbe44cb.m4a",
+   "empty": "en/tts/fa91f4128a0b.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
-   "sophie": "en/tts/957d70d7a16b.m4a"
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "mistake": "en/tts/27a8be3d3d54.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "nobody": "en/tts/da8cb609b189.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "problem": "en/tts/4c8ee5ac5afb.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "sophie": "en/tts/957d70d7a16b.m4a",
+   "suddenly": "en/tts/8ce319f6e838.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "truth": "en/tts/d20825b011bd.m4a",
+   "value": "en/tts/36efe375b90c.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "darse cuenta de": "es/tts/355f0b26ed5b.m4a",
@@ -675,17 +1544,85 @@
    "nos diéramos cuenta": "es/tts/45f2508aa609.m4a",
    "os dierais cuenta": "es/tts/1cf78fb51133.m4a",
    "se dieran cuenta": "es/tts/8644821721e5.m4a",
+   "Se habían dado cuenta de la verdad antes de la reunión.": "es/tts/9004829a84e0.m4a",
+   "De repente, se dio cuenta de que la casa estaba vacía.": "es/tts/649128d0ef1d.m4a",
+   "Todo el tiempo os dabais cuenta del problema.": "es/tts/d16612c9648e.m4a",
+   "Ayer se dio cuenta de su error.": "es/tts/98c23a9afe5a.m4a",
+   "Nunca nos hemos dado cuenta del peligro.": "es/tts/25833df61af1.m4a",
+   "Me doy cuenta de que es tarde.": "es/tts/a3948493677b.m4a",
+   "Ahora mismo se está dando cuenta de su error.": "es/tts/829c28d16baf.m4a",
+   "Vas a darte cuenta de la verdad pronto.": "es/tts/4a7f51e9a4b0.m4a",
+   "Nos daremos cuenta del valor del tiempo.": "es/tts/199723d1c3ea.m4a",
+   "Se daría cuenta enseguida.": "es/tts/2c3aafc07733.m4a",
+   "Os habríais dado cuenta del error.": "es/tts/7ce1f8f6aa7f.m4a",
+   "Quiero que se den cuenta de eso.": "es/tts/1b6b61e2ce48.m4a",
+   "Nadie creía que me diera cuenta tan rápido.": "es/tts/79ac66b210b6.m4a",
+   "Volvía a casa cuando se dio cuenta de que su bolsillo estaba vacío.": "es/tts/dc5ef712a7ec.m4a",
    "Sophie se da cuenta de su tontería y se pone muy roja.": "es/tts/bec04f508e72.m4a",
    "tontería": "es/tts/ffd1a637963d.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bolsillo": "es/tts/6ad57072bd13.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "cuenta": "es/tts/ae3c1ed60207.m4a",
    "da": "es/tts/bba2dbd5f8f8.m4a",
+   "dabais": "es/tts/0ee6a7020830.m4a",
+   "dado": "es/tts/8f4c46b82f0e.m4a",
+   "dando": "es/tts/697f5207812f.m4a",
+   "daremos": "es/tts/92b072df6345.m4a",
+   "darte": "es/tts/2c9126270676.m4a",
+   "daría": "es/tts/eacb9a662043.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "den": "es/tts/39672b3be69c.m4a",
+   "diera": "es/tts/fc1c1b2f8ad3.m4a",
+   "dio": "es/tts/5de266bca4c1.m4a",
+   "doy": "es/tts/60e47e0b4a3e.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "enseguida": "es/tts/970582973cd6.m4a",
+   "error": "es/tts/b44a32de94de.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
    "muy": "es/tts/14510ea18f9b.m4a",
+   "nadie": "es/tts/13b44cc03efd.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "peligro": "es/tts/b21ac8636d70.m4a",
    "pone": "es/tts/c6cd6c6f7e1d.m4a",
+   "problema": "es/tts/bffe90f13efb.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "repente": "es/tts/3e3dd0862268.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
    "roja": "es/tts/82e61d30cc95.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "sophie": "es/tts/1b5ec8c66cbe.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "vacía": "es/tts/aec19f63ee68.m4a",
+   "vacío": "es/tts/9fa580b42364.m4a",
+   "valor": "es/tts/697f4b276c32.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "verdad": "es/tts/2c551d3e8e8f.m4a",
+   "volvía": "es/tts/79e5418ed973.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
@@ -759,17 +1696,90 @@
    "nous soyons rendu compte": "fr/tts/2509c0507c0f.m4a",
    "vous soyez rendu compte": "fr/tts/586bd6e986f1.m4a",
    "se soient rendu compte": "fr/tts/9e6db8f859dc.m4a",
+   "Ils s'étaient rendu compte de la vérité avant la réunion.": "fr/tts/de5ddea28d5b.m4a",
+   "Soudain, elle se rendit compte que la maison était vide.": "fr/tts/494283ff5625.m4a",
+   "Tout le temps, vous vous rendiez compte du problème.": "fr/tts/126406dd414e.m4a",
+   "Hier, il s'est rendu compte de son erreur.": "fr/tts/86ccd538f027.m4a",
+   "Nous ne nous sommes jamais rendu compte du danger.": "fr/tts/aafae4c9da18.m4a",
+   "Je me rends compte qu'il est tard.": "fr/tts/b2a34e9d7ad1.m4a",
+   "En ce moment, il se rend compte de son erreur.": "fr/tts/b3ea90bcfd69.m4a",
+   "Tu vas te rendre compte de la vérité bientôt.": "fr/tts/5838d631c5c0.m4a",
+   "Nous nous rendrons compte de la valeur du temps.": "fr/tts/84dd0394f8e9.m4a",
+   "Il se rendrait compte tout de suite.": "fr/tts/38babec3aaaf.m4a",
+   "Vous vous seriez rendu compte de l'erreur.": "fr/tts/c933c71cd89b.m4a",
+   "Je veux qu'ils se rendent compte de cela.": "fr/tts/7d9a4995811e.m4a",
+   "Personne ne croyait que je me sois rendu compte si vite.": "fr/tts/ec1f672b0a07.m4a",
    "Sophie se rend compte de sa bêtise et rougit beaucoup.": "fr/tts/496a4d06d21c.m4a",
-   "beaucoup": "fr/tts/412b59b3bfae.m4a",
    "bêtise": "fr/tts/2a8aad276027.m4a",
-   "compte": "fr/tts/4f2dbd887190.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
-   "rend": "fr/tts/18cba291760e.m4a",
    "rougit": "fr/tts/350740848aeb.m4a",
+   "valeur": "fr/tts/d03a64f7d383.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "compte": "fr/tts/4f2dbd887190.m4a",
+   "croyait": "fr/tts/3d6fccc5cad4.m4a",
+   "danger": "fr/tts/b287b5474d03.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "erreur": "fr/tts/c3947c2d32d1.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'erreur": "fr/tts/f7a703d05f02.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "problème": "fr/tts/591496a9566d.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rend": "fr/tts/18cba291760e.m4a",
+   "rendent": "fr/tts/20e229a20be3.m4a",
+   "rendiez": "fr/tts/8f18db3df0be.m4a",
+   "rendit": "fr/tts/cb760547e584.m4a",
+   "rendrait": "fr/tts/9c3458790a28.m4a",
+   "rendre": "fr/tts/17046fe2dcde.m4a",
+   "rendrons": "fr/tts/b80d54e4f1e5.m4a",
+   "rends": "fr/tts/83deff13fb93.m4a",
+   "rendu": "fr/tts/8cbdb9962a2e.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
-   "sophie": "fr/tts/4ef58d831156.m4a"
+   "seriez": "fr/tts/452390de61a9.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sophie": "fr/tts/4ef58d831156.m4a",
+   "soudain": "fr/tts/87a2154d6623.m4a",
+   "suite": "fr/tts/2d33b7180149.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vide": "fr/tts/044d6fabe49a.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vérité": "fr/tts/db345dbf4fb4.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

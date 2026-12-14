@@ -422,8 +422,14 @@
    "es": "Senté al rey en la silla más alta.",
    "fr": "J'assis le roi sur la chaise la plus haute."
   },
+  "IMPF": {
+   "pl": "Sadzałam gości cały wieczór.",
+   "en": "I was seating the guests all evening.",
+   "es": "Sentaba a los invitados toda la noche.",
+   "fr": "J'assoyais les invités toute la soirée."
+  },
   "PAST": {
-   "pl": "Wczoraj sadzał dzieci w klasie.",
+   "pl": "Wczoraj posadził dzieci w klasie.",
    "en": "He seated the children in the classroom yesterday.",
    "es": "Ayer sentó a los niños en la clase.",
    "fr": "Hier, il a assis les enfants en classe."
@@ -447,16 +453,40 @@
    "fr": "Tu es en train d'asseoir la grand-mère à table."
   },
   "NEAR": {
-   "pl": "Zaraz posadzę babć przy stole.",
+   "pl": "Zaraz posadzę babcię przy stole.",
    "en": "I am going to seat grandma at the table soon.",
    "es": "Voy a sentar a la abuela a la mesa.",
    "fr": "Je vais asseoir la grand-mère à table."
+  },
+  "FUT": {
+   "pl": "Posadzisz gości przy tym stole?",
+   "en": "Will you seat the guests at this table?",
+   "es": "¿Sentarás a los invitados en esta mesa?",
+   "fr": "Assoiras-tu les invités à cette table ?"
+  },
+  "COND": {
+   "pl": "Posadziłby nas bliżej okna.",
+   "en": "He would seat us near the window.",
+   "es": "Nos sentaría cerca de la ventana.",
+   "fr": "Il nous assoirait près de la fenêtre."
   },
   "COND2": {
    "pl": "On posadziłby babcię, gdyby miał więcej krzeseł.",
    "en": "He would have seated grandma if he had more chairs.",
    "es": "Él habría sentado a la abuela si tuviera más sillas.",
    "fr": "Il aurait assis la grand-mère s'il avait eu plus de chaises."
+  },
+  "SUBJ": {
+   "pl": "Trzeba, żebyśmy posadzili gości wygodnie.",
+   "en": "It is necessary that we seat the guests comfortably.",
+   "es": "Es necesario que sentemos a los invitados cómodamente.",
+   "fr": "Il faut que nous assoyions les invités confortablement."
+  },
+  "SUBJ2": {
+   "pl": "Nie spodziewałem się, że posadzicie dzieci tutaj.",
+   "en": "I did not expect that you would seat the children here.",
+   "es": "No pensaba que sentarais a los niños aquí.",
+   "fr": "Je ne pensais pas que vous ayez assis les enfants ici."
   }
  },
  "more": {
@@ -496,6 +526,13 @@
    ]
   },
   "fr": {
+   "LIT": [
+    {
+     "fr": "Le grand soir, tous les parents étaient assis dans la salle de l'école.",
+     "pl": "W wielki wieczór wszyscy rodzice siedzieli na sali szkolnej.",
+     "es": "En la gran noche, todos los padres estaban sentados en el salón del colegio."
+    }
+   ],
    "PAST": [
     {
      "pl": "Dziś już posadziliśmy wszystkich gości.",
@@ -503,20 +540,27 @@
      "es": "Hoy ya hemos sentado a todos los invitados.",
      "fr": "Aujourd'hui, nous avons déjà assis tous les invités."
     }
+   ],
+   "PRES": [
+    {
+     "fr": "Le monsieur l'assoit à une petite table.",
+     "pl": "Pan sadza ją przy małym stoliku.",
+     "es": "El señor la sienta a una mesa pequeña."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -524,49 +568,74 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "chair": {
     "pl": "krzesło",
     "es": "silla",
     "fr": "chaise"
    },
+   "chairs": {
+    "pl": "krzesła",
+    "es": "sillas",
+    "fr": "chaises"
+   },
    "children": {
     "pl": "dzieci",
-    "es": "niños",
+    "es": "niños, hijos",
     "fr": "enfants"
    },
    "classroom": {
-    "pl": "sala klasowa",
+    "pl": "sala klasyczna, klasa",
     "es": "aula",
     "fr": "salle de classe"
    },
+   "comfortably": {
+    "pl": "wygodnie",
+    "es": "cómodamente",
+    "fr": "confortablement"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "expect": {
+    "pl": "oczekiwać, spodziewać się",
+    "es": "esperar",
+    "fr": "attendre, s'attendre à"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandma": {
     "pl": "babcia",
     "es": "abuela",
-    "fr": "grand-mère"
+    "fr": "mamie, grand-mère"
    },
    "guests": {
     "pl": "goście",
@@ -574,14 +643,14 @@
     "fr": "invités"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -590,8 +659,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "here": {
+    "pl": "tu, tutaj",
+    "es": "aquí",
+    "fr": "ici"
    },
    "i": {
     "pl": "ja",
@@ -599,14 +673,24 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "king": {
     "pl": "król",
@@ -614,7 +698,7 @@
     "fr": "roi"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
@@ -624,9 +708,19 @@
     "fr": "plus"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
+   },
+   "necessary": {
+    "pl": "konieczny, potrzebny",
+    "es": "necesario",
+    "fr": "nécessaire"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
    },
    "now": {
     "pl": "teraz",
@@ -634,19 +728,29 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "seat": {
-    "pl": "miejsce",
-    "es": "asiento",
-    "fr": "siège"
+    "pl": "sadzać",
+    "es": "sentar",
+    "fr": "asseoir"
+   },
+   "seated": {
+    "pl": "sadzać",
+    "es": "sentar",
+    "fr": "asseoir"
+   },
+   "seating": {
+    "pl": "sadzać",
+    "es": "sentar",
+    "fr": "asseoir"
    },
    "seats": {
-    "pl": "sadza",
-    "es": "sienta",
-    "fr": "assoit (fait s'asseoir)"
+    "pl": "sadzać",
+    "es": "sentar",
+    "fr": "asseoir"
    },
    "small": {
     "pl": "mały",
@@ -654,39 +758,59 @@
     "fr": "petit"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
    "tallest": {
-    "pl": "najwyższej",
+    "pl": "najwyższy",
     "es": "el más alto",
     "fr": "le plus haut"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -698,15 +822,20 @@
     "es": "cuando",
     "fr": "quand"
    },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
    "window": {
     "pl": "okno",
     "es": "ventana",
     "fr": "fenêtre"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -714,200 +843,336 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abuela": {
     "pl": "babcia",
     "fr": "grand-mère"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "alta": {
     "pl": "wysoka",
-    "fr": "haute"
+    "fr": "haute, élevée"
+   },
+   "aquí": {
+    "pl": "tu, tutaj",
+    "fr": "ici"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
+   "cerca": {
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
+   },
    "clase": {
-    "pl": "klasa",
-    "fr": "classe"
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "cómodamente": {
+    "pl": "wygodnie",
+    "fr": "confortablement"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "invitados": {
-    "pl": "goście",
+    "pl": "goście, zaproszeni",
     "fr": "invités"
    },
    "junto": {
-    "pl": "obok (junto a)",
-    "fr": "à côté (junto a)"
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mesa": {
     "pl": "stół",
     "fr": "table"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "necesario": {
+    "pl": "potrzebny, konieczny",
+    "fr": "nécessaire"
    },
    "niños": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "pensaba": {
+    "pl": "myśleć, sądzić",
+    "fr": "penser"
    },
    "pequeña": {
     "pl": "mała",
     "fr": "petite"
    },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
    "rey": {
     "pl": "król",
     "fr": "roi"
    },
+   "sentaba": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
    "sentado": {
-    "pl": "siedząc",
-    "fr": "assis"
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentando": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentar": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentarais": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentarás": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentaría": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "sentemos": {
+    "pl": "sadzać",
+    "fr": "asseoir"
+   },
+   "senté": {
+    "pl": "sadzać",
+    "fr": "asseoir"
    },
    "sentó": {
-    "pl": "usiadł",
-    "fr": "s'est assis"
+    "pl": "sadzać",
+    "fr": "asseoir"
    },
    "señor": {
-    "pl": "pan",
-    "fr": "monsieur"
+    "pl": "pan, pan (tytuł)",
+    "fr": "monsieur, seigneur"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "sienta": {
-    "pl": "siada",
-    "fr": "s'assoit"
+    "pl": "sadzać",
+    "fr": "asseoir"
    },
    "siento": {
-    "pl": "czuję (sentirse – czuć się)",
-    "fr": "je me sens (sentirse – se sentir)"
+    "pl": "sadzać",
+    "fr": "asseoir"
    },
    "silla": {
-    "pl": "krzesło",
+    "pl": "krzesło, fotel",
     "fr": "chaise"
    },
+   "sillas": {
+    "pl": "krzesła, foteliki",
+    "fr": "chaises"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "tuviera": {
-    "pl": "miał (tryb łączący)",
-    "fr": "avait (subjonctif imparfait)"
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "ventana": {
     "pl": "okno",
     "fr": "fenêtre"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
+   },
+   "asseoir": {
+    "pl": "sadzać",
+    "es": "sentar"
    },
    "assis": {
-    "pl": "siedząc",
-    "es": "sentado"
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "assoirait": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "assoiras-tu": {
+    "pl": "sadzać, posadzić (ty)",
+    "es": "sentar (tú)"
+   },
+   "assoyions": {
+    "pl": "sadzać",
+    "es": "sentar"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chaise": {
     "pl": "krzesło",
     "es": "silla"
    },
+   "chaises": {
+    "pl": "krzesła",
+    "es": "sillas"
+   },
    "classe": {
-    "pl": "klasa",
-    "es": "clase"
+    "pl": "klasa, lekcja",
+    "es": "clase, aula"
+   },
+   "confortablement": {
+    "pl": "wygodnie, komfortowo",
+    "es": "cómodamente"
+   },
+   "d'asseoir": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "déjà": {
@@ -915,20 +1180,32 @@
     "es": "ya"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "enfants": {
     "pl": "dzieci",
-    "es": "niños"
+    "es": "niños, hijos"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "eu": {
-    "pl": "miała (avoir)",
-    "es": "tuvo (avoir)"
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
+   "faut": {
+    "pl": "trzeba, być koniecznym (il faut)",
+    "es": "hacer falta, ser necesario (il faut)"
    },
    "fenêtre": {
     "pl": "okno",
     "es": "ventana"
+   },
+   "grand": {
+    "pl": "wielki, duży",
+    "es": "grande, gran"
    },
    "grand-mère": {
     "pl": "babcia",
@@ -942,6 +1219,10 @@
     "pl": "wczoraj",
     "es": "ayer"
    },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
    "il": {
     "pl": "on",
     "es": "él"
@@ -954,77 +1235,153 @@
     "pl": "goście",
     "es": "invitados"
    },
+   "j'assis": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "j'assois": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "j'assoyais": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
+   "l'assoit": {
+    "pl": "sadzać",
+    "es": "sentar"
+   },
+   "l'école": {
+    "pl": "szkoła",
+    "es": "la escuela"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "monsieur": {
+    "pl": "pan, mężczyzna",
+    "es": "señor, caballero"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pensais": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "roi": {
     "pl": "król",
     "es": "rey"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
+   "salle": {
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "soirée": {
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
+   },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étaient": {
+    "pl": "być (oni, czas przeszły)",
+    "es": "ser/estar (ellos, pasado)"
    }
   }
  },
@@ -1048,18 +1405,26 @@
    "am seating": "en/tts/a89b98571f47.m4a",
    "are seating": "en/tts/059786678c26.m4a",
    "is seating": "en/tts/d27b7eff5937.m4a",
-   "The man seats her at a small table.": "en/tts/b5f66cef27bc.m4a",
-   "chair": "en/tts/d4548c9101df.m4a",
-   "classroom": "en/tts/1a03464e40f0.m4a",
-   "tallest": "en/tts/d4477eac5ea4.m4a",
    "When we arrived, they had already seated all the guests.": "en/tts/414bb481d972.m4a",
    "I seated the king on the tallest chair.": "en/tts/3a10d8822ecc.m4a",
+   "I was seating the guests all evening.": "en/tts/8dae5d125106.m4a",
    "He seated the children in the classroom yesterday.": "en/tts/fab295a70d04.m4a",
    "We have already seated all the guests today.": "en/tts/111a74796bb8.m4a",
    "I seat the guests near the window.": "en/tts/28d8869dc052.m4a",
    "You are seating grandma at the table now.": "en/tts/879ea5e817e5.m4a",
    "I am going to seat grandma at the table soon.": "en/tts/0bc84a82a332.m4a",
+   "Will you seat the guests at this table?": "en/tts/3d4a28a15835.m4a",
+   "He would seat us near the window.": "en/tts/543ebbd2f29c.m4a",
    "He would have seated grandma if he had more chairs.": "en/tts/e8f4abb21b1e.m4a",
+   "It is necessary that we seat the guests comfortably.": "en/tts/4a529817aaeb.m4a",
+   "I did not expect that you would seat the children here.": "en/tts/218eceeb344d.m4a",
+   "The man seats her at a small table.": "en/tts/b5f66cef27bc.m4a",
+   "chair": "en/tts/d4548c9101df.m4a",
+   "chairs": "en/tts/75acb43770f7.m4a",
+   "classroom": "en/tts/1a03464e40f0.m4a",
+   "comfortably": "en/tts/165a4c110dc8.m4a",
+   "seating": "en/tts/7f013c6c3dfb.m4a",
+   "tallest": "en/tts/d4477eac5ea4.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
@@ -1068,6 +1433,9 @@
    "arrived": "en/tts/08b2246d7343.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "children": "en/tts/2f44d8409353.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "expect": "en/tts/b3283fdaa7aa.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "grandma": "en/tts/3faaa3f43861.m4a",
    "guests": "en/tts/000daf4c58dd.m4a",
@@ -1075,24 +1443,34 @@
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
+   "here": "en/tts/e49f0a9937ad.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "king": "en/tts/bcd10cd93ca0.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "more": "en/tts/d1dabb7a8faa.m4a",
    "near": "en/tts/668b06ab275c.m4a",
+   "necessary": "en/tts/9a0bc164d794.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "small": "en/tts/4f1624312440.m4a",
    "soon": "en/tts/635aee2e4e0e.m4a",
    "table": "en/tts/c30a62b420ec.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
    "window": "en/tts/40a8346d19c8.m4a",
    "would": "en/tts/006058baabf0.m4a",
    "yesterday": "en/tts/3a6b60816e6b.m4a",
@@ -1110,7 +1488,6 @@
    "sentábamos": "es/tts/461f9530e211.m4a",
    "sentabais": "es/tts/8e76de368dd3.m4a",
    "sentaban": "es/tts/5dde985c34c4.m4a",
-   "senté": "es/tts/b3d73cc250d2.m4a",
    "sentaste": "es/tts/c3b483680627.m4a",
    "sentamos": "es/tts/c69f87f36c66.m4a",
    "sentasteis": "es/tts/0faf4675d79e.m4a",
@@ -1153,7 +1530,6 @@
    "habríais sentado": "es/tts/ba880b9d64cc.m4a",
    "habrían sentado": "es/tts/be29b87f9a46.m4a",
    "siente": "es/tts/d82102df779f.m4a",
-   "sientes": "es/tts/4b88b282688f.m4a",
    "sentemos": "es/tts/e9cc3e3f3960.m4a",
    "sentéis": "es/tts/fd3caef25ff2.m4a",
    "sienten": "es/tts/9fbfeb0d52f5.m4a",
@@ -1162,29 +1538,45 @@
    "sentáramos": "es/tts/380b2b9cbdec.m4a",
    "sentarais": "es/tts/7fc3476b96dc.m4a",
    "sentaran": "es/tts/87c3424991be.m4a",
-   "El señor la sienta a una mesa pequeña.": "es/tts/2ebfefc874e0.m4a",
-   "sentado": "es/tts/4a9fae26b2be.m4a",
-   "silla": "es/tts/e606b017d361.m4a",
    "Cuando llegamos, ya habían sentado a todos los invitados.": "es/tts/d8102a2e83d7.m4a",
    "Senté al rey en la silla más alta.": "es/tts/d409d5d1a19a.m4a",
+   "Sentaba a los invitados toda la noche.": "es/tts/3c6be4aa77f8.m4a",
    "Ayer sentó a los niños en la clase.": "es/tts/0ab16ea7312d.m4a",
    "Hoy ya hemos sentado a todos los invitados.": "es/tts/3f58dac54632.m4a",
    "Siento a los invitados junto a la ventana.": "es/tts/7ceae97562ca.m4a",
    "Estás sentando a la abuela a la mesa.": "es/tts/f020cd48b97b.m4a",
    "Voy a sentar a la abuela a la mesa.": "es/tts/989106ff8b99.m4a",
+   "¿Sentarás a los invitados en esta mesa?": "es/tts/64ea1e78a2fa.m4a",
+   "Nos sentaría cerca de la ventana.": "es/tts/2f6add40bf07.m4a",
    "Él habría sentado a la abuela si tuviera más sillas.": "es/tts/4dbb3fac74bc.m4a",
+   "Es necesario que sentemos a los invitados cómodamente.": "es/tts/1165b628696d.m4a",
+   "No pensaba que sentarais a los niños aquí.": "es/tts/8b9873530279.m4a",
+   "El señor la sienta a una mesa pequeña.": "es/tts/2ebfefc874e0.m4a",
+   "cómodamente": "es/tts/c0672a8f4e48.m4a",
+   "sentado": "es/tts/4a9fae26b2be.m4a",
+   "sentando": "es/tts/cebc9412a996.m4a",
+   "silla": "es/tts/e606b017d361.m4a",
+   "sillas": "es/tts/f29e3abcee7e.m4a",
+   "senté": "es/tts/b3d73cc250d2.m4a",
    "sentó": "es/tts/28fea41f66d9.m4a",
    "sentaron": "es/tts/483233f92efa.m4a",
    "siento": "es/tts/770ce5132803.m4a",
+   "sientes": "es/tts/4b88b282688f.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "alta": "es/tts/ee16cfe90169.m4a",
+   "aquí": "es/tts/c279256f977c.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
    "clase": "es/tts/d399c32c62d7.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1192,14 +1584,22 @@
    "invitados": "es/tts/5e1a16cc2562.m4a",
    "junto": "es/tts/91895991dffa.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
    "más": "es/tts/b570fad831cb.m4a",
+   "necesario": "es/tts/5c26a92b71c4.m4a",
    "niños": "es/tts/c2c331220f78.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "pensaba": "es/tts/7049c42b6894.m4a",
    "pequeña": "es/tts/ab5a6aa54002.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
    "señor": "es/tts/e44d3c9fbd80.m4a",
    "si": "es/tts/daede5ff506e.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
    "tuviera": "es/tts/56596e86fc44.m4a",
    "una": "es/tts/1d958126de4a.m4a",
@@ -1215,7 +1615,6 @@
    "avions assis": "fr/tts/e5e403628123.m4a",
    "aviez assis": "fr/tts/8224724ca50b.m4a",
    "avaient assis": "fr/tts/af3d6dc8b2ef.m4a",
-   "assis": "fr/tts/e538ca5052be.m4a",
    "assit": "fr/tts/c9757eb5d60b.m4a",
    "assîmes": "fr/tts/d41cc2aa06db.m4a",
    "assîtes": "fr/tts/50a487c4261b.m4a",
@@ -1271,7 +1670,92 @@
    "ait assis": "fr/tts/de95c5fe6ba3.m4a",
    "ayons assis": "fr/tts/2f8e7df04ff4.m4a",
    "ayez assis": "fr/tts/1aedb0733927.m4a",
-   "aient assis": "fr/tts/870479e734e0.m4a"
+   "aient assis": "fr/tts/870479e734e0.m4a",
+   "Quand nous sommes arrivés, ils avaient déjà assis tous les invités.": "fr/tts/05b34dd80667.m4a",
+   "J'assis le roi sur la chaise la plus haute.": "fr/tts/ff6eedb2f7cf.m4a",
+   "J'assoyais les invités toute la soirée.": "fr/tts/0e4f9863304d.m4a",
+   "Hier, il a assis les enfants en classe.": "fr/tts/8af03fe93266.m4a",
+   "Aujourd'hui, nous avons déjà assis tous les invités.": "fr/tts/013de85d8c1d.m4a",
+   "J'assois les invités près de la fenêtre.": "fr/tts/5e4a706d51f1.m4a",
+   "Tu es en train d'asseoir la grand-mère à table.": "fr/tts/bd8b6fe9563d.m4a",
+   "Je vais asseoir la grand-mère à table.": "fr/tts/a8eba70f22ab.m4a",
+   "Assoiras-tu les invités à cette table ?": "fr/tts/c41311b882ee.m4a",
+   "Il nous assoirait près de la fenêtre.": "fr/tts/49d1ebde012c.m4a",
+   "Il aurait assis la grand-mère s'il avait eu plus de chaises.": "fr/tts/2960cdf6559e.m4a",
+   "Il faut que nous assoyions les invités confortablement.": "fr/tts/bf5453d8725e.m4a",
+   "Je ne pensais pas que vous ayez assis les enfants ici.": "fr/tts/86e3082ae45b.m4a",
+   "Le grand soir, tous les parents étaient assis dans la salle de l'école.": "fr/tts/aa35a9db0111.m4a",
+   "Le monsieur l'assoit à une petite table.": "fr/tts/3739233e93be.m4a",
+   "assoiras-tu": "fr/tts/d46290c42f2c.m4a",
+   "chaise": "fr/tts/873ecd8ba5f5.m4a",
+   "chaises": "fr/tts/b367080032da.m4a",
+   "confortablement": "fr/tts/15eb86e5c498.m4a",
+   "d'asseoir": "fr/tts/71699eb77f3d.m4a",
+   "j'assis": "fr/tts/871ce92c1050.m4a",
+   "j'assois": "fr/tts/9c22155c4575.m4a",
+   "j'assoyais": "fr/tts/47737ebd27db.m4a",
+   "l'assoit": "fr/tts/f138b573fa76.m4a",
+   "assis": "fr/tts/e538ca5052be.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "classe": "fr/tts/6ae170261741.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "faut": "fr/tts/d00378e3be83.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "haute": "fr/tts/7e371ce9a84f.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'école": "fr/tts/4af104fe575d.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "monsieur": "fr/tts/66bbe1f4b051.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pensais": "fr/tts/aa3d8bfd2518.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étaient": "fr/tts/3316b47c2f40.m4a"
   }
  }
 }

@@ -385,9 +385,91 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Bilet kosztował mniej przed podwyżką.",
+   "en": "The ticket had cost less before the increase.",
+   "es": "El billete había costado menos antes de la subida.",
+   "fr": "Le billet avait coûté moins avant la hausse."
+  },
+  "LIT": {
+   "pl": "Statek kosztował tysiąc złotych monet.",
+   "en": "The ship cost a thousand gold coins.",
+   "es": "El barco costó mil monedas de oro.",
+   "fr": "Le bateau coûta mille pièces d'or."
+  },
+  "IMPF": {
+   "pl": "Kiedyś samochody kosztowały mniej.",
+   "en": "Cars cost less in the past.",
+   "es": "Los coches costaban menos antes.",
+   "fr": "Les voitures coûtaient moins avant."
+  },
+  "PAST": {
+   "pl": "Wczoraj bilet kosztował pięć euro.",
+   "en": "Yesterday the ticket cost five euros.",
+   "es": "Ayer el billete costó cinco euros.",
+   "fr": "Hier le billet a coûté cinq euros."
+  },
+  "PERF": {
+   "pl": "Ta podróż kosztowała nas za dużo.",
+   "en": "This trip has cost us too much money.",
+   "es": "Este viaje nos ha costado demasiado dinero.",
+   "fr": "Ce voyage nous a coûté trop d'argent."
+  },
+  "PRES": {
+   "pl": "Ten telefon kosztuje dużo pieniędzy.",
+   "en": "This phone costs a lot of money.",
+   "es": "Este móvil cuesta mucho dinero.",
+   "fr": "Ce téléphone coûte beaucoup d'argent."
+  },
+  "NEAR": {
+   "pl": "Ta naprawa będzie kosztować mnóstwo.",
+   "en": "This repair is going to cost a lot.",
+   "es": "Esta reparación va a costar mucho.",
+   "fr": "Cette réparation va coûter très cher."
+  },
+  "FUT": {
+   "pl": "Nowy samochód będzie kosztował trzydzieści tysięcy.",
+   "en": "The new car will cost thirty thousand.",
+   "es": "El coche nuevo costará treinta mil.",
+   "fr": "La voiture neuve coûtera trente mille."
+  },
+  "COND": {
+   "pl": "Taki dom kosztowałby ponad milion.",
+   "en": "Such a house would cost over a million.",
+   "es": "Una casa así costaría más de un millón.",
+   "fr": "Une telle maison coûterait plus d'un million."
+  },
+  "COND2": {
+   "pl": "Wyjazd kosztowałby mniej ze zniżką.",
+   "en": "The trip would have cost less with a discount.",
+   "es": "El viaje habría costado menos con un descuento.",
+   "fr": "Le voyage aurait coûté moins avec une réduction."
+  },
+  "SUBJ": {
+   "pl": "Niewiarygodne, że ten bilet tyle kosztuje.",
+   "en": "It is incredible that the ticket costs so much.",
+   "es": "Es increíble que el billete cueste tanto.",
+   "fr": "C'est incroyable que le billet coûte autant."
+  },
+  "SUBJ2": {
+   "pl": "Nie myślałem, że ta książka tyle kosztowała.",
+   "en": "I did not think that the book cost so much.",
+   "es": "No creía que el libro costara tanto dinero.",
+   "fr": "Je ne pensais pas que le livre ait coûté si cher."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Statek kosztował tysiąc złotych monet.",
+     "en": "The ship cost a thousand gold coins.",
+     "es": "El barco costó mil monedas de oro.",
+     "fr": "Le bateau coûta mille pièces d'or."
+    }
+   ]
+  },
   "es": {
    "IMPF": [
     {
@@ -398,9 +480,20 @@
    ],
    "PAST": [
     {
+     "pl": "Statek kosztował tysiąc złotych monet.",
+     "en": "The ship cost a thousand gold coins.",
+     "es": "El barco costó mil monedas de oro.",
+     "fr": "Le bateau coûta mille pièces d'or."
+    },
+    {
      "es": "La entrada costó menos de diez euros.",
      "pl": "Bilet kosztował mniej niż dziesięć euro.",
      "fr": "L'entrée coûtait moins de dix euros."
+    },
+    {
+     "es": "Intentó un salto difícil, pero su negligencia le costó una rodilla raspada.",
+     "pl": "Spróbowała trudnego skoku, ale jej nieostrożność zakończyła się otartym kolanem.",
+     "fr": "Elle a essayé un saut difficile, mais sa négligence lui a coûté un genou écorché."
     }
    ],
    "PRES": [
@@ -434,6 +527,14 @@
      "es": "La afiliación resultaba un poco cara, pero pagó sin vacilar."
     }
    ],
+   "PAST": [
+    {
+     "pl": "Ta podróż kosztowała nas za dużo.",
+     "en": "This trip has cost us too much money.",
+     "es": "Este viaje nos ha costado demasiado dinero.",
+     "fr": "Ce voyage nous a coûté trop d'argent."
+    }
+   ],
    "PRES": [
     {
      "fr": "Elle demande combien ça coûte.",
@@ -444,125 +545,708 @@
   }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche, auto",
+    "fr": "voiture"
+   },
+   "cars": {
+    "pl": "samochody",
+    "es": "coches, autos",
+    "fr": "voitures"
+   },
+   "coins": {
+    "pl": "monety",
+    "es": "monedas",
+    "fr": "pièces (de monnaie)"
+   },
+   "cost": {
+    "pl": "kosztować",
+    "es": "costar",
+    "fr": "coûter"
+   },
+   "costs": {
+    "pl": "kosztować",
+    "es": "costar",
+    "fr": "coûter"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "discount": {
+    "pl": "rabat, zniżka",
+    "es": "descuento",
+    "fr": "remise, réduction"
+   },
+   "euros": {
+    "pl": "euro",
+    "es": "euros",
+    "fr": "euros"
+   },
+   "five": {
+    "pl": "pięć",
+    "es": "cinco",
+    "fr": "cinq"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "gold": {
+    "pl": "złoto, złoty",
+    "es": "oro, de oro",
+    "fr": "or, en or"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "increase": {
+    "pl": "wzrost, podwyżka",
+    "es": "aumento, subida",
+    "fr": "augmentation, hausse"
+   },
+   "incredible": {
+    "pl": "niesamowity, niewiarygodny",
+    "es": "increíble",
+    "fr": "incroyable"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "less": {
+    "pl": "mniej",
+    "es": "menos",
+    "fr": "moins"
+   },
+   "lot": {
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
+   },
+   "million": {
+    "pl": "milion",
+    "es": "millón",
+    "fr": "million"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   },
+   "much": {
+    "pl": "dużo, wiele",
+    "es": "mucho",
+    "fr": "beaucoup, tant"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "of": {
+    "pl": "od, z (przyimek)",
+    "es": "de",
+    "fr": "de"
+   },
+   "over": {
+    "pl": "ponad, powyżej",
+    "es": "más de, por encima de",
+    "fr": "plus de, au-dessus de"
+   },
+   "past": {
+    "pl": "przeszłość, miniony",
+    "es": "pasado",
+    "fr": "passé"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "repair": {
+    "pl": "naprawa, naprawiać",
+    "es": "reparación, reparar",
+    "fr": "réparation, réparer"
+   },
+   "ship": {
+    "pl": "statek",
+    "es": "barco, nave",
+    "fr": "navire, bateau"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "such": {
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "think": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
+   },
+   "thirty": {
+    "pl": "trzydzieści",
+    "es": "treinta",
+    "fr": "trente"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "thousand": {
+    "pl": "tysiąc",
+    "es": "mil",
+    "fr": "mille"
+   },
+   "ticket": {
+    "pl": "bilet",
+    "es": "billete, entrada",
+    "fr": "billet, ticket"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "trip": {
+    "pl": "podróż, wycieczka",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   }
+  },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "barco": {
+    "pl": "statek, okręt",
+    "fr": "bateau, navire"
+   },
    "bastante": {
-    "pl": "dość",
-    "fr": "assez"
+    "pl": "dość, całkiem",
+    "fr": "assez, assez de"
+   },
+   "billete": {
+    "pl": "bilet",
+    "fr": "billet"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cinco": {
+    "pl": "pięć",
+    "fr": "cinq"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "coches": {
+    "pl": "samochody",
+    "fr": "voitures"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
    },
    "costaba": {
-    "pl": "kosztował",
-    "fr": "coûtait"
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costaban": {
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costado": {
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costar": {
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costara": {
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costará": {
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "costaría": {
+    "pl": "kosztować",
+    "fr": "coûter"
    },
    "costó": {
-    "pl": "kosztował",
-    "fr": "a coûté"
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "cuesta": {
-    "pl": "kosztuje",
-    "fr": "coûte"
+    "pl": "kosztować",
+    "fr": "coûter"
+   },
+   "cueste": {
+    "pl": "kosztować",
+    "fr": "coûter"
    },
    "cuánto": {
-    "pl": "jak bardzo",
-    "fr": "à quel point"
+    "pl": "ile",
+    "fr": "combien"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
+   },
+   "demasiado": {
+    "pl": "zbyt, za bardzo",
+    "fr": "trop"
+   },
+   "descuento": {
+    "pl": "rabat, zniżka",
+    "fr": "remise, réduction"
    },
    "diez": {
     "pl": "dziesięć",
     "fr": "dix"
+   },
+   "difícil": {
+    "pl": "trudny",
+    "fr": "difficile"
    },
    "dinero": {
     "pl": "pieniądze",
     "fr": "argent"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "entrada": {
-    "pl": "wejście",
+    "pl": "wejście, wstęp",
     "fr": "entrée"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
    },
    "especial": {
-    "pl": "specjalny",
-    "fr": "spécial"
+    "pl": "specjalny, wyjątkowy",
+    "fr": "spécial, particulier"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "euros": {
     "pl": "euro",
     "fr": "euros"
    },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "increíble": {
+    "pl": "niesamowity, niewiarygodny",
+    "fr": "incroyable"
+   },
+   "intentó": {
+    "pl": "próbować, próbować zrobić",
+    "fr": "essayer, tenter"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "menos": {
     "pl": "mniej",
     "fr": "moins"
    },
+   "mil": {
+    "pl": "tysiąc",
+    "fr": "mille"
+   },
+   "millón": {
+    "pl": "milion",
+    "fr": "million"
+   },
+   "monedas": {
+    "pl": "monety",
+    "fr": "pièces, monnaies"
+   },
+   "mucho": {
+    "pl": "dużo, wiele",
+    "fr": "beaucoup"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "móvil": {
+    "pl": "telefon komórkowy, komórka",
+    "fr": "portable"
+   },
+   "negligencia": {
+    "pl": "nieostrożność",
+    "fr": "négligence, manque de prudence"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "oro": {
+    "pl": "złoto",
+    "fr": "or"
+   },
    "paul": {
     "pl": "Paul (imię)",
     "fr": "Paul (prénom)"
    },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
    "pregunta": {
-    "pl": "pyta",
-    "fr": "demande"
+    "pl": "pytanie",
+    "fr": "question"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "raspada": {
+    "pl": "otarta, podrapana",
+    "fr": "écorché(e)"
+   },
+   "reparación": {
+    "pl": "naprawa",
+    "fr": "réparation"
+   },
+   "rodilla": {
+    "pl": "kolano",
+    "fr": "genou"
+   },
+   "salto": {
+    "pl": "skakać",
+    "fr": "sauter"
    },
    "sello": {
-    "pl": "znaczek",
-    "fr": "timbre"
+    "pl": "znaczek, pieczęć",
+    "fr": "timbre, sceau"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "subida": {
+    "pl": "wzrost, podwyżka",
+    "fr": "hausse, augmentation"
+   },
+   "tanto": {
+    "pl": "tyle, tak bardzo",
+    "fr": "tant, autant"
+   },
+   "treinta": {
+    "pl": "trzydzieści",
+    "fr": "trente"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "viaje": {
+    "pl": "podróż, wyjazd",
+    "fr": "voyage"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "autant": {
+    "pl": "tyle, tak bardzo",
+    "es": "tanto"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "bateau": {
+    "pl": "statek, łódź",
+    "es": "barco, bote"
    },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
+   },
+   "billet": {
+    "pl": "bilet",
+    "es": "billete"
+   },
+   "c'est": {
+    "pl": "to jest, to",
+    "es": "es, esto es"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "cher": {
-    "pl": "drogo",
+    "pl": "drogi, kosztowny",
     "es": "caro"
    },
+   "cinq": {
+    "pl": "pięć",
+    "es": "cinco"
+   },
    "combien": {
-    "pl": "jak bardzo",
+    "pl": "ile",
     "es": "cuánto"
    },
+   "coûta": {
+    "pl": "kosztować",
+    "es": "costar"
+   },
+   "coûtaient": {
+    "pl": "kosztować",
+    "es": "costar"
+   },
    "coûtait": {
-    "pl": "kosztował",
-    "es": "costaba"
+    "pl": "kosztować",
+    "es": "costar"
    },
    "coûte": {
-    "pl": "kosztuje (coûter)",
-    "es": "cuesta (coûter)"
+    "pl": "kosztować",
+    "es": "costar"
+   },
+   "coûter": {
+    "pl": "kosztować",
+    "es": "costar"
+   },
+   "coûtera": {
+    "pl": "kosztować",
+    "es": "costar"
+   },
+   "coûterait": {
+    "pl": "kosztować",
+    "es": "costar"
+   },
+   "coûté": {
+    "pl": "kosztować",
+    "es": "costar"
    },
    "d'argent": {
-    "pl": "pieniędzy",
-    "es": "dinero"
+    "pl": "pieniędzy, srebra",
+    "es": "de dinero"
+   },
+   "d'or": {
+    "pl": "ze złota, złoty",
+    "es": "de oro"
+   },
+   "d'un": {
+    "pl": "jednego, z jednego",
+    "es": "de un"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demande": {
-    "pl": "pyta",
-    "es": "pregunta"
+    "pl": "prosić, pytać",
+    "es": "pedir, preguntar"
    },
    "dix": {
     "pl": "dziesięć",
@@ -580,65 +1264,189 @@
     "pl": "euro",
     "es": "euros"
    },
+   "hausse": {
+    "pl": "wzrost, podwyżka",
+    "es": "subida, aumento"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
    "hésiter": {
-    "pl": "wahać się",
-    "es": "dudar"
+    "pl": "wahać się, zawahać się",
+    "es": "dudar, vacilar"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "incroyable": {
+    "pl": "niesamowity, niewiarygodny",
+    "es": "increíble"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "l'adhésion": {
-    "pl": "członkostwo",
-    "es": "la afiliación"
+    "pl": "członkostwo, przynależność",
+    "es": "la afiliación, la membresía"
    },
    "l'entrée": {
     "pl": "wejście",
     "es": "la entrada"
    },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "mille": {
+    "pl": "tysiąc",
+    "es": "mil"
+   },
+   "million": {
+    "pl": "milion",
+    "es": "millón"
    },
    "moins": {
     "pl": "mniej",
     "es": "menos"
    },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "neuve": {
+    "pl": "nowy, nowa",
+    "es": "nuevo, nueva"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
    "payé": {
-    "pl": "zapłacił",
-    "es": "pagó"
+    "pl": "płacić, zapłacić",
+    "es": "pagar"
+   },
+   "pensais": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer"
    },
    "peu": {
-    "pl": "mało",
+    "pl": "mało, trochę",
     "es": "poco"
+   },
+   "pièces": {
+    "pl": "monety, sztuki",
+    "es": "monedas, piezas"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "réduction": {
+    "pl": "zniżka, redukcja",
+    "es": "descuento, reducción"
+   },
+   "réparation": {
+    "pl": "naprawa",
+    "es": "reparación"
    },
    "sans": {
     "pl": "bez",
     "es": "sin"
    },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
    "spécial": {
     "pl": "specjalny",
     "es": "especial"
+   },
+   "telle": {
+    "pl": "taki, taka",
+    "es": "tal, semejante"
    },
    "timbre": {
     "pl": "znaczek",
     "es": "sello"
    },
+   "trente": {
+    "pl": "trzydzieści",
+    "es": "treinta"
+   },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche, carro"
+   },
+   "voitures": {
+    "pl": "samochody",
+    "es": "coches, autos"
+   },
+   "voyage": {
+    "pl": "podróż, wyjazd",
+    "es": "viaje"
    },
    "ça": {
-    "pl": "to",
+    "pl": "to, to coś",
     "es": "eso"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -654,7 +1462,71 @@
    "will cost": "en/tts/0e3b52e8f224.m4a",
    "would cost": "en/tts/9419646c7eb9.m4a",
    "would have cost": "en/tts/66cf744ee8bd.m4a",
-   "cost": "en/tts/9818e103340a.m4a"
+   "The ticket had cost less before the increase.": "en/tts/4ac1405ca7f4.m4a",
+   "The ship cost a thousand gold coins.": "en/tts/cbd9c3e39cf7.m4a",
+   "Cars cost less in the past.": "en/tts/295debd4cffc.m4a",
+   "Yesterday the ticket cost five euros.": "en/tts/cba20704e95b.m4a",
+   "This trip has cost us too much money.": "en/tts/b466a93ec6d1.m4a",
+   "This phone costs a lot of money.": "en/tts/fa9d3b83441f.m4a",
+   "This repair is going to cost a lot.": "en/tts/c1c566b45aa5.m4a",
+   "The new car will cost thirty thousand.": "en/tts/a63371c05fc5.m4a",
+   "Such a house would cost over a million.": "en/tts/c3a15f75b6dc.m4a",
+   "The trip would have cost less with a discount.": "en/tts/5ad21df2fd52.m4a",
+   "It is incredible that the ticket costs so much.": "en/tts/f76eab634f66.m4a",
+   "I did not think that the book cost so much.": "en/tts/70f31c9e0b65.m4a",
+   "gold": "en/tts/dbb23d1ef50f.m4a",
+   "increase": "en/tts/ceb987b8f280.m4a",
+   "incredible": "en/tts/d648b42978c4.m4a",
+   "million": "en/tts/73214d6dcae9.m4a",
+   "ship": "en/tts/57072e436d88.m4a",
+   "cost": "en/tts/9818e103340a.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "book": "en/tts/a63977104f80.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
+   "cars": "en/tts/db79972e3449.m4a",
+   "coins": "en/tts/56fc80227909.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "discount": "en/tts/6047a30702ec.m4a",
+   "euros": "en/tts/24344335a6ff.m4a",
+   "five": "en/tts/0a1575b84409.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "less": "en/tts/1cae1f9eff1e.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "money": "en/tts/903cf8866804.m4a",
+   "much": "en/tts/1525392035fc.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "over": "en/tts/d0b3bea6e3bd.m4a",
+   "past": "en/tts/d8db39e1b4f5.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "repair": "en/tts/a143e9708422.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "such": "en/tts/de1878e4d921.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "think": "en/tts/b7d855abcb4e.m4a",
+   "thirty": "en/tts/f1941ef651cd.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "thousand": "en/tts/2fc8b05b7b93.m4a",
+   "ticket": "en/tts/54a9136110d9.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a"
   },
   "es": {
    "costar": "es/tts/1055d66b129e.m4a",
@@ -678,28 +1550,93 @@
    "cuesten": "es/tts/c7faa7bc836d.m4a",
    "costara": "es/tts/fd43609d6e0f.m4a",
    "costaran": "es/tts/c2c56a3d85ff.m4a",
+   "El billete había costado menos antes de la subida.": "es/tts/50563d100c87.m4a",
+   "El barco costó mil monedas de oro.": "es/tts/e889af1348a0.m4a",
+   "Los coches costaban menos antes.": "es/tts/bdb75053ded8.m4a",
+   "Ayer el billete costó cinco euros.": "es/tts/7a9698541cbb.m4a",
+   "Este viaje nos ha costado demasiado dinero.": "es/tts/04ad01649f8e.m4a",
+   "Este móvil cuesta mucho dinero.": "es/tts/34fdfe516dfa.m4a",
+   "Esta reparación va a costar mucho.": "es/tts/fb4d5586141e.m4a",
+   "El coche nuevo costará treinta mil.": "es/tts/acf493e8cf8a.m4a",
+   "Una casa así costaría más de un millón.": "es/tts/49057bd0f2b2.m4a",
+   "El viaje habría costado menos con un descuento.": "es/tts/14075284864c.m4a",
+   "Es increíble que el billete cueste tanto.": "es/tts/531fd97fb6d7.m4a",
+   "No creía que el libro costara tanto dinero.": "es/tts/1f4b03cc0e1b.m4a",
    "El sello era especial y costaba bastante dinero.": "es/tts/753dbd84b831.m4a",
    "La entrada costó menos de diez euros.": "es/tts/9760f5909ce6.m4a",
-   "sello": "es/tts/6c84ccab0fb6.m4a",
+   "bastante": "es/tts/47e6090cb73d.m4a",
+   "costado": "es/tts/ee39dd790245.m4a",
+   "increíble": "es/tts/56dceec6812e.m4a",
+   "millón": "es/tts/83301168de3c.m4a",
+   "reparación": "es/tts/ebd22873a759.m4a",
+   "subida": "es/tts/9fc326359cc6.m4a",
    "costó": "es/tts/a4f0b7f17afa.m4a",
    "cuesta": "es/tts/db4865c6a704.m4a",
+   "Intentó un salto difícil, pero su negligencia le costó una rodilla raspada.": "es/tts/852d7fdf9506.m4a",
    "¿Cuánto cuesta?, pregunta ella.": "es/tts/0d3a3d25608b.m4a",
    "¿Cuánto cuesta?, pregunta Paul.": "es/tts/d7d4a32088fd.m4a",
-   "bastante": "es/tts/47e6090cb73d.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "barco": "es/tts/3aa208814c11.m4a",
+   "billete": "es/tts/1e3c609c5ed5.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cinco": "es/tts/e7b98db4613d.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "coches": "es/tts/0aaeb21d9ed1.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
    "cuánto": "es/tts/70fe8ea8213d.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "demasiado": "es/tts/038147ca23ae.m4a",
+   "descuento": "es/tts/8346481521ce.m4a",
    "diez": "es/tts/b064e5f29091.m4a",
+   "difícil": "es/tts/0e2ecc1bd00d.m4a",
    "dinero": "es/tts/3d39d128368b.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "entrada": "es/tts/fcaaea708913.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
    "especial": "es/tts/51fe9f425ba9.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
    "euros": "es/tts/6e8c7ddbc494.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "intentó": "es/tts/0c975e617bb4.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "menos": "es/tts/e211428b5a4b.m4a",
+   "mil": "es/tts/2c9e5d64d4e4.m4a",
+   "monedas": "es/tts/3a3cde409e5e.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "móvil": "es/tts/3b578b25a3b4.m4a",
+   "negligencia": "es/tts/35ccf89773d4.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "oro": "es/tts/ab07468eaf2b.m4a",
    "paul": "es/tts/0f08cce32483.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
    "pregunta": "es/tts/4194e626dff1.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "raspada": "es/tts/dd127a757664.m4a",
+   "rodilla": "es/tts/217864a4689f.m4a",
+   "salto": "es/tts/d1f34700e6f4.m4a",
+   "sello": "es/tts/6c84ccab0fb6.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tanto": "es/tts/15f7e6d0a294.m4a",
+   "treinta": "es/tts/34555bd864a6.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
@@ -708,11 +1645,9 @@
    "avaient coûté": "fr/tts/05a9333764f0.m4a",
    "coûta": "fr/tts/5e0e18e721b9.m4a",
    "coûtèrent": "fr/tts/b5d213167ce8.m4a",
-   "coûtait": "fr/tts/0a50f3c61a88.m4a",
    "coûtaient": "fr/tts/7ec89dc2d77c.m4a",
    "a coûté": "fr/tts/2b1368a1978c.m4a",
    "ont coûté": "fr/tts/a6b9b341de38.m4a",
-   "coûte": "fr/tts/082f2309b33d.m4a",
    "coûtent": "fr/tts/c6cb3d5aa045.m4a",
    "est en train de coûter": "fr/tts/ae91a237161c.m4a",
    "sont en train de coûter": "fr/tts/a25f78778904.m4a",
@@ -726,34 +1661,94 @@
    "auraient coûté": "fr/tts/b56c341c1c2c.m4a",
    "ait coûté": "fr/tts/b2196f9367b9.m4a",
    "aient coûté": "fr/tts/f397e3e00503.m4a",
+   "Le billet avait coûté moins avant la hausse.": "fr/tts/55aa9144f59c.m4a",
+   "Le bateau coûta mille pièces d'or.": "fr/tts/787fcfb0bc88.m4a",
+   "Les voitures coûtaient moins avant.": "fr/tts/7af114e24020.m4a",
+   "Hier le billet a coûté cinq euros.": "fr/tts/17cec259f2f1.m4a",
+   "Ce voyage nous a coûté trop d'argent.": "fr/tts/281b757ab53d.m4a",
+   "Ce téléphone coûte beaucoup d'argent.": "fr/tts/f3d2f425f6af.m4a",
+   "Cette réparation va coûter très cher.": "fr/tts/c7d18d6cdafe.m4a",
+   "La voiture neuve coûtera trente mille.": "fr/tts/ffeac5cd8c56.m4a",
+   "Une telle maison coûterait plus d'un million.": "fr/tts/ee9dd2502108.m4a",
+   "Le voyage aurait coûté moins avec une réduction.": "fr/tts/4dd526e7449e.m4a",
+   "C'est incroyable que le billet coûte autant.": "fr/tts/64c56c0a7bcc.m4a",
+   "Je ne pensais pas que le livre ait coûté si cher.": "fr/tts/38920804eedb.m4a",
    "L'entrée coûtait moins de dix euros.": "fr/tts/4cbfbbf57f67.m4a",
    "Le timbre était spécial et coûtait beaucoup d'argent.": "fr/tts/0db5ba29f9fe.m4a",
+   "coûté": "fr/tts/4a8375d364ee.m4a",
+   "d'or": "fr/tts/8fcff22c2a66.m4a",
+   "hausse": "fr/tts/fcd818410049.m4a",
+   "incroyable": "fr/tts/ea083795b2a2.m4a",
+   "million": "fr/tts/45d29f0de655.m4a",
+   "pièces": "fr/tts/3c0c2db9e730.m4a",
+   "réparation": "fr/tts/a446a9d09beb.m4a",
+   "telle": "fr/tts/b1f7647054c7.m4a",
+   "timbre": "fr/tts/7c3c1f969301.m4a",
+   "coûtait": "fr/tts/0a50f3c61a88.m4a",
+   "coûte": "fr/tts/082f2309b33d.m4a",
    "L'adhésion coûtait un peu cher, mais il a payé sans hésiter.": "fr/tts/80079532f4b7.m4a",
    "Elle demande combien ça coûte.": "fr/tts/6a966fd8b71d.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "autant": "fr/tts/e9f405c7dc48.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "bateau": "fr/tts/7a3a913f01fe.m4a",
    "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "billet": "fr/tts/8d95fcc3cddb.m4a",
+   "c'est": "fr/tts/4e62205f1b98.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
    "cher": "fr/tts/1512907a962f.m4a",
+   "cinq": "fr/tts/769e67e5e96f.m4a",
    "combien": "fr/tts/2d0be0af5840.m4a",
    "d'argent": "fr/tts/fa8e9d08121e.m4a",
+   "d'un": "fr/tts/b1802abc2106.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
    "demande": "fr/tts/16272f921874.m4a",
    "dix": "fr/tts/f221a94211df.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "euros": "fr/tts/1403873ee20e.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "hésiter": "fr/tts/f9183d19d22a.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "l'adhésion": "fr/tts/839558369a05.m4a",
    "l'entrée": "fr/tts/d104ef736c94.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "mille": "fr/tts/1c35cbbc5c38.m4a",
    "moins": "fr/tts/dee42588197b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "neuve": "fr/tts/1104ab340f20.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "payé": "fr/tts/6753d257074d.m4a",
+   "pensais": "fr/tts/aa3d8bfd2518.m4a",
    "peu": "fr/tts/74729f472e29.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "réduction": "fr/tts/06a50f05f850.m4a",
    "sans": "fr/tts/2b65650e5220.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "spécial": "fr/tts/d501202425cd.m4a",
-   "timbre": "fr/tts/7c3c1f969301.m4a",
+   "trente": "fr/tts/1d6c4fdce795.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "voitures": "fr/tts/6ff81ae84104.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
    "ça": "fr/tts/ef78d28e0b42.m4a",
    "était": "fr/tts/557ef2a82082.m4a"
   }

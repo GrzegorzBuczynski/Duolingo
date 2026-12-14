@@ -435,14 +435,14 @@
    "fr": "Hier, j'ai demandé le chemin de la gare."
   },
   "PERF": {
-   "pl": "Nigdy nie pytaliśmy o pomoc.",
-   "en": "We have never asked for help.",
-   "es": "Nunca hemos preguntado por ayuda.",
-   "fr": "Nous n'avons jamais demandé de l'aide."
+   "pl": "Nigdy nie pytaliśmy o radę.",
+   "en": "We have never asked for advice.",
+   "es": "Nunca hemos preguntado por un consejo.",
+   "fr": "Nous n'avons jamais demandé de conseil."
   },
   "PRES": {
    "pl": "On często pyta o godzinę.",
-   "en": "He often asks the time.",
+   "en": "He often asks what time it is.",
    "es": "Él pregunta la hora con frecuencia.",
    "fr": "Il demande souvent l'heure."
   },
@@ -459,7 +459,7 @@
    "fr": "Je vais demander le prix du billet."
   },
   "FUT": {
-   "pl": "Jutro zapytasz nauczyciela o ocenę.",
+   "pl": "Jutro zapytasz nauczyciela o swoją ocenę.",
    "en": "You will ask the teacher about your mark.",
    "es": "Mañana preguntarás al profesor por tu nota.",
    "fr": "Demain, tu demanderas ta note au professeur."
@@ -472,15 +472,21 @@
   },
   "COND2": {
    "pl": "Zapytalibyśmy o zniżkę, ale sklep był zamknięty.",
-   "en": "We would have asked about the discount.",
-   "es": "Habríamos preguntado por el descuento.",
-   "fr": "Nous aurions demandé une réduction."
+   "en": "We would have asked about the discount, but the shop was closed.",
+   "es": "Habríamos preguntado por el descuento, pero la tienda estaba cerrada.",
+   "fr": "Nous aurions demandé une réduction, mais le magasin était fermé."
   },
   "SUBJ": {
    "pl": "Ważne jest, żebyś zapytał lekarza.",
-   "en": "It is important to ask the doctor.",
+   "en": "It is important that you ask the doctor.",
    "es": "Es importante que preguntes al médico.",
    "fr": "Il est important que tu demandes au médecin."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że zapytałeś o drogę.",
+   "en": "I am glad that you asked for directions.",
+   "es": "Me alegro de que preguntaras por el camino.",
+   "fr": "Je suis content que tu aies demandé ton chemin."
   }
  },
  "more": {
@@ -547,6 +553,13 @@
    ]
   },
   "es": {
+   "IMPF": [
+    {
+     "es": "Preguntaba en el foro de la escuela siempre que no entendía una tarea.",
+     "pl": "Pytała na forum szkoły za każdym razem, gdy nie rozumiała zadania.",
+     "fr": "Elle posait des questions sur le forum scolaire quand elle ne comprenait pas une tâche."
+    }
+   ],
    "PAST": [
     {
      "pl": "Dziewczynka zapytała o imię starca.",
@@ -596,10 +609,10 @@
   "fr": {
    "PAST": [
     {
-     "pl": "Nigdy nie pytaliśmy o pomoc.",
-     "en": "We have never asked for help.",
-     "es": "Nunca hemos preguntado por ayuda.",
-     "fr": "Nous n'avons jamais demandé de l'aide."
+     "pl": "Nigdy nie pytaliśmy o radę.",
+     "en": "We have never asked for advice.",
+     "es": "Nunca hemos preguntado por un consejo.",
+     "fr": "Nous n'avons jamais demandé de conseil."
     }
    ],
    "PRES": [
@@ -615,19 +628,24 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "about": {
-    "pl": "o",
-    "es": "sobre",
-    "fr": "sur"
+    "pl": "o, o tym",
+    "es": "sobre, acerca de",
+    "fr": "à propos de, sur"
+   },
+   "advice": {
+    "pl": "rada, porada",
+    "es": "consejo",
+    "fr": "conseil"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "along": {
     "pl": "wzdłuż",
@@ -635,39 +653,39 @@
     "fr": "le long de"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "as": {
-    "pl": "jako",
-    "es": "como",
-    "fr": "comme"
+    "pl": "jak, gdy, ponieważ",
+    "es": "como, cuando, pues",
+    "fr": "comme, lorsque, car"
    },
    "ask": {
-    "pl": "pytają",
-    "es": "pedir",
+    "pl": "pytać",
+    "es": "preguntar",
     "fr": "demander"
    },
    "asked": {
-    "pl": "poprosił",
-    "es": "pidió",
-    "fr": "a demandé"
+    "pl": "pytać",
+    "es": "preguntar",
+    "fr": "demander"
    },
    "asking": {
-    "pl": "pytając",
+    "pl": "pytać",
     "es": "preguntar",
     "fr": "demander"
    },
    "asks": {
-    "pl": "pyta",
-    "es": "pregunta",
-    "fr": "demande"
+    "pl": "pytać",
+    "es": "preguntar",
+    "fr": "demander"
    },
    "aunt": {
     "pl": "ciotka",
@@ -676,18 +694,18 @@
    },
    "be": {
     "pl": "być",
-    "es": "ser",
+    "es": "ser, estar",
     "fr": "être"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "brain": {
     "pl": "mózg",
@@ -699,18 +717,28 @@
     "es": "Bruno (nombre)",
     "fr": "Bruno (prénom)"
    },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
    "buying": {
-    "pl": "kupował",
-    "es": "compraba",
-    "fr": "acheter (achetait)"
+    "pl": "kupować, kupno",
+    "es": "comprar",
+    "fr": "acheter"
    },
    "case": {
-    "pl": "sprawa",
+    "pl": "przypadek, sprawa",
     "es": "caso",
-    "fr": "affaire"
+    "fr": "cas, affaire"
+   },
+   "closed": {
+    "pl": "zamknięty",
+    "es": "cerrado",
+    "fr": "fermé"
    },
    "come": {
-    "pl": "przyjechać",
+    "pl": "przychodzić, przyjść",
     "es": "venir",
     "fr": "venir"
    },
@@ -725,94 +753,99 @@
     "fr": "difficile"
    },
    "dig": {
-    "pl": "wykopaliska",
-    "es": "excavación",
-    "fr": "fouilles"
+    "pl": "kopać, wykopać",
+    "es": "cavar, excavar",
+    "fr": "creuser"
+   },
+   "directions": {
+    "pl": "wskazówki, kierunek",
+    "es": "indicaciones, direcciones",
+    "fr": "indications, directions"
    },
    "director": {
-    "pl": "dyrektor",
+    "pl": "dyrektor, reżyser",
     "es": "director",
-    "fr": "directeur"
+    "fr": "directeur, réalisateur"
    },
    "discount": {
-    "pl": "rabat",
+    "pl": "rabat, zniżka",
     "es": "descuento",
-    "fr": "remise / rabais"
+    "fr": "remise, réduction"
    },
    "doctor": {
-    "pl": "lekarz",
-    "es": "médico",
-    "fr": "médecin"
+    "pl": "lekarz, doktor",
+    "es": "médico, doctor",
+    "fr": "médecin, docteur"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "first": {
-    "pl": "pierwszy",
+    "pl": "pierwszy, najpierw",
     "es": "primero",
     "fr": "premier"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
    },
    "gate": {
-    "pl": "brama",
-    "es": "verja / reja",
-    "fr": "grille"
+    "pl": "brama, furtka",
+    "es": "puerta, portón",
+    "fr": "portail, portillon"
    },
    "girl": {
-    "pl": "dziewczynka",
-    "es": "chica",
+    "pl": "dziewczynka, dziewczyna",
+    "es": "niña, chica",
     "fr": "fille"
    },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
-   "help": {
-    "pl": "pomóc",
-    "es": "ayudar",
-    "fr": "aider"
-   },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -820,19 +853,19 @@
     "fr": "je"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "isabela": {
     "pl": "Isabela (imię)",
@@ -841,42 +874,42 @@
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
    "mark": {
-    "pl": "Mark (imię)",
-    "es": "Mark (nombre)",
-    "fr": "Mark (prénom)"
+    "pl": "ocena",
+    "es": "nota, calificación",
+    "fr": "note"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "name": {
-    "pl": "imię",
+    "pl": "imię, nazwa",
     "es": "nombre",
     "fr": "nom"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "now": {
@@ -891,8 +924,8 @@
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "olivia": {
     "pl": "Olivia (imię)",
@@ -900,9 +933,9 @@
     "fr": "Olivia (prénom)"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "parents": {
     "pl": "rodzice",
@@ -915,8 +948,8 @@
     "fr": "Patryk (prénom)"
    },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto",
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía",
     "fr": "photo"
    },
    "police": {
@@ -939,55 +972,60 @@
     "es": "preguntas",
     "fr": "questions"
    },
+   "shop": {
+    "pl": "sklep",
+    "es": "tienda",
+    "fr": "boutique, magasin"
+   },
    "simple": {
-    "pl": "prosty",
-    "es": "sencillo",
+    "pl": "prosty, prosty (w formie żeńskiej: prosta)",
+    "es": "sencillo, simple",
     "fr": "simple"
    },
    "station": {
-    "pl": "dworzec",
+    "pl": "dworzec, stacja",
     "es": "estación",
-    "fr": "gare"
+    "fr": "gare, station"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "ticket": {
     "pl": "bilet",
-    "es": "billete",
-    "fr": "billet"
+    "es": "billete, entrada",
+    "fr": "billet, ticket"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tree": {
     "pl": "drzewo",
@@ -1001,13 +1039,18 @@
    },
    "under": {
     "pl": "pod",
-    "es": "bajo",
+    "es": "bajo, debajo de",
     "fr": "sous"
    },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
    "way": {
-    "pl": "sposób",
-    "es": "manera",
-    "fr": "manière"
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
    },
    "we": {
     "pl": "my",
@@ -1015,13 +1058,18 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "what": {
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
    },
    "who": {
-    "pl": "który",
-    "es": "que",
+    "pl": "kto",
+    "es": "quién",
     "fr": "qui"
    },
    "why": {
@@ -1030,9 +1078,9 @@
     "fr": "pourquoi"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "witness": {
     "pl": "świadek",
@@ -1045,9 +1093,9 @@
     "fr": "femme"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1055,40 +1103,44 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "agua": {
     "pl": "woda",
     "fr": "eau"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegro": {
+    "pl": "cieszyć się (ja)",
+    "fr": "se réjouir (je)"
    },
    "anciano": {
-    "pl": "starzec",
-    "fr": "vieil homme"
+    "pl": "starzec, starszy mężczyzna",
+    "fr": "vieillard, vieil homme"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "arroz": {
     "pl": "ryż",
@@ -1098,116 +1150,140 @@
     "pl": "wczoraj",
     "fr": "hier"
    },
-   "ayuda": {
-    "pl": "pomoc",
-    "fr": "aide"
-   },
    "baja": {
-    "pl": "schodzi",
-    "fr": "descend"
+    "pl": "niska, niski",
+    "fr": "bas, basse"
    },
    "billete": {
     "pl": "bilet",
     "fr": "billet"
    },
    "camino": {
-    "pl": "droga",
-    "fr": "chemin"
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
    },
    "cantidades": {
-    "pl": "ilości",
+    "pl": "ilości, ilości (liczby)",
     "fr": "quantités"
+   },
+   "cerrada": {
+    "pl": "zamknięta",
+    "fr": "fermée"
    },
    "chica": {
     "pl": "dziewczyna",
     "fr": "fille"
    },
    "comprar": {
-    "pl": "kupić",
+    "pl": "kupować, kupić",
     "fr": "acheter"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "consejo": {
+    "pl": "rada, porada",
+    "fr": "conseil"
+   },
    "cuesta": {
-    "pl": "kosztuje",
-    "fr": "coûte"
+    "pl": "kosztować",
+    "fr": "coûter"
    },
    "cuánto": {
-    "pl": "jak bardzo",
-    "fr": "à quel point"
+    "pl": "ile",
+    "fr": "combien"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "descuento": {
-    "pl": "rabat",
-    "fr": "remise"
+    "pl": "rabat, zniżka",
+    "fr": "remise, réduction"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entendía": {
+    "pl": "rozumieć, pojmować",
+    "fr": "comprendre"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "escuela": {
+    "pl": "szkoła",
+    "fr": "école"
    },
    "eso": {
     "pl": "to",
-    "fr": "cela"
+    "fr": "cela, ça"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
    },
    "estación": {
-    "pl": "dworzec",
-    "fr": "gare"
+    "pl": "stacja, dworzec",
+    "fr": "gare, station"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "exactas": {
     "pl": "dokładne",
     "fr": "exactes"
    },
+   "foro": {
+    "pl": "forum",
+    "fr": "forum"
+   },
    "foto": {
-    "pl": "zdjęcie",
+    "pl": "zdjęcie, fotografia",
     "fr": "photo"
    },
    "frecuencia": {
-    "pl": "con frecuencia – często",
-    "fr": "con frecuencia – fréquemment/souvent"
+    "pl": "częstotliwość",
+    "fr": "fréquence"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "hora": {
@@ -1215,7 +1291,7 @@
     "fr": "heure"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "isabela": {
@@ -1227,56 +1303,60 @@
     "fr": "juillet"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "ladrón": {
     "pl": "złodziej",
     "fr": "voleur"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "mamá": {
     "pl": "mama",
     "fr": "maman"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mujer": {
-    "pl": "kobieta",
-    "fr": "femme"
+    "pl": "kobieta, żona",
+    "fr": "femme, épouse"
    },
    "médico": {
-    "pl": "lekarz",
-    "fr": "médecin"
+    "pl": "lekarz, medyczny",
+    "fr": "médecin, médical"
    },
    "niña": {
     "pl": "dziewczynka",
-    "fr": "enfant"
+    "fr": "petite fille, fillette"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
    },
    "nombre": {
-    "pl": "imię",
-    "fr": "nom"
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
    },
    "nota": {
-    "pl": "kartka",
-    "fr": "note"
+    "pl": "ocena, notatka",
+    "fr": "note, appréciation"
    },
    "nunca": {
     "pl": "nigdy",
@@ -1290,122 +1370,178 @@
     "pl": "Paul (imię)",
     "fr": "Paul (prénom)"
    },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
    "plátano": {
     "pl": "banan",
     "fr": "banane"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "precio": {
     "pl": "cena",
     "fr": "prix"
    },
    "pregunta": {
-    "pl": "pyta",
-    "fr": "demande"
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntaba": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntabais": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntado": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntando": {
+    "pl": "pytać",
+    "fr": "demander"
    },
    "preguntar": {
-    "pl": "zapytać",
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntaras": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntarás": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntarían": {
+    "pl": "pytać",
+    "fr": "demander"
+   },
+   "preguntes": {
+    "pl": "pytać",
     "fr": "demander"
    },
    "pregunté": {
-    "pl": "zapytałam",
-    "fr": "j'ai demandé"
+    "pl": "pytać",
+    "fr": "demander"
    },
    "preguntó": {
-    "pl": "zapytał",
-    "fr": "a demandé"
+    "pl": "pytać",
+    "fr": "demander"
    },
    "primero": {
-    "pl": "najpierw",
-    "fr": "d'abord"
+    "pl": "najpierw, pierwszy",
+    "fr": "d'abord, premier"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quién": {
     "pl": "kto",
     "fr": "qui"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
    "sonríe": {
-    "pl": "uśmiecha się",
-    "fr": "sourit"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "tarea": {
+    "pl": "zadanie, praca",
+    "fr": "tâche, devoir"
+   },
+   "tienda": {
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "voz": {
     "pl": "głos",
     "fr": "voix"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "billet": {
@@ -1417,19 +1553,27 @@
     "es": "eso"
    },
    "chemin": {
-    "pl": "droga",
+    "pl": "droga, ścieżka",
     "es": "camino"
+   },
+   "conseil": {
+    "pl": "rada, porada",
+    "es": "consejo"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
    },
    "d'abord": {
     "pl": "najpierw",
-    "es": "primero"
+    "es": "primero, en primer lugar"
    },
    "d'acheter": {
-    "pl": "kupić",
+    "pl": "kupować, kupić",
     "es": "comprar"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1437,43 +1581,67 @@
     "es": "mañana"
    },
    "demanda": {
-    "pl": "poprosiła",
-    "es": "pidió"
+    "pl": "pytać",
+    "es": "preguntar"
    },
    "demande": {
-    "pl": "pyta",
-    "es": "pregunta"
+    "pl": "pytać",
+    "es": "preguntar"
    },
    "demander": {
-    "pl": "zapytać",
-    "es": "pedir"
+    "pl": "pytać",
+    "es": "preguntar"
+   },
+   "demanderaient-ils": {
+    "pl": "pytać (oni), prosić (oni)",
+    "es": "preguntar (ellos), pedir (ellos)"
+   },
+   "demanderas": {
+    "pl": "pytać",
+    "es": "preguntar"
+   },
+   "demandes": {
+    "pl": "pytać",
+    "es": "preguntar"
+   },
+   "demandes-tu": {
+    "pl": "pytać (ty), prosić (ty)",
+    "es": "preguntar (tú), pedir (tú)"
+   },
+   "demandiez": {
+    "pl": "pytać",
+    "es": "preguntar"
    },
    "demandé": {
-    "pl": "poprosił",
-    "es": "pidió"
+    "pl": "pytać",
+    "es": "preguntar"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "fermé": {
+    "pl": "zamknięty",
+    "es": "cerrado"
    },
    "fille": {
-    "pl": "dziewczyna",
-    "es": "hija"
+    "pl": "córka, dziewczyna, dziewczynka",
+    "es": "hija, niña"
    },
    "gare": {
-    "pl": "dworzec",
-    "es": "estación (de tren)"
+    "pl": "parkować, zaparkować",
+    "es": "aparcar"
    },
    "hier": {
     "pl": "wczoraj",
     "es": "ayer"
    },
    "homme": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre"
    },
    "il": {
@@ -1485,59 +1653,67 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
-   },
-   "l'aide": {
-    "pl": "pomoc",
-    "es": "ayuda"
    },
    "l'heure": {
     "pl": "godzina",
     "es": "la hora"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "leurs": {
     "pl": "ich",
     "es": "sus"
    },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
    },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "médecin": {
     "pl": "lekarz",
     "es": "médico"
    },
+   "n'avons": {
+    "pl": "mieć (my, przeczenie)",
+    "es": "tener (nosotros, negación)"
+   },
    "nom": {
-    "pl": "imię",
-    "es": "nombre"
+    "pl": "nazwisko, imię, nazwa",
+    "es": "nombre, apellido"
    },
    "note": {
-    "pl": "karteczka",
+    "pl": "ocena, notatka",
     "es": "nota"
    },
    "nous": {
@@ -1553,68 +1729,80 @@
     "es": "pequeña"
    },
    "pourquoi": {
-    "pl": "dlaczego",
+    "pl": "dlaczego, po co",
     "es": "por qué"
    },
    "prix": {
-    "pl": "nagroda",
-    "es": "premio"
+    "pl": "cena, nagroda",
+    "es": "precio, premio"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "réduction": {
-    "pl": "redukcja, ograniczenie",
-    "es": "reducción"
+    "pl": "zniżka, redukcja",
+    "es": "descuento, reducción"
    },
    "soirée": {
-    "pl": "wieczór",
-    "es": "velada, noche"
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "ton": {
+    "pl": "twój",
     "es": "tu"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "vieil": {
     "pl": "stary",
-    "es": "viejo (delante de vocal)"
+    "es": "viejo, anciano"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1635,6 +1823,19 @@
    "am asking": "en/tts/ac62b9405203.m4a",
    "are asking": "en/tts/1a6c17c613d3.m4a",
    "is asking": "en/tts/c0f56d1109cf.m4a",
+   "They had asked about the price before buying.": "en/tts/025dd1e8d5ab.m4a",
+   "The girl asked the old man his name.": "en/tts/0b81c9af5710.m4a",
+   "You were asking me about that all evening.": "en/tts/f984e1f69b5b.m4a",
+   "Yesterday I asked the way to the station.": "en/tts/dfb02f996258.m4a",
+   "We have never asked for advice.": "en/tts/27c3f2165a7c.m4a",
+   "He often asks what time it is.": "en/tts/55af353b81cd.m4a",
+   "Why are you asking about that now?": "en/tts/e85954176584.m4a",
+   "I am going to ask about the ticket price.": "en/tts/0ca6fc538521.m4a",
+   "You will ask the teacher about your mark.": "en/tts/8c08054263b1.m4a",
+   "Would they ask their parents first?": "en/tts/fb02ba9f97d0.m4a",
+   "We would have asked about the discount, but the shop was closed.": "en/tts/e1505b7954a0.m4a",
+   "It is important that you ask the doctor.": "en/tts/b2fc9a74206f.m4a",
+   "I am glad that you asked for directions.": "en/tts/7702af68e2c4.m4a",
    "The police had asked him to be a witness in a difficult case.": "en/tts/a9dbe20a38e6.m4a",
    "My mum asked me about it.": "en/tts/b6cdfe549ddf.m4a",
    "His aunt asked him to dig under the big tree.": "en/tts/0c46d679a292.m4a",
@@ -1644,7 +1845,6 @@
    "Olivia asks him the way to gate twelve.": "en/tts/909bfb24cc8a.m4a",
    "Isabela asks who the woman in the photo is.": "en/tts/e9911354f31e.m4a",
    "along": "en/tts/ececd5755411.m4a",
-   "asking": "en/tts/9eccb7ff271a.m4a",
    "brain": "en/tts/55f4c2e75700.m4a",
    "bruno": "en/tts/84095b0f34a0.m4a",
    "buying": "en/tts/2ff2606df11c.m4a",
@@ -1652,38 +1852,30 @@
    "companion": "en/tts/e152bfbac38e.m4a",
    "difficult": "en/tts/88862a92633c.m4a",
    "dig": "en/tts/e32e2b999a2c.m4a",
+   "directions": "en/tts/1f3fa181c642.m4a",
    "discount": "en/tts/6047a30702ec.m4a",
    "olivia": "en/tts/5f352693549a.m4a",
    "patryk": "en/tts/225a2ed7ce81.m4a",
    "questions": "en/tts/4099f74ebb38.m4a",
    "twelve": "en/tts/fa6a5f8134ef.m4a",
-   "why": "en/tts/a50ed6585858.m4a",
    "witness": "en/tts/6376d4c27fd2.m4a",
-   "They had asked about the price before buying.": "en/tts/025dd1e8d5ab.m4a",
-   "The girl asked the old man his name.": "en/tts/0b81c9af5710.m4a",
-   "You were asking me about that all evening.": "en/tts/f984e1f69b5b.m4a",
-   "Yesterday I asked the way to the station.": "en/tts/dfb02f996258.m4a",
-   "We have never asked for help.": "en/tts/b557c2d8931e.m4a",
-   "He often asks the time.": "en/tts/2e69c1997670.m4a",
-   "Why are you asking about that now?": "en/tts/e85954176584.m4a",
-   "I am going to ask about the ticket price.": "en/tts/0ca6fc538521.m4a",
-   "You will ask the teacher about your mark.": "en/tts/8c08054263b1.m4a",
-   "Would they ask their parents first?": "en/tts/fb02ba9f97d0.m4a",
-   "We would have asked about the discount.": "en/tts/eea73a596773.m4a",
-   "It is important to ask the doctor.": "en/tts/50712cfd6fd8.m4a",
    "asked": "en/tts/068e6ad6add2.m4a",
    "ask": "en/tts/91ba0a79872a.m4a",
    "asks": "en/tts/de8f8e6604dd.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "about": "en/tts/688722a467b2.m4a",
+   "advice": "en/tts/dbd48e921318.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "am": "en/tts/0404d55093fd.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "as": "en/tts/19f5483ac769.m4a",
+   "asking": "en/tts/9eccb7ff271a.m4a",
    "aunt": "en/tts/17837576e03c.m4a",
    "be": "en/tts/85ebfa493dc2.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "closed": "en/tts/9d0ce6d38dcf.m4a",
    "come": "en/tts/b29b6db79076.m4a",
    "director": "en/tts/d539ee29a7c9.m4a",
    "doctor": "en/tts/051edab52ce2.m4a",
@@ -1693,11 +1885,11 @@
    "friend": "en/tts/9f910d787bd4.m4a",
    "gate": "en/tts/45ead371678c.m4a",
    "girl": "en/tts/5c7cd88f538a.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
-   "help": "en/tts/da69a79f188d.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
@@ -1723,6 +1915,7 @@
    "police": "en/tts/e03a10a75d80.m4a",
    "price": "en/tts/67b4a46c01a9.m4a",
    "question": "en/tts/4b3e82b47962.m4a",
+   "shop": "en/tts/b2d853748d65.m4a",
    "simple": "en/tts/6f3eef45d93c.m4a",
    "station": "en/tts/7184c4cd65c6.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
@@ -1735,10 +1928,13 @@
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "tree": "en/tts/f8b9a8e6593f.m4a",
    "under": "en/tts/3fd998778109.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "way": "en/tts/0516218f1d3d.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
+   "what": "en/tts/545169d0dca4.m4a",
    "who": "en/tts/6b2db165990d.m4a",
+   "why": "en/tts/a50ed6585858.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "woman": "en/tts/2a06bba01263.m4a",
    "would": "en/tts/006058baabf0.m4a",
@@ -1812,6 +2008,20 @@
    "preguntáramos": "es/tts/8e50d6c6f03f.m4a",
    "preguntarais": "es/tts/35ee0460de55.m4a",
    "preguntaran": "es/tts/2359109596dd.m4a",
+   "Ya habían preguntado el precio antes de comprar.": "es/tts/f9e08e7b454d.m4a",
+   "La niña preguntó su nombre al anciano.": "es/tts/0153da2e851b.m4a",
+   "Me preguntabais por eso toda la tarde.": "es/tts/bccf9ed5d7e0.m4a",
+   "Ayer pregunté por el camino a la estación.": "es/tts/2ab4afb6980d.m4a",
+   "Nunca hemos preguntado por un consejo.": "es/tts/d60d8ed6c1f6.m4a",
+   "Él pregunta la hora con frecuencia.": "es/tts/d11eca9ec583.m4a",
+   "¿Por qué estás preguntando eso ahora?": "es/tts/5112f0399ce9.m4a",
+   "Voy a preguntar el precio del billete.": "es/tts/5b89e62f29f6.m4a",
+   "Mañana preguntarás al profesor por tu nota.": "es/tts/d1f1a6d4269a.m4a",
+   "¿Preguntarían primero a sus padres?": "es/tts/0ebc1bae979f.m4a",
+   "Habríamos preguntado por el descuento, pero la tienda estaba cerrada.": "es/tts/2c8b158f1645.m4a",
+   "Es importante que preguntes al médico.": "es/tts/193d5e16ed75.m4a",
+   "Me alegro de que preguntaras por el camino.": "es/tts/c5891429c6b3.m4a",
+   "Preguntaba en el foro de la escuela siempre que no entendía una tarea.": "es/tts/06e3c6507ec2.m4a",
    "Mi mamá me preguntó por ella.": "es/tts/897d7b30d811.m4a",
    "En voz baja, Julio preguntó si el hombre era un ladrón.": "es/tts/ddc22bf5425c.m4a",
    "Un día le pregunté por las cantidades exactas de agua y arroz.": "es/tts/1a9673d527d6.m4a",
@@ -1826,37 +2036,31 @@
    "cuesta": "es/tts/db4865c6a704.m4a",
    "cuánto": "es/tts/70fe8ea8213d.m4a",
    "descuento": "es/tts/8346481521ce.m4a",
+   "entendía": "es/tts/cf04ab897dd4.m4a",
    "exactas": "es/tts/195bb118a5a5.m4a",
+   "foro": "es/tts/f3219fdad00c.m4a",
    "frecuencia": "es/tts/3f123bf37349.m4a",
    "isabela": "es/tts/7711ac4d9e67.m4a",
    "julio": "es/tts/607ad46a4f2f.m4a",
    "plátano": "es/tts/213d775f3b6f.m4a",
    "precio": "es/tts/fd169219c9dc.m4a",
-   "Ya habían preguntado el precio antes de comprar.": "es/tts/f9e08e7b454d.m4a",
-   "La niña preguntó su nombre al anciano.": "es/tts/0153da2e851b.m4a",
-   "Me preguntabais por eso toda la tarde.": "es/tts/bccf9ed5d7e0.m4a",
-   "Ayer pregunté por el camino a la estación.": "es/tts/2ab4afb6980d.m4a",
-   "Nunca hemos preguntado por ayuda.": "es/tts/81057dc8ed75.m4a",
-   "Él pregunta la hora con frecuencia.": "es/tts/d11eca9ec583.m4a",
-   "¿Por qué estás preguntando eso ahora?": "es/tts/5112f0399ce9.m4a",
-   "Voy a preguntar el precio del billete.": "es/tts/5b89e62f29f6.m4a",
-   "Mañana preguntarás al profesor por tu nota.": "es/tts/d1f1a6d4269a.m4a",
-   "¿Preguntarían primero a sus padres?": "es/tts/0ebc1bae979f.m4a",
-   "Habríamos preguntado por el descuento.": "es/tts/7fc92e091b6b.m4a",
-   "Es importante que preguntes al médico.": "es/tts/193d5e16ed75.m4a",
+   "preguntado": "es/tts/4cfb10be81a3.m4a",
+   "preguntando": "es/tts/89bef32cc42d.m4a",
    "pregunta": "es/tts/4194e626dff1.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "alegro": "es/tts/b2cfd827a8fd.m4a",
    "anciano": "es/tts/2f96ce0cfdaa.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
-   "ayuda": "es/tts/a805e63c32d9.m4a",
    "billete": "es/tts/1e3c609c5ed5.m4a",
    "camino": "es/tts/8c2494a8054d.m4a",
+   "cerrada": "es/tts/f391e231f654.m4a",
    "comprar": "es/tts/482878b77b7d.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "consejo": "es/tts/0df55725f2f6.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
@@ -1865,8 +2069,11 @@
    "en": "es/tts/d1aea7899263.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
+   "escuela": "es/tts/a07350b343cf.m4a",
    "eso": "es/tts/354b877cbfd8.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
    "estación": "es/tts/c9623af15779.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "foto": "es/tts/d329b84595ae.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
    "habían": "es/tts/8539146f0255.m4a",
@@ -1885,11 +2092,13 @@
    "mujer": "es/tts/17a8a9844fd3.m4a",
    "médico": "es/tts/8059d5863eb7.m4a",
    "niña": "es/tts/0f7e273570f3.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
    "nombre": "es/tts/a38aa7aff036.m4a",
    "nota": "es/tts/425c84761187.m4a",
    "nunca": "es/tts/e591bba3f03f.m4a",
    "padres": "es/tts/c74c3eba439a.m4a",
    "paul": "es/tts/0f08cce32483.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "primero": "es/tts/2a15f7fee149.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
@@ -1897,13 +2106,17 @@
    "quién": "es/tts/7103bf678520.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
    "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "sonríe": "es/tts/f7be567195ba.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
    "tarde": "es/tts/3ddc5aadb322.m4a",
+   "tarea": "es/tts/8c5212540b42.m4a",
+   "tienda": "es/tts/a19b1f5ebaec.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
    "voy": "es/tts/b07aea63923c.m4a",
    "voz": "es/tts/a4ab0dbd4a3e.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
@@ -1911,6 +2124,23 @@
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
+   "Ils avaient demandé le prix avant d'acheter.": "fr/tts/05b31a6c1018.m4a",
+   "La petite fille demanda son nom au vieil homme.": "fr/tts/f614886c51e2.m4a",
+   "Vous me demandiez cela toute la soirée.": "fr/tts/460ccd2c05bc.m4a",
+   "Hier, j'ai demandé le chemin de la gare.": "fr/tts/c1820d6e5bc5.m4a",
+   "Nous n'avons jamais demandé de conseil.": "fr/tts/fcb0ace1fef0.m4a",
+   "Il demande souvent l'heure.": "fr/tts/e230372dbaf8.m4a",
+   "Pourquoi demandes-tu cela maintenant ?": "fr/tts/d0fde4a7f350.m4a",
+   "Je vais demander le prix du billet.": "fr/tts/0f356d654a64.m4a",
+   "Demain, tu demanderas ta note au professeur.": "fr/tts/0be85104383b.m4a",
+   "Demanderaient-ils d'abord à leurs parents ?": "fr/tts/740e7f8d21a0.m4a",
+   "Nous aurions demandé une réduction, mais le magasin était fermé.": "fr/tts/dd7f233c0b6e.m4a",
+   "Il est important que tu demandes au médecin.": "fr/tts/7df5eedf7b26.m4a",
+   "Je suis content que tu aies demandé ton chemin.": "fr/tts/f6b85c79cd38.m4a",
+   "demanderaient-ils": "fr/tts/8d167cf30ceb.m4a",
+   "demandes-tu": "fr/tts/f13da85e9e7f.m4a",
+   "l'heure": "fr/tts/3910005cf7e1.m4a",
+   "réduction": "fr/tts/06a50f05f850.m4a",
    "demander": "fr/tts/b99a170eaac6.m4a",
    "avais demandé": "fr/tts/ac864d370aab.m4a",
    "avait demandé": "fr/tts/a8828cbf2d13.m4a",
@@ -1972,7 +2202,67 @@
    "ait demandé": "fr/tts/85129e91c556.m4a",
    "ayons demandé": "fr/tts/0a0e7f116d18.m4a",
    "ayez demandé": "fr/tts/79cc193cff9c.m4a",
-   "aient demandé": "fr/tts/af8d0797fbd7.m4a"
+   "aient demandé": "fr/tts/af8d0797fbd7.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "billet": "fr/tts/8d95fcc3cddb.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "chemin": "fr/tts/de64a427db84.m4a",
+   "conseil": "fr/tts/85936576b32d.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "d'abord": "fr/tts/ae650e840b92.m4a",
+   "d'acheter": "fr/tts/659907b54e12.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "demandé": "fr/tts/7fb36b0b98e0.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fermé": "fr/tts/93c9062067d9.m4a",
+   "fille": "fr/tts/904c0dd590bb.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "homme": "fr/tts/d0a2c22879c6.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leurs": "fr/tts/2908150a6ce6.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "médecin": "fr/tts/e0912c9f78c8.m4a",
+   "n'avons": "fr/tts/d8bc04b4ee8b.m4a",
+   "nom": "fr/tts/1c7f2dce7aac.m4a",
+   "note": "fr/tts/cc19dda031b4.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "prix": "fr/tts/b1546336f359.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vieil": "fr/tts/baa357f8c959.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

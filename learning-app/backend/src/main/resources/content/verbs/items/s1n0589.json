@@ -409,16 +409,763 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni dążyli do tego celu, zanim się przeprowadzili.",
+   "en": "They had pursued this goal before they moved.",
+   "es": "Habían perseguido este objetivo antes de mudarse.",
+   "fr": "Ils avaient poursuivi cet objectif avant de déménager."
+  },
+  "LIT": {
+   "pl": "Wtedy dążyła do sławy.",
+   "en": "Then she pursued glory.",
+   "es": "Entonces persiguió la gloria.",
+   "fr": "Alors, elle poursuivit la gloire."
+  },
+  "IMPF": {
+   "pl": "On dążył do swojego celu przez cały rok.",
+   "en": "He was pursuing his goal all year.",
+   "es": "Él perseguía su objetivo todo el año.",
+   "fr": "Il poursuivait son but toute l'année."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku dążył do swojego celu.",
+   "en": "He pursued his goal last year.",
+   "es": "El año pasado persiguió su objetivo.",
+   "fr": "L'année dernière, il a poursuivi son objectif."
+  },
+  "PERF": {
+   "pl": "Nigdy nie dążyliśmy do sławy.",
+   "en": "We have never pursued fame.",
+   "es": "Nunca hemos perseguido la fama.",
+   "fr": "Nous n'avons jamais poursuivi la célébrité."
+  },
+  "PRES": {
+   "pl": "Zawsze dążę do swoich celów.",
+   "en": "I always pursue my goals.",
+   "es": "Siempre persigo mis metas.",
+   "fr": "Je poursuis toujours mes objectifs."
+  },
+  "CONT": {
+   "pl": "Obecnie dążysz do swojego celu.",
+   "en": "You are pursuing your goal right now.",
+   "es": "Estás persiguiendo tu objetivo ahora mismo.",
+   "fr": "Tu es en train de poursuivre ton objectif."
+  },
+  "NEAR": {
+   "pl": "Zamierzam dążyć do tego celu.",
+   "en": "I am going to pursue this goal.",
+   "es": "Voy a perseguir este objetivo.",
+   "fr": "Je vais poursuivre cet objectif."
+  },
+  "FUT": {
+   "pl": "Będziemy dążyć do zwycięstwa.",
+   "en": "We will pursue victory.",
+   "es": "Perseguiremos la victoria.",
+   "fr": "Nous poursuivrons la victoire."
+  },
+  "COND": {
+   "pl": "Ty byś dążył do lepszej pracy.",
+   "en": "You would pursue a better position.",
+   "es": "Perseguirías un puesto mejor.",
+   "fr": "Tu poursuivrais un meilleur poste."
+  },
+  "COND2": {
+   "pl": "Dążylibyście do większych celów.",
+   "en": "You would have pursued greater goals.",
+   "es": "Habríais perseguido metas mayores.",
+   "fr": "Vous auriez poursuivi de plus grands objectifs."
+  },
+  "SUBJ": {
+   "pl": "Mam nadzieję, że oni dążą do celu.",
+   "en": "I hope they pursue their goal.",
+   "es": "Espero que persigan su objetivo.",
+   "fr": "J'espère qu'ils poursuivent leur objectif."
+  },
+  "SUBJ2": {
+   "pl": "Byli zaskoczeni, że dążyłem do tego celu.",
+   "en": "They were surprised that I pursued this goal.",
+   "es": "Estaban sorprendidos de que persiguiera este objetivo.",
+   "fr": "Ils étaient surpris que j'aie poursuivi cet objectif."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Wtedy dążyła do sławy.",
+     "en": "Then she pursued glory.",
+     "es": "Entonces persiguió la gloria.",
+     "fr": "Alors, elle poursuivit la gloire."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Wtedy dążyła do sławy.",
+     "en": "Then she pursued glory.",
+     "es": "Entonces persiguió la gloria.",
+     "fr": "Alors, elle poursuivit la gloire."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Nigdy nie dążyliśmy do sławy.",
+     "en": "We have never pursued fame.",
+     "es": "Nunca hemos perseguido la fama.",
+     "fr": "Nous n'avons jamais poursuivi la célébrité."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "better": {
+    "pl": "lepszy, lepiej",
+    "es": "mejor",
+    "fr": "meilleur, mieux"
+   },
+   "fame": {
+    "pl": "sława",
+    "es": "fama",
+    "fr": "célébrité, renommée"
+   },
+   "glory": {
+    "pl": "chwała, sława",
+    "es": "gloria",
+    "fr": "gloire"
+   },
+   "goal": {
+    "pl": "cel",
+    "es": "objetivo, meta",
+    "fr": "objectif, but"
+   },
+   "goals": {
+    "pl": "cele",
+    "es": "objetivos, metas",
+    "fr": "objectifs, buts"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "greater": {
+    "pl": "większe, większe (stopień wyższy)",
+    "es": "mayores, más grandes",
+    "fr": "plus grands, plus importants"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "hope": {
+    "pl": "mieć nadzieję",
+    "es": "esperar",
+    "fr": "espérer"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "moved": {
+    "pl": "przeprowadzać się, ruszać",
+    "es": "mudarse, moverse",
+    "fr": "déménager, se déplacer"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "position": {
+    "pl": "pozycja, stanowisko",
+    "es": "posición, puesto",
+    "fr": "position, poste"
+   },
+   "pursue": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir",
+    "fr": "poursuivre"
+   },
+   "pursued": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir",
+    "fr": "poursuivre"
+   },
+   "pursuing": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir",
+    "fr": "poursuivre"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "their": {
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "victory": {
+    "pl": "zwycięstwo",
+    "es": "victoria",
+    "fr": "victoire"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "espero": {
+    "pl": "mieć nadzieję, oczekiwać",
+    "fr": "espérer, attendre"
+   },
+   "estaban": {
+    "pl": "być (oni)",
+    "fr": "être (ils)"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fama": {
+    "pl": "sława, rozgłos",
+    "fr": "fame, renommée"
+   },
+   "gloria": {
+    "pl": "chwała, sława",
+    "fr": "gloire"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "mayores": {
+    "pl": "starsi, więksi",
+    "fr": "plus âgés, grands"
+   },
+   "mejor": {
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
+   },
+   "metas": {
+    "pl": "cele",
+    "fr": "objectifs, buts"
+   },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "mudarse": {
+    "pl": "przeprowadzać się, przenieść się",
+    "fr": "déménager"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "objetivo": {
+    "pl": "cel, zadanie",
+    "fr": "objectif, but"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "perseguido": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "perseguir": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "perseguiremos": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "perseguirías": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "perseguía": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "persigan": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "persigo": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "persiguiendo": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "persiguiera": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "persiguió": {
+    "pl": "dążyć do (celu)",
+    "fr": "poursuivre"
+   },
+   "puesto": {
+    "pl": "położyć, postawić",
+    "fr": "mettre, posé"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sorprendidos": {
+    "pl": "zaskoczeni, zdziwieni",
+    "fr": "surpris, étonnés"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "victoria": {
+    "pl": "zwycięstwo",
+    "fr": "victoire"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "alors": {
+    "pl": "wtedy, wówczas",
+    "es": "entonces"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "but": {
+    "pl": "wypić (boire, czas przeszły)",
+    "es": "beber (pretérito de boire)"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "célébrité": {
+    "pl": "sława, celebryta",
+    "es": "fama, celebridad"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "déménager": {
+    "pl": "przeprowadzać się",
+    "es": "mudarse"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "gloire": {
+    "pl": "chwała, sława",
+    "es": "gloria, fama"
+   },
+   "grands": {
+    "pl": "duzi, wielcy, wysocy",
+    "es": "grandes, altos"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'aie": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'espère": {
+    "pl": "mieć nadzieję (ja)",
+    "es": "esperar (yo)"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "meilleur": {
+    "pl": "lepszy",
+    "es": "mejor"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "n'avons": {
+    "pl": "mieć (my, przeczenie)",
+    "es": "tener (nosotros, negación)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "objectif": {
+    "pl": "cel",
+    "es": "objetivo"
+   },
+   "objectifs": {
+    "pl": "cele",
+    "es": "objetivos"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "poste": {
+    "pl": "stanowisko, poczta",
+    "es": "puesto, correo"
+   },
+   "poursuis": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivait": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivent": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivi": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivit": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivrais": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivre": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "poursuivrons": {
+    "pl": "dążyć do (celu)",
+    "es": "perseguir"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "surpris": {
+    "pl": "zaskoczony",
+    "es": "sorprendido"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "victoire": {
+    "pl": "zwycięstwo",
+    "es": "victoria"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "étaient": {
+    "pl": "być (oni, czas przeszły)",
+    "es": "ser/estar (ellos, pasado)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -439,7 +1186,64 @@
    "were pursuing": "en/tts/e7444b4eb1d5.m4a",
    "am pursuing": "en/tts/a439f4521281.m4a",
    "are pursuing": "en/tts/d9817d6b900d.m4a",
-   "is pursuing": "en/tts/5d84c6d50331.m4a"
+   "is pursuing": "en/tts/5d84c6d50331.m4a",
+   "They had pursued this goal before they moved.": "en/tts/34608a46ff9a.m4a",
+   "Then she pursued glory.": "en/tts/b3553626d781.m4a",
+   "He was pursuing his goal all year.": "en/tts/b8d0b21019d9.m4a",
+   "He pursued his goal last year.": "en/tts/29e9d517728e.m4a",
+   "We have never pursued fame.": "en/tts/794ded04a124.m4a",
+   "I always pursue my goals.": "en/tts/a8e6866e3aa1.m4a",
+   "You are pursuing your goal right now.": "en/tts/533d847ee21b.m4a",
+   "I am going to pursue this goal.": "en/tts/dc07e3b8fb56.m4a",
+   "We will pursue victory.": "en/tts/127d823c13b6.m4a",
+   "You would pursue a better position.": "en/tts/bbc555136f1e.m4a",
+   "You would have pursued greater goals.": "en/tts/ed52b6b7b420.m4a",
+   "I hope they pursue their goal.": "en/tts/d83d2c624380.m4a",
+   "They were surprised that I pursued this goal.": "en/tts/24dbc7c66e26.m4a",
+   "fame": "en/tts/409ef8b67b0d.m4a",
+   "goal": "en/tts/e07d38da1391.m4a",
+   "goals": "en/tts/ff7f6c13d3a7.m4a",
+   "greater": "en/tts/edef66076326.m4a",
+   "position": "en/tts/2a3361dbdd0f.m4a",
+   "pursuing": "en/tts/62ae4c196d9b.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "glory": "en/tts/3522b15cbf6f.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "hope": "en/tts/12c0ce1b3be7.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "moved": "en/tts/b4f5ca4374c1.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "their": "en/tts/b1acbd76f218.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "victory": "en/tts/b44e5030bf25.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "perseguir": "es/tts/889d7211e6d7.m4a",
@@ -507,7 +1311,59 @@
    "persiguieras": "es/tts/491335e7d1af.m4a",
    "persiguiéramos": "es/tts/39f3fd1fccc5.m4a",
    "persiguierais": "es/tts/840950846abd.m4a",
-   "persiguieran": "es/tts/577c60a57345.m4a"
+   "persiguieran": "es/tts/577c60a57345.m4a",
+   "Habían perseguido este objetivo antes de mudarse.": "es/tts/18344f66ac9f.m4a",
+   "Entonces persiguió la gloria.": "es/tts/2a8b5f304c10.m4a",
+   "Él perseguía su objetivo todo el año.": "es/tts/161bb392f027.m4a",
+   "El año pasado persiguió su objetivo.": "es/tts/bd2cdee7b9c3.m4a",
+   "Nunca hemos perseguido la fama.": "es/tts/61ec8c07c60b.m4a",
+   "Siempre persigo mis metas.": "es/tts/799a0d85d6e6.m4a",
+   "Estás persiguiendo tu objetivo ahora mismo.": "es/tts/a398817a9080.m4a",
+   "Voy a perseguir este objetivo.": "es/tts/38253cf1125a.m4a",
+   "Perseguiremos la victoria.": "es/tts/b37f6cb9de32.m4a",
+   "Perseguirías un puesto mejor.": "es/tts/ee7b252ee35c.m4a",
+   "Habríais perseguido metas mayores.": "es/tts/b70b6fe60c15.m4a",
+   "Espero que persigan su objetivo.": "es/tts/5740e1c2ca90.m4a",
+   "Estaban sorprendidos de que persiguiera este objetivo.": "es/tts/55efdcc3779d.m4a",
+   "fama": "es/tts/786130af3b6e.m4a",
+   "gloria": "es/tts/dedba260496c.m4a",
+   "mayores": "es/tts/9cbd1fe0f54e.m4a",
+   "metas": "es/tts/2e762c501d4e.m4a",
+   "objetivo": "es/tts/e61dc5d6e9cb.m4a",
+   "perseguido": "es/tts/8f99c4b1d929.m4a",
+   "persiguiendo": "es/tts/228d6a5a3ade.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "espero": "es/tts/1451aaf96154.m4a",
+   "estaban": "es/tts/8e2888e27b4c.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "mudarse": "es/tts/3147d69f6fd7.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "puesto": "es/tts/2906fec3b473.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sorprendidos": "es/tts/8ab4602b7e24.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "victoria": "es/tts/11f47a28ffc1.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "poursuivre": "fr/tts/5499c0f7da61.m4a",
@@ -572,7 +1428,68 @@
    "ait poursuivi": "fr/tts/5e23dad3feab.m4a",
    "ayons poursuivi": "fr/tts/74abf47d93b6.m4a",
    "ayez poursuivi": "fr/tts/2cc64ceff06a.m4a",
-   "aient poursuivi": "fr/tts/b067cf26b9d3.m4a"
+   "aient poursuivi": "fr/tts/b067cf26b9d3.m4a",
+   "Ils avaient poursuivi cet objectif avant de déménager.": "fr/tts/aa8716f6c82f.m4a",
+   "Alors, elle poursuivit la gloire.": "fr/tts/1592ba703793.m4a",
+   "Il poursuivait son but toute l'année.": "fr/tts/318c40054697.m4a",
+   "L'année dernière, il a poursuivi son objectif.": "fr/tts/27be22c923e2.m4a",
+   "Nous n'avons jamais poursuivi la célébrité.": "fr/tts/882426e5e6b3.m4a",
+   "Je poursuis toujours mes objectifs.": "fr/tts/fa70c0f195c0.m4a",
+   "Tu es en train de poursuivre ton objectif.": "fr/tts/af5deed91959.m4a",
+   "Je vais poursuivre cet objectif.": "fr/tts/e208a5d0631e.m4a",
+   "Nous poursuivrons la victoire.": "fr/tts/f2fb64a61923.m4a",
+   "Tu poursuivrais un meilleur poste.": "fr/tts/119339895cfc.m4a",
+   "Vous auriez poursuivi de plus grands objectifs.": "fr/tts/9c2d521dff3a.m4a",
+   "J'espère qu'ils poursuivent leur objectif.": "fr/tts/1ee89f6b2905.m4a",
+   "Ils étaient surpris que j'aie poursuivi cet objectif.": "fr/tts/ec3b9a9712c6.m4a",
+   "célébrité": "fr/tts/619e4b2c9d71.m4a",
+   "gloire": "fr/tts/f9d6686f23e4.m4a",
+   "objectif": "fr/tts/2ffbd33cc714.m4a",
+   "objectifs": "fr/tts/cca18d8f9709.m4a",
+   "poursuivi": "fr/tts/a63ceb3c23c8.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "but": "fr/tts/02430c591179.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "déménager": "fr/tts/6069760e9158.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "grands": "fr/tts/e9beecb3072d.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'aie": "fr/tts/e545d12facac.m4a",
+   "j'espère": "fr/tts/6988c0bd63ae.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "meilleur": "fr/tts/851a067ab126.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "n'avons": "fr/tts/d8bc04b4ee8b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "poste": "fr/tts/041417a1f497.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "victoire": "fr/tts/c2132dd59184.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "étaient": "fr/tts/3316b47c2f40.m4a"
   }
  }
 }

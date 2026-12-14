@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Naprawiłem telewizor, zanim wszyscy wrócili do domu.",
+   "en": "I had fixed the television before everybody came home.",
+   "es": "Había reparado el televisor antes de que todos volvieran a casa.",
+   "fr": "J'avais réparé la télévision avant que tout le monde rentre."
+  },
+  "LIT": {
+   "pl": "Stary kowal naprawił wóz przed burzą.",
+   "en": "The old blacksmith fixed the cart before the storm.",
+   "es": "El viejo herrero reparó el carro antes de la tormenta.",
+   "fr": "Le vieux forgeron répara la charrette avant l'orage."
+  },
+  "IMPF": {
+   "pl": "Wy naprawialiście dach, gdy zaczął padać deszcz.",
+   "en": "You were fixing the roof when it started to rain.",
+   "es": "Vosotros reparabais el tejado cuando empezó a llover.",
+   "fr": "Vous répariez le toit quand il a commencé à pleuvoir."
+  },
+  "PAST": {
+   "pl": "Wczoraj naprawiłem krzesło w salonie.",
+   "en": "I fixed the chair in the living room yesterday.",
+   "es": "Ayer reparé la silla del salón.",
+   "fr": "Hier, j'ai réparé la chaise du salon."
+  },
+  "PERF": {
+   "pl": "Oni już naprawili pralkę dwa razy.",
+   "en": "They have fixed the washing machine twice.",
+   "es": "Ellos ya han reparado la lavadora dos veces.",
+   "fr": "Ils ont déjà réparé la machine à laver deux fois."
+  },
+  "PRES": {
+   "pl": "Tata naprawia zegar co sobotę.",
+   "en": "Dad fixes the clock every Saturday.",
+   "es": "Papá repara el reloj cada sábado.",
+   "fr": "Papa répare l'horloge chaque samedi."
+  },
+  "CONT": {
+   "pl": "Ona właśnie naprawia zepsuty rower.",
+   "en": "She is fixing the broken bike right now.",
+   "es": "Ella está reparando la bicicleta rota.",
+   "fr": "Elle répare le vélo cassé en ce moment."
+  },
+  "NEAR": {
+   "pl": "My zamierzamy naprawić zlew po obiedzie.",
+   "en": "We are going to fix the sink after lunch.",
+   "es": "Vamos a reparar el fregadero después de la comida.",
+   "fr": "Nous allons réparer l'évier après le déjeuner."
+  },
+  "FUT": {
+   "pl": "Mechanik naprawi samochód do piątku.",
+   "en": "The mechanic will fix the car by Friday.",
+   "es": "El mecánico reparará el coche antes del viernes.",
+   "fr": "Le mécanicien réparera la voiture avant vendredi."
+  },
+  "COND": {
+   "pl": "Naprawiłbym furtkę, gdybym miał narzędzia.",
+   "en": "I would fix the gate if I had tools.",
+   "es": "Yo repararía la puerta si tuviera herramientas.",
+   "fr": "Je réparerais le portail si j'avais des outils."
+  },
+  "COND2": {
+   "pl": "On naprawiłby laptopa, gdyby miał części.",
+   "en": "He would have fixed the laptop if he had had the parts.",
+   "es": "Él habría reparado el portátil si hubiera tenido las piezas.",
+   "fr": "Il aurait réparé l'ordinateur portable s'il avait eu les pièces."
+  },
+  "SUBJ": {
+   "pl": "Chcę, aby hydraulik naprawił kran dziś.",
+   "en": "I want the plumber to fix the tap today.",
+   "es": "Quiero que el fontanero repare el grifo hoy.",
+   "fr": "Je veux que le plombier répare le robinet aujourd'hui."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, że on naprawił piec przed zimą.",
+   "en": "It was important that he fixed the stove before winter.",
+   "es": "Era importante que él reparara la estufa antes del invierno.",
+   "fr": "C'était important qu'il ait réparé le poêle avant l'hiver."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Stary kowal naprawił wóz przed burzą.",
+     "en": "The old blacksmith fixed the cart before the storm.",
+     "es": "El viejo herrero reparó el carro antes de la tormenta.",
+     "fr": "Le vieux forgeron répara la charrette avant l'orage."
+    }
+   ],
    "PRES": [
     {
      "en": "The dentist fixes the small tooth.",
@@ -429,79 +516,1065 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Stary kowal naprawił wóz przed burzą.",
+     "en": "The old blacksmith fixed the cart before the storm.",
+     "es": "El viejo herrero reparó el carro antes de la tormenta.",
+     "fr": "Le vieux forgeron répara la charrette avant l'orage."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Oni już naprawili pralkę dwa razy.",
+     "en": "They have fixed the washing machine twice.",
+     "es": "Ellos ya han reparado la lavadora dos veces.",
+     "fr": "Ils ont déjà réparé la machine à laver deux fois."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Ona właśnie naprawia zepsuty rower.",
+     "en": "She is fixing the broken bike right now.",
+     "es": "Ella está reparando la bicicleta rota.",
+     "fr": "Elle répare le vélo cassé en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "behind": {
     "pl": "za",
     "es": "detrás de",
     "fr": "derrière"
    },
+   "bike": {
+    "pl": "rower",
+    "es": "bici, bicicleta",
+    "fr": "vélo"
+   },
+   "blacksmith": {
+    "pl": "kowal",
+    "es": "herrero, forjador",
+    "fr": "forgeron"
+   },
+   "broken": {
+    "pl": "łamać, zepsuć",
+    "es": "romper, partir",
+    "fr": "casser, briser"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
+   },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche, auto",
+    "fr": "voiture"
+   },
+   "cart": {
+    "pl": "wózek, wóz",
+    "es": "carro, carreta",
+    "fr": "charrette, chariot"
+   },
+   "chair": {
+    "pl": "krzesło",
+    "es": "silla",
+    "fr": "chaise"
+   },
+   "clock": {
+    "pl": "zegar, budzik",
+    "es": "reloj",
+    "fr": "horloge, réveil"
+   },
+   "dad": {
+    "pl": "tata",
+    "es": "papá",
+    "fr": "papa"
+   },
    "dentist": {
     "pl": "dentysta",
     "es": "dentista",
     "fr": "dentiste"
    },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "everybody": {
+    "pl": "wszyscy, każdy",
+    "es": "todos",
+    "fr": "tout le monde"
+   },
+   "fix": {
+    "pl": "naprawiać",
+    "es": "reparar",
+    "fr": "réparer"
+   },
+   "fixed": {
+    "pl": "naprawiać",
+    "es": "reparar",
+    "fr": "réparer"
+   },
    "fixes": {
-    "pl": "leczy",
-    "es": "cura/arregla",
-    "fr": "soigne"
+    "pl": "naprawiać",
+    "es": "reparar",
+    "fr": "réparer"
    },
    "fixing": {
-    "pl": "fix – naprawia (is fixing)",
-    "es": "fix – reparando (is fixing)",
-    "fr": "fix – réparer (is fixing)"
+    "pl": "naprawiać",
+    "es": "reparar",
+    "fr": "réparer"
+   },
+   "friday": {
+    "pl": "piątek",
+    "es": "viernes",
+    "fr": "vendredi"
+   },
+   "gate": {
+    "pl": "brama, furtka",
+    "es": "puerta, portón",
+    "fr": "portail, portillon"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "home": {
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "kitchen": {
     "pl": "kuchnia",
     "es": "cocina",
     "fr": "cuisine"
    },
+   "laptop": {
+    "pl": "laptop, komputer przenośny",
+    "es": "portátil, ordenador portátil",
+    "fr": "ordinateur portable"
+   },
+   "living": {
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "vivre, habiter"
+   },
+   "lunch": {
+    "pl": "obiad, lunch",
+    "es": "almuerzo, comida",
+    "fr": "déjeuner"
+   },
+   "machine": {
+    "pl": "maszyna, automat",
+    "es": "máquina",
+    "fr": "machine"
+   },
+   "mechanic": {
+    "pl": "mechanik",
+    "es": "mecánico, mecánica",
+    "fr": "mécanicien, mécanicienne"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "painter": {
     "pl": "malarz",
     "es": "pintor",
     "fr": "peintre"
    },
+   "parts": {
+    "pl": "części, części (auto)",
+    "es": "piezas, repuestos",
+    "fr": "pièces"
+   },
+   "plumber": {
+    "pl": "hydraulik",
+    "es": "fontanero, plomero",
+    "fr": "plombier"
+   },
+   "rain": {
+    "pl": "deszcz",
+    "es": "lluvia",
+    "fr": "pluie"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "roof": {
+    "pl": "dach",
+    "es": "tejado, techo",
+    "fr": "toit"
+   },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
+   "saturday": {
+    "pl": "sobota",
+    "es": "sábado",
+    "fr": "samedi"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "sink": {
+    "pl": "zlew, umywalka",
+    "es": "fregadero, lavabo",
+    "fr": "évier, lavabo"
+   },
    "small": {
     "pl": "mały",
     "es": "pequeño",
     "fr": "petit"
    },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "storm": {
+    "pl": "burza",
+    "es": "tormenta",
+    "fr": "orage"
+   },
+   "stove": {
+    "pl": "kuchenka, piec",
+    "es": "estufa, cocina",
+    "fr": "cuisinière, poêle"
+   },
+   "tap": {
+    "pl": "kran",
+    "es": "grifo",
+    "fr": "robinet"
+   },
+   "television": {
+    "pl": "telewizja, telewizor",
+    "es": "televisión",
+    "fr": "télévision"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tools": {
+    "pl": "narzędzia",
+    "es": "herramientas",
+    "fr": "outils"
    },
    "tooth": {
     "pl": "ząb",
     "es": "diente",
     "fr": "dent"
    },
+   "twice": {
+    "pl": "dwa razy",
+    "es": "dos veces",
+    "fr": "deux fois"
+   },
    "wall": {
-    "pl": "mur",
-    "es": "pared",
+    "pl": "ściana, mur",
+    "es": "pared, muro",
     "fr": "mur"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "washing": {
+    "pl": "myć, umyć",
+    "es": "lavar",
+    "fr": "laver"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "winter": {
+    "pl": "zima",
+    "es": "invierno",
+    "fr": "hiver"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bicicleta": {
+    "pl": "rower",
+    "fr": "vélo, bicyclette"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "carro": {
+    "pl": "wóz, wózek",
+    "fr": "charrette, chariot"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "comida": {
+    "pl": "jedzenie, posiłek",
+    "fr": "nourriture, repas"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "empezó": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "estufa": {
+    "pl": "piec, kuchenka",
+    "fr": "poêle, cuisinière"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "fontanero": {
+    "pl": "hydraulik",
+    "fr": "plombier"
+   },
+   "fregadero": {
+    "pl": "zlew, zlewozmywak",
+    "fr": "évier"
+   },
+   "grifo": {
+    "pl": "kran, zawór",
+    "fr": "robinet"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "herramientas": {
+    "pl": "narzędzia",
+    "fr": "outils"
+   },
+   "herrero": {
+    "pl": "kowal, ślusarz",
+    "fr": "forgeron, ferronnier"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "invierno": {
+    "pl": "zima",
+    "fr": "hiver"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "lavadora": {
+    "pl": "pralka",
+    "fr": "machine à laver"
+   },
+   "llover": {
+    "pl": "padać (o deszczu)",
+    "fr": "pleuvoir"
+   },
+   "mecánico": {
+    "pl": "mechanik, mechaniczny",
+    "fr": "mécanicien, mécanique"
+   },
+   "papá": {
+    "pl": "tata",
+    "fr": "papa"
+   },
+   "piezas": {
+    "pl": "części, sztuki",
+    "fr": "pièces"
+   },
+   "portátil": {
+    "pl": "laptop, przenośny",
+    "fr": "ordinateur portable, portable"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "reloj": {
+    "pl": "zegar, zegarek",
+    "fr": "horloge, montre"
+   },
+   "repara": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparabais": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparado": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparando": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparar": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparara": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparará": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "repararía": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "repare": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparé": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "reparó": {
+    "pl": "naprawiać",
+    "fr": "réparer"
+   },
+   "rota": {
+    "pl": "zepsuta, złamana",
+    "fr": "cassée, en panne"
+   },
+   "salón": {
+    "pl": "salon, sala",
+    "fr": "salon, salle"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "silla": {
+    "pl": "krzesło, fotel",
+    "fr": "chaise"
+   },
+   "sábado": {
+    "pl": "sobota",
+    "fr": "samedi"
+   },
+   "tejado": {
+    "pl": "dach",
+    "fr": "toit"
+   },
+   "televisor": {
+    "pl": "telewizor",
+    "fr": "téléviseur"
+   },
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
+   "tormenta": {
+    "pl": "burza",
+    "fr": "orage"
+   },
+   "tuviera": {
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
+   },
+   "viejo": {
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
+   "volvieran": {
+    "pl": "wracać, wrócić",
+    "fr": "revenir, rentrer"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "yo": {
+    "pl": "ja",
+    "fr": "je, moi"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "cassé": {
+    "pl": "tłuc, zbić, łamać",
+    "es": "romper, quebrar"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaise": {
+    "pl": "krzesło",
+    "es": "silla"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "charrette": {
+    "pl": "wóz, furmanka",
+    "es": "carreta"
+   },
+   "commencé": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjeuner": {
+    "pl": "jeść obiad, obiad",
+    "es": "almorzar, almuerzo"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
+   "forgeron": {
+    "pl": "kowal",
+    "es": "herrero"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'hiver": {
+    "pl": "zima",
+    "es": "invierno"
+   },
+   "l'horloge": {
+    "pl": "zegar",
+    "es": "el reloj"
+   },
+   "l'orage": {
+    "pl": "burza",
+    "es": "la tormenta"
+   },
+   "l'ordinateur": {
+    "pl": "komputer",
+    "es": "el ordenador"
+   },
+   "l'évier": {
+    "pl": "zlew",
+    "es": "fregadero"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "laver": {
+    "pl": "myć, umyć",
+    "es": "lavar"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "machine": {
+    "pl": "maszyna, maszyna do szycia",
+    "es": "máquina"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "monde": {
+    "pl": "świat, ludzie",
+    "es": "mundo, gente"
+   },
+   "mécanicien": {
+    "pl": "mechanik",
+    "es": "mecánico"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "ont": {
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "outils": {
+    "pl": "narzędzia",
+    "es": "herramientas"
+   },
+   "papa": {
+    "pl": "tata",
+    "es": "papá"
+   },
+   "pièces": {
+    "pl": "monety, sztuki",
+    "es": "monedas, piezas"
+   },
+   "pleuvoir": {
+    "pl": "padać (o deszczu)",
+    "es": "llover"
+   },
+   "plombier": {
+    "pl": "hydraulik",
+    "es": "fontanero"
+   },
+   "portable": {
+    "pl": "przenośny, laptop",
+    "es": "portátil"
+   },
+   "portail": {
+    "pl": "brama",
+    "es": "portón, portal"
+   },
+   "poêle": {
+    "pl": "patelnia",
+    "es": "sartén"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rentre": {
+    "pl": "wracać, wrócić (do domu)",
+    "es": "volver, regresar"
+   },
+   "robinet": {
+    "pl": "kran",
+    "es": "grifo"
+   },
+   "répara": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "répare": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "réparer": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "réparera": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "réparerais": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "répariez": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "réparé": {
+    "pl": "naprawiać",
+    "es": "reparar"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "salon": {
+    "pl": "salon, pokój dzienny",
+    "es": "salón, sala de estar"
+   },
+   "samedi": {
+    "pl": "sobota",
+    "es": "sábado"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "toit": {
+    "pl": "dach",
+    "es": "tejado, techo"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "télévision": {
+    "pl": "telewizja",
+    "es": "televisión"
+   },
+   "vendredi": {
+    "pl": "piątek",
+    "es": "viernes"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche, carro"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bici, bicicleta"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -521,24 +1594,120 @@
    "am fixing": "en/tts/ff929e905772.m4a",
    "are fixing": "en/tts/d6400d7d298b.m4a",
    "is fixing": "en/tts/5587c7547f1c.m4a",
+   "I had fixed the television before everybody came home.": "en/tts/9314d6b43029.m4a",
+   "The old blacksmith fixed the cart before the storm.": "en/tts/888a986c7e4a.m4a",
+   "You were fixing the roof when it started to rain.": "en/tts/de92980be8ac.m4a",
+   "I fixed the chair in the living room yesterday.": "en/tts/2bbeb50f995f.m4a",
+   "They have fixed the washing machine twice.": "en/tts/f907caab1852.m4a",
+   "Dad fixes the clock every Saturday.": "en/tts/03df009321a5.m4a",
+   "She is fixing the broken bike right now.": "en/tts/3ddf3082f4a2.m4a",
+   "We are going to fix the sink after lunch.": "en/tts/4fcb508cba10.m4a",
+   "The mechanic will fix the car by Friday.": "en/tts/922672895674.m4a",
+   "I would fix the gate if I had tools.": "en/tts/fe350ab9ca40.m4a",
+   "He would have fixed the laptop if he had had the parts.": "en/tts/d73eed435d9b.m4a",
+   "I want the plumber to fix the tap today.": "en/tts/d8897b4e4bf6.m4a",
+   "It was important that he fixed the stove before winter.": "en/tts/b67aef2bb89e.m4a",
    "The dentist fixes the small tooth.": "en/tts/a2282b52c67c.m4a",
    "The painter is fixing an old wall behind the kitchen.": "en/tts/26c920c13fab.m4a",
+   "blacksmith": "en/tts/539642e30717.m4a",
+   "cart": "en/tts/e5ab55577e77.m4a",
    "fixing": "en/tts/84f8533f4ad8.m4a",
+   "sink": "en/tts/4eb54bc2b0d4.m4a",
+   "stove": "en/tts/f856f4d371e4.m4a",
    "fixed": "en/tts/2a255227b2b0.m4a",
    "fix": "en/tts/ec90b1d83d22.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "behind": "en/tts/412e11ac3f04.m4a",
+   "bike": "en/tts/7de39d6fa462.m4a",
+   "broken": "en/tts/3d6b56d5f976.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
+   "chair": "en/tts/d4548c9101df.m4a",
+   "clock": "en/tts/90b7afcfc06c.m4a",
+   "dad": "en/tts/1050ac2f1708.m4a",
    "dentist": "en/tts/3ee421391708.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "everybody": "en/tts/6d5bdb327b16.m4a",
+   "friday": "en/tts/ee194f0becb0.m4a",
+   "gate": "en/tts/45ead371678c.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "kitchen": "en/tts/a0708424217b.m4a",
+   "laptop": "en/tts/31d39d111082.m4a",
+   "living": "en/tts/cea01f7c4944.m4a",
+   "lunch": "en/tts/8320c9a932a5.m4a",
+   "machine": "en/tts/a6e0e3e83492.m4a",
+   "mechanic": "en/tts/360083f17720.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
    "painter": "en/tts/4b79ecb53455.m4a",
+   "parts": "en/tts/b1105194c97b.m4a",
+   "plumber": "en/tts/75be220289b6.m4a",
+   "rain": "en/tts/6cb7c4849a8c.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "roof": "en/tts/f8a64a73297c.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "saturday": "en/tts/b048a2e59141.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "small": "en/tts/4f1624312440.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "storm": "en/tts/1a27ab3d40fe.m4a",
+   "tap": "en/tts/f6970941f6a2.m4a",
+   "television": "en/tts/7b03b17866e4.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tools": "en/tts/d223097a97b8.m4a",
    "tooth": "en/tts/fc0328723af1.m4a",
-   "wall": "en/tts/6aa7a9862424.m4a"
+   "twice": "en/tts/73ede48658f9.m4a",
+   "wall": "en/tts/6aa7a9862424.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "washing": "en/tts/8e33b99ef3dc.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "winter": "en/tts/52e491bf55b2.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
+   "Había reparado el televisor antes de que todos volvieran a casa.": "es/tts/a02e0dbd592e.m4a",
+   "El viejo herrero reparó el carro antes de la tormenta.": "es/tts/feb916140400.m4a",
+   "Vosotros reparabais el tejado cuando empezó a llover.": "es/tts/ea9802575241.m4a",
+   "Ayer reparé la silla del salón.": "es/tts/52123e3f9362.m4a",
+   "Ellos ya han reparado la lavadora dos veces.": "es/tts/804a1e211d46.m4a",
+   "Papá repara el reloj cada sábado.": "es/tts/2cf14a01e498.m4a",
+   "Ella está reparando la bicicleta rota.": "es/tts/61d70170d5bf.m4a",
+   "Vamos a reparar el fregadero después de la comida.": "es/tts/898624b61aa9.m4a",
+   "El mecánico reparará el coche antes del viernes.": "es/tts/0769b95ada0c.m4a",
+   "Yo repararía la puerta si tuviera herramientas.": "es/tts/0877087bea09.m4a",
+   "Él habría reparado el portátil si hubiera tenido las piezas.": "es/tts/e9b1e5f459b7.m4a",
+   "Quiero que el fontanero repare el grifo hoy.": "es/tts/5f715842195d.m4a",
+   "Era importante que él reparara la estufa antes del invierno.": "es/tts/0b6d7d710025.m4a",
+   "estufa": "es/tts/90e7b5488a3e.m4a",
+   "fregadero": "es/tts/84655b681a57.m4a",
+   "grifo": "es/tts/51ac1abfe3ec.m4a",
+   "herrero": "es/tts/fd85ae7fbc83.m4a",
+   "piezas": "es/tts/0cbe10e659ce.m4a",
+   "rota": "es/tts/013446c08e29.m4a",
    "reparar": "es/tts/4f28c7e7c651.m4a",
    "había reparado": "es/tts/9ece308bba90.m4a",
    "habías reparado": "es/tts/95067066a0bf.m4a",
@@ -604,9 +1773,88 @@
    "repararas": "es/tts/c347a4212a45.m4a",
    "reparáramos": "es/tts/d32373982f3c.m4a",
    "repararais": "es/tts/1dc4dd3d9d25.m4a",
-   "repararan": "es/tts/c8581d63f51a.m4a"
+   "repararan": "es/tts/c8581d63f51a.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bicicleta": "es/tts/9565f4e9ddf4.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "carro": "es/tts/c24d827332bf.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "comida": "es/tts/435da6c0226b.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "empezó": "es/tts/d764d9335d3f.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "fontanero": "es/tts/0b18daac5f38.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "han": "es/tts/a5669167626e.m4a",
+   "herramientas": "es/tts/4102e7d4f9e2.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "invierno": "es/tts/1bc3a6f7a917.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "lavadora": "es/tts/5bb435be4d59.m4a",
+   "llover": "es/tts/c1a8c0e1edf6.m4a",
+   "mecánico": "es/tts/48613ad3557e.m4a",
+   "papá": "es/tts/a4b831c45f53.m4a",
+   "portátil": "es/tts/bf850c86fd76.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "reloj": "es/tts/54a7c92c1bb5.m4a",
+   "reparado": "es/tts/3f6f9140ca49.m4a",
+   "reparando": "es/tts/a6b991823d28.m4a",
+   "salón": "es/tts/8a3dcb5a41b7.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "silla": "es/tts/e606b017d361.m4a",
+   "sábado": "es/tts/f0d08c682ebc.m4a",
+   "tejado": "es/tts/2c33bebb2a6a.m4a",
+   "televisor": "es/tts/4b3993b5060e.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "tormenta": "es/tts/70242275992d.m4a",
+   "tuviera": "es/tts/56596e86fc44.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "viejo": "es/tts/6ac5f54420dc.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "volvieran": "es/tts/649db92c1c97.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "yo": "es/tts/2ab923a76cd7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
+   "J'avais réparé la télévision avant que tout le monde rentre.": "fr/tts/efe0ca379acd.m4a",
+   "Le vieux forgeron répara la charrette avant l'orage.": "fr/tts/b573b2be53bd.m4a",
+   "Vous répariez le toit quand il a commencé à pleuvoir.": "fr/tts/7323833aff37.m4a",
+   "Hier, j'ai réparé la chaise du salon.": "fr/tts/3f5ac444780e.m4a",
+   "Ils ont déjà réparé la machine à laver deux fois.": "fr/tts/20c1274c3cf5.m4a",
+   "Papa répare l'horloge chaque samedi.": "fr/tts/e4ac695de61f.m4a",
+   "Elle répare le vélo cassé en ce moment.": "fr/tts/e9de8e1cfdcf.m4a",
+   "Nous allons réparer l'évier après le déjeuner.": "fr/tts/586760ee4615.m4a",
+   "Le mécanicien réparera la voiture avant vendredi.": "fr/tts/0e5577b12855.m4a",
+   "Je réparerais le portail si j'avais des outils.": "fr/tts/e6b46c4137aa.m4a",
+   "Il aurait réparé l'ordinateur portable s'il avait eu les pièces.": "fr/tts/1fb86cf69579.m4a",
+   "Je veux que le plombier répare le robinet aujourd'hui.": "fr/tts/49e21d39ea33.m4a",
+   "C'était important qu'il ait réparé le poêle avant l'hiver.": "fr/tts/4d08e2536e77.m4a",
+   "charrette": "fr/tts/53b11e1de1b4.m4a",
+   "forgeron": "fr/tts/02668c1e790b.m4a",
+   "l'évier": "fr/tts/afe0b92d9070.m4a",
+   "mécanicien": "fr/tts/dc6359f9135b.m4a",
+   "robinet": "fr/tts/c6fecdfd9279.m4a",
    "réparer": "fr/tts/c653f5844d0e.m4a",
    "avais réparé": "fr/tts/bb85535d0268.m4a",
    "avait réparé": "fr/tts/0842af5e03a9.m4a",
@@ -668,7 +1916,77 @@
    "ait réparé": "fr/tts/071b0e779ba6.m4a",
    "ayons réparé": "fr/tts/6e069098dd86.m4a",
    "ayez réparé": "fr/tts/4497e9134118.m4a",
-   "aient réparé": "fr/tts/35da65d832e4.m4a"
+   "aient réparé": "fr/tts/35da65d832e4.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "cassé": "fr/tts/0f9ed9f02fc0.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaise": "fr/tts/873ecd8ba5f5.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjeuner": "fr/tts/d02b301c37d4.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'hiver": "fr/tts/bc96f05d1221.m4a",
+   "l'horloge": "fr/tts/cd60897d226c.m4a",
+   "l'orage": "fr/tts/8fad5a2ec303.m4a",
+   "l'ordinateur": "fr/tts/33538f7a1a2c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "laver": "fr/tts/bd86b4af063f.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "machine": "fr/tts/271de38d78ad.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "monde": "fr/tts/845d6c30a6d7.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "outils": "fr/tts/fbf08d9f4455.m4a",
+   "papa": "fr/tts/251773efd48b.m4a",
+   "pièces": "fr/tts/3c0c2db9e730.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
+   "plombier": "fr/tts/88a7c2aad441.m4a",
+   "portable": "fr/tts/9fcbcb1c7d32.m4a",
+   "portail": "fr/tts/22d1ebf4aee1.m4a",
+   "poêle": "fr/tts/2ae9b39cf9c4.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentre": "fr/tts/c2a182b37de3.m4a",
+   "réparé": "fr/tts/574a5a1e65f6.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "salon": "fr/tts/31e92ec39319.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "toit": "fr/tts/0e56a6ae80f6.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "télévision": "fr/tts/93ffbdfe2408.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vélo": "fr/tts/fc0b6d907a21.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

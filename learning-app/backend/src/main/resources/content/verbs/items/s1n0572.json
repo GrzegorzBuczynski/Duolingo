@@ -409,16 +409,931 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona skrytykowała plan, zanim zaczął się zjazd.",
+   "en": "She had criticised the plan before the meeting started.",
+   "es": "Ella había criticado el plan antes de que empezara la reunión.",
+   "fr": "Elle avait critiqué le plan avant que la réunion ne commence."
+  },
+  "LIT": {
+   "pl": "Król skrytykował ministra i opuścił salę.",
+   "en": "The king criticised the minister and left the hall.",
+   "es": "El rey criticó al ministro y salió de la sala.",
+   "fr": "Le roi critiqua le ministre et quitta la salle."
+  },
+  "IMPF": {
+   "pl": "Oni krytykowali jego plan cały poranek.",
+   "en": "They were criticising his plan all morning.",
+   "es": "Ellos criticaban su plan toda la mañana.",
+   "fr": "Ils critiquaient son plan toute la matinée."
+  },
+  "PAST": {
+   "pl": "Wczoraj skrytykowaliście mój plan.",
+   "en": "You criticised my plan yesterday.",
+   "es": "Ayer criticasteis mi plan.",
+   "fr": "Hier, vous avez critiqué mon plan."
+  },
+  "PERF": {
+   "pl": "Ona nigdy nie skrytykowała mojej pracy.",
+   "en": "She has never criticised my work.",
+   "es": "Nunca ha criticado mi trabajo.",
+   "fr": "Elle n'a jamais critiqué mon travail."
+  },
+  "PRES": {
+   "pl": "On zawsze krytykuje moje pomysły.",
+   "en": "He always criticises my ideas.",
+   "es": "Siempre critica mis ideas.",
+   "fr": "Il critique toujours mes idées."
+  },
+  "CONT": {
+   "pl": "Dlaczego mnie teraz krytykujesz?",
+   "en": "Why are you criticising me now?",
+   "es": "¿Por qué me estás criticando ahora?",
+   "fr": "Pourquoi me critiques-tu maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Zamierzamy skrytykować tę decyzję.",
+   "en": "We are going to criticise this decision.",
+   "es": "Vamos a criticar esta decisión.",
+   "fr": "Nous allons critiquer cette décision."
+  },
+  "FUT": {
+   "pl": "Skrytykuję ten plan jutro na spotkaniu.",
+   "en": "I will criticise this plan tomorrow at the meeting.",
+   "es": "Criticaré este plan mañana en la reunión.",
+   "fr": "Je critiquerai ce plan demain à la réunion."
+  },
+  "COND": {
+   "pl": "Czy skrytykowalibyście mnie za ten błąd?",
+   "en": "Would you criticise me for this mistake?",
+   "es": "¿Me criticaríais por este error?",
+   "fr": "Me critiqueriez-vous pour cette erreur ?"
+  },
+  "COND2": {
+   "pl": "Oni skrytykowaliby ten film, ale zasnęli.",
+   "en": "They would have criticised the film, but they fell asleep.",
+   "es": "Habrían criticado la película, pero se quedaron dormidos.",
+   "fr": "Ils auraient critiqué le film, mais ils se sont endormis."
+  },
+  "SUBJ": {
+   "pl": "Ważne jest, żebyś skrytykował ten tekst.",
+   "en": "It is important that you criticise the text.",
+   "es": "Es importante que critiques el texto.",
+   "fr": "Il est important que tu critiques le texte."
+  },
+  "SUBJ2": {
+   "pl": "Byłem smutny, że skrytykowałeś moją pracę.",
+   "en": "I was sad that you criticised my work.",
+   "es": "Estaba triste de que criticaras mi trabajo.",
+   "fr": "J'étais triste que tu aies critiqué mon travail."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Król skrytykował ministra i opuścił salę.",
+     "en": "The king criticised the minister and left the hall.",
+     "es": "El rey criticó al ministro y salió de la sala.",
+     "fr": "Le roi critiqua le ministre et quitta la salle."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Król skrytykował ministra i opuścił salę.",
+     "en": "The king criticised the minister and left the hall.",
+     "es": "El rey criticó al ministro y salió de la sala.",
+     "fr": "Le roi critiqua le ministre et quitta la salle."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Ona nigdy nie skrytykowała mojej pracy.",
+     "en": "She has never criticised my work.",
+     "es": "Nunca ha criticado mi trabajo.",
+     "fr": "Elle n'a jamais critiqué mon travail."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Dlaczego mnie teraz krytykujesz?",
+     "en": "Why are you criticising me now?",
+     "es": "¿Por qué me estás criticando ahora?",
+     "fr": "Pourquoi me critiques-tu maintenant ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "asleep": {
+    "pl": "spać, zasnąć",
+    "es": "dormir(se), quedarse dormido",
+    "fr": "dormir, s'endormir"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "criticise": {
+    "pl": "krytykować",
+    "es": "criticar",
+    "fr": "critiquer"
+   },
+   "criticised": {
+    "pl": "krytykować",
+    "es": "criticar",
+    "fr": "critiquer"
+   },
+   "criticises": {
+    "pl": "krytykować",
+    "es": "criticar",
+    "fr": "critiquer"
+   },
+   "criticising": {
+    "pl": "krytykować",
+    "es": "criticar",
+    "fr": "critiquer"
+   },
+   "decision": {
+    "pl": "decyzja",
+    "es": "decisión",
+    "fr": "décision"
+   },
+   "fell": {
+    "pl": "upaść, spaść, padać",
+    "es": "caer, caerse",
+    "fr": "tomber"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hall": {
+    "pl": "sala, hol",
+    "es": "sala, vestíbulo",
+    "fr": "salle, hall"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "es": "ideas",
+    "fr": "idées"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
+   "left": {
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "minister": {
+    "pl": "minister, minister (polityka)",
+    "es": "ministro",
+    "fr": "ministre"
+   },
+   "mistake": {
+    "pl": "błąd, pomyłka",
+    "es": "error, equivocación",
+    "fr": "erreur, faute"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "plan": {
+    "pl": "plan",
+    "es": "plan",
+    "fr": "plan"
+   },
+   "sad": {
+    "pl": "smutny",
+    "es": "triste",
+    "fr": "triste"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "text": {
+    "pl": "tekst",
+    "es": "texto",
+    "fr": "texte"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "why": {
+    "pl": "dlaczego",
+    "es": "por qué",
+    "fr": "pourquoi"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "critica": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticaban": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticado": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticando": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticar": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticaras": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticaré": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticaríais": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticasteis": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "criticó": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "critiques": {
+    "pl": "krytykować",
+    "fr": "critiquer"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "decisión": {
+    "pl": "decyzja",
+    "fr": "décision"
+   },
+   "dormidos": {
+    "pl": "zaspani, śpiący",
+    "fr": "endormis"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "empezara": {
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "error": {
+    "pl": "błąd, pomyłka",
+    "fr": "erreur"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "fr": "idées"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "ministro": {
+    "pl": "minister",
+    "fr": "ministre"
+   },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "plan": {
+    "pl": "plan",
+    "fr": "plan, projet"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quedaron": {
+    "pl": "zostawać, zostać",
+    "fr": "rester"
+   },
+   "qué": {
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "sala": {
+    "pl": "sala, pokój",
+    "fr": "salle, salon"
+   },
+   "salió": {
+    "pl": "wyjść, wychodzić",
+    "fr": "sortir (il/elle)"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "texto": {
+    "pl": "tekst",
+    "fr": "texte"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "triste": {
+    "pl": "smutny",
+    "fr": "triste"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avez": {
+    "pl": "mieć (wy)",
+    "es": "tener (vosotros)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "commence": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
+   },
+   "critiqua": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critiquaient": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critique": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critiquer": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critiquerai": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critiqueriez-vous": {
+    "pl": "krytykować (wy, tryb warunkowy)",
+    "es": "criticar (ustedes, condicional)"
+   },
+   "critiques": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "critiques-tu": {
+    "pl": "krytykować (ty)",
+    "es": "criticar (tú)"
+   },
+   "critiqué": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "décision": {
+    "pl": "decyzja",
+    "es": "decisión"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "endormis": {
+    "pl": "zasnąć, usnąć",
+    "es": "dormirse"
+   },
+   "erreur": {
+    "pl": "błąd, pomyłka",
+    "es": "error"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "idées": {
+    "pl": "pomysły, idee",
+    "es": "ideas"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "matinée": {
+    "pl": "przedpołudnie",
+    "es": "la mañana"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "ministre": {
+    "pl": "minister, ministerka",
+    "es": "ministro, ministra"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "n'a": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "plan": {
+    "pl": "plan, mapa",
+    "es": "plan, plano"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "pourquoi": {
+    "pl": "dlaczego, po co",
+    "es": "por qué"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "quitta": {
+    "pl": "opuszczać, wychodzić",
+    "es": "dejar, salir de"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "salle": {
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "es": "se"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "sont": {
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
+   },
+   "texte": {
+    "pl": "tekst",
+    "es": "texto"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "triste": {
+    "pl": "smutny, smutna",
+    "es": "triste"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -439,7 +1354,75 @@
    "were criticising": "en/tts/3179bc06794b.m4a",
    "am criticising": "en/tts/f4022db149cd.m4a",
    "are criticising": "en/tts/c155cfbada48.m4a",
-   "is criticising": "en/tts/5b8804215bec.m4a"
+   "is criticising": "en/tts/5b8804215bec.m4a",
+   "She had criticised the plan before the meeting started.": "en/tts/cb311c9184da.m4a",
+   "The king criticised the minister and left the hall.": "en/tts/1999994b8270.m4a",
+   "They were criticising his plan all morning.": "en/tts/55fc06ebba0f.m4a",
+   "You criticised my plan yesterday.": "en/tts/3dddca5d855b.m4a",
+   "She has never criticised my work.": "en/tts/737965ff137b.m4a",
+   "He always criticises my ideas.": "en/tts/445ef2dc6e1d.m4a",
+   "Why are you criticising me now?": "en/tts/c00610dc2297.m4a",
+   "We are going to criticise this decision.": "en/tts/fb2c5551aec0.m4a",
+   "I will criticise this plan tomorrow at the meeting.": "en/tts/a328afc4dcdb.m4a",
+   "Would you criticise me for this mistake?": "en/tts/9a2ce6c38901.m4a",
+   "They would have criticised the film, but they fell asleep.": "en/tts/7e8cf735dfb3.m4a",
+   "It is important that you criticise the text.": "en/tts/831ff66dc895.m4a",
+   "I was sad that you criticised my work.": "en/tts/786470df43dc.m4a",
+   "asleep": "en/tts/a9bbab046570.m4a",
+   "criticising": "en/tts/87db51054ddb.m4a",
+   "decision": "en/tts/d30f5db10840.m4a",
+   "minister": "en/tts/a1c973631566.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "fell": "en/tts/59d8fb68d61a.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "hall": "en/tts/f31c9ea0bcb3.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "ideas": "en/tts/9efe161800ed.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "king": "en/tts/bcd10cd93ca0.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "mistake": "en/tts/27a8be3d3d54.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "plan": "en/tts/3a3aebb9afef.m4a",
+   "sad": "en/tts/982ff8bf4190.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "text": "en/tts/9e688c3dc6f1.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "why": "en/tts/a50ed6585858.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "había criticado": "es/tts/d6237861cfae.m4a",
@@ -507,7 +1490,73 @@
    "criticáramos": "es/tts/c03be11ce492.m4a",
    "criticarais": "es/tts/e3c4d6f3d028.m4a",
    "criticaran": "es/tts/4163a6261871.m4a",
-   "criticar": "es/tts/dfd5fd98dd73.m4a"
+   "Ella había criticado el plan antes de que empezara la reunión.": "es/tts/9b0ae5a67d0a.m4a",
+   "El rey criticó al ministro y salió de la sala.": "es/tts/e7e9b28b94b8.m4a",
+   "Ellos criticaban su plan toda la mañana.": "es/tts/bcbcede0e130.m4a",
+   "Ayer criticasteis mi plan.": "es/tts/f9311ea067a4.m4a",
+   "Nunca ha criticado mi trabajo.": "es/tts/d906970af830.m4a",
+   "Siempre critica mis ideas.": "es/tts/dc5d532e8458.m4a",
+   "¿Por qué me estás criticando ahora?": "es/tts/96e260b3335a.m4a",
+   "Vamos a criticar esta decisión.": "es/tts/980f33c97e7f.m4a",
+   "Criticaré este plan mañana en la reunión.": "es/tts/d584c3307060.m4a",
+   "¿Me criticaríais por este error?": "es/tts/1d08c00e14ad.m4a",
+   "Habrían criticado la película, pero se quedaron dormidos.": "es/tts/9355fd5d729b.m4a",
+   "Es importante que critiques el texto.": "es/tts/5c76a29ef989.m4a",
+   "Estaba triste de que criticaras mi trabajo.": "es/tts/dba8142d34d6.m4a",
+   "criticado": "es/tts/a3127590715e.m4a",
+   "criticando": "es/tts/b1928dbb65c9.m4a",
+   "dormidos": "es/tts/97d685d2af12.m4a",
+   "ministro": "es/tts/7187033e5d42.m4a",
+   "criticar": "es/tts/dfd5fd98dd73.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "decisión": "es/tts/c7e97de38a08.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "empezara": "es/tts/e3b230fed9a9.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "error": "es/tts/b44a32de94de.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "ideas": "es/tts/9f5d8ff8adc9.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "plan": "es/tts/c40200b936c3.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quedaron": "es/tts/a6cea28e19e5.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "rey": "es/tts/0c368588bc23.m4a",
+   "sala": "es/tts/742e51fcb92a.m4a",
+   "salió": "es/tts/7363a831b1f1.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "texto": "es/tts/ed26635b054e.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "triste": "es/tts/2420ab8af35f.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "critiquer": "fr/tts/4d5a5fe598de.m4a",
@@ -571,7 +1620,79 @@
    "ait critiqué": "fr/tts/b38fc8fe3ded.m4a",
    "ayons critiqué": "fr/tts/3491bcb8da9b.m4a",
    "ayez critiqué": "fr/tts/5e2c51ffaad1.m4a",
-   "aient critiqué": "fr/tts/0d4c5cc5a57e.m4a"
+   "aient critiqué": "fr/tts/0d4c5cc5a57e.m4a",
+   "Elle avait critiqué le plan avant que la réunion ne commence.": "fr/tts/d613ff701239.m4a",
+   "Le roi critiqua le ministre et quitta la salle.": "fr/tts/4481ab09107e.m4a",
+   "Ils critiquaient son plan toute la matinée.": "fr/tts/6fddee7a646a.m4a",
+   "Hier, vous avez critiqué mon plan.": "fr/tts/274da9d5ef11.m4a",
+   "Elle n'a jamais critiqué mon travail.": "fr/tts/af7d95182025.m4a",
+   "Il critique toujours mes idées.": "fr/tts/e81f0364c765.m4a",
+   "Pourquoi me critiques-tu maintenant ?": "fr/tts/13f1efe4a7ec.m4a",
+   "Nous allons critiquer cette décision.": "fr/tts/2737b27be327.m4a",
+   "Je critiquerai ce plan demain à la réunion.": "fr/tts/4d81cd6935b2.m4a",
+   "Me critiqueriez-vous pour cette erreur ?": "fr/tts/5a1c518e3862.m4a",
+   "Ils auraient critiqué le film, mais ils se sont endormis.": "fr/tts/dfebaf6e3179.m4a",
+   "Il est important que tu critiques le texte.": "fr/tts/79f82bdf76f4.m4a",
+   "J'étais triste que tu aies critiqué mon travail.": "fr/tts/8681d3a68129.m4a",
+   "critiqueriez-vous": "fr/tts/819283a9d074.m4a",
+   "critiques-tu": "fr/tts/cf036ba56d54.m4a",
+   "critiqué": "fr/tts/bb5dbaa59362.m4a",
+   "décision": "fr/tts/985033aee07d.m4a",
+   "endormis": "fr/tts/f01cb4c0cd93.m4a",
+   "ministre": "fr/tts/d8acdad5b948.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avez": "fr/tts/6253460477ff.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "commence": "fr/tts/5e31a4d875e0.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "erreur": "fr/tts/c3947c2d32d1.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "idées": "fr/tts/e1f51ce0aadc.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matinée": "fr/tts/27f3d3beeaad.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "n'a": "fr/tts/85a75fdc6865.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "plan": "fr/tts/ed49c4f34f7c.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "quitta": "fr/tts/ccfe018cc907.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sont": "fr/tts/e93474af4de4.m4a",
+   "texte": "fr/tts/8f0d964312c3.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "triste": "fr/tts/1c58205063d3.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

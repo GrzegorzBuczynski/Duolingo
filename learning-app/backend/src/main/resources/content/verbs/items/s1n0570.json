@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona rozważyła ten problem, zanim z nami porozmawiała.",
+   "en": "She had considered the problem before she talked to us.",
+   "es": "Ella ya había considerado el problema antes de hablar con nosotros.",
+   "fr": "Elle avait déjà considéré le problème avant de nous parler."
+  },
+  "LIT": {
+   "pl": "Pewnego dnia rozważył tę możliwość i się uśmiechnął.",
+   "en": "One day he considered the possibility and smiled.",
+   "es": "Un día consideró la posibilidad y sonrió.",
+   "fr": "Un jour, il considéra la possibilité et sourit."
+  },
+  "IMPF": {
+   "pl": "On rozważał moją ofertę całe popołudnie.",
+   "en": "He was considering my offer all afternoon.",
+   "es": "Él consideraba mi oferta toda la tarde.",
+   "fr": "Il considérait mon offre tout l'après-midi."
+  },
+  "PAST": {
+   "pl": "Wczoraj rozważyliśmy twoją propozycję.",
+   "en": "Yesterday we considered your proposal.",
+   "es": "Ayer consideramos tu propuesta.",
+   "fr": "Hier, nous avons considéré ta proposition."
+  },
+  "PERF": {
+   "pl": "Czy rozważyłeś już moją propozycję?",
+   "en": "Have you considered my proposal yet?",
+   "es": "¿Ya has considerado mi propuesta?",
+   "fr": "As-tu déjà considéré ma proposition ?"
+  },
+  "PRES": {
+   "pl": "Często rozważam zmianę pracy.",
+   "en": "I often consider a change of job.",
+   "es": "A menudo considero un cambio de trabajo.",
+   "fr": "Je considère souvent un changement de travail."
+  },
+  "CONT": {
+   "pl": "Właśnie teraz rozważam twoją ofertę.",
+   "en": "I am considering your offer right now.",
+   "es": "Estoy considerando tu oferta ahora mismo.",
+   "fr": "Je considère ton offre en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zamierzamy rozważyć wszystkie możliwości.",
+   "en": "We are going to consider all the options.",
+   "es": "Vamos a considerar todas las opciones.",
+   "fr": "Nous allons considérer toutes les options."
+  },
+  "FUT": {
+   "pl": "Jutro rozważę twoją propozycję.",
+   "en": "I will consider your proposal tomorrow.",
+   "es": "Mañana consideraré tu propuesta.",
+   "fr": "Demain, je considèrerai ta proposition."
+  },
+  "COND": {
+   "pl": "Czy rozważyłbyś pracę za granicą?",
+   "en": "Would you consider working abroad?",
+   "es": "¿Considerarías trabajar en el extranjero?",
+   "fr": "Considèrerais-tu de travailler à l'étranger ?"
+  },
+  "COND2": {
+   "pl": "Oni rozważyliby twój pomysł, ale przyszedł za późno.",
+   "en": "They would have considered your idea, but it arrived too late.",
+   "es": "Habrían considerado tu idea, pero llegó demasiado tarde.",
+   "fr": "Ils auraient considéré ton idée, mais elle est arrivée trop tard."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyście rozważyli moją ofertę.",
+   "en": "I want you to consider my offer.",
+   "es": "Quiero que consideréis mi oferta.",
+   "fr": "Je veux que vous considériez mon offre."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że rozważyliście propozycję.",
+   "en": "I am glad that you considered the proposal.",
+   "es": "Me alegra que considerarais la propuesta.",
+   "fr": "Je suis content que vous ayez considéré la proposition."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -422,6 +501,12 @@
    ],
    "PAST": [
     {
+     "pl": "Pewnego dnia rozważył tę możliwość i się uśmiechnął.",
+     "en": "One day he considered the possibility and smiled.",
+     "es": "Un día consideró la posibilidad y sonrió.",
+     "fr": "Un jour, il considéra la possibilité et sourit."
+    },
+    {
      "en": "His friend Lucas considered the problem with a lot of patience.",
      "pl": "Jego przyjaciel Lucas rozważał problem z dużą cierpliwością.",
      "es": "Su amigo Lucas consideró el problema con mucha paciencia.",
@@ -431,6 +516,12 @@
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Pewnego dnia rozważył tę możliwość i się uśmiechnął.",
+     "en": "One day he considered the possibility and smiled.",
+     "es": "Un día consideró la posibilidad y sonrió.",
+     "fr": "Un jour, il considéra la possibilité et sourit."
+    },
     {
      "es": "Su amigo Lucas consideró el problema con mucha paciencia.",
      "pl": "Jego przyjaciel Lucas rozważył problem z dużą cierpliwością.",
@@ -445,35 +536,123 @@
      "pl": "Jego przyjaciel Lucas rozważył problem z dużą cierpliwością.",
      "es": "Su amigo Lucas consideró el problema con mucha paciencia."
     }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie teraz rozważam twoją ofertę.",
+     "en": "I am considering your offer right now.",
+     "es": "Estoy considerando tu oferta ahora mismo.",
+     "fr": "Je considère ton offre en ce moment."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "abroad": {
+    "pl": "za granicą, za granicę",
+    "es": "en el extranjero",
+    "fr": "à l'étranger"
+   },
+   "afternoon": {
+    "pl": "popołudnie",
+    "es": "tarde",
+    "fr": "après-midi"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "change": {
+    "pl": "zmieniać, zmiana",
+    "es": "cambiar, cambio",
+    "fr": "changer, changement"
    },
    "confessed": {
-    "pl": "wyznał",
-    "es": "confesó",
-    "fr": "avoua"
+    "pl": "przyznać się, wyznać",
+    "es": "confesar",
+    "fr": "confesser, avouer"
+   },
+   "consider": {
+    "pl": "rozważać",
+    "es": "considerar",
+    "fr": "considérer"
    },
    "considered": {
-    "pl": "uważał",
-    "es": "considerado",
-    "fr": "considérait"
+    "pl": "rozważać",
+    "es": "considerar",
+    "fr": "considérer"
+   },
+   "considering": {
+    "pl": "rozważać",
+    "es": "considerar",
+    "fr": "considérer"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
    },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -482,43 +661,98 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "es": "idea",
+    "fr": "idée"
    },
    "impossible": {
-    "pl": "niemożliwe",
+    "pl": "niemożliwy",
     "es": "imposible",
     "fr": "impossible"
    },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "job": {
+    "pl": "praca, zajęcie",
+    "es": "trabajo",
+    "fr": "travail"
+   },
+   "late": {
+    "pl": "późno, spóźniony",
+    "es": "tarde",
+    "fr": "tard, en retard"
+   },
    "later": {
     "pl": "później",
-    "es": "más tarde",
+    "es": "más tarde, después",
     "fr": "plus tard"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "lucas": {
     "pl": "Lucas (imię)",
     "es": "Lucas (nombre)",
     "fr": "Lucas (prénom)"
    },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
+   "offer": {
+    "pl": "oferta, propozycja",
+    "es": "oferta, propuesta",
+    "fr": "offre, proposition"
+   },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
    "once": {
-    "pl": "kiedyś",
-    "es": "una vez",
-    "fr": "autrefois"
+    "pl": "raz, natychmiast",
+    "es": "una vez, enseguida",
+    "fr": "une fois, immédiatement"
+   },
+   "one": {
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
+   },
+   "options": {
+    "pl": "opcje, możliwości",
+    "es": "opciones",
+    "fr": "options"
    },
    "patience": {
     "pl": "cierpliwość",
@@ -530,114 +764,683 @@
     "es": "plan",
     "fr": "plan"
    },
+   "possibility": {
+    "pl": "możliwość",
+    "es": "posibilidad",
+    "fr": "possibilité"
+   },
    "problem": {
     "pl": "problem",
     "es": "problema",
     "fr": "problème"
    },
+   "proposal": {
+    "pl": "propozycja, wniosek",
+    "es": "propuesta",
+    "fr": "proposition"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "smiled": {
+    "pl": "uśmiechać się, uśmiechnąć się",
+    "es": "sonreír",
+    "fr": "sourire"
+   },
+   "talked": {
+    "pl": "rozmawiać, mówić",
+    "es": "hablar, conversar",
+    "fr": "parler, discuter"
+   },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
    },
    "utterly": {
     "pl": "zupełnie",
     "es": "totalmente",
     "fr": "totalement"
    },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
+   },
+   "working": {
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alegra": {
+    "pl": "cieszyć, radować",
+    "fr": "réjouir"
+   },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
    },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "cambio": {
+    "pl": "zmieniać; zmiana",
+    "fr": "changer; changement"
+   },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "consideraba": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considerado": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "consideramos": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considerando": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considerar": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considerarais": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "consideraré": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considerarías": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "considero": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "consideréis": {
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
    "consideró": {
-    "pl": "uznał",
-    "fr": "a considéré"
+    "pl": "rozważać",
+    "fr": "considérer"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "demasiado": {
+    "pl": "zbyt, za bardzo",
+    "fr": "trop"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "extranjero": {
+    "pl": "zagranica, za granicą",
+    "fr": "étranger"
+   },
+   "hablar": {
+    "pl": "mówić, rozmawiać",
+    "fr": "parler"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "fr": "idée"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llegó": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "lucas": {
     "pl": "Lucas (imię)",
     "fr": "Lucas (prénom)"
    },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "menudo": {
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
    "mucha": {
-    "pl": "dużo",
-    "fr": "beaucoup de"
+    "pl": "dużo, wiele",
+    "fr": "beaucoup (mucho)"
+   },
+   "nosotros": {
+    "pl": "my, nas",
+    "fr": "nous"
+   },
+   "oferta": {
+    "pl": "oferta, propozycja",
+    "fr": "offre, proposition"
+   },
+   "opciones": {
+    "pl": "opcje, możliwości",
+    "fr": "options, possibilités"
    },
    "paciencia": {
     "pl": "cierpliwość",
     "fr": "patience"
    },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "posibilidad": {
+    "pl": "możliwość",
+    "fr": "possibilité"
+   },
    "problema": {
     "pl": "problem",
     "fr": "problème"
    },
+   "propuesta": {
+    "pl": "propozycja, oferta",
+    "fr": "proposition, offre"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "sonrió": {
+    "pl": "uśmiechać się",
+    "fr": "sourire"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "trabajar": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "ami": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "es": "amigo"
    },
+   "arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "llegada"
+   },
+   "as-tu": {
+    "pl": "ty (czy ty masz)",
+    "es": "tú (¿tú tienes?)"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "changement": {
+    "pl": "zmiana",
+    "es": "cambio"
+   },
+   "considère": {
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "considèrerai": {
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "considèrerais-tu": {
+    "pl": "rozważyć, czy byś rozważył",
+    "es": "considerar (tú, condicional)"
+   },
+   "considéra": {
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "considérait": {
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "considérer": {
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "considériez": {
+    "pl": "rozważać",
+    "es": "considerar"
    },
    "considéré": {
-    "pl": "uznawany",
-    "es": "considerado"
+    "pl": "rozważać",
+    "es": "considerar"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "idée": {
+    "pl": "pomysł, idea",
+    "es": "idea"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "l'après-midi": {
+    "pl": "popołudnie",
+    "es": "la tarde"
+   },
+   "l'étranger": {
+    "pl": "zagranica, za granicą",
+    "es": "el extranjero"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lucas": {
     "pl": "Lucas (imię)",
     "es": "Lucas (nombre)"
    },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "offre": {
+    "pl": "oferta",
+    "es": "oferta"
+   },
+   "options": {
+    "pl": "opcje, możliwości",
+    "es": "opciones"
+   },
+   "parler": {
+    "pl": "mówić, rozmawiać",
+    "es": "hablar"
+   },
    "patience": {
     "pl": "cierpliwość",
     "es": "paciencia"
    },
+   "possibilité": {
+    "pl": "możliwość",
+    "es": "posibilidad"
+   },
    "problème": {
-    "pl": "problem",
+    "pl": "problem, kłopot",
     "es": "problema"
    },
+   "proposition": {
+    "pl": "propozycja, oferta",
+    "es": "propuesta, oferta"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
+   },
+   "sourit": {
+    "pl": "uśmiechać się",
+    "es": "sonreír"
+   },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo, frecuentemente"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "toutes": {
+    "pl": "wszystkie",
+    "es": "todas"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "travailler": {
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -661,28 +1464,88 @@
    "am considering": "en/tts/2e7b427829c0.m4a",
    "are considering": "en/tts/e40f8ac79e30.m4a",
    "is considering": "en/tts/b6ef0043bec3.m4a",
+   "She had considered the problem before she talked to us.": "en/tts/1bb84ce9237f.m4a",
+   "One day he considered the possibility and smiled.": "en/tts/2ba5112e7564.m4a",
+   "He was considering my offer all afternoon.": "en/tts/a08c9706ce18.m4a",
+   "Yesterday we considered your proposal.": "en/tts/1a017ab4b927.m4a",
+   "Have you considered my proposal yet?": "en/tts/a68943d28057.m4a",
+   "I often consider a change of job.": "en/tts/dd8598407c55.m4a",
+   "I am considering your offer right now.": "en/tts/7ee74a991dc2.m4a",
+   "We are going to consider all the options.": "en/tts/f8054f49e339.m4a",
+   "I will consider your proposal tomorrow.": "en/tts/4751d1c42b20.m4a",
+   "Would you consider working abroad?": "en/tts/96ebf354c4e6.m4a",
+   "They would have considered your idea, but it arrived too late.": "en/tts/c948352f42a5.m4a",
+   "I want you to consider my offer.": "en/tts/9c6d3ccc022f.m4a",
+   "I am glad that you considered the proposal.": "en/tts/ec00cdabb79b.m4a",
    "He later confessed that he had once considered her plan utterly impossible.": "en/tts/5a243d7a5492.m4a",
    "His friend Lucas considered the problem with a lot of patience.": "en/tts/8193711f4ddf.m4a",
+   "abroad": "en/tts/19f20c95bbf8.m4a",
    "confessed": "en/tts/f863810096c3.m4a",
-   "patience": "en/tts/e1cfe294b2fa.m4a",
+   "considering": "en/tts/ffc899cc498a.m4a",
+   "options": "en/tts/2485862eed41.m4a",
+   "possibility": "en/tts/4d8854a6c710.m4a",
    "utterly": "en/tts/72cfcb0219dd.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "afternoon": "en/tts/60142e5f4b15.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "change": "en/tts/9e0c88bc8499.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
    "friend": "en/tts/9f910d787bd4.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "idea": "en/tts/470b2aee4234.m4a",
    "impossible": "en/tts/ac65589084cd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "job": "en/tts/6a6d123677f0.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
    "later": "en/tts/7741bd1098d2.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
    "lucas": "en/tts/c09e2d4cdd98.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
+   "offer": "en/tts/ac1b64e09611.m4a",
+   "often": "en/tts/161662829025.m4a",
    "once": "en/tts/7e5b0fc03142.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "patience": "en/tts/e1cfe294b2fa.m4a",
    "plan": "en/tts/3a3aebb9afef.m4a",
    "problem": "en/tts/4c8ee5ac5afb.m4a",
+   "proposal": "en/tts/b67f7f21a3c7.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "smiled": "en/tts/21b08e7e4665.m4a",
+   "talked": "en/tts/5c33a7c23831.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "with": "en/tts/d8fb5a994a11.m4a"
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "working": "en/tts/41b5816865c6.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "considerar": "es/tts/683f28062bbb.m4a",
@@ -751,15 +1614,76 @@
    "consideráramos": "es/tts/dd17d04b7cd5.m4a",
    "considerarais": "es/tts/18a7270b08a9.m4a",
    "consideraran": "es/tts/8222d5db8600.m4a",
+   "Ella ya había considerado el problema antes de hablar con nosotros.": "es/tts/73d547ff8ab2.m4a",
+   "Un día consideró la posibilidad y sonrió.": "es/tts/dd1ace7fd627.m4a",
+   "Él consideraba mi oferta toda la tarde.": "es/tts/18477f7513cb.m4a",
+   "Ayer consideramos tu propuesta.": "es/tts/b294c8fa1c12.m4a",
+   "¿Ya has considerado mi propuesta?": "es/tts/d5f08715858d.m4a",
+   "A menudo considero un cambio de trabajo.": "es/tts/8b282ffec0ff.m4a",
+   "Estoy considerando tu oferta ahora mismo.": "es/tts/2cea2e2fd128.m4a",
+   "Vamos a considerar todas las opciones.": "es/tts/b39149fefe99.m4a",
+   "Mañana consideraré tu propuesta.": "es/tts/c3abc0aa72d1.m4a",
+   "¿Considerarías trabajar en el extranjero?": "es/tts/8c3a6e2e8d5f.m4a",
+   "Habrían considerado tu idea, pero llegó demasiado tarde.": "es/tts/3347c858bdf0.m4a",
+   "Quiero que consideréis mi oferta.": "es/tts/12105c400c90.m4a",
+   "Me alegra que considerarais la propuesta.": "es/tts/5f3babe77dae.m4a",
    "Su amigo Lucas consideró el problema con mucha paciencia.": "es/tts/af44f106d604.m4a",
+   "considerado": "es/tts/f65c6aa4fed3.m4a",
+   "considerando": "es/tts/02651dd6bfb2.m4a",
+   "extranjero": "es/tts/9db6fb63da53.m4a",
+   "opciones": "es/tts/f557325442fa.m4a",
+   "posibilidad": "es/tts/caf44e024cc1.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alegra": "es/tts/9f79072d6702.m4a",
    "amigo": "es/tts/b9b30cb37992.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "cambio": "es/tts/7b252cfeea16.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "demasiado": "es/tts/038147ca23ae.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "hablar": "es/tts/3e50f6649d00.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "idea": "es/tts/081770b41fba.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llegó": "es/tts/840a23d24a1e.m4a",
    "lucas": "es/tts/9ac27ce50167.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
    "mucha": "es/tts/57f924b2b662.m4a",
+   "nosotros": "es/tts/a1c4c65aa981.m4a",
+   "oferta": "es/tts/1722e8b2c98b.m4a",
    "paciencia": "es/tts/0f963f75b135.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
    "problema": "es/tts/bffe90f13efb.m4a",
-   "su": "es/tts/c619ffd5590a.m4a"
+   "propuesta": "es/tts/a1e8b51f4ef7.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "sonrió": "es/tts/e06c0c55b5ba.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "trabajar": "es/tts/fca732ed8794.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "considérer": "fr/tts/c65d779672c5.m4a",
@@ -824,18 +1748,85 @@
    "ayons considéré": "fr/tts/95bc8747490c.m4a",
    "ayez considéré": "fr/tts/9971a2669710.m4a",
    "aient considéré": "fr/tts/059bf03a883d.m4a",
+   "Elle avait déjà considéré le problème avant de nous parler.": "fr/tts/4b2f458b2268.m4a",
+   "Un jour, il considéra la possibilité et sourit.": "fr/tts/dc286286e843.m4a",
+   "Il considérait mon offre tout l'après-midi.": "fr/tts/2dc128239611.m4a",
+   "Hier, nous avons considéré ta proposition.": "fr/tts/3e407627907c.m4a",
+   "As-tu déjà considéré ma proposition ?": "fr/tts/ee2fd1fb072a.m4a",
+   "Je considère souvent un changement de travail.": "fr/tts/7f9fbdc87370.m4a",
+   "Je considère ton offre en ce moment.": "fr/tts/6ef44add5245.m4a",
+   "Nous allons considérer toutes les options.": "fr/tts/9a9776f289da.m4a",
+   "Demain, je considèrerai ta proposition.": "fr/tts/485bde22b9e7.m4a",
+   "Considèrerais-tu de travailler à l'étranger ?": "fr/tts/3e8259d668e3.m4a",
+   "Ils auraient considéré ton idée, mais elle est arrivée trop tard.": "fr/tts/01b9feb43725.m4a",
+   "Je veux que vous considériez mon offre.": "fr/tts/ac17ba3a038e.m4a",
+   "Je suis content que vous ayez considéré la proposition.": "fr/tts/98c81c0696e6.m4a",
    "Son ami Lucas a considéré le problème avec beaucoup de patience.": "fr/tts/cbab32b766d5.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "ami": "fr/tts/4e3708a438f4.m4a",
-   "avec": "fr/tts/515061469b8c.m4a",
-   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "considèrerais-tu": "fr/tts/e5d03aaed532.m4a",
    "considéré": "fr/tts/83ad454b8324.m4a",
+   "l'étranger": "fr/tts/603e50fad4ff.m4a",
+   "options": "fr/tts/501edf095e62.m4a",
+   "possibilité": "fr/tts/8d2e532c50fd.m4a",
+   "proposition": "fr/tts/2b6195eff93e.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "as-tu": "fr/tts/416bec575e14.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "changement": "fr/tts/9fad71dc0981.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "idée": "fr/tts/788aa332bbf6.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "l'après-midi": "fr/tts/fb101ca1f269.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "lucas": "fr/tts/68650a627c03.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "offre": "fr/tts/1d1ff69cbeee.m4a",
+   "parler": "fr/tts/f4f8a7f1aa2b.m4a",
    "patience": "fr/tts/78d4a26e9288.m4a",
    "problème": "fr/tts/591496a9566d.m4a",
-   "son": "fr/tts/463e51b6e257.m4a"
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sourit": "fr/tts/592f61403594.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "toutes": "fr/tts/6a7993c1e090.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "travailler": "fr/tts/c875fa3f3ce6.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

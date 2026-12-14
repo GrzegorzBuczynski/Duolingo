@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Uszyliśmy suknię, zanim przyjechali goście.",
+   "en": "We had sewn the dress before the guests arrived.",
+   "es": "Habíamos cosido el vestido antes de que llegaran los invitados.",
+   "fr": "Nous avions cousu la robe avant l'arrivée des invités."
+  },
+  "LIT": {
+   "pl": "Uszyła piękną suknię i poszła na bal.",
+   "en": "She sewed a beautiful dress and went to the ball.",
+   "es": "Cosió un vestido precioso y se fue al baile.",
+   "fr": "Elle cousit une belle robe et partit au bal."
+  },
+  "IMPF": {
+   "pl": "Wczoraj szyli pledy cały wieczór.",
+   "en": "They were sewing blankets all evening yesterday.",
+   "es": "Ayer cosían mantas toda la tarde.",
+   "fr": "Hier ils cousaient des plaids toute la soirée."
+  },
+  "PAST": {
+   "pl": "Wczoraj uszył koszulę dla ojca.",
+   "en": "Yesterday he sewed a shirt for his father.",
+   "es": "Ayer cosió una camisa para su padre.",
+   "fr": "Hier il a cousu une chemise pour son père."
+  },
+  "PERF": {
+   "pl": "Już dziś uszyłem dwie poduszki.",
+   "en": "I have already sewn two cushions today.",
+   "es": "Hoy ya he cosido dos cojines.",
+   "fr": "J'ai déjà cousu deux coussins aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Zawsze szyjemy własne ubrania.",
+   "en": "We always sew our own clothes.",
+   "es": "Siempre cosemos nuestra propia ropa.",
+   "fr": "Nous cousons toujours nos vêtements nous-mêmes."
+  },
+  "CONT": {
+   "pl": "Co szyjesz teraz dla babci?",
+   "en": "What are you sewing for grandma now?",
+   "es": "¿Qué estás cosiendo para la abuela ahora?",
+   "fr": "Qu'est-ce que tu cous pour mamie maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Zamierzam uszyć poduszkę dla babci.",
+   "en": "I am going to sew a cushion for grandma.",
+   "es": "Voy a coser un cojín para la abuela.",
+   "fr": "Je vais coudre un coussin pour ma grand-mère."
+  },
+  "FUT": {
+   "pl": "Jutro przyszyję guziki, a ty uszyjesz poszewkę.",
+   "en": "Tomorrow I will sew the buttons and you will sew the hem.",
+   "es": "Mañana coseré los botones y coserás el dobladillo.",
+   "fr": "Demain je coudrai les boutons et tu coudras l'ourlet."
+  },
+  "COND": {
+   "pl": "Czy uszyłabyś mi tę spódnicę?",
+   "en": "Would you sew this skirt for me?",
+   "es": "¿Me coserías esta falda?",
+   "fr": "Me coudrais-tu cette jupe ?"
+  },
+  "COND2": {
+   "pl": "Uszylibyśmy więcej poduszek na kiermasz.",
+   "en": "We would have sewn more cushions for the fair.",
+   "es": "Habríamos cosido más cojines para la feria.",
+   "fr": "Nous aurions cousu plus de coussins pour la fête."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby szyli ostrożniej.",
+   "en": "I want them to sew more carefully.",
+   "es": "Quiero que cosan con más cuidado.",
+   "fr": "Je veux qu'ils cousent plus soigneusement."
+  },
+  "SUBJ2": {
+   "pl": "Wolałbym, żebyście uszyli stroje wcześniej.",
+   "en": "I wish you had sewn the costumes earlier.",
+   "es": "Preferiría que cosierais los disfraces antes.",
+   "fr": "Je préférerais que vous ayez cousu les costumes plus tôt."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Uszyła piękną suknię i poszła na bal.",
+     "en": "She sewed a beautiful dress and went to the ball.",
+     "es": "Cosió un vestido precioso y se fue al baile.",
+     "fr": "Elle cousit une belle robe et partit au bal."
+    }
+   ],
    "PRES": [
     {
      "en": "He sews a beautiful suit for his artistic project.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Uszyła piękną suknię i poszła na bal.",
+     "en": "She sewed a beautiful dress and went to the ball.",
+     "es": "Cosió un vestido precioso y se fue al baile.",
+     "fr": "Elle cousit une belle robe et partit au bal."
+    }
+   ],
    "PRES": [
     {
      "es": "Cose un traje bonito para su proyecto artístico.",
@@ -431,6 +526,14 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Już dziś uszyłem dwie poduszki.",
+     "en": "I have already sewn two cushions today.",
+     "es": "Hoy ya he cosido dos cojines.",
+     "fr": "J'ai déjà cousu deux coussins aujourd'hui."
+    }
+   ],
    "PRES": [
     {
      "fr": "Il coud un beau costume pour son projet artistique.",
@@ -443,121 +546,951 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "artistic": {
     "pl": "artystyczny",
     "es": "artístico",
     "fr": "artistique"
    },
+   "ball": {
+    "pl": "piłka",
+    "es": "pelota, balón",
+    "fr": "ballon"
+   },
    "beautiful": {
-    "pl": "piękny",
-    "es": "bonito",
-    "fr": "beau"
+    "pl": "piękny, ładny",
+    "es": "hermoso, bonito",
+    "fr": "beau, magnifique"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "blankets": {
+    "pl": "koce, koc",
+    "es": "mantas",
+    "fr": "couvertures"
+   },
+   "buttons": {
+    "pl": "guziki, guzik",
+    "es": "botones",
+    "fr": "boutons"
+   },
+   "carefully": {
+    "pl": "uważnie, ostrożnie",
+    "es": "cuidadosamente, con cuidado",
+    "fr": "attentivement, soigneusement"
+   },
+   "clothes": {
+    "pl": "ubrania, ubrania",
+    "es": "ropa",
+    "fr": "vêtements"
+   },
+   "costumes": {
+    "pl": "kostiumy, stroje",
+    "es": "trajes, disfraces",
+    "fr": "costumes"
+   },
+   "cushion": {
+    "pl": "poduszka",
+    "es": "cojín",
+    "fr": "coussin"
+   },
+   "cushions": {
+    "pl": "poduszki, poduszka",
+    "es": "cojines",
+    "fr": "coussins"
+   },
+   "dress": {
+    "pl": "sukienka, suknia",
+    "es": "vestido",
+    "fr": "robe"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "fair": {
+    "pl": "targi, jarmark, uczciwy",
+    "es": "feria, justo",
+    "fr": "foire, juste"
+   },
+   "father": {
+    "pl": "ojciec",
+    "es": "padre",
+    "fr": "père"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "grandma": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "mamie, grand-mère"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "hem": {
+    "pl": "brzeg, rąbek, podszewka",
+    "es": "dobladillo, dobladillo",
+    "fr": "ourlet"
+   },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
+   "own": {
+    "pl": "własny",
+    "es": "propio",
+    "fr": "propre"
    },
    "project": {
     "pl": "projekt",
     "es": "proyecto",
     "fr": "projet"
    },
+   "sew": {
+    "pl": "szyć",
+    "es": "coser",
+    "fr": "coudre"
+   },
+   "sewed": {
+    "pl": "szyć",
+    "es": "coser",
+    "fr": "coudre"
+   },
+   "sewing": {
+    "pl": "szyć",
+    "es": "coser",
+    "fr": "coudre"
+   },
+   "sewn": {
+    "pl": "szyć",
+    "es": "coser",
+    "fr": "coudre"
+   },
    "sews": {
-    "pl": "szyje",
-    "es": "cose",
-    "fr": "coud"
+    "pl": "szyć",
+    "es": "coser",
+    "fr": "coudre"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shirt": {
+    "pl": "koszula",
+    "es": "camisa",
+    "fr": "chemise"
+   },
+   "skirt": {
+    "pl": "spódnica",
+    "es": "falda",
+    "fr": "jupe"
    },
    "suit": {
     "pl": "garnitur",
     "es": "traje",
     "fr": "costume"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "what": {
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "wish": {
+    "pl": "życzyć, życzyć komuś",
+    "es": "desear",
+    "fr": "souhaiter"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
    "artístico": {
     "pl": "artystyczny",
     "fr": "artistique"
    },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "baile": {
+    "pl": "tańczyć, zatańczyć",
+    "fr": "danser"
+   },
    "bonito": {
-    "pl": "ładny",
-    "fr": "beau"
+    "pl": "ładny, piękny",
+    "fr": "joli, beau"
+   },
+   "botones": {
+    "pl": "guziki, przyciski",
+    "fr": "boutons"
+   },
+   "camisa": {
+    "pl": "koszula",
+    "fr": "chemise"
+   },
+   "cojines": {
+    "pl": "poduszki, poduszki (dekoracyjne)",
+    "fr": "coussins"
+   },
+   "cojín": {
+    "pl": "poduszka, poduszka (dekoracyjna)",
+    "fr": "coussin"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "cosan": {
+    "pl": "szyć",
+    "fr": "coudre"
    },
    "cose": {
-    "pl": "szyje",
-    "fr": "coud"
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosemos": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "coser": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "coserás": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "coseré": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "coserías": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosido": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosiendo": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosierais": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosió": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cosían": {
+    "pl": "szyć",
+    "fr": "coudre"
+   },
+   "cuidado": {
+    "pl": "ostrożność, staranność",
+    "fr": "soin, attention"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "disfraces": {
+    "pl": "kostiumy, przebrania",
+    "fr": "déguisements"
+   },
+   "dobladillo": {
+    "pl": "podwinięcie, obszycie (rękawa/nogawki)",
+    "fr": "ourlet"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "falda": {
+    "pl": "spódnica",
+    "fr": "jupe"
+   },
+   "feria": {
+    "pl": "jarmark, targi",
+    "fr": "foire"
+   },
+   "fue": {
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "invitados": {
+    "pl": "goście, zaproszeni",
+    "fr": "invités"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegaran": {
+    "pl": "przyjeżdżać, przybywać",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mantas": {
+    "pl": "koce, koc",
+    "fr": "couvertures"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nuestra": {
+    "pl": "nasza",
+    "fr": "notre"
+   },
+   "padre": {
+    "pl": "ojciec",
+    "fr": "père"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
+   },
+   "precioso": {
+    "pl": "piękny, przepiękny",
+    "fr": "magnifique, superbe"
+   },
+   "preferiría": {
+    "pl": "woleć, preferować",
+    "fr": "préférer"
+   },
+   "propia": {
+    "pl": "własna",
+    "fr": "propre"
    },
    "proyecto": {
     "pl": "projekt",
     "fr": "projet"
    },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "qué": {
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
+   },
+   "ropa": {
+    "pl": "ubrania, odzież",
+    "fr": "vêtements"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "traje": {
-    "pl": "garnitur",
-    "fr": "costume"
+    "pl": "garnitur, strój",
+    "fr": "costume, tenue"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vestido": {
+    "pl": "sukienka",
+    "fr": "robe"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
    "artistique": {
     "pl": "artystyczny",
     "es": "artístico"
    },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "bal": {
+    "pl": "bal",
+    "es": "baile"
+   },
    "beau": {
-    "pl": "piękny",
-    "es": "bonito"
+    "pl": "piękny, ładny",
+    "es": "bonito, hermoso"
+   },
+   "belle": {
+    "pl": "piękna, ładna",
+    "es": "bonita, hermosa"
+   },
+   "boutons": {
+    "pl": "guziki, przyciski",
+    "es": "botones"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chemise": {
+    "pl": "koszula",
+    "es": "camisa"
    },
    "costume": {
-    "pl": "garnitur",
+    "pl": "garnitur, kostium",
     "es": "traje"
    },
+   "costumes": {
+    "pl": "garnitury, kostiumy",
+    "es": "trajes"
+   },
    "coud": {
-    "pl": "szyje (coudre)",
-    "es": "cose (coudre)"
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "coudrai": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "coudrais-tu": {
+    "pl": "uszyć mi (conditionnel)",
+    "es": "coserme (condicional)"
+   },
+   "coudras": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "coudre": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "cous": {
+    "pl": "szyć (ty)",
+    "es": "coser (tú)"
+   },
+   "cousaient": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "cousent": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "cousit": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "cousons": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "coussin": {
+    "pl": "poduszka",
+    "es": "cojín"
+   },
+   "coussins": {
+    "pl": "poduszki",
+    "es": "cojines"
+   },
+   "cousu": {
+    "pl": "szyć",
+    "es": "coser"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fête": {
+    "pl": "impreza, święto",
+    "es": "fiesta"
+   },
+   "grand-mère": {
+    "pl": "babcia",
+    "es": "abuela"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jupe": {
+    "pl": "spódnica",
+    "es": "falda"
+   },
+   "l'arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
+   "l'ourlet": {
+    "pl": "rękaw, podwinięcie",
+    "es": "el dobladillo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "mamie": {
+    "pl": "babcia",
+    "es": "abuelita, abuela"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
+   "nos": {
+    "pl": "nasze",
+    "es": "nuestros, nuestras"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nous-mêmes": {
+    "pl": "samodzielnie, sami",
+    "es": "nosotros mismos"
+   },
+   "partit": {
+    "pl": "wyjechać, odjechać",
+    "es": "partir, irse"
+   },
+   "plaids": {
+    "pl": "koce, pledy",
+    "es": "mantas, plaid"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "projet": {
     "pl": "projekt",
     "es": "proyecto"
    },
+   "préférerais": {
+    "pl": "wolać, preferować",
+    "es": "preferir"
+   },
+   "père": {
+    "pl": "ojciec, tata",
+    "es": "padre"
+   },
+   "qu'est-ce": {
+    "pl": "co (pytanie)",
+    "es": "qué (pregunta)"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "robe": {
+    "pl": "sukienka, suknia",
+    "es": "vestido"
+   },
+   "soigneusement": {
+    "pl": "starannie, dokładnie",
+    "es": "cuidadosamente"
+   },
+   "soirée": {
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
+   },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "vêtements": {
+    "pl": "ubrania, odzież",
+    "es": "ropa"
    }
   }
  },
@@ -581,15 +1514,84 @@
    "am sewing": "en/tts/c55d71eff1a8.m4a",
    "are sewing": "en/tts/a20256ec1d8a.m4a",
    "is sewing": "en/tts/794016e92ebe.m4a",
+   "We had sewn the dress before the guests arrived.": "en/tts/7935b5b41dea.m4a",
+   "She sewed a beautiful dress and went to the ball.": "en/tts/df9696c421aa.m4a",
+   "They were sewing blankets all evening yesterday.": "en/tts/744836db0a07.m4a",
+   "Yesterday he sewed a shirt for his father.": "en/tts/22a3ba924855.m4a",
+   "I have already sewn two cushions today.": "en/tts/35f0b18e24c7.m4a",
+   "We always sew our own clothes.": "en/tts/263d7046851a.m4a",
+   "What are you sewing for grandma now?": "en/tts/b0b58252efee.m4a",
+   "I am going to sew a cushion for grandma.": "en/tts/18beffbe10fc.m4a",
+   "Tomorrow I will sew the buttons and you will sew the hem.": "en/tts/4ba99173899a.m4a",
+   "Would you sew this skirt for me?": "en/tts/dc7c20975cb3.m4a",
+   "We would have sewn more cushions for the fair.": "en/tts/fc956bad8f41.m4a",
+   "I want them to sew more carefully.": "en/tts/7f12ff86d4cd.m4a",
+   "I wish you had sewn the costumes earlier.": "en/tts/c07a6b6f51c6.m4a",
    "He sews a beautiful suit for his artistic project.": "en/tts/c9103679adc1.m4a",
    "artistic": "en/tts/2d982a03bb8c.m4a",
+   "blankets": "en/tts/afe8bd997ce4.m4a",
+   "buttons": "en/tts/20fdde50b242.m4a",
+   "costumes": "en/tts/a018aab97aa1.m4a",
+   "cushion": "en/tts/3a823d0972d4.m4a",
+   "cushions": "en/tts/3a3d7d1d8906.m4a",
+   "hem": "en/tts/bd1b1844f16e.m4a",
+   "sewing": "en/tts/5f804f03ea6b.m4a",
+   "sewn": "en/tts/090b866a775e.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "ball": "en/tts/f80957e3a53a.m4a",
    "beautiful": "en/tts/7e9267944595.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "carefully": "en/tts/a28a82fe4bd5.m4a",
+   "clothes": "en/tts/fdbb00275573.m4a",
+   "dress": "en/tts/3a29ce97f2c9.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "fair": "en/tts/7d1b3f147fd1.m4a",
+   "father": "en/tts/0f76ccf92f5c.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "grandma": "en/tts/3faaa3f43861.m4a",
+   "guests": "en/tts/000daf4c58dd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
+   "own": "en/tts/29f102ac89d7.m4a",
    "project": "en/tts/813eb9bd90e3.m4a",
-   "suit": "en/tts/212328a697d1.m4a"
+   "she": "en/tts/ba88166c0592.m4a",
+   "shirt": "en/tts/b17d31b0b878.m4a",
+   "skirt": "en/tts/7aac6c391419.m4a",
+   "suit": "en/tts/212328a697d1.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "what": "en/tts/545169d0dca4.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "wish": "en/tts/3f248da08504.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "había cosido": "es/tts/7d71e5e0d2d2.m4a",
@@ -656,17 +1658,85 @@
    "cosiéramos": "es/tts/4d3d17970ad0.m4a",
    "cosierais": "es/tts/c52ae1ef8cf0.m4a",
    "cosieran": "es/tts/e063607b02c2.m4a",
+   "Habíamos cosido el vestido antes de que llegaran los invitados.": "es/tts/c24db03e230c.m4a",
+   "Cosió un vestido precioso y se fue al baile.": "es/tts/d9307596d0d7.m4a",
+   "Ayer cosían mantas toda la tarde.": "es/tts/5ec357221902.m4a",
+   "Ayer cosió una camisa para su padre.": "es/tts/29ae60a3b667.m4a",
+   "Hoy ya he cosido dos cojines.": "es/tts/7b807c0187d8.m4a",
+   "Siempre cosemos nuestra propia ropa.": "es/tts/1f39307894f9.m4a",
+   "¿Qué estás cosiendo para la abuela ahora?": "es/tts/d79cd4f38c75.m4a",
+   "Voy a coser un cojín para la abuela.": "es/tts/3694709c2ec9.m4a",
+   "Mañana coseré los botones y coserás el dobladillo.": "es/tts/b09dc9ad9edd.m4a",
+   "¿Me coserías esta falda?": "es/tts/80efb0840301.m4a",
+   "Habríamos cosido más cojines para la feria.": "es/tts/ce8894cde55e.m4a",
+   "Quiero que cosan con más cuidado.": "es/tts/b6f125b7964c.m4a",
+   "Preferiría que cosierais los disfraces antes.": "es/tts/02a7e0b761c9.m4a",
    "Cose un traje bonito para su proyecto artístico.": "es/tts/a47cdbf8fa76.m4a",
    "artístico": "es/tts/77d399619f10.m4a",
+   "botones": "es/tts/7a194f4aab09.m4a",
+   "cojines": "es/tts/819bd3353464.m4a",
+   "cojín": "es/tts/ef8d72c4d0ed.m4a",
+   "cosido": "es/tts/1560f62ba576.m4a",
+   "cosiendo": "es/tts/59d49a8491af.m4a",
+   "disfraces": "es/tts/f436fde3bfee.m4a",
+   "dobladillo": "es/tts/6569a6fc830e.m4a",
+   "falda": "es/tts/81df4659f6ca.m4a",
+   "mantas": "es/tts/14a84b29d11f.m4a",
+   "precioso": "es/tts/b21cf50bed57.m4a",
+   "preferiría": "es/tts/f6d276cc0e37.m4a",
    "coser": "es/tts/68cea6da7d57.m4a",
    "cosa": "es/tts/301a152b935e.m4a",
    "cosas": "es/tts/45d0a5f5b982.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "baile": "es/tts/784faeb6fc86.m4a",
    "bonito": "es/tts/4a1948f46321.m4a",
+   "camisa": "es/tts/3ce7040639c2.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuidado": "es/tts/d9e52b102a5f.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "feria": "es/tts/aa55fc73cb44.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "invitados": "es/tts/5e1a16cc2562.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llegaran": "es/tts/f4a258b60994.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nuestra": "es/tts/54fbaac6e960.m4a",
+   "padre": "es/tts/1228651231d0.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "propia": "es/tts/02d4597541f1.m4a",
    "proyecto": "es/tts/380605b0c4e0.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "ropa": "es/tts/67cefaff59e3.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
    "traje": "es/tts/fb7137ab9e25.m4a",
-   "un": "es/tts/fc4940493590.m4a"
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vestido": "es/tts/dccf3770b99c.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "coudre": "fr/tts/b973372c1f58.m4a",
@@ -732,15 +1802,92 @@
    "ayons cousu": "fr/tts/26b5eff897da.m4a",
    "ayez cousu": "fr/tts/8a1cc8119ff4.m4a",
    "aient cousu": "fr/tts/4f83b2ccfc2b.m4a",
+   "Nous avions cousu la robe avant l'arrivée des invités.": "fr/tts/3716f355bd92.m4a",
+   "Elle cousit une belle robe et partit au bal.": "fr/tts/15e812ca69e0.m4a",
+   "Hier ils cousaient des plaids toute la soirée.": "fr/tts/2ef71bef07c7.m4a",
+   "Hier il a cousu une chemise pour son père.": "fr/tts/1d05067c3fc7.m4a",
+   "J'ai déjà cousu deux coussins aujourd'hui.": "fr/tts/3512aa0685d2.m4a",
+   "Nous cousons toujours nos vêtements nous-mêmes.": "fr/tts/40cd82cd1c85.m4a",
+   "Qu'est-ce que tu cous pour mamie maintenant ?": "fr/tts/11c2cc382a03.m4a",
+   "Je vais coudre un coussin pour ma grand-mère.": "fr/tts/232b89b1b555.m4a",
+   "Demain je coudrai les boutons et tu coudras l'ourlet.": "fr/tts/ebf46503cc11.m4a",
+   "Me coudrais-tu cette jupe ?": "fr/tts/a701a15aa2a5.m4a",
+   "Nous aurions cousu plus de coussins pour la fête.": "fr/tts/5e92409919e8.m4a",
+   "Je veux qu'ils cousent plus soigneusement.": "fr/tts/229a8f208ad3.m4a",
+   "Je préférerais que vous ayez cousu les costumes plus tôt.": "fr/tts/8b44e0d48f19.m4a",
    "Il coud un beau costume pour son projet artistique.": "fr/tts/640456c34d1d.m4a",
    "artistique": "fr/tts/58f0705b5862.m4a",
+   "boutons": "fr/tts/a5a78cd1619c.m4a",
+   "costumes": "fr/tts/546fd7869f84.m4a",
+   "coudrais-tu": "fr/tts/dead31ffb1bc.m4a",
+   "cous": "fr/tts/c913327b1046.m4a",
+   "coussin": "fr/tts/17372784c40f.m4a",
+   "coussins": "fr/tts/b947b9af3fa8.m4a",
+   "cousu": "fr/tts/57ad7f48c202.m4a",
+   "jupe": "fr/tts/28ab2d90159c.m4a",
+   "l'ourlet": "fr/tts/cff0f89c5eb5.m4a",
+   "nous-mêmes": "fr/tts/84071fd73188.m4a",
+   "plaids": "fr/tts/7768b650ba0b.m4a",
+   "préférerais": "fr/tts/26884a05f6b3.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "bal": "fr/tts/6cfb22f5fcfa.m4a",
    "beau": "fr/tts/b7fc2f3274f1.m4a",
+   "belle": "fr/tts/05c2cb5e5495.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chemise": "fr/tts/9cf714e53e15.m4a",
    "costume": "fr/tts/92d5106a9922.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mamie": "fr/tts/1dc2c46f4c98.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "partit": "fr/tts/993ecd2ce36e.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
    "projet": "fr/tts/dc8dfdd60b86.m4a",
+   "père": "fr/tts/52e0ba7aef8b.m4a",
+   "qu'est-ce": "fr/tts/62d6ee29d53e.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "robe": "fr/tts/24f6c1fe16da.m4a",
+   "soigneusement": "fr/tts/d77b276bbf95.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
-   "un": "fr/tts/2d524cbc5554.m4a"
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vêtements": "fr/tts/ea33f8e9fcd4.m4a"
   }
  }
 }

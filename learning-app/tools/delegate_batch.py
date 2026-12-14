@@ -1,7 +1,7 @@
 """Partia zlecen do narzedzia `delegate` (ten sam kod, co serwer MCP: limity, log kosztow, zapis tylko w repozytorium).
 
 Uzycie: python tools/delegate_batch.py <jobs.json>
-jobs.json: {"outDir": "tmp/...", "parallel": 8, "reasoning": "low", "maxTokens": 30000,
+jobs.json: {"outDir": "tmp/...", "parallel": 8, "reasoning": "low", "temperature": 0.3, "maxTokens": 30000,
             "jobs": [{"name": "en_A1_1", "system": "...", "task": "..."}]}
 Wynik zlecenia: <outDir>/<name>.txt. Na koniec jedna linia JSON: {ok: [...], failed: {name: powod}, calls, tokensIn, tokensOut, cost}.
 Katalog narzedzia: DELEGATE_TOOL_DIR (domyslnie ../../LLms/delegation_tool obok repozytorium). Klucz czyta samo
@@ -21,6 +21,8 @@ def main(jobs_file):
         batch = json.load(f)
     os.environ['DELEGATE_WORKSPACE'] = ROOT
     os.environ['DELEGATE_REASONING'] = batch.get('reasoning', 'low')
+    if batch.get('temperature') is not None:
+        os.environ['DELEGATE_TEMPERATURE'] = str(batch['temperature'])
     sys.path.insert(0, os.path.realpath(TOOL_DIR))
     from server import run_delegate, stats_data
 

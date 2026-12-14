@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wspomniała o cenie przed naszym wyjazdem.",
+   "en": "She had mentioned the price before our departure.",
+   "es": "Había mencionado el precio antes de nuestra salida.",
+   "fr": "Elle avait mentionné le prix avant notre départ."
+  },
+  "LIT": {
+   "pl": "Stary marynarz wspomniał o ukrytej wyspie.",
+   "en": "The old sailor mentioned a hidden island.",
+   "es": "El viejo marinero mencionó una isla escondida.",
+   "fr": "Le vieux marin mentionna une île cachée."
+  },
+  "IMPF": {
+   "pl": "Oni wspominali o wycieczce podczas kolacji.",
+   "en": "They were mentioning the trip during dinner.",
+   "es": "Mencionaban el viaje durante la cena.",
+   "fr": "Ils mentionnaient le voyage pendant le dîner."
+  },
+  "PAST": {
+   "pl": "Wczoraj wspomniał o tobie w liście.",
+   "en": "He mentioned you in his letter yesterday.",
+   "es": "Ayer te mencionó en su carta.",
+   "fr": "Hier, il t'a mentionné dans sa lettre."
+  },
+  "PERF": {
+   "pl": "Wspomnieliśmy już o tym pomyśle dwa razy.",
+   "en": "We have already mentioned this idea twice.",
+   "es": "Ya hemos mencionado esta idea dos veces.",
+   "fr": "Nous avons déjà mentionné cette idée deux fois."
+  },
+  "PRES": {
+   "pl": "Często wspominam moich starych przyjaciół.",
+   "en": "I often mention my old friends.",
+   "es": "A menudo menciono a mis viejos amigos.",
+   "fr": "Je mentionne souvent mes vieux amis."
+  },
+  "CONT": {
+   "pl": "Znowu wspominasz jego imię.",
+   "en": "You are mentioning his name again.",
+   "es": "Estás mencionando su nombre otra vez.",
+   "fr": "Tu es en train de mentionner encore son nom."
+  },
+  "NEAR": {
+   "pl": "Jutro zamierzacie wspomnieć o spotkaniu.",
+   "en": "You are going to mention the meeting tomorrow.",
+   "es": "Mañana vais a mencionar la reunión.",
+   "fr": "Demain, vous allez mentionner la réunion."
+  },
+  "FUT": {
+   "pl": "Wspomnę o twojej pomocy w przemówieniu.",
+   "en": "I will mention your help in my speech.",
+   "es": "Mencionaré tu ayuda en mi discurso.",
+   "fr": "Je mentionnerai ton aide dans mon discours."
+  },
+  "COND": {
+   "pl": "Wspomnielibyśmy kierownikowi o problemie.",
+   "en": "We would mention the problem to the manager.",
+   "es": "Mencionaríamos el problema al jefe.",
+   "fr": "Nous mentionnerions le problème au directeur."
+  },
+  "COND2": {
+   "pl": "Wspomniałby o niebezpieczeństwie, gdyby wiedział.",
+   "en": "He would have mentioned the danger if he had known.",
+   "es": "Habría mencionado el peligro si lo hubiera sabido.",
+   "fr": "Il aurait mentionné le danger s'il l'avait su."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś wspomniał o tym szczególe.",
+   "en": "I want you to mention this detail.",
+   "es": "Quiero que menciones este detalle.",
+   "fr": "Je veux que tu mentionnes ce détail."
+  },
+  "SUBJ2": {
+   "pl": "Miała nadzieję, że wspomniałeś jej nazwisko w swoim wystąpieniu.",
+   "en": "She hoped that you had mentioned her name in your speech.",
+   "es": "Esperaba que mencionaras su nombre en tu discurso.",
+   "fr": "Elle espérait que tu aies mentionné son nom dans ton discours."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Stary marynarz wspomniał o ukrytej wyspie.",
+     "en": "The old sailor mentioned a hidden island.",
+     "es": "El viejo marinero mencionó una isla escondida.",
+     "fr": "Le vieux marin mentionna une île cachée."
+    }
+   ],
    "PRES": [
     {
      "en": "Mia mentions a funny rule from the past.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Stary marynarz wspomniał o ukrytej wyspie.",
+     "en": "The old sailor mentioned a hidden island.",
+     "es": "El viejo marinero mencionó una isla escondida.",
+     "fr": "Le vieux marin mentionna une île cachée."
+    }
+   ],
    "PRES": [
     {
      "es": "Mia menciona una regla divertida del pasado.",
@@ -431,6 +526,14 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Wspomnieliśmy już o tym pomyśle dwa razy.",
+     "en": "We have already mentioned this idea twice.",
+     "es": "Ya hemos mencionado esta idea dos veces.",
+     "fr": "Nous avons déjà mentionné cette idée deux fois."
+    }
+   ],
    "PRES": [
     {
      "fr": "Mia mentionne une règle amusante du passé.",
@@ -443,104 +546,928 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "again": {
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "danger": {
+    "pl": "niebezpieczeństwo",
+    "es": "peligro",
+    "fr": "danger"
+   },
+   "departure": {
+    "pl": "odjazd, odlot, wyjazd",
+    "es": "salida, partida",
+    "fr": "départ"
+   },
+   "detail": {
+    "pl": "szczegół",
+    "es": "detalle",
+    "fr": "détail"
+   },
+   "dinner": {
+    "pl": "obiad, kolacja",
+    "es": "cena",
+    "fr": "dîner"
+   },
+   "during": {
+    "pl": "podczas, w trakcie",
+    "es": "durante",
+    "fr": "pendant"
+   },
+   "friends": {
+    "pl": "przyjaciele, znajomi",
+    "es": "amigos",
+    "fr": "amis"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "funny": {
-    "pl": "zabawny",
-    "es": "divertido",
-    "fr": "amusant"
+    "pl": "śmieszny, zabawny",
+    "es": "gracioso, divertido",
+    "fr": "drôle, amusant"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "hidden": {
+    "pl": "ukryty, schowany",
+    "es": "oculto, escondido",
+    "fr": "caché, dissimulé"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "hoped": {
+    "pl": "mieć nadzieję, liczyć na",
+    "es": "esperar",
+    "fr": "espérer"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "es": "idea",
+    "fr": "idée"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "island": {
+    "pl": "wyspa",
+    "es": "isla",
+    "fr": "île"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "letter": {
+    "pl": "list",
+    "es": "carta",
+    "fr": "lettre"
+   },
+   "manager": {
+    "pl": "kierownik, menedżer",
+    "es": "gerente, director",
+    "fr": "directeur, gérant"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "mention": {
+    "pl": "wspominać",
+    "es": "mencionar",
+    "fr": "mentionner"
+   },
+   "mentioned": {
+    "pl": "wspominać",
+    "es": "mencionar",
+    "fr": "mentionner"
+   },
+   "mentioning": {
+    "pl": "wspominać",
+    "es": "mencionar",
+    "fr": "mentionner"
    },
    "mentions": {
-    "pl": "wspomina",
-    "es": "menciona",
-    "fr": "mentionne"
+    "pl": "wspominać",
+    "es": "mencionar",
+    "fr": "mentionner"
    },
    "mia": {
     "pl": "Mia (imię)",
     "es": "Mia (nombre)",
     "fr": "Mia (prénom)"
    },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "name": {
+    "pl": "imię, nazwa",
+    "es": "nombre",
+    "fr": "nom"
+   },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
    "past": {
-    "pl": "przeszłość",
+    "pl": "przeszłość, miniony",
     "es": "pasado",
     "fr": "passé"
    },
+   "price": {
+    "pl": "cena",
+    "es": "precio",
+    "fr": "prix"
+   },
+   "problem": {
+    "pl": "problem",
+    "es": "problema",
+    "fr": "problème"
+   },
    "rule": {
-    "pl": "zasada",
-    "es": "regla",
+    "pl": "zasada, reguła",
+    "es": "regla, norma",
     "fr": "règle"
    },
+   "sailor": {
+    "pl": "żeglarz, marynarz",
+    "es": "marinero",
+    "fr": "marin"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "speech": {
+    "pl": "mowa, przemówienie",
+    "es": "discurso",
+    "fr": "discours"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "trip": {
+    "pl": "podróż, wycieczka",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "twice": {
+    "pl": "dwa razy",
+    "es": "dos veces",
+    "fr": "deux fois"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "amigos": {
+    "pl": "przyjaciele, znajomi",
+    "fr": "amis"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "carta": {
+    "pl": "list, karta",
+    "fr": "lettre, carte"
+   },
+   "cena": {
+    "pl": "kolacja, obiad",
+    "fr": "dîner, souper"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "detalle": {
+    "pl": "szczegół",
+    "fr": "détail"
+   },
+   "discurso": {
+    "pl": "przemówienie, mowa",
+    "fr": "discours"
    },
    "divertida": {
-    "pl": "zabawna",
-    "fr": "amusante"
+    "pl": "zabawna, śmieszna",
+    "fr": "amusante, drôle"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "escondida": {
+    "pl": "ukryty, schowany",
+    "fr": "caché, dissimulé"
+   },
+   "esperaba": {
+    "pl": "oczekiwać, spodziewać się",
+    "fr": "attendre, s'attendre à"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "fr": "idée"
+   },
+   "isla": {
+    "pl": "wyspa",
+    "fr": "île"
+   },
+   "jefe": {
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "marinero": {
+    "pl": "marynarz",
+    "fr": "marin"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "menciona": {
-    "pl": "wspomina",
-    "fr": "mentionne"
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionaban": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionado": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionando": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionar": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionaras": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionaré": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionaríamos": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "menciones": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "menciono": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "mencionó": {
+    "pl": "wspominać",
+    "fr": "mentionner"
+   },
+   "menudo": {
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
    },
    "mia": {
     "pl": "Mia (imię)",
     "fr": "Mia (prénom)"
    },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "nombre": {
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
+   },
+   "nuestra": {
+    "pl": "nasza",
+    "fr": "notre"
+   },
+   "otra": {
+    "pl": "inna, druga",
+    "fr": "autre"
+   },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "peligro": {
+    "pl": "niebezpieczeństwo, zagrożenie",
+    "fr": "danger"
+   },
+   "precio": {
+    "pl": "cena",
+    "fr": "prix"
+   },
+   "problema": {
+    "pl": "problem",
+    "fr": "problème"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "regla": {
-    "pl": "zasada",
+    "pl": "zasada, reguła",
     "fr": "règle"
    },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "sabido": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "salida": {
+    "pl": "wyjście, wyjazd, wyjście (miejsce)",
+    "fr": "sortie, départ"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
+   },
+   "vez": {
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
+   },
+   "viaje": {
+    "pl": "podróż, wyjazd",
+    "fr": "voyage"
+   },
+   "viejo": {
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
+   },
+   "viejos": {
+    "pl": "stare, stare (rzeczy)",
+    "fr": "vieux, usés"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "aide": {
+    "pl": "pomoc; pomagać",
+    "es": "ayuda; ayudar"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "amis": {
+    "pl": "przyjaciele",
+    "es": "amigos"
+   },
    "amusante": {
-    "pl": "zabawny",
-    "es": "divertida"
+    "pl": "zabawna, śmieszna",
+    "es": "divertida, graciosa"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "cachée": {
+    "pl": "ukryty, schowany",
+    "es": "escondida, oculta"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "danger": {
+    "pl": "niebezpieczeństwo",
+    "es": "peligro"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "directeur": {
+    "pl": "dyrektor",
+    "es": "director"
+   },
+   "discours": {
+    "pl": "przemówienie, mowa",
+    "es": "discurso"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "départ": {
+    "pl": "wyjazd, odjazd",
+    "es": "salida, partida"
+   },
+   "détail": {
+    "pl": "szczegół",
+    "es": "detalle"
+   },
+   "dîner": {
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "espérait": {
+    "pl": "mieć nadzieję, spodziewać się",
+    "es": "esperar"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "idée": {
+    "pl": "pomysł, idea",
+    "es": "idea"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'avait": {
+    "pl": "mieć (ona, przecz.)",
+    "es": "tener (ella, pret.)"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lettre": {
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "marin": {
+    "pl": "marynarz",
+    "es": "marinero"
+   },
+   "mentionna": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionnaient": {
+    "pl": "wspominać",
+    "es": "mencionar"
    },
    "mentionne": {
-    "pl": "wspomina",
-    "es": "menciona"
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionner": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionnerai": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionnerions": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionnes": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mentionné": {
+    "pl": "wspominać",
+    "es": "mencionar"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
    },
    "mia": {
     "pl": "Mia (imię)",
     "es": "Mia (nombre)"
    },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "nom": {
+    "pl": "nazwisko, imię, nazwa",
+    "es": "nombre, apellido"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
    "passé": {
-    "pl": "przeszłości",
+    "pl": "przeszłość",
     "es": "pasado"
    },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "prix": {
+    "pl": "cena, nagroda",
+    "es": "precio, premio"
+   },
+   "problème": {
+    "pl": "problem, kłopot",
+    "es": "problema"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "règle": {
-    "pl": "zasada",
-    "es": "regla"
+    "pl": "zasada, reguła",
+    "es": "regla, norma"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "sa": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo, frecuentemente"
+   },
+   "su": {
+    "pl": "wiedzieć, znać",
+    "es": "saber"
+   },
+   "t'a": {
+    "pl": "wspominać (ciebie)",
+    "es": "mencionar (te)"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "voyage": {
+    "pl": "podróż, wyjazd",
+    "es": "viaje"
+   },
+   "île": {
+    "pl": "wyspa",
+    "es": "isla"
    }
   }
  },
@@ -564,14 +1491,81 @@
    "am mentioning": "en/tts/89175d4e0857.m4a",
    "are mentioning": "en/tts/e70c206083e7.m4a",
    "is mentioning": "en/tts/9762fe45f555.m4a",
+   "She had mentioned the price before our departure.": "en/tts/41e747157f7a.m4a",
+   "The old sailor mentioned a hidden island.": "en/tts/937aeb5b0435.m4a",
+   "They were mentioning the trip during dinner.": "en/tts/2426bab57141.m4a",
+   "He mentioned you in his letter yesterday.": "en/tts/20fb076cc3fb.m4a",
+   "We have already mentioned this idea twice.": "en/tts/16e76a3c911c.m4a",
+   "I often mention my old friends.": "en/tts/6f4b4001f9a0.m4a",
+   "You are mentioning his name again.": "en/tts/3ed7f569973a.m4a",
+   "You are going to mention the meeting tomorrow.": "en/tts/f52e0064380f.m4a",
+   "I will mention your help in my speech.": "en/tts/64fbfdc246ca.m4a",
+   "We would mention the problem to the manager.": "en/tts/4b67bd632512.m4a",
+   "He would have mentioned the danger if he had known.": "en/tts/a675c8edf4e2.m4a",
+   "I want you to mention this detail.": "en/tts/0cc4919b3a6f.m4a",
+   "She hoped that you had mentioned her name in your speech.": "en/tts/a858046e2f7b.m4a",
    "Mia mentions a funny rule from the past.": "en/tts/4a41c65b226a.m4a",
+   "detail": "en/tts/27b48cb6551e.m4a",
+   "mentioning": "en/tts/9985a9db255c.m4a",
    "mia": "en/tts/f0ce195b6ab0.m4a",
    "rule": "en/tts/919c44963869.m4a",
+   "sailor": "en/tts/a66868af01fc.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "again": "en/tts/fbb5fd67a4c3.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "danger": "en/tts/d40edfbe44cb.m4a",
+   "departure": "en/tts/4b5d32c34351.m4a",
+   "dinner": "en/tts/28ea5a5d8e1a.m4a",
+   "during": "en/tts/ecfecf9585f7.m4a",
+   "friends": "en/tts/791455aa44a3.m4a",
    "from": "en/tts/7495922c08ea.m4a",
    "funny": "en/tts/5b4a2413a2f6.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "hidden": "en/tts/e903f756b4ce.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "hoped": "en/tts/599be9b9f7a5.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "idea": "en/tts/470b2aee4234.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "island": "en/tts/4943046660ef.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "letter": "en/tts/dbe4307beeeb.m4a",
+   "manager": "en/tts/99d103a6c00f.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "name": "en/tts/70898901d530.m4a",
+   "often": "en/tts/161662829025.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
    "past": "en/tts/d8db39e1b4f5.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "price": "en/tts/67b4a46c01a9.m4a",
+   "problem": "en/tts/4c8ee5ac5afb.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "speech": "en/tts/0c00e886ccb9.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
+   "twice": "en/tts/73ede48658f9.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "mencionar": "es/tts/a9482b38f29d.m4a",
@@ -640,13 +1634,84 @@
    "mencionáramos": "es/tts/8997a1781f2e.m4a",
    "mencionarais": "es/tts/103da17b2bff.m4a",
    "mencionaran": "es/tts/87c4408046af.m4a",
+   "Había mencionado el precio antes de nuestra salida.": "es/tts/d57307a402d4.m4a",
+   "El viejo marinero mencionó una isla escondida.": "es/tts/d09309cc1f9c.m4a",
+   "Mencionaban el viaje durante la cena.": "es/tts/212b218193f9.m4a",
+   "Ayer te mencionó en su carta.": "es/tts/c2f6178733a0.m4a",
+   "Ya hemos mencionado esta idea dos veces.": "es/tts/80a776354b54.m4a",
+   "A menudo menciono a mis viejos amigos.": "es/tts/7eb90454a610.m4a",
+   "Estás mencionando su nombre otra vez.": "es/tts/c8b4fcbaf71c.m4a",
+   "Mañana vais a mencionar la reunión.": "es/tts/a658cffeab04.m4a",
+   "Mencionaré tu ayuda en mi discurso.": "es/tts/962b32a4f1f6.m4a",
+   "Mencionaríamos el problema al jefe.": "es/tts/e2ef29581189.m4a",
+   "Habría mencionado el peligro si lo hubiera sabido.": "es/tts/a4d9a20d51ec.m4a",
+   "Quiero que menciones este detalle.": "es/tts/b082f6c2f475.m4a",
+   "Esperaba que mencionaras su nombre en tu discurso.": "es/tts/61a39b001040.m4a",
    "Mia menciona una regla divertida del pasado.": "es/tts/eabe988e3c94.m4a",
+   "detalle": "es/tts/5c7787f35b44.m4a",
    "divertida": "es/tts/585e63f7f78d.m4a",
+   "marinero": "es/tts/2c695d177dca.m4a",
+   "mencionado": "es/tts/39470d64c59d.m4a",
+   "mencionando": "es/tts/56a207850485.m4a",
+   "peligro": "es/tts/b21ac8636d70.m4a",
    "regla": "es/tts/7b84dee01336.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "amigos": "es/tts/e0f09ad5d0dc.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "cena": "es/tts/1d150d0cf494.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "discurso": "es/tts/f7369eba170b.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "escondida": "es/tts/89bfa1c66505.m4a",
+   "esperaba": "es/tts/6c8ea3708b59.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "idea": "es/tts/081770b41fba.m4a",
+   "isla": "es/tts/0fd9b021a92b.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
    "mia": "es/tts/564ffc7d47a8.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "nombre": "es/tts/a38aa7aff036.m4a",
+   "nuestra": "es/tts/54fbaac6e960.m4a",
+   "otra": "es/tts/0b74a9f3806b.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
-   "una": "es/tts/1d958126de4a.m4a"
+   "precio": "es/tts/fd169219c9dc.m4a",
+   "problema": "es/tts/bffe90f13efb.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
+   "salida": "es/tts/da7017148e1b.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "viejo": "es/tts/6ac5f54420dc.m4a",
+   "viejos": "es/tts/3302e32924c7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "mentionner": "fr/tts/d96dae0e8df9.m4a",
@@ -711,13 +1776,90 @@
    "ayons mentionné": "fr/tts/bb1b40f9d5a8.m4a",
    "ayez mentionné": "fr/tts/06ca86ce60df.m4a",
    "aient mentionné": "fr/tts/46b4bfb283c3.m4a",
+   "Elle avait mentionné le prix avant notre départ.": "fr/tts/a8545e049f09.m4a",
+   "Le vieux marin mentionna une île cachée.": "fr/tts/2c013680fe29.m4a",
+   "Ils mentionnaient le voyage pendant le dîner.": "fr/tts/1873402c638a.m4a",
+   "Hier, il t'a mentionné dans sa lettre.": "fr/tts/3ecb56c13363.m4a",
+   "Nous avons déjà mentionné cette idée deux fois.": "fr/tts/9f39dbf205af.m4a",
+   "Je mentionne souvent mes vieux amis.": "fr/tts/863196c0987d.m4a",
+   "Tu es en train de mentionner encore son nom.": "fr/tts/37f1e3986304.m4a",
+   "Demain, vous allez mentionner la réunion.": "fr/tts/646342a5094e.m4a",
+   "Je mentionnerai ton aide dans mon discours.": "fr/tts/4cce2660a526.m4a",
+   "Nous mentionnerions le problème au directeur.": "fr/tts/da141c577ca3.m4a",
+   "Il aurait mentionné le danger s'il l'avait su.": "fr/tts/f3d4ddb72fa2.m4a",
+   "Je veux que tu mentionnes ce détail.": "fr/tts/cbe0ab269dfd.m4a",
+   "Elle espérait que tu aies mentionné son nom dans ton discours.": "fr/tts/e5fa72b238bf.m4a",
    "Mia mentionne une règle amusante du passé.": "fr/tts/30ec51fe749d.m4a",
-   "amusante": "fr/tts/17ad8e06361b.m4a",
-   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "danger": "fr/tts/b287b5474d03.m4a",
+   "détail": "fr/tts/9a712ec1b76b.m4a",
+   "marin": "fr/tts/944ff423a5c9.m4a",
+   "mentionné": "fr/tts/87adcb8fe8eb.m4a",
    "mia": "fr/tts/014d2600b6f2.m4a",
-   "passé": "fr/tts/e9978b339b9c.m4a",
    "règle": "fr/tts/ccdf7b9bb58d.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "t'a": "fr/tts/d6e553b1b6d2.m4a",
+   "aide": "fr/tts/1777d8bfe924.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "amusante": "fr/tts/17ad8e06361b.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "cachée": "fr/tts/e0ca5bd01f58.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "discours": "fr/tts/18d7dae0a855.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "départ": "fr/tts/e251f9b26585.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "espérait": "fr/tts/fa3cca53ead0.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "idée": "fr/tts/788aa332bbf6.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'avait": "fr/tts/7c292abf9203.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nom": "fr/tts/1c7f2dce7aac.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "passé": "fr/tts/e9978b339b9c.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "prix": "fr/tts/b1546336f359.m4a",
+   "problème": "fr/tts/591496a9566d.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "île": "fr/tts/2f45d0f0af94.m4a"
   }
  }
 }

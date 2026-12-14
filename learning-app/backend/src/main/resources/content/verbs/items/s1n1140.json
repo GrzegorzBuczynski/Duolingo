@@ -409,16 +409,842 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona już nakarmiła dziecko, kiedy przyszedłem.",
+   "en": "She had already fed the baby when I arrived.",
+   "es": "Ella ya había dado de comer al bebé cuando llegué.",
+   "fr": "Elle avait déjà nourri le bébé quand je suis arrivé."
+  },
+  "LIT": {
+   "pl": "Chłopiec nakarmił konia i poszedł do domu.",
+   "en": "The boy fed the horse and went home.",
+   "es": "El niño dio de comer al caballo y volvió a casa.",
+   "fr": "Le garçon nourrit le cheval et rentra à la maison."
+  },
+  "IMPF": {
+   "pl": "Oni karmili ptaki w parku.",
+   "en": "They were feeding the birds in the park.",
+   "es": "Ellos daban de comer a los pájaros en el parque.",
+   "fr": "Ils nourrissaient les oiseaux dans le parc."
+  },
+  "PAST": {
+   "pl": "Wczoraj nakarmiliśmy koty.",
+   "en": "We fed the cats yesterday.",
+   "es": "Ayer dimos de comer a los gatos.",
+   "fr": "Hier, nous avons nourri les chats."
+  },
+  "PERF": {
+   "pl": "Czy już nakarmiłeś psa?",
+   "en": "Have you fed the dog yet?",
+   "es": "¿Ya has dado de comer al perro?",
+   "fr": "Est-ce que tu as déjà nourri le chien ?"
+  },
+  "PRES": {
+   "pl": "Karmię psa codziennie rano.",
+   "en": "I feed the dog every morning.",
+   "es": "Doy de comer al perro cada mañana.",
+   "fr": "Je nourris le chien chaque matin."
+  },
+  "CONT": {
+   "pl": "Ona właśnie karmi dziecko.",
+   "en": "She is feeding the baby now.",
+   "es": "Ella está dando de comer al bebé ahora.",
+   "fr": "Elle est en train de nourrir le bébé."
+  },
+  "NEAR": {
+   "pl": "Zaraz nakarmię rybki.",
+   "en": "I am going to feed the fish now.",
+   "es": "Voy a dar de comer a los peces ahora.",
+   "fr": "Je vais nourrir les poissons maintenant."
+  },
+  "FUT": {
+   "pl": "Wy nakarmicie kota wieczorem.",
+   "en": "You will feed the cat in the evening.",
+   "es": "Vosotros daréis de comer al gato por la tarde.",
+   "fr": "Vous nourrirez le chat ce soir."
+  },
+  "COND": {
+   "pl": "Karmiłbym psa, ale jestem chory.",
+   "en": "I would feed the dog, but I am ill.",
+   "es": "Daría de comer al perro, pero estoy enfermo.",
+   "fr": "Je nourrirais le chien, mais je suis malade."
+  },
+  "COND2": {
+   "pl": "On by nakarmił psa, gdyby był w domu.",
+   "en": "He would have fed the dog if he had been at home.",
+   "es": "Él habría dado de comer al perro si hubiera estado en casa.",
+   "fr": "Il aurait nourri le chien s'il avait été à la maison."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś nakarmił psa.",
+   "en": "I want you to feed the dog.",
+   "es": "Quiero que des de comer al perro.",
+   "fr": "Je veux que tu nourrisses le chien."
+  },
+  "SUBJ2": {
+   "pl": "On się cieszy, że nakarmiliśmy psa.",
+   "en": "He is happy that we fed the dog.",
+   "es": "Él está contento de que diéramos de comer al perro.",
+   "fr": "Il est content que nous ayons nourri le chien."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Chłopiec nakarmił konia i poszedł do domu.",
+     "en": "The boy fed the horse and went home.",
+     "es": "El niño dio de comer al caballo y volvió a casa.",
+     "fr": "Le garçon nourrit le cheval et rentra à la maison."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Chłopiec nakarmił konia i poszedł do domu.",
+     "en": "The boy fed the horse and went home.",
+     "es": "El niño dio de comer al caballo y volvió a casa.",
+     "fr": "Le garçon nourrit le cheval et rentra à la maison."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy już nakarmiłeś psa?",
+     "en": "Have you fed the dog yet?",
+     "es": "¿Ya has dado de comer al perro?",
+     "fr": "Est-ce que tu as déjà nourri le chien ?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "baby": {
+    "pl": "niemowlę, bobas",
+    "es": "bebé",
+    "fr": "bébé"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "birds": {
+    "pl": "ptaki",
+    "es": "pájaros, aves",
+    "fr": "oiseaux"
+   },
+   "boy": {
+    "pl": "chłopiec, chłopak",
+    "es": "niño, chico",
+    "fr": "garçon"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "cat": {
+    "pl": "kot",
+    "es": "gato",
+    "fr": "chat"
+   },
+   "cats": {
+    "pl": "koty",
+    "es": "gatos",
+    "fr": "chats"
+   },
+   "dog": {
+    "pl": "pies",
+    "es": "perro",
+    "fr": "chien"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "fed": {
+    "pl": "karmić",
+    "es": "dar de comer",
+    "fr": "nourrir"
+   },
+   "feed": {
+    "pl": "karmić",
+    "es": "dar de comer",
+    "fr": "nourrir"
+   },
+   "feeding": {
+    "pl": "karmić",
+    "es": "dar de comer",
+    "fr": "nourrir"
+   },
+   "fish": {
+    "pl": "ryba, ryby",
+    "es": "pez, pescado",
+    "fr": "poisson"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "home": {
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
+   },
+   "horse": {
+    "pl": "koń",
+    "es": "caballo",
+    "fr": "cheval"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "ill": {
+    "pl": "chory",
+    "es": "enfermo",
+    "fr": "malade"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "park": {
+    "pl": "park",
+    "es": "parque",
+    "fr": "parc"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bebé": {
+    "pl": "niemowlę, dziecko",
+    "fr": "bébé"
+   },
+   "caballo": {
+    "pl": "koń",
+    "fr": "cheval"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "comer": {
+    "pl": "jeść, zjeść",
+    "fr": "manger"
+   },
+   "contento": {
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "daban": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "dado": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "dando": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "dar": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "daréis": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "daría": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "des": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "dimos": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "dio": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "diéramos": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "doy": {
+    "pl": "karmić (dar de comer)",
+    "fr": "nourrir (dar de comer)"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "enfermo": {
+    "pl": "chory",
+    "fr": "malade"
+   },
+   "estado": {
+    "pl": "być (imiesłów), stan",
+    "fr": "être (participe), état"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "gato": {
+    "pl": "kot",
+    "fr": "chat"
+   },
+   "gatos": {
+    "pl": "koty, koty (l.mn.)",
+    "fr": "chats"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "niño": {
+    "pl": "chłopiec, dziecko",
+    "fr": "garçon, enfant"
+   },
+   "parque": {
+    "pl": "park",
+    "fr": "parc"
+   },
+   "peces": {
+    "pl": "ryby",
+    "fr": "poissons"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "perro": {
+    "pl": "pies",
+    "fr": "chien"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "pájaros": {
+    "pl": "ptaki",
+    "fr": "oiseaux"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "volvió": {
+    "pl": "wracać, powracać",
+    "fr": "revenir, rentrer"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
+   }
+  },
+  "fr": {
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayons": {
+    "pl": "mieć (my, tryb łączący)",
+    "es": "haber (nosotros, subjuntivo)"
+   },
+   "bébé": {
+    "pl": "niemowlę, bobas",
+    "es": "bebé"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "chat": {
+    "pl": "kot",
+    "es": "gato"
+   },
+   "chats": {
+    "pl": "koty",
+    "es": "gatos"
+   },
+   "cheval": {
+    "pl": "koń",
+    "es": "caballo"
+   },
+   "chien": {
+    "pl": "pies",
+    "es": "perro"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "garçon": {
+    "pl": "chłopiec, chłopak",
+    "es": "chico, muchacho"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "malade": {
+    "pl": "chory",
+    "es": "enfermo"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "nourri": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrir": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrirais": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrirez": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourris": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrissaient": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrisses": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nourrit": {
+    "pl": "karmić",
+    "es": "dar de comer"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "oiseaux": {
+    "pl": "ptaki",
+    "es": "pájaros"
+   },
+   "parc": {
+    "pl": "park",
+    "es": "parque"
+   },
+   "poissons": {
+    "pl": "ryby",
+    "es": "peces"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rentra": {
+    "pl": "wracać, wrócić do domu",
+    "es": "volver, regresar"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -439,7 +1265,67 @@
    "were feeding": "en/tts/9a7cbd2fa391.m4a",
    "am feeding": "en/tts/1e9763319d36.m4a",
    "are feeding": "en/tts/bc4aea3a4256.m4a",
-   "is feeding": "en/tts/b94acda14196.m4a"
+   "is feeding": "en/tts/b94acda14196.m4a",
+   "She had already fed the baby when I arrived.": "en/tts/38f0cb98b88d.m4a",
+   "The boy fed the horse and went home.": "en/tts/43fe2085520b.m4a",
+   "They were feeding the birds in the park.": "en/tts/04c7664e2ba3.m4a",
+   "We fed the cats yesterday.": "en/tts/1d74a9057210.m4a",
+   "Have you fed the dog yet?": "en/tts/f631949a801a.m4a",
+   "I feed the dog every morning.": "en/tts/6f8787a4bd17.m4a",
+   "She is feeding the baby now.": "en/tts/7dbbbd832332.m4a",
+   "I am going to feed the fish now.": "en/tts/9aaede4d803a.m4a",
+   "You will feed the cat in the evening.": "en/tts/6b0565e50145.m4a",
+   "I would feed the dog, but I am ill.": "en/tts/596acdef6403.m4a",
+   "He would have fed the dog if he had been at home.": "en/tts/184c08eb883a.m4a",
+   "I want you to feed the dog.": "en/tts/927ba2a3260d.m4a",
+   "He is happy that we fed the dog.": "en/tts/810e3de0b101.m4a",
+   "cats": "en/tts/008e49b12a9e.m4a",
+   "feeding": "en/tts/2441bcc77a78.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "baby": "en/tts/0f2b4d0eca9a.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "birds": "en/tts/4c19c21703b9.m4a",
+   "boy": "en/tts/5adb761bfb23.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "cat": "en/tts/c449caec9ca1.m4a",
+   "dog": "en/tts/41b7899376f4.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "fish": "en/tts/d69c93893a65.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "horse": "en/tts/660cd6361ea0.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "ill": "en/tts/e9d6dacd76e8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "park": "en/tts/731e0554ded5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "dar de comer": "es/tts/2479097b2334.m4a",
@@ -508,7 +1394,78 @@
    "dieras de comer": "es/tts/7baa8864133e.m4a",
    "diéramos de comer": "es/tts/3f02625ea8b7.m4a",
    "dierais de comer": "es/tts/176b4539f0a4.m4a",
-   "dieran de comer": "es/tts/8a0e9ce8e0fe.m4a"
+   "dieran de comer": "es/tts/8a0e9ce8e0fe.m4a",
+   "Ella ya había dado de comer al bebé cuando llegué.": "es/tts/c7aec9b1d2cc.m4a",
+   "El niño dio de comer al caballo y volvió a casa.": "es/tts/14d737cdd06c.m4a",
+   "Ellos daban de comer a los pájaros en el parque.": "es/tts/080d2f1d482f.m4a",
+   "Ayer dimos de comer a los gatos.": "es/tts/5743bb16e23b.m4a",
+   "¿Ya has dado de comer al perro?": "es/tts/39181013732c.m4a",
+   "Doy de comer al perro cada mañana.": "es/tts/4b4bdd2d44e4.m4a",
+   "Ella está dando de comer al bebé ahora.": "es/tts/dd84a2494da6.m4a",
+   "Voy a dar de comer a los peces ahora.": "es/tts/b2f250fb851f.m4a",
+   "Vosotros daréis de comer al gato por la tarde.": "es/tts/ff1c344aac9b.m4a",
+   "Daría de comer al perro, pero estoy enfermo.": "es/tts/d26098f3ca76.m4a",
+   "Él habría dado de comer al perro si hubiera estado en casa.": "es/tts/7df2ed1de8e8.m4a",
+   "Quiero que des de comer al perro.": "es/tts/7e10ecc3cc72.m4a",
+   "Él está contento de que diéramos de comer al perro.": "es/tts/16ebdfa30e15.m4a",
+   "gatos": "es/tts/4a1edaba009d.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bebé": "es/tts/6d31c1807ed8.m4a",
+   "caballo": "es/tts/c358182bcb72.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "comer": "es/tts/8d4774d2581f.m4a",
+   "contento": "es/tts/01dc0f8b2aa1.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "daban": "es/tts/3b6035ecadd3.m4a",
+   "dado": "es/tts/8f4c46b82f0e.m4a",
+   "dando": "es/tts/697f5207812f.m4a",
+   "dar": "es/tts/d6653e0dcde9.m4a",
+   "daréis": "es/tts/7fdf05081efb.m4a",
+   "daría": "es/tts/eacb9a662043.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "des": "es/tts/22acc9cbcf02.m4a",
+   "dimos": "es/tts/30ada107230b.m4a",
+   "dio": "es/tts/5de266bca4c1.m4a",
+   "diéramos": "es/tts/9fd19968e5d3.m4a",
+   "doy": "es/tts/60e47e0b4a3e.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "enfermo": "es/tts/1a8f980f54e7.m4a",
+   "estado": "es/tts/55cdd2da05b9.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "gato": "es/tts/a91152707cda.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "niño": "es/tts/c83346f70e8c.m4a",
+   "parque": "es/tts/9f0d73328077.m4a",
+   "peces": "es/tts/dcf273114b6f.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "perro": "es/tts/87ad436e72aa.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "pájaros": "es/tts/b6d10f5b2ba6.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "volvió": "es/tts/ec28e032c7d7.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "nourrir": "fr/tts/8a20235518f0.m4a",
@@ -571,7 +1528,73 @@
    "ait nourri": "fr/tts/9bda9b384e2b.m4a",
    "ayons nourri": "fr/tts/374d662317a5.m4a",
    "ayez nourri": "fr/tts/1206c5a8e327.m4a",
-   "aient nourri": "fr/tts/51f36dfde329.m4a"
+   "aient nourri": "fr/tts/51f36dfde329.m4a",
+   "Elle avait déjà nourri le bébé quand je suis arrivé.": "fr/tts/e86dc39cf8af.m4a",
+   "Le garçon nourrit le cheval et rentra à la maison.": "fr/tts/29b21710cd51.m4a",
+   "Ils nourrissaient les oiseaux dans le parc.": "fr/tts/9279b1b5a107.m4a",
+   "Hier, nous avons nourri les chats.": "fr/tts/3bdec1f1efe4.m4a",
+   "Est-ce que tu as déjà nourri le chien ?": "fr/tts/92d210eff5a3.m4a",
+   "Je nourris le chien chaque matin.": "fr/tts/e864be18c670.m4a",
+   "Elle est en train de nourrir le bébé.": "fr/tts/dd056e32efcd.m4a",
+   "Je vais nourrir les poissons maintenant.": "fr/tts/b29bd5dc1cd0.m4a",
+   "Vous nourrirez le chat ce soir.": "fr/tts/50576f9215d0.m4a",
+   "Je nourrirais le chien, mais je suis malade.": "fr/tts/2c3d6499d0b2.m4a",
+   "Il aurait nourri le chien s'il avait été à la maison.": "fr/tts/6844aad88326.m4a",
+   "Je veux que tu nourrisses le chien.": "fr/tts/0092965ec2a8.m4a",
+   "Il est content que nous ayons nourri le chien.": "fr/tts/fbb0cad3d49f.m4a",
+   "chats": "fr/tts/c5a9e386099b.m4a",
+   "nourri": "fr/tts/2b5a24b3ce60.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayons": "fr/tts/debb2bdfd641.m4a",
+   "bébé": "fr/tts/02a3dbc10ad1.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "chat": "fr/tts/e00a5ac95613.m4a",
+   "cheval": "fr/tts/8682e5bb1b5e.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "garçon": "fr/tts/ef7c13c783a3.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "malade": "fr/tts/c1561c8c221c.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "oiseaux": "fr/tts/9b2f9fd26e73.m4a",
+   "parc": "fr/tts/db33d04a94ed.m4a",
+   "poissons": "fr/tts/26b641264480.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentra": "fr/tts/eb4f84b16359.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

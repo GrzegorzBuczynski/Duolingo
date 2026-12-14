@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni opublikowali wyniki, zanim zaczęło się zebranie.",
+   "en": "They had published the results before the meeting started.",
+   "es": "Habían publicado los resultados antes del comienzo de la reunión.",
+   "fr": "Ils avaient publié les résultats avant le début de la réunion."
+  },
+  "LIT": {
+   "pl": "Publikowała książki przez wiele lat.",
+   "en": "She published books for many years.",
+   "es": "Publicó libros durante muchos años.",
+   "fr": "Elle publia des livres pendant de longues années."
+  },
+  "IMPF": {
+   "pl": "Publikowali artykuły w swoim czasopiśmie w zeszłym roku.",
+   "en": "They were publishing articles in their magazine last year.",
+   "es": "Publicaban artículos en su revista el año pasado.",
+   "fr": "Ils publiaient des articles dans leur revue l'année dernière."
+  },
+  "PAST": {
+   "pl": "On wczoraj opublikował swój pierwszy artykuł.",
+   "en": "He published his first article yesterday.",
+   "es": "Publicó su primer artículo ayer.",
+   "fr": "Il a publié son premier article hier."
+  },
+  "PERF": {
+   "pl": "My już dzisiaj opublikowaliśmy ten post.",
+   "en": "We have already published this post today.",
+   "es": "Ya hemos publicado esta entrada hoy.",
+   "fr": "Nous avons déjà publié cet article aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Publikuję zdjęcia codziennie.",
+   "en": "I publish photos every day.",
+   "es": "Publico fotos cada día.",
+   "fr": "Je publie des photos chaque jour."
+  },
+  "CONT": {
+   "pl": "Właśnie publikujesz nowy film.",
+   "en": "You are publishing a new video right now.",
+   "es": "Estás publicando un vídeo nuevo ahora mismo.",
+   "fr": "Tu es en train de publier une nouvelle vidéo."
+  },
+  "NEAR": {
+   "pl": "Zamierzam jutro opublikować swój pierwszy wpis.",
+   "en": "I am going to publish my first post tomorrow.",
+   "es": "Voy a publicar mi primera entrada mañana.",
+   "fr": "Je vais publier mon premier article demain."
+  },
+  "FUT": {
+   "pl": "Ona opublikuje swoją książkę w przyszłym roku.",
+   "en": "She will publish her book next year.",
+   "es": "Publicará su libro el año que viene.",
+   "fr": "Elle publiera son livre l'année prochaine."
+  },
+  "COND": {
+   "pl": "Opublikowalibyśmy więcej, gdybyśmy mieli czas.",
+   "en": "We would publish more if we had time.",
+   "es": "Publicaríamos más si tuviéramos tiempo.",
+   "fr": "Nous publierions plus si nous avions le temps."
+  },
+  "COND2": {
+   "pl": "Oni opublikowaliby artykuł, gdyby mieli więcej czasu.",
+   "en": "They would have published the article if they had had more time.",
+   "es": "Habrían publicado el artículo si hubieran tenido más tiempo.",
+   "fr": "Ils auraient publié l'article s'ils avaient eu plus de temps."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś dziś opublikował zdjęcia.",
+   "en": "I want you to publish the photos today.",
+   "es": "Quiero que publiques las fotos hoy.",
+   "fr": "Je veux que tu publies les photos aujourd'hui."
+  },
+  "SUBJ2": {
+   "pl": "Ważne było, żeby opublikował raport.",
+   "en": "It was important for him to publish the report.",
+   "es": "Era importante que publicara el informe.",
+   "fr": "Il était important qu'il ait publié le rapport."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Publikowała książki przez wiele lat.",
+     "en": "She published books for many years.",
+     "es": "Publicó libros durante muchos años.",
+     "fr": "Elle publia des livres pendant de longues années."
+    },
     {
      "en": "I published an advert in the residents' group to help him.",
      "pl": "Opublikowałem ogłoszenie w grupie mieszkańców budynku, żeby mu pomóc.",
@@ -432,6 +517,12 @@
   "es": {
    "PAST": [
     {
+     "pl": "Publikowała książki przez wiele lat.",
+     "en": "She published books for many years.",
+     "es": "Publicó libros durante muchos años.",
+     "fr": "Elle publia des livres pendant de longues années."
+    },
+    {
      "es": "Yo publiqué un anuncio en el grupo del edificio para ayudarle.",
      "pl": "Opublikowałem ogłoszenie w grupie mieszkańców budynku, żeby mu pomóc.",
      "fr": "J'ai publié une annonce dans le groupe de l'immeuble pour l'aider."
@@ -447,6 +538,12 @@
   },
   "fr": {
    "PAST": [
+    {
+     "pl": "My już dzisiaj opublikowaliśmy ten post.",
+     "en": "We have already published this post today.",
+     "es": "Ya hemos publicado esta entrada hoy.",
+     "fr": "Nous avons déjà publié cet article aujourd'hui."
+    },
     {
      "fr": "J'ai publié une annonce dans le groupe de l'immeuble pour l'aider.",
      "pl": "Opublikowałem ogłoszenie w grupie mieszkańców budynku, żeby mu pomóc.",
@@ -464,243 +561,1026 @@
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
    "advert": {
-    "pl": "ogłoszenie",
-    "es": "anuncio",
-    "fr": "annonce"
+    "pl": "reklama",
+    "es": "anuncio, publicidad",
+    "fr": "pub, publicité"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "article": {
+    "pl": "artykuł",
+    "es": "artículo",
+    "fr": "article"
+   },
+   "articles": {
+    "pl": "artykuły",
+    "es": "artículos",
+    "fr": "articles"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "books": {
+    "pl": "książki",
+    "es": "libros",
+    "fr": "livres"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "first": {
+    "pl": "pierwszy, najpierw",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "group": {
     "pl": "grupa",
     "es": "grupo",
     "fr": "groupe"
    },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
    "help": {
-    "pl": "pomóc",
-    "es": "ayudar",
-    "fr": "aider"
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
     "es": "yo",
     "fr": "je"
    },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "internet": {
     "pl": "internet",
     "es": "internet",
     "fr": "internet"
    },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "magazine": {
+    "pl": "czasopismo, magazyn",
+    "es": "revista",
+    "fr": "magazine, revue"
+   },
+   "many": {
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
+   },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
    "mysterious": {
     "pl": "tajemniczy",
     "es": "misterioso",
     "fr": "mystérieux"
    },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "next": {
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto",
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía",
     "fr": "photo"
    },
+   "photos": {
+    "pl": "zdjęcia, fotki",
+    "es": "fotos",
+    "fr": "photos"
+   },
+   "post": {
+    "pl": "post, wpis",
+    "es": "publicación, post",
+    "fr": "publication, post"
+   },
    "publish": {
-    "pl": "opublikować",
+    "pl": "publikować",
     "es": "publicar",
     "fr": "publier"
    },
    "published": {
-    "pl": "opublikowało",
-    "es": "publicó",
-    "fr": "publié"
+    "pl": "publikować",
+    "es": "publicar",
+    "fr": "publier"
+   },
+   "publishing": {
+    "pl": "publikować",
+    "es": "publicar",
+    "fr": "publier"
+   },
+   "report": {
+    "pl": "raport, sprawozdanie",
+    "es": "informe",
+    "fr": "rapport"
    },
    "residents": {
     "pl": "mieszkańcy",
-    "es": "vecinos",
+    "es": "residentes",
     "fr": "habitants"
    },
+   "results": {
+    "pl": "wyniki",
+    "es": "resultados",
+    "fr": "résultats"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "their": {
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "video": {
+    "pl": "wideo, film",
+    "es": "vídeo",
+    "fr": "vidéo"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "années"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
    "anuncio": {
-    "pl": "ogłoszenie",
-    "fr": "annonce"
+    "pl": "reklama, ogłoszenie",
+    "fr": "publicité, annonce"
+   },
+   "artículo": {
+    "pl": "artykuł",
+    "fr": "article"
+   },
+   "artículos": {
+    "pl": "artykuły, artykuły prasowe",
+    "fr": "articles"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
    },
    "ayudarle": {
     "pl": "pomóc mu",
     "fr": "l'aider"
    },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "años": {
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "comienzo": {
+    "pl": "początek",
+    "fr": "début, commencement"
+   },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
    },
    "edificio": {
-    "pl": "budynek",
-    "fr": "bâtiment"
+    "pl": "budynek, gmach",
+    "fr": "bâtiment, immeuble"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entrada": {
+    "pl": "wejście, wstęp",
+    "fr": "entrée"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "foto": {
-    "pl": "zdjęcie",
+    "pl": "zdjęcie, fotografia",
     "fr": "photo"
    },
+   "fotos": {
+    "pl": "zdjęcia, fotki",
+    "fr": "photos"
+   },
    "grupo": {
-    "pl": "grupa",
+    "pl": "grupa, zespół",
     "fr": "groupe"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubieran": {
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "informe": {
+    "pl": "raport, sprawozdanie",
+    "fr": "rapport"
    },
    "internet": {
     "pl": "internet",
     "fr": "internet"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "libros": {
+    "pl": "książki",
+    "fr": "livres"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
    },
    "misteriosa": {
     "pl": "tajemnicza",
     "fr": "mystérieuse"
    },
+   "muchos": {
+    "pl": "wielu, dużo",
+    "fr": "beaucoup, nombreux"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "primer": {
+    "pl": "pierwszy",
+    "fr": "premier"
+   },
+   "primera": {
+    "pl": "pierwsza",
+    "fr": "première"
+   },
+   "publicaban": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicado": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicando": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicar": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicara": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicará": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
    "publicaré": {
-    "pl": "opublikuję",
-    "fr": "je publierai"
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicaríamos": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publico": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publicó": {
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "publiques": {
+    "pl": "publikować",
+    "fr": "publier"
    },
    "publiqué": {
-    "pl": "opublikowałem",
-    "fr": "j'ai publié"
+    "pl": "publikować",
+    "fr": "publier"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "resultados": {
+    "pl": "wyniki",
+    "fr": "résultats"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "revista": {
+    "pl": "czasopismo, magazyn",
+    "fr": "revue, magazine"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "tuviéramos": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "viene": {
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "vídeo": {
+    "pl": "wideo, film",
+    "fr": "vidéo"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
    "annonce": {
-    "pl": "ogłoszenie",
-    "es": "anuncio"
+    "pl": "ogłaszać, zapowiadać",
+    "es": "anunciar"
+   },
+   "années": {
+    "pl": "lata, roki",
+    "es": "años"
+   },
+   "article": {
+    "pl": "artykuł",
+    "es": "artículo"
+   },
+   "articles": {
+    "pl": "artykuły",
+    "es": "artículos"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio, comienzo"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
    "groupe": {
-    "pl": "grupa",
+    "pl": "grupa, zespół",
     "es": "grupo"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
    },
    "internet": {
     "pl": "internet",
     "es": "internet"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
    "l'aider": {
-    "pl": "pomóc mu",
-    "es": "ayudarle"
+    "pl": "pomóc jej/mu",
+    "es": "ayudarla, ayudarle"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "l'article": {
+    "pl": "artykuł",
+    "es": "el artículo"
    },
    "l'immeuble": {
-    "pl": "budynek",
-    "es": "el edificio"
+    "pl": "budynek, kamienica",
+    "es": "edificio"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
+   },
+   "livres": {
+    "pl": "książki",
+    "es": "libros"
+   },
+   "longues": {
+    "pl": "długie",
+    "es": "largas"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
    },
    "mystérieuse": {
     "pl": "tajemnicza",
     "es": "misteriosa"
    },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelle": {
+    "pl": "nowa, nowy",
+    "es": "nueva, nuevo"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto"
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía"
+   },
+   "photos": {
+    "pl": "zdjęcia",
+    "es": "fotos"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "premier": {
+    "pl": "pierwszy",
+    "es": "primero"
+   },
+   "prochaine": {
+    "pl": "przyszła, następna",
+    "es": "próxima, siguiente"
+   },
+   "publia": {
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publiaient": {
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publie": {
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publier": {
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publiera": {
+    "pl": "publikować",
+    "es": "publicar"
    },
    "publierai": {
-    "pl": "opublikuję",
-    "es": "publicaré"
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publierions": {
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "publies": {
+    "pl": "publikować",
+    "es": "publicar"
    },
    "publié": {
-    "pl": "opublikowany",
-    "es": "publicado"
+    "pl": "publikować",
+    "es": "publicar"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapport": {
+    "pl": "raport",
+    "es": "informe"
+   },
+   "revue": {
+    "pl": "czasopismo, przegląd",
+    "es": "revista"
+   },
+   "résultats": {
+    "pl": "wyniki, rezultaty",
+    "es": "resultados"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "s'ils": {
+    "pl": "jeśli oni",
+    "es": "si ellos"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vidéo": {
+    "pl": "wideo, wideo gra",
+    "es": "video"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -724,24 +1604,92 @@
    "am publishing": "en/tts/ae56990b773e.m4a",
    "are publishing": "en/tts/14b6fb6d4952.m4a",
    "is publishing": "en/tts/b4c41a3cda99.m4a",
+   "They had published the results before the meeting started.": "en/tts/40d5bf0baead.m4a",
+   "She published books for many years.": "en/tts/d7e6568c7bd3.m4a",
+   "They were publishing articles in their magazine last year.": "en/tts/0d0494355127.m4a",
+   "He published his first article yesterday.": "en/tts/f088e4ae03dd.m4a",
+   "We have already published this post today.": "en/tts/b4c386c85eb9.m4a",
+   "I publish photos every day.": "en/tts/b9bed6a614b4.m4a",
+   "You are publishing a new video right now.": "en/tts/a41e962a5ab8.m4a",
+   "I am going to publish my first post tomorrow.": "en/tts/0679865ae4b6.m4a",
+   "She will publish her book next year.": "en/tts/3c7964394aa2.m4a",
+   "We would publish more if we had time.": "en/tts/5e97c219d55b.m4a",
+   "They would have published the article if they had had more time.": "en/tts/045159e60436.m4a",
+   "I want you to publish the photos today.": "en/tts/69ede3b7de16.m4a",
+   "It was important for him to publish the report.": "en/tts/41d16ed771f9.m4a",
    "I published an advert in the residents' group to help him.": "en/tts/59919790230c.m4a",
    "I will publish an advert on the internet with the mysterious photo.": "en/tts/144e7b99d251.m4a",
-   "advert": "en/tts/6efaf3426440.m4a",
-   "internet": "en/tts/02c5e0c7573e.m4a",
+   "articles": "en/tts/f9e1cb0beccd.m4a",
+   "post": "en/tts/3f2b7392c3d1.m4a",
+   "publishing": "en/tts/c65ad8e7f623.m4a",
    "residents": "en/tts/fc698bbde7c7.m4a",
+   "video": "en/tts/f5a832f04be6.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "advert": "en/tts/6efaf3426440.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "article": "en/tts/62c009de614d.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "book": "en/tts/a63977104f80.m4a",
+   "books": "en/tts/876d42d73ae0.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "group": "en/tts/269254f74057.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "help": "en/tts/da69a79f188d.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "internet": "en/tts/02c5e0c7573e.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "magazine": "en/tts/06ae8c30d9b9.m4a",
+   "many": "en/tts/d20722091198.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "mysterious": "en/tts/98ec924a4d82.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "photo": "en/tts/4391ce9efe8a.m4a",
+   "photos": "en/tts/0701aaf5603e.m4a",
+   "report": "en/tts/d631845a0040.m4a",
+   "results": "en/tts/f1cc2713a0ab.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "their": "en/tts/b1acbd76f218.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
-   "with": "en/tts/d8fb5a994a11.m4a"
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "years": "en/tts/4f65caf24e23.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "publicar": "es/tts/ca44eb65d833.m4a",
@@ -810,22 +1758,89 @@
    "publicáramos": "es/tts/a455a43d180d.m4a",
    "publicarais": "es/tts/ed83a3f810ba.m4a",
    "publicaran": "es/tts/22789a3e2927.m4a",
+   "Habían publicado los resultados antes del comienzo de la reunión.": "es/tts/259363fda685.m4a",
+   "Publicó libros durante muchos años.": "es/tts/4fddedc3a9da.m4a",
+   "Publicaban artículos en su revista el año pasado.": "es/tts/6bf48006157d.m4a",
+   "Publicó su primer artículo ayer.": "es/tts/25d02b1d8917.m4a",
+   "Ya hemos publicado esta entrada hoy.": "es/tts/e75c5c705e15.m4a",
+   "Publico fotos cada día.": "es/tts/a95004d2f2f5.m4a",
+   "Estás publicando un vídeo nuevo ahora mismo.": "es/tts/16da158ebcf8.m4a",
+   "Voy a publicar mi primera entrada mañana.": "es/tts/c43f13a21750.m4a",
+   "Publicará su libro el año que viene.": "es/tts/4349d268d108.m4a",
+   "Publicaríamos más si tuviéramos tiempo.": "es/tts/226aae690e8d.m4a",
+   "Habrían publicado el artículo si hubieran tenido más tiempo.": "es/tts/fa8c7193d19e.m4a",
+   "Quiero que publiques las fotos hoy.": "es/tts/fed260a659ea.m4a",
+   "Era importante que publicara el informe.": "es/tts/2a978fd6269d.m4a",
    "Yo publiqué un anuncio en el grupo del edificio para ayudarle.": "es/tts/5d98358fcf16.m4a",
    "Publicaré un anuncio en internet con la foto misteriosa.": "es/tts/663bf4e449a1.m4a",
-   "anuncio": "es/tts/e559d92bef87.m4a",
+   "artículos": "es/tts/d38920da347a.m4a",
+   "comienzo": "es/tts/6ae2de889645.m4a",
    "misteriosa": "es/tts/618e1bf7df2c.m4a",
+   "publicado": "es/tts/4568b28a4515.m4a",
+   "publicando": "es/tts/248f666d4a8e.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "anuncio": "es/tts/e559d92bef87.m4a",
+   "artículo": "es/tts/6252f440dc0a.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "ayudarle": "es/tts/3db55bc6b19f.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "años": "es/tts/9195655a0e38.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "edificio": "es/tts/738d2e7a5ad3.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "entrada": "es/tts/fcaaea708913.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "foto": "es/tts/d329b84595ae.m4a",
+   "fotos": "es/tts/ab14b15f1326.m4a",
    "grupo": "es/tts/09a8ed7436dc.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubieran": "es/tts/c4ef2aadb0d8.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "informe": "es/tts/e661bae5d861.m4a",
    "internet": "es/tts/4181bbc606d8.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
+   "libros": "es/tts/c79ddad5a583.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "muchos": "es/tts/3e67cdb811a2.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "primer": "es/tts/a2c44f947b6c.m4a",
+   "primera": "es/tts/1b77b12b4b69.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "resultados": "es/tts/e80936413ea7.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "revista": "es/tts/bc94172a0da6.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "tuviéramos": "es/tts/87a122df8640.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "viene": "es/tts/3b9751dc0cfc.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "vídeo": "es/tts/ef7df1a71e98.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
    "yo": "es/tts/2ab923a76cd7.m4a"
   },
   "fr": {
@@ -891,26 +1906,97 @@
    "ayons publié": "fr/tts/9d26baa9388f.m4a",
    "ayez publié": "fr/tts/23730dfe7bf1.m4a",
    "aient publié": "fr/tts/b92eeed43a15.m4a",
+   "Ils avaient publié les résultats avant le début de la réunion.": "fr/tts/901c58b548d6.m4a",
+   "Elle publia des livres pendant de longues années.": "fr/tts/7d726111ca54.m4a",
+   "Ils publiaient des articles dans leur revue l'année dernière.": "fr/tts/d03d0b1fd9d6.m4a",
+   "Il a publié son premier article hier.": "fr/tts/7ee2c7b7d0b7.m4a",
+   "Nous avons déjà publié cet article aujourd'hui.": "fr/tts/3b264caf7f00.m4a",
+   "Je publie des photos chaque jour.": "fr/tts/8a689d8b96ff.m4a",
+   "Tu es en train de publier une nouvelle vidéo.": "fr/tts/6257412d645a.m4a",
+   "Je vais publier mon premier article demain.": "fr/tts/1e360f5256ba.m4a",
+   "Elle publiera son livre l'année prochaine.": "fr/tts/240a7ab10f0a.m4a",
+   "Nous publierions plus si nous avions le temps.": "fr/tts/3e9029895d4d.m4a",
+   "Ils auraient publié l'article s'ils avaient eu plus de temps.": "fr/tts/e039e2b83b35.m4a",
+   "Je veux que tu publies les photos aujourd'hui.": "fr/tts/73e6d761af99.m4a",
+   "Il était important qu'il ait publié le rapport.": "fr/tts/496da7cc28fb.m4a",
    "J'ai publié une annonce dans le groupe de l'immeuble pour l'aider.": "fr/tts/f5b8d018eee9.m4a",
    "Je publierai une annonce sur internet avec la photo mystérieuse.": "fr/tts/c6387844f80e.m4a",
    "annonce": "fr/tts/87ae6116e0af.m4a",
+   "articles": "fr/tts/599859428ae2.m4a",
+   "mystérieuse": "fr/tts/162f3e4a1db2.m4a",
+   "publié": "fr/tts/ed65d6e7a177.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "années": "fr/tts/4477aa1aa729.m4a",
+   "article": "fr/tts/557c34995ab9.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
    "groupe": "fr/tts/fe78bc808e24.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
    "internet": "fr/tts/37d74204267c.m4a",
    "j'ai": "fr/tts/fc5f2797b148.m4a",
    "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
    "l'aider": "fr/tts/358b0626e20b.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'article": "fr/tts/7c71394c340d.m4a",
    "l'immeuble": "fr/tts/433c7d86fd49.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "mystérieuse": "fr/tts/162f3e4a1db2.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "livres": "fr/tts/d6c47e88f033.m4a",
+   "longues": "fr/tts/e270a6d39715.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvelle": "fr/tts/ba9c67781c17.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
    "photo": "fr/tts/419f3f1a19c7.m4a",
+   "photos": "fr/tts/35645c0fb5e7.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
-   "publié": "fr/tts/ed65d6e7a177.m4a",
+   "premier": "fr/tts/44dfd15d3c08.m4a",
+   "prochaine": "fr/tts/03cebd231455.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapport": "fr/tts/e2e4c313b0e8.m4a",
+   "revue": "fr/tts/5035f92777d5.m4a",
+   "résultats": "fr/tts/2d62412e7eef.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "s'ils": "fr/tts/76b3f2a73071.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vidéo": "fr/tts/690702e4fc64.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

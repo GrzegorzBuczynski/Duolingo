@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona już wcześniej dwa razy mnie przeszkodziła.",
+   "en": "She had bothered me twice before that.",
+   "es": "Ya me había molestado dos veces antes de eso.",
+   "fr": "Elle m'avait déjà dérangé deux fois avant cela."
+  },
+  "LIT": {
+   "pl": "Hałas przeszkodził starej pani.",
+   "en": "The noise bothered the old lady.",
+   "es": "El ruido molestó a la señora.",
+   "fr": "Le bruit dérangea la vieille dame."
+  },
+  "IMPF": {
+   "pl": "On przeszkadzał mi cały ranek.",
+   "en": "He was bothering me all morning.",
+   "es": "Me molestaba toda la mañana.",
+   "fr": "Il me dérangeait toute la matinée."
+  },
+  "PAST": {
+   "pl": "Wczoraj przeszkodziłeś mi w pracy.",
+   "en": "You bothered me at work yesterday.",
+   "es": "Me molestaste en el trabajo ayer.",
+   "fr": "Tu m'as dérangé au travail hier."
+  },
+  "PERF": {
+   "pl": "Nigdy ci nie przeszkadzałem.",
+   "en": "I have never bothered you.",
+   "es": "Nunca te he molestado.",
+   "fr": "Je ne t'ai jamais dérangé."
+  },
+  "PRES": {
+   "pl": "On zawsze przeszkadza siostrze.",
+   "en": "He always bothers his sister.",
+   "es": "Siempre molesta a su hermana.",
+   "fr": "Il dérange toujours sa sœur."
+  },
+  "CONT": {
+   "pl": "Czy teraz ci przeszkadzam?",
+   "en": "Am I bothering you now?",
+   "es": "¿Te estoy molestando ahora?",
+   "fr": "Est-ce que je te dérange maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Nie będziemy was dłużej przeszkadzać.",
+   "en": "We are not going to bother you anymore.",
+   "es": "No os vamos a molestar más.",
+   "fr": "Nous n'allons pas vous déranger davantage."
+  },
+  "FUT": {
+   "pl": "Nie będę ci jutro przeszkadzać.",
+   "en": "I will not bother you tomorrow.",
+   "es": "No te molestaré mañana.",
+   "fr": "Je ne te dérangerai pas demain."
+  },
+  "COND": {
+   "pl": "Czy przeszkadzałoby wam nam pomóc?",
+   "en": "Would it bother you to help us?",
+   "es": "¿Os molestaría ayudarnos?",
+   "fr": "Est-ce que cela vous dérangerait de nous aider ?"
+  },
+  "COND2": {
+   "pl": "Przeszkodziliby mi, gdybym został.",
+   "en": "They would have bothered me if I had stayed.",
+   "es": "Me habrían molestado si me hubiera quedado.",
+   "fr": "Ils m'auraient dérangé si j'étais resté."
+  },
+  "SUBJ": {
+   "pl": "Nie chcę, żebyś mu przeszkadzał.",
+   "en": "I do not want you to bother him.",
+   "es": "No quiero que le molestes.",
+   "fr": "Je ne veux pas que tu le déranges."
+  },
+  "SUBJ2": {
+   "pl": "Nie spodziewałem się, że mi przeszkodzisz.",
+   "en": "I did not expect you to bother me.",
+   "es": "No esperaba que me molestaras.",
+   "fr": "Je ne m'attendais pas à ce que tu m'aies dérangé."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Hałas przeszkodził starej pani.",
+     "en": "The noise bothered the old lady.",
+     "es": "El ruido molestó a la señora.",
+     "fr": "Le bruit dérangea la vieille dame."
+    }
+   ],
    "PRES": [
     {
      "en": "The cold flat still bothers her.",
@@ -427,9 +514,32 @@
     }
    ]
   },
-  "es": {},
+  "es": {
+   "PAST": [
+    {
+     "pl": "Hałas przeszkodził starej pani.",
+     "en": "The noise bothered the old lady.",
+     "es": "El ruido molestó a la señora.",
+     "fr": "Le bruit dérangea la vieille dame."
+    }
+   ]
+  },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Nigdy ci nie przeszkadzałem.",
+     "en": "I have never bothered you.",
+     "es": "Nunca te he molestado.",
+     "fr": "Je ne t'ai jamais dérangé."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Czy teraz ci przeszkadzam?",
+     "en": "Am I bothering you now?",
+     "es": "¿Te estoy molestando ahora?",
+     "fr": "Est-ce que je te dérange maintenant ?"
+    },
     {
      "fr": "Mais l'appartement froid la dérange encore.",
      "pl": "Ale zimne mieszkanie wciąż jej przeszkadza.",
@@ -450,151 +560,792 @@
  },
  "glossary": {
   "en": {
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "anymore": {
+    "pl": "już nie, więcej nie",
+    "es": "ya no, más",
+    "fr": "plus (dans une phrase négative)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "bother": {
+    "pl": "przeszkadzać",
+    "es": "molestar",
+    "fr": "déranger"
+   },
+   "bothered": {
+    "pl": "przeszkadzać",
+    "es": "molestar",
+    "fr": "déranger"
+   },
+   "bothering": {
+    "pl": "przeszkadzać",
+    "es": "molestar",
+    "fr": "déranger"
+   },
    "bothers": {
-    "pl": "przeszkadza",
-    "es": "molesta",
+    "pl": "przeszkadzać",
+    "es": "molestar",
     "fr": "déranger"
    },
    "boy": {
-    "pl": "chłopiec",
-    "es": "niño",
+    "pl": "chłopiec, chłopak",
+    "es": "niño, chico",
     "fr": "garçon"
    },
    "cold": {
-    "pl": "zimny",
+    "pl": "zimny, zimno",
     "es": "frío",
     "fr": "froid"
    },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
    "everyone": {
-    "pl": "wszyscy",
-    "es": "todos",
-    "fr": "tout le monde"
+    "pl": "wszyscy, każdy",
+    "es": "todos, cada uno",
+    "fr": "tout le monde, chacun"
+   },
+   "expect": {
+    "pl": "oczekiwać, spodziewać się",
+    "es": "esperar",
+    "fr": "attendre, s'attendre à"
    },
    "flat": {
-    "pl": "mieszkanie",
-    "es": "piso",
-    "fr": "appartement"
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
    },
    "her": {
     "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "him": {
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "his": {
+    "pl": "jego",
     "es": "su",
-    "fr": "son, sa, ses"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "lady": {
+    "pl": "pani, dama",
+    "es": "señora, dama",
+    "fr": "dame, madame"
    },
    "loud": {
     "pl": "głośny",
     "es": "fuerte",
-    "fr": "bruyant"
+    "fr": "fort"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "noise": {
+    "pl": "hałas, szum",
+    "es": "ruido",
+    "fr": "bruit"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
+   "old": {
+    "pl": "stary",
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "sister": {
+    "pl": "siostra",
+    "es": "hermana",
+    "fr": "sœur"
+   },
    "sound": {
-    "pl": "dźwięk",
+    "pl": "dźwięk, odgłos",
     "es": "sonido",
-    "fr": "son"
+    "fr": "son, bruit"
+   },
+   "stayed": {
+    "pl": "zostawać, zostać, mieszkać",
+    "es": "quedarse, hospedarse",
+    "fr": "rester, demeurer"
    },
    "still": {
-    "pl": "wciąż",
-    "es": "todavía",
-    "fr": "encore"
+    "pl": "jeszcze, nadal",
+    "es": "todavía, aún",
+    "fr": "encore, toujours"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "twice": {
+    "pl": "dwa razy",
+    "es": "dos veces",
+    "fr": "deux fois"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayudarnos": {
+    "pl": "pomagać nam, pomóc nam",
+    "fr": "nous aider"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela, ça"
+   },
+   "esperaba": {
+    "pl": "oczekiwać, spodziewać się",
+    "fr": "attendre, s'attendre à"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "molesta": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestaba": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestado": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestando": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestar": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestaras": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestaré": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestaría": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestaste": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestes": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "molestó": {
+    "pl": "przeszkadzać",
+    "fr": "déranger"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quedado": {
+    "pl": "zostawać, zostać",
+    "fr": "rester"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "ruido": {
+    "pl": "hałas, szum",
+    "fr": "bruit"
+   },
+   "señora": {
+    "pl": "pani, kobieta",
+    "fr": "dame, madame"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   }
+  },
   "fr": {
+   "aider": {
+    "pl": "pomagać, pomóc",
+    "es": "ayudar"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bruit": {
+    "pl": "hałas, szum, dźwięk",
+    "es": "ruido"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
    "cela": {
     "pl": "to",
     "es": "eso"
    },
+   "dame": {
+    "pl": "dama, pani",
+    "es": "dama, señora"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
+   "davantage": {
+    "pl": "więcej, bardziej",
+    "es": "más, aún más"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "dérange": {
-    "pl": "przeszkadza",
-    "es": "molesta"
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "dérangea": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "dérangeait": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "déranger": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "dérangerai": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "dérangerait": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "déranges": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "dérangé": {
+    "pl": "przeszkadzać",
+    "es": "molestar"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
    },
    "encore": {
-    "pl": "wciąż",
+    "pl": "jeszcze, znowu",
     "es": "todavía"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
    "fort": {
-    "pl": "głośno",
-    "es": "fuerte"
+    "pl": "głośno, mocno",
+    "es": "fuerte, con fuerza"
    },
    "froid": {
-    "pl": "zimny",
+    "pl": "zimno, zimny",
     "es": "frío"
    },
    "garçon": {
-    "pl": "chłopiec",
-    "es": "chico"
+    "pl": "chłopiec, chłopak",
+    "es": "chico, muchacho"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "l'appartement": {
-    "pl": "mieszkanie",
-    "es": "el piso"
+    "pl": "mieszkanie, apartament",
+    "es": "el apartamento, el piso"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "m'aies": {
+    "pl": "mieć (ty) mnie",
+    "es": "haber (tú) me"
+   },
+   "m'as": {
+    "pl": "mieć (mnie)",
+    "es": "haberme"
+   },
+   "m'attendais": {
+    "pl": "spodziewać się (się)",
+    "es": "esperar (me)"
+   },
+   "m'auraient": {
+    "pl": "mnie mieć (warunkowy)",
+    "es": "me haber (condicional)"
+   },
+   "m'avait": {
+    "pl": "mieć (mnie)",
+    "es": "tener (me)"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "matinée": {
+    "pl": "przedpołudnie",
+    "es": "la mañana"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "monde": {
-    "pl": "świat",
-    "es": "mundo"
+    "pl": "świat, ludzie",
+    "es": "mundo, gente"
+   },
+   "n'allons": {
+    "pl": "iść (my, przecz.)",
+    "es": "ir (nosotros, neg.)"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
-   },
-   "neige": {
-    "pl": "śnieg",
-    "es": "nieve"
-   },
-   "pas": {
-    "pl": "nie",
+    "pl": "nie (przeczenie)",
     "es": "no"
    },
+   "neige": {
+    "pl": "padać (śnieg), śnieg",
+    "es": "nevar, nieve"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "resté": {
+    "pl": "zostawać, zostać",
+    "es": "quedarse"
+   },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
+   "t'ai": {
+    "pl": "mieć (ja) tobie",
+    "es": "haber (yo) te"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vieille": {
+    "pl": "stara",
+    "es": "vieja"
    },
    "ville": {
     "pl": "miasto",
     "es": "ciudad"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -618,20 +1369,92 @@
    "am bothering": "en/tts/f5f70906f695.m4a",
    "are bothering": "en/tts/591f411c4922.m4a",
    "is bothering": "en/tts/1a72c6d2ff7d.m4a",
+   "She had bothered me twice before that.": "en/tts/ee172c725efa.m4a",
+   "The noise bothered the old lady.": "en/tts/4868c5af80df.m4a",
+   "He was bothering me all morning.": "en/tts/fb3f1a5f1d5a.m4a",
+   "You bothered me at work yesterday.": "en/tts/75581dbf4c82.m4a",
+   "I have never bothered you.": "en/tts/d096e4278def.m4a",
+   "He always bothers his sister.": "en/tts/d4fbb9cbefb7.m4a",
+   "Am I bothering you now?": "en/tts/14156b56083c.m4a",
+   "We are not going to bother you anymore.": "en/tts/62e19b61ba96.m4a",
+   "I will not bother you tomorrow.": "en/tts/1db5ac209e61.m4a",
+   "Would it bother you to help us?": "en/tts/13fb13957de2.m4a",
+   "They would have bothered me if I had stayed.": "en/tts/5e4784b36ed2.m4a",
+   "I do not want you to bother him.": "en/tts/f98be995c9a4.m4a",
+   "I did not expect you to bother me.": "en/tts/0c406c283947.m4a",
    "The cold flat still bothers her.": "en/tts/7c6b7b6b175f.m4a",
    "The loud sound of the boy bothers everyone.": "en/tts/ecf6e1f62e07.m4a",
+   "anymore": "en/tts/b026eb7546a6.m4a",
+   "bothering": "en/tts/245cf0558efb.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "boy": "en/tts/5adb761bfb23.m4a",
    "cold": "en/tts/efe63506f034.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
    "everyone": "en/tts/78ad997072a0.m4a",
+   "expect": "en/tts/b3283fdaa7aa.m4a",
    "flat": "en/tts/9bcd2310b5bf.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "lady": "en/tts/2be33b8d6faf.m4a",
    "loud": "en/tts/cef94f59f2eb.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "noise": "en/tts/08f73f3b63af.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "sister": "en/tts/86c533782a5b.m4a",
    "sound": "en/tts/581592633f1b.m4a",
+   "stayed": "en/tts/13a415c57e03.m4a",
    "still": "en/tts/79e8db6a9689.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "twice": "en/tts/73ede48658f9.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
+   "Ya me había molestado dos veces antes de eso.": "es/tts/8d92bb877b39.m4a",
+   "El ruido molestó a la señora.": "es/tts/99b6de78ccb4.m4a",
+   "Me molestaba toda la mañana.": "es/tts/a02da206dcef.m4a",
+   "Me molestaste en el trabajo ayer.": "es/tts/6ff3f9637c50.m4a",
+   "Nunca te he molestado.": "es/tts/8191d6a9d330.m4a",
+   "Siempre molesta a su hermana.": "es/tts/b20023e53917.m4a",
+   "¿Te estoy molestando ahora?": "es/tts/1638a570a4bc.m4a",
+   "No os vamos a molestar más.": "es/tts/2b40094a2580.m4a",
+   "No te molestaré mañana.": "es/tts/2b77d0676e2f.m4a",
+   "¿Os molestaría ayudarnos?": "es/tts/d68639220519.m4a",
+   "Me habrían molestado si me hubiera quedado.": "es/tts/7e23653a6b1c.m4a",
+   "No quiero que le molestes.": "es/tts/7fdeb930ecb3.m4a",
+   "No esperaba que me molestaras.": "es/tts/3bb53ad5ad55.m4a",
    "molestar": "es/tts/c04da596794e.m4a",
    "había molestado": "es/tts/0354d9518f45.m4a",
    "habías molestado": "es/tts/95cafdc5a7f4.m4a",
@@ -697,7 +1520,48 @@
    "molestaras": "es/tts/3e92e479be78.m4a",
    "molestáramos": "es/tts/f1fb0b580b36.m4a",
    "molestarais": "es/tts/aaafcd79918e.m4a",
-   "molestaran": "es/tts/9c708ca92ba3.m4a"
+   "molestaran": "es/tts/9c708ca92ba3.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayudarnos": "es/tts/4caa6ca58391.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
+   "esperaba": "es/tts/6c8ea3708b59.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "molestado": "es/tts/7f5e59b89440.m4a",
+   "molestando": "es/tts/1c837788a762.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quedado": "es/tts/525483f965cd.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "ruido": "es/tts/4b01874dc832.m4a",
+   "señora": "es/tts/b80c246bb2a4.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "déranger": "fr/tts/51989210b325.m4a",
@@ -723,7 +1587,6 @@
    "avons dérangé": "fr/tts/4c7d9d38bf9f.m4a",
    "avez dérangé": "fr/tts/44a7bb2ee105.m4a",
    "ont dérangé": "fr/tts/934cd66827e6.m4a",
-   "dérange": "fr/tts/c800b0980ca7.m4a",
    "déranges": "fr/tts/4a1859a0999d.m4a",
    "dérangeons": "fr/tts/edc41dce2c92.m4a",
    "dérangez": "fr/tts/d3363ea3f3a7.m4a",
@@ -762,30 +1625,88 @@
    "ayons dérangé": "fr/tts/42e1309deb09.m4a",
    "ayez dérangé": "fr/tts/c2b5ec704394.m4a",
    "aient dérangé": "fr/tts/54ea229e09e5.m4a",
+   "Elle m'avait déjà dérangé deux fois avant cela.": "fr/tts/b25086692ee5.m4a",
+   "Le bruit dérangea la vieille dame.": "fr/tts/3d674da27d0f.m4a",
+   "Il me dérangeait toute la matinée.": "fr/tts/ba5dd15f4876.m4a",
+   "Tu m'as dérangé au travail hier.": "fr/tts/b8be7f913423.m4a",
+   "Je ne t'ai jamais dérangé.": "fr/tts/b7a8b6320281.m4a",
+   "Il dérange toujours sa sœur.": "fr/tts/0113f2a4c1cd.m4a",
+   "Est-ce que je te dérange maintenant ?": "fr/tts/3dd06304a530.m4a",
+   "Nous n'allons pas vous déranger davantage.": "fr/tts/1147e53dd91d.m4a",
+   "Je ne te dérangerai pas demain.": "fr/tts/47282a692bb7.m4a",
+   "Est-ce que cela vous dérangerait de nous aider ?": "fr/tts/584bd70d1c33.m4a",
+   "Ils m'auraient dérangé si j'étais resté.": "fr/tts/88398ca56334.m4a",
+   "Je ne veux pas que tu le déranges.": "fr/tts/4ea2beaf00cd.m4a",
+   "Je ne m'attendais pas à ce que tu m'aies dérangé.": "fr/tts/c3ce37059b80.m4a",
    "Mais l'appartement froid la dérange encore.": "fr/tts/674e67c64934.m4a",
    "Le son fort du garçon dérange tout le monde.": "fr/tts/abef0d9d0cbe.m4a",
+   "dérangé": "fr/tts/26b367a6cd50.m4a",
+   "dérange": "fr/tts/c800b0980ca7.m4a",
    "Dans sa ville, il ne neige pas et cela le dérange.": "fr/tts/26d7831aabb1.m4a",
+   "aider": "fr/tts/75af02d0378a.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bruit": "fr/tts/3806f2137ca6.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
    "cela": "fr/tts/699a7bb82f5d.m4a",
+   "dame": "fr/tts/da5147ced1c2.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
+   "davantage": "fr/tts/775f75fa9a79.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
    "encore": "fr/tts/95bc46381772.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
    "fort": "fr/tts/62a0f0654db2.m4a",
    "froid": "fr/tts/5ae187f62fd7.m4a",
    "garçon": "fr/tts/ef7c13c783a3.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "l'appartement": "fr/tts/4eea5422b15d.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "m'aies": "fr/tts/f981c0a35b46.m4a",
+   "m'as": "fr/tts/947745a34f9f.m4a",
+   "m'attendais": "fr/tts/3a95405d312d.m4a",
+   "m'auraient": "fr/tts/ea34ed67d5b7.m4a",
+   "m'avait": "fr/tts/fd30ff44a5d1.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matinée": "fr/tts/27f3d3beeaad.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
    "monde": "fr/tts/845d6c30a6d7.m4a",
+   "n'allons": "fr/tts/1bf266c06e30.m4a",
    "ne": "fr/tts/5f64c002e188.m4a",
    "neige": "fr/tts/e22e1788cd65.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "pas": "fr/tts/14392fbcfcc5.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "resté": "fr/tts/d26fb8cea9b0.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "t'ai": "fr/tts/dd14c8620650.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
-   "ville": "fr/tts/542bcc3096a5.m4a"
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieille": "fr/tts/62787bdfc103.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

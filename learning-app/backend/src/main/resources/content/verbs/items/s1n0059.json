@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni posprzątali salę, zanim przyszli goście.",
+   "en": "They had already tidied the hall before the guests arrived.",
+   "es": "Ellos ya habían ordenado la sala antes de que llegaran los invitados.",
+   "fr": "Ils avaient déjà rangé la salle avant que les invités n'arrivent."
+  },
+  "LIT": {
+   "pl": "Następnego ranka posprzątałem cały dom.",
+   "en": "The next morning, I tidied the whole house.",
+   "es": "A la mañana siguiente, ordené toda la casa.",
+   "fr": "Le lendemain matin, je rangeai toute la maison."
+  },
+  "IMPF": {
+   "pl": "O ósmej wieczorem ona sprzątała pokój dzieci.",
+   "en": "At eight in the evening, she was tidying the children's room.",
+   "es": "A las ocho de la noche, ella ordenaba la habitación de los niños.",
+   "fr": "À huit heures du soir, elle rangeait la chambre des enfants."
+  },
+  "PAST": {
+   "pl": "Wczoraj posprzątał cały garaż.",
+   "en": "He tidied the whole garage yesterday.",
+   "es": "Ayer ordenó todo el garaje.",
+   "fr": "Hier, il a rangé tout le garage."
+  },
+  "PERF": {
+   "pl": "Dzisiaj posprzątaliśmy już salon.",
+   "en": "We have already tidied the living room today.",
+   "es": "Hoy ya hemos ordenado el salón.",
+   "fr": "Aujourd'hui, nous avons déjà rangé le salon."
+  },
+  "PRES": {
+   "pl": "Zawsze porządkuję swój pokój w sobotę rano.",
+   "en": "I always tidy my room on Saturday morning.",
+   "es": "Siempre ordeno mi habitación el sábado por la mañana.",
+   "fr": "Je range toujours ma chambre le samedi matin."
+  },
+  "CONT": {
+   "pl": "Sprzątasz teraz kuchnię?",
+   "en": "Are you tidying the kitchen right now?",
+   "es": "¿Estás ordenando la cocina ahora mismo?",
+   "fr": "Tu ranges la cuisine en ce moment ?"
+  },
+  "NEAR": {
+   "pl": "Ty masz zaraz posprzątać kuchnię?",
+   "en": "Are you going to tidy the kitchen soon?",
+   "es": "¿Vas a ordenar la cocina pronto?",
+   "fr": "Tu vas ranger la cuisine bientôt ?"
+  },
+  "FUT": {
+   "pl": "Posprzątamy garaż w weekend.",
+   "en": "We will tidy the garage at the weekend.",
+   "es": "Ordenaremos el garaje el fin de semana.",
+   "fr": "Nous rangerons le garage le week-end."
+  },
+  "COND": {
+   "pl": "Czy byście posprzątali salon do wieczora?",
+   "en": "Would you tidy the living room by this evening?",
+   "es": "¿Ordenaríais el salón antes de la noche?",
+   "fr": "Est-ce que vous rangeriez le salon d'ici ce soir ?"
+  },
+  "COND2": {
+   "pl": "Oni posprzątaliby ogród, gdyby nie padało.",
+   "en": "They would have tidied the garden if it had not rained.",
+   "es": "Habrían ordenado el jardín si no hubiera llovido.",
+   "fr": "Ils auraient rangé le jardin s'il n'avait pas plu."
+  },
+  "SUBJ": {
+   "pl": "Mama chce, żeby posprzątała swój pokój.",
+   "en": "Mum wants her to tidy her room.",
+   "es": "Mamá quiere que ordene su habitación.",
+   "fr": "Maman veut qu'elle range sa chambre."
+  },
+  "SUBJ2": {
+   "pl": "Nie wierzę, że posprzątałeś cały pokój tak szybko.",
+   "en": "I do not believe that you tidied the whole room so quickly.",
+   "es": "No me creo que ordenaras toda la habitación tan rápido.",
+   "fr": "Je ne crois pas que tu aies rangé toute la chambre aussi vite."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Następnego ranka posprzątałem cały dom.",
+     "en": "The next morning, I tidied the whole house.",
+     "es": "A la mañana siguiente, ordené toda la casa.",
+     "fr": "Le lendemain matin, je rangeai toute la maison."
+    }
+   ],
    "PRES": [
     {
      "en": "Camille tidies everything for a week and the house looks pretty again.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Następnego ranka posprzątałem cały dom.",
+     "en": "The next morning, I tidied the whole house.",
+     "es": "A la mañana siguiente, ordené toda la casa.",
+     "fr": "Le lendemain matin, je rangeai toute la maison."
+    }
+   ],
    "PRES": [
     {
      "es": "Camille ordena todo durante una semana y la casa queda bonita.",
@@ -431,7 +526,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj posprzątaliśmy już salon.",
+     "en": "We have already tidied the living room today.",
+     "es": "Hoy ya hemos ordenado el salón.",
+     "fr": "Aujourd'hui, nous avons déjà rangé le salon."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Sprzątasz teraz kuchnię?",
+     "en": "Are you tidying the kitchen right now?",
+     "es": "¿Estás ordenando la cocina ahora mismo?",
+     "fr": "Tu ranges la cuisine en ce moment ?"
+    },
     {
      "fr": "Camille range tout pendant une semaine et la maison redevient jolie.",
      "pl": "Camille porządkuje wszystko przez tydzień i dom znów staje się ładny.",
@@ -443,24 +552,84 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "again": {
-    "pl": "znowu",
-    "es": "otra vez",
-    "fr": "de nouveau"
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believe": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
    },
    "camille": {
     "pl": "Camille (imię)",
     "es": "Camille (nombre)",
     "fr": "Camille (prénom)"
+   },
+   "children's": {
+    "pl": "dzieci (forma dzierżawcza)",
+    "es": "de los niños",
+    "fr": "des enfants"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "eight": {
+    "pl": "osiem",
+    "es": "ocho",
+    "fr": "huit"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
    },
    "everything": {
     "pl": "wszystko",
@@ -468,45 +637,296 @@
     "fr": "tout"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
+   },
+   "garage": {
+    "pl": "garaż",
+    "es": "garaje",
+    "fr": "garage"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hall": {
+    "pl": "sala, hol",
+    "es": "sala, vestíbulo",
+    "fr": "salle, hall"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "house": {
     "pl": "dom",
     "es": "casa",
     "fr": "maison"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "living": {
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "vivre, habiter"
+   },
    "looks": {
-    "pl": "patrzy",
-    "es": "mira",
-    "fr": "regarde"
+    "pl": "szukać, patrzeć, wyglądać",
+    "es": "buscar, mirar, parecer",
+    "fr": "chercher, regarder, sembler"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "next": {
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "pretty": {
     "pl": "ładny",
     "es": "bonito",
     "fr": "joli(e)"
    },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rained": {
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
+   "saturday": {
+    "pl": "sobota",
+    "es": "sábado",
+    "fr": "samedi"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "tidied": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar",
+    "fr": "ranger"
    },
    "tidies": {
-    "pl": "porządkuje",
-    "es": "ordena",
-    "fr": "range (range tout – mettre tout en ordre)"
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar",
+    "fr": "ranger"
+   },
+   "tidy": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar",
+    "fr": "ranger"
+   },
+   "tidying": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar",
+    "fr": "ranger"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "wants": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
    },
    "week": {
     "pl": "tydzień",
     "es": "semana",
     "fr": "semaine"
+   },
+   "weekend": {
+    "pl": "weekend",
+    "es": "fin de semana",
+    "fr": "week-end"
+   },
+   "whole": {
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "bonita": {
-    "pl": "ładna",
-    "fr": "jolie"
+    "pl": "ładna, piękna",
+    "fr": "jolie, belle"
    },
    "camille": {
     "pl": "Camille (imię)",
@@ -516,83 +936,579 @@
     "pl": "dom",
     "fr": "maison"
    },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "creo": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fin": {
+    "pl": "koniec, cel",
+    "fr": "fin"
+   },
+   "garaje": {
+    "pl": "garaż",
+    "fr": "garage"
+   },
+   "habitación": {
+    "pl": "pokój",
+    "fr": "chambre"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "invitados": {
+    "pl": "goście, zaproszeni",
+    "fr": "invités"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llegaran": {
+    "pl": "przyjeżdżać, przybywać",
+    "fr": "arriver"
+   },
+   "llovido": {
+    "pl": "padać (imiesłów)",
+    "fr": "pleuvoir (participe passé)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "niños": {
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "ocho": {
+    "pl": "osiem",
+    "fr": "huit"
    },
    "ordena": {
-    "pl": "porządkuje",
-    "fr": "range (ordenar – ranger)"
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenaba": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenado": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenando": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenar": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenaras": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenaremos": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenaríais": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordene": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordeno": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordené": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "ordenó": {
+    "pl": "porządkować, sprzątać",
+    "fr": "ranger"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "queda": {
-    "pl": "staje się (jest znowu ładny)",
-    "fr": "reste (quedarse)"
+    "pl": "pasować, leżeć (na kimś)",
+    "fr": "aller (à quelqu'un)"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "sala": {
+    "pl": "sala, pokój",
+    "fr": "salle, salon"
+   },
+   "salón": {
+    "pl": "salon, sala",
+    "fr": "salon, salle"
    },
    "semana": {
     "pl": "tydzień",
     "fr": "semaine"
    },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "siguiente": {
+    "pl": "następny, kolejny",
+    "fr": "suivant, suivant(e)"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "sábado": {
+    "pl": "sobota",
+    "fr": "samedi"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "aussi": {
+    "pl": "też, również",
+    "es": "también"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
    "camille": {
     "pl": "Camille (imię)",
     "es": "Camille (nombre)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chambre": {
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
+   },
+   "crois": {
+    "pl": "wierzyć, sądzić",
+    "es": "creer"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "d'ici": {
+    "pl": "do (tego czasu)",
+    "es": "para (este plazo)"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "enfants": {
+    "pl": "dzieci",
+    "es": "niños, hijos"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "garage": {
+    "pl": "garaż",
+    "es": "garaje"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "huit": {
+    "pl": "osiem",
+    "es": "ocho"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "jolie": {
-    "pl": "ładna",
-    "es": "bonita"
+    "pl": "ładna, piękna",
+    "es": "bonita, linda"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lendemain": {
+    "pl": "następny dzień, jutro (dzień po)",
+    "es": "día siguiente"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "n'arrivent": {
+    "pl": "przybywać, przyjeżdżać",
+    "es": "llegar (neg.)"
+   },
+   "n'avait": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
+   "plu": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "range": {
-    "pl": "porządkuje (ranger)",
-    "es": "ordena (ranger)"
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "rangeai": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "rangeait": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "ranger": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "rangeriez": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "rangerons": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "ranges": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
+   },
+   "rangé": {
+    "pl": "porządkować, sprzątać",
+    "es": "ordenar"
    },
    "redevient": {
     "pl": "znów staje się (redevenir)",
     "es": "vuelve a ser (redevenir)"
    },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "sa": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "salle": {
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "salon": {
+    "pl": "salon, pokój dzienny",
+    "es": "salón, sala de estar"
+   },
+   "samedi": {
+    "pl": "sobota",
+    "es": "sábado"
+   },
    "semaine": {
     "pl": "tydzień",
     "es": "semana"
    },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "week-end": {
+    "pl": "weekend",
+    "es": "fin de semana"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -603,7 +1519,6 @@
    "tidied": "en/tts/229743ba5a86.m4a",
    "have tidied": "en/tts/6204446bb9a7.m4a",
    "has tidied": "en/tts/71f0f26cfb87.m4a",
-   "tidy": "en/tts/49699d95ce27.m4a",
    "am going to tidy": "en/tts/3ab32177aad4.m4a",
    "are going to tidy": "en/tts/25bb3ed26b0b.m4a",
    "is going to tidy": "en/tts/454a84a8866d.m4a",
@@ -615,19 +1530,90 @@
    "am tidying": "en/tts/64c56167fd11.m4a",
    "are tidying": "en/tts/df9c3e156995.m4a",
    "is tidying": "en/tts/07cfb344fd6e.m4a",
+   "They had already tidied the hall before the guests arrived.": "en/tts/a9f83fae3ea4.m4a",
+   "The next morning, I tidied the whole house.": "en/tts/b7ca465fdd9b.m4a",
+   "At eight in the evening, she was tidying the children's room.": "en/tts/4c4538025ca3.m4a",
+   "He tidied the whole garage yesterday.": "en/tts/dfd891504724.m4a",
+   "We have already tidied the living room today.": "en/tts/e5ab871438fd.m4a",
+   "I always tidy my room on Saturday morning.": "en/tts/074745f5a511.m4a",
+   "Are you tidying the kitchen right now?": "en/tts/90ee3f488642.m4a",
+   "Are you going to tidy the kitchen soon?": "en/tts/200ef2b31de1.m4a",
+   "We will tidy the garage at the weekend.": "en/tts/637a6045ec0a.m4a",
+   "Would you tidy the living room by this evening?": "en/tts/d06870b06eba.m4a",
+   "They would have tidied the garden if it had not rained.": "en/tts/311bc7a09c4e.m4a",
+   "Mum wants her to tidy her room.": "en/tts/004ed283c75e.m4a",
+   "I do not believe that you tidied the whole room so quickly.": "en/tts/c70ee2334efa.m4a",
+   "children's": "en/tts/8faa67e55b39.m4a",
+   "tidying": "en/tts/804842f32642.m4a",
+   "tidy": "en/tts/49699d95ce27.m4a",
    "tidies": "en/tts/5621d091d9a5.m4a",
    "Camille tidies everything for a week and the house looks pretty again.": "en/tts/0c991d164ee6.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "again": "en/tts/fbb5fd67a4c3.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
    "camille": "en/tts/7d3d83664ae3.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "eight": "en/tts/3b40c9008784.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
    "everything": "en/tts/55db578ae716.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "garage": "en/tts/a868ad832872.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "guests": "en/tts/000daf4c58dd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "hall": "en/tts/f31c9ea0bcb3.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
    "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "kitchen": "en/tts/a0708424217b.m4a",
+   "living": "en/tts/cea01f7c4944.m4a",
    "looks": "en/tts/bc16c7164d1e.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
    "pretty": "en/tts/0ca3563c6b41.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "rained": "en/tts/417b263672bf.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "saturday": "en/tts/b048a2e59141.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "week": "en/tts/0fa1db67b9b1.m4a"
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "week": "en/tts/0fa1db67b9b1.m4a",
+   "weekend": "en/tts/f680fa433fa7.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "ordenar": "es/tts/1792d3176cf4.m4a",
@@ -695,18 +1681,83 @@
    "ordenáramos": "es/tts/28f046c14863.m4a",
    "ordenarais": "es/tts/26aa40d90d43.m4a",
    "ordenaran": "es/tts/bd7befe5ecdd.m4a",
+   "Ellos ya habían ordenado la sala antes de que llegaran los invitados.": "es/tts/3609a8585942.m4a",
+   "A la mañana siguiente, ordené toda la casa.": "es/tts/bf3c9f55c2c6.m4a",
+   "A las ocho de la noche, ella ordenaba la habitación de los niños.": "es/tts/42c09a97ae55.m4a",
+   "Ayer ordenó todo el garaje.": "es/tts/714bdda51bf0.m4a",
+   "Hoy ya hemos ordenado el salón.": "es/tts/5fce41315285.m4a",
+   "Siempre ordeno mi habitación el sábado por la mañana.": "es/tts/b1aaddb96a9f.m4a",
+   "¿Estás ordenando la cocina ahora mismo?": "es/tts/448e78017744.m4a",
+   "¿Vas a ordenar la cocina pronto?": "es/tts/182cbfe9c543.m4a",
+   "Ordenaremos el garaje el fin de semana.": "es/tts/d230759cd928.m4a",
+   "¿Ordenaríais el salón antes de la noche?": "es/tts/648d39777ebb.m4a",
+   "Habrían ordenado el jardín si no hubiera llovido.": "es/tts/8ebe571e0235.m4a",
+   "Mamá quiere que ordene su habitación.": "es/tts/2a546c621203.m4a",
+   "No me creo que ordenaras toda la habitación tan rápido.": "es/tts/5f2ee0c72359.m4a",
+   "ordenado": "es/tts/0403ef955bf2.m4a",
+   "ordenando": "es/tts/694e293d042b.m4a",
    "ordena": "es/tts/6794bd906024.m4a",
    "Camille ordena todo durante una semana y la casa queda bonita.": "es/tts/6e0e72927e12.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "bonita": "es/tts/70ccff7b22ac.m4a",
    "camille": "es/tts/8316a3e0c041.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "creo": "es/tts/1baf22d177ee.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "durante": "es/tts/6b99a8aa204c.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fin": "es/tts/fecc819718a7.m4a",
+   "garaje": "es/tts/a71d6317d826.m4a",
+   "habitación": "es/tts/841652aa93db.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "invitados": "es/tts/5e1a16cc2562.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llegaran": "es/tts/f4a258b60994.m4a",
+   "llovido": "es/tts/5970a8664e54.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "niños": "es/tts/c2c331220f78.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "ocho": "es/tts/f1d41c219a12.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
    "queda": "es/tts/83a9c33cbdea.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "sala": "es/tts/742e51fcb92a.m4a",
+   "salón": "es/tts/8a3dcb5a41b7.m4a",
    "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "siguiente": "es/tts/538077ba1c56.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sábado": "es/tts/f0d08c682ebc.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "vas": "es/tts/498e48484fe6.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "ranger": "fr/tts/a1a178affc9c.m4a",
@@ -771,17 +1822,91 @@
    "ayons rangé": "fr/tts/c74a9cd89200.m4a",
    "ayez rangé": "fr/tts/1911349db357.m4a",
    "aient rangé": "fr/tts/3e39359e174c.m4a",
+   "Ils avaient déjà rangé la salle avant que les invités n'arrivent.": "fr/tts/a4ed81f631c1.m4a",
+   "Le lendemain matin, je rangeai toute la maison.": "fr/tts/a946f96ea070.m4a",
+   "À huit heures du soir, elle rangeait la chambre des enfants.": "fr/tts/34b773caf421.m4a",
+   "Hier, il a rangé tout le garage.": "fr/tts/62e08d14943a.m4a",
+   "Aujourd'hui, nous avons déjà rangé le salon.": "fr/tts/782a53aebcbe.m4a",
+   "Je range toujours ma chambre le samedi matin.": "fr/tts/8b0b03d39a98.m4a",
+   "Tu ranges la cuisine en ce moment ?": "fr/tts/ad50a9164f80.m4a",
+   "Tu vas ranger la cuisine bientôt ?": "fr/tts/e4706b7a23b9.m4a",
+   "Nous rangerons le garage le week-end.": "fr/tts/c5795fc6e26c.m4a",
+   "Est-ce que vous rangeriez le salon d'ici ce soir ?": "fr/tts/30cd078df005.m4a",
+   "Ils auraient rangé le jardin s'il n'avait pas plu.": "fr/tts/733f07692e94.m4a",
+   "Maman veut qu'elle range sa chambre.": "fr/tts/22048b753f39.m4a",
+   "Je ne crois pas que tu aies rangé toute la chambre aussi vite.": "fr/tts/ae3cb744f1b4.m4a",
    "Camille range tout pendant une semaine et la maison redevient jolie.": "fr/tts/82d2cd6927d8.m4a",
+   "d'ici": "fr/tts/24d796751ebc.m4a",
+   "n'arrivent": "fr/tts/311f1b4a4996.m4a",
+   "rangé": "fr/tts/bcdd05c22d8a.m4a",
+   "redevient": "fr/tts/d75c417a64bb.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "aussi": "fr/tts/a46f0dc9b117.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
    "camille": "fr/tts/ab13e9d7fa61.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "crois": "fr/tts/11bf14a9ead2.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "garage": "fr/tts/622447a33acc.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "huit": "fr/tts/d1a720c38560.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "jolie": "fr/tts/fec16343ee85.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lendemain": "fr/tts/4c9f25b1e713.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
    "maison": "fr/tts/31763cf33933.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "pendant": "fr/tts/e43af3a82ae7.m4a",
-   "redevient": "fr/tts/d75c417a64bb.m4a",
+   "plu": "fr/tts/fc88931e23c1.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "salon": "fr/tts/31e92ec39319.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
    "semaine": "fr/tts/2844c2241eaf.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "week-end": "fr/tts/0b69b4de34a3.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

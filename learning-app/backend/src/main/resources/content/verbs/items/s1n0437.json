@@ -452,6 +452,12 @@
    "es": "¿Estás enseñando inglés a tu hermano?",
    "fr": "Est-ce que tu enseignes l'anglais à ton frère ?"
   },
+  "NEAR": {
+   "pl": "Jutro nauczę was gramatyki.",
+   "en": "Tomorrow I am going to teach you grammar.",
+   "es": "Mañana voy a enseñaros gramática.",
+   "fr": "Demain je vais vous enseigner la grammaire."
+  },
   "FUT": {
    "pl": "Jutro nauczę was nowych słów.",
    "en": "I will teach you new words tomorrow.",
@@ -588,6 +594,13 @@
      "pl": "Henry jest Anglikiem, który uczy historii w szkole średniej w Oksfordzie.",
      "fr": "Henry est un Anglais qui enseigne l'histoire dans un lycée à Oxford."
     }
+   ],
+   "NEAR": [
+    {
+     "es": "Hoy mi abuela va a enseñarme a cocinar paella.",
+     "pl": "Dziś babcia nauczy mnie gotować paellę.",
+     "fr": "Aujourd'hui, ma grand-mère va m'apprendre à cuisiner la paella."
+    }
    ]
   },
   "fr": {
@@ -622,44 +635,49 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "about": {
-    "pl": "o",
-    "es": "sobre",
-    "fr": "sur"
+    "pl": "o, o tym",
+    "es": "sobre, acerca de",
+    "fr": "à propos de, sur"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
     "es": "ya",
     "fr": "déjà"
    },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "boxing": {
     "pl": "boks",
@@ -677,18 +695,18 @@
     "fr": "mais"
    },
    "cannot": {
-    "pl": "nie może",
-    "es": "no puede",
-    "fr": "ne peut pas"
+    "pl": "nie móc, nie potrafić",
+    "es": "no poder",
+    "fr": "ne pas pouvoir"
    },
    "children": {
     "pl": "dzieci",
-    "es": "niños",
+    "es": "niños, hijos",
     "fr": "enfants"
    },
    "computer": {
     "pl": "komputer",
-    "es": "ordenador",
+    "es": "ordenador, computadora",
     "fr": "ordinateur"
    },
    "cook": {
@@ -697,14 +715,14 @@
     "fr": "cuisiner"
    },
    "cooking": {
-    "pl": "gotowanie",
-    "es": "de cocina (culinario)",
-    "fr": "cuisine (culinaire)"
+    "pl": "gotować",
+    "es": "cocinar, cocer",
+    "fr": "cuisiner, cuire"
    },
    "dance": {
-    "pl": "tańczyć",
-    "es": "bailar",
-    "fr": "danser"
+    "pl": "tańczyć, taniec",
+    "es": "bailar, baile",
+    "fr": "danser, danse"
    },
    "day": {
     "pl": "dzień",
@@ -712,19 +730,19 @@
     "fr": "jour"
    },
    "defeated": {
-    "pl": "pokonała",
-    "es": "había vencido / vencido",
-    "fr": "a vaincu"
+    "pl": "pokonywać, pokonać",
+    "es": "vencer, derrotar",
+    "fr": "vaincre, battre"
    },
    "design": {
-    "pl": "projekt; projektowanie",
+    "pl": "projekt, wzór",
     "es": "diseño",
-    "fr": "design"
+    "fr": "design, conception"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "dreamed": {
     "pl": "marzył",
@@ -732,9 +750,9 @@
     "fr": "rêvait"
    },
    "english": {
-    "pl": "angielski",
-    "es": "inglés",
-    "fr": "anglais"
+    "pl": "angielski (język)",
+    "es": "inglés (idioma)",
+    "fr": "anglais (langue)"
    },
    "everything": {
     "pl": "wszystko",
@@ -742,39 +760,44 @@
     "fr": "tout"
    },
    "explains": {
-    "pl": "wyjaśnia",
-    "es": "explica",
-    "fr": "explique"
+    "pl": "wyjaśniać",
+    "es": "explicar",
+    "fr": "expliquer"
    },
    "french": {
-    "pl": "francuski",
-    "es": "francés",
-    "fr": "français"
+    "pl": "francuski (język)",
+    "es": "francés (idioma)",
+    "fr": "français (langue)"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "grammar": {
+    "pl": "gramatyka",
+    "es": "gramática",
+    "fr": "grammaire"
    },
    "grandpa": {
     "pl": "dziadek",
     "es": "abuelo",
-    "fr": "grand-père"
+    "fr": "papi, grand-père"
    },
    "granny": {
     "pl": "babcia",
-    "es": "abuela",
+    "es": "abuelita",
     "fr": "mamie"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -783,18 +806,18 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "history": {
     "pl": "historia",
@@ -812,19 +835,19 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "knew": {
-    "pl": "wiedział",
-    "es": "sabía",
-    "fr": "savait"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "literature": {
     "pl": "literatura",
@@ -836,15 +859,20 @@
     "es": "enfermedad",
     "fr": "maladie"
    },
+   "maths": {
+    "pl": "matematyka",
+    "es": "matemáticas",
+    "fr": "maths"
+   },
    "mattered": {
     "pl": "liczyła się",
     "es": "importaba",
     "fr": "comptait"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "more": {
     "pl": "więcej",
@@ -852,12 +880,12 @@
     "fr": "plus"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "mystery": {
-    "pl": "tajemnica",
+    "pl": "tajemnica, zagadka",
     "es": "misterio",
     "fr": "mystère"
    },
@@ -882,19 +910,19 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "paella": {
     "pl": "paella",
@@ -902,49 +930,49 @@
     "fr": "paella (plat)"
    },
    "people": {
-    "pl": "ludzie",
-    "es": "la gente",
-    "fr": "gens"
+    "pl": "ludzie, osoby",
+    "es": "gente, personas",
+    "fr": "gens, personnes"
    },
    "practised": {
-    "pl": "ćwiczyła",
-    "es": "practicaba",
-    "fr": "s'entraînait"
+    "pl": "ćwiczyć, trenować",
+    "es": "practicar, entrenar",
+    "fr": "pratiquer, s'entraîner"
    },
    "quickly": {
-    "pl": "szybko",
-    "es": "rápidamente",
-    "fr": "vite"
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
    },
    "read": {
-    "pl": "przeczytała",
-    "es": "leyó",
-    "fr": "a lu"
+    "pl": "czytać, przeczytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "real": {
-    "pl": "prawdziwy",
-    "es": "verdadero",
-    "fr": "vrai"
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "verdadero, real",
+    "fr": "vrai, réel"
    },
    "really": {
-    "pl": "naprawdę",
-    "es": "realmente",
+    "pl": "naprawdę, naprawdę ładny",
+    "es": "realmente, de verdad",
     "fr": "vraiment"
    },
    "regularly": {
-    "pl": "regularnie",
-    "es": "de forma regular",
+    "pl": "regularnie, często",
+    "es": "regularmente, con frecuencia",
     "fr": "régulièrement"
    },
    "resolving": {
-    "pl": "rozwiązania (dream of resolving – marzyć o rozwiązaniu)",
-    "es": "resolver (dream of resolving – soñar con resolver)",
-    "fr": "résoudre (dream of resolving – rêver de résoudre)"
+    "pl": "rozwiązywać, rozstrzygać",
+    "es": "resolver, solucionar",
+    "fr": "résoudre, régler"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "school": {
     "pl": "szkoła",
@@ -957,14 +985,14 @@
     "fr": "elle"
    },
    "smiled": {
-    "pl": "uśmiechnął się",
-    "es": "sonrió",
-    "fr": "a souri"
+    "pl": "uśmiechać się, uśmiechnąć się",
+    "es": "sonreír",
+    "fr": "sourire"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "song": {
     "pl": "piosenka",
@@ -972,77 +1000,77 @@
     "fr": "chanson"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "taught": {
-    "pl": "uczył",
-    "es": "enseñó",
-    "fr": "enseignait"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar",
+    "fr": "enseigner"
    },
    "teach": {
-    "pl": "nauczyć",
+    "pl": "uczyć (kogoś)",
     "es": "enseñar",
     "fr": "enseigner"
    },
    "teaches": {
-    "pl": "uczy",
-    "es": "enseña",
-    "fr": "enseigne"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar",
+    "fr": "enseigner"
    },
    "teaching": {
-    "pl": "nauczanie",
-    "es": "enseñanza",
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar",
     "fr": "enseigner"
    },
    "than": {
     "pl": "niż",
-    "es": "que (comparativo)",
-    "fr": "que"
-   },
-   "that": {
-    "pl": "że",
     "es": "que",
     "fr": "que"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "think": {
-    "pl": "myśleć",
-    "es": "pensar",
-    "fr": "penser"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -1052,12 +1080,12 @@
     "fr": "demain"
    },
    "understands": {
-    "pl": "rozumie",
-    "es": "comprende",
-    "fr": "comprend"
+    "pl": "rozumieć",
+    "es": "entender",
+    "fr": "comprendre"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
@@ -1068,33 +1096,33 @@
    },
    "victories": {
     "pl": "zwycięstwa",
-    "es": "las victorias",
+    "es": "victorias",
     "fr": "victoires"
    },
    "village": {
-    "pl": "wioska",
-    "es": "pueblo",
+    "pl": "wieś, miejscowość",
+    "es": "pueblo, aldea",
     "fr": "village"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wanted": {
-    "pl": "chciał",
-    "es": "quería",
-    "fr": "voulait"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "way": {
-    "pl": "sposób",
-    "es": "manera",
-    "fr": "manière"
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
    },
    "we": {
     "pl": "my",
@@ -1102,9 +1130,9 @@
     "fr": "nous"
    },
    "what": {
-    "pl": "co",
-    "es": "lo que",
-    "fr": "ce que"
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
    },
    "when": {
     "pl": "kiedy",
@@ -1112,9 +1140,9 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "words": {
     "pl": "słowa",
@@ -1122,9 +1150,9 @@
     "fr": "mots"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1132,14 +1160,14 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    },
    "zoe": {
     "pl": "Zoe (imię)",
@@ -1149,28 +1177,28 @@
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abuela": {
     "pl": "babcia",
     "fr": "grand-mère"
    },
    "aldea": {
-    "pl": "wioska, przysiółek",
-    "fr": "le hameau"
+    "pl": "wioska",
+    "fr": "village, hameau"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "baile": {
-    "pl": "taniec",
-    "fr": "danse"
+    "pl": "tańczyć, zatańczyć",
+    "fr": "danser"
    },
    "canción": {
     "pl": "piosenka",
@@ -1178,87 +1206,127 @@
    },
    "cocinar": {
     "pl": "gotować",
-    "fr": "cuisiner"
+    "fr": "cuisiner, faire la cuisine"
    },
    "colegio": {
     "pl": "szkoła",
-    "fr": "école"
+    "fr": "école, collège"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "diseño": {
-    "pl": "wzór",
-    "fr": "design, motif"
+    "pl": "projekt, wzór",
+    "fr": "design, projet"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "empezara": {
-    "pl": "empezar – zaczął się (tryb łączący)",
-    "fr": "empezar – commence (subjonctif)"
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "enfermedad": {
     "pl": "choroba",
     "fr": "maladie"
    },
    "enseña": {
-    "pl": "uczy",
-    "fr": "enseigne"
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
    },
    "enseñaba": {
-    "pl": "uczył",
-    "fr": "enseignait"
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
    },
    "enseñado": {
-    "pl": "nauczyło",
-    "fr": "appris (apprendre)"
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñando": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñaran": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñarme": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñaros": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñaré": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñaríamos": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseñe": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
+   },
+   "enseño": {
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
    },
    "enseñó": {
-    "pl": "nauczył",
-    "fr": "enseigner (à quelqu’un)"
+    "pl": "uczyć (kogoś)",
+    "fr": "enseigner"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "explica": {
-    "pl": "wyjaśnia",
-    "fr": "explique"
+    "pl": "wyjaśniać",
+    "fr": "expliquer"
    },
    "francés": {
     "pl": "francuski",
-    "fr": "le français"
+    "fr": "français"
+   },
+   "gramática": {
+    "pl": "gramatyka",
+    "fr": "grammaire"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habrías": {
-    "pl": "byś (habrías entendido – zrozumiałabyś)",
-    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "henry": {
     "pl": "Henry (imię)",
@@ -1269,132 +1337,164 @@
     "fr": "frère"
    },
    "hijos": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "dzieci, synowie",
+    "fr": "enfants, fils"
    },
    "historia": {
-    "pl": "historia",
+    "pl": "historia, opowieść",
     "fr": "histoire"
    },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
    "hubieras": {
-    "pl": "gdybyś (hubieras visto – gdybyś widziała)",
-    "fr": "si tu avais (hubieras visto – si tu avais vu)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "inglés": {
-    "pl": "angielski",
-    "fr": "anglais"
+    "pl": "angielski (język)",
+    "fr": "anglais (langue)"
    },
    "instituto": {
-    "pl": "szkoła średnia",
+    "pl": "instytut",
     "fr": "institut"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "leer": {
-    "pl": "czytać",
+    "pl": "czytać, przeczytać",
     "fr": "lire"
    },
    "les": {
-    "pl": "im",
-    "fr": "leur"
+    "pl": "im, ich (komu?)",
+    "fr": "leur (à eux/elles)"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "manera": {
-    "pl": "sposób",
-    "fr": "manière"
+    "pl": "sposób, sposób bycia",
+    "fr": "manière, façon"
+   },
+   "matemáticas": {
+    "pl": "matematyka",
+    "fr": "mathématiques"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "niños": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nuestros": {
-    "pl": "naszych",
+    "pl": "nasze",
     "fr": "nos"
    },
    "nueva": {
-    "pl": "nowa",
-    "fr": "nouvelle"
+    "pl": "nowa, nowy",
+    "fr": "nouveau, nouvelle"
    },
    "nuevas": {
     "pl": "nowe",
     "fr": "nouvelles"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "oxford": {
     "pl": "Oksford (miasto)",
     "fr": "Oxford (ville)"
    },
+   "paella": {
+    "pl": "paella (danie z ryżu)",
+    "fr": "paella (plat de riz)"
+   },
    "palabras": {
     "pl": "słowa",
-    "fr": "mots"
+    "fr": "mots, paroles"
    },
    "pensaba": {
-    "pl": "myślał",
-    "fr": "pensait"
+    "pl": "myśleć, sądzić",
+    "fr": "penser"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "quisierais": {
+    "pl": "chcieć",
+    "fr": "vouloir"
    },
    "rápido": {
-    "pl": "szybko",
-    "fr": "vite"
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
    },
    "sabía": {
-    "pl": "wiedział",
-    "fr": "savait"
+    "pl": "wiedzieć, znać (ja)",
+    "fr": "savoir (je)"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "tenido": {
-    "pl": "przeszedł (miał)",
-    "fr": "eu"
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
    },
    "tiempo": {
     "pl": "czas",
@@ -1405,97 +1505,105 @@
     "fr": "toutes"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "victorias": {
     "pl": "zwycięstwa",
-    "fr": "victoires"
+    "fr": "les victoires"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aient": {
-    "pl": "mieli (tryb łączący)",
-    "es": "hubieran (subjuntivo, auxiliar avoir)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
    },
    "anglais": {
-    "pl": "po angielsku",
-    "es": "inglés"
+    "pl": "angielski (język)",
+    "es": "inglés (idioma)"
    },
    "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aux": {
-    "pl": "do (à + les)",
-    "es": "a los (à + les)"
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avais": {
-    "pl": "miałeś",
-    "es": "tenías / habías"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chanson": {
-    "pl": "piosenka",
+    "pl": "piosenka, pieśń",
     "es": "canción"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "danse": {
-    "pl": "taniec",
-    "es": "baile"
+    "pl": "tańczyć",
+    "es": "bailar"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1503,7 +1611,7 @@
     "es": "mañana"
    },
    "design": {
-    "pl": "wzór",
+    "pl": "projekt, wzór",
     "es": "diseño"
    },
    "déjà": {
@@ -1516,47 +1624,67 @@
    },
    "enfants": {
     "pl": "dzieci",
-    "es": "niños"
+    "es": "niños, hijos"
    },
    "enseigna": {
-    "pl": "nauczył",
-    "es": "enseñó"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
    },
    "enseignait": {
-    "pl": "uczył",
-    "es": "enseñaba"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
    },
    "enseigne": {
-    "pl": "uczy",
-    "es": "enseña"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
+   },
+   "enseigner": {
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
+   },
+   "enseignerai": {
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
+   },
+   "enseignerions": {
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
+   },
+   "enseignes": {
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
    },
    "enseigné": {
-    "pl": "nauczony",
-    "es": "enseñado"
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "eu": {
-    "pl": "miała (avoir)",
-    "es": "tuvo (avoir)"
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
    },
    "français": {
-    "pl": "francuski (język)",
-    "es": "francés (idioma)"
+    "pl": "francuski",
+    "es": "francés"
    },
    "frère": {
     "pl": "brat",
     "es": "hermano"
+   },
+   "grammaire": {
+    "pl": "gramatyka",
+    "es": "gramática"
    },
    "henry": {
     "pl": "Henry (imię)",
@@ -1574,69 +1702,85 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'enseigne": {
+    "pl": "uczyć (kogoś)",
+    "es": "enseñar"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "l'anglais": {
-    "pl": "angielski",
+    "pl": "angielski (język)",
     "es": "el inglés"
    },
    "l'histoire": {
-    "pl": "historia",
+    "pl": "historia, opowieść",
     "es": "la historia"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lire": {
-    "pl": "czytać",
+    "pl": "czytać, przeczytać",
     "es": "leer"
    },
    "lycée": {
     "pl": "szkoła średnia",
     "es": "instituto"
    },
+   "m'aurais": {
+    "pl": "mieć (mnie)",
+    "es": "haber (me)"
+   },
+   "maths": {
+    "pl": "matematyka",
+    "es": "mates"
+   },
    "mots": {
     "pl": "słowa",
     "es": "palabras"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nos": {
     "pl": "nasze",
-    "es": "nuestros"
+    "es": "nuestros, nuestras"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "nouveaux": {
-    "pl": "nowi",
+    "pl": "nowe",
     "es": "nuevos"
    },
    "nouvelle": {
-    "pl": "nowa",
-    "es": "nueva"
+    "pl": "nowa, nowy",
+    "es": "nueva, nuevo"
    },
    "oxford": {
     "pl": "Oksford (miasto)",
     "es": "Oxford (ciudad)"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pensais": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer"
    },
    "qu'elle": {
     "pl": "że ona",
@@ -1655,68 +1799,80 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "qui": {
-    "pl": "który",
-    "es": "que"
+    "pl": "kto, który",
+    "es": "quién, que"
    },
    "rentrée": {
-    "pl": "wróciła",
-    "es": "volvió (a casa)"
+    "pl": "wrócić do domu, wrócić",
+    "es": "volver, regresar"
    },
    "savait": {
-    "pl": "wiedział",
-    "es": "sabía"
+    "pl": "wiedzieć",
+    "es": "saber"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "village": {
     "pl": "wioska",
-    "es": "pueblo"
+    "es": "pueblo, aldea"
    },
    "vite": {
-    "pl": "szybko",
-    "es": "rápido"
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vouliez": {
+    "pl": "chcieć (wy)",
+    "es": "querer (vosotros)"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1740,6 +1896,19 @@
    "am teaching": "en/tts/785d9bbf3cfc.m4a",
    "are teaching": "en/tts/193b9c896555.m4a",
    "is teaching": "en/tts/7572d011b231.m4a",
+   "They had taught the children to read before school started.": "en/tts/149bd31fa62f.m4a",
+   "He taught the village everything he knew.": "en/tts/707ad4a14815.m4a",
+   "She was teaching French when I arrived.": "en/tts/19a4f9d07506.m4a",
+   "She taught us a new song yesterday.": "en/tts/cb15f70669ea.m4a",
+   "We have already taught the children this dance.": "en/tts/c3d8c81c5a21.m4a",
+   "I teach maths to children.": "en/tts/5e467d1495ce.m4a",
+   "Are you teaching your brother English now?": "en/tts/a70ffb61d326.m4a",
+   "Tomorrow I am going to teach you grammar.": "en/tts/1d352a84df63.m4a",
+   "I will teach you new words tomorrow.": "en/tts/f882686b580e.m4a",
+   "We would teach you if you wanted.": "en/tts/f6d84a39802c.m4a",
+   "You would have taught me if you had had time.": "en/tts/e2bebb67697a.m4a",
+   "I want her to teach our children.": "en/tts/2a5d67252e0f.m4a",
+   "I did not think they had taught the children so quickly.": "en/tts/9d02a954cc88.m4a",
    "The malady had not defeated him but had taught him what really mattered.": "en/tts/8a5d24a2ad78.m4a",
    "Nevertheless, he taught them that boxing is not about hitting people.": "en/tts/74b424172863.m4a",
    "Victor taught literature and dreamed of resolving a real mystery one day.": "en/tts/06018181719b.m4a",
@@ -1758,6 +1927,7 @@
    "hitting": "en/tts/838f723c2edf.m4a",
    "literature": "en/tts/98af56f83825.m4a",
    "malady": "en/tts/d8ddb98f4fe3.m4a",
+   "maths": "en/tts/245ebb6692e4.m4a",
    "mattered": "en/tts/c94dc187aaf9.m4a",
    "mystery": "en/tts/1dcb5242fcf1.m4a",
    "nevertheless": "en/tts/9460428535ac.m4a",
@@ -1768,22 +1938,11 @@
    "teaching": "en/tts/122280add841.m4a",
    "understands": "en/tts/66ccd2fa2079.m4a",
    "victories": "en/tts/f829971dab0d.m4a",
-   "They had taught the children to read before school started.": "en/tts/149bd31fa62f.m4a",
-   "He taught the village everything he knew.": "en/tts/707ad4a14815.m4a",
-   "She was teaching French when I arrived.": "en/tts/19a4f9d07506.m4a",
-   "She taught us a new song yesterday.": "en/tts/cb15f70669ea.m4a",
-   "We have already taught the children this dance.": "en/tts/c3d8c81c5a21.m4a",
-   "I teach maths to children.": "en/tts/5e467d1495ce.m4a",
-   "Are you teaching your brother English now?": "en/tts/a70ffb61d326.m4a",
-   "I will teach you new words tomorrow.": "en/tts/f882686b580e.m4a",
-   "We would teach you if you wanted.": "en/tts/f6d84a39802c.m4a",
-   "You would have taught me if you had had time.": "en/tts/e2bebb67697a.m4a",
-   "I want her to teach our children.": "en/tts/2a5d67252e0f.m4a",
-   "I did not think they had taught the children so quickly.": "en/tts/9d02a954cc88.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "about": "en/tts/688722a467b2.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
@@ -1802,6 +1961,7 @@
    "everything": "en/tts/55db578ae716.m4a",
    "french": "en/tts/51c236183cce.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "grammar": "en/tts/698754e791bb.m4a",
    "grandpa": "en/tts/218138866416.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
@@ -1931,17 +2091,6 @@
    "enseñáramos": "es/tts/9141d69259ab.m4a",
    "enseñarais": "es/tts/ce6ce577a23b.m4a",
    "enseñaran": "es/tts/1cbc33fd73fa.m4a",
-   "Les explica que su enfermedad le ha enseñado más que todas sus victorias.": "es/tts/5b61557701b0.m4a",
-   "Enseña historia y diseño.": "es/tts/7235057776e3.m4a",
-   "La abuela le enseña su manera de cocinar.": "es/tts/c5e9f1564241.m4a",
-   "Henry es un inglés que enseña historia en un instituto de Oxford.": "es/tts/3976c32c28e9.m4a",
-   "aldea": "es/tts/227ed0fe232e.m4a",
-   "diseño": "es/tts/8833140b3664.m4a",
-   "enseñado": "es/tts/02c47ab47af9.m4a",
-   "explica": "es/tts/4eff2ae6fa3d.m4a",
-   "instituto": "es/tts/6d8524d609af.m4a",
-   "oxford": "es/tts/5e05cef74656.m4a",
-   "victorias": "es/tts/aec0d6cd17a1.m4a",
    "Habían enseñado a leer a los niños antes de que empezara el colegio.": "es/tts/5376851bb526.m4a",
    "Enseñó a la aldea todo lo que sabía.": "es/tts/c8839b64a62e.m4a",
    "Enseñaba francés cuando llegué.": "es/tts/d96f4d75ced4.m4a",
@@ -1949,11 +2098,30 @@
    "Ya hemos enseñado este baile a los niños.": "es/tts/f31745facaac.m4a",
    "Enseño matemáticas a los niños.": "es/tts/b4abca08407d.m4a",
    "¿Estás enseñando inglés a tu hermano?": "es/tts/b74fa4a72975.m4a",
+   "Mañana voy a enseñaros gramática.": "es/tts/3ff3cdd6b6cc.m4a",
    "Mañana os enseñaré palabras nuevas.": "es/tts/ebe61fbe0727.m4a",
    "Os enseñaríamos si quisierais.": "es/tts/ba7e7e5585ad.m4a",
    "Me habrías enseñado si hubieras tenido tiempo.": "es/tts/bdc47f473608.m4a",
    "Quiero que enseñe a nuestros hijos.": "es/tts/d46ac3d9cc0d.m4a",
    "No pensaba que enseñaran a los niños tan rápido.": "es/tts/b0b480d674a0.m4a",
+   "Les explica que su enfermedad le ha enseñado más que todas sus victorias.": "es/tts/5b61557701b0.m4a",
+   "Enseña historia y diseño.": "es/tts/7235057776e3.m4a",
+   "La abuela le enseña su manera de cocinar.": "es/tts/c5e9f1564241.m4a",
+   "Henry es un inglés que enseña historia en un instituto de Oxford.": "es/tts/3976c32c28e9.m4a",
+   "Hoy mi abuela va a enseñarme a cocinar paella.": "es/tts/f74638b21e1f.m4a",
+   "aldea": "es/tts/227ed0fe232e.m4a",
+   "diseño": "es/tts/8833140b3664.m4a",
+   "enseñado": "es/tts/02c47ab47af9.m4a",
+   "enseñando": "es/tts/d76bc82ffd92.m4a",
+   "enseñarme": "es/tts/330d6e741e28.m4a",
+   "enseñaros": "es/tts/d55f5e7b66ee.m4a",
+   "explica": "es/tts/4eff2ae6fa3d.m4a",
+   "instituto": "es/tts/6d8524d609af.m4a",
+   "matemáticas": "es/tts/7596f228bae4.m4a",
+   "oxford": "es/tts/5e05cef74656.m4a",
+   "paella": "es/tts/84cad42851b2.m4a",
+   "quisierais": "es/tts/f0145b7f0405.m4a",
+   "victorias": "es/tts/aec0d6cd17a1.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
@@ -1970,7 +2138,9 @@
    "enfermedad": "es/tts/59ab76329251.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "francés": "es/tts/eade1979be53.m4a",
+   "gramática": "es/tts/adbcc1323052.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habrías": "es/tts/d0a57c5929d9.m4a",
    "habían": "es/tts/8539146f0255.m4a",
@@ -1979,17 +2149,20 @@
    "hermano": "es/tts/dfb223b9ed3d.m4a",
    "hijos": "es/tts/27fa3eebaa69.m4a",
    "historia": "es/tts/1daa2e48207e.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
    "hubieras": "es/tts/2df19b520633.m4a",
    "inglés": "es/tts/33e0ab3aa4af.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
    "leer": "es/tts/103861c8a6ab.m4a",
    "les": "es/tts/54b55284d5ba.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
    "lo": "es/tts/a03885567316.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "manera": "es/tts/0ec01b38b507.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "niños": "es/tts/c2c331220f78.m4a",
    "no": "es/tts/69d6c411f209.m4a",
@@ -1997,9 +2170,11 @@
    "nuestros": "es/tts/735d0233b364.m4a",
    "nueva": "es/tts/62c72fbb11b2.m4a",
    "nuevas": "es/tts/589327468449.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "palabras": "es/tts/b6ed934f1968.m4a",
    "pensaba": "es/tts/7049c42b6894.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rápido": "es/tts/ec79abfa4f44.m4a",
    "sabía": "es/tts/cc1230fdf462.m4a",
    "si": "es/tts/daede5ff506e.m4a",
@@ -2013,6 +2188,8 @@
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
@@ -2079,21 +2256,96 @@
    "ayons enseigné": "fr/tts/913815c77f1b.m4a",
    "ayez enseigné": "fr/tts/2cb28bd9816b.m4a",
    "aient enseigné": "fr/tts/7898d7aef7dd.m4a",
+   "Ils avaient enseigné à lire aux enfants avant la rentrée.": "fr/tts/a30d913c4269.m4a",
+   "Il enseigna au village tout ce qu'il savait.": "fr/tts/9fd462a0a45f.m4a",
+   "Elle enseignait le français quand je suis arrivé.": "fr/tts/37c71ec38111.m4a",
+   "Hier, elle nous a enseigné une nouvelle chanson.": "fr/tts/f7b1b61aa7d4.m4a",
+   "Nous avons déjà enseigné cette danse aux enfants.": "fr/tts/0d666101e555.m4a",
+   "J'enseigne les maths aux enfants.": "fr/tts/4eb65c80dae0.m4a",
+   "Est-ce que tu enseignes l'anglais à ton frère ?": "fr/tts/cdaaf776c627.m4a",
+   "Demain je vais vous enseigner la grammaire.": "fr/tts/effd8dd5d1bb.m4a",
+   "Demain, je vous enseignerai de nouveaux mots.": "fr/tts/5925e0c89ea1.m4a",
+   "Nous vous enseignerions si vous vouliez.": "fr/tts/a6a2cd83dd39.m4a",
+   "Tu m'aurais enseigné si tu avais eu le temps.": "fr/tts/9cd3854f0d0e.m4a",
+   "Je veux qu'elle enseigne à nos enfants.": "fr/tts/9c3dfb48efd0.m4a",
+   "Je ne pensais pas qu'ils aient enseigné aux enfants si vite.": "fr/tts/00aa3d2978aa.m4a",
    "Il enseigne l'histoire et le design.": "fr/tts/6a8362a65ab6.m4a",
    "Henry est un Anglais qui enseigne l'histoire dans un lycée à Oxford.": "fr/tts/f96f0dea24ae.m4a",
-   "anglais": "fr/tts/56f313536301.m4a",
-   "dans": "fr/tts/70a3aa290ecf.m4a",
    "design": "fr/tts/28313ac56a14.m4a",
-   "est": "fr/tts/b6b58ebc7413.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
-   "henry": "fr/tts/825097532aee.m4a",
-   "il": "fr/tts/263db663dbef.m4a",
-   "l'histoire": "fr/tts/e4ffac704141.m4a",
-   "le": "fr/tts/3fe828f0ef39.m4a",
+   "enseigné": "fr/tts/0ce509f6d157.m4a",
+   "j'enseigne": "fr/tts/9dbeb84749ad.m4a",
    "lycée": "fr/tts/3c934a5da99f.m4a",
+   "m'aurais": "fr/tts/6d32a4379cf5.m4a",
+   "maths": "fr/tts/b34e3e6455d7.m4a",
    "oxford": "fr/tts/b1ca4b530d10.m4a",
+   "vouliez": "fr/tts/3c5446a4cc25.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "anglais": "fr/tts/56f313536301.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chanson": "fr/tts/3770df3e2a2f.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "danse": "fr/tts/0c30b15e80b9.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "français": "fr/tts/48d140297e3f.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "grammaire": "fr/tts/2447c4c495d2.m4a",
+   "henry": "fr/tts/825097532aee.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'anglais": "fr/tts/a587422ff8fd.m4a",
+   "l'histoire": "fr/tts/e4ffac704141.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lire": "fr/tts/9f24d32b8020.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveaux": "fr/tts/4aaa64297fe1.m4a",
+   "nouvelle": "fr/tts/ba9c67781c17.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pensais": "fr/tts/aa3d8bfd2518.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
+   "rentrée": "fr/tts/34675f87b6e6.m4a",
+   "savait": "fr/tts/b74ac44a93b4.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

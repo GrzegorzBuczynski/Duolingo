@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy zadzwonił klient, już odpowiedziałem na maila.",
+   "en": "When the client called, I had already replied to the email.",
+   "es": "Cuando llamó el cliente, ya había respondido al correo.",
+   "fr": "Quand le client a appelé, j'avais déjà répondu au mail."
+  },
+  "LIT": {
+   "pl": "Odpowiedział krótko i poszedł spać.",
+   "en": "He replied briefly and went to sleep.",
+   "es": "Respondió brevemente y se fue a dormir.",
+   "fr": "Il répondit brièvement et alla se coucher."
+  },
+  "IMPF": {
+   "pl": "Ona odpowiadała na maile cały wieczór.",
+   "en": "She was replying to emails all evening.",
+   "es": "Ella respondía a los correos toda la tarde.",
+   "fr": "Elle répondait aux mails toute la soirée."
+  },
+  "PAST": {
+   "pl": "Wczoraj odpowiedziałem na twój list.",
+   "en": "I replied to your letter yesterday.",
+   "es": "Ayer respondí a tu carta.",
+   "fr": "Hier, j'ai répondu à ta lettre."
+  },
+  "PERF": {
+   "pl": "Czy oni już odpowiedzieli na zaproszenie?",
+   "en": "Have they replied to the invitation yet?",
+   "es": "¿Ya han respondido a la invitación?",
+   "fr": "Est-ce qu'ils ont déjà répondu à l'invitation ?"
+  },
+  "PRES": {
+   "pl": "Odpowiadamy na maile codziennie rano.",
+   "en": "We reply to emails every morning.",
+   "es": "Respondemos a los correos cada mañana.",
+   "fr": "Nous répondons aux mails chaque matin."
+  },
+  "CONT": {
+   "pl": "Właśnie odpowiadasz na moje pytanie.",
+   "en": "You are replying to my question right now.",
+   "es": "Estás respondiendo a mi pregunta ahora mismo.",
+   "fr": "Tu réponds à ma question en ce moment."
+  },
+  "NEAR": {
+   "pl": "Odpowiem ci na wiadomość wieczorem.",
+   "en": "I am going to reply to your message tonight.",
+   "es": "Voy a responder a tu mensaje esta noche.",
+   "fr": "Je vais répondre à ton message ce soir."
+  },
+  "FUT": {
+   "pl": "Odpowiem na twój mail jutro.",
+   "en": "I will reply to your email tomorrow.",
+   "es": "Responderé a tu correo mañana.",
+   "fr": "Je répondrai à ton mail demain."
+  },
+  "COND": {
+   "pl": "Odpowiedziałbym, gdybym miał czas.",
+   "en": "I would reply if I had time.",
+   "es": "Respondería si tuviera tiempo.",
+   "fr": "Je répondrais si j'avais le temps."
+  },
+  "COND2": {
+   "pl": "Odpowiedzielibyśmy wcześniej, ale byliśmy zajęci.",
+   "en": "We would have replied earlier, but we were busy.",
+   "es": "Habríamos respondido antes, pero estábamos ocupados.",
+   "fr": "Nous aurions répondu plus tôt, mais nous étions occupés."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś szybko odpowiedział.",
+   "en": "I want you to reply quickly.",
+   "es": "Quiero que respondas rápido.",
+   "fr": "Je veux que tu répondes vite."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że odpisałeś tak szybko.",
+   "en": "I am happy that you replied so quickly.",
+   "es": "Me alegré de que respondieras tan rápido.",
+   "fr": "Je suis content que tu aies répondu si vite."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Odpowiedział krótko i poszedł spać.",
+     "en": "He replied briefly and went to sleep.",
+     "es": "Respondió brevemente y se fue a dormir.",
+     "fr": "Il répondit brièvement et alla se coucher."
+    },
     {
      "en": "He replied politely and suggested a different plan.",
      "pl": "Odpowiedział uprzejmie i zasugerował inny plan.",
@@ -433,79 +518,230 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Odpowiedział krótko i poszedł spać.",
+     "en": "He replied briefly and went to sleep.",
+     "es": "Respondió brevemente y se fue a dormir.",
+     "fr": "Il répondit brièvement et alla se coucher."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy oni już odpowiedzieli na zaproszenie?",
+     "en": "Have they replied to the invitation yet?",
+     "es": "¿Ya han respondido a la invitación?",
+     "fr": "Est-ce qu'ils ont déjà répondu à l'invitation ?"
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie odpowiadasz na moje pytanie.",
+     "en": "You are replying to my question right now.",
+     "es": "Estás respondiendo a mi pregunta ahora mismo.",
+     "fr": "Tu réponds à ma question en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "accusations": {
-    "pl": "oskarżenia",
+    "pl": "oskarżenia, zarzuty",
     "es": "acusaciones",
     "fr": "accusations"
    },
    "admiration": {
-    "pl": "podziw",
+    "pl": "podziw, zachwyt",
     "es": "admiración",
     "fr": "admiration"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
    },
    "always": {
     "pl": "zawsze",
     "es": "siempre",
     "fr": "toujours"
    },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "briefly": {
+    "pl": "krótko, zwięźle",
+    "es": "brevemente",
+    "fr": "brièvement"
+   },
+   "busy": {
+    "pl": "zajęty",
+    "es": "ocupado",
+    "fr": "occupé"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "called": {
+    "pl": "wołać, dzwonić, nazywać",
+    "es": "llamar",
+    "fr": "appeler"
+   },
    "can": {
-    "pl": "może",
-    "es": "puede",
-    "fr": "peut"
+    "pl": "móc, umieć",
+    "es": "poder, saber",
+    "fr": "pouvoir, savoir"
+   },
+   "client": {
+    "pl": "klient, klientka",
+    "es": "cliente",
+    "fr": "client, cliente"
    },
    "different": {
-    "pl": "różne",
-    "es": "diferente",
-    "fr": "différent"
+    "pl": "inny, różny",
+    "es": "diferente, distinto",
+    "fr": "différent, autre"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
+   "email": {
+    "pl": "e-mail",
+    "es": "correo electrónico",
+    "fr": "e-mail, courriel"
+   },
+   "emails": {
+    "pl": "e-maile",
+    "es": "correos electrónicos",
+    "fr": "e-mails"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "invitation": {
+    "pl": "zaproszenie",
+    "es": "invitación",
+    "fr": "invitation"
+   },
    "kindly": {
     "pl": "uprzejmie",
     "es": "amablemente",
     "fr": "gentiment"
+   },
+   "letter": {
+    "pl": "list",
+    "es": "carta",
+    "fr": "lettre"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje",
+    "fr": "message"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "nobody": {
     "pl": "nikt",
     "es": "nadie",
     "fr": "personne"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "only": {
-    "pl": "tylko",
-    "es": "solo",
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
     "fr": "seulement"
    },
    "plan": {
@@ -514,68 +750,705 @@
     "fr": "plan"
    },
    "politely": {
-    "pl": "uprzejmie",
-    "es": "cortésmente",
-    "fr": "poliment"
+    "pl": "uprzejmie, grzecznie",
+    "es": "cortésmente, educadamente",
+    "fr": "poliment, gentiment"
    },
    "prove": {
-    "pl": "udowodnić",
+    "pl": "udowadniać, dowodzić",
     "es": "probar, demostrar",
-    "fr": "prouver"
+    "fr": "prouver, démontrer"
+   },
+   "question": {
+    "pl": "pytanie",
+    "es": "pregunta",
+    "fr": "question"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
    },
    "replied": {
-    "pl": "odpowiedział",
-    "es": "respondió",
-    "fr": "répondit"
+    "pl": "odpowiadać",
+    "es": "responder",
+    "fr": "répondre"
+   },
+   "reply": {
+    "pl": "odpowiadać",
+    "es": "responder",
+    "fr": "répondre"
+   },
+   "replying": {
+    "pl": "odpowiadać",
+    "es": "responder",
+    "fr": "répondre"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "seem": {
     "pl": "wydawać się",
     "es": "parecer",
-    "fr": "sembler, ressembler"
+    "fr": "sembler"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "sleep": {
+    "pl": "spać, przespać",
+    "es": "dormir",
+    "fr": "dormir"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
    "suggested": {
-    "pl": "zaproponowała",
-    "es": "sugirió",
-    "fr": "a proposé"
+    "pl": "sugerować, proponować",
+    "es": "sugerir, proponer",
+    "fr": "suggérer, proposer"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "those": {
     "pl": "te",
-    "es": "aquellos",
+    "es": "esos, esas",
     "fr": "ces"
    },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem, dziś nocą",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
    },
    "week": {
     "pl": "tydzień",
     "es": "semana",
     "fr": "semaine"
    },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
    "worthy": {
-    "pl": "godne",
-    "es": "dignas",
-    "fr": "dignes"
+    "pl": "godny, wart",
+    "es": "digno, merecedor",
+    "fr": "digne, méritoire"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "brevemente": {
+    "pl": "krótko, pobieżnie",
+    "fr": "brièvement"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "carta": {
+    "pl": "list, karta",
+    "fr": "lettre, carte"
+   },
+   "cliente": {
+    "pl": "klient, klientka",
+    "fr": "client, cliente"
+   },
+   "correo": {
+    "pl": "poczta, e-mail",
+    "fr": "courrier, courriel"
+   },
+   "correos": {
+    "pl": "maile, poczta",
+    "fr": "mails, courriers"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dormir": {
+    "pl": "spać, przespać",
+    "fr": "dormir"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estábamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fue": {
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "invitación": {
+    "pl": "zaproszenie",
+    "fr": "invitation"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llamó": {
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mensaje": {
+    "pl": "wiadomość, komunikat",
+    "fr": "message"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "ocupados": {
+    "pl": "zajęty, zajęta",
+    "fr": "occupé, occupée"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pregunta": {
+    "pl": "pytanie",
+    "fr": "question"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "respondas": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondemos": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "responder": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "responderé": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondería": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondido": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondiendo": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondieras": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondió": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondí": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "respondía": {
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "tuviera": {
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "alla": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "appelé": {
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "brièvement": {
+    "pl": "krótko, w skrócie",
+    "es": "brevemente"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "client": {
+    "pl": "klient",
+    "es": "cliente"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "coucher": {
+    "pl": "kłaść, położyć",
+    "es": "acostar"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'invitation": {
+    "pl": "zaproszenie",
+    "es": "invitación"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lettre": {
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "mail": {
+    "pl": "mail, e-mail",
+    "es": "correo, correo electrónico"
+   },
+   "mails": {
+    "pl": "maile, e-maile",
+    "es": "correos electrónicos"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "occupés": {
+    "pl": "zajęci",
+    "es": "ocupados"
+   },
+   "ont": {
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "question": {
+    "pl": "pytanie, kwestia",
+    "es": "pregunta, cuestión"
+   },
+   "répondait": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondes": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondit": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondons": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondrai": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondrais": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondre": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "réponds": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "répondu": {
+    "pl": "odpowiadać",
+    "es": "responder"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "es": "se"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "soirée": {
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -597,37 +1470,113 @@
    "am replying": "en/tts/2e28a24fda9d.m4a",
    "are replying": "en/tts/0aef3956f760.m4a",
    "is replying": "en/tts/c0f3e6b7692e.m4a",
+   "When the client called, I had already replied to the email.": "en/tts/63f37720a828.m4a",
+   "He replied briefly and went to sleep.": "en/tts/fc38d25cc3f1.m4a",
+   "She was replying to emails all evening.": "en/tts/e56be77926ff.m4a",
+   "I replied to your letter yesterday.": "en/tts/eca89a0e172a.m4a",
+   "Have they replied to the invitation yet?": "en/tts/34617df402ce.m4a",
+   "We reply to emails every morning.": "en/tts/2c2685e63083.m4a",
+   "You are replying to my question right now.": "en/tts/3198c33bfb4c.m4a",
+   "I am going to reply to your message tonight.": "en/tts/9f9c1dfab618.m4a",
+   "I will reply to your email tomorrow.": "en/tts/6f0c368fe220.m4a",
+   "I would reply if I had time.": "en/tts/8c5dd390c5d3.m4a",
+   "We would have replied earlier, but we were busy.": "en/tts/7ef3737bc552.m4a",
+   "I want you to reply quickly.": "en/tts/eaa4c0df9b46.m4a",
+   "I am happy that you replied so quickly.": "en/tts/e1ac423de8b8.m4a",
    "He replied politely and suggested a different plan.": "en/tts/39152108abd3.m4a",
    "She kindly replied that nobody can always seem worthy of admiration.": "en/tts/a032d6563de0.m4a",
    "He replied that she would have only one week to prove those accusations.": "en/tts/fbe15e1fcb0a.m4a",
    "accusations": "en/tts/4d6ec575a3ac.m4a",
    "admiration": "en/tts/e8d40d4d5a88.m4a",
+   "briefly": "en/tts/6e86f84baccb.m4a",
    "prove": "en/tts/bed3ba8ce72b.m4a",
+   "replying": "en/tts/2d242906822f.m4a",
    "seem": "en/tts/7e5a606118b4.m4a",
    "suggested": "en/tts/52200a7ffc38.m4a",
    "worthy": "en/tts/db548ccf103e.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "busy": "en/tts/5150aa83bafe.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "called": "en/tts/e1137837b3e2.m4a",
    "can": "en/tts/f50245e15b7f.m4a",
+   "client": "en/tts/08fe3fb623cd.m4a",
    "different": "en/tts/b8a55e878346.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "email": "en/tts/c7981ba52c63.m4a",
+   "emails": "en/tts/c7d90a4335ec.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "invitation": "en/tts/c5b11f3cf656.m4a",
    "kindly": "en/tts/fede45a64a1e.m4a",
+   "letter": "en/tts/dbe4307beeeb.m4a",
+   "message": "en/tts/ee5c2d58ea05.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "nobody": "en/tts/da8cb609b189.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "one": "en/tts/773035adf4fd.m4a",
    "only": "en/tts/fd3894a174c6.m4a",
    "plan": "en/tts/3a3aebb9afef.m4a",
    "politely": "en/tts/70d1620566be.m4a",
+   "question": "en/tts/4b3e82b47962.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "sleep": "en/tts/912ffa493884.m4a",
+   "so": "en/tts/eea444251607.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
    "those": "en/tts/ee5ec15a7f27.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "tonight": "en/tts/593585b94ce2.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
    "week": "en/tts/0fa1db67b9b1.m4a",
-   "would": "en/tts/006058baabf0.m4a"
+   "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
+   "Cuando llamó el cliente, ya había respondido al correo.": "es/tts/e30c9812d9f3.m4a",
+   "Respondió brevemente y se fue a dormir.": "es/tts/900b35803ab1.m4a",
+   "Ella respondía a los correos toda la tarde.": "es/tts/6fccbf7d6f78.m4a",
+   "Ayer respondí a tu carta.": "es/tts/bdcda848beb0.m4a",
+   "¿Ya han respondido a la invitación?": "es/tts/4f214633f4d7.m4a",
+   "Respondemos a los correos cada mañana.": "es/tts/5ee1de3be10b.m4a",
+   "Estás respondiendo a mi pregunta ahora mismo.": "es/tts/51fef6a755df.m4a",
+   "Voy a responder a tu mensaje esta noche.": "es/tts/f3de98731e35.m4a",
+   "Responderé a tu correo mañana.": "es/tts/d6a7277e10e7.m4a",
+   "Respondería si tuviera tiempo.": "es/tts/f8523eab6aef.m4a",
+   "Habríamos respondido antes, pero estábamos ocupados.": "es/tts/28ec97b9f1d3.m4a",
+   "Quiero que respondas rápido.": "es/tts/bfbfe35562f0.m4a",
+   "Me alegré de que respondieras tan rápido.": "es/tts/2dae3b501eec.m4a",
+   "brevemente": "es/tts/adbbec42f810.m4a",
+   "correos": "es/tts/e6f9a1d3bf45.m4a",
+   "ocupados": "es/tts/848492d2a827.m4a",
    "responder": "es/tts/69d2490cdcc9.m4a",
    "había respondido": "es/tts/884eec6d32a3.m4a",
    "habías respondido": "es/tts/da38f9aeaf92.m4a",
@@ -694,9 +1643,75 @@
    "respondieras": "es/tts/e953b258592c.m4a",
    "respondiéramos": "es/tts/c97a8321778c.m4a",
    "respondierais": "es/tts/64d213e0058d.m4a",
-   "respondieran": "es/tts/3e12df92ce20.m4a"
+   "respondieran": "es/tts/3e12df92ce20.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "cliente": "es/tts/99859231a607.m4a",
+   "correo": "es/tts/6b68fc55ea7a.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dormir": "es/tts/1ac8736473f6.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estábamos": "es/tts/ada0db133c74.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "han": "es/tts/a5669167626e.m4a",
+   "invitación": "es/tts/71df15a2da0a.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llamó": "es/tts/bccaf74803d7.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mensaje": "es/tts/f5ab6b5c1b74.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "pregunta": "es/tts/4194e626dff1.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "respondido": "es/tts/3e05a0c83149.m4a",
+   "respondiendo": "es/tts/2a713fc643d1.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "tuviera": "es/tts/56596e86fc44.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
+   "Quand le client a appelé, j'avais déjà répondu au mail.": "fr/tts/1bf351609107.m4a",
+   "Il répondit brièvement et alla se coucher.": "fr/tts/adfc947336c6.m4a",
+   "Elle répondait aux mails toute la soirée.": "fr/tts/85b367dc4e01.m4a",
+   "Hier, j'ai répondu à ta lettre.": "fr/tts/423690c305c5.m4a",
+   "Est-ce qu'ils ont déjà répondu à l'invitation ?": "fr/tts/fd24ca393077.m4a",
+   "Nous répondons aux mails chaque matin.": "fr/tts/3ba5281b6df6.m4a",
+   "Tu réponds à ma question en ce moment.": "fr/tts/5352e9e1a819.m4a",
+   "Je vais répondre à ton message ce soir.": "fr/tts/245f70086c3d.m4a",
+   "Je répondrai à ton mail demain.": "fr/tts/b475ea8cf87c.m4a",
+   "Je répondrais si j'avais le temps.": "fr/tts/a98b63f488e1.m4a",
+   "Nous aurions répondu plus tôt, mais nous étions occupés.": "fr/tts/82b9c3a3a6cc.m4a",
+   "Je veux que tu répondes vite.": "fr/tts/c337366c953f.m4a",
+   "Je suis content que tu aies répondu si vite.": "fr/tts/e4f1b19006e4.m4a",
+   "brièvement": "fr/tts/d37c1cf126e7.m4a",
+   "mails": "fr/tts/c7291e9aa10f.m4a",
+   "occupés": "fr/tts/2104ccbcffad.m4a",
    "répondre": "fr/tts/a47952eab742.m4a",
    "avais répondu": "fr/tts/2f20dfafd0a6.m4a",
    "avait répondu": "fr/tts/c218694f8cff.m4a",
@@ -759,7 +1774,64 @@
    "ait répondu": "fr/tts/c3ee5260baca.m4a",
    "ayons répondu": "fr/tts/5dfeff3927d6.m4a",
    "ayez répondu": "fr/tts/60901e5e8f9e.m4a",
-   "aient répondu": "fr/tts/be2c92f72684.m4a"
+   "aient répondu": "fr/tts/be2c92f72684.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "alla": "fr/tts/320c9e2e56d5.m4a",
+   "appelé": "fr/tts/346d4631be26.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "coucher": "fr/tts/e69ca8cb2906.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'invitation": "fr/tts/21f9e24a21c2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mail": "fr/tts/64df88f0826c.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "message": "fr/tts/e37dc2977c5f.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "question": "fr/tts/02236035110a.m4a",
+   "répondu": "fr/tts/1cad9e4c6598.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a"
   }
  }
 }

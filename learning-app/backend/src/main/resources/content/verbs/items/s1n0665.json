@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni reprezentowali ten kraj przed wojną.",
+   "en": "They had represented the country before the war.",
+   "es": "Ellos habían representado al país antes de la guerra.",
+   "fr": "Ils avaient représenté le pays avant la guerre."
+  },
+  "LIT": {
+   "pl": "Reprezentowałem króla na wszystkich naradach.",
+   "en": "I represented the king at every council.",
+   "es": "Representé al rey en todos los consejos.",
+   "fr": "Je représentai le roi à tous les conseils."
+  },
+  "IMPF": {
+   "pl": "Wtedy wy reprezentowaliście małą firmę.",
+   "en": "Back then, you were representing a small company.",
+   "es": "En aquel entonces representabais una empresa pequeña.",
+   "fr": "À l'époque, vous représentiez une petite entreprise."
+  },
+  "PAST": {
+   "pl": "On wczoraj reprezentował firmę na spotkaniu.",
+   "en": "He represented the company at a meeting yesterday.",
+   "es": "Ayer representó a la empresa en una reunión.",
+   "fr": "Hier, il a représenté l'entreprise à une réunion."
+  },
+  "PERF": {
+   "pl": "Już reprezentowaliśmy ten kraj dwa razy.",
+   "en": "We have represented this country twice.",
+   "es": "Ya hemos representado a este país dos veces.",
+   "fr": "Nous avons déjà représenté ce pays deux fois."
+  },
+  "PRES": {
+   "pl": "Reprezentuję naszą szkołę na zawodach.",
+   "en": "I represent our school in competitions.",
+   "es": "Represento a nuestra escuela en las competiciones.",
+   "fr": "Je représente notre école aux compétitions."
+  },
+  "CONT": {
+   "pl": "Ty teraz reprezentujesz cały zespół.",
+   "en": "You are representing the whole team now.",
+   "es": "Estás representando a todo el equipo ahora.",
+   "fr": "Tu représentes toute l'équipe en ce moment."
+  },
+  "NEAR": {
+   "pl": "Ty masz zamiar reprezentować naszą klasę jutro.",
+   "en": "You are going to represent our class tomorrow.",
+   "es": "Vas a representar a nuestra clase mañana.",
+   "fr": "Tu vas représenter notre classe demain."
+  },
+  "FUT": {
+   "pl": "Ona będzie reprezentować nasz zespół w finale.",
+   "en": "She will represent our team in the final.",
+   "es": "Ella representará a nuestro equipo en la final.",
+   "fr": "Elle représentera notre équipe en finale."
+  },
+  "COND": {
+   "pl": "My chętnie reprezentowalibyśmy to miasto.",
+   "en": "We would gladly represent this city.",
+   "es": "Representaríamos con gusto esta ciudad.",
+   "fr": "Nous représenterions cette ville avec plaisir."
+  },
+  "COND2": {
+   "pl": "Zastępca lepiej reprezentowałby firmę na tamtych negocjacjach.",
+   "en": "The deputy would have represented the company better at those negotiations.",
+   "es": "El suplente habría representado mejor a la empresa en esas negociaciones.",
+   "fr": "Le suppléant aurait mieux représenté l'entreprise lors de ces négociations."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby reprezentowali naszą szkołę.",
+   "en": "I want them to represent our school.",
+   "es": "Quiero que representen a nuestra escuela.",
+   "fr": "Je veux qu'ils représentent notre école."
+  },
+  "SUBJ2": {
+   "pl": "Wątpiłem, żeby dobrze reprezentowała firmę.",
+   "en": "I doubted that she represented the company well.",
+   "es": "Dudaba que ella representara bien a la empresa.",
+   "fr": "Je doutais qu'elle ait bien représenté l'entreprise."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Reprezentowałem króla na wszystkich naradach.",
+     "en": "I represented the king at every council.",
+     "es": "Representé al rey en todos los consejos.",
+     "fr": "Je représentai le roi à tous les conseils."
+    },
     {
      "en": "In the past, the violin represented liberty and happiness for him.",
      "pl": "Kiedyś skrzypce oznaczały dla niego wolność i szczęście.",
@@ -428,6 +513,14 @@
      "pl": "Kiedyś skrzypce oznaczały dla niego wolność i szczęście.",
      "fr": "Autrefois, le violon représentait pour lui la liberté et le bonheur."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "Reprezentowałem króla na wszystkich naradach.",
+     "en": "I represented the king at every council.",
+     "es": "Representé al rey en todos los consejos.",
+     "fr": "Je représentai le roi à tous les conseils."
+    }
    ]
   },
   "fr": {
@@ -437,144 +530,940 @@
      "pl": "Kiedyś skrzypce oznaczały dla niego wolność i szczęście.",
      "es": "Antes, el violín representaba para él la libertad y la felicidad."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "Już reprezentowaliśmy ten kraj dwa razy.",
+     "en": "We have represented this country twice.",
+     "es": "Ya hemos representado a este país dos veces.",
+     "fr": "Nous avons déjà représenté ce pays deux fois."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Ty teraz reprezentujesz cały zespół.",
+     "en": "You are representing the whole team now.",
+     "es": "Estás representando a todo el equipo ahora.",
+     "fr": "Tu représentes toute l'équipe en ce moment."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "better": {
+    "pl": "lepszy, lepiej",
+    "es": "mejor",
+    "fr": "meilleur, mieux"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
+   "class": {
+    "pl": "klasa, lekcja",
+    "es": "clase",
+    "fr": "classe, cours"
+   },
+   "company": {
+    "pl": "firma, spółka, towarzystwo",
+    "es": "empresa, compañía",
+    "fr": "entreprise, société"
+   },
+   "competitions": {
+    "pl": "konkursy, zawody",
+    "es": "competencias, concursos",
+    "fr": "compétitions, concours"
+   },
+   "council": {
+    "pl": "rada, narada",
+    "es": "consejo",
+    "fr": "conseil"
+   },
+   "country": {
+    "pl": "kraj",
+    "es": "país",
+    "fr": "pays"
+   },
+   "deputy": {
+    "pl": "zastępca, poseł",
+    "es": "diputado, adjunto",
+    "fr": "député, adjoint"
+   },
+   "doubted": {
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "final": {
+    "pl": "finałowy, ostatni; finał",
+    "es": "final",
+    "fr": "final"
+   },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
+   },
+   "gladly": {
+    "pl": "chętnie",
+    "es": "con gusto",
+    "fr": "volontiers"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "happiness": {
     "pl": "szczęście",
     "es": "felicidad",
     "fr": "bonheur"
    },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
    },
    "liberty": {
     "pl": "wolność",
     "es": "libertad",
     "fr": "liberté"
    },
+   "meeting": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión",
+    "fr": "réunion"
+   },
+   "negotiations": {
+    "pl": "negocjacje, rozmowy",
+    "es": "negociaciones",
+    "fr": "négociations"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
    "past": {
-    "pl": "przeszłość",
+    "pl": "przeszłość, miniony",
     "es": "pasado",
     "fr": "passé"
    },
+   "represent": {
+    "pl": "reprezentować",
+    "es": "representar",
+    "fr": "représenter"
+   },
    "represented": {
-    "pl": "oznaczało",
-    "es": "representaba",
-    "fr": "représentait"
+    "pl": "reprezentować",
+    "es": "representar",
+    "fr": "représenter"
+   },
+   "representing": {
+    "pl": "reprezentować",
+    "es": "representar",
+    "fr": "représenter"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "team": {
+    "pl": "zespół, drużyna",
+    "es": "equipo",
+    "fr": "équipe"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "those": {
+    "pl": "te",
+    "es": "esos, esas",
+    "fr": "ces"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "twice": {
+    "pl": "dwa razy",
+    "es": "dos veces",
+    "fr": "deux fois"
    },
    "violin": {
     "pl": "skrzypce",
     "es": "violín",
     "fr": "violon"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "war": {
+    "pl": "wojna",
+    "es": "guerra",
+    "fr": "guerre"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "well": {
+    "pl": "dobrze",
+    "es": "bien",
+    "fr": "bien"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "whole": {
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "ce, cet (là-bas)"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "clase": {
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
+   },
+   "competiciones": {
+    "pl": "zawody, konkursy",
+    "fr": "compétitions, concours"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "consejos": {
+    "pl": "rady, porady",
+    "fr": "conseils"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "dudaba": {
+    "pl": "wątpić",
+    "fr": "douter"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "empresa": {
+    "pl": "firma, przedsiębiorstwo",
+    "fr": "entreprise"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "equipo": {
+    "pl": "zespół, drużyna",
+    "fr": "équipe"
+   },
+   "esas": {
+    "pl": "te (rodz. żeński, l. mn.)",
+    "fr": "ces (féminin pluriel)"
+   },
+   "escuela": {
+    "pl": "szkoła",
+    "fr": "école"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "felicidad": {
     "pl": "szczęście",
     "fr": "bonheur"
    },
+   "final": {
+    "pl": "finał, końcowy",
+    "fr": "final, dernier"
+   },
+   "guerra": {
+    "pl": "wojna",
+    "fr": "guerre"
+   },
+   "gusto": {
+    "pl": "przyjemność, gust",
+    "fr": "plaisir, goût"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "libertad": {
     "pl": "wolność",
     "fr": "liberté"
    },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mejor": {
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
+   },
+   "negociaciones": {
+    "pl": "negocjacje",
+    "fr": "négociations"
+   },
+   "nuestra": {
+    "pl": "nasza",
+    "fr": "notre"
+   },
+   "nuestro": {
+    "pl": "nasz",
+    "fr": "notre"
+   },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
+   "país": {
+    "pl": "kraj",
+    "fr": "pays"
+   },
+   "pequeña": {
+    "pl": "mała",
+    "fr": "petite"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
    "representaba": {
-    "pl": "oznaczała",
-    "fr": "représentait"
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representabais": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representado": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representando": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representar": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representara": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representará": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representaríamos": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representen": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "represento": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representé": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "representó": {
+    "pl": "reprezentować",
+    "fr": "représenter"
+   },
+   "reunión": {
+    "pl": "spotkanie, zebranie",
+    "fr": "réunion"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "suplente": {
+    "pl": "zastępca, rezerwowy",
+    "fr": "remplaçant, suppléant"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
    },
    "violín": {
     "pl": "skrzypce",
     "fr": "violon"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
    "autrefois": {
-    "pl": "kiedyś",
+    "pl": "kiedyś, dawniej",
     "es": "antiguamente, antes"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bien": {
+    "pl": "dobrze, dobrze jest",
+    "es": "bien"
    },
    "bonheur": {
     "pl": "szczęście",
     "es": "felicidad"
    },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "estos, estas"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "classe": {
+    "pl": "klasa, lekcja",
+    "es": "clase, aula"
+   },
+   "compétitions": {
+    "pl": "zawody, konkursy",
+    "es": "competencias, competiciones"
+   },
+   "conseils": {
+    "pl": "porady, rady",
+    "es": "consejos"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "entreprise": {
+    "pl": "firma, przedsiębiorstwo",
+    "es": "empresa"
+   },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "finale": {
+    "pl": "finał",
+    "es": "final"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
+   "guerre": {
+    "pl": "wojna",
+    "es": "guerra"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'entreprise": {
+    "pl": "firma, przedsiębiorstwo",
+    "es": "la empresa"
+   },
+   "l'époque": {
+    "pl": "epoka, okres",
+    "es": "la época"
+   },
+   "l'équipe": {
+    "pl": "zespół, drużyna",
+    "es": "el equipo"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "liberté": {
     "pl": "wolność",
     "es": "libertad"
    },
+   "lors": {
+    "pl": "podczas, w czasie",
+    "es": "durante, en"
+   },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "mieux": {
+    "pl": "lepiej",
+    "es": "mejor"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "négociations": {
+    "pl": "negocjacje",
+    "es": "negociaciones"
+   },
+   "pays": {
+    "pl": "kraj",
+    "es": "país"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "plaisir": {
+    "pl": "przyjemność",
+    "es": "gusto, placer"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "représentai": {
+    "pl": "reprezentować",
+    "es": "representar"
    },
    "représentait": {
-    "pl": "oznaczało / reprezentowało",
-    "es": "representaba"
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représente": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représentent": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représenter": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représentera": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représenterions": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représentes": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représentiez": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "représenté": {
+    "pl": "reprezentować",
+    "es": "representar"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "réunion": {
+    "pl": "spotkanie, zebranie",
+    "es": "reunión"
+   },
+   "suppléant": {
+    "pl": "zastępca",
+    "es": "suplente"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
    },
    "violon": {
     "pl": "skrzypce",
     "es": "violín"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "école": {
+    "pl": "szkoła",
+    "es": "escuela"
+   },
+   "équipe": {
+    "pl": "drużyna, zespół",
+    "es": "equipo"
    }
   }
  },
@@ -598,16 +1487,80 @@
    "am representing": "en/tts/6ff17b9ef1ed.m4a",
    "are representing": "en/tts/31662dc02632.m4a",
    "is representing": "en/tts/8ce57f9224d3.m4a",
+   "They had represented the country before the war.": "en/tts/5df23a0f6da2.m4a",
+   "I represented the king at every council.": "en/tts/52e937f90f7a.m4a",
+   "Back then, you were representing a small company.": "en/tts/2b36215028e0.m4a",
+   "He represented the company at a meeting yesterday.": "en/tts/dce142debea8.m4a",
+   "We have represented this country twice.": "en/tts/b4ca9b81dc5a.m4a",
+   "I represent our school in competitions.": "en/tts/1ebce1604b8f.m4a",
+   "You are representing the whole team now.": "en/tts/b99ee3fa9db7.m4a",
+   "You are going to represent our class tomorrow.": "en/tts/f3468ca572be.m4a",
+   "She will represent our team in the final.": "en/tts/3e3486d40b78.m4a",
+   "We would gladly represent this city.": "en/tts/0527d1bc12bd.m4a",
+   "The deputy would have represented the company better at those negotiations.": "en/tts/37f6bf80a1cb.m4a",
+   "I want them to represent our school.": "en/tts/047325e39041.m4a",
+   "I doubted that she represented the company well.": "en/tts/166e4d8e6333.m4a",
    "In the past, the violin represented liberty and happiness for him.": "en/tts/f6a85a817229.m4a",
+   "competitions": "en/tts/34b4251d762b.m4a",
+   "council": "en/tts/b1627f24ae21.m4a",
+   "deputy": "en/tts/da7bed3c1741.m4a",
    "liberty": "en/tts/0e8769f378bd.m4a",
+   "negotiations": "en/tts/f7e60c03ca33.m4a",
+   "representing": "en/tts/3b22cbccdd09.m4a",
+   "a": "en/tts/714d685ab288.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "class": "en/tts/a2fbf97d5670.m4a",
+   "company": "en/tts/aa3e2fbecb18.m4a",
+   "country": "en/tts/4621fedad004.m4a",
+   "doubted": "en/tts/037f337be684.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "final": "en/tts/c0588964bd0a.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "gladly": "en/tts/f887dee9d2bd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
    "happiness": "en/tts/80cf69f3e5c3.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "king": "en/tts/bcd10cd93ca0.m4a",
+   "meeting": "en/tts/d7aa669be281.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
    "past": "en/tts/d8db39e1b4f5.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "team": "en/tts/ceefda73e493.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "violin": "en/tts/0108981c72ea.m4a"
+   "them": "en/tts/fbc00526c170.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "those": "en/tts/ee5ec15a7f27.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "twice": "en/tts/73ede48658f9.m4a",
+   "violin": "en/tts/0108981c72ea.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "war": "en/tts/7d979c78edea.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "well": "en/tts/7e7859a97c5c.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "representar": "es/tts/2deec9878425.m4a",
@@ -676,15 +1629,81 @@
    "representáramos": "es/tts/429495f4e446.m4a",
    "representarais": "es/tts/5cf019217843.m4a",
    "representaran": "es/tts/0de5f2302fba.m4a",
+   "Ellos habían representado al país antes de la guerra.": "es/tts/e10565aeb674.m4a",
+   "Representé al rey en todos los consejos.": "es/tts/61dd55095f51.m4a",
+   "En aquel entonces representabais una empresa pequeña.": "es/tts/dd058332b1ff.m4a",
+   "Ayer representó a la empresa en una reunión.": "es/tts/681a475914ca.m4a",
+   "Ya hemos representado a este país dos veces.": "es/tts/a57403b7aec6.m4a",
+   "Represento a nuestra escuela en las competiciones.": "es/tts/ad72418c262f.m4a",
+   "Estás representando a todo el equipo ahora.": "es/tts/26da78f4bbfc.m4a",
+   "Vas a representar a nuestra clase mañana.": "es/tts/ff26c89971d7.m4a",
+   "Ella representará a nuestro equipo en la final.": "es/tts/9b2e5ed111ce.m4a",
+   "Representaríamos con gusto esta ciudad.": "es/tts/f5513eb44638.m4a",
+   "El suplente habría representado mejor a la empresa en esas negociaciones.": "es/tts/03ea6ce03f0b.m4a",
+   "Quiero que representen a nuestra escuela.": "es/tts/29108eed2eb2.m4a",
+   "Dudaba que ella representara bien a la empresa.": "es/tts/af9ad59113b9.m4a",
    "Antes, el violín representaba para él la libertad y la felicidad.": "es/tts/354721ef6d43.m4a",
+   "competiciones": "es/tts/7bfa489d2c24.m4a",
+   "negociaciones": "es/tts/3be1dbe6bbca.m4a",
+   "representado": "es/tts/90c10deb8287.m4a",
+   "representando": "es/tts/f676f71379e9.m4a",
+   "suplente": "es/tts/e7806a7c8fff.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "clase": "es/tts/d399c32c62d7.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "consejos": "es/tts/7a8b4db5af1f.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "dudaba": "es/tts/38c3a1e9befa.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "empresa": "es/tts/8fe5a395a4c2.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "equipo": "es/tts/fee7813a7f34.m4a",
+   "esas": "es/tts/8da60cc6cff0.m4a",
+   "escuela": "es/tts/a07350b343cf.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "felicidad": "es/tts/664655a37ae5.m4a",
+   "final": "es/tts/ceb9fcfaa8c1.m4a",
+   "guerra": "es/tts/08c3f481822e.m4a",
+   "gusto": "es/tts/b9eb3eacb7e5.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
    "libertad": "es/tts/1e46c2568081.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "nuestra": "es/tts/54fbaac6e960.m4a",
+   "nuestro": "es/tts/f8ab463e8df5.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "país": "es/tts/f872df080fb7.m4a",
+   "pequeña": "es/tts/ab5a6aa54002.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "reunión": "es/tts/07c4b1801396.m4a",
+   "rey": "es/tts/0c368588bc23.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
    "violín": "es/tts/6b51eee57b54.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
@@ -750,16 +1769,89 @@
    "ayons représenté": "fr/tts/f19ff0c8c74b.m4a",
    "ayez représenté": "fr/tts/d617f622a170.m4a",
    "aient représenté": "fr/tts/176e4023e7e7.m4a",
+   "Ils avaient représenté le pays avant la guerre.": "fr/tts/45d3d25df76a.m4a",
+   "Je représentai le roi à tous les conseils.": "fr/tts/8e457b0f7b7d.m4a",
+   "À l'époque, vous représentiez une petite entreprise.": "fr/tts/3ec1a1d07b60.m4a",
+   "Hier, il a représenté l'entreprise à une réunion.": "fr/tts/7bcd36ff5b4a.m4a",
+   "Nous avons déjà représenté ce pays deux fois.": "fr/tts/b5d17cf511fb.m4a",
+   "Je représente notre école aux compétitions.": "fr/tts/5560c51098e2.m4a",
+   "Tu représentes toute l'équipe en ce moment.": "fr/tts/db096a44785d.m4a",
+   "Tu vas représenter notre classe demain.": "fr/tts/746186093a01.m4a",
+   "Elle représentera notre équipe en finale.": "fr/tts/3799b1f2ee37.m4a",
+   "Nous représenterions cette ville avec plaisir.": "fr/tts/958f41cc7b65.m4a",
+   "Le suppléant aurait mieux représenté l'entreprise lors de ces négociations.": "fr/tts/225eb080faa7.m4a",
+   "Je veux qu'ils représentent notre école.": "fr/tts/a48ef9964136.m4a",
+   "Je doutais qu'elle ait bien représenté l'entreprise.": "fr/tts/9b2489fd606e.m4a",
    "Autrefois, le violon représentait pour lui la liberté et le bonheur.": "fr/tts/f5b96fc597d1.m4a",
+   "compétitions": "fr/tts/921045bbacfd.m4a",
+   "l'entreprise": "fr/tts/cff23e068a95.m4a",
+   "lors": "fr/tts/e256b07cfff8.m4a",
+   "négociations": "fr/tts/30471f681bc5.m4a",
+   "représenté": "fr/tts/98aa48f7e514.m4a",
+   "suppléant": "fr/tts/eb2eef43838f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
    "autrefois": "fr/tts/9a107111cf52.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
    "bonheur": "fr/tts/d5f851e4d294.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "classe": "fr/tts/6ae170261741.m4a",
+   "conseils": "fr/tts/ab6f7a0376ca.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "entreprise": "fr/tts/2c2d53e5e67e.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "finale": "fr/tts/9c52deebd05f.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "guerre": "fr/tts/c4edbb5bc129.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'époque": "fr/tts/3072755ed6bc.m4a",
+   "l'équipe": "fr/tts/93c644773cda.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "liberté": "fr/tts/c0fafcb2077a.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
+   "mieux": "fr/tts/d0252b877f40.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pays": "fr/tts/4b28a8f1e06f.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "plaisir": "fr/tts/82456ae2b97f.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
-   "violon": "fr/tts/52061b87c976.m4a"
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "réunion": "fr/tts/a482264e293d.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "violon": "fr/tts/52061b87c976.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "école": "fr/tts/8ea3e77a98e3.m4a",
+   "équipe": "fr/tts/f1527c445095.m4a"
   }
  }
 }

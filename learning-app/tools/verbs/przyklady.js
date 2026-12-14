@@ -25,12 +25,16 @@ const slotsOf = (verb, forms) => SLOTS.filter((s) => LANGS.some((l) => forms[l]?
 // "mieliśmyby" zamiast "mielibyśmy" - czesta pomylka modelu
 const PL_TYPO = /(śmy|ście|ł[ea][mś])by(?!\p{L})/iu
 
+// usterki modelu: znaki spoza alfabetu lacinskiego, sklejone slowa, brak odstepu po przecinku
+const garbled = (text) => /[^\p{Script=Latin}\p{P}\p{N}\s$€£+=°]/u.test(text) || /\p{L}{26,}/u.test(text) || /\p{L}[,;:!?]\p{L}/u.test(text)
+
 /** Bledy zdania w jednym slocie: brak jezyka, dlugosc, brak wymaganej formy. */
 function problems(verb, forms, slot, sentence) {
   const bad = []
   for (const lang of languages(verb)) {
     const text = sentence?.[lang]
     if (typeof text !== 'string' || !text.trim() || text.length > MAX_LENGTH || /"/.test(text)) bad.push(`${lang}: tekst`)
+    else if (garbled(text)) bad.push(`${lang}: usterka zapisu`)
     else if (lang === 'pl' && PL_TYPO.test(text)) bad.push('pl: literowka')
     else if (lang !== 'pl' && CHECKED[lang].includes(slot) && forms[lang][slot] && !hasForm(text, forms[lang][slot])) bad.push(`${lang}: brak formy`)
   }

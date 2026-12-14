@@ -422,6 +422,12 @@
    "es": "Perdonó a la joven y sonrió.",
    "fr": "Il pardonna à la jeune femme et sourit."
   },
+  "IMPF": {
+   "pl": "On zawsze wybaczał mi moje błędy.",
+   "en": "He was always pardoning my mistakes.",
+   "es": "Siempre perdonaba mis errores.",
+   "fr": "Il pardonnait toujours mes erreurs."
+  },
   "PAST": {
    "pl": "Wczoraj wybaczył jej zły humor.",
    "en": "Yesterday he pardoned her bad mood.",
@@ -439,6 +445,18 @@
    "en": "I pardon your small mistakes.",
    "es": "Perdono tus pequeños errores.",
    "fr": "Je pardonne tes petites erreurs."
+  },
+  "CONT": {
+   "pl": "Właśnie teraz wybaczam siostrze.",
+   "en": "I am pardoning my sister right now.",
+   "es": "Estoy perdonando a mi hermana ahora mismo.",
+   "fr": "Je pardonne à ma sœur en ce moment."
+  },
+  "NEAR": {
+   "pl": "Ona zamierza wybaczyć swojemu bratu.",
+   "en": "She is going to pardon her brother.",
+   "es": "Ella va a perdonar a su hermano.",
+   "fr": "Elle va pardonner à son frère."
   },
   "FUT": {
    "pl": "Wybaczymy wam dzisiejsze opóźnienie.",
@@ -517,6 +535,12 @@
    ],
    "PRES": [
     {
+     "pl": "Właśnie teraz wybaczam siostrze.",
+     "en": "I am pardoning my sister right now.",
+     "es": "Estoy perdonando a mi hermana ahora mismo.",
+     "fr": "Je pardonne à ma sœur en ce moment."
+    },
+    {
      "fr": "Elle sourit et pardonne au lion sympathique.",
      "pl": "Uśmiecha się i wybacza przyjaznemu lwu.",
      "es": "Sonríe y perdona al león simpático."
@@ -526,30 +550,40 @@
  },
  "glossary": {
   "en": {
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "apologised": {
-    "pl": "przeprosił",
-    "es": "se disculpó",
-    "fr": "s'est excusé"
+    "pl": "przepraszać, przeprosić",
+    "es": "disculparse, pedir perdón",
+    "fr": "s'excuser, présenter des excuses"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
    },
    "bad": {
-    "pl": "zła",
-    "es": "mala",
+    "pl": "zły",
+    "es": "malo",
     "fr": "mauvais"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "brother": {
     "pl": "brat",
@@ -557,24 +591,29 @@
     "fr": "frère"
    },
    "delay": {
-    "pl": "opóźnienie",
-    "es": "retraso",
+    "pl": "opóźnienie, zwłoka",
+    "es": "retraso, demora",
     "fr": "retard"
    },
    "fault": {
-    "pl": "usterka",
-    "es": "avería, fallo",
-    "fr": "panne, défaut"
+    "pl": "wina, błąd, usterka",
+    "es": "culpa, defecto",
+    "fr": "faute, défaut"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -583,13 +622,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "i": {
     "pl": "ja",
@@ -597,59 +636,89 @@
     "fr": "je"
    },
    "impossible": {
-    "pl": "niemożliwe",
+    "pl": "niemożliwy",
     "es": "imposible",
     "fr": "impossible"
    },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "mistake": {
-    "pl": "błąd",
-    "es": "error",
-    "fr": "erreur"
+    "pl": "błąd, pomyłka",
+    "es": "error, equivocación",
+    "fr": "erreur, faute"
    },
    "mistakes": {
-    "pl": "błędy",
+    "pl": "błędy, pomyłki",
     "es": "errores",
-    "fr": "erreurs"
+    "fr": "erreurs, fautes"
    },
    "mood": {
-    "pl": "nastrój",
-    "es": "humor",
+    "pl": "nastrój, humor",
+    "es": "humor, estado de ánimo",
     "fr": "humeur"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "pardon": {
+    "pl": "wybaczać",
+    "es": "perdonar",
+    "fr": "pardonner"
+   },
+   "pardoned": {
+    "pl": "wybaczać",
+    "es": "perdonar",
+    "fr": "pardonner"
+   },
+   "pardoning": {
+    "pl": "wybaczać",
+    "es": "perdonar",
+    "fr": "pardonner"
+   },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
+   },
+   "sister": {
+    "pl": "siostra",
+    "es": "hermana",
+    "fr": "sœur"
    },
    "small": {
     "pl": "mały",
@@ -657,54 +726,54 @@
     "fr": "petit"
    },
    "smiled": {
-    "pl": "uśmiechnął się",
-    "es": "sonrió",
-    "fr": "a souri"
+    "pl": "uśmiechać się, uśmiechnąć się",
+    "es": "sonreír",
+    "fr": "sourire"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -712,9 +781,9 @@
     "fr": "nous"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "woman": {
     "pl": "kobieta",
@@ -722,9 +791,9 @@
     "fr": "femme"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -732,33 +801,37 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "young": {
-    "pl": "młody",
+    "pl": "młody, młoda",
     "es": "joven",
     "fr": "jeune"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -769,16 +842,20 @@
     "fr": "Daniel (prénom)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
+   },
+   "disculpara": {
+    "pl": "przebaczać, wybaczać",
+    "fr": "pardonner, excuser"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -786,39 +863,55 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "enseguida": {
-    "pl": "od razu",
-    "fr": "tout de suite"
+    "pl": "zaraz, natychmiast",
+    "fr": "tout de suite, immédiatement"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "error": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "fr": "erreur"
    },
    "errores": {
-    "pl": "błędy",
+    "pl": "błędy, pomyłki",
     "fr": "erreurs"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "falta": {
-    "pl": "brakuje",
-    "fr": "manque (il manque)"
+    "pl": "brak, potrzeba (hacer falta - być potrzebnym)",
+    "fr": "manque (hacer falta - être nécessaire)"
    },
    "familia": {
     "pl": "rodzina",
     "fr": "famille"
    },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
    },
    "hermano": {
     "pl": "brat",
@@ -829,169 +922,233 @@
     "fr": "fils"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "humor": {
-    "pl": "humor",
+    "pl": "humor, nastrój",
     "fr": "humeur"
    },
    "imposible": {
-    "pl": "niemożliwy",
+    "pl": "niemożliwy, niemożliwe",
     "fr": "impossible"
    },
    "joven": {
-    "pl": "młody",
-    "fr": "jeune"
+    "pl": "młody, młody człowiek",
+    "fr": "jeune, jeune homme"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "león": {
     "pl": "lew",
     "fr": "lion"
    },
    "mal": {
-    "pl": "źle",
-    "fr": "mal"
+    "pl": "zło, krzywda, źle",
+    "fr": "mal, tort"
    },
    "mamá": {
     "pl": "mama",
     "fr": "maman"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nunca": {
     "pl": "nigdy",
     "fr": "jamais"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "pequeños": {
-    "pl": "małe",
-    "fr": "petits"
+    "pl": "małe, mali",
+    "fr": "petits, petites"
    },
    "perdona": {
-    "pl": "wybacza",
-    "fr": "pardonne"
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonaba": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonado": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonando": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonar": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonara": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonaremos": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
    },
    "perdonaría": {
-    "pl": "wybaczyłby",
-    "fr": "pardonnerait"
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdonarían": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
    },
    "perdone": {
-    "pl": "przepraszam (forma grzecznościowa)",
-    "fr": "pardon (forme de politesse)"
+    "pl": "wybaczać",
+    "fr": "pardonner"
+   },
+   "perdono": {
+    "pl": "wybaczać",
+    "fr": "pardonner"
    },
    "perdonó": {
-    "pl": "wybaczył",
-    "fr": "a pardonné"
+    "pl": "wybaczać",
+    "fr": "pardonner"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "retraso": {
-    "pl": "opóźnienie",
+    "pl": "spóźnienie, opóźnienie",
     "fr": "retard"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "semejante": {
-    "pl": "takiej (takiej zdrady)",
-    "fr": "pareil"
+    "pl": "taki, podobny",
+    "fr": "tel, pareil"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
    },
    "simpático": {
     "pl": "przyjaznemu",
     "fr": "sympathique"
    },
    "sonrió": {
-    "pl": "uśmiechnął się",
-    "fr": "a souri"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "sonríe": {
-    "pl": "uśmiecha się",
-    "fr": "sourit"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "traición": {
     "pl": "zdrada",
     "fr": "trahison"
    },
    "tus": {
-    "pl": "swoje",
+    "pl": "twoje",
     "fr": "tes"
    },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "d'hier": {
+    "pl": "wczorajszy",
+    "es": "de ayer"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
    "erreur": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "es": "error"
    },
    "erreurs": {
-    "pl": "błędy",
+    "pl": "błędy, pomyłki",
     "es": "errores"
    },
    "et": {
@@ -999,12 +1156,12 @@
     "es": "y"
    },
    "faute": {
-    "pl": "brak (faute de quoi – inaczej)",
-    "es": "falta (faute de quoi – de lo contrario)"
+    "pl": "błąd, wina, wino",
+    "es": "falta, error"
    },
    "femme": {
-    "pl": "kobieta",
-    "es": "mujer"
+    "pl": "kobieta, żona",
+    "es": "mujer, esposa"
    },
    "frère": {
     "pl": "brat",
@@ -1015,8 +1172,8 @@
     "es": "ayer"
    },
    "humeur": {
-    "pl": "nastrój",
-    "es": "humor"
+    "pl": "humor, nastrój",
+    "es": "humor, ánimo"
    },
    "il": {
     "pl": "on",
@@ -1027,12 +1184,12 @@
     "es": "ellos"
    },
    "impossible": {
-    "pl": "niemożliwe",
+    "pl": "niemożliwy, niemożliwe",
     "es": "imposible"
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
@@ -1043,48 +1200,80 @@
     "es": "joven"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "lion": {
     "pl": "lew",
     "es": "león"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
    "mauvaise": {
-    "pl": "zła",
-    "es": "mala"
+    "pl": "zła, zły",
+    "es": "mala, malo"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
    },
    "mon": {
     "pl": "mój",
     "es": "mi"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "ont": {
-    "pl": "mają (czasownik pomocniczy)",
-    "es": "han (auxiliar avoir)"
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "pardonna": {
+    "pl": "wybaczać",
+    "es": "perdonar"
+   },
+   "pardonnait": {
+    "pl": "wybaczać",
+    "es": "perdonar"
    },
    "pardonne": {
-    "pl": "wybacza",
-    "es": "perdona"
+    "pl": "wybaczać",
+    "es": "perdonar"
+   },
+   "pardonner": {
+    "pl": "wybaczać",
+    "es": "perdonar"
+   },
+   "pardonneraient": {
+    "pl": "wybaczać",
+    "es": "perdonar"
+   },
+   "pardonnerons": {
+    "pl": "wybaczać",
+    "es": "perdonar"
    },
    "pardonné": {
-    "pl": "wybaczyli",
-    "es": "perdonado"
+    "pl": "wybaczać",
+    "es": "perdonar"
    },
    "petites": {
     "pl": "małe",
@@ -1095,56 +1284,72 @@
     "es": "que ella"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "retard": {
-    "pl": "spóźnienie",
+    "pl": "spóźnienie, opóźnienie",
     "es": "retraso"
    },
    "s'excuse": {
-    "pl": "przeprasza (s'excuser)",
-    "es": "se disculpa (s'excuser)"
+    "pl": "przepraszać (się)",
+    "es": "disculparse"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sourit": {
-    "pl": "uśmiecha się",
-    "es": "sonríe"
+    "pl": "uśmiechać się",
+    "es": "sonreír"
    },
    "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
    },
    "sympathique": {
     "pl": "sympatyczny",
     "es": "simpático"
    },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
    "tes": {
     "pl": "twoje",
     "es": "tus"
    },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1168,42 +1373,52 @@
    "am pardoning": "en/tts/8f6da8c7f24d.m4a",
    "are pardoning": "en/tts/42141a147d30.m4a",
    "is pardoning": "en/tts/d948cee0cc4a.m4a",
-   "apologised": "en/tts/e4e883296078.m4a",
-   "delay": "en/tts/2e174c78e480.m4a",
-   "fault": "en/tts/82997895a9b4.m4a",
-   "impossible": "en/tts/ac65589084cd.m4a",
-   "mistake": "en/tts/27a8be3d3d54.m4a",
-   "mistakes": "en/tts/490616d40a4b.m4a",
-   "woman": "en/tts/2a06bba01263.m4a",
    "He had pardoned her before she apologised.": "en/tts/24aaaeeeda80.m4a",
    "He pardoned the young woman and smiled.": "en/tts/e9b5c8553095.m4a",
+   "He was always pardoning my mistakes.": "en/tts/071e31650044.m4a",
    "Yesterday he pardoned her bad mood.": "en/tts/4afdeda4e30b.m4a",
    "They have never pardoned us this fault.": "en/tts/2778767e039f.m4a",
    "I pardon your small mistakes.": "en/tts/d50498358559.m4a",
+   "I am pardoning my sister right now.": "en/tts/591fca48519d.m4a",
+   "She is going to pardon her brother.": "en/tts/32b0e23d910a.m4a",
    "We will pardon your delay today.": "en/tts/132e06c6531b.m4a",
    "They would pardon us right away.": "en/tts/195adbc39e53.m4a",
    "You would have pardoned my mistake yesterday.": "en/tts/cc69fb897ef9.m4a",
    "Mum wants me to pardon my brother.": "en/tts/c472288b341d.m4a",
    "It was impossible that she had pardoned him.": "en/tts/fe2a1e67ffa2.m4a",
+   "apologised": "en/tts/e4e883296078.m4a",
+   "delay": "en/tts/2e174c78e480.m4a",
+   "fault": "en/tts/82997895a9b4.m4a",
+   "impossible": "en/tts/ac65589084cd.m4a",
+   "pardoning": "en/tts/12450aea3469.m4a",
+   "woman": "en/tts/2a06bba01263.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "away": "en/tts/6b3d297c51e7.m4a",
    "bad": "en/tts/53bad828c37c.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "brother": "en/tts/5f7ea644aea5.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "me": "en/tts/f9a2c584cc2b.m4a",
+   "mistake": "en/tts/27a8be3d3d54.m4a",
+   "mistakes": "en/tts/490616d40a4b.m4a",
    "mood": "en/tts/0560d8e079f2.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "never": "en/tts/f6b288fe8dd2.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "sister": "en/tts/86c533782a5b.m4a",
    "small": "en/tts/4f1624312440.m4a",
    "smiled": "en/tts/21b08e7e4665.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
@@ -1290,43 +1505,53 @@
    "perdonáramos": "es/tts/aeb2bb2a01a1.m4a",
    "perdonarais": "es/tts/5f39560180dd.m4a",
    "perdonaran": "es/tts/794f716adcb4.m4a",
-   "Sonríe y perdona al león simpático.": "es/tts/9e40c431ba32.m4a",
-   "Su hijo Daniel dijo que nunca perdonaría a la familia semejante traición.": "es/tts/663c85ea9068.m4a",
-   "error": "es/tts/b44a32de94de.m4a",
-   "errores": "es/tts/b0ebedd98b51.m4a",
-   "falta": "es/tts/ac35ab635274.m4a",
-   "humor": "es/tts/638e5aa3f580.m4a",
-   "imposible": "es/tts/3f420a5e9f97.m4a",
-   "león": "es/tts/f6716d8d18d8.m4a",
-   "retraso": "es/tts/32e0bdae2fca.m4a",
-   "semejante": "es/tts/0e1b7d3bd4a0.m4a",
-   "simpático": "es/tts/3316ceb67303.m4a",
-   "traición": "es/tts/819b48a28676.m4a",
    "Él le había perdonado antes de que ella se disculpara.": "es/tts/c2e39dcf0943.m4a",
    "Perdonó a la joven y sonrió.": "es/tts/4e4981af138e.m4a",
+   "Siempre perdonaba mis errores.": "es/tts/6f8ed6bda140.m4a",
    "Ayer le perdonó el mal humor.": "es/tts/5d12677aa12e.m4a",
    "Nunca nos han perdonado esta falta.": "es/tts/e9e48db9558b.m4a",
    "Perdono tus pequeños errores.": "es/tts/acbc16834856.m4a",
+   "Estoy perdonando a mi hermana ahora mismo.": "es/tts/039d5f6e38f1.m4a",
+   "Ella va a perdonar a su hermano.": "es/tts/9dcc62e74365.m4a",
    "Os perdonaremos el retraso de hoy.": "es/tts/4d8f8a554900.m4a",
    "Ellos nos perdonarían enseguida.": "es/tts/7109e17e2aa8.m4a",
    "Habríais perdonado mi error de ayer.": "es/tts/b432d62bbbf0.m4a",
    "Mamá quiere que perdone a mi hermano.": "es/tts/7a18ad233624.m4a",
    "Era imposible que le perdonara.": "es/tts/dae45d298e6a.m4a",
+   "Sonríe y perdona al león simpático.": "es/tts/9e40c431ba32.m4a",
+   "Su hijo Daniel dijo que nunca perdonaría a la familia semejante traición.": "es/tts/663c85ea9068.m4a",
+   "falta": "es/tts/ac35ab635274.m4a",
+   "humor": "es/tts/638e5aa3f580.m4a",
+   "imposible": "es/tts/3f420a5e9f97.m4a",
+   "león": "es/tts/f6716d8d18d8.m4a",
+   "perdonado": "es/tts/d43ba80d7c12.m4a",
+   "perdonando": "es/tts/7603486af6fa.m4a",
+   "semejante": "es/tts/0e1b7d3bd4a0.m4a",
+   "simpático": "es/tts/3316ceb67303.m4a",
+   "traición": "es/tts/819b48a28676.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "daniel": "es/tts/cc765c514252.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "dijo": "es/tts/86b37d4b2623.m4a",
+   "disculpara": "es/tts/8f05d3b6f019.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "ellos": "es/tts/3dfc3bcdda3e.m4a",
    "enseguida": "es/tts/970582973cd6.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
+   "error": "es/tts/b44a32de94de.m4a",
+   "errores": "es/tts/b0ebedd98b51.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "había": "es/tts/4c0b601de720.m4a",
+   "han": "es/tts/a5669167626e.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
    "hermano": "es/tts/dfb223b9ed3d.m4a",
    "hijo": "es/tts/66ea3cf25448.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
@@ -1336,16 +1561,22 @@
    "mal": "es/tts/87bfeac5c243.m4a",
    "mamá": "es/tts/6869434ed2d4.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
    "nunca": "es/tts/e591bba3f03f.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "pequeños": "es/tts/23727b8e30c5.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "retraso": "es/tts/32e0bdae2fca.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "sonrió": "es/tts/e06c0c55b5ba.m4a",
    "sonríe": "es/tts/f7be567195ba.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "tus": "es/tts/22b9e641aa34.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
@@ -1412,13 +1643,78 @@
    "ayons pardonné": "fr/tts/292b51c1a84f.m4a",
    "ayez pardonné": "fr/tts/2771e58e7ce6.m4a",
    "aient pardonné": "fr/tts/ad8652f9f91f.m4a",
+   "Il lui avait pardonné avant qu'elle s'excuse.": "fr/tts/bfa8382319e4.m4a",
+   "Il pardonna à la jeune femme et sourit.": "fr/tts/8bc235ed07b3.m4a",
+   "Il pardonnait toujours mes erreurs.": "fr/tts/d3031051cf07.m4a",
+   "Hier, il lui a pardonné sa mauvaise humeur.": "fr/tts/dce7f593a9e3.m4a",
+   "Ils ne nous ont jamais pardonné cette faute.": "fr/tts/7a8e7319a91c.m4a",
+   "Je pardonne tes petites erreurs.": "fr/tts/3f79574f6af2.m4a",
+   "Je pardonne à ma sœur en ce moment.": "fr/tts/b5dac6cc6263.m4a",
+   "Elle va pardonner à son frère.": "fr/tts/47f8374f768e.m4a",
+   "Nous vous pardonnerons ce retard.": "fr/tts/36657ad91d0b.m4a",
+   "Ils nous pardonneraient tout de suite.": "fr/tts/1a29505c0795.m4a",
+   "Vous auriez pardonné mon erreur d'hier.": "fr/tts/852b0fbf2733.m4a",
+   "Maman veut que je pardonne à mon frère.": "fr/tts/394ca87f98c5.m4a",
+   "Il était impossible qu'elle lui ait pardonné.": "fr/tts/4ce6c754138f.m4a",
    "Elle sourit et pardonne au lion sympathique.": "fr/tts/f39f2a9e546e.m4a",
-   "au": "fr/tts/5d133ed0ad60.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
+   "d'hier": "fr/tts/7ef88a3c750d.m4a",
+   "faute": "fr/tts/0f2ba832a9ec.m4a",
+   "humeur": "fr/tts/af75da6eda33.m4a",
+   "impossible": "fr/tts/67c2530edbca.m4a",
    "lion": "fr/tts/5faa2d217c7f.m4a",
+   "pardonné": "fr/tts/5b099b0d6d6f.m4a",
+   "s'excuse": "fr/tts/62d4d74d2352.m4a",
+   "sympathique": "fr/tts/7802b46d7454.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "erreur": "fr/tts/c3947c2d32d1.m4a",
+   "erreurs": "fr/tts/44c73b48c16e.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "femme": "fr/tts/75e9061d332b.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jeune": "fr/tts/21e3bf55027d.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "mauvaise": "fr/tts/9277d1be3bf4.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "petites": "fr/tts/cbeec3c49286.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "retard": "fr/tts/9c4df05e2d27.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
    "sourit": "fr/tts/592f61403594.m4a",
-   "sympathique": "fr/tts/7802b46d7454.m4a"
+   "suite": "fr/tts/2d33b7180149.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

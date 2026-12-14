@@ -86,6 +86,7 @@
 - Losowanie, wysyłkę, zliczanie i zapis robią programy; agent czyta raporty i próbki, nie całe pliki. Gdy z puli nie da się
   ułożyć historii, model odpowiada ustalonym hasłem, a program losuje nową pulę.
 - Model dostaje **pełną instrukcję i pełny poziom rozumowania** — nie skracamy ich dla oszczędności tokenów.
+  Wyjątek: zlecenia **czasowników** (`tools/verbs.js`) idą od 2026-12-14 z rozumowaniem `low` (szybciej); instrukcje bez skracania.
 
 ## Dźwięk ([narzedzia/opowiesci.md](narzedzia/opowiesci.md))
 

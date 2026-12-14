@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Włożyli dokumenty do szuflady.",
+   "en": "They had put the documents in the drawer.",
+   "es": "Habían metido los documentos en el cajón.",
+   "fr": "Ils avaient mis les documents dans le tiroir."
+  },
+  "LIT": {
+   "pl": "Włożyła list do torby i wyszła.",
+   "en": "She put the letter in her bag and left.",
+   "es": "Metió la carta en el bolso y se fue.",
+   "fr": "Elle mit la lettre dans son sac et partit."
+  },
+  "IMPF": {
+   "pl": "Wkładaliście zakupy do samochodu, kiedy przyszedłem.",
+   "en": "You were putting the shopping in the car when I arrived.",
+   "es": "Metíais la compra en el coche cuando llegué.",
+   "fr": "Vous mettiez les courses dans la voiture quand je suis arrivé."
+  },
+  "PAST": {
+   "pl": "Wczoraj włożył koszulę do walizki.",
+   "en": "Yesterday he put the shirt in the suitcase.",
+   "es": "Ayer metió la camisa en la maleta.",
+   "fr": "Hier, il a mis la chemise dans la valise."
+  },
+  "PERF": {
+   "pl": "Włożyliśmy kurczaka do piekarnika.",
+   "en": "We have put the chicken in the oven.",
+   "es": "Hemos metido el pollo en el horno.",
+   "fr": "Nous avons mis le poulet dans le four."
+  },
+  "PRES": {
+   "pl": "Zawsze wkładam klucz do kieszeni.",
+   "en": "I always put my key in my pocket.",
+   "es": "Siempre meto la llave en el bolsillo.",
+   "fr": "Je mets toujours la clé dans ma poche."
+  },
+  "CONT": {
+   "pl": "Wkładasz właśnie pieniądze do puszki?",
+   "en": "Are you putting the money in the box?",
+   "es": "¿Estás metiendo el dinero en la caja?",
+   "fr": "Tu es en train de mettre l'argent dans la boîte ?"
+  },
+  "NEAR": {
+   "pl": "Zamierzam włożyć pizzę do piekarnika.",
+   "en": "I am going to put the pizza in the oven.",
+   "es": "Voy a meter la pizza en el horno.",
+   "fr": "Je vais mettre la pizza dans le four."
+  },
+  "FUT": {
+   "pl": "Jutro włożysz list do skrzynki.",
+   "en": "You will put the letter in the postbox tomorrow.",
+   "es": "Meterás la carta en el buzón mañana.",
+   "fr": "Tu mettras la lettre dans la boîte aux lettres demain."
+  },
+  "COND": {
+   "pl": "Wstawilibyśmy stół do salonu, gdyby padało.",
+   "en": "We would put the table in the living room if it rained.",
+   "es": "Meteríamos la mesa en el salón si lloviera.",
+   "fr": "Nous mettrions la table dans le salon s'il pleuvait."
+  },
+  "COND2": {
+   "pl": "Włożyłbyś bilet do kieszeni, gdybyś go znalazł?",
+   "en": "Would you have put the ticket in your pocket if you had found it?",
+   "es": "¿Habrías metido la entrada en el bolsillo si la hubieras encontrado?",
+   "fr": "Tu aurais mis le billet dans ta poche si tu l'avais trouvé ?"
+  },
+  "SUBJ": {
+   "pl": "Mam nadzieję, że włożą talerze do zmywarki.",
+   "en": "I hope they put the plates in the dishwasher.",
+   "es": "Espero que metan los platos en el lavavajillas.",
+   "fr": "J'espère qu'ils mettent les assiettes dans le lave-vaisselle."
+  },
+  "SUBJ2": {
+   "pl": "Chciała, żebyś włożył list do koperty.",
+   "en": "She wanted you to put the letter in the envelope.",
+   "es": "Quería que metieras la carta en el sobre.",
+   "fr": "Elle voulait que tu aies mis la lettre dans l'enveloppe."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Włożyła list do torby i wyszła.",
+     "en": "She put the letter in her bag and left.",
+     "es": "Metió la carta en el bolso y se fue.",
+     "fr": "Elle mit la lettre dans son sac et partit."
+    }
+   ],
    "PRES": [
     {
      "en": "He puts the bean in his small basket.",
@@ -423,6 +510,12 @@
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Włożyła list do torby i wyszła.",
+     "en": "She put the letter in her bag and left.",
+     "es": "Metió la carta en el bolso y se fue.",
+     "fr": "Elle mit la lettre dans son sac et partit."
+    },
     {
      "es": "Después metió la carta en un sobre y la envió.",
      "pl": "Potem włożyła list do koperty i wysłała go.",
@@ -440,158 +533,931 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Włożyliśmy kurczaka do piekarnika.",
+     "en": "We have put the chicken in the oven.",
+     "es": "Hemos metido el pollo en el horno.",
+     "fr": "Nous avons mis le poulet dans le four."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "bag": {
+    "pl": "torba, torebka",
+    "es": "bolsa, bolso",
+    "fr": "sac"
+   },
    "basket": {
-    "pl": "koszyk",
-    "es": "cesta",
-    "fr": "panier"
+    "pl": "kosz, koszyk",
+    "es": "cesta, cesto",
+    "fr": "panier, corbeille"
    },
    "bean": {
     "pl": "fasolka",
     "es": "judía",
     "fr": "haricot"
    },
+   "box": {
+    "pl": "pudełko, skrzynka",
+    "es": "caja",
+    "fr": "boîte"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche, auto",
+    "fr": "voiture"
+   },
+   "chicken": {
+    "pl": "kurczak, kura",
+    "es": "pollo, gallina",
+    "fr": "poulet, poule"
+   },
+   "dishwasher": {
+    "pl": "zmywarka",
+    "es": "lavavajillas",
+    "fr": "lave-vaisselle"
+   },
+   "documents": {
+    "pl": "dokumenty",
+    "es": "documentos",
+    "fr": "documents"
+   },
+   "drawer": {
+    "pl": "szuflada",
+    "es": "cajón",
+    "fr": "tiroir"
+   },
+   "envelope": {
+    "pl": "koperta",
+    "es": "sobre",
+    "fr": "enveloppe"
+   },
+   "found": {
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "hope": {
+    "pl": "mieć nadzieję",
+    "es": "esperar",
+    "fr": "espérer"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "key": {
+    "pl": "klucz",
+    "es": "llave",
+    "fr": "clé"
+   },
+   "left": {
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
+   },
+   "letter": {
+    "pl": "list",
+    "es": "carta",
+    "fr": "lettre"
+   },
+   "living": {
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "vivre, habiter"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "oven": {
+    "pl": "piekarnik",
+    "es": "horno",
+    "fr": "four"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "es": "pizza",
+    "fr": "pizza"
+   },
+   "plates": {
+    "pl": "talerze",
+    "es": "platos",
+    "fr": "assiettes"
+   },
+   "pocket": {
+    "pl": "kieszeń",
+    "es": "bolsillo",
+    "fr": "poche"
+   },
+   "postbox": {
+    "pl": "skrzynka pocztowa",
+    "es": "buzón",
+    "fr": "boîte aux lettres"
+   },
+   "put": {
+    "pl": "wkładać (do środka) (to put in)",
+    "es": "meter (to put in)",
+    "fr": "mettre (to put in)"
    },
    "puts": {
-    "pl": "kładzie",
-    "es": "pone",
-    "fr": "met (put on)"
+    "pl": "wkładać (do środka) (to put in)",
+    "es": "meter (to put in)",
+    "fr": "mettre (to put in)"
+   },
+   "putting": {
+    "pl": "wkładać (do środka) (to put in)",
+    "es": "meter (to put in)",
+    "fr": "mettre (to put in)"
+   },
+   "rained": {
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
+   },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shirt": {
+    "pl": "koszula",
+    "es": "camisa",
+    "fr": "chemise"
+   },
+   "shopping": {
+    "pl": "zakupy; robienie zakupów",
+    "es": "compras; hacer la compra",
+    "fr": "courses; faire les courses"
    },
    "small": {
     "pl": "mały",
     "es": "pequeño",
     "fr": "petit"
    },
+   "suitcase": {
+    "pl": "walizka",
+    "es": "maleta",
+    "fr": "valise"
+   },
+   "table": {
+    "pl": "stół, stolik",
+    "es": "mesa",
+    "fr": "table"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "ticket": {
+    "pl": "bilet",
+    "es": "billete, entrada",
+    "fr": "billet, ticket"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "wanted": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "alden": {
     "pl": "Alden (imię)",
     "fr": "Alden (prénom)"
    },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bolsillo": {
+    "pl": "kieszeń",
+    "fr": "poche"
+   },
+   "bolso": {
+    "pl": "torebka",
+    "fr": "sac à main"
+   },
+   "buzón": {
+    "pl": "skrzynka pocztowa",
+    "fr": "boîte aux lettres"
+   },
+   "caja": {
+    "pl": "pudełko, skrzynka",
+    "fr": "boîte, caisse"
+   },
+   "cajón": {
+    "pl": "szuflada",
+    "fr": "tiroir"
+   },
+   "camisa": {
+    "pl": "koszula",
+    "fr": "chemise"
+   },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
    },
    "codo": {
     "pl": "łokieć",
     "fr": "coude"
    },
+   "compra": {
+    "pl": "zakupy, zakup",
+    "fr": "achats, achat"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "dinero": {
+    "pl": "pieniądze",
+    "fr": "argent"
+   },
+   "documentos": {
+    "pl": "dokumenty",
+    "fr": "documents"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encontrado": {
+    "pl": "znajdować, znaleźć",
+    "fr": "trouver"
+   },
+   "entrada": {
+    "pl": "wejście, wstęp",
+    "fr": "entrée"
    },
    "envió": {
-    "pl": "wysłała",
-    "fr": "envoya"
+    "pl": "wysyłać, wysłać",
+    "fr": "envoyer"
+   },
+   "espero": {
+    "pl": "mieć nadzieję, oczekiwać",
+    "fr": "espérer, attendre"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "frágil": {
     "pl": "kruchy",
     "fr": "fragile"
    },
+   "fue": {
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
+   },
    "furgoneta": {
-    "pl": "furgonetka",
-    "fr": "camionnette"
+    "pl": "bus, furgonetka",
+    "fr": "camionnette, fourgon"
    },
    "grande": {
-    "pl": "duży",
-    "fr": "grand"
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
    },
    "grieta": {
     "pl": "pęknięcie",
     "fr": "fissure"
    },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "horno": {
+    "pl": "piekarnik, piec",
+    "fr": "four"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lavavajillas": {
+    "pl": "zmywarka",
+    "fr": "lave-vaisselle"
+   },
+   "llave": {
+    "pl": "klucz",
+    "fr": "clé"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
    },
    "llevó": {
-    "pl": "zabrał",
-    "fr": "a emporté"
+    "pl": "nieść, nosić (on/ona)",
+    "fr": "porter (il/elle)"
+   },
+   "lloviera": {
+    "pl": "padać (deszcz)",
+    "fr": "pleuvoir"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "maleta": {
+    "pl": "walizka",
+    "fr": "valise"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mercancías": {
     "pl": "towary",
     "fr": "marchandises"
    },
+   "mesa": {
+    "pl": "stół",
+    "fr": "table"
+   },
+   "metan": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "meter": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "meterás": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "meteríamos": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "metido": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "metiendo": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "metieras": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
    "metió": {
-    "pl": "włożyła",
-    "fr": "il a glissé"
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "meto": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
+   },
+   "metíais": {
+    "pl": "wkładać (do środka)",
+    "fr": "mettre"
    },
    "nicolas": {
     "pl": "Nicolas (imię)",
     "fr": "Nicolas (prénom)"
    },
    "paquete": {
-    "pl": "paczka",
+    "pl": "paczka, pakiet",
     "fr": "paquet"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pata": {
-    "pl": "łapa",
-    "fr": "patte"
+    "pl": "łapa; wpadka (idiom)",
+    "fr": "patte; gaffe (idiome)"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "fr": "pizza"
+   },
+   "platos": {
+    "pl": "talerze, naczynia",
+    "fr": "assiettes, plats"
+   },
+   "pollo": {
+    "pl": "kurczak",
+    "fr": "poulet"
    },
    "proteger": {
-    "pl": "chronić",
+    "pl": "chronić, ochraniać",
     "fr": "protéger"
    },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quería": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "salón": {
+    "pl": "salon, sala",
+    "fr": "salon, salle"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "assiettes": {
+    "pl": "talerze",
+    "es": "platos"
+   },
+   "aurais": {
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "billet": {
+    "pl": "bilet",
+    "es": "billete"
+   },
+   "boîte": {
+    "pl": "pudełko, skrzynka",
+    "es": "caja"
+   },
+   "chemise": {
+    "pl": "koszula",
+    "es": "camisa"
+   },
+   "clé": {
+    "pl": "klucz",
+    "es": "llave, clave"
+   },
+   "courses": {
+    "pl": "zakupy",
+    "es": "compras"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "documents": {
+    "pl": "dokumenty",
+    "es": "documentos"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "four": {
+    "pl": "piec, piekarnik",
+    "es": "horno"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'espère": {
+    "pl": "mieć nadzieję (ja)",
+    "es": "esperar (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'argent": {
+    "pl": "pieniądze",
+    "es": "el dinero"
+   },
+   "l'avais": {
+    "pl": "mieć (ty, czas zaprzeszły)",
+    "es": "haber (tú)"
+   },
+   "l'enveloppe": {
+    "pl": "koperta",
+    "es": "el sobre"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "lave-vaisselle": {
+    "pl": "zmywarka",
+    "es": "lavavajillas"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lettre": {
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "lettres": {
+    "pl": "listy",
+    "es": "cartas"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "mets": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mettent": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mettiez": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mettras": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mettre": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mettrions": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mis": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "mit": {
+    "pl": "wkładać (do środka)",
+    "es": "meter"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "partit": {
+    "pl": "wyjechać, odjechać",
+    "es": "partir, irse"
+   },
+   "pizza": {
+    "pl": "pizza",
+    "es": "pizza"
+   },
+   "pleuvait": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
+   },
+   "poche": {
+    "pl": "kieszeń",
+    "es": "bolsillo"
+   },
+   "poulet": {
+    "pl": "kurczak",
+    "es": "pollo"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "sac": {
+    "pl": "torba, torebka",
+    "es": "bolso, saco"
+   },
+   "salon": {
+    "pl": "salon, pokój dzienny",
+    "es": "salón, sala de estar"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "table": {
+    "pl": "stół, stolik",
+    "es": "mesa"
+   },
+   "tiroir": {
+    "pl": "szuflada",
+    "es": "cajón"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "trouvé": {
+    "pl": "znaleźć",
+    "es": "encontrar"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "valise": {
+    "pl": "walizka",
+    "es": "maleta"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche, carro"
+   },
+   "voulait": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -612,15 +1478,83 @@
    "am putting in": "en/tts/ef53531b1229.m4a",
    "are putting in": "en/tts/b695ac60a75f.m4a",
    "is putting in": "en/tts/a8e77e39430f.m4a",
+   "They had put the documents in the drawer.": "en/tts/b28e729406dc.m4a",
+   "She put the letter in her bag and left.": "en/tts/97a586c05e74.m4a",
+   "You were putting the shopping in the car when I arrived.": "en/tts/9843ed05304f.m4a",
+   "Yesterday he put the shirt in the suitcase.": "en/tts/327569861ad4.m4a",
+   "We have put the chicken in the oven.": "en/tts/aef5d6a44516.m4a",
+   "I always put my key in my pocket.": "en/tts/949b22c710db.m4a",
+   "Are you putting the money in the box?": "en/tts/dd15bd493c19.m4a",
+   "I am going to put the pizza in the oven.": "en/tts/25c63dcd8346.m4a",
+   "You will put the letter in the postbox tomorrow.": "en/tts/edbbdc47d1fe.m4a",
+   "We would put the table in the living room if it rained.": "en/tts/61aaf02e60d4.m4a",
+   "Would you have put the ticket in your pocket if you had found it?": "en/tts/e66e9176fbf7.m4a",
+   "I hope they put the plates in the dishwasher.": "en/tts/5a912a45d44b.m4a",
+   "She wanted you to put the letter in the envelope.": "en/tts/4137ca3f3644.m4a",
    "He puts the bean in his small basket.": "en/tts/1184c04d882d.m4a",
    "basket": "en/tts/bdf2c543a8f2.m4a",
+   "dishwasher": "en/tts/2eceb6756de2.m4a",
+   "postbox": "en/tts/2a8e53fb9d6e.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "bag": "en/tts/88145ef067d4.m4a",
    "bean": "en/tts/d8daff6fb5c4.m4a",
+   "box": "en/tts/9aad5f08fd5a.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
+   "chicken": "en/tts/ccf5fae9f782.m4a",
+   "documents": "en/tts/086586a86257.m4a",
+   "drawer": "en/tts/7c20e4dfc7f0.m4a",
+   "envelope": "en/tts/b3afc5e16de1.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "hope": "en/tts/12c0ce1b3be7.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
+   "letter": "en/tts/dbe4307beeeb.m4a",
+   "living": "en/tts/cea01f7c4944.m4a",
+   "money": "en/tts/903cf8866804.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "oven": "en/tts/55f1d93c9c88.m4a",
+   "pizza": "en/tts/1666b740a60f.m4a",
+   "plates": "en/tts/57fef31e3b9c.m4a",
+   "pocket": "en/tts/fbe348c825a9.m4a",
+   "put": "en/tts/62d782dfca90.m4a",
    "puts": "en/tts/6038f8cc5754.m4a",
+   "putting": "en/tts/21357b71c8db.m4a",
+   "rained": "en/tts/417b263672bf.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "shirt": "en/tts/b17d31b0b878.m4a",
+   "shopping": "en/tts/afebc5259546.m4a",
    "small": "en/tts/4f1624312440.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "suitcase": "en/tts/37a515dcf901.m4a",
+   "table": "en/tts/c30a62b420ec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "ticket": "en/tts/54a9136110d9.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "wanted": "en/tts/cbc1b9475b24.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "había metido": "es/tts/98f9894afec3.m4a",
@@ -678,8 +1612,6 @@
    "habríamos metido": "es/tts/cccf7fd6ceb9.m4a",
    "habríais metido": "es/tts/2715acecd12f.m4a",
    "habrían metido": "es/tts/47f530842eb1.m4a",
-   "meta": "es/tts/89a3da0028fc.m4a",
-   "metas": "es/tts/2e762c501d4e.m4a",
    "metamos": "es/tts/451b594d303b.m4a",
    "metáis": "es/tts/b4c57456042b.m4a",
    "metan": "es/tts/2380a4ce787e.m4a",
@@ -688,38 +1620,110 @@
    "metiéramos": "es/tts/b2b0833149c6.m4a",
    "metierais": "es/tts/cc3b7ddb541d.m4a",
    "metieran": "es/tts/ec50716cbc7e.m4a",
-   "Después metió la carta en un sobre y la envió.": "es/tts/713c1ed1a4a1.m4a",
+   "Habían metido los documentos en el cajón.": "es/tts/2002c54e5389.m4a",
+   "Metió la carta en el bolso y se fue.": "es/tts/86ce77b57c1a.m4a",
+   "Metíais la compra en el coche cuando llegué.": "es/tts/d577542cad06.m4a",
+   "Ayer metió la camisa en la maleta.": "es/tts/e4594e1b50c8.m4a",
+   "Hemos metido el pollo en el horno.": "es/tts/e31e685a15d0.m4a",
+   "Siempre meto la llave en el bolsillo.": "es/tts/a55b5f2aa629.m4a",
+   "¿Estás metiendo el dinero en la caja?": "es/tts/463e6bf1a140.m4a",
+   "Voy a meter la pizza en el horno.": "es/tts/70a8f6ab1882.m4a",
+   "Meterás la carta en el buzón mañana.": "es/tts/998b5a4f281f.m4a",
+   "Meteríamos la mesa en el salón si lloviera.": "es/tts/e8e9c237323b.m4a",
+   "¿Habrías metido la entrada en el bolsillo si la hubieras encontrado?": "es/tts/0f33ae4b9fd6.m4a",
+   "Espero que metan los platos en el lavavajillas.": "es/tts/097a40e33aec.m4a",
+   "Quería que metieras la carta en el sobre.": "es/tts/46be685d8981.m4a",
    "Nicolas metió su codo en la grieta para proteger la pata frágil.": "es/tts/8f02ac25f3af.m4a",
+   "Alden metió sus mercancías en un paquete grande y lo llevó a la furgoneta.": "es/tts/19c077fc61c7.m4a",
+   "alden": "es/tts/6b42fec58f09.m4a",
+   "buzón": "es/tts/1c7e01f2ca4d.m4a",
    "codo": "es/tts/fc2fb35a5ad9.m4a",
    "frágil": "es/tts/5eb55a242907.m4a",
    "grieta": "es/tts/3764e22fb4f5.m4a",
+   "lavavajillas": "es/tts/751161b156eb.m4a",
+   "mercancías": "es/tts/ddd1435f6fe8.m4a",
+   "metido": "es/tts/347d73608c41.m4a",
+   "metiendo": "es/tts/503863bf1737.m4a",
+   "pata": "es/tts/943bad138ed8.m4a",
    "proteger": "es/tts/79b6588fd0ed.m4a",
    "meter": "es/tts/48c7d79afc25.m4a",
    "metió": "es/tts/4d594857c12f.m4a",
-   "Alden metió sus mercancías en un paquete grande y lo llevó a la furgoneta.": "es/tts/19c077fc61c7.m4a",
+   "meta": "es/tts/89a3da0028fc.m4a",
+   "metas": "es/tts/2e762c501d4e.m4a",
+   "Después metió la carta en un sobre y la envió.": "es/tts/713c1ed1a4a1.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
-   "alden": "es/tts/6b42fec58f09.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bolsillo": "es/tts/6ad57072bd13.m4a",
+   "bolso": "es/tts/b3cf1680f24c.m4a",
+   "caja": "es/tts/72e066021819.m4a",
+   "cajón": "es/tts/2e79018be59b.m4a",
+   "camisa": "es/tts/3ce7040639c2.m4a",
    "carta": "es/tts/52fe2f71dcca.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "compra": "es/tts/b4c58b8450b4.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "dinero": "es/tts/3d39d128368b.m4a",
+   "documentos": "es/tts/1f809f21f7e3.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "encontrado": "es/tts/d8633b5fe689.m4a",
+   "entrada": "es/tts/fcaaea708913.m4a",
    "envió": "es/tts/6ab6fc903487.m4a",
+   "espero": "es/tts/1451aaf96154.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
    "furgoneta": "es/tts/0b508f241732.m4a",
    "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "horno": "es/tts/98545ff23f22.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llave": "es/tts/5837dfb7de55.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
    "llevó": "es/tts/9f3cfa7d180e.m4a",
+   "lloviera": "es/tts/41cab6351875.m4a",
    "lo": "es/tts/a03885567316.m4a",
-   "mercancías": "es/tts/ddd1435f6fe8.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "maleta": "es/tts/47b959a7667c.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mesa": "es/tts/f3b30cee4f47.m4a",
    "nicolas": "es/tts/b35cdd4ae313.m4a",
    "paquete": "es/tts/de61192c64e2.m4a",
    "para": "es/tts/95891f770908.m4a",
-   "pata": "es/tts/943bad138ed8.m4a",
+   "pizza": "es/tts/c0e1c05f6027.m4a",
+   "platos": "es/tts/c97663fe1dab.m4a",
+   "pollo": "es/tts/4fc9d0ced768.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quería": "es/tts/419192c4f40e.m4a",
+   "salón": "es/tts/8a3dcb5a41b7.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
+   "Ils avaient mis les documents dans le tiroir.": "fr/tts/a4b190415d9b.m4a",
+   "Elle mit la lettre dans son sac et partit.": "fr/tts/2ccd7fc1b738.m4a",
+   "Vous mettiez les courses dans la voiture quand je suis arrivé.": "fr/tts/14eb0034f251.m4a",
+   "Hier, il a mis la chemise dans la valise.": "fr/tts/209cef487939.m4a",
+   "Nous avons mis le poulet dans le four.": "fr/tts/04eb5c0f30ab.m4a",
+   "Je mets toujours la clé dans ma poche.": "fr/tts/b6819e7bceb3.m4a",
+   "Tu es en train de mettre l'argent dans la boîte ?": "fr/tts/ecacde19c303.m4a",
+   "Je vais mettre la pizza dans le four.": "fr/tts/2656e758710c.m4a",
+   "Tu mettras la lettre dans la boîte aux lettres demain.": "fr/tts/4df68c395122.m4a",
+   "Nous mettrions la table dans le salon s'il pleuvait.": "fr/tts/9c3f07166c1d.m4a",
+   "Tu aurais mis le billet dans ta poche si tu l'avais trouvé ?": "fr/tts/a503369f1033.m4a",
+   "J'espère qu'ils mettent les assiettes dans le lave-vaisselle.": "fr/tts/f02f40481e58.m4a",
+   "Elle voulait que tu aies mis la lettre dans l'enveloppe.": "fr/tts/90a6ca6240d8.m4a",
+   "lave-vaisselle": "fr/tts/68737e4d6ee7.m4a",
    "mettre": "fr/tts/aa31e33b2cab.m4a",
    "avais mis": "fr/tts/c8033c7377ad.m4a",
    "avait mis": "fr/tts/50211c29ed4d.m4a",
@@ -782,7 +1786,70 @@
    "ait mis": "fr/tts/b593c5eec044.m4a",
    "ayons mis": "fr/tts/308bbe6c84a6.m4a",
    "ayez mis": "fr/tts/f0d8383eb28b.m4a",
-   "aient mis": "fr/tts/710d8ef7fc15.m4a"
+   "aient mis": "fr/tts/710d8ef7fc15.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "assiettes": "fr/tts/b43aec9219b9.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "billet": "fr/tts/8d95fcc3cddb.m4a",
+   "boîte": "fr/tts/1d4fa57eb91f.m4a",
+   "chemise": "fr/tts/9cf714e53e15.m4a",
+   "clé": "fr/tts/3a23e600ad80.m4a",
+   "courses": "fr/tts/756c34d7f530.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "documents": "fr/tts/f8e2b6eb6dbb.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "four": "fr/tts/b798ab1b3042.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'espère": "fr/tts/6988c0bd63ae.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "l'avais": "fr/tts/a9a30252288b.m4a",
+   "l'enveloppe": "fr/tts/c3dc6cf55018.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "lettres": "fr/tts/baa289370fef.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "partit": "fr/tts/993ecd2ce36e.m4a",
+   "pizza": "fr/tts/6894bc2a5ac1.m4a",
+   "pleuvait": "fr/tts/da4d2015a5eb.m4a",
+   "poche": "fr/tts/65d6c9c6a971.m4a",
+   "poulet": "fr/tts/acb7c061212a.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "salon": "fr/tts/31e92ec39319.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "tiroir": "fr/tts/9592c983ba9a.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "trouvé": "fr/tts/9154151a44b1.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "valise": "fr/tts/9ddd6163fd52.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "voulait": "fr/tts/332d634425d4.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

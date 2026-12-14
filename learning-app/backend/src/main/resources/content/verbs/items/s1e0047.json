@@ -410,11 +410,71 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "Kiedy weszli, film już się zaczął.",
+   "en": "When they came in, the film had begun.",
+   "es": "Cuando entraron, la película ya había empezado.",
+   "fr": "Quand ils sont entrés, le film avait déjà commencé."
+  },
   "LIT": {
    "pl": "Książę zaczął mówić i sala ucichła.",
    "en": "The prince began to speak.",
    "es": "El príncipe empezó a hablar.",
    "fr": "Le prince commença à parler."
+  },
+  "IMPF": {
+   "pl": "Film się właśnie zaczynał, kiedy przyszedłem.",
+   "en": "The film was beginning when I arrived.",
+   "es": "La película empezaba cuando llegué.",
+   "fr": "Le film commençait quand je suis arrivé."
+  },
+  "PAST": {
+   "pl": "Wczoraj zacząłem nową książkę.",
+   "en": "I began a new book yesterday.",
+   "es": "Empecé un libro nuevo ayer.",
+   "fr": "J'ai commencé un nouveau livre hier."
+  },
+  "PERF": {
+   "pl": "Czy już zaczęliście projekt?",
+   "en": "Have you begun the project yet?",
+   "es": "¿Ya habéis empezado el proyecto?",
+   "fr": "Avez-vous déjà commencé le projet ?"
+  },
+  "PRES": {
+   "pl": "Zaczynam dzień od kawy.",
+   "en": "I begin the day with coffee.",
+   "es": "Empiezo el día con café.",
+   "fr": "Je commence la journée avec un café."
+  },
+  "CONT": {
+   "pl": "Właśnie teraz zaczynam nową pracę.",
+   "en": "I am beginning my new job now.",
+   "es": "Estoy empezando un trabajo nuevo ahora.",
+   "fr": "En ce moment, je commence un nouveau travail."
+  },
+  "NEAR": {
+   "pl": "Ona zamierza zacząć kurs w poniedziałek.",
+   "en": "She is going to begin a course on Monday.",
+   "es": "Va a empezar un curso el lunes.",
+   "fr": "Elle va commencer un cours lundi."
+  },
+  "FUT": {
+   "pl": "Zaczniesz szkołę we wrześniu.",
+   "en": "You will begin school in September.",
+   "es": "Empezarás el colegio en septiembre.",
+   "fr": "Tu commenceras l'école en septembre."
+  },
+  "COND": {
+   "pl": "Zaczynalibyśmy pracę o dziewiątej.",
+   "en": "We would begin work at nine.",
+   "es": "Empezaríamos el trabajo a las nueve.",
+   "fr": "Nous commencerions le travail à neuf heures."
+  },
+  "COND2": {
+   "pl": "Zacząłbym wcześniej, gdybym miał samochód.",
+   "en": "I would have begun earlier if I had had a car.",
+   "es": "Habría empezado antes si hubiera tenido coche.",
+   "fr": "J'aurais commencé plus tôt si j'avais eu une voiture."
   },
   "SUBJ": {
    "pl": "Chcę, żebyś zaczął od razu.",
@@ -455,12 +515,6 @@
      "pl": "Klara poczuła lekką chorobę morską, ale jej strach zaczął powoli słabnąć.",
      "es": "Clara sintió un leve mareo, pero su miedo empezó a disminuir lentamente.",
      "fr": "Clara ressentait un léger mal de mer, mais sa peur commençait à diminuer lentement."
-    },
-    {
-     "en": "Slowly, Laura began to create a bond with the other women in the group.",
-     "pl": "Powoli Laura zaczęła tworzyć więź z pozostałymi kobietami z grupy.",
-     "es": "Poco a poco, Laura empezó a crear un vínculo con las demás mujeres del grupo.",
-     "fr": "Petit à petit, Laura commença à créer un lien avec les autres femmes du groupe."
     }
    ]
   },
@@ -493,11 +547,6 @@
      "es": "La amistad empezó hace dos años con una carta.",
      "pl": "Przyjaźń zaczęła się dwa lata temu od listu.",
      "fr": "L'amitié a commencé il y a deux ans avec une lettre."
-    },
-    {
-     "es": "Empezó muy rápido, sobre todo porque quería ganar.",
-     "pl": "Zaczął bardzo szybko, zwłaszcza że chciał wygrać.",
-     "fr": "Il a commencé très vite, surtout parce qu'il voulait gagner."
     }
    ],
    "PRES": [
@@ -546,14 +595,15 @@
      "fr": "L'amitié a commencé il y a deux ans avec une lettre.",
      "pl": "Przyjaźń zaczęła się dwa lata temu od listu.",
      "es": "La amistad empezó hace dos años con una carta."
-    },
-    {
-     "fr": "Elle n'était pas patiente et la sauce a commencé à brûler.",
-     "pl": "Nie była cierpliwa i sos zaczął się palić.",
-     "es": "No fue paciente y la salsa empezó a quemarse."
     }
    ],
    "PRES": [
+    {
+     "pl": "Właśnie teraz zaczynam nową pracę.",
+     "en": "I am beginning my new job now.",
+     "es": "Estoy empezando un trabajo nuevo ahora.",
+     "fr": "En ce moment, je commence un nouveau travail."
+    },
     {
      "fr": "Aujourd'hui, son bateau commence une longue excursion.",
      "pl": "Dziś jego statek wyrusza w długi rejs.",
@@ -568,11 +618,6 @@
      "fr": "Pendant la nuit, l'eau dans la bouteille commence à geler.",
      "pl": "W nocy woda w butelce zaczyna zamarzać.",
      "es": "Durante la noche, el agua de la botella empieza a congelarse."
-    },
-    {
-     "fr": "Aujourd'hui, les règles sont différentes et le club commence un débat.",
-     "pl": "Dzisiaj zasady są inne, a klub zaczyna debatę.",
-     "es": "Hoy las reglas son diferentes, y el club empieza un debate."
     }
    ]
   }
@@ -580,74 +625,139 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "air": {
-    "pl": "powietrze",
-    "es": "aire",
-    "fr": "air"
+    "pl": "antena, powietrze",
+    "es": "emisión, aire",
+    "fr": "antenne, air"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "began": {
-    "pl": "zaczął",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać",
+    "es": "empezar",
+    "fr": "commencer"
    },
-   "bond": {
-    "pl": "więź",
-    "es": "vínculo",
-    "fr": "lien"
+   "begin": {
+    "pl": "zaczynać",
+    "es": "empezar",
+    "fr": "commencer"
+   },
+   "beginning": {
+    "pl": "zaczynać",
+    "es": "empezar",
+    "fr": "commencer"
+   },
+   "begun": {
+    "pl": "zaczynać",
+    "es": "empezar",
+    "fr": "commencer"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
    },
    "but": {
     "pl": "ale",
     "es": "pero",
     "fr": "mais"
    },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche, auto",
+    "fr": "voiture"
+   },
    "clara": {
     "pl": "Clara (imię)",
     "es": "Clara (nombre)",
     "fr": "Clara (prénom)"
    },
-   "create": {
-    "pl": "tworzyć",
-    "es": "crear",
-    "fr": "créer"
+   "coffee": {
+    "pl": "kawa",
+    "es": "café",
+    "fr": "café"
+   },
+   "course": {
+    "pl": "kurs",
+    "es": "curso",
+    "fr": "cours"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "fear": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "es": "miedo",
     "fr": "peur"
    },
    "felt": {
-    "pl": "poczuł",
-    "es": "sintió",
-    "fr": "se sentait"
+    "pl": "czuć, poczuć",
+    "es": "sentir, sentirse",
+    "fr": "sentir, se sentir"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
    },
    "fresh": {
-    "pl": "świeże",
+    "pl": "świeży",
     "es": "fresco",
     "fr": "frais"
    },
    "friends": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "es": "amigos",
     "fr": "amis"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
-   "group": {
-    "pl": "grupa",
-    "es": "grupo",
-    "fr": "groupe"
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -656,12 +766,12 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "hike": {
-    "pl": "wędrówka piesza",
-    "es": "caminata (por la montaña)",
+    "pl": "wędrówka, spacer górski",
+    "es": "excursión, caminata",
     "fr": "randonnée"
    },
    "i": {
@@ -669,120 +779,175 @@
     "es": "yo",
     "fr": "je"
    },
-   "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
    },
-   "laura": {
-    "pl": "Laura (imię)",
-    "es": "Laura (nombre)",
-    "fr": "Laura (prénom)"
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "job": {
+    "pl": "praca, zajęcie",
+    "es": "trabajo",
+    "fr": "travail"
    },
    "lessen": {
-    "pl": "słabnąć",
-    "es": "disminuir",
-    "fr": "diminuer"
+    "pl": "zmniejszać się, słabnąć",
+    "es": "disminuir, reducirse",
+    "fr": "diminuer, baisser"
    },
    "machines": {
     "pl": "maszyny",
     "es": "máquinas",
     "fr": "machines"
    },
+   "monday": {
+    "pl": "poniedziałek",
+    "es": "lunes",
+    "fr": "lundi"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "nine": {
+    "pl": "dziewięć",
+    "es": "nueve",
+    "fr": "neuf"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "once": {
-    "pl": "kiedyś",
-    "es": "una vez",
-    "fr": "autrefois"
-   },
-   "other": {
-    "pl": "inne",
-    "es": "otros",
-    "fr": "autres"
+    "pl": "raz, natychmiast",
+    "es": "una vez, enseguida",
+    "fr": "une fois, immédiatement"
    },
    "prince": {
     "pl": "książę",
     "es": "príncipe",
     "fr": "prince"
    },
+   "project": {
+    "pl": "projekt",
+    "es": "proyecto",
+    "fr": "projet"
+   },
    "repair": {
-    "pl": "naprawić",
-    "es": "reparar",
-    "fr": "réparer"
+    "pl": "naprawa, naprawiać",
+    "es": "reparación, reparar",
+    "fr": "réparation, réparer"
    },
    "saturday": {
     "pl": "sobota",
     "es": "sábado",
     "fr": "samedi"
    },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
    "seasickness": {
     "pl": "chorobę morską",
     "es": "mareo",
     "fr": "mal de mer"
    },
+   "september": {
+    "pl": "wrzesień",
+    "es": "septiembre",
+    "fr": "septembre"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
    "slight": {
-    "pl": "lekki",
-    "es": "leve",
-    "fr": "léger"
+    "pl": "niewielki, lekki",
+    "es": "ligero, leve",
+    "fr": "léger, faible"
    },
    "slowly": {
     "pl": "powoli",
-    "es": "lentamente",
+    "es": "lentamente, despacio",
     "fr": "lentement"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "speak": {
-    "pl": "mówić",
+    "pl": "mówić, rozmawiać",
     "es": "hablar",
     "fr": "parler"
    },
    "start": {
-    "pl": "zacząć",
-    "es": "empezar",
-    "fr": "commencer"
+    "pl": "zaczynać, zaczynać się",
+    "es": "empezar, comenzar",
+    "fr": "commencer, démarrer"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "though": {
-    "pl": "choć",
+    "pl": "chociaż, mimo że",
     "es": "aunque",
-    "fr": "bien que"
+    "fr": "bien que, pourtant"
    },
    "tired": {
-    "pl": "zmęczona",
-    "es": "cansada",
-    "fr": "fatiguée"
+    "pl": "zmęczony",
+    "es": "cansado",
+    "fr": "fatigué"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "two": {
     "pl": "dwa",
@@ -790,78 +955,144 @@
     "fr": "deux"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
-   "women": {
-    "pl": "kobiety",
-    "es": "mujeres",
-    "fr": "femmes"
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "agua": {
     "pl": "woda",
     "fr": "eau"
    },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
+   },
    "amistad": {
     "pl": "przyjaźń",
     "fr": "amitié"
    },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "años": {
-    "pl": "lata",
-    "fr": "ans"
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
    },
    "barco": {
-    "pl": "statek",
-    "fr": "bateau"
+    "pl": "statek, okręt",
+    "fr": "bateau, navire"
    },
    "botella": {
     "pl": "butelka",
     "fr": "bouteille"
    },
+   "café": {
+    "pl": "kawa",
+    "fr": "café"
+   },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
    },
    "club": {
     "pl": "klub",
     "fr": "club"
    },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "colegio": {
+    "pl": "szkoła",
+    "fr": "école, collège"
+   },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "congelarse": {
     "pl": "zamarzać",
     "fr": "geler"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "curso": {
+    "pl": "kurs, rok szkolny",
+    "fr": "cours"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "debate": {
-    "pl": "debat",
+    "pl": "debata, dyskusja",
     "fr": "débat"
    },
    "diferentes": {
@@ -873,76 +1104,140 @@
     "fr": "deux"
    },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empecé": {
+    "pl": "zaczynać",
+    "fr": "commencer"
    },
    "empezaba": {
-    "pl": "zaczynał",
-    "fr": "commençait"
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezado": {
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezando": {
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezar": {
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezaras": {
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezarás": {
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empezaríamos": {
+    "pl": "zaczynać",
+    "fr": "commencer"
    },
    "empezó": {
-    "pl": "zaczęła",
-    "fr": "a commencé"
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empieces": {
+    "pl": "zaczynać",
+    "fr": "commencer"
    },
    "empieza": {
-    "pl": "zaczyna",
-    "fr": "commence"
+    "pl": "zaczynać",
+    "fr": "commencer"
+   },
+   "empiezo": {
+    "pl": "zaczynać",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entraron": {
+    "pl": "wchodzić, wejść",
+    "fr": "entrer"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "excursión": {
     "pl": "wycieczka",
-    "fr": "excursion"
+    "fr": "excursion, sortie"
    },
    "fue": {
-    "pl": "był",
-    "fr": "fut"
-   },
-   "ganar": {
-    "pl": "wygrać",
-    "fr": "gagner"
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
    },
    "hablar": {
-    "pl": "mówić",
+    "pl": "mówić, rozmawiać",
     "fr": "parler"
    },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habéis": {
+    "pl": "mieć (wy, czas. posiłkowy)",
+    "fr": "avoir (vous, auxiliaire)"
+   },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hace": {
-    "pl": "robi",
-    "fr": "fait"
+    "pl": "robić, zrobić",
+    "fr": "faire"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "julie": {
     "pl": "Julie (imię)",
     "fr": "Julie (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "larga": {
     "pl": "długa",
     "fr": "longue"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "letra": {
-    "pl": "pismo",
-    "fr": "écriture"
+    "pl": "tekst (piosenki), litera",
+    "fr": "paroles, lettre"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
    },
    "lunes": {
     "pl": "poniedziałek",
@@ -953,222 +1248,310 @@
     "fr": "majuscule (letra mayúscula – lettre majuscule)"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
-   },
-   "muy": {
-    "pl": "bardzo",
-    "fr": "très"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
    "nombre": {
-    "pl": "imię",
-    "fr": "nom"
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
+   },
+   "nueve": {
+    "pl": "dziewięć",
+    "fr": "neuf"
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "paciente": {
-    "pl": "cierpliwy",
+    "pl": "pacjent",
     "fr": "patient"
    },
-   "porque": {
-    "pl": "ponieważ",
-    "fr": "parce que"
+   "película": {
+    "pl": "film",
+    "fr": "film"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "proyecto": {
+    "pl": "projekt",
+    "fr": "projet"
    },
    "príncipe": {
     "pl": "książę",
     "fr": "prince"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quemarse": {
-    "pl": "palić się",
-    "fr": "brûler (se quemar)"
+    "pl": "spalać, palić się",
+    "fr": "brûler"
    },
-   "quería": {
-    "pl": "chciał",
-    "fr": "voulait"
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "reglas": {
-    "pl": "zasady",
+    "pl": "zasady, reguły",
     "fr": "règles"
    },
-   "rápido": {
-    "pl": "szybko",
-    "fr": "vite"
-   },
    "salsa": {
-    "pl": "sos",
-    "fr": "sauce"
+    "pl": "salsa (taniec), sos",
+    "fr": "salsa (danse), sauce"
    },
    "seguida": {
-    "pl": "en seguida – natychmiast",
-    "fr": "en seguida – tout de suite"
+    "pl": "zaraz (en seguida)",
+    "fr": "tout de suite (en seguida)"
    },
-   "sobre": {
-    "pl": "o",
-    "fr": "sur"
+   "septiembre": {
+    "pl": "wrzesień",
+    "fr": "septembre"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
    },
    "son": {
-    "pl": "są",
-    "fr": "sont"
+    "pl": "być (są)",
+    "fr": "être (sont)"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
-   "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
    "ans": {
-    "pl": "lata",
+    "pl": "lata, lat",
     "es": "años"
    },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
+   "avez-vous": {
+    "pl": "mieć (wy)",
+    "es": "tener (ustedes)"
+   },
    "bateau": {
-    "pl": "statek",
-    "es": "barco"
+    "pl": "statek, łódź",
+    "es": "barco, bote"
    },
    "bouteille": {
     "pl": "butelka",
     "es": "botella"
    },
-   "brûler": {
-    "pl": "palić się",
-    "es": "quemarse"
-   },
    "c'est": {
-    "pl": "to jest",
-    "es": "es / esto es"
+    "pl": "to jest, to",
+    "es": "es, esto es"
+   },
+   "café": {
+    "pl": "kawa, kawiarnia",
+    "es": "café"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chant": {
-    "pl": "śpiew",
+    "pl": "śpiew, pieśń",
     "es": "canto"
    },
-   "club": {
-    "pl": "klub",
-    "es": "club"
-   },
    "commence": {
-    "pl": "zaczyna",
-    "es": "empieza"
+    "pl": "zaczynać",
+    "es": "empezar"
+   },
+   "commencer": {
+    "pl": "zaczynać",
+    "es": "empezar"
+   },
+   "commenceras": {
+    "pl": "zaczynać",
+    "es": "empezar"
+   },
+   "commencerions": {
+    "pl": "zaczynać",
+    "es": "empezar"
+   },
+   "commences": {
+    "pl": "zaczynać",
+    "es": "empezar"
    },
    "commencé": {
-    "pl": "zaczął",
-    "es": "empezado"
+    "pl": "zaczynać",
+    "es": "empezar"
    },
    "commença": {
-    "pl": "zaczęła",
-    "es": "empezó"
+    "pl": "zaczynać",
+    "es": "empezar"
    },
    "commençait": {
-    "pl": "zaczynała się",
-    "es": "empezaba"
+    "pl": "zaczynać",
+    "es": "empezar"
    },
    "content": {
     "pl": "zadowolony",
     "es": "contento"
    },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "deux": {
-    "pl": "dwa",
+    "pl": "dwa, dwie",
     "es": "dos"
    },
-   "différentes": {
-    "pl": "różne",
-    "es": "diferentes"
-   },
-   "débat": {
-    "pl": "debata / spór",
-    "es": "debate / disputa"
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "entrés": {
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
+   },
    "et": {
     "pl": "i",
     "es": "y"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
    },
    "excursion": {
     "pl": "wycieczka",
     "es": "excursión"
    },
    "faire": {
-    "pl": "zrobić",
+    "pl": "robić, zrobić",
     "es": "hacer"
    },
    "fantastique": {
     "pl": "fantastyczny",
     "es": "fantástico"
    },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
    "geler": {
-    "pl": "zamarzać",
-    "es": "congelarse, helarse"
+    "pl": "marznąć, zamarzać",
+    "es": "helar(se), congelar(se)"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'aurais": {
+    "pl": "mieć (ja, tryb warunkowy)",
+    "es": "haber (yo, condicional)"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
+   },
+   "journée": {
+    "pl": "dzień, doba",
+    "es": "día, jornada"
    },
    "julie": {
     "pl": "Julie (imię)",
@@ -1182,21 +1565,25 @@
     "pl": "woda",
     "es": "el agua"
    },
+   "l'école": {
+    "pl": "szkoła",
+    "es": "la escuela"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
-   },
-   "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lettre": {
-    "pl": "list",
-    "es": "carta"
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
    },
    "longue": {
     "pl": "długa",
@@ -1218,17 +1605,25 @@
     "pl": "mecz",
     "es": "partido"
    },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
    "monté": {
-    "pl": "złożyła, zamontowała (monter)",
-    "es": "subió (el volumen)"
+    "pl": "wejść, wspiąć się",
+    "es": "subir"
    },
    "musique": {
     "pl": "muzyka",
     "es": "música"
    },
-   "n'était": {
-    "pl": "nie był",
-    "es": "no era"
+   "neuf": {
+    "pl": "dziewięć; nowy",
+    "es": "nueve; nuevo"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
    },
    "nouveau": {
     "pl": "nowy",
@@ -1239,87 +1634,87 @@
     "es": "noche"
    },
    "par": {
-    "pl": "przez",
+    "pl": "przez, po",
     "es": "por"
    },
    "parler": {
-    "pl": "mówić",
+    "pl": "mówić, rozmawiać",
     "es": "hablar"
    },
-   "pas": {
-    "pl": "nie",
-    "es": "no"
-   },
-   "patiente": {
-    "pl": "cierpliwa",
-    "es": "paciente"
-   },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
    },
    "prince": {
     "pl": "książę",
     "es": "príncipe"
    },
+   "projet": {
+    "pl": "projekt",
+    "es": "proyecto"
+   },
    "prénom": {
     "pl": "imię",
-    "es": "nombre"
+    "es": "nombre (de pila)"
    },
    "puis": {
-    "pl": "potem",
-    "es": "luego"
+    "pl": "potem, następnie",
+    "es": "luego, después"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rugby": {
     "pl": "rugby",
     "es": "rugby"
    },
-   "règles": {
-    "pl": "zasady",
-    "es": "reglas"
-   },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
-   "sauce": {
-    "pl": "sos",
-    "es": "salsa"
+   "septembre": {
+    "pl": "wrzesień",
+    "es": "septiembre"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sont": {
-    "pl": "są",
-    "es": "son"
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -1328,15 +1723,19 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "valise": {
     "pl": "walizka",
@@ -1346,17 +1745,25 @@
     "pl": "piątek",
     "es": "viernes"
    },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche, carro"
+   },
    "vraiment": {
     "pl": "naprawdę",
-    "es": "de verdad"
+    "es": "de verdad, realmente"
    },
    "y": {
     "pl": "tam",
     "es": "allí"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1380,38 +1787,72 @@
    "am beginning": "en/tts/0b553a1e6eda.m4a",
    "are beginning": "en/tts/15b5ce48e568.m4a",
    "is beginning": "en/tts/bfc396a22330.m4a",
+   "When they came in, the film had begun.": "en/tts/669f9814f290.m4a",
+   "The prince began to speak.": "en/tts/34749cce49b9.m4a",
+   "The film was beginning when I arrived.": "en/tts/3b455b69c819.m4a",
+   "I began a new book yesterday.": "en/tts/294afc7a0479.m4a",
+   "Have you begun the project yet?": "en/tts/4753c5d8de1d.m4a",
+   "I begin the day with coffee.": "en/tts/6733a61b5c53.m4a",
+   "I am beginning my new job now.": "en/tts/ae6834efd585.m4a",
+   "She is going to begin a course on Monday.": "en/tts/bbc5209892fb.m4a",
+   "You will begin school in September.": "en/tts/02834fab4306.m4a",
+   "We would begin work at nine.": "en/tts/f0be7328ab82.m4a",
+   "I would have begun earlier if I had had a car.": "en/tts/86525f3069b5.m4a",
+   "I want you to start at once.": "en/tts/adb2f92b7714.m4a",
+   "I was glad that you started so soon.": "en/tts/defecafb8020.m4a",
    "Though he was tired, he began to repair the machines.": "en/tts/7af7147f8bfb.m4a",
    "On Saturday, the two friends began the hike in the fresh air.": "en/tts/5a030d6c6b25.m4a",
    "Clara felt a slight seasickness, but her fear began to lessen slowly.": "en/tts/bae72ca83fc5.m4a",
-   "Slowly, Laura began to create a bond with the other women in the group.": "en/tts/195264d3a0b4.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "air": "en/tts/813a9d39446d.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
-   "bond": "en/tts/1071a2e880f5.m4a",
+   "beginning": "en/tts/711f3afeb270.m4a",
+   "begun": "en/tts/b73bcb82f731.m4a",
+   "book": "en/tts/a63977104f80.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
    "clara": "en/tts/b69dcc121c69.m4a",
-   "create": "en/tts/b0c8a42b149c.m4a",
+   "coffee": "en/tts/4d8a5f9d49c7.m4a",
+   "course": "en/tts/2b3c7c8cb3f8.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
    "fear": "en/tts/52aa222fc442.m4a",
    "felt": "en/tts/365c5fde9977.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
    "fresh": "en/tts/0b4723169924.m4a",
    "friends": "en/tts/791455aa44a3.m4a",
    "glad": "en/tts/d7882e32f52e.m4a",
-   "group": "en/tts/269254f74057.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "hike": "en/tts/a423506f8832.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
-   "laura": "en/tts/f619e1fb7f33.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "job": "en/tts/6a6d123677f0.m4a",
    "lessen": "en/tts/130079e9adeb.m4a",
    "machines": "en/tts/abf25461e18e.m4a",
+   "monday": "en/tts/8e9d7bf30d15.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "nine": "en/tts/e979925a008c.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "once": "en/tts/7e5b0fc03142.m4a",
-   "other": "en/tts/d0cb9e3894fe.m4a",
    "prince": "en/tts/417569d22067.m4a",
+   "project": "en/tts/813eb9bd90e3.m4a",
    "repair": "en/tts/a143e9708422.m4a",
    "saturday": "en/tts/b048a2e59141.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
    "seasickness": "en/tts/eebbeb048ce9.m4a",
+   "september": "en/tts/7a711139db14.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "slight": "en/tts/c2a420a0ad95.m4a",
    "slowly": "en/tts/958c8f9a043c.m4a",
    "so": "en/tts/eea444251607.m4a",
@@ -1421,18 +1862,22 @@
    "started": "en/tts/b97c192dbdc5.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
    "though": "en/tts/0374c2ec7661.m4a",
    "tired": "en/tts/3c1c594b57fe.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "two": "en/tts/b2b71eec9223.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
    "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
-   "women": "en/tts/01fb9780d951.m4a",
-   "you": "en/tts/4527f17f8347.m4a",
-   "The prince began to speak.": "en/tts/34749cce49b9.m4a",
-   "I want you to start at once.": "en/tts/adb2f92b7714.m4a",
-   "I was glad that you started so soon.": "en/tts/defecafb8020.m4a"
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "empezar": "es/tts/098788027245.m4a",
@@ -1501,74 +1946,104 @@
    "empezáramos": "es/tts/912d20ee14c5.m4a",
    "empezarais": "es/tts/4d9813dcf634.m4a",
    "empezaran": "es/tts/07da55f29d89.m4a",
+   "Cuando entraron, la película ya había empezado.": "es/tts/6677accb65e5.m4a",
+   "El príncipe empezó a hablar.": "es/tts/e946ee5ebcdb.m4a",
+   "La película empezaba cuando llegué.": "es/tts/d610f98a4736.m4a",
+   "Empecé un libro nuevo ayer.": "es/tts/5d066009c9be.m4a",
+   "¿Ya habéis empezado el proyecto?": "es/tts/898db3750cd9.m4a",
+   "Empiezo el día con café.": "es/tts/b0d9cf750cf3.m4a",
+   "Estoy empezando un trabajo nuevo ahora.": "es/tts/6f4668be5d17.m4a",
+   "Va a empezar un curso el lunes.": "es/tts/ee7d458ae323.m4a",
+   "Empezarás el colegio en septiembre.": "es/tts/961fe39a7812.m4a",
+   "Empezaríamos el trabajo a las nueve.": "es/tts/52e66d45fa23.m4a",
+   "Habría empezado antes si hubiera tenido coche.": "es/tts/25f39451ed34.m4a",
+   "Quiero que empieces en seguida.": "es/tts/a604773e12a7.m4a",
+   "Me alegré de que empezaras tan pronto.": "es/tts/ca0a83975df5.m4a",
    "Había una carta que empezaba con la letra mayúscula de su nombre.": "es/tts/858caea87a31.m4a",
    "El lunes, Julie empezó un trabajo nuevo.": "es/tts/f35b70076ed6.m4a",
    "No fue paciente y la salsa empezó a quemarse.": "es/tts/e4bb7f8d33b7.m4a",
    "La amistad empezó hace dos años con una carta.": "es/tts/d048e7549303.m4a",
-   "Empezó muy rápido, sobre todo porque quería ganar.": "es/tts/bc0816f48d0b.m4a",
    "Hoy su barco empieza una excursión larga.": "es/tts/46fe850e9ae1.m4a",
    "Hoy las reglas son diferentes, y el club empieza un debate.": "es/tts/53a56bdfbd3f.m4a",
    "Durante la noche, el agua de la botella empieza a congelarse.": "es/tts/abd505e76b17.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
    "amistad": "es/tts/18b2c782fc29.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "años": "es/tts/9195655a0e38.m4a",
    "barco": "es/tts/3aa208814c11.m4a",
    "botella": "es/tts/261e256c5b3e.m4a",
+   "café": "es/tts/9157448a2eae.m4a",
    "carta": "es/tts/52fe2f71dcca.m4a",
    "club": "es/tts/645d03a0e7ff.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "colegio": "es/tts/c2798ad9ff6e.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "congelarse": "es/tts/76336c36f41d.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "curso": "es/tts/d3536afc6d6a.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "debate": "es/tts/4ed5d9173a76.m4a",
    "diferentes": "es/tts/80f3ea888916.m4a",
    "dos": "es/tts/b496f8c2f023.m4a",
    "durante": "es/tts/6b99a8aa204c.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "empezado": "es/tts/61e470917172.m4a",
+   "empezando": "es/tts/15a0d0a61822.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "entraron": "es/tts/50c363f16a5d.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
    "excursión": "es/tts/62e8e4f334a4.m4a",
    "fue": "es/tts/17e5466a5aef.m4a",
-   "ganar": "es/tts/763878710fef.m4a",
    "hablar": "es/tts/3e50f6649d00.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habéis": "es/tts/602576a01096.m4a",
    "había": "es/tts/4c0b601de720.m4a",
    "hace": "es/tts/c39b7f85e49f.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
    "julie": "es/tts/3982a24319c3.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "larga": "es/tts/deffc51e5afb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "letra": "es/tts/34e0ec083404.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
    "lunes": "es/tts/10081070029b.m4a",
    "mayúscula": "es/tts/30252b224c9d.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
-   "muy": "es/tts/14510ea18f9b.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "nombre": "es/tts/a38aa7aff036.m4a",
+   "nueve": "es/tts/a8ee591777c4.m4a",
    "nuevo": "es/tts/9251f177f693.m4a",
    "paciente": "es/tts/4646600f804f.m4a",
-   "porque": "es/tts/06cb5908915f.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
+   "proyecto": "es/tts/380605b0c4e0.m4a",
    "príncipe": "es/tts/e67c2625db0b.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quemarse": "es/tts/7124cd8f49a7.m4a",
-   "quería": "es/tts/419192c4f40e.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "reglas": "es/tts/7a31cc9a7af7.m4a",
-   "rápido": "es/tts/ec79abfa4f44.m4a",
    "salsa": "es/tts/2f9d155f4192.m4a",
    "seguida": "es/tts/5bd6b57bb926.m4a",
-   "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "septiembre": "es/tts/a24238844605.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
    "son": "es/tts/77b8b361c5b4.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "tan": "es/tts/f506768dafb9.m4a",
-   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
-   "El príncipe empezó a hablar.": "es/tts/e946ee5ebcdb.m4a",
-   "Quiero que empieces en seguida.": "es/tts/a604773e12a7.m4a",
-   "Me alegré de que empezaras tan pronto.": "es/tts/ca0a83975df5.m4a"
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "commencer": "fr/tts/855219b95354.m4a",
@@ -1633,56 +2108,119 @@
    "ayons commencé": "fr/tts/4a04530f3dfd.m4a",
    "ayez commencé": "fr/tts/dc7961ae483d.m4a",
    "aient commencé": "fr/tts/4cf97ae47eea.m4a",
+   "Quand ils sont entrés, le film avait déjà commencé.": "fr/tts/875bf6e6f69b.m4a",
+   "Le prince commença à parler.": "fr/tts/6e1bc32a7c1a.m4a",
+   "Le film commençait quand je suis arrivé.": "fr/tts/85a122fc075e.m4a",
+   "J'ai commencé un nouveau livre hier.": "fr/tts/54f92ba7fd4e.m4a",
+   "Avez-vous déjà commencé le projet ?": "fr/tts/c9762d271d79.m4a",
+   "Je commence la journée avec un café.": "fr/tts/539fd6445b01.m4a",
+   "En ce moment, je commence un nouveau travail.": "fr/tts/467412ca26fc.m4a",
+   "Elle va commencer un cours lundi.": "fr/tts/55000dac36e9.m4a",
+   "Tu commenceras l'école en septembre.": "fr/tts/9a1e02a27491.m4a",
+   "Nous commencerions le travail à neuf heures.": "fr/tts/b085e8e8e853.m4a",
+   "J'aurais commencé plus tôt si j'avais eu une voiture.": "fr/tts/ad3e37b4a71a.m4a",
+   "Je veux que tu commences tout de suite.": "fr/tts/8665448ca4b6.m4a",
+   "Je suis content que tu aies commencé si tôt.": "fr/tts/ac030b051ca7.m4a",
    "La lettre commençait par la majuscule de son prénom.": "fr/tts/a1818a8769f5.m4a",
    "Lundi, Julie a commencé un nouveau travail.": "fr/tts/6af7292d719b.m4a",
    "Puis il a monté la musique et a commencé le chant.": "fr/tts/232503f757ce.m4a",
    "Vendredi soir, Marta a commencé à faire sa valise.": "fr/tts/69208f0e36b9.m4a",
+   "L'amitié a commencé il y a deux ans avec une lettre.": "fr/tts/ef3511586448.m4a",
    "Aujourd'hui, son bateau commence une longue excursion.": "fr/tts/293d92c45e1d.m4a",
    "Le match de rugby commence et c'est vraiment fantastique.": "fr/tts/7dd89736e010.m4a",
    "Pendant la nuit, l'eau dans la bouteille commence à geler.": "fr/tts/c02db9a6d82f.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
    "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avez-vous": "fr/tts/551509fc5074.m4a",
    "bateau": "fr/tts/7a3a913f01fe.m4a",
    "bouteille": "fr/tts/77badd5dfdb0.m4a",
    "c'est": "fr/tts/4e62205f1b98.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
    "chant": "fr/tts/c909a740e2b8.m4a",
    "commencé": "fr/tts/de041e65c615.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "entrés": "fr/tts/6d9ab3e66d93.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
    "excursion": "fr/tts/8b5441e0e42d.m4a",
    "faire": "fr/tts/7f4831386793.m4a",
    "fantastique": "fr/tts/d25de6c61d8e.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
    "geler": "fr/tts/39d3857cc6ff.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'aurais": "fr/tts/8eecf43c5975.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
    "julie": "fr/tts/b69f1a456b12.m4a",
+   "l'amitié": "fr/tts/074a588563c3.m4a",
    "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "l'école": "fr/tts/4af104fe575d.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "lettre": "fr/tts/a4546c00b942.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
    "longue": "fr/tts/283886a73d5e.m4a",
    "lundi": "fr/tts/3a7d0c525e2e.m4a",
    "majuscule": "fr/tts/25c5fe286549.m4a",
    "marta": "fr/tts/a520a086fe27.m4a",
    "match": "fr/tts/92886adfd17b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "monté": "fr/tts/925d7e046d50.m4a",
    "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "neuf": "fr/tts/597b28a8a542.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "nouveau": "fr/tts/1b05d3361211.m4a",
    "nuit": "fr/tts/b49670cdb4d4.m4a",
    "par": "fr/tts/654b07c9444f.m4a",
+   "parler": "fr/tts/f4f8a7f1aa2b.m4a",
    "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "prince": "fr/tts/a89821099ca9.m4a",
+   "projet": "fr/tts/dc8dfdd60b86.m4a",
    "prénom": "fr/tts/a14f87f4a707.m4a",
    "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "rugby": "fr/tts/89467cd2b77b.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
+   "septembre": "fr/tts/bb72b04ffd51.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "sont": "fr/tts/e93474af4de4.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "suite": "fr/tts/2d33b7180149.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
    "valise": "fr/tts/9ddd6163fd52.m4a",
    "vendredi": "fr/tts/94ad9c272949.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
    "vraiment": "fr/tts/e5e121ed5230.m4a",
+   "y": "fr/tts/fba3fe4f5941.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

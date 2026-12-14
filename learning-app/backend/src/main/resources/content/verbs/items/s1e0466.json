@@ -411,7 +411,7 @@
  },
  "examples": {
   "PQP": {
-   "pl": "Zapytali pokazali już mieszkanie, zanim przyjechaliśmy.",
+   "pl": "Pokazali już mieszkanie, zanim przyjechaliśmy.",
    "en": "They had shown the flat before we arrived.",
    "es": "Ya habían mostrado el piso cuando llegamos.",
    "fr": "Ils avaient montré l'appartement quand nous sommes arrivés."
@@ -452,6 +452,12 @@
    "es": "Estás mostrando tu teléfono nuevo.",
    "fr": "Tu montres ton nouveau téléphone en ce moment."
   },
+  "NEAR": {
+   "pl": "Mama zaraz pokaże zdjęcia z wakacji.",
+   "en": "Mum is going to show the holiday photos.",
+   "es": "Mamá va a mostrar las fotos de las vacaciones.",
+   "fr": "Maman va montrer les photos des vacances."
+  },
   "FUT": {
    "pl": "Pokażesz mi jutro stare miasto?",
    "en": "Will you show me the old town tomorrow?",
@@ -466,15 +472,21 @@
   },
   "COND2": {
    "pl": "Pokazalibyśmy wam ogród, ale było ciemno.",
-   "en": "We would have shown you the garden.",
-   "es": "Os habríamos mostrado el jardín.",
-   "fr": "Nous vous aurions montré le jardin."
+   "en": "We would have shown you the garden, but it was dark.",
+   "es": "Os habríamos mostrado el jardín, pero estaba oscuro.",
+   "fr": "Nous vous aurions montré le jardin, mais il faisait noir."
   },
   "SUBJ": {
    "pl": "Chcę, żebyś pokazał mi swoje miasto.",
    "en": "I want you to show me your city.",
    "es": "Quiero que me muestres tu ciudad.",
    "fr": "Je veux que tu me montres ta ville."
+  },
+  "SUBJ2": {
+   "pl": "Wątpię, żeby mi pokazała te zdjęcia.",
+   "en": "I doubt that she showed me these photos.",
+   "es": "Dudo que me mostrara esas fotos.",
+   "fr": "Je doute qu'elle ait montré ces photos."
   }
  },
  "more": {
@@ -670,9 +682,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -685,39 +697,44 @@
     "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "asked": {
-    "pl": "poprosił",
-    "es": "pidió",
-    "fr": "a demandé"
+    "pl": "prosić, pytać",
+    "es": "pedir, preguntar",
+    "fr": "demander"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "better": {
-    "pl": "lepiej",
+    "pl": "lepszy, lepiej",
     "es": "mejor",
-    "fr": "mieux"
+    "fr": "meilleur, mieux"
    },
    "boss": {
-    "pl": "szef",
-    "es": "jefe",
-    "fr": "chef"
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
    },
    "castle": {
     "pl": "zamek",
@@ -741,8 +758,13 @@
    },
    "computer": {
     "pl": "komputer",
-    "es": "ordenador",
+    "es": "ordenador, computadora",
     "fr": "ordinateur"
+   },
+   "dark": {
+    "pl": "ciemny, ciemna",
+    "es": "oscuro, oscura",
+    "fr": "sombre, foncé"
    },
    "day": {
     "pl": "dzień",
@@ -750,14 +772,19 @@
     "fr": "jour"
    },
    "design": {
-    "pl": "projekt; projektowanie",
+    "pl": "projekt, wzór",
     "es": "diseño",
-    "fr": "design"
+    "fr": "design, conception"
    },
    "desk": {
-    "pl": "biurko",
-    "es": "escritorio",
-    "fr": "bureau"
+    "pl": "biurko, ławka",
+    "es": "escritorio, pupitre",
+    "fr": "bureau, pupitre"
+   },
+   "doubt": {
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda",
+    "fr": "douter, doute"
    },
    "exactly": {
     "pl": "dokładnie",
@@ -765,39 +792,44 @@
     "fr": "exactement"
    },
    "felt": {
-    "pl": "poczuł",
-    "es": "sintió",
-    "fr": "se sentait"
+    "pl": "czuć, poczuć",
+    "es": "sentir, sentirse",
+    "fr": "sentir, se sentir"
    },
    "flat": {
-    "pl": "mieszkanie",
-    "es": "piso",
-    "fr": "appartement"
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "garden": {
     "pl": "ogród",
     "es": "jardín",
     "fr": "jardin"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "grandpa": {
     "pl": "dziadek",
     "es": "abuelo",
-    "fr": "grand-père"
+    "fr": "papi, grand-père"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -806,33 +838,33 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "hill": {
-    "pl": "wzgórzu",
+    "pl": "wzgórze",
     "es": "colina",
     "fr": "colline"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "holiday": {
-    "pl": "wakacje",
-    "es": "vacaciones",
-    "fr": "vacances"
+    "pl": "wakacje, urlop, święto",
+    "es": "vacaciones, fiesta",
+    "fr": "vacances, fête"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "hotel": {
     "pl": "hotel",
@@ -850,47 +882,62 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "king": {
     "pl": "król",
     "es": "rey",
     "fr": "roi"
    },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
    "lady": {
-    "pl": "pani",
-    "es": "señora",
-    "fr": "dame"
+    "pl": "pani, dama",
+    "es": "señora, dama",
+    "fr": "dame, madame"
    },
    "map": {
     "pl": "mapa",
     "es": "mapa",
-    "fr": "carte"
+    "fr": "carte, plan"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "mr": {
     "pl": "pan (tytuł)",
-    "es": "señor",
-    "fr": "monsieur (M.)"
+    "es": "señor (sr.)",
+    "fr": "monsieur (m.)"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
@@ -905,24 +952,24 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "phone": {
     "pl": "telefon",
@@ -930,7 +977,7 @@
     "fr": "téléphone"
    },
    "photos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "es": "fotos",
     "fr": "photos"
    },
@@ -950,9 +997,9 @@
     "fr": "projet"
    },
    "quiet": {
-    "pl": "cichy",
-    "es": "tranquilo",
-    "fr": "calme"
+    "pl": "cichy, spokojny",
+    "es": "tranquilo, silencioso",
+    "fr": "calme, silencieux"
    },
    "rich": {
     "pl": "bogaty",
@@ -960,14 +1007,19 @@
     "fr": "riche"
    },
    "ring": {
-    "pl": "pierścionek",
-    "es": "anillo",
-    "fr": "ring (de boxe)"
+    "pl": "dzwonić, dzwonić (dzwonek)",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "road": {
-    "pl": "droga",
-    "es": "carretera",
-    "fr": "route"
+    "pl": "droga, szosa",
+    "es": "carretera, camino",
+    "fr": "route, chemin"
+   },
+   "rome": {
+    "pl": "Rzym (miasto)",
+    "es": "Roma (ciudad)",
+    "fr": "Rome (ville)"
    },
    "school": {
     "pl": "szkoła",
@@ -984,34 +1036,39 @@
     "es": "vendedor",
     "fr": "vendeur"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
    "show": {
-    "pl": "pokazać",
+    "pl": "pokazywać",
     "es": "mostrar",
-    "fr": "spectacle"
+    "fr": "montrer"
    },
    "showed": {
-    "pl": "pokazał",
-    "es": "mostró",
-    "fr": "a montré"
+    "pl": "pokazywać",
+    "es": "mostrar",
+    "fr": "montrer"
    },
    "showing": {
-    "pl": "wskazująca",
-    "es": "que indicaba",
-    "fr": "indiquant"
+    "pl": "pokazywać",
+    "es": "mostrar",
+    "fr": "montrer"
    },
    "shown": {
-    "pl": "pokazał",
-    "es": "mostrado",
-    "fr": "montré (had shown)"
+    "pl": "pokazywać",
+    "es": "mostrar",
+    "fr": "montrer"
    },
    "shows": {
-    "pl": "pokazuje",
-    "es": "muestra",
-    "fr": "montre"
+    "pl": "pokazywać",
+    "es": "mostrar",
+    "fr": "montrer"
    },
    "simple": {
-    "pl": "prosty",
-    "es": "sencillo",
+    "pl": "prosty, prosty (w formie żeńskiej: prosta)",
+    "es": "sencillo, simple",
     "fr": "simple"
    },
    "small": {
@@ -1024,23 +1081,38 @@
     "es": "calle",
     "fr": "rue"
    },
+   "sword": {
+    "pl": "miecz",
+    "es": "espada",
+    "fr": "épée"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "these": {
+    "pl": "te",
+    "es": "estos, estas",
+    "fr": "ces"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -1055,12 +1127,12 @@
     "fr": "demain"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
@@ -1070,19 +1142,24 @@
     "fr": "violon"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "warm": {
     "pl": "ciepły",
-    "es": "cálido",
+    "es": "cálido, caliente",
     "fr": "chaud"
    },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
    "way": {
-    "pl": "sposób",
-    "es": "manera",
-    "fr": "manière"
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
    },
    "we": {
     "pl": "my",
@@ -1090,9 +1167,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -1100,14 +1177,14 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1115,20 +1192,20 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abuela": {
     "pl": "babcia",
@@ -1139,47 +1216,47 @@
     "fr": "grand-père"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "altos": {
-    "pl": "wysokie",
-    "fr": "hauts, grands"
+    "pl": "wysocy, wysokie",
+    "fr": "grands, hauts"
    },
    "amabilidad": {
-    "pl": "życzliwość",
-    "fr": "gentillesse"
+    "pl": "uprzejmość, życzliwość",
+    "fr": "amabilité, gentillesse"
    },
    "anillo": {
-    "pl": "pierścionek",
-    "fr": "bague"
+    "pl": "pierścień",
+    "fr": "bague, anneau"
    },
    "antiguo": {
-    "pl": "stary",
-    "fr": "ancien"
+    "pl": "stary, dawny, starożytny",
+    "fr": "ancien, vieux"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "bonito": {
-    "pl": "ładny",
-    "fr": "beau"
+    "pl": "ładny, piękny",
+    "fr": "joli, beau"
    },
    "caballero": {
-    "pl": "dżentelmen",
-    "fr": "gentleman"
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
    },
    "camino": {
-    "pl": "droga",
-    "fr": "chemin"
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
    },
    "campo": {
-    "pl": "boisko",
-    "fr": "terrain"
+    "pl": "pole, wieś",
+    "fr": "champ, campagne"
    },
    "carretera": {
-    "pl": "droga",
+    "pl": "droga, szosa",
     "fr": "route"
    },
    "casa": {
@@ -1195,20 +1272,20 @@
     "fr": "château"
    },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "ciudad": {
     "pl": "miasto",
     "fr": "ville"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cálido": {
     "pl": "ciepły",
@@ -1219,16 +1296,20 @@
     "fr": "Daniel (prénom)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "diario": {
-    "pl": "codzienny",
-    "fr": "quotidien"
+    "pl": "codzienny, dzienny",
+    "fr": "quotidien, journalier"
+   },
+   "dudo": {
+    "pl": "wątpić, wątpić w coś",
+    "fr": "douter"
    },
    "dueño": {
     "pl": "właściciel",
@@ -1236,34 +1317,50 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
    },
    "entrenador": {
     "pl": "trener",
     "fr": "entraîneur"
    },
+   "esas": {
+    "pl": "te (rodz. żeński, l. mn.)",
+    "fr": "ces (féminin pluriel)"
+   },
    "escritorio": {
     "pl": "biurko",
-    "fr": "bureau (meuble)"
+    "fr": "bureau"
+   },
+   "espada": {
+    "pl": "miecz",
+    "fr": "épée"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "exactamente": {
     "pl": "dokładnie",
     "fr": "exactement"
    },
    "fotos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "fr": "photos"
    },
    "girasoles": {
@@ -1271,23 +1368,23 @@
     "fr": "tournesols"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "hotel": {
@@ -1295,7 +1392,7 @@
     "fr": "hôtel"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "infancia": {
@@ -1307,71 +1404,111 @@
     "fr": "jardin"
    },
    "jefe": {
-    "pl": "szef",
-    "fr": "chef"
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
    },
    "juventud": {
     "pl": "młodość",
     "fr": "jeunesse"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
    },
    "mar": {
     "pl": "morze",
     "fr": "mer"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mis": {
-    "pl": "moi",
+    "pl": "moje, moi (zaimek dzierż.)",
     "fr": "mes"
    },
    "misma": {
-    "pl": "ta sama",
-    "fr": "même"
+    "pl": "sama",
+    "fr": "même (elle-même)"
    },
    "mostraba": {
-    "pl": "pokazywała",
-    "fr": "montrait"
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostrabais": {
+    "pl": "pokazywać",
+    "fr": "montrer"
    },
    "mostrado": {
-    "pl": "pokazał (mostrar – imiesłów)",
-    "fr": "montré (participe passé de mostrar)"
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostrando": {
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostrar": {
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostrara": {
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostrarás": {
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "mostraríais": {
+    "pl": "pokazywać",
+    "fr": "montrer"
    },
    "mostró": {
-    "pl": "pokazał",
-    "fr": "a montré"
+    "pl": "pokazywać",
+    "fr": "montrer"
    },
    "muestra": {
-    "pl": "pokazuje",
-    "fr": "montre"
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "muestres": {
+    "pl": "pokazywać",
+    "fr": "montrer"
+   },
+   "muestro": {
+    "pl": "pokazywać",
+    "fr": "montrer"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nuestro": {
@@ -1379,44 +1516,60 @@
     "fr": "notre"
    },
    "nueva": {
-    "pl": "nowa",
-    "fr": "nouvelle"
+    "pl": "nowa, nowy",
+    "fr": "nouveau, nouvelle"
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "ordenador": {
     "pl": "komputer",
     "fr": "ordinateur"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "oscuro": {
+    "pl": "ciemny",
+    "fr": "sombre, foncé"
+   },
    "pequeño": {
     "pl": "mały",
     "fr": "petit"
    },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
    "piso": {
-    "pl": "mieszkanie",
-    "fr": "appartement"
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
    },
    "plan": {
     "pl": "plan",
-    "fr": "plan"
+    "fr": "plan, projet"
    },
    "plano": {
-    "pl": "plan (miasta)",
-    "fr": "plan (de la ville)"
+    "pl": "plan, mapa",
+    "fr": "plan"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "proyecto": {
     "pl": "projekt",
     "fr": "projet"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "rey": {
     "pl": "król",
@@ -1426,21 +1579,25 @@
     "pl": "bogaty",
     "fr": "riche"
    },
+   "roma": {
+    "pl": "Rzym (miasto)",
+    "fr": "Rome (ville)"
+   },
    "señora": {
-    "pl": "pani",
-    "fr": "dame"
+    "pl": "pani, kobieta",
+    "fr": "dame, madame"
    },
    "siempre": {
     "pl": "zawsze",
     "fr": "toujours"
    },
    "simple": {
-    "pl": "prosty",
+    "pl": "prosty, zwykły",
     "fr": "simple"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "teléfono": {
     "pl": "telefon",
@@ -1451,27 +1608,31 @@
     "fr": "Tom (prénom)"
    },
    "tranquila": {
-    "pl": "spokojna",
-    "fr": "calme"
+    "pl": "spokojna, cicha",
+    "fr": "tranquille, calme"
    },
    "trató": {
-    "pl": "potraktował",
-    "fr": "a traité"
+    "pl": "traktować, obchodzić się",
+    "fr": "traiter"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vacaciones": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "fr": "vacances"
    },
    "vendedor": {
@@ -1479,89 +1640,105 @@
     "fr": "vendeur"
    },
    "viejo": {
-    "pl": "stary",
-    "fr": "vieux"
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
+   },
+   "vuestras": {
+    "pl": "wasze",
+    "fr": "vos, vos (fem. l.mn.)"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "aller": {
-    "pl": "pójść",
+    "pl": "iść, jechać",
     "es": "ir"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bague": {
     "pl": "pierścionek",
     "es": "anillo"
    },
    "bureau": {
-    "pl": "biuro",
-    "es": "oficina"
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
    },
    "calme": {
-    "pl": "spokojny",
-    "es": "tranquilo"
+    "pl": "spokojny, cichy",
+    "es": "tranquilo, tranquila"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "estos, estas"
    },
    "champ": {
     "pl": "pole",
     "es": "campo"
    },
    "chaude": {
-    "pl": "ciepła",
-    "es": "caliente"
+    "pl": "ciepły, gorący",
+    "es": "caliente, caliente (fem.)"
    },
    "chef": {
-    "pl": "szef",
+    "pl": "szef, przywódca",
     "es": "jefe"
    },
    "chemin": {
-    "pl": "droga",
+    "pl": "droga, ścieżka",
     "es": "camino"
    },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
    "chez": {
-    "pl": "u",
+    "pl": "u, w domu",
     "es": "en casa de"
    },
    "château": {
@@ -1573,24 +1750,32 @@
     "es": "cocinar"
    },
    "d'enfance": {
-    "pl": "z dzieciństwa",
+    "pl": "dzieciństwa (z dzieciństwa)",
     "es": "de la infancia"
    },
    "d'une": {
-    "pl": "o jakiejś",
+    "pl": "z jakiejś (jednej)",
     "es": "de una"
    },
    "dame": {
-    "pl": "pani",
-    "es": "señora"
+    "pl": "dama, pani",
+    "es": "dama, señora"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "doute": {
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda"
    },
    "déjà": {
     "pl": "już",
@@ -1601,7 +1786,7 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "et": {
@@ -1609,8 +1794,12 @@
     "es": "y"
    },
    "exactement": {
-    "pl": "dokładnie",
+    "pl": "dokładnie, właśnie",
     "es": "exactamente"
+   },
+   "faisait": {
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "fenêtre": {
     "pl": "okno",
@@ -1621,12 +1810,12 @@
     "es": "abuelo"
    },
    "grande": {
-    "pl": "wielka",
+    "pl": "duża, wielka",
     "es": "grande"
    },
    "grands": {
-    "pl": "duże",
-    "es": "grandes"
+    "pl": "duzi, wielcy, wysocy",
+    "es": "grandes, altos"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1653,59 +1842,71 @@
     "es": "yo"
    },
    "jolie": {
-    "pl": "ładna",
-    "es": "bonita"
+    "pl": "ładna, piękna",
+    "es": "bonita, linda"
    },
    "l'appartement": {
-    "pl": "mieszkanie",
-    "es": "el piso"
+    "pl": "mieszkanie, apartament",
+    "es": "el apartamento, el piso"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
    },
    "mamie": {
     "pl": "babcia",
-    "es": "abuela"
+    "es": "abuelita, abuela"
    },
    "manière": {
-    "pl": "sposób",
-    "es": "manera"
+    "pl": "sposób, maniera",
+    "es": "manera, modo"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "mer": {
     "pl": "morze",
     "es": "mar"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
    },
    "moi": {
-    "pl": "mnie",
-    "es": "mí"
+    "pl": "ja, mnie",
+    "es": "mí, yo"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -1713,28 +1914,48 @@
     "es": "mi"
    },
    "montra": {
-    "pl": "pokazał",
-    "es": "mostró"
+    "pl": "pokazywać",
+    "es": "mostrar"
    },
    "montrait": {
-    "pl": "okazywał",
-    "es": "mostraba"
+    "pl": "pokazywać",
+    "es": "mostrar"
    },
    "montre": {
-    "pl": "pokazuje",
-    "es": "muestra"
+    "pl": "pokazywać",
+    "es": "mostrar"
+   },
+   "montrer": {
+    "pl": "pokazywać",
+    "es": "mostrar"
+   },
+   "montreras-tu": {
+    "pl": "pokazywać (ty)",
+    "es": "mostrar (tú)"
+   },
+   "montreriez-vous": {
+    "pl": "pokazywać (wy)",
+    "es": "mostrar (ustedes)"
    },
    "montres": {
-    "pl": "zegarki",
-    "es": "relojes"
+    "pl": "pokazywać",
+    "es": "mostrar"
+   },
+   "montriez": {
+    "pl": "pokazywać",
+    "es": "mostrar"
    },
    "montré": {
-    "pl": "pokazał",
-    "es": "mostró"
+    "pl": "pokazywać",
+    "es": "mostrar"
    },
    "neuve": {
-    "pl": "nowa",
-    "es": "nueva"
+    "pl": "nowy, nowa",
+    "es": "nuevo, nueva"
+   },
+   "noir": {
+    "pl": "czarny, ciemny",
+    "es": "negro, oscuro"
    },
    "notre": {
     "pl": "nasz",
@@ -1750,10 +1971,10 @@
    },
    "ordinateur": {
     "pl": "komputer",
-    "es": "ordenador"
+    "es": "ordenador, computadora"
    },
    "petit": {
-    "pl": "mały",
+    "pl": "mały, niewielki",
     "es": "pequeño"
    },
    "photos": {
@@ -1761,55 +1982,63 @@
     "es": "fotos"
    },
    "plan": {
-    "pl": "plan",
-    "es": "plan"
+    "pl": "plan, mapa",
+    "es": "plan, plano"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "projet": {
     "pl": "projekt",
     "es": "proyecto"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "riche": {
-    "pl": "bogaty",
-    "es": "rico"
+    "pl": "bogaty, zamożny",
+    "es": "rico, adinerado"
    },
    "roi": {
     "pl": "król",
     "es": "rey"
    },
+   "rome": {
+    "pl": "Rzym (miasto)",
+    "es": "Roma (ciudad)"
+   },
    "route": {
-    "pl": "droga",
-    "es": "carretera"
+    "pl": "droga, trasa",
+    "es": "camino, carretera"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
     "es": "tu"
    },
    "tom": {
@@ -1817,11 +2046,11 @@
     "es": "Tom (nombre)"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tournesols": {
@@ -1837,15 +2066,19 @@
     "es": "teléfono"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "vacances": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "es": "vacaciones"
    },
    "vendeur": {
@@ -1853,8 +2086,12 @@
     "es": "vendedor"
    },
    "vers": {
-    "pl": "w stronę",
-    "es": "hacia"
+    "pl": "do, w stronę",
+    "es": "hacia, a"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vieille": {
     "pl": "stara",
@@ -1864,13 +2101,21 @@
     "pl": "miasto",
     "es": "ciudad"
    },
+   "vos": {
+    "pl": "wasze, twoje (grzecznościowo)",
+    "es": "sus, vuestros"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "épée": {
+    "pl": "miecz, szpada",
+    "es": "espada"
    }
   }
  },
@@ -1893,6 +2138,19 @@
    "am showing": "en/tts/6c85e6a2a853.m4a",
    "are showing": "en/tts/0fbd6b2d73cd.m4a",
    "is showing": "en/tts/505c68cee453.m4a",
+   "They had shown the flat before we arrived.": "en/tts/b589649b80be.m4a",
+   "The knight showed the king his sword.": "en/tts/a4f15e98024e.m4a",
+   "You were showing me the way home.": "en/tts/949bf9c1ed91.m4a",
+   "He showed us his new house yesterday.": "en/tts/fafdfaf33397.m4a",
+   "We have already shown our project today.": "en/tts/d9da1808e798.m4a",
+   "I always show my holiday photos.": "en/tts/d42cc38837dd.m4a",
+   "You are showing your new phone now.": "en/tts/cc46b18b8fd9.m4a",
+   "Mum is going to show the holiday photos.": "en/tts/35a8c8bf766c.m4a",
+   "Will you show me the old town tomorrow?": "en/tts/44e28087b046.m4a",
+   "Would you show us your photos from Rome?": "en/tts/7cc15974c32a.m4a",
+   "We would have shown you the garden, but it was dark.": "en/tts/89d2cd98ac25.m4a",
+   "I want you to show me your city.": "en/tts/a099a44a6c8a.m4a",
+   "I doubt that she showed me these photos.": "en/tts/c45611b68d38.m4a",
    "My boss showed me my desk and my computer.": "en/tts/5cbc30c8b585.m4a",
    "Her street map showed a quiet road to the castle.": "en/tts/5cd653287a30.m4a",
    "It showed exactly her childhood home, near a warm sea.": "en/tts/1a33a04def7d.m4a",
@@ -1905,27 +2163,16 @@
    "computer": "en/tts/dde31fcfc744.m4a",
    "design": "en/tts/3d9d0dc247e2.m4a",
    "desk": "en/tts/f177a11cefe1.m4a",
+   "doubt": "en/tts/5cf7d7806ae9.m4a",
    "exactly": "en/tts/0c16a828f2db.m4a",
    "hill": "en/tts/e9c082ef94b5.m4a",
    "pretty": "en/tts/0ca3563c6b41.m4a",
-   "project": "en/tts/813eb9bd90e3.m4a",
    "road": "en/tts/a87c243c9ccb.m4a",
    "seller": "en/tts/e3eea8de3bde.m4a",
    "showing": "en/tts/dab90055d6b7.m4a",
    "shown": "en/tts/ce3769f6fa7b.m4a",
    "simple": "en/tts/6f3eef45d93c.m4a",
    "way": "en/tts/0516218f1d3d.m4a",
-   "They had shown the flat before we arrived.": "en/tts/b589649b80be.m4a",
-   "The knight showed the king his sword.": "en/tts/a4f15e98024e.m4a",
-   "You were showing me the way home.": "en/tts/949bf9c1ed91.m4a",
-   "He showed us his new house yesterday.": "en/tts/fafdfaf33397.m4a",
-   "We have already shown our project today.": "en/tts/d9da1808e798.m4a",
-   "I always show my holiday photos.": "en/tts/d42cc38837dd.m4a",
-   "You are showing your new phone now.": "en/tts/cc46b18b8fd9.m4a",
-   "Will you show me the old town tomorrow?": "en/tts/44e28087b046.m4a",
-   "Would you show us your photos from Rome?": "en/tts/7cc15974c32a.m4a",
-   "We would have shown you the garden.": "en/tts/7dde824bd0a8.m4a",
-   "I want you to show me your city.": "en/tts/a099a44a6c8a.m4a",
    "show": "en/tts/8f198648334e.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
@@ -1937,14 +2184,17 @@
    "before": "en/tts/66a411ca9632.m4a",
    "better": "en/tts/03b768cf8b08.m4a",
    "boss": "en/tts/91e41edc33a9.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
    "castle": "en/tts/4d0c63878619.m4a",
    "city": "en/tts/67868734165a.m4a",
    "coach": "en/tts/bea8eba8d893.m4a",
+   "dark": "en/tts/3351b7f40a49.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "felt": "en/tts/365c5fde9977.m4a",
    "flat": "en/tts/9bcd2310b5bf.m4a",
    "from": "en/tts/7495922c08ea.m4a",
    "garden": "en/tts/77ab264938dd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "grandpa": "en/tts/218138866416.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
@@ -1958,12 +2208,15 @@
    "house": "en/tts/34d318df1a63.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "king": "en/tts/bcd10cd93ca0.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
    "lady": "en/tts/2be33b8d6faf.m4a",
    "map": "en/tts/b9400f267e6e.m4a",
    "me": "en/tts/f9a2c584cc2b.m4a",
    "mr": "en/tts/c88f0f0a677e.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "near": "en/tts/668b06ab275c.m4a",
    "new": "en/tts/e46a6c60c331.m4a",
@@ -1975,14 +2228,20 @@
    "phone": "en/tts/5ed69cf6b02a.m4a",
    "photos": "en/tts/0701aaf5603e.m4a",
    "plan": "en/tts/3a3aebb9afef.m4a",
+   "project": "en/tts/813eb9bd90e3.m4a",
    "quiet": "en/tts/690e97c8f410.m4a",
    "rich": "en/tts/ab37120dbb78.m4a",
    "ring": "en/tts/6bfad8cd2914.m4a",
+   "rome": "en/tts/d3bde0c4d397.m4a",
    "school": "en/tts/7f2e537ae7d7.m4a",
    "sea": "en/tts/b7aaca07d95c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "small": "en/tts/4f1624312440.m4a",
    "street": "en/tts/ddf1e40791f7.m4a",
+   "sword": "en/tts/63ad7f3abbbb.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "these": "en/tts/c6a65a347b3b.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
@@ -1993,6 +2252,7 @@
    "violin": "en/tts/0108981c72ea.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
    "warm": "en/tts/5fd7589fe20b.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
@@ -2068,6 +2328,19 @@
    "mostráramos": "es/tts/75e8ddafa76f.m4a",
    "mostrarais": "es/tts/3deccee6e9bb.m4a",
    "mostraran": "es/tts/6500a917b341.m4a",
+   "Ya habían mostrado el piso cuando llegamos.": "es/tts/c88c7b56bfa3.m4a",
+   "El caballero mostró al rey su espada.": "es/tts/d5cc2bdff9b4.m4a",
+   "Me mostrabais el camino a casa.": "es/tts/55941572ffc6.m4a",
+   "Ayer nos mostró su casa nueva.": "es/tts/931b417366ba.m4a",
+   "Hoy ya hemos mostrado nuestro proyecto.": "es/tts/45b4838deff3.m4a",
+   "Siempre muestro mis fotos de las vacaciones.": "es/tts/570f982d19d6.m4a",
+   "Estás mostrando tu teléfono nuevo.": "es/tts/a29dd102ba67.m4a",
+   "Mamá va a mostrar las fotos de las vacaciones.": "es/tts/77b51fc483d3.m4a",
+   "¿Me mostrarás el casco antiguo mañana?": "es/tts/6e420771dbc8.m4a",
+   "¿Nos mostraríais vuestras fotos de Roma?": "es/tts/3617986cf500.m4a",
+   "Os habríamos mostrado el jardín, pero estaba oscuro.": "es/tts/faf19d322346.m4a",
+   "Quiero que me muestres tu ciudad.": "es/tts/95bb6768c446.m4a",
+   "Dudo que me mostrara esas fotos.": "es/tts/6dd2611344a9.m4a",
    "Lo trató con la misma amabilidad que el hombre había mostrado en el hotel.": "es/tts/0acfad85dda4.m4a",
    "Su plano de la ciudad mostraba una carretera tranquila al castillo.": "es/tts/85f8f1b6dde3.m4a",
    "Mostraba exactamente su casa de la infancia, cerca de un mar cálido.": "es/tts/d37f5ca1d205.m4a",
@@ -2086,26 +2359,19 @@
    "carretera": "es/tts/bd11d021d2c5.m4a",
    "cálido": "es/tts/f1add5f79a49.m4a",
    "diario": "es/tts/02d6c6341703.m4a",
+   "dudo": "es/tts/f645a8ee2c08.m4a",
+   "esas": "es/tts/8da60cc6cff0.m4a",
    "escritorio": "es/tts/89e4fde547ae.m4a",
    "exactamente": "es/tts/eaf9e4b004cf.m4a",
    "girasoles": "es/tts/cb2af30477bd.m4a",
    "juventud": "es/tts/94962386ebad.m4a",
    "mostrado": "es/tts/6d6164deb8a9.m4a",
+   "mostrando": "es/tts/eb5a12c8354b.m4a",
    "plano": "es/tts/545683c53370.m4a",
    "simple": "es/tts/5f7c8b376a74.m4a",
    "trató": "es/tts/8f2d1d495111.m4a",
    "vendedor": "es/tts/406b780d7b34.m4a",
-   "Ya habían mostrado el piso cuando llegamos.": "es/tts/c88c7b56bfa3.m4a",
-   "El caballero mostró al rey su espada.": "es/tts/d5cc2bdff9b4.m4a",
-   "Me mostrabais el camino a casa.": "es/tts/55941572ffc6.m4a",
-   "Ayer nos mostró su casa nueva.": "es/tts/931b417366ba.m4a",
-   "Hoy ya hemos mostrado nuestro proyecto.": "es/tts/45b4838deff3.m4a",
-   "Siempre muestro mis fotos de las vacaciones.": "es/tts/570f982d19d6.m4a",
-   "Estás mostrando tu teléfono nuevo.": "es/tts/a29dd102ba67.m4a",
-   "¿Me mostrarás el casco antiguo mañana?": "es/tts/6e420771dbc8.m4a",
-   "¿Nos mostraríais vuestras fotos de Roma?": "es/tts/3617986cf500.m4a",
-   "Os habríamos mostrado el jardín.": "es/tts/84635188aa21.m4a",
-   "Quiero que me muestres tu ciudad.": "es/tts/95bb6768c446.m4a",
+   "vuestras": "es/tts/9f3fa59045c0.m4a",
    "muestra": "es/tts/83b522230915.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
@@ -2131,6 +2397,9 @@
    "en": "es/tts/d1aea7899263.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
    "entrenador": "es/tts/9810d1ec311a.m4a",
+   "espada": "es/tts/928b57104885.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "fotos": "es/tts/ab14b15f1326.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
    "había": "es/tts/4c0b601de720.m4a",
@@ -2145,7 +2414,9 @@
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
    "lo": "es/tts/a03885567316.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
    "mar": "es/tts/e05bf5ac56f0.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
@@ -2157,14 +2428,19 @@
    "nueva": "es/tts/62c72fbb11b2.m4a",
    "nuevo": "es/tts/9251f177f693.m4a",
    "ordenador": "es/tts/b6426e5d5b9c.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "oscuro": "es/tts/3fc71f54c1ef.m4a",
    "pequeño": "es/tts/144a29923480.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
    "piso": "es/tts/8bab2703d23a.m4a",
    "plan": "es/tts/c40200b936c3.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "proyecto": "es/tts/380605b0c4e0.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
    "rico": "es/tts/b2d79e38b2a9.m4a",
+   "roma": "es/tts/fe6bf78e9059.m4a",
    "señora": "es/tts/b80c246bb2a4.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -2174,6 +2450,7 @@
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
    "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
    "viejo": "es/tts/6ac5f54420dc.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
@@ -2242,6 +2519,19 @@
    "ayons montré": "fr/tts/dcb4d2260d1e.m4a",
    "ayez montré": "fr/tts/e59599422da3.m4a",
    "aient montré": "fr/tts/1339e1880657.m4a",
+   "Ils avaient montré l'appartement quand nous sommes arrivés.": "fr/tts/20bcf0debc62.m4a",
+   "Le chevalier montra au roi son épée.": "fr/tts/6ea9a5026157.m4a",
+   "Vous me montriez le chemin pour aller chez moi.": "fr/tts/c3460062f003.m4a",
+   "Hier, il nous a montré sa maison neuve.": "fr/tts/06193b815d20.m4a",
+   "Aujourd'hui, nous avons déjà montré notre projet.": "fr/tts/00ba2e48e4f5.m4a",
+   "Je montre toujours mes photos de vacances.": "fr/tts/62d4488c411c.m4a",
+   "Tu montres ton nouveau téléphone en ce moment.": "fr/tts/ad91d5085f47.m4a",
+   "Maman va montrer les photos des vacances.": "fr/tts/9722e9b7b863.m4a",
+   "Me montreras-tu la vieille ville demain ?": "fr/tts/4d32911ed61e.m4a",
+   "Nous montreriez-vous vos photos de Rome ?": "fr/tts/69ed5b946f2e.m4a",
+   "Nous vous aurions montré le jardin, mais il faisait noir.": "fr/tts/8b9d9ca370d7.m4a",
+   "Je veux que tu me montres ta ville.": "fr/tts/c9fa44b797e7.m4a",
+   "Je doute qu'elle ait montré ces photos.": "fr/tts/d79f003bb467.m4a",
    "Son plan de la ville montrait une route calme vers le château.": "fr/tts/4e67e333bd6f.m4a",
    "Il montrait exactement sa maison d'enfance, près d'une mer chaude.": "fr/tts/595589a58c96.m4a",
    "Le chef m'a montré mon bureau et mon ordinateur.": "fr/tts/fbac0f9f3a09.m4a",
@@ -2250,55 +2540,114 @@
    "La dame montre un petit hôtel à Tom.": "fr/tts/12fd454f5b47.m4a",
    "Le riche vendeur montre une jolie bague.": "fr/tts/5f7a9d68360f.m4a",
    "La mamie lui montre sa manière de cuisiner.": "fr/tts/f6678f87488b.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "alors": "fr/tts/04ea69526227.m4a",
    "bague": "fr/tts/211bee4e936f.m4a",
+   "champ": "fr/tts/c2667915b6eb.m4a",
+   "chemin": "fr/tts/de64a427db84.m4a",
+   "d'enfance": "fr/tts/4547e37d3a4b.m4a",
+   "doute": "fr/tts/0a3968099433.m4a",
+   "exactement": "fr/tts/f03d7e72a528.m4a",
+   "grands": "fr/tts/e9beecb3072d.m4a",
+   "montreras-tu": "fr/tts/10e409f152db.m4a",
+   "montreriez-vous": "fr/tts/20ef8424ee62.m4a",
+   "montré": "fr/tts/a9e3defa94e8.m4a",
+   "neuve": "fr/tts/1104ab340f20.m4a",
+   "route": "fr/tts/845e2a975cfc.m4a",
+   "tournesols": "fr/tts/011c1938f70e.m4a",
+   "épée": "fr/tts/2cbbd9409226.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aller": "fr/tts/68bf78341818.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
    "bureau": "fr/tts/59695ddd370f.m4a",
    "calme": "fr/tts/ca3a97944907.m4a",
-   "champ": "fr/tts/c2667915b6eb.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
    "chaude": "fr/tts/6327efe8bb35.m4a",
    "chef": "fr/tts/84fc95e75894.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
    "château": "fr/tts/cfa9bc06a516.m4a",
    "cuisiner": "fr/tts/0dc4a290ead4.m4a",
-   "d'enfance": "fr/tts/4547e37d3a4b.m4a",
    "d'une": "fr/tts/a3327224dd98.m4a",
    "dame": "fr/tts/da5147ced1c2.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "exactement": "fr/tts/f03d7e72a528.m4a",
+   "faisait": "fr/tts/9561f7a83233.m4a",
    "fenêtre": "fr/tts/a01bc79b8aee.m4a",
    "grand-père": "fr/tts/bc95264b7740.m4a",
    "grande": "fr/tts/53e6217aea64.m4a",
-   "grands": "fr/tts/e9beecb3072d.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "hôtel": "fr/tts/1347f4e2fbdd.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "jolie": "fr/tts/fec16343ee85.m4a",
+   "l'appartement": "fr/tts/4eea5422b15d.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
    "m'a": "fr/tts/de0127bd55a3.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
    "maison": "fr/tts/31763cf33933.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
    "mamie": "fr/tts/1dc2c46f4c98.m4a",
    "manière": "fr/tts/a59cefff7408.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
    "mer": "fr/tts/78507549d7b4.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "mon": "fr/tts/43c8ea83ff9b.m4a",
-   "montré": "fr/tts/a9e3defa94e8.m4a",
+   "noir": "fr/tts/0a846b826251.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
    "ordinateur": "fr/tts/ac08e49a2e2b.m4a",
    "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "photos": "fr/tts/35645c0fb5e7.m4a",
    "plan": "fr/tts/ed49c4f34f7c.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "projet": "fr/tts/dc8dfdd60b86.m4a",
    "près": "fr/tts/143182852b98.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "riche": "fr/tts/1925728d5778.m4a",
-   "route": "fr/tts/845e2a975cfc.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "rome": "fr/tts/7b102689d6a0.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
    "tom": "fr/tts/3e62ae997c14.m4a",
-   "tournesols": "fr/tts/011c1938f70e.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "vacances": "fr/tts/19a0e1c46bcb.m4a",
    "vendeur": "fr/tts/ec083dc1e8ff.m4a",
    "vers": "fr/tts/47a2afd6706c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieille": "fr/tts/62787bdfc103.m4a",
    "ville": "fr/tts/542bcc3096a5.m4a",
+   "vos": "fr/tts/e6e926ffe668.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

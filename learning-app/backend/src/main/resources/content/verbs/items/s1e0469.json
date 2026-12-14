@@ -387,15 +387,15 @@
  },
  "examples": {
   "PQP": {
-   "pl": "Oni już wiedzieli prawdę, kiedy przyszła policja.",
-   "en": "They had already known the truth when the police arrived.",
-   "es": "Ellos ya habían sabido la verdad cuando llegó la policía.",
-   "fr": "Ils avaient déjà su la vérité quand la police est arrivée."
+   "pl": "Oni poznali prawdę, zanim przyszła policja.",
+   "en": "They had known the truth before the police arrived.",
+   "es": "Habían sabido la verdad antes de que llegara la policía.",
+   "fr": "Ils avaient su la vérité avant l'arrivée de la police."
   },
   "LIT": {
-   "pl": "Znał sekret starego zamku.",
-   "en": "He knew the secret of the old castle.",
-   "es": "Supo el secreto del castillo viejo.",
+   "pl": "Poznał sekret starego zamku.",
+   "en": "He found out the secret of the old castle.",
+   "es": "Supo el secreto del viejo castillo.",
    "fr": "Il sut le secret du vieux château."
   },
   "IMPF": {
@@ -405,15 +405,15 @@
    "fr": "Vous saviez la vérité quand nous avons parlé."
   },
   "PAST": {
-   "pl": "Wczoraj poznała wynik.",
-   "en": "She knew the result yesterday.",
-   "es": "Ella supo el resultado ayer.",
-   "fr": "Elle a su le résultat hier."
+   "pl": "Ona nigdy nie poznała wyniku.",
+   "en": "She never knew the result.",
+   "es": "Nunca supo el resultado.",
+   "fr": "Elle n'a jamais su le résultat."
   },
   "PERF": {
    "pl": "Nigdy nie poznaliśmy jego prawdziwego imienia.",
    "en": "We have never known his real name.",
-   "es": "Nunca hemos sabido su nombre verdadero.",
+   "es": "Nunca hemos sabido su verdadero nombre.",
    "fr": "Nous n'avons jamais su son vrai nom."
   },
   "PRES": {
@@ -436,9 +436,9 @@
   },
   "COND": {
    "pl": "On znałby odpowiedź, gdyby przeczytał książkę.",
-   "en": "He would know the answer if he read the book.",
-   "es": "Él sabría la respuesta si leyera el libro.",
-   "fr": "Il saurait la réponse s'il lisait le livre."
+   "en": "He would know the answer if he had read the book.",
+   "es": "Él sabría la respuesta si hubiera leído el libro.",
+   "fr": "Il saurait la réponse s'il avait lu le livre."
   },
   "COND2": {
    "pl": "Gdybyście słuchali nauczyciela, wiedzielibyście odpowiedź.",
@@ -460,22 +460,13 @@
   }
  },
  "more": {
-  "en": {
-   "PAST": [
-    {
-     "pl": "Znał sekret starego zamku.",
-     "en": "He knew the secret of the old castle.",
-     "es": "Supo el secreto del castillo viejo.",
-     "fr": "Il sut le secret du vieux château."
-    }
-   ]
-  },
+  "en": {},
   "es": {
    "PAST": [
     {
-     "pl": "Znał sekret starego zamku.",
-     "en": "He knew the secret of the old castle.",
-     "es": "Supo el secreto del castillo viejo.",
+     "pl": "Poznał sekret starego zamku.",
+     "en": "He found out the secret of the old castle.",
+     "es": "Supo el secreto del viejo castillo.",
      "fr": "Il sut le secret du vieux château."
     }
    ]
@@ -485,7 +476,7 @@
     {
      "pl": "Nigdy nie poznaliśmy jego prawdziwego imienia.",
      "en": "We have never known his real name.",
-     "es": "Nunca hemos sabido su nombre verdadero.",
+     "es": "Nunca hemos sabido su verdadero nombre.",
      "fr": "Nous n'avons jamais su son vrai nom."
     }
    ]
@@ -493,30 +484,25 @@
  },
  "glossary": {
   "en": {
-   "already": {
-    "pl": "już",
-    "es": "ya",
-    "fr": "déjà"
-   },
    "answer": {
     "pl": "odpowiedź",
-    "es": "responder",
-    "fr": "répondre"
+    "es": "respuesta",
+    "fr": "réponse"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "book": {
     "pl": "książka",
@@ -533,20 +519,25 @@
     "es": "examen",
     "fr": "examen"
    },
+   "found": {
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -556,7 +547,7 @@
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -564,34 +555,34 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "knew": {
-    "pl": "wiedział",
-    "es": "sabía",
-    "fr": "savait"
+    "pl": "wiedzieć",
+    "es": "saber",
+    "fr": "savoir"
    },
    "know": {
-    "pl": "zna",
+    "pl": "wiedzieć",
     "es": "saber",
     "fr": "savoir"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "wiedzieć",
+    "es": "saber",
+    "fr": "savoir"
    },
    "listened": {
-    "pl": "słuchał",
-    "es": "escuchaba",
-    "fr": "écoutait"
+    "pl": "słuchać, posłuchać",
+    "es": "escuchar",
+    "fr": "écouter"
    },
    "monday": {
     "pl": "poniedziałek",
@@ -599,29 +590,34 @@
     "fr": "lundi"
    },
    "name": {
-    "pl": "imię",
+    "pl": "imię, nazwa",
     "es": "nombre",
     "fr": "nom"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "out": {
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
    },
    "police": {
     "pl": "policja",
@@ -629,14 +625,14 @@
     "fr": "police"
    },
    "read": {
-    "pl": "przeczytała",
-    "es": "leyó",
-    "fr": "a lu"
+    "pl": "czytać, przeczytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "real": {
-    "pl": "prawdziwy",
-    "es": "verdadero",
-    "fr": "vrai"
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "verdadero, real",
+    "fr": "vrai, réel"
    },
    "result": {
     "pl": "wynik",
@@ -649,7 +645,7 @@
     "fr": "résultats"
    },
    "secret": {
-    "pl": "sekret",
+    "pl": "tajemnica, sekret",
     "es": "secreto",
     "fr": "secret"
    },
@@ -659,44 +655,44 @@
     "fr": "elle"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "station": {
-    "pl": "dworzec",
+    "pl": "dworzec, stacja",
     "es": "estación",
-    "fr": "gare"
+    "fr": "gare, station"
    },
    "talked": {
-    "pl": "rozmawiali",
-    "es": "hablaron",
-    "fr": "ont parlé"
+    "pl": "rozmawiać, mówić",
+    "es": "hablar, conversar",
+    "fr": "parler, discuter"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "truth": {
     "pl": "prawda",
@@ -704,14 +700,14 @@
     "fr": "vérité"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wanted": {
-    "pl": "chciał",
-    "es": "quería",
-    "fr": "voulait"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -725,122 +721,129 @@
    },
    "where": {
     "pl": "gdzie",
-    "es": "donde",
+    "es": "dónde",
     "fr": "où"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
-   },
-   "yesterday": {
-    "pl": "wczoraj",
-    "es": "ayer",
-    "fr": "hier"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
-   },
-   "ayer": {
-    "pl": "wczoraj",
-    "fr": "hier"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "castillo": {
     "pl": "zamek",
     "fr": "château"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "dónde": {
     "pl": "gdzie",
     "fr": "où"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
-   },
-   "ella": {
-    "pl": "ona",
-    "fr": "elle"
-   },
-   "ellos": {
-    "pl": "oni",
-    "fr": "eux"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "escuchado": {
-    "pl": "słuchało",
-    "fr": "écouté"
+    "pl": "słuchać, posłuchać, usłyszeć",
+    "fr": "écouter"
    },
    "estación": {
-    "pl": "dworzec",
-    "fr": "gare"
+    "pl": "stacja, dworzec",
+    "fr": "gare, station"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "examen": {
     "pl": "egzamin",
     "fr": "examen"
    },
+   "hablamos": {
+    "pl": "mówić, rozmawiać (my)",
+    "fr": "parler (nous)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "leído": {
+    "pl": "czytać, przeczytać",
+    "fr": "lire"
    },
    "libro": {
     "pl": "książka",
     "fr": "livre"
    },
-   "llegó": {
-    "pl": "dotarł",
-    "fr": "est arrivé"
+   "llegara": {
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lunes": {
     "pl": "poniedziałek",
     "fr": "lundi"
    },
    "nombre": {
-    "pl": "imię",
-    "fr": "nom"
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
    },
    "nunca": {
     "pl": "nigdy",
@@ -851,27 +854,31 @@
     "fr": "police"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quería": {
-    "pl": "chciał",
-    "fr": "voulait"
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "respuesta": {
     "pl": "odpowiedź",
     "fr": "réponse"
    },
    "resultado": {
-    "pl": "wynik",
+    "pl": "wynik, rezultat",
     "fr": "résultat"
    },
    "resultados": {
@@ -879,106 +886,134 @@
     "fr": "résultats"
    },
    "saber": {
-    "pl": "wiedzieć, dowiedzieć się",
+    "pl": "wiedzieć",
     "fr": "savoir"
    },
    "sabido": {
-    "pl": "wiedział (haber sabido)",
-    "fr": "su (participe passé)"
+    "pl": "wiedzieć",
+    "fr": "savoir"
+   },
+   "sabremos": {
+    "pl": "wiedzieć",
+    "fr": "savoir"
    },
    "sabría": {
-    "pl": "wiedziałby",
-    "fr": "saurait"
+    "pl": "wiedzieć",
+    "fr": "savoir"
+   },
+   "sabíais": {
+    "pl": "wiedzieć",
+    "fr": "savoir"
    },
    "secreto": {
-    "pl": "sekret",
-    "fr": "secret"
+    "pl": "sekretny, tajny, sekret",
+    "fr": "secret, secret (adjectif)"
+   },
+   "sepan": {
+    "pl": "wiedzieć",
+    "fr": "savoir"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "supieras": {
+    "pl": "wiedzieć",
+    "fr": "savoir"
    },
    "supo": {
-    "pl": "dowiedział się (saber)",
-    "fr": "il apprit (saber)"
+    "pl": "wiedzieć",
+    "fr": "savoir"
+   },
+   "sé": {
+    "pl": "wiedzieć",
+    "fr": "savoir"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "verdad": {
     "pl": "prawda",
     "fr": "vérité"
    },
    "verdadero": {
-    "pl": "prawdziwy",
-    "fr": "vrai"
+    "pl": "prawdziwy, prawdziwy (rzeczywisty)",
+    "fr": "vrai, véritable"
    },
    "viejo": {
-    "pl": "stary",
-    "fr": "vieux"
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
    },
-   "ya": {
-    "pl": "już",
-    "fr": "déjà"
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
-   "a": {
-    "pl": "ma",
-    "es": "tiene"
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
-   "arrivée": {
-    "pl": "przybycie",
-    "es": "llegada"
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "château": {
     "pl": "zamek",
     "es": "castillo"
    },
-   "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
    },
-   "déjà": {
-    "pl": "już",
-    "es": "ya"
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "gare": {
-    "pl": "dworzec",
-    "es": "estación (de tren)"
-   },
-   "hier": {
-    "pl": "wczoraj",
-    "es": "ayer"
+    "pl": "parkować, zaparkować",
+    "es": "aparcar"
    },
    "il": {
     "pl": "on",
@@ -990,43 +1025,55 @@
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
+   "l'arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
    "l'examen": {
-    "pl": "egzamin",
+    "pl": "egzamin, sprawdzian",
     "es": "el examen"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
-   },
-   "lisait": {
-    "pl": "czytał",
-    "es": "leía"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "livre": {
     "pl": "książka",
     "es": "libro"
    },
+   "lu": {
+    "pl": "czytać, przeczytany",
+    "es": "leer, leído"
+   },
    "lundi": {
     "pl": "poniedziałek",
     "es": "lunes"
    },
+   "n'a": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "n'avons": {
+    "pl": "mieć (my, przeczenie)",
+    "es": "tener (nosotros, negación)"
+   },
    "nom": {
-    "pl": "imię",
-    "es": "nombre"
+    "pl": "nazwisko, imię, nazwa",
+    "es": "nombre, apellido"
    },
    "nous": {
     "pl": "my",
@@ -1034,18 +1081,18 @@
    },
    "où": {
     "pl": "gdzie",
-    "es": "donde"
+    "es": "dónde, donde"
    },
    "parlé": {
-    "pl": "rozmawiali",
-    "es": "hablado"
+    "pl": "mówić, rozmawiać",
+    "es": "hablar"
    },
    "police": {
     "pl": "policja",
     "es": "policía"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "qu'ils": {
@@ -1057,7 +1104,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "réponse": {
@@ -1069,55 +1116,83 @@
     "es": "resultado"
    },
    "résultats": {
-    "pl": "wyniki",
+    "pl": "wyniki, rezultaty",
     "es": "resultados"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
+   "sachent": {
+    "pl": "wiedzieć",
+    "es": "saber"
+   },
+   "sais": {
+    "pl": "wiedzieć",
+    "es": "saber"
+   },
    "saurait": {
-    "pl": "potrafiłby",
-    "es": "sabría"
+    "pl": "wiedzieć",
+    "es": "saber"
+   },
+   "saurons": {
+    "pl": "wiedzieć",
+    "es": "saber"
+   },
+   "saviez": {
+    "pl": "wiedzieć",
+    "es": "saber"
    },
    "savoir": {
     "pl": "wiedzieć",
     "es": "saber"
    },
    "secret": {
-    "pl": "sekret",
+    "pl": "sekret, tajemnica",
     "es": "secreto"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "su": {
-    "pl": "wiedział (savoir, imiesłów)",
-    "es": "sabido (savoir, participio)"
+    "pl": "wiedzieć",
+    "es": "saber"
    },
    "sut": {
-    "pl": "dowiedziano się (savoir)",
-    "es": "se supo (savoir)"
+    "pl": "wiedzieć",
+    "es": "saber"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
    "vieux": {
     "pl": "stary",
-    "es": "viejo"
+    "es": "viejo, antiguo"
+   },
+   "voulais": {
+    "pl": "chcieć, chcieć (chciać czegoś)",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "vrai": {
-    "pl": "prawdziwy",
+    "pl": "prawdziwy, prawy",
     "es": "verdadero"
    },
    "vérité": {
@@ -1125,26 +1200,26 @@
     "es": "verdad"
    },
    "écouté": {
-    "pl": "wysłuchał",
-    "es": "escuchado"
+    "pl": "słuchać, posłuchać",
+    "es": "escuchar"
    }
   }
  },
  "audio": {
   "en": {
-   "wanted": "en/tts/cbc1b9475b24.m4a",
-   "They had already known the truth when the police arrived.": "en/tts/bbd3a2abe22a.m4a",
-   "He knew the secret of the old castle.": "en/tts/dd3c8db6c4d7.m4a",
+   "They had known the truth before the police arrived.": "en/tts/0463fe4a3096.m4a",
+   "He found out the secret of the old castle.": "en/tts/4bb2c3d4c27f.m4a",
    "You knew the truth when we talked.": "en/tts/dbfe3034f854.m4a",
-   "She knew the result yesterday.": "en/tts/3b54f65fc774.m4a",
+   "She never knew the result.": "en/tts/0bbb07cde930.m4a",
    "We have never known his real name.": "en/tts/e6212f8b3e26.m4a",
    "I know where the station is.": "en/tts/0ad3af1075ec.m4a",
    "You are going to know the results soon.": "en/tts/0557b17df622.m4a",
    "We will know the results on Monday.": "en/tts/e49fa5ccede4.m4a",
-   "He would know the answer if he read the book.": "en/tts/9e9b00d5fa81.m4a",
+   "He would know the answer if he had read the book.": "en/tts/bf2a194ffdfb.m4a",
    "You would have known the answer if you had listened to the teacher.": "en/tts/4a2ce859f0fc.m4a",
    "I want them to know the truth.": "en/tts/df268c1ccde8.m4a",
    "I wanted you to know the truth before the exam.": "en/tts/a74ec340afde.m4a",
+   "wanted": "en/tts/cbc1b9475b24.m4a",
    "to know": "en/tts/cbcb2c0ade68.m4a",
    "had known": "en/tts/9935528cee98.m4a",
    "knew": "en/tts/2490c17c58d2.m4a",
@@ -1158,7 +1233,6 @@
    "will know": "en/tts/fd6f8f81343f.m4a",
    "would know": "en/tts/477286c8e7c2.m4a",
    "would have known": "en/tts/9eeb40c6adf4.m4a",
-   "already": "en/tts/be336a00c5a3.m4a",
    "answer": "en/tts/eaea9f78d782.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
@@ -1166,6 +1240,7 @@
    "book": "en/tts/a63977104f80.m4a",
    "castle": "en/tts/4d0c63878619.m4a",
    "exam": "en/tts/294a183e4ae7.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
@@ -1182,6 +1257,7 @@
    "of": "en/tts/9429daefc494.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
    "on": "en/tts/58b9801000b3.m4a",
+   "out": "en/tts/ea5e94e05b01.m4a",
    "police": "en/tts/e03a10a75d80.m4a",
    "read": "en/tts/841c4f4eb6e7.m4a",
    "real": "en/tts/337c68d836dc.m4a",
@@ -1204,23 +1280,22 @@
    "where": "en/tts/1a134c4da651.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "would": "en/tts/006058baabf0.m4a",
-   "yesterday": "en/tts/3a6b60816e6b.m4a",
    "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
-   "secreto": "es/tts/ce41f778a5f8.m4a",
-   "Ellos ya habían sabido la verdad cuando llegó la policía.": "es/tts/c4231f4e594a.m4a",
-   "Supo el secreto del castillo viejo.": "es/tts/d92c23f68f3d.m4a",
+   "Habían sabido la verdad antes de que llegara la policía.": "es/tts/853a53526417.m4a",
+   "Supo el secreto del viejo castillo.": "es/tts/564a58eb8dc3.m4a",
    "Vosotros sabíais la verdad cuando hablamos.": "es/tts/59ccdc63c7ff.m4a",
-   "Ella supo el resultado ayer.": "es/tts/ba1366663ef2.m4a",
-   "Nunca hemos sabido su nombre verdadero.": "es/tts/b18cac4381a5.m4a",
+   "Nunca supo el resultado.": "es/tts/3e9d261b11eb.m4a",
+   "Nunca hemos sabido su verdadero nombre.": "es/tts/2496cd49c933.m4a",
    "Sé dónde está la estación.": "es/tts/4a12a6562c00.m4a",
    "Vas a saber los resultados pronto.": "es/tts/bc0d934d48b7.m4a",
    "Sabremos los resultados el lunes.": "es/tts/b5bdcf0b5397.m4a",
-   "Él sabría la respuesta si leyera el libro.": "es/tts/323efd1be9ed.m4a",
+   "Él sabría la respuesta si hubiera leído el libro.": "es/tts/3d2674431f90.m4a",
    "Vosotros habríais sabido la respuesta si hubierais escuchado al profesor.": "es/tts/834344ffa7f9.m4a",
    "Quiero que sepan la verdad.": "es/tts/996f9ce38e62.m4a",
    "Quería que supieras la verdad antes del examen.": "es/tts/4a91ef0e4c9d.m4a",
+   "secreto": "es/tts/ce41f778a5f8.m4a",
    "saber": "es/tts/5fa90fdc2261.m4a",
    "había sabido": "es/tts/4cea64f050e6.m4a",
    "habías sabido": "es/tts/f0f95d58a6d1.m4a",
@@ -1285,23 +1360,26 @@
    "a": "es/tts/87f52d079bc2.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
-   "ayer": "es/tts/4e9768bc6861.m4a",
    "castillo": "es/tts/6610151a5410.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "dónde": "es/tts/17b0948da5be.m4a",
    "el": "es/tts/fda9ff138810.m4a",
-   "ella": "es/tts/ff8b48dc3c6a.m4a",
-   "ellos": "es/tts/3dfc3bcdda3e.m4a",
    "escuchado": "es/tts/019239e95e05.m4a",
    "estación": "es/tts/c9623af15779.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
    "examen": "es/tts/657b7b7fd226.m4a",
+   "hablamos": "es/tts/2403b4ea6ffe.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "leído": "es/tts/6f91572242aa.m4a",
    "libro": "es/tts/816259e9929e.m4a",
-   "llegó": "es/tts/840a23d24a1e.m4a",
+   "llegara": "es/tts/d6913bac1057.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "lunes": "es/tts/10081070029b.m4a",
    "nombre": "es/tts/a38aa7aff036.m4a",
@@ -1311,19 +1389,35 @@
    "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quería": "es/tts/419192c4f40e.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "respuesta": "es/tts/71cbdf6d568a.m4a",
    "resultado": "es/tts/092ac0c79097.m4a",
    "resultados": "es/tts/e80936413ea7.m4a",
    "sabido": "es/tts/61141ad1a188.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "verdad": "es/tts/2c551d3e8e8f.m4a",
    "verdadero": "es/tts/3ef1a2400a72.m4a",
    "viejo": "es/tts/6ac5f54420dc.m4a",
-   "ya": "es/tts/e597311f3c35.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
+   "Ils avaient su la vérité avant l'arrivée de la police.": "fr/tts/690d681ba21a.m4a",
+   "Il sut le secret du vieux château.": "fr/tts/98ce1a87d08f.m4a",
+   "Vous saviez la vérité quand nous avons parlé.": "fr/tts/dc4294789da6.m4a",
+   "Elle n'a jamais su le résultat.": "fr/tts/13a254c3763e.m4a",
+   "Nous n'avons jamais su son vrai nom.": "fr/tts/a81175961cc6.m4a",
+   "Je sais où est la gare.": "fr/tts/371ba4673ee4.m4a",
+   "Tu vas savoir les résultats bientôt.": "fr/tts/65486c80a304.m4a",
+   "Nous saurons les résultats lundi.": "fr/tts/f0adc0052c0b.m4a",
+   "Il saurait la réponse s'il avait lu le livre.": "fr/tts/c9a8996a34c0.m4a",
+   "Vous auriez su la réponse si vous aviez écouté le professeur.": "fr/tts/caea4b31b167.m4a",
+   "Je veux qu'ils sachent la vérité.": "fr/tts/bc1b0479599e.m4a",
+   "Je voulais que tu aies su la vérité avant l'examen.": "fr/tts/f1876990968e.m4a",
+   "secret": "fr/tts/52747a2a72fd.m4a",
+   "voulais": "fr/tts/6ab88bb8e177.m4a",
    "savoir": "fr/tts/a24e73d050f4.m4a",
    "avais su": "fr/tts/e35fdc4ef1e1.m4a",
    "avait su": "fr/tts/26b56d78023c.m4a",
@@ -1389,7 +1483,59 @@
    "ait su": "fr/tts/dd6c79002345.m4a",
    "ayons su": "fr/tts/3a42f8fd9c4f.m4a",
    "ayez su": "fr/tts/6359572f54d3.m4a",
-   "aient su": "fr/tts/c70a587c78d2.m4a"
+   "aient su": "fr/tts/c70a587c78d2.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "l'examen": "fr/tts/a8f3768ec706.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "lu": "fr/tts/30bd5499fc2b.m4a",
+   "lundi": "fr/tts/3a7d0c525e2e.m4a",
+   "n'a": "fr/tts/85a75fdc6865.m4a",
+   "n'avons": "fr/tts/d8bc04b4ee8b.m4a",
+   "nom": "fr/tts/1c7f2dce7aac.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "où": "fr/tts/ed8ff3a2f484.m4a",
+   "parlé": "fr/tts/2aee8fdfaf4b.m4a",
+   "police": "fr/tts/914abb6dbcce.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "réponse": "fr/tts/fb545cd6183c.m4a",
+   "résultat": "fr/tts/f113f017cd3b.m4a",
+   "résultats": "fr/tts/2d62412e7eef.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vrai": "fr/tts/6265c5695c40.m4a",
+   "vérité": "fr/tts/db345dbf4fb4.m4a",
+   "écouté": "fr/tts/bde68bc3f2c1.m4a"
   }
  }
 }

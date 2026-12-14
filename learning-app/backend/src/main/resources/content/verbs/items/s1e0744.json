@@ -422,6 +422,12 @@
    "es": "Regalaron al rey un magnífico caballo.",
    "fr": "Ils offrirent au roi un magnifique cheval."
   },
+  "IMPF": {
+   "pl": "Moja babcia zawsze dawała mi w prezencie kwiaty.",
+   "en": "My grandmother was always giving me flowers as a present.",
+   "es": "Mi abuela siempre me regalaba flores.",
+   "fr": "Ma grand-mère m'offrait toujours des fleurs."
+  },
   "PAST": {
    "pl": "W zeszłym roku dał mi w prezencie rower.",
    "en": "Last year, he gave me a bike as a present.",
@@ -446,6 +452,12 @@
    "es": "Ahora le estás regalando un libro a tu hermano.",
    "fr": "Tu es en train d'offrir un livre à ton frère."
   },
+  "NEAR": {
+   "pl": "Dadzą jej rower w prezencie.",
+   "en": "They are going to give her a bicycle.",
+   "es": "Van a regalarle una bicicleta.",
+   "fr": "Ils vont lui offrir un vélo."
+  },
   "FUT": {
    "pl": "Dasz mi w prezencie nowy telefon?",
    "en": "Will you give me a new phone as a present?",
@@ -459,13 +471,13 @@
    "fr": "Nous t'offririons bien un chien."
   },
   "COND2": {
-   "pl": "Dałaby ci w prezencie ciasto, gdyby była w domu.",
+   "pl": "Dałaby ci w prezencie ciasto, ale nie było jej w domu.",
    "en": "She would have given you a cake, but she was away.",
    "es": "Te habría regalado una tarta, pero estaba fuera.",
    "fr": "Elle t'aurait offert un gâteau, mais elle était absente."
   },
   "SUBJ": {
-   "pl": "Chcę, żebyście dali wujkowi w prezencie wino.",
+   "pl": "Chcę, żebyście dali wujkowi w prezencie butelkę wina.",
    "en": "I want you to give your uncle a bottle of wine.",
    "es": "Quiero que regaléis una botella de vino a vuestro tío.",
    "fr": "Je veux que vous offriez une bouteille de vin à votre oncle."
@@ -524,6 +536,21 @@
      "en": "Today we have given our parents a painting as a present.",
      "es": "Hoy hemos regalado un cuadro a nuestros padres.",
      "fr": "Aujourd'hui, nous avons offert un tableau à nos parents."
+    },
+    {
+     "fr": "Alors il lui a offert des boîtes colorées pour son nouveau travail.",
+     "pl": "Wtedy podarował mu kolorowe pudełka do nowej pracy.",
+     "es": "Entonces le regaló cajas de colores para su nuevo trabajo."
+    },
+    {
+     "fr": "Julie l'a remercié mille fois et lui a offert un café.",
+     "pl": "Julie podziękowała mu tysiąc razy i postawiła mu kawę.",
+     "es": "Julie le agradeció mil veces y le invitó a un café."
+    },
+    {
+     "fr": "Le moine lui a offert une tourte chaude et lui a montré les ruelles.",
+     "pl": "Mnich poczęstował go ciepłym ciastem z nadzieniem i pokazał mu uliczki.",
+     "es": "El monje le ofreció un pastel caliente y le mostró las callejuelas."
     }
    ],
    "PRES": [
@@ -531,6 +558,11 @@
      "fr": "Ses parents lui offrent un cadeau rigolo.",
      "pl": "Rodzice dają jej zabawny prezent.",
      "es": "Sus padres le ofrecen un regalo divertido."
+    },
+    {
+     "fr": "Elle lui montre la route et lui offre un morceau de jambon.",
+     "pl": "Ona pokazuje mu drogę i oferuje mu kawałek szynki.",
+     "es": "Ella le muestra la carretera y le ofrece un trozo de jamón."
     }
    ]
   }
@@ -538,9 +570,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "always": {
     "pl": "zawsze",
@@ -548,38 +580,43 @@
     "fr": "toujours"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "as": {
-    "pl": "jako",
-    "es": "como",
-    "fr": "comme"
+    "pl": "jak, gdy, ponieważ",
+    "es": "como, cuando, pues",
+    "fr": "comme, lorsque, car"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
    },
    "beautiful": {
-    "pl": "piękny",
-    "es": "bonito",
-    "fr": "beau"
+    "pl": "piękny, ładny",
+    "es": "hermoso, bonito",
+    "fr": "beau, magnifique"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "bicycle": {
+    "pl": "rower",
+    "es": "bicicleta",
+    "fr": "vélo, bicyclette"
    },
    "bike": {
     "pl": "rower",
-    "es": "bicicleta",
+    "es": "bici, bicicleta",
     "fr": "vélo"
    },
    "book": {
@@ -604,7 +641,7 @@
    },
    "cake": {
     "pl": "ciasto",
-    "es": "pastel",
+    "es": "pastel, tarta",
     "fr": "gâteau"
    },
    "dog": {
@@ -613,9 +650,9 @@
     "fr": "chien"
    },
    "doubt": {
-    "pl": "wątpliwość",
-    "es": "duda",
-    "fr": "le doute"
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda",
+    "fr": "douter, doute"
    },
    "flowers": {
     "pl": "kwiaty",
@@ -623,54 +660,64 @@
     "fr": "fleurs"
    },
    "funny": {
-    "pl": "zabawny",
-    "es": "divertido",
-    "fr": "amusant"
+    "pl": "śmieszny, zabawny",
+    "es": "gracioso, divertido",
+    "fr": "drôle, amusant"
    },
    "gave": {
-    "pl": "dał",
-    "es": "dio",
-    "fr": "a donné"
+    "pl": "dawać w prezencie",
+    "es": "regalar",
+    "fr": "offrir"
    },
    "gift": {
-    "pl": "prezent",
-    "es": "regalo",
+    "pl": "prezent, podarunek",
+    "es": "regalo, obsequio",
     "fr": "cadeau"
    },
    "give": {
-    "pl": "dać",
-    "es": "dar",
-    "fr": "donner"
+    "pl": "dawać w prezencie",
+    "es": "regalar",
+    "fr": "offrir"
    },
    "given": {
-    "pl": "dali",
-    "es": "dado",
-    "fr": "donné"
+    "pl": "dawać w prezencie",
+    "es": "regalar",
+    "fr": "offrir"
    },
    "gives": {
-    "pl": "daje",
-    "es": "da",
-    "fr": "donne"
+    "pl": "dawać w prezencie",
+    "es": "regalar",
+    "fr": "offrir"
    },
    "giving": {
-    "pl": "dając",
-    "es": "dando",
-    "fr": "donnant"
+    "pl": "dawać w prezencie",
+    "es": "regalar",
+    "fr": "offrir"
    },
    "gladly": {
     "pl": "chętnie",
-    "es": "de buen grado, con gusto",
+    "es": "con gusto",
     "fr": "volontiers"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "grandmother": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "grand-mère"
+   },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -679,13 +726,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "horse": {
     "pl": "koń",
     "es": "caballo",
-    "fr": "un cheval"
+    "fr": "cheval"
    },
    "i": {
     "pl": "ja",
@@ -708,24 +755,29 @@
     "fr": "roi"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "mary": {
+    "pl": "Mary (imię)",
+    "es": "Mary (nombre)",
+    "fr": "Mary (prénom)"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "new": {
     "pl": "nowy",
@@ -738,19 +790,19 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "painting": {
-    "pl": "obraz",
-    "es": "cuadro",
-    "fr": "tableau"
+    "pl": "malować, malowanie",
+    "es": "pintar, pintura",
+    "fr": "peindre, peinture"
    },
    "parents": {
     "pl": "rodzice",
@@ -764,8 +816,8 @@
    },
    "present": {
     "pl": "prezent",
-    "es": "regalo",
-    "fr": "cadeau"
+    "es": "regalo, presente",
+    "fr": "cadeau, présent"
    },
    "purple": {
     "pl": "fioletowy",
@@ -773,8 +825,8 @@
     "fr": "violet"
    },
    "ribbon": {
-    "pl": "wstążka",
-    "es": "cinta",
+    "pl": "wstążka, kokarda",
+    "es": "cinta, lazo",
     "fr": "ruban"
    },
    "she": {
@@ -783,27 +835,27 @@
     "fr": "elle"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -813,14 +865,14 @@
     "fr": "oncle"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -828,9 +880,9 @@
     "fr": "nous"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "wine": {
     "pl": "wino",
@@ -838,50 +890,58 @@
     "fr": "vin"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "bici": {
     "pl": "rower",
     "fr": "vélo"
+   },
+   "bicicleta": {
+    "pl": "rower",
+    "fr": "vélo, bicyclette"
    },
    "botella": {
     "pl": "butelka",
@@ -892,15 +952,15 @@
     "fr": "cheval"
    },
    "cajas": {
-    "pl": "pudełka",
-    "fr": "cartons"
+    "pl": "pudełka, skrzynki",
+    "fr": "boîtes, caisses"
    },
    "colores": {
     "pl": "kolory",
     "fr": "couleurs"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuadro": {
@@ -908,112 +968,120 @@
     "fr": "tableau"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "dudo": {
+    "pl": "wątpić, wątpić w coś",
+    "fr": "douter"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
    },
    "ese": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "flores": {
     "pl": "kwiaty",
     "fr": "fleurs"
    },
    "fuera": {
-    "pl": "był (tryb łączący)",
-    "fr": "était (subjonctif)"
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
    },
    "gusto": {
-    "pl": "przyjemność",
-    "fr": "plaisir"
+    "pl": "przyjemność, gust",
+    "fr": "plaisir, goût"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hermano": {
     "pl": "brat",
     "fr": "frère"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "libro": {
     "pl": "książka",
     "fr": "livre"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "madre": {
     "pl": "matka",
     "fr": "mère"
    },
    "magnífico": {
-    "pl": "znakomity, wspaniały",
-    "fr": "magnifique"
+    "pl": "wspaniały, znakomity",
+    "fr": "magnifique, splendide"
    },
    "maría": {
     "pl": "María (imię)",
     "fr": "María (prénom)"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "móvil": {
-    "pl": "telefon komórkowy",
-    "fr": "téléphone portable"
+    "pl": "telefon komórkowy, komórka",
+    "fr": "portable"
    },
    "nuestros": {
-    "pl": "naszych",
+    "pl": "nasze",
     "fr": "nos"
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "padres": {
     "pl": "rodzice",
     "fr": "parents"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pero": {
     "pl": "ale",
@@ -1024,20 +1092,56 @@
     "fr": "chien"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "regalaba": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalado": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalando": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalara": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalarle": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
    },
    "regalaron": {
-    "pl": "regalaron – podarowali",
-    "fr": "regalaron – ont offert"
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalarás": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regalaríamos": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
    },
    "regalo": {
-    "pl": "prezent",
-    "fr": "cadeau"
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
+   },
+   "regaléis": {
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
    },
    "regaló": {
-    "pl": "podarował",
-    "fr": "a offert"
+    "pl": "dawać w prezencie",
+    "fr": "offrir"
    },
    "rey": {
     "pl": "król",
@@ -1048,90 +1152,118 @@
     "fr": "toujours"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tarta": {
-    "pl": "tort",
-    "fr": "gâteau"
+    "pl": "tort, ciasto",
+    "fr": "gâteau, tarte"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "tío": {
     "pl": "wujek",
     "fr": "oncle"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "van": {
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
    },
    "vino": {
-    "pl": "wino",
-    "fr": "vin"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
+   },
+   "vuestro": {
+    "pl": "wasz, twój",
+    "fr": "votre"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
    "absente": {
     "pl": "nieobecna",
     "es": "ausente"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "alors": {
+    "pl": "wtedy, wówczas",
+    "es": "entonces"
    },
    "arrive": {
-    "pl": "przychodzi",
-    "es": "llega"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avais": {
-    "pl": "miałeś",
-    "es": "tenías / habías"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "bouteille": {
     "pl": "butelka",
     "es": "botella"
    },
+   "boîtes": {
+    "pl": "pudełka, skrzynki",
+    "es": "cajas"
+   },
    "cadeau": {
-    "pl": "prezent",
+    "pl": "prezent, podarunek",
     "es": "regalo"
    },
+   "café": {
+    "pl": "kawa, kawiarnia",
+    "es": "café"
+   },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaude": {
+    "pl": "ciepły, gorący",
+    "es": "caliente, caliente (fem.)"
    },
    "cheval": {
     "pl": "koń",
@@ -1141,41 +1273,65 @@
     "pl": "pies",
     "es": "perro"
    },
+   "colorées": {
+    "pl": "kolorowe",
+    "es": "de colores, coloreadas"
+   },
+   "d'offrir": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
    },
    "doute": {
-    "pl": "wątpliwość",
-    "es": "duda"
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
    },
    "fleurs": {
     "pl": "kwiaty",
     "es": "flores"
    },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
    "frère": {
     "pl": "brat",
     "es": "hermano"
    },
+   "grand-mère": {
+    "pl": "babcia",
+    "es": "abuela"
+   },
    "gâteau": {
     "pl": "ciasto",
-    "es": "pastel"
+    "es": "pastel, tarta"
    },
    "il": {
     "pl": "on",
@@ -1185,49 +1341,105 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'offre": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "jambon": {
+    "pl": "szynka",
+    "es": "jamón"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
+   "julie": {
+    "pl": "Julie (imię)",
+    "es": "Julie (nombre)"
+   },
+   "l'a": {
+    "pl": "mieć (on/ona) + go/ją",
+    "es": "haber (él/ella) + lo/la"
+   },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "livre": {
     "pl": "książka",
     "es": "libro"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "m'offrait": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "m'offriras": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "magnifique": {
-    "pl": "przepiękny",
-    "es": "magnífico"
+    "pl": "wspaniały, piękny",
+    "es": "magnífico, precioso"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "marie": {
     "pl": "Marie (imię)",
     "es": "Marie (nombre)"
    },
+   "mille": {
+    "pl": "tysiąc",
+    "es": "mil"
+   },
+   "moine": {
+    "pl": "mnich",
+    "es": "monje"
+   },
+   "montre": {
+    "pl": "pokazywać, wskazywać",
+    "es": "mostrar"
+   },
+   "montré": {
+    "pl": "pokazywać, wskazywać",
+    "es": "mostrar"
+   },
+   "morceau": {
+    "pl": "kawałek, kęs",
+    "es": "trozo, pedazo"
+   },
    "mère": {
-    "pl": "matka",
+    "pl": "matka, mama",
     "es": "madre"
    },
    "nos": {
     "pl": "nasze",
-    "es": "nuestros"
+    "es": "nuestros, nuestras"
    },
    "nous": {
     "pl": "my",
@@ -1238,12 +1450,28 @@
     "es": "nuevo"
    },
    "offert": {
-    "pl": "postawiła (kawę)",
-    "es": "regalado"
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "offre": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
    },
    "offrent": {
-    "pl": "dają w prezencie",
-    "es": "regalan / ofrecen"
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "offriez": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "offrir": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
+   },
+   "offrirent": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
    },
    "oncle": {
     "pl": "wujek",
@@ -1252,6 +1480,10 @@
    "parents": {
     "pl": "rodzice",
     "es": "padres"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'elle": {
     "pl": "że ona",
@@ -1262,8 +1494,12 @@
     "es": "que él"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
+   },
+   "remercié": {
+    "pl": "dziękować, podziękować",
+    "es": "agradecer"
    },
    "rigolo": {
     "pl": "zabawny",
@@ -1273,29 +1509,53 @@
     "pl": "król",
     "es": "rey"
    },
+   "route": {
+    "pl": "droga, trasa",
+    "es": "camino, carretera"
+   },
+   "ruelles": {
+    "pl": "uliczki",
+    "es": "callejuelas"
+   },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
    "t'aurait": {
-    "pl": "cię (aurait – tryb warunkowy)",
-    "es": "te habría (condicional)"
+    "pl": "tobie (zaimek + mieć)",
+    "es": "te (pronombre + haber)"
+   },
+   "t'offririons": {
+    "pl": "dawać w prezencie",
+    "es": "regalar"
    },
    "tableau": {
-    "pl": "obraz",
-    "es": "cuadro"
+    "pl": "obraz, tablica",
+    "es": "cuadro, pizarra"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
+   "tourte": {
+    "pl": "ciasto z nadzieniem",
+    "es": "pastel relleno"
+   },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
    },
    "tu": {
     "pl": "ty",
@@ -1306,32 +1566,44 @@
     "es": "teléfono"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vin": {
     "pl": "wino",
     "es": "vino"
    },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "votre": {
+    "pl": "twój, wasz",
+    "es": "vuestro, su"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "vélo": {
     "pl": "rower",
-    "es": "bicicleta"
+    "es": "bici, bicicleta"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1352,24 +1624,28 @@
    "am giving": "en/tts/d8cc9ccd484c.m4a",
    "are giving": "en/tts/291c0fa7e28e.m4a",
    "is giving": "en/tts/85caf7479038.m4a",
-   "Her parents give her a funny gift.": "en/tts/24f737028735.m4a",
-   "Juan gives a purple ribbon to Julia.": "en/tts/823c89e96616.m4a",
-   "gift": "en/tts/94ee08c67a7f.m4a",
-   "given": "en/tts/02ca195017e4.m4a",
-   "giving": "en/tts/d75042abe955.m4a",
-   "purple": "en/tts/31a10a401ffc.m4a",
-   "wine": "en/tts/bbb233b1482a.m4a",
    "I had given her a book as a present before she arrived.": "en/tts/ccd5012a62d0.m4a",
    "They gave the king a beautiful horse as a present.": "en/tts/9479b886a291.m4a",
+   "My grandmother was always giving me flowers as a present.": "en/tts/fff720a46489.m4a",
    "Last year, he gave me a bike as a present.": "en/tts/f57b985b3510.m4a",
    "Today we have given our parents a painting as a present.": "en/tts/ab9bf7ffb2b3.m4a",
    "I always give my mum flowers as a present.": "en/tts/ad9f274e4c09.m4a",
    "You are giving your brother a book now.": "en/tts/840f8b91f5f8.m4a",
+   "They are going to give her a bicycle.": "en/tts/b83efefc2405.m4a",
    "Will you give me a new phone as a present?": "en/tts/34dd53a3145f.m4a",
    "We would gladly give you a dog as a present.": "en/tts/97d8bb166e28.m4a",
    "She would have given you a cake, but she was away.": "en/tts/67283343a171.m4a",
    "I want you to give your uncle a bottle of wine.": "en/tts/01ffafef4a11.m4a",
    "I doubt he gave Mary that book as a present.": "en/tts/cf2f489472e1.m4a",
+   "Her parents give her a funny gift.": "en/tts/24f737028735.m4a",
+   "Juan gives a purple ribbon to Julia.": "en/tts/823c89e96616.m4a",
+   "bicycle": "en/tts/0cf8748572bd.m4a",
+   "gift": "en/tts/94ee08c67a7f.m4a",
+   "given": "en/tts/02ca195017e4.m4a",
+   "giving": "en/tts/d75042abe955.m4a",
+   "mary": "en/tts/c190544b54a9.m4a",
+   "purple": "en/tts/31a10a401ffc.m4a",
+   "wine": "en/tts/bbb233b1482a.m4a",
    "gave": "en/tts/6f503a096547.m4a",
    "give": "en/tts/9eb0765039fb.m4a",
    "gives": "en/tts/80315186f12f.m4a",
@@ -1392,6 +1668,8 @@
    "flowers": "en/tts/8fedf4734327.m4a",
    "funny": "en/tts/5b4a2413a2f6.m4a",
    "gladly": "en/tts/f887dee9d2bd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "grandmother": "en/tts/88f74dfe38c0.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -1496,37 +1774,46 @@
    "regaláramos": "es/tts/276c128ed1cb.m4a",
    "regalarais": "es/tts/58e4a764c254.m4a",
    "regalaran": "es/tts/19fb03e91d2a.m4a",
-   "Entonces le regaló cajas de colores para su nuevo trabajo.": "es/tts/e292d152c977.m4a",
-   "cajas": "es/tts/89150b8142d9.m4a",
-   "magnífico": "es/tts/fa977ece4ed2.m4a",
    "Le había regalado un libro antes de que llegara.": "es/tts/ffd36993204c.m4a",
    "Regalaron al rey un magnífico caballo.": "es/tts/6fc2f1c05ba7.m4a",
+   "Mi abuela siempre me regalaba flores.": "es/tts/03ad0fffbe0e.m4a",
    "El año pasado me regaló una bici.": "es/tts/be7ede3b8f2c.m4a",
    "Hoy hemos regalado un cuadro a nuestros padres.": "es/tts/e6ede5ae39e3.m4a",
    "Siempre regalo flores a mi madre.": "es/tts/2d43277dec45.m4a",
    "Ahora le estás regalando un libro a tu hermano.": "es/tts/7aa422bf3f7f.m4a",
+   "Van a regalarle una bicicleta.": "es/tts/6c12cfd0a0f8.m4a",
    "¿Me regalarás un móvil nuevo?": "es/tts/5b2031e03f6f.m4a",
    "Con gusto te regalaríamos un perro.": "es/tts/551f208e75ed.m4a",
    "Te habría regalado una tarta, pero estaba fuera.": "es/tts/c52c71b03bcc.m4a",
    "Quiero que regaléis una botella de vino a vuestro tío.": "es/tts/9970502968b2.m4a",
    "Dudo que regalara ese libro a María.": "es/tts/018712b020bf.m4a",
+   "Entonces le regaló cajas de colores para su nuevo trabajo.": "es/tts/e292d152c977.m4a",
+   "cajas": "es/tts/89150b8142d9.m4a",
+   "magnífico": "es/tts/fa977ece4ed2.m4a",
+   "regalado": "es/tts/95ec48e61751.m4a",
+   "regalando": "es/tts/65e1d8f735c1.m4a",
+   "regalarle": "es/tts/e3d9319c980e.m4a",
    "regalo": "es/tts/49e89138cdd9.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "año": "es/tts/ad359cef494b.m4a",
    "bici": "es/tts/87a324e72ffd.m4a",
+   "bicicleta": "es/tts/9565f4e9ddf4.m4a",
    "botella": "es/tts/261e256c5b3e.m4a",
    "caballo": "es/tts/c358182bcb72.m4a",
    "colores": "es/tts/16250e4de5e0.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuadro": "es/tts/64a32b611d8e.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "dudo": "es/tts/f645a8ee2c08.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
    "ese": "es/tts/aac2b96bd803.m4a",
    "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "flores": "es/tts/2f722e7cc0c6.m4a",
    "fuera": "es/tts/356c4e1bc1cd.m4a",
    "gusto": "es/tts/b9eb3eacb7e5.m4a",
@@ -1551,6 +1838,7 @@
    "pero": "es/tts/393ccf040658.m4a",
    "perro": "es/tts/87ad436e72aa.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -1561,7 +1849,9 @@
    "tío": "es/tts/dc5b3bf161d3.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "vino": "es/tts/6ea606220d8b.m4a"
+   "van": "es/tts/8d9771a5cd84.m4a",
+   "vino": "es/tts/6ea606220d8b.m4a",
+   "vuestro": "es/tts/755d9741584d.m4a"
   },
   "fr": {
    "offrir": "fr/tts/de45b1d042aa.m4a",
@@ -1586,7 +1876,6 @@
    "avons offert": "fr/tts/7df94eaee003.m4a",
    "avez offert": "fr/tts/6a0c37c79cce.m4a",
    "ont offert": "fr/tts/2feda735c9c3.m4a",
-   "offre": "fr/tts/1d1ff69cbeee.m4a",
    "offres": "fr/tts/5801507f4b47.m4a",
    "offrons": "fr/tts/adbf0d6423d0.m4a",
    "offrez": "fr/tts/7a7e18c4f592.m4a",
@@ -1625,13 +1914,122 @@
    "ayons offert": "fr/tts/20ca233e9e5a.m4a",
    "ayez offert": "fr/tts/3ad56aec62f1.m4a",
    "aient offert": "fr/tts/769d0e52e556.m4a",
+   "Je lui avais offert un livre avant qu'elle arrive.": "fr/tts/facd210166bd.m4a",
+   "Ils offrirent au roi un magnifique cheval.": "fr/tts/c309b89ecf2b.m4a",
+   "Ma grand-mère m'offrait toujours des fleurs.": "fr/tts/8fb973c4bc5f.m4a",
+   "L'année dernière, il m'a offert un vélo.": "fr/tts/f0ff2d080ba0.m4a",
+   "Aujourd'hui, nous avons offert un tableau à nos parents.": "fr/tts/9d7a36f41bd1.m4a",
+   "J'offre toujours des fleurs à ma mère.": "fr/tts/18d0b5b90e03.m4a",
+   "Tu es en train d'offrir un livre à ton frère.": "fr/tts/c1a05d3e5525.m4a",
+   "Ils vont lui offrir un vélo.": "fr/tts/4e442726b51b.m4a",
+   "Tu m'offriras un nouveau téléphone ?": "fr/tts/4189e8e56a7b.m4a",
+   "Nous t'offririons bien un chien.": "fr/tts/c0ff9145dcd6.m4a",
+   "Elle t'aurait offert un gâteau, mais elle était absente.": "fr/tts/a054a9430dab.m4a",
+   "Je veux que vous offriez une bouteille de vin à votre oncle.": "fr/tts/57d1c30864ae.m4a",
+   "Je doute qu'il ait offert ce livre à Marie.": "fr/tts/f85aca4c9668.m4a",
+   "Alors il lui a offert des boîtes colorées pour son nouveau travail.": "fr/tts/fe91aef69d74.m4a",
+   "Le moine lui a offert une tourte chaude et lui a montré les ruelles.": "fr/tts/fbbf6e6faca3.m4a",
    "Ses parents lui offrent un cadeau rigolo.": "fr/tts/be2c0b59e315.m4a",
-   "cadeau": "fr/tts/79b912fd0b31.m4a",
-   "lui": "fr/tts/6bb29891ff5f.m4a",
-   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "Elle lui montre la route et lui offre un morceau de jambon.": "fr/tts/cfa16cdbcfbb.m4a",
+   "absente": "fr/tts/b4538477591c.m4a",
+   "boîtes": "fr/tts/e49b55286cc2.m4a",
+   "colorées": "fr/tts/1b84c90ec688.m4a",
+   "d'offrir": "fr/tts/85fdc44a35c7.m4a",
+   "j'offre": "fr/tts/d0ef513fdcce.m4a",
+   "jambon": "fr/tts/2b3538bfdf2a.m4a",
+   "m'offrait": "fr/tts/c46d48954a2d.m4a",
+   "m'offriras": "fr/tts/c7c7580e8dbf.m4a",
+   "magnifique": "fr/tts/8ba0f6d75022.m4a",
+   "moine": "fr/tts/2027e897c693.m4a",
    "rigolo": "fr/tts/490489b1a8ff.m4a",
+   "ruelles": "fr/tts/295cb6aedb94.m4a",
+   "t'offririons": "fr/tts/d6cae7b3146b.m4a",
+   "tourte": "fr/tts/02a0750563c3.m4a",
+   "vin": "fr/tts/f906b5d7e0c7.m4a",
+   "offre": "fr/tts/1d1ff69cbeee.m4a",
+   "Julie l'a remercié mille fois et lui a offert un café.": "fr/tts/f59d43ba5ecb.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "bouteille": "fr/tts/77badd5dfdb0.m4a",
+   "cadeau": "fr/tts/79b912fd0b31.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaude": "fr/tts/6327efe8bb35.m4a",
+   "cheval": "fr/tts/8682e5bb1b5e.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "doute": "fr/tts/0a3968099433.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fleurs": "fr/tts/86d54bb35c53.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "gâteau": "fr/tts/ceff49293c52.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "julie": "fr/tts/b69f1a456b12.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "marie": "fr/tts/1849441cc463.m4a",
+   "mille": "fr/tts/1c35cbbc5c38.m4a",
+   "montre": "fr/tts/964ebf2d6e9b.m4a",
+   "montré": "fr/tts/a9e3defa94e8.m4a",
+   "morceau": "fr/tts/c99b6419a061.m4a",
+   "mère": "fr/tts/b6b3ba11a945.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "offert": "fr/tts/b0b679332a2a.m4a",
+   "oncle": "fr/tts/7fb71c496c8f.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "remercié": "fr/tts/3eae8b9b7203.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "route": "fr/tts/845e2a975cfc.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
-   "un": "fr/tts/2d524cbc5554.m4a"
+   "son": "fr/tts/463e51b6e257.m4a",
+   "t'aurait": "fr/tts/dac74c8fdb5c.m4a",
+   "tableau": "fr/tts/68f2f77c0e7d.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "votre": "fr/tts/c3b4fd9440f6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vélo": "fr/tts/fc0b6d907a21.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

@@ -458,11 +458,23 @@
    "es": "¿Vas a repetir esta frase?",
    "fr": "Tu vas répéter cette phrase ?"
   },
+  "FUT": {
+   "pl": "Nauczycielka powtórzy pytanie jutro.",
+   "en": "The teacher will repeat the question tomorrow.",
+   "es": "La profesora repetirá la pregunta mañana.",
+   "fr": "La professeure répètera la question demain."
+  },
+  "COND": {
+   "pl": "Czy powtórzyłabyś to zdanie?",
+   "en": "Would you repeat this sentence?",
+   "es": "¿Repetirías esta frase?",
+   "fr": "Répèterais-tu cette phrase ?"
+  },
   "COND2": {
-   "pl": "Powtórzylibyśmy zdjęcie.",
-   "en": "We would have repeated the photo.",
-   "es": "Habríamos repetido la foto.",
-   "fr": "Nous aurions répété la photo."
+   "pl": "Powtórzylibyśmy zdjęcie, gdyby wyszło rozmazane.",
+   "en": "We would have repeated the photo if it had been blurry.",
+   "es": "Habríamos repetido la foto si hubiera salido borrosa.",
+   "fr": "Nous aurions répété la photo si elle était floue."
   },
   "SUBJ": {
    "pl": "Ważne, żeby powtórzyli słówka.",
@@ -584,7 +596,7 @@
  "glossary": {
   "en": {
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
@@ -599,39 +611,49 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
    },
    "believe": {
-    "pl": "wierzyć",
+    "pl": "wierzyć, uwierzyć",
     "es": "creer",
     "fr": "croire"
    },
    "better": {
-    "pl": "lepiej",
+    "pl": "lepszy, lepiej",
     "es": "mejor",
-    "fr": "mieux"
+    "fr": "meilleur, mieux"
+   },
+   "blurry": {
+    "pl": "nieostry, rozmyty",
+    "es": "borroso, desenfocado",
+    "fr": "flou"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "can": {
-    "pl": "może",
-    "es": "puede",
-    "fr": "peut"
+    "pl": "móc, umieć",
+    "es": "poder, saber",
+    "fr": "pouvoir, savoir"
    },
    "chapter": {
     "pl": "rozdział",
@@ -639,29 +661,29 @@
     "fr": "chapitre"
    },
    "dialogue": {
-    "pl": "dialog",
+    "pl": "dialog, rozmowa",
     "es": "diálogo",
     "fr": "dialogue"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -671,27 +693,32 @@
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
     "es": "yo",
     "fr": "je"
    },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "king": {
     "pl": "król",
@@ -700,26 +727,26 @@
    },
    "lesson": {
     "pl": "lekcja",
-    "es": "lección",
-    "fr": "leçon"
+    "es": "lección, clase",
+    "fr": "leçon, cours"
    },
    "lessons": {
     "pl": "lekcje",
-    "es": "clases",
-    "fr": "cours"
+    "es": "lecciones",
+    "fr": "leçons"
    },
    "memorise": {
-    "pl": "zapamiętać",
-    "es": "memorizar",
-    "fr": "mémoriser"
+    "pl": "zapamiętywać, uczyć się na pamięć",
+    "es": "memorizar, aprender de memoria",
+    "fr": "mémoriser, apprendre par cœur"
    },
    "mistake": {
-    "pl": "błąd",
-    "es": "error",
-    "fr": "erreur"
+    "pl": "błąd, pomyłka",
+    "es": "error, equivocación",
+    "fr": "erreur, faute"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
@@ -734,8 +761,8 @@
     "fr": "maintenant"
    },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto",
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía",
     "fr": "photo"
    },
    "question": {
@@ -744,28 +771,28 @@
     "fr": "question"
    },
    "repeat": {
-    "pl": "powtórzyć",
+    "pl": "powtarzać",
     "es": "repetir",
-    "fr": "renouveler"
+    "fr": "répéter"
    },
    "repeated": {
-    "pl": "powtórzyła",
-    "es": "repitió",
-    "fr": "répéta"
+    "pl": "powtarzać",
+    "es": "repetir",
+    "fr": "répéter"
    },
    "repeating": {
-    "pl": "powtarzających",
-    "es": "repetía (que repetía)",
-    "fr": "répétant"
+    "pl": "powtarzać",
+    "es": "repetir",
+    "fr": "répéter"
    },
    "repeats": {
-    "pl": "powtarza",
-    "es": "repite",
-    "fr": "il répète"
+    "pl": "powtarzać",
+    "es": "repetir",
+    "fr": "répéter"
    },
    "sentence": {
     "pl": "zdanie",
-    "es": "frase",
+    "es": "frase, oración",
     "fr": "phrase"
    },
    "she": {
@@ -774,54 +801,59 @@
     "fr": "elle"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
    },
    "waited": {
-    "pl": "czekała",
-    "es": "esperaba",
-    "fr": "attendait"
+    "pl": "czekać, poczekać",
+    "es": "esperar",
+    "fr": "attendre"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -834,9 +866,14 @@
     "fr": "quand"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "words": {
     "pl": "słowa",
@@ -844,9 +881,9 @@
     "fr": "mots"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -854,47 +891,51 @@
     "fr": "hier"
    },
    "yet": {
-    "pl": "jednak",
-    "es": "sin embargo",
-    "fr": "pourtant"
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "alta": {
     "pl": "wysoka",
-    "fr": "haute"
+    "fr": "haute, élevée"
    },
    "aprecia": {
-    "pl": "docenia",
-    "fr": "apprécie"
+    "pl": "doceniać",
+    "fr": "apprécier"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
+   },
+   "borrosa": {
+    "pl": "rozmyta, niewyraźna",
+    "fr": "floue, brouillée"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
    "capítulo": {
-    "pl": "rozdział",
+    "pl": "rozdział, rozdział książki",
     "fr": "chapitre"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "concretas": {
@@ -906,99 +947,111 @@
     "fr": "chœur"
    },
    "creían": {
-    "pl": "uważali",
-    "fr": "croyaient"
+    "pl": "wierzyć, uważać",
+    "fr": "croire"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "dependiente": {
-    "pl": "sprzedawca",
+    "pl": "sprzedawca, ekspedient",
     "fr": "vendeur"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "detrás": {
-    "pl": "za",
+    "pl": "za, z tyłu",
     "fr": "derrière"
    },
    "diálogo": {
-    "pl": "dialog",
+    "pl": "dialog, rozmowa",
     "fr": "dialogue"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "eligió": {
-    "pl": "wybrał",
-    "fr": "a choisi"
+    "pl": "wybierać, wybrać",
+    "fr": "choisir, élire"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "error": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "fr": "erreur"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "escucha": {
-    "pl": "słucha",
-    "fr": "écoute"
+    "pl": "słuchać",
+    "fr": "écouter"
    },
    "escuchó": {
-    "pl": "wysłuchał",
-    "fr": "a écouté"
+    "pl": "słuchać, posłuchać, usłyszeć",
+    "fr": "écouter"
    },
    "esfuerzos": {
-    "pl": "wysiłki",
+    "pl": "wysiłki, starania",
     "fr": "efforts"
    },
    "esperó": {
-    "pl": "czekała",
-    "fr": "a attendu"
+    "pl": "czekać, oczekiwać",
+    "fr": "attendre"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "foto": {
-    "pl": "zdjęcie",
+    "pl": "zdjęcie, fotografia",
     "fr": "photo"
    },
    "frase": {
-    "pl": "zdanie",
+    "pl": "zdanie, fraza",
     "fr": "phrase"
    },
    "frases": {
-    "pl": "zdania",
+    "pl": "zdania, frazy",
     "fr": "phrases"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habéis": {
+    "pl": "mieć (wy, czas. posiłkowy)",
+    "fr": "avoir (vous, auxiliaire)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "irene": {
@@ -1006,51 +1059,55 @@
     "fr": "Irene (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "lecciones": {
     "pl": "lekcje",
     "fr": "leçons"
    },
    "lección": {
-    "pl": "lekcję",
+    "pl": "lekcja",
     "fr": "leçon"
    },
    "llegó": {
-    "pl": "dotarł",
-    "fr": "est arrivé"
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "madre": {
     "pl": "matka",
     "fr": "mère"
    },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
    "mejor": {
-    "pl": "lepiej",
-    "fr": "meilleur"
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
    },
    "memorizarlas": {
     "pl": "zapamiętać je",
     "fr": "les mémoriser"
    },
    "misma": {
-    "pl": "ta sama",
-    "fr": "même"
+    "pl": "sama",
+    "fr": "même (elle-même)"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
    "orden": {
-    "pl": "porządek",
+    "pl": "rozkaz, porządek",
     "fr": "ordre"
    },
    "paciencia": {
@@ -1063,87 +1120,127 @@
    },
    "palabras": {
     "pl": "słowa",
-    "fr": "mots"
+    "fr": "mots, paroles"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "poder": {
-    "pl": "móc",
+    "pl": "móc, potrafić",
     "fr": "pouvoir"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "pregunta": {
-    "pl": "pyta",
-    "fr": "demande"
+    "pl": "pytanie",
+    "fr": "question"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
+   "profesora": {
+    "pl": "nauczycielka",
+    "fr": "professeure, maîtresse"
+   },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "repetido": {
-    "pl": "repetir – powtarzać; repetido – powtarzano",
-    "fr": "repetir – répéter ; repetido – répété"
+    "pl": "powtarzać",
+    "fr": "répéter"
    },
    "repetir": {
-    "pl": "powtórzenia",
-    "fr": "renouveler / répéter"
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repetirá": {
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repetirías": {
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repetí": {
+    "pl": "powtarzać",
+    "fr": "répéter"
    },
    "repetía": {
-    "pl": "powtarzał",
-    "fr": "répétait"
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repitan": {
+    "pl": "powtarzać",
+    "fr": "répéter"
    },
    "repite": {
-    "pl": "powtarza",
-    "fr": "répète"
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repitiendo": {
+    "pl": "powtarzać",
+    "fr": "répéter"
+   },
+   "repitiera": {
+    "pl": "powtarzać",
+    "fr": "répéter"
    },
    "repitió": {
-    "pl": "powtórzyła",
+    "pl": "powtarzać",
     "fr": "répéter"
    },
    "rey": {
     "pl": "król",
     "fr": "roi"
    },
+   "salido": {
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
    "silencio": {
-    "pl": "cisza",
+    "pl": "cisza, milczenie",
     "fr": "silence"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sueño": {
-    "pl": "marzenie",
-    "fr": "rêve"
+    "pl": "sen, marzenie",
+    "fr": "rêve, sommeil"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "théo": {
     "pl": "Théo (imię)",
     "fr": "Théo (prénom)"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "voces": {
     "pl": "głosy",
@@ -1154,62 +1251,66 @@
     "fr": "voix"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "apprécie": {
-    "pl": "cieszy się",
-    "es": "disfruta, aprecia"
+    "pl": "cieszyć się (czymś)",
+    "es": "disfrutar"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "attendit": {
+    "pl": "czekać, oczekiwać",
+    "es": "esperar"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "avez": {
-    "pl": "macie",
-    "es": "han"
+    "pl": "mieć (wy)",
+    "es": "tener (vosotros)"
    },
    "avions": {
-    "pl": "mieliśmy (tu: avions su – wiedzieliśmy)",
-    "es": "habíamos (aquí: avions su – hubiéramos sabido)"
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chapitre": {
     "pl": "rozdział",
@@ -1224,19 +1325,23 @@
     "es": "coro"
    },
    "croyaient": {
-    "pl": "uważali, wierzyli",
-    "es": "creían"
+    "pl": "wierzyć, ufać",
+    "es": "creer"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
    "dialogue": {
-    "pl": "dialog",
+    "pl": "dialog, rozmowa",
     "es": "diálogo"
    },
    "déjà": {
@@ -1244,7 +1349,7 @@
     "es": "ya"
    },
    "efforts": {
-    "pl": "wysiłki",
+    "pl": "wysiłki, starania",
     "es": "esfuerzos"
    },
    "elle": {
@@ -1252,23 +1357,27 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "entendit": {
-    "pl": "usłyszał",
-    "es": "oyó"
+    "pl": "słyszeć, usłyszeć",
+    "es": "oír, escuchar"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "floue": {
+    "pl": "nieostra, rozmyta",
+    "es": "borrosa, desenfocada"
+   },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
    },
    "haute": {
@@ -1288,7 +1397,7 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "irene": {
@@ -1296,31 +1405,31 @@
     "es": "Irene (nombre)"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "l'erreur": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "es": "el error"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "leçon": {
-    "pl": "lekcja",
+    "pl": "lekcja, nauka",
     "es": "lección"
    },
    "leçons": {
@@ -1328,7 +1437,7 @@
     "es": "lecciones"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
    "mieux": {
@@ -1336,7 +1445,7 @@
     "es": "mejor"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mot": {
@@ -1352,48 +1461,52 @@
     "es": "memorizar"
    },
    "même": {
-    "pl": "nawet",
-    "es": "incluso"
+    "pl": "to samo, ten sam",
+    "es": "mismo"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "ordre": {
-    "pl": "rozkaz, polecenie",
-    "es": "orden"
+    "pl": "porządek, kolejność, rozkaz",
+    "es": "orden, ordenanza"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "patience": {
     "pl": "cierpliwość",
     "es": "paciencia"
    },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
    "photo": {
-    "pl": "zdjęcie",
-    "es": "foto"
+    "pl": "zdjęcie, fotografia",
+    "es": "foto, fotografía"
    },
    "phrase": {
-    "pl": "zdanie",
+    "pl": "zdanie, fraza",
     "es": "frase"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
+   },
+   "professeure": {
+    "pl": "profesorka, nauczycielka",
+    "es": "profesora"
    },
    "qu'elle": {
     "pl": "że ona",
@@ -1408,15 +1521,15 @@
     "es": "cuando"
    },
    "question": {
-    "pl": "pytanie",
-    "es": "pregunta"
+    "pl": "pytanie, kwestia",
+    "es": "pregunta, cuestión"
    },
    "qui": {
-    "pl": "który",
-    "es": "que"
+    "pl": "kto, który",
+    "es": "quién, que"
    },
    "recette": {
-    "pl": "przepis",
+    "pl": "przepis (kulinarny), recepta",
     "es": "receta"
    },
    "roi": {
@@ -1424,31 +1537,43 @@
     "es": "rey"
    },
    "répète": {
-    "pl": "powtarza",
-    "es": "repite"
+    "pl": "powtarzać",
+    "es": "repetir"
+   },
+   "répètent": {
+    "pl": "powtarzać",
+    "es": "repetir"
+   },
+   "répètera": {
+    "pl": "powtarzać",
+    "es": "repetir"
+   },
+   "répèterais-tu": {
+    "pl": "powtarzać (ty)",
+    "es": "repetir (tú)"
    },
    "répéta": {
-    "pl": "powtórzyła",
-    "es": "repitió"
+    "pl": "powtarzać",
+    "es": "repetir"
    },
    "répétait": {
-    "pl": "powtarzał",
-    "es": "repetía"
+    "pl": "powtarzać",
+    "es": "repetir"
    },
    "répéter": {
-    "pl": "ćwiczyć, odrabiać próbę",
-    "es": "ensayar"
+    "pl": "powtarzać",
+    "es": "repetir"
    },
    "répété": {
-    "pl": "powtarzali",
-    "es": "repetimos"
+    "pl": "powtarzać",
+    "es": "repetir"
    },
    "rêve": {
     "pl": "marzenie",
     "es": "sueño"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "semaine": {
@@ -1456,16 +1581,20 @@
     "es": "semana"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
    "silence": {
-    "pl": "cisza",
+    "pl": "cisza, milczenie",
     "es": "silencio"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "trois": {
     "pl": "trzy",
@@ -1476,12 +1605,16 @@
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "vendeur": {
     "pl": "sprzedawca",
@@ -1492,16 +1625,20 @@
     "es": "voz"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "écoute": {
-    "pl": "słucha",
-    "es": "escucha"
+    "pl": "słuchać, słuchać (kogoś)",
+    "es": "escuchar"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1524,14 +1661,6 @@
    "am repeating": "en/tts/ef4fefb1211c.m4a",
    "are repeating": "en/tts/1e07c3ad9451.m4a",
    "is repeating": "en/tts/2f0701ff9713.m4a",
-   "He repeats his lessons aloud so that he can memorise them better.": "en/tts/a7228c4971ec.m4a",
-   "believe": "en/tts/7141b2c8cfaa.m4a",
-   "chapter": "en/tts/25b3119b480d.m4a",
-   "dialogue": "en/tts/2c924f9ea461.m4a",
-   "memorise": "en/tts/37ae33d7f6c7.m4a",
-   "repeating": "en/tts/7598d7e149d9.m4a",
-   "sentence": "en/tts/782daf3ba087.m4a",
-   "waited": "en/tts/1a508931ec4b.m4a",
    "When the teacher came, we had already repeated the dialogue.": "en/tts/958fffc5c34c.m4a",
    "The king repeated the question and waited.": "en/tts/3e3c6d6ebcba.m4a",
    "He was repeating the words after his mum.": "en/tts/f34d24f4f668.m4a",
@@ -1540,9 +1669,19 @@
    "He repeats the sentence after the teacher.": "en/tts/3d160cb25bb5.m4a",
    "I am repeating the lesson now.": "en/tts/9e42edf3b0ce.m4a",
    "Are you going to repeat this sentence?": "en/tts/f17a35ba625d.m4a",
-   "We would have repeated the photo.": "en/tts/0376c6680f79.m4a",
+   "The teacher will repeat the question tomorrow.": "en/tts/2d7ec7d91d05.m4a",
+   "Would you repeat this sentence?": "en/tts/401cda0ac4b3.m4a",
+   "We would have repeated the photo if it had been blurry.": "en/tts/7be52b26aacd.m4a",
    "It is important that they repeat the words.": "en/tts/fc2b68c6386b.m4a",
    "They did not believe that she had repeated the mistake.": "en/tts/3dc91c3399ca.m4a",
+   "He repeats his lessons aloud so that he can memorise them better.": "en/tts/a7228c4971ec.m4a",
+   "blurry": "en/tts/cd58ba2de5ce.m4a",
+   "chapter": "en/tts/25b3119b480d.m4a",
+   "dialogue": "en/tts/2c924f9ea461.m4a",
+   "memorise": "en/tts/37ae33d7f6c7.m4a",
+   "repeating": "en/tts/7598d7e149d9.m4a",
+   "sentence": "en/tts/782daf3ba087.m4a",
+   "waited": "en/tts/1a508931ec4b.m4a",
    "repeats": "en/tts/bc2a61b89280.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "aloud": "en/tts/3951a01e8818.m4a",
@@ -1550,6 +1689,8 @@
    "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
    "better": "en/tts/03b768cf8b08.m4a",
    "came": "en/tts/5a6ecdef4498.m4a",
    "can": "en/tts/f50245e15b7f.m4a",
@@ -1560,6 +1701,7 @@
    "he": "en/tts/3d4e90077c2c.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "important": "en/tts/afeece58ebc5.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
@@ -1581,10 +1723,12 @@
    "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
    "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
    "words": "en/tts/88f9ff56cf2b.m4a",
    "would": "en/tts/006058baabf0.m4a",
    "yesterday": "en/tts/3a6b60816e6b.m4a",
@@ -1656,10 +1800,24 @@
    "repitiéramos": "es/tts/5b355f8fc27f.m4a",
    "repitierais": "es/tts/792aabd9dc30.m4a",
    "repitieran": "es/tts/546738ff5777.m4a",
+   "Cuando llegó el profesor, ya habíamos repetido el diálogo.": "es/tts/59e7201f15b5.m4a",
+   "El rey repitió la pregunta y esperó.": "es/tts/9c124ea24b64.m4a",
+   "Él repetía las palabras detrás de su madre.": "es/tts/e47cd364bc1b.m4a",
+   "Ayer repetí todo el capítulo.": "es/tts/854c18920977.m4a",
+   "¿Ya habéis repetido las palabras?": "es/tts/78b6c06a779b.m4a",
+   "Él repite la frase después del profesor.": "es/tts/2fe5627f295a.m4a",
+   "Estoy repitiendo la lección ahora.": "es/tts/5328b08e5919.m4a",
+   "¿Vas a repetir esta frase?": "es/tts/3cd32fd3ba97.m4a",
+   "La profesora repetirá la pregunta mañana.": "es/tts/9ef3f0739f95.m4a",
+   "¿Repetirías esta frase?": "es/tts/11457707d291.m4a",
+   "Habríamos repetido la foto si hubiera salido borrosa.": "es/tts/24ea9f7f5009.m4a",
+   "Es importante que repitan las palabras.": "es/tts/795edcc49cf2.m4a",
+   "No creían que repitiera el error.": "es/tts/3e4ed4226bec.m4a",
    "Por la noche, Théo eligió frases concretas y las repitió.": "es/tts/ce1e17c82a78.m4a",
    "Un dependiente aprecia sus esfuerzos y repite cada palabra con paciencia.": "es/tts/008806600ed8.m4a",
    "Repite sus lecciones en voz alta para poder memorizarlas mejor.": "es/tts/5f4992340fd8.m4a",
    "aprecia": "es/tts/aef380a7dd6c.m4a",
+   "borrosa": "es/tts/56e7d782f848.m4a",
    "capítulo": "es/tts/7ca3df1e5413.m4a",
    "concretas": "es/tts/461106fb7712.m4a",
    "creían": "es/tts/b7c92f462b65.m4a",
@@ -1670,21 +1828,12 @@
    "esperó": "es/tts/5b7dafc8c451.m4a",
    "frase": "es/tts/83181fb37f90.m4a",
    "memorizarlas": "es/tts/fd40e7a17d49.m4a",
-   "paciencia": "es/tts/0f963f75b135.m4a",
    "poder": "es/tts/ccc746cc0e59.m4a",
    "pregunta": "es/tts/4194e626dff1.m4a",
+   "profesora": "es/tts/1a7020407813.m4a",
    "repetido": "es/tts/a630d13a36ed.m4a",
-   "Cuando llegó el profesor, ya habíamos repetido el diálogo.": "es/tts/59e7201f15b5.m4a",
-   "El rey repitió la pregunta y esperó.": "es/tts/9c124ea24b64.m4a",
-   "Él repetía las palabras detrás de su madre.": "es/tts/e47cd364bc1b.m4a",
-   "Ayer repetí todo el capítulo.": "es/tts/854c18920977.m4a",
-   "¿Ya habéis repetido las palabras?": "es/tts/78b6c06a779b.m4a",
-   "Él repite la frase después del profesor.": "es/tts/2fe5627f295a.m4a",
-   "Estoy repitiendo la lección ahora.": "es/tts/5328b08e5919.m4a",
-   "¿Vas a repetir esta frase?": "es/tts/3cd32fd3ba97.m4a",
-   "Habríamos repetido la foto.": "es/tts/7bcee1c70e95.m4a",
-   "Es importante que repitan las palabras.": "es/tts/795edcc49cf2.m4a",
-   "No creían que repitiera el error.": "es/tts/3e4ed4226bec.m4a",
+   "repitiendo": "es/tts/ff210e8e23d9.m4a",
+   "salido": "es/tts/a7fdacb2621e.m4a",
    "repetía": "es/tts/5ab0aa5a8382.m4a",
    "repite": "es/tts/0dfa7ba26125.m4a",
    "En el sueño escuchó un coro de voces que repetía una misma orden.": "es/tts/167327784f39.m4a",
@@ -1712,6 +1861,9 @@
    "foto": "es/tts/d329b84595ae.m4a",
    "frases": "es/tts/8122536d7629.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habéis": "es/tts/602576a01096.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
    "irene": "es/tts/52d47f8e30f8.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
@@ -1720,11 +1872,13 @@
    "lección": "es/tts/e3a298b8e7a9.m4a",
    "llegó": "es/tts/840a23d24a1e.m4a",
    "madre": "es/tts/2284a07610bf.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
    "mejor": "es/tts/0da637234234.m4a",
    "misma": "es/tts/10f088decf0d.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "orden": "es/tts/aee586172d61.m4a",
+   "paciencia": "es/tts/0f963f75b135.m4a",
    "palabra": "es/tts/9b208ab2a878.m4a",
    "palabras": "es/tts/b6ed934f1968.m4a",
    "para": "es/tts/95891f770908.m4a",
@@ -1732,6 +1886,7 @@
    "profesor": "es/tts/178dab42ed40.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
    "silencio": "es/tts/7dc52b7769a7.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sueño": "es/tts/15f793b5678a.m4a",
@@ -1740,6 +1895,7 @@
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "voces": "es/tts/de809c27af94.m4a",
    "voz": "es/tts/a4ab0dbd4a3e.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
@@ -1760,7 +1916,6 @@
    "répétâtes": "fr/tts/0df8017bbbb4.m4a",
    "répétèrent": "fr/tts/bd02784184c0.m4a",
    "répétais": "fr/tts/8dc1b9f112eb.m4a",
-   "répétait": "fr/tts/02a6740ec609.m4a",
    "répétions": "fr/tts/032f4cad69fc.m4a",
    "répétiez": "fr/tts/4d3f203f0bc3.m4a",
    "répétaient": "fr/tts/6bf59294d839.m4a",
@@ -1770,7 +1925,6 @@
    "avons répété": "fr/tts/226a703a9ab4.m4a",
    "avez répété": "fr/tts/397291381948.m4a",
    "ont répété": "fr/tts/455db832fda7.m4a",
-   "répète": "fr/tts/4ce798ca6440.m4a",
    "répètes": "fr/tts/ef9f00fefefd.m4a",
    "répétons": "fr/tts/ed7d5774efb5.m4a",
    "répétez": "fr/tts/7cc6ac9ba4c0.m4a",
@@ -1809,54 +1963,114 @@
    "ayons répété": "fr/tts/d4d4510de42a.m4a",
    "ayez répété": "fr/tts/1f6f939e2462.m4a",
    "aient répété": "fr/tts/0e344689c32b.m4a",
-   "Dans le rêve, elle entendit un chœur de voix qui répétait un même ordre.": "fr/tts/28abd13b6c32.m4a",
+   "Quand le professeur est arrivé, nous avions déjà répété le dialogue.": "fr/tts/6d216303b851.m4a",
+   "Le roi répéta la question et attendit.": "fr/tts/4da31fc13210.m4a",
+   "Il répétait les mots après sa maman.": "fr/tts/f141d14f7a81.m4a",
+   "Hier, j'ai répété tout le chapitre.": "fr/tts/8bd09c06846e.m4a",
+   "Vous avez déjà répété les mots ?": "fr/tts/e6a4ef9a9a6b.m4a",
+   "Il répète la phrase après le professeur.": "fr/tts/406ec821e34a.m4a",
+   "Je répète la leçon en ce moment.": "fr/tts/1ba33a5deb78.m4a",
+   "Tu vas répéter cette phrase ?": "fr/tts/9aba49ae3bce.m4a",
+   "La professeure répètera la question demain.": "fr/tts/450b5197cd28.m4a",
+   "Répèterais-tu cette phrase ?": "fr/tts/51b083a0ca19.m4a",
+   "Nous aurions répété la photo si elle était floue.": "fr/tts/a745f4a3f2b4.m4a",
+   "Il est important qu'ils répètent les mots.": "fr/tts/858d280b81bc.m4a",
+   "Ils ne croyaient pas qu'elle ait répété l'erreur.": "fr/tts/7d286d303f43.m4a",
    "Pendant une semaine, nous avons répété la recette trois fois.": "fr/tts/b65e43aa7789.m4a",
-   "Irene écoute chaque mot et répète en silence.": "fr/tts/ee8b95d92800.m4a",
    "Un vendeur apprécie ses efforts et répète chaque mot avec patience.": "fr/tts/e4b96d26d45e.m4a",
    "Il répète ses leçons à voix haute pour mieux les mémoriser.": "fr/tts/48fec78deafd.m4a",
    "apprécie": "fr/tts/7918a43d4f0f.m4a",
+   "attendit": "fr/tts/395a1a864eca.m4a",
+   "chapitre": "fr/tts/e2ae088078eb.m4a",
+   "croyaient": "fr/tts/a52bd1fbddb1.m4a",
+   "dialogue": "fr/tts/8e70fc5d4cb6.m4a",
+   "efforts": "fr/tts/97ed74e0ceba.m4a",
+   "floue": "fr/tts/b8aab4a66e05.m4a",
+   "mémoriser": "fr/tts/5f6282aa3d6d.m4a",
+   "patience": "fr/tts/78d4a26e9288.m4a",
+   "phrase": "fr/tts/a674b6815373.m4a",
+   "professeure": "fr/tts/2e8a430ab906.m4a",
+   "répèterais-tu": "fr/tts/8acdbee4f199.m4a",
+   "répété": "fr/tts/e35491b27ee5.m4a",
+   "vendeur": "fr/tts/ec083dc1e8ff.m4a",
+   "répétait": "fr/tts/02a6740ec609.m4a",
+   "répète": "fr/tts/4ce798ca6440.m4a",
+   "Dans le rêve, elle entendit un chœur de voix qui répétait un même ordre.": "fr/tts/28abd13b6c32.m4a",
+   "Irene écoute chaque mot et répète en silence.": "fr/tts/ee8b95d92800.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
+   "avez": "fr/tts/6253460477ff.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
    "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
    "chaque": "fr/tts/2b5d40ed29de.m4a",
    "chœur": "fr/tts/47061f722755.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
-   "efforts": "fr/tts/97ed74e0ceba.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "en": "fr/tts/dfb18faab84a.m4a",
    "entendit": "fr/tts/23b4a96a4f54.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "fois": "fr/tts/8c4c98c38eef.m4a",
    "haute": "fr/tts/7e371ce9a84f.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
    "irene": "fr/tts/2b30e33d3fd1.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'erreur": "fr/tts/f7a703d05f02.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
+   "leçon": "fr/tts/b5c340f821e2.m4a",
    "leçons": "fr/tts/feca31e8841b.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
    "mieux": "fr/tts/d0252b877f40.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "mot": "fr/tts/7ba134906019.m4a",
-   "mémoriser": "fr/tts/5f6282aa3d6d.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
    "même": "fr/tts/0acb18f9ed3c.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
    "ordre": "fr/tts/bfa95197ee3b.m4a",
-   "patience": "fr/tts/78d4a26e9288.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "photo": "fr/tts/419f3f1a19c7.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "question": "fr/tts/02236035110a.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
    "recette": "fr/tts/8122c2fffc1a.m4a",
-   "répété": "fr/tts/e35491b27ee5.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
    "rêve": "fr/tts/d9409b5a5123.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
    "semaine": "fr/tts/2844c2241eaf.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "silence": "fr/tts/3c7e19f516ba.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "trois": "fr/tts/0234f78b6ea9.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "vendeur": "fr/tts/ec083dc1e8ff.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
    "voix": "fr/tts/ba81dd2ff3b2.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a",
-   "écoute": "fr/tts/43a2b2fd7abf.m4a"
+   "écoute": "fr/tts/43a2b2fd7abf.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

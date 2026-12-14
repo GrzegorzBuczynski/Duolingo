@@ -447,7 +447,7 @@
    "fr": "Je vote aux élections chaque année."
   },
   "CONT": {
-   "pl": "Czy właśnie teraz głosujesz?",
+   "pl": "Czy właśnie głosujesz?",
    "en": "Are you voting right now?",
    "es": "¿Estás votando ahora mismo?",
    "fr": "Tu votes en ce moment ?"
@@ -467,11 +467,11 @@
   "COND": {
    "pl": "Głosowałbym na tę partię.",
    "en": "I would vote for that party.",
-   "es": "Votaría por ese partido.",
+   "es": "Votaría a ese partido.",
    "fr": "Je voterais pour ce parti."
   },
   "COND2": {
-   "pl": "Oni zagłosowaliby, ale punkt był zamknięty.",
+   "pl": "Oni zagłosowaliby, ale punkt wyborczy był zamknięty.",
    "en": "They would have voted, but the office was closed.",
    "es": "Ellos habrían votado, pero el centro estaba cerrado.",
    "fr": "Ils auraient voté, mais le bureau était fermé."
@@ -481,6 +481,12 @@
    "en": "It is important that you vote tomorrow.",
    "es": "Es importante que votes mañana.",
    "fr": "Il est important que tu votes demain."
+  },
+  "SUBJ2": {
+   "pl": "Czekałem, aż zagłosujesz w wyborach.",
+   "en": "I was waiting for you to vote in the election.",
+   "es": "Esperaba que votaras en las elecciones.",
+   "fr": "J'attendais que tu aies voté aux élections."
   }
  },
  "more": {
@@ -515,7 +521,7 @@
    ],
    "PRES": [
     {
-     "pl": "Czy właśnie teraz głosujesz?",
+     "pl": "Czy właśnie głosujesz?",
      "en": "Are you voting right now?",
      "es": "¿Estás votando ahora mismo?",
      "fr": "Tu votes en ce moment ?"
@@ -531,14 +537,14 @@
     "fr": "déjà"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "but": {
     "pl": "ale",
@@ -547,8 +553,13 @@
    },
    "closed": {
     "pl": "zamknięty",
-    "es": "cerró",
-    "fr": "a fermé"
+    "es": "cerrado",
+    "fr": "fermé"
+   },
+   "election": {
+    "pl": "wybory",
+    "es": "elecciones",
+    "fr": "élection, élections"
    },
    "elections": {
     "pl": "wybory",
@@ -561,29 +572,29 @@
     "fr": "chaque"
    },
    "first": {
-    "pl": "pierwszy",
+    "pl": "pierwszy, najpierw",
     "es": "primero",
     "fr": "premier"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -596,34 +607,34 @@
     "fr": "je"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "lights": {
-    "pl": "światła",
+    "pl": "światła, lampy",
     "es": "luces",
-    "fr": "lumières"
+    "fr": "lumières, lampes"
    },
    "month": {
     "pl": "miesiąc",
@@ -631,14 +642,14 @@
     "fr": "mois"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "now": {
     "pl": "teraz",
@@ -651,47 +662,47 @@
     "fr": "bureau"
    },
    "out": {
-    "pl": "na zewnątrz",
-    "es": "fuera, hacia fuera",
-    "fr": "dehors"
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
    },
    "party": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie",
     "es": "fiesta",
-    "fr": "fête"
+    "fr": "fête, soirée"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -701,19 +712,34 @@
     "fr": "demain"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "vote": {
-    "pl": "głosowanie",
-    "es": "votación",
-    "fr": "vote"
+    "pl": "głosować",
+    "es": "votar",
+    "fr": "voter"
+   },
+   "voted": {
+    "pl": "głosować",
+    "es": "votar",
+    "fr": "voter"
+   },
+   "voting": {
+    "pl": "głosować",
+    "es": "votar",
+    "fr": "voter"
+   },
+   "waiting": {
+    "pl": "czekać (forma -ing)",
+    "es": "esperar (forma -ing)",
+    "fr": "attendre (forme -ing)"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -726,14 +752,14 @@
     "fr": "semaine"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -741,62 +767,62 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
    "centro": {
-    "pl": "centrum",
+    "pl": "centrum, środek",
     "fr": "centre"
    },
    "cerrado": {
-    "pl": "zamknęła się (cerrarse)",
-    "fr": "fermé"
+    "pl": "zamknięty, zamykać",
+    "fr": "fermé, fermer"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "elecciones": {
     "pl": "wybory",
@@ -804,169 +830,229 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "ese": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "esperaba": {
+    "pl": "oczekiwać, spodziewać się",
+    "fr": "attendre, s'attendre à"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "fue": {
-    "pl": "był",
-    "fr": "fut"
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "luz": {
-    "pl": "światło",
+    "pl": "światło, prąd",
     "fr": "lumière"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "nosotros": {
-    "pl": "my / nami",
+    "pl": "my, nas",
     "fr": "nous"
    },
    "partido": {
-    "pl": "mecz",
+    "pl": "mecz, mecz (sportowy)",
     "fr": "match"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "primera": {
     "pl": "pierwsza",
     "fr": "première"
    },
    "próxima": {
-    "pl": "następna",
-    "fr": "prochaine"
+    "pl": "następny, najbliższy",
+    "fr": "prochain, prochaine"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "semana": {
     "pl": "tydzień",
     "fr": "semaine"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vez": {
-    "pl": "raz",
-    "fr": "fois"
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
+   },
+   "votaban": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votado": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votando": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votar": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votaras": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votarás": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votaría": {
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votes": {
+    "pl": "głosować",
+    "fr": "voter"
    },
    "voto": {
-    "pl": "ślubowanie, przysięga",
-    "fr": "vœu"
+    "pl": "głosować",
+    "fr": "voter"
+   },
+   "votó": {
+    "pl": "głosować",
+    "fr": "voter"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "année": {
     "pl": "rok",
     "es": "año"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "aux": {
-    "pl": "do (à + les)",
-    "es": "a los (à + les)"
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bureau": {
-    "pl": "biuro",
-    "es": "oficina"
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chaque": {
     "pl": "każdy",
@@ -977,7 +1063,7 @@
     "es": "mañana"
    },
    "dernier": {
-    "pl": "zeszły",
+    "pl": "ostatni, ubiegły",
     "es": "último"
    },
    "déjà": {
@@ -985,19 +1071,19 @@
     "es": "ya"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "fermé": {
-    "pl": "zamknęła się (fermer)",
+    "pl": "zamknięty",
     "es": "cerrado"
    },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
    },
    "il": {
@@ -1009,31 +1095,35 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
+   },
+   "j'attendais": {
+    "pl": "czekać (ja)",
+    "es": "esperar (yo)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lumière": {
     "pl": "światło",
     "es": "luz"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "mois": {
@@ -1041,7 +1131,7 @@
     "es": "mes"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "nous": {
@@ -1049,32 +1139,32 @@
     "es": "nosotros"
    },
    "parti": {
-    "pl": "odszedł",
-    "es": "marchado (se fue)"
+    "pl": "wyjechać, odejść, odjechać",
+    "es": "irse, marcharse"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "première": {
     "pl": "pierwsza",
     "es": "primera"
    },
    "prochaine": {
-    "pl": "przyszły",
-    "es": "próxima"
+    "pl": "przyszła, następna",
+    "es": "próxima, siguiente"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "s'est": {
-    "pl": "się (czasownik zwrotny)",
-    "es": "se (verbo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "semaine": {
     "pl": "tydzień",
@@ -1084,29 +1174,53 @@
     "pl": "ty",
     "es": "tú"
    },
+   "vota": {
+    "pl": "głosować",
+    "es": "votar"
+   },
+   "votaient": {
+    "pl": "głosować",
+    "es": "votar"
+   },
    "vote": {
-    "pl": "głosowanie",
-    "es": "votación"
+    "pl": "głosować",
+    "es": "votar"
    },
    "voter": {
-    "pl": "głosować (faire voter – przeforsować)",
-    "es": "votar (faire voter – hacer aprobar)"
+    "pl": "głosować",
+    "es": "votar"
+   },
+   "voterais": {
+    "pl": "głosować",
+    "es": "votar"
+   },
+   "voteras-tu": {
+    "pl": "głosować (ty, czas przyszły)",
+    "es": "votar (tú, futuro)"
+   },
+   "votes": {
+    "pl": "głosować",
+    "es": "votar"
+   },
+   "voté": {
+    "pl": "głosować",
+    "es": "votar"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "élections": {
     "pl": "wybory",
     "es": "elecciones"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    },
    "éteinte": {
-    "pl": "zgasła",
-    "es": "apagada (se apagó)"
+    "pl": "zgaszona, wyłączona",
+    "es": "apagada"
    }
   }
  },
@@ -1130,7 +1244,6 @@
    "am voting": "en/tts/f63dde80d297.m4a",
    "are voting": "en/tts/64554b1d7dc4.m4a",
    "is voting": "en/tts/691920d84a49.m4a",
-   "elections": "en/tts/468b858d1145.m4a",
    "You had voted before us.": "en/tts/86c2ba9fafaf.m4a",
    "He voted for the first time in 1980.": "en/tts/93ea2882e0d1.m4a",
    "They were voting when the lights went out.": "en/tts/df2864f7f567.m4a",
@@ -1143,6 +1256,11 @@
    "I would vote for that party.": "en/tts/d0b63fbe413e.m4a",
    "They would have voted, but the office was closed.": "en/tts/a338c6015eb0.m4a",
    "It is important that you vote tomorrow.": "en/tts/74728c3324ef.m4a",
+   "I was waiting for you to vote in the election.": "en/tts/d41171cbc1e0.m4a",
+   "election": "en/tts/96676894ba1c.m4a",
+   "elections": "en/tts/468b858d1145.m4a",
+   "voting": "en/tts/6b0e73b88476.m4a",
+   "waiting": "en/tts/f0dec17202ac.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "before": "en/tts/66a411ca9632.m4a",
@@ -1256,8 +1374,6 @@
    "votáramos": "es/tts/4509046f4d38.m4a",
    "votarais": "es/tts/75a6335de928.m4a",
    "votaran": "es/tts/b9eddf2190cd.m4a",
-   "cerrado": "es/tts/94a2f656df26.m4a",
-   "elecciones": "es/tts/48e4d2ed7f07.m4a",
    "Vosotros habíais votado antes que nosotros.": "es/tts/e740d5abad89.m4a",
    "Él votó por primera vez en 1980.": "es/tts/15ca7a456c69.m4a",
    "Votaban cuando se fue la luz.": "es/tts/93b0fb8f180a.m4a",
@@ -1267,9 +1383,14 @@
    "¿Estás votando ahora mismo?": "es/tts/c3afcbff11f1.m4a",
    "Mañana por la mañana vamos a votar.": "es/tts/a154a8fb2297.m4a",
    "¿Votarás la próxima semana?": "es/tts/a3f9bbcade47.m4a",
-   "Votaría por ese partido.": "es/tts/53406c0d4031.m4a",
+   "Votaría a ese partido.": "es/tts/ec7010ea99c5.m4a",
    "Ellos habrían votado, pero el centro estaba cerrado.": "es/tts/bfeee3b0a0d7.m4a",
    "Es importante que votes mañana.": "es/tts/f521c09a52d3.m4a",
+   "Esperaba que votaras en las elecciones.": "es/tts/0bb4ec895f52.m4a",
+   "cerrado": "es/tts/94a2f656df26.m4a",
+   "elecciones": "es/tts/48e4d2ed7f07.m4a",
+   "votado": "es/tts/b3d8edaea5f4.m4a",
+   "votando": "es/tts/3153af4edd26.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
@@ -1282,9 +1403,12 @@
    "en": "es/tts/d1aea7899263.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "ese": "es/tts/aac2b96bd803.m4a",
+   "esperaba": "es/tts/6c8ea3708b59.m4a",
    "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "fue": "es/tts/17e5466a5aef.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
@@ -1306,6 +1430,7 @@
    "semana": "es/tts/bcb5e8bcb75d.m4a",
    "vamos": "es/tts/34b0167f92e1.m4a",
    "vez": "es/tts/1a7abac0a758.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
@@ -1371,7 +1496,68 @@
    "ait voté": "fr/tts/e38d8268d767.m4a",
    "ayons voté": "fr/tts/f76a5d467fce.m4a",
    "ayez voté": "fr/tts/9205b1273cba.m4a",
-   "aient voté": "fr/tts/de9f4dd433f9.m4a"
+   "aient voté": "fr/tts/de9f4dd433f9.m4a",
+   "Vous aviez voté avant nous.": "fr/tts/2b9915087107.m4a",
+   "Il vota pour la première fois en 1980.": "fr/tts/97bf0c66c598.m4a",
+   "Ils votaient quand la lumière s'est éteinte.": "fr/tts/973e3ea32f81.m4a",
+   "Il a voté le mois dernier.": "fr/tts/4159f886bc60.m4a",
+   "Nous avons déjà voté aujourd'hui.": "fr/tts/64ec5d8dcbcc.m4a",
+   "Je vote aux élections chaque année.": "fr/tts/fe2d6dd69812.m4a",
+   "Tu votes en ce moment ?": "fr/tts/c3870b1d85ed.m4a",
+   "Demain matin, nous allons voter.": "fr/tts/83562975c768.m4a",
+   "Voteras-tu la semaine prochaine ?": "fr/tts/802b9933b87d.m4a",
+   "Je voterais pour ce parti.": "fr/tts/a936f9279da3.m4a",
+   "Ils auraient voté, mais le bureau était fermé.": "fr/tts/7a995734ac39.m4a",
+   "Il est important que tu votes demain.": "fr/tts/8ff4c28025d0.m4a",
+   "J'attendais que tu aies voté aux élections.": "fr/tts/1411de4f26ea.m4a",
+   "j'attendais": "fr/tts/d3f22e392820.m4a",
+   "voteras-tu": "fr/tts/56ce6622c580.m4a",
+   "voté": "fr/tts/e125a80c6567.m4a",
+   "élections": "fr/tts/f3f34db298d9.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "année": "fr/tts/d9848ba74696.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fermé": "fr/tts/93c9062067d9.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lumière": "fr/tts/bb7c63eaab2a.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "mois": "fr/tts/0c869b3d7a67.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "parti": "fr/tts/f06d19dc7a7e.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "première": "fr/tts/d1313c8080cd.m4a",
+   "prochaine": "fr/tts/03cebd231455.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "semaine": "fr/tts/2844c2241eaf.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
+   "éteinte": "fr/tts/7633b147753c.m4a"
   }
  }
 }

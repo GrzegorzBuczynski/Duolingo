@@ -410,11 +410,29 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "Obudziłem dzieci przed szóstą.",
+   "en": "I had woken the children before six.",
+   "es": "Había despertado a los niños antes de las seis.",
+   "fr": "J'avais réveillé les enfants avant six heures."
+  },
   "LIT": {
    "pl": "Tamtego ranka obudził całą rodzinę.",
    "en": "That morning he woke the whole family.",
    "es": "Aquella mañana despertó a toda la familia.",
    "fr": "Ce matin-là, il réveilla toute la famille."
+  },
+  "IMPF": {
+   "pl": "Wczoraj cały czas mnie budziłeś.",
+   "en": "Yesterday you were waking me all the time.",
+   "es": "Ayer me despertabas todo el tiempo.",
+   "fr": "Hier tu me réveillais tout le temps."
+  },
+  "PAST": {
+   "pl": "Oni obudzili dziecko o szóstej.",
+   "en": "They woke the baby at six.",
+   "es": "Despertaron al bebé a las seis.",
+   "fr": "Ils ont réveillé le bébé à six heures."
   },
   "PERF": {
    "pl": "Dzisiaj już obudziliśmy tatę.",
@@ -574,14 +592,19 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "alarm": {
-    "pl": "alarm",
-    "es": "alarma",
-    "fr": "alarme"
+    "pl": "budzik, alarm",
+    "es": "despertador, alarma",
+    "fr": "réveil, alarme"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -589,14 +612,19 @@
     "fr": "déjà"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "baby": {
+    "pl": "niemowlę, bobas",
+    "es": "bebé",
+    "fr": "bébé"
    },
    "backache": {
     "pl": "ból pleców",
@@ -608,10 +636,15 @@
     "es": "estampido",
     "fr": "la détonation, le fracas"
    },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
    "better": {
-    "pl": "lepiej",
+    "pl": "lepszy, lepiej",
     "es": "mejor",
-    "fr": "mieux"
+    "fr": "meilleur, mieux"
    },
    "brother": {
     "pl": "brat",
@@ -625,13 +658,13 @@
    },
    "children": {
     "pl": "dzieci",
-    "es": "niños",
+    "es": "niños, hijos",
     "fr": "enfants"
    },
    "clock": {
-    "pl": "zegar",
+    "pl": "zegar, budzik",
     "es": "reloj",
-    "fr": "l'horloge"
+    "fr": "horloge, réveil"
    },
    "dad": {
     "pl": "tata",
@@ -644,7 +677,7 @@
     "fr": "jour"
    },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
    },
@@ -654,9 +687,9 @@
     "fr": "chaque"
    },
    "everyone": {
-    "pl": "wszyscy",
-    "es": "todos",
-    "fr": "tout le monde"
+    "pl": "wszyscy, każdy",
+    "es": "todos, cada uno",
+    "fr": "tout le monde, chacun"
    },
    "family": {
     "pl": "rodzina",
@@ -669,29 +702,29 @@
     "fr": "éclair"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "guard": {
-    "pl": "dozorca",
-    "es": "guardia",
-    "fr": "gardien"
+    "pl": "strażnik, straż",
+    "es": "guardia, vigilante",
+    "fr": "gardien, garde"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -699,14 +732,14 @@
     "fr": "il"
    },
    "heard": {
-    "pl": "usłyszał",
-    "es": "escuchó",
-    "fr": "a entendu"
+    "pl": "słyszeć, usłyszeć",
+    "es": "oír",
+    "fr": "entendre"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "i": {
     "pl": "ja",
@@ -714,57 +747,57 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "immediately": {
-    "pl": "natychmiast",
-    "es": "inmediatamente",
-    "fr": "immédiatement"
+    "pl": "natychmiast, zaraz",
+    "es": "inmediatamente, enseguida",
+    "fr": "immédiatement, tout de suite"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "light": {
-    "pl": "światło",
-    "es": "luz",
-    "fr": "lumière"
+    "pl": "światło, jasny, lekki",
+    "es": "luz, claro, ligero",
+    "fr": "lumière, clair, léger"
    },
    "loud": {
     "pl": "głośny",
     "es": "fuerte",
-    "fr": "bruyant"
+    "fr": "fort"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "no": {
-    "pl": "żaden",
-    "es": "ningún",
-    "fr": "aucune"
+    "pl": "nie, żaden",
+    "es": "no, ningún",
+    "fr": "non, aucun"
    },
    "noise": {
-    "pl": "hałas",
+    "pl": "hałas, szum",
     "es": "ruido",
     "fr": "bruit"
    },
@@ -774,33 +807,33 @@
     "fr": "maintenant"
    },
    "o'clock": {
-    "pl": "godzina",
+    "pl": "godzina (o godzinie)",
     "es": "en punto (la hora)",
-    "fr": "heures"
+    "fr": "heure (à ... heures)"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "owner": {
     "pl": "właściciel",
-    "es": "dueño",
+    "es": "dueño, propietario",
     "fr": "propriétaire"
    },
    "seven": {
@@ -808,50 +841,60 @@
     "es": "siete",
     "fr": "sept"
    },
+   "six": {
+    "pl": "sześć",
+    "es": "seis",
+    "fr": "six"
+   },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "sudden": {
-    "pl": "nagły",
-    "es": "repentino",
-    "fr": "soudain"
+    "pl": "nagły, gwałtowny",
+    "es": "repentino, súbito",
+    "fr": "soudain, subit"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "three": {
     "pl": "trzy",
     "es": "tres",
     "fr": "trois"
    },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
    "told": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "tom": {
     "pl": "Tom (imię)",
@@ -879,34 +922,39 @@
     "fr": "oncle"
    },
    "up": {
-    "pl": "wychowana (brought up)",
-    "es": "por (las escaleras, hacia arriba)",
-    "fr": "élevée (brought up)"
+    "pl": "w górę, do góry",
+    "es": "arriba",
+    "fr": "en haut"
    },
    "wake": {
-    "pl": "wake – obudzić (wake someone – kogoś)",
-    "es": "wake – despertar (wake someone – despertar a alguien)",
-    "fr": "wake – réveiller (wake someone – réveiller quelqu'un)"
+    "pl": "budzić",
+    "es": "despertar",
+    "fr": "réveiller"
    },
    "wakes": {
-    "pl": "budzi",
-    "es": "despierta",
-    "fr": "réveille"
+    "pl": "budzić",
+    "es": "despertar",
+    "fr": "réveiller"
    },
    "waking": {
-    "pl": "przebudzeniu",
+    "pl": "budzić",
     "es": "despertar",
-    "fr": "se réveillant"
+    "fr": "réveiller"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
     "es": "nosotros",
     "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "white": {
     "pl": "biały",
@@ -914,107 +962,152 @@
     "fr": "blanc"
    },
    "who": {
-    "pl": "który",
-    "es": "que",
+    "pl": "kto",
+    "es": "quién",
     "fr": "qui"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "woke": {
-    "pl": "obudził",
-    "es": "despertó",
-    "fr": "réveilla"
+    "pl": "budzić",
+    "es": "despertar",
+    "fr": "réveiller"
    },
    "woken": {
-    "pl": "obudził (had woken)",
-    "es": "despertado (had woken)",
-    "fr": "se réveiller (wake up – participe passé)"
+    "pl": "budzić",
+    "es": "despertar",
+    "fr": "réveiller"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquella": {
     "pl": "tamta",
-    "fr": "cette"
+    "fr": "celle-là, cette"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "bebé": {
+    "pl": "niemowlę, dziecko",
+    "fr": "bébé"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
    "contento": {
-    "pl": "zadowolony",
-    "fr": "content"
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
    },
    "contó": {
-    "pl": "opowiedział",
-    "fr": "a raconté"
+    "pl": "liczyć, opowiadać",
+    "fr": "compter, raconter"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "despertabas": {
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
    "despertado": {
-    "pl": "obudził (había despertado)",
-    "fr": "réveillé (había despertado – avait réveillé)"
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "despertador": {
     "pl": "budzik",
-    "fr": "réveil"
+    "fr": "réveil (horloge)"
+   },
+   "despertando": {
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "despertar": {
-    "pl": "obudzić się",
-    "fr": "se réveiller"
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
+   "despertara": {
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
+   "despertaron": {
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
+   "despertarás": {
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
+   "despertaría": {
+    "pl": "budzić",
+    "fr": "réveiller"
+   },
+   "despertéis": {
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "despertó": {
-    "pl": "obudził",
-    "fr": "a réveillé"
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "despierta": {
-    "pl": "budzi",
-    "fr": "réveille"
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "despierto": {
-    "pl": "przebudzony",
-    "fr": "éveillé, réveillé"
+    "pl": "budzić",
+    "fr": "réveiller"
    },
    "dueño": {
     "pl": "właściciel",
@@ -1022,119 +1115,123 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "enciende": {
     "pl": "zapala",
     "fr": "allume"
    },
    "enseguida": {
-    "pl": "od razu",
-    "fr": "tout de suite"
+    "pl": "zaraz, natychmiast",
+    "fr": "tout de suite, immédiatement"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
    },
    "estampido": {
     "pl": "trzask",
     "fr": "détonation"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "familia": {
     "pl": "rodzina",
     "fr": "famille"
    },
    "fuerte": {
-    "pl": "silny",
-    "fr": "fort"
+    "pl": "głośny, mocny, silny",
+    "fr": "fort, puissant"
    },
    "guardia": {
-    "pl": "strażnik",
-    "fr": "gardien"
+    "pl": "strażnik, straż",
+    "fr": "gardien, garde"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hermano": {
     "pl": "brat",
     "fr": "frère"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubieran": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "luz": {
-    "pl": "światło",
+    "pl": "światło, prąd",
     "fr": "lumière"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mejor": {
-    "pl": "lepiej",
-    "fr": "meilleur"
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
    },
    "niños": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nuestro": {
     "pl": "nasz",
     "fr": "notre"
    },
    "oído": {
-    "pl": "usłyszała",
-    "fr": "entendu"
+    "pl": "słyszeć, usłyszeć",
+    "fr": "entendre"
    },
    "papá": {
     "pl": "tata",
@@ -1145,19 +1242,23 @@
     "fr": "mais"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "ruido": {
-    "pl": "hałas",
+    "pl": "hałas, szum",
     "fr": "bruit"
    },
+   "seis": {
+    "pl": "sześć",
+    "fr": "six"
+   },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siete": {
@@ -1165,78 +1266,94 @@
     "fr": "sept"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "temprano": {
     "pl": "wcześnie",
     "fr": "tôt"
    },
    "tengo": {
-    "pl": "mam",
-    "fr": "j'ai"
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tres": {
     "pl": "trzy",
     "fr": "trois"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "tío": {
     "pl": "wujek",
     "fr": "oncle"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "allume": {
     "pl": "zapala",
     "es": "enciende"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "bruit": {
-    "pl": "hałas",
+    "pl": "hałas, szum, dźwięk",
     "es": "ruido"
    },
+   "bébé": {
+    "pl": "niemowlę, bobas",
+    "es": "bebé"
+   },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chaque": {
     "pl": "każdy",
@@ -1247,7 +1364,7 @@
     "es": "contento"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1264,15 +1381,15 @@
    },
    "enfants": {
     "pl": "dzieci",
-    "es": "niños"
+    "es": "niños, hijos"
    },
    "entendu": {
-    "pl": "usłyszał",
-    "es": "oyó"
+    "pl": "słyszeć, usłyszeć (imiesłów)",
+    "es": "oír, oído (participio)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
@@ -1287,12 +1404,16 @@
     "es": "hermano"
    },
    "gardien": {
-    "pl": "strażnik",
-    "es": "guardián"
+    "pl": "strażnik, dozorca",
+    "es": "guardián, vigilante"
    },
    "heures": {
     "pl": "godziny",
     "es": "horas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
@@ -1302,6 +1423,10 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -1310,21 +1435,25 @@
     "pl": "dzień",
     "es": "día"
    },
+   "l'aie": {
+    "pl": "mieć (go/jego)",
+    "es": "haber (lo)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
    },
    "lumière": {
     "pl": "światło",
@@ -1335,24 +1464,24 @@
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "matin-là": {
-    "pl": "tamtego ranka",
-    "es": "aquella mañana"
+    "pl": "tego ranka",
+    "es": "esa mañana"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "mieux": {
     "pl": "lepiej",
     "es": "mejor"
    },
    "n'ai": {
-    "pl": "nie (je n'ai pas cru – nie uwierzyłem)",
-    "es": "no (je n'ai pas cru – no creí)"
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "notre": {
     "pl": "nasz",
@@ -1366,77 +1495,113 @@
     "pl": "wujek",
     "es": "tío"
    },
+   "ont": {
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
    "papa": {
     "pl": "tata",
     "es": "papá"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "quartier": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, okręg",
     "es": "barrio"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "qui": {
-    "pl": "który",
-    "es": "que"
+    "pl": "kto, który",
+    "es": "quién, que"
    },
    "réveil": {
-    "pl": "budzik",
-    "es": "despertador"
+    "pl": "budzik, przebudzenie",
+    "es": "despertador, despertar"
    },
    "réveilla": {
-    "pl": "obudził się (se réveiller)",
-    "es": "despertó"
+    "pl": "budzić",
+    "es": "despertar"
+   },
+   "réveillais": {
+    "pl": "budzić",
+    "es": "despertar"
    },
    "réveille": {
-    "pl": "budzi",
-    "es": "despierta"
+    "pl": "budzić",
+    "es": "despertar"
    },
    "réveiller": {
-    "pl": "obudzić",
+    "pl": "budzić",
+    "es": "despertar"
+   },
+   "réveillerais": {
+    "pl": "budzić",
+    "es": "despertar"
+   },
+   "réveilleras": {
+    "pl": "budzić",
+    "es": "despertar"
+   },
+   "réveilles": {
+    "pl": "budzić",
+    "es": "despertar"
+   },
+   "réveilliez": {
+    "pl": "budzić",
     "es": "despertar"
    },
    "réveillé": {
-    "pl": "obudził",
-    "es": "despertó"
+    "pl": "budzić",
+    "es": "despertar"
    },
    "s'ils": {
-    "pl": "gdyby oni",
-    "es": "si ellos (hubieran)"
+    "pl": "jeśli oni",
+    "es": "si ellos"
    },
    "sept": {
     "pl": "siedem",
     "es": "siete"
+   },
+   "six": {
+    "pl": "sześć",
+    "es": "seis"
    },
    "statuette": {
     "pl": "figura",
     "es": "figura"
    },
    "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
+   },
+   "t'auraient": {
+    "pl": "mieć (ty)",
+    "es": "haber (te)"
    },
    "te": {
-    "pl": "się",
+    "pl": "cię, tobie",
     "es": "te"
    },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "tu": {
     "pl": "ty",
@@ -1444,27 +1609,27 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "vaut": {
-    "pl": "jest warta",
-    "es": "vale"
+    "pl": "warto, opłacać się",
+    "es": "valer, convenir"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "échappa": {
     "pl": "wymknęło się",
     "es": "se escapó"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1488,30 +1653,10 @@
    "am waking": "en/tts/541bff15ce6a.m4a",
    "are waking": "en/tts/d8e2866e6a50.m4a",
    "is waking": "en/tts/0d3d052658c1.m4a",
-   "The owner told him that a loud bang had woken him at three.": "en/tts/f8fb075c0770.m4a",
-   "One morning, he woke up with a tremendous backache.": "en/tts/7fd732b2c29e.m4a",
-   "The next morning, a sudden flash of white light woke everyone up.": "en/tts/d7df7a4736e4.m4a",
-   "Tom wakes up at seven o'clock.": "en/tts/9ec3b65521ff.m4a",
-   "The noise wakes the guard, who turns on the light immediately.": "en/tts/eb401698ecb8.m4a",
-   "backache": "en/tts/962e873c1808.m4a",
-   "bang": "en/tts/0d09108b77fd.m4a",
-   "children": "en/tts/2f44d8409353.m4a",
-   "everyone": "en/tts/78ad997072a0.m4a",
-   "family": "en/tts/12c072c2c9a5.m4a",
-   "flash": "en/tts/8fd79b1dfc2b.m4a",
-   "guard": "en/tts/d17868faec8b.m4a",
-   "immediately": "en/tts/f0a6de6c7dde.m4a",
-   "owner": "en/tts/84ee018674fa.m4a",
-   "sudden": "en/tts/5416be1da0b2.m4a",
-   "told": "en/tts/79664c566b8b.m4a",
-   "tom": "en/tts/f671cd79de78.m4a",
-   "tremendous": "en/tts/ec07dc087796.m4a",
-   "turns": "en/tts/b2749220e1b1.m4a",
-   "uncle": "en/tts/6d28436ca3bc.m4a",
-   "waking": "en/tts/d0574cf181be.m4a",
-   "white": "en/tts/eda4f30bf5d4.m4a",
-   "woken": "en/tts/595f71b93312.m4a",
+   "I had woken the children before six.": "en/tts/e88b634e9e80.m4a",
    "That morning he woke the whole family.": "en/tts/d42e3ff2cf5f.m4a",
+   "Yesterday you were waking me all the time.": "en/tts/8fedf01ac5be.m4a",
+   "They woke the baby at six.": "en/tts/0d2290097fac.m4a",
    "We have already woken Dad today.": "en/tts/c50cca9e9a78.m4a",
    "I wake the children at seven every day.": "en/tts/fa942ae20aa0.m4a",
    "Are you waking your brother now?": "en/tts/f28a902fad49.m4a",
@@ -1521,11 +1666,38 @@
    "They would have woken you if they had heard the alarm.": "en/tts/6cee097f9d45.m4a",
    "It is better that you wake the children early.": "en/tts/ab96bc7884be.m4a",
    "He was glad that I woke him early.": "en/tts/fb6a3dce1799.m4a",
+   "The owner told him that a loud bang had woken him at three.": "en/tts/f8fb075c0770.m4a",
+   "One morning, he woke up with a tremendous backache.": "en/tts/7fd732b2c29e.m4a",
+   "The next morning, a sudden flash of white light woke everyone up.": "en/tts/d7df7a4736e4.m4a",
+   "Tom wakes up at seven o'clock.": "en/tts/9ec3b65521ff.m4a",
+   "The noise wakes the guard, who turns on the light immediately.": "en/tts/eb401698ecb8.m4a",
+   "baby": "en/tts/0f2b4d0eca9a.m4a",
+   "backache": "en/tts/962e873c1808.m4a",
+   "bang": "en/tts/0d09108b77fd.m4a",
+   "children": "en/tts/2f44d8409353.m4a",
+   "everyone": "en/tts/78ad997072a0.m4a",
+   "family": "en/tts/12c072c2c9a5.m4a",
+   "flash": "en/tts/8fd79b1dfc2b.m4a",
+   "guard": "en/tts/d17868faec8b.m4a",
+   "immediately": "en/tts/f0a6de6c7dde.m4a",
+   "owner": "en/tts/84ee018674fa.m4a",
+   "six": "en/tts/a8655cf5f6c5.m4a",
+   "sudden": "en/tts/5416be1da0b2.m4a",
+   "told": "en/tts/79664c566b8b.m4a",
+   "tom": "en/tts/f671cd79de78.m4a",
+   "tremendous": "en/tts/ec07dc087796.m4a",
+   "turns": "en/tts/b2749220e1b1.m4a",
+   "uncle": "en/tts/6d28436ca3bc.m4a",
+   "waking": "en/tts/d0574cf181be.m4a",
+   "white": "en/tts/eda4f30bf5d4.m4a",
+   "woken": "en/tts/595f71b93312.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "alarm": "en/tts/206260e00e42.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "better": "en/tts/03b768cf8b08.m4a",
    "brother": "en/tts/5f7ea644aea5.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
@@ -1564,17 +1736,20 @@
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "three": "en/tts/8ab4037462c6.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "up": "en/tts/0f4f8cac1f87.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "who": "en/tts/6b2db165990d.m4a",
    "whole": "en/tts/e79270787e40.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
    "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
    "you": "en/tts/4527f17f8347.m4a",
    "your": "en/tts/44b77115ff9c.m4a"
   },
@@ -1645,19 +1820,10 @@
    "despertáramos": "es/tts/176d87f1ac97.m4a",
    "despertarais": "es/tts/2bc9c85b7ef7.m4a",
    "despertaran": "es/tts/8d205a99d228.m4a",
-   "El dueño le contó que un estampido fuerte lo había despertado a las tres.": "es/tts/fc5adc998cc1.m4a",
-   "El ruido despierta al guardia, que enciende la luz enseguida.": "es/tts/6922ff9bca83.m4a",
-   "contó": "es/tts/fbfc44fc4b5b.m4a",
-   "despertado": "es/tts/45f09611c020.m4a",
-   "dueño": "es/tts/d331d8384fda.m4a",
-   "enciende": "es/tts/ad640d778826.m4a",
-   "estampido": "es/tts/ef38e69f7662.m4a",
-   "guardia": "es/tts/c850437b1d4a.m4a",
-   "niños": "es/tts/c2c331220f78.m4a",
-   "nuestro": "es/tts/f8ab463e8df5.m4a",
-   "toda": "es/tts/09e63915f0a7.m4a",
-   "tío": "es/tts/dc5b3bf161d3.m4a",
+   "Había despertado a los niños antes de las seis.": "es/tts/652e84ad93cf.m4a",
    "Aquella mañana despertó a toda la familia.": "es/tts/89adee34b9f0.m4a",
+   "Ayer me despertabas todo el tiempo.": "es/tts/6243bbe526c0.m4a",
+   "Despertaron al bebé a las seis.": "es/tts/e5ba8d48a66f.m4a",
    "Hoy ya hemos despertado a papá.": "es/tts/6ddd981607a8.m4a",
    "Cada día despierto a los niños a las siete.": "es/tts/1b1ec939097e.m4a",
    "¿Estás despertando a tu hermano ahora?": "es/tts/413bdf850d50.m4a",
@@ -1667,10 +1833,27 @@
    "Te habrían despertado si hubieran oído el despertador.": "es/tts/883fc1d662f0.m4a",
    "Es mejor que despertéis a los niños temprano.": "es/tts/bf2908015abe.m4a",
    "Estaba contento de que lo despertara temprano.": "es/tts/7cfc8325fab1.m4a",
+   "El dueño le contó que un estampido fuerte lo había despertado a las tres.": "es/tts/fc5adc998cc1.m4a",
+   "El ruido despierta al guardia, que enciende la luz enseguida.": "es/tts/6922ff9bca83.m4a",
+   "bebé": "es/tts/6d31c1807ed8.m4a",
+   "contó": "es/tts/fbfc44fc4b5b.m4a",
+   "despertado": "es/tts/45f09611c020.m4a",
+   "despertando": "es/tts/efe4b14e42d5.m4a",
+   "dueño": "es/tts/d331d8384fda.m4a",
+   "enciende": "es/tts/ad640d778826.m4a",
+   "estampido": "es/tts/ef38e69f7662.m4a",
+   "guardia": "es/tts/c850437b1d4a.m4a",
+   "niños": "es/tts/c2c331220f78.m4a",
+   "nuestro": "es/tts/f8ab463e8df5.m4a",
+   "seis": "es/tts/38a8771f8562.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "tío": "es/tts/dc5b3bf161d3.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "aquella": "es/tts/823ee6cc0682.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "contento": "es/tts/01dc0f8b2aa1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
@@ -1680,6 +1863,7 @@
    "enseguida": "es/tts/970582973cd6.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
    "fuerte": "es/tts/e315f2dc9f37.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
@@ -1709,6 +1893,8 @@
    "te": "es/tts/c1cfda726d63.m4a",
    "temprano": "es/tts/d8471c306fb8.m4a",
    "tengo": "es/tts/e15376cdda37.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
    "tres": "es/tts/94a27c449a44.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
@@ -1778,25 +1964,92 @@
    "ayons réveillé": "fr/tts/231954a4260e.m4a",
    "ayez réveillé": "fr/tts/908e48897d69.m4a",
    "aient réveillé": "fr/tts/4714fbdac8bb.m4a",
+   "J'avais réveillé les enfants avant six heures.": "fr/tts/7d838be9cbdd.m4a",
+   "Ce matin-là, il réveilla toute la famille.": "fr/tts/7434afb8226e.m4a",
+   "Hier tu me réveillais tout le temps.": "fr/tts/115e050ca307.m4a",
+   "Ils ont réveillé le bébé à six heures.": "fr/tts/9ce491a6a3c2.m4a",
+   "Aujourd'hui, nous avons déjà réveillé papa.": "fr/tts/f02fd9b7b66b.m4a",
+   "Je réveille les enfants à sept heures chaque jour.": "fr/tts/9270d4c76987.m4a",
+   "Tu réveilles ton frère maintenant ?": "fr/tts/19e59fb0b51c.m4a",
+   "Nous allons réveiller notre oncle bientôt.": "fr/tts/11c3259a46c2.m4a",
+   "Est-ce que tu me réveilleras tôt demain ?": "fr/tts/8754954aefbf.m4a",
+   "Je te réveillerais, mais je n'ai pas de réveil.": "fr/tts/bc9588db5768.m4a",
+   "Ils t'auraient réveillé s'ils avaient entendu le réveil.": "fr/tts/6a4a6dbae1ec.m4a",
+   "Il vaut mieux que vous réveilliez les enfants tôt.": "fr/tts/15e243ba812c.m4a",
+   "Il était content que je l'aie réveillé tôt.": "fr/tts/bf4f0d7baa1e.m4a",
    "Mais la statuette lui échappa, et la détonation réveilla tout le quartier.": "fr/tts/4cc4822f77a7.m4a",
    "Le bruit réveille le gardien, qui allume la lumière tout de suite.": "fr/tts/206c74c46ed4.m4a",
    "allume": "fr/tts/b54d0c6a33a9.m4a",
-   "bruit": "fr/tts/3806f2137ca6.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
+   "bébé": "fr/tts/02a3dbc10ad1.m4a",
    "détonation": "fr/tts/04c07013bc6c.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "famille": "fr/tts/d495189c5407.m4a",
    "gardien": "fr/tts/d41f0c827659.m4a",
+   "l'aie": "fr/tts/0243014b5806.m4a",
+   "n'ai": "fr/tts/d8c64d456d12.m4a",
+   "oncle": "fr/tts/7fb71c496c8f.m4a",
+   "papa": "fr/tts/251773efd48b.m4a",
+   "réveillé": "fr/tts/7be9c5727071.m4a",
+   "statuette": "fr/tts/5df3ef707aa5.m4a",
+   "t'auraient": "fr/tts/c04615904ba9.m4a",
+   "vaut": "fr/tts/52993a8a143b.m4a",
+   "échappa": "fr/tts/4e1497347411.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "bruit": "fr/tts/3806f2137ca6.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "entendu": "fr/tts/54de881950b2.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
    "lumière": "fr/tts/bb7c63eaab2a.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matin-là": "fr/tts/a7c0c37809ca.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "mieux": "fr/tts/d0252b877f40.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "quartier": "fr/tts/0231eea66780.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
-   "statuette": "fr/tts/5df3ef707aa5.m4a",
+   "réveil": "fr/tts/731dbf4b1470.m4a",
+   "s'ils": "fr/tts/76b3f2a73071.m4a",
+   "sept": "fr/tts/719723a9531d.m4a",
+   "six": "fr/tts/71e5af9861a8.m4a",
    "suite": "fr/tts/2d33b7180149.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
-   "échappa": "fr/tts/4e1497347411.m4a"
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

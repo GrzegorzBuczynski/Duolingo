@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni krzyczeli do nas, zanim przyjechaliśmy.",
+   "en": "They had shouted to us before we arrived.",
+   "es": "Ellos nos habían gritado antes de que llegáramos.",
+   "fr": "Ils nous avaient crié avant que nous arrivions."
+  },
+  "LIT": {
+   "pl": "Podszedłem do niej i krzyknąłem jej imię.",
+   "en": "I walked up to her and shouted her name.",
+   "es": "Me acerqué a ella y grité su nombre.",
+   "fr": "Je m'approchai d'elle et criai son nom."
+  },
+  "IMPF": {
+   "pl": "Wczoraj wieczorem krzyczeliście do sąsiadów.",
+   "en": "You were shouting at the neighbours last night.",
+   "es": "Ayer por la noche gritabais a los vecinos.",
+   "fr": "Hier soir, vous criiez sur les voisins."
+  },
+  "PAST": {
+   "pl": "Wczoraj krzyknął do nas z okna.",
+   "en": "He shouted to us from the window yesterday.",
+   "es": "Ayer nos gritó desde la ventana.",
+   "fr": "Hier, il nous a crié depuis la fenêtre."
+  },
+  "PERF": {
+   "pl": "Krzyczeliśmy już wiele razy na meczu.",
+   "en": "We have shouted at the match many times.",
+   "es": "Ya hemos gritado muchas veces en el partido.",
+   "fr": "Nous avons déjà crié plusieurs fois au match."
+  },
+  "PRES": {
+   "pl": "Krzyczę do brata z drugiej strony ulicy.",
+   "en": "I shout to my brother across the street.",
+   "es": "Grito a mi hermano desde el otro lado de la calle.",
+   "fr": "Je crie à mon frère de l'autre côté de la rue."
+  },
+  "CONT": {
+   "pl": "Czemu teraz krzyczysz na swoją siostrę?",
+   "en": "Why are you shouting at your sister now?",
+   "es": "¿Por qué le estás gritando a tu hermana ahora?",
+   "fr": "Pourquoi cries-tu sur ta sœur maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Znowu zamierzasz krzyczeć na sędziego.",
+   "en": "You are going to shout at the referee.",
+   "es": "Vas a gritar al árbitro.",
+   "fr": "Tu vas crier sur l'arbitre."
+  },
+  "FUT": {
+   "pl": "On krzyknie do ciebie, gdy przyjedzie.",
+   "en": "He will shout to you when he arrives.",
+   "es": "Te gritará cuando llegue.",
+   "fr": "Il te criera quand il arrivera."
+  },
+  "COND": {
+   "pl": "Krzyczelibyśmy, gdybyśmy siedzieli bliżej.",
+   "en": "We would shout if we sat closer.",
+   "es": "Gritaríamos si estuviéramos más cerca.",
+   "fr": "Nous crierions si nous étions plus près."
+  },
+  "COND2": {
+   "pl": "Krzyczelibyście głośniej na stadionie.",
+   "en": "You would have shouted louder at the stadium.",
+   "es": "Habríais gritado más fuerte en el estadio.",
+   "fr": "Vous auriez crié plus fort au stade."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby krzyczeli do dzieci.",
+   "en": "I want them to shout to the children.",
+   "es": "Quiero que griten a los niños.",
+   "fr": "Je veux qu'ils crient aux enfants."
+  },
+  "SUBJ2": {
+   "pl": "Żałuję, że krzyczałem do brata.",
+   "en": "I regret that I shouted at my brother.",
+   "es": "Siento que le gritara a mi hermano.",
+   "fr": "Je regrette que j'aie crié sur mon frère."
+  }
+ },
  "more": {
   "en": {
    "IMPF": [
@@ -421,6 +500,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Podszedłem do niej i krzyknąłem jej imię.",
+     "en": "I walked up to her and shouted her name.",
+     "es": "Me acerqué a ella y grité su nombre.",
+     "fr": "Je m'approchai d'elle et criai son nom."
+    },
     {
      "en": "She shouted and people caught him near the exit.",
      "pl": "Krzyknęła, a ludzie złapali go przy wyjściu.",
@@ -447,6 +532,12 @@
    ],
    "PAST": [
     {
+     "pl": "Podszedłem do niej i krzyknąłem jej imię.",
+     "en": "I walked up to her and shouted her name.",
+     "es": "Me acerqué a ella y grité su nombre.",
+     "fr": "Je m'approchai d'elle et criai son nom."
+    },
+    {
      "es": "Ella gritó y la gente lo atrapó cerca de la salida.",
      "pl": "Krzyknęła, a ludzie złapali go przy wyjściu.",
      "fr": "Elle a crié et des gens l'ont attrapé près de la sortie."
@@ -465,29 +556,91 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Krzyczeliśmy już wiele razy na meczu.",
+     "en": "We have shouted at the match many times.",
+     "es": "Ya hemos gritado muchas veces en el partido.",
+     "fr": "Nous avons déjà crié plusieurs fois au match."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Czemu teraz krzyczysz na swoją siostrę?",
+     "en": "Why are you shouting at your sister now?",
+     "es": "¿Por qué le estás gritando a tu hermana ahora?",
+     "fr": "Pourquoi cries-tu sur ta sœur maintenant ?"
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
+   "across": {
+    "pl": "przez, poprzek",
+    "es": "a través de, por",
+    "fr": "à travers, par"
+   },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "around": {
-    "pl": "wokół",
-    "es": "alrededor",
-    "fr": "autour de"
+    "pl": "wokół, po",
+    "es": "por, alrededor de",
+    "fr": "autour de, dans"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "arrives": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "brother": {
+    "pl": "brat",
+    "es": "hermano",
+    "fr": "frère"
    },
    "caught": {
-    "pl": "złapali",
-    "es": "atrapó, captó (catch)",
-    "fr": "a attiré (catch)"
+    "pl": "łapać, złapać",
+    "es": "coger, atrapar, capturar",
+    "fr": "attraper, capturer"
+   },
+   "children": {
+    "pl": "dzieci",
+    "es": "niños, hijos",
+    "fr": "enfants"
+   },
+   "closer": {
+    "pl": "bliżej",
+    "es": "más cerca",
+    "fr": "plus près"
    },
    "club": {
     "pl": "klub",
@@ -501,261 +654,956 @@
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "exit": {
-    "pl": "wyjście",
+    "pl": "wyjście, zjazd",
     "es": "salida",
     "fr": "sortie"
    },
    "fans": {
-    "pl": "fani",
-    "es": "aficionados",
+    "pl": "fani, kibice",
+    "es": "fans, aficionados",
     "fr": "fans"
    },
    "final": {
-    "pl": "końcowy",
+    "pl": "finałowy, ostatni; finał",
     "es": "final",
     "fr": "final"
+   },
+   "from": {
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "good": {
     "pl": "dobry",
     "es": "bueno",
     "fr": "bon"
    },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "louder": {
+    "pl": "głośniej",
+    "es": "más fuerte, más alto",
+    "fr": "plus fort"
+   },
+   "many": {
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
+   },
+   "match": {
+    "pl": "mecz, mecz (zapałka)",
+    "es": "partido, cerilla",
+    "fr": "match, allumette"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "name": {
-    "pl": "imię",
+    "pl": "imię, nazwa",
     "es": "nombre",
     "fr": "nom"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
+   "neighbours": {
+    "pl": "sąsiedzi",
+    "es": "vecinos",
+    "fr": "voisins"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "people": {
-    "pl": "ludzie",
-    "es": "la gente",
-    "fr": "gens"
+    "pl": "ludzie, osoby",
+    "es": "gente, personas",
+    "fr": "gens, personnes"
+   },
+   "referee": {
+    "pl": "sędzia",
+    "es": "árbitro",
+    "fr": "arbitre"
+   },
+   "regret": {
+    "pl": "żałować",
+    "es": "lamentar, arrepentirse",
+    "fr": "regretter"
+   },
+   "sat": {
+    "pl": "siadać, usiąść",
+    "es": "sentarse",
+    "fr": "s'asseoir"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "shout": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar",
+    "fr": "crier"
+   },
    "shouted": {
-    "pl": "krzyknął",
-    "es": "gritó",
-    "fr": "a crié"
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar",
+    "fr": "crier"
    },
    "shouting": {
-    "pl": "krzyki",
-    "es": "gritos (shout – gritar)",
-    "fr": "cris"
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar",
+    "fr": "crier"
    },
    "shouts": {
-    "pl": "krzyczy",
-    "es": "grita",
-    "fr": "crie"
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar",
+    "fr": "crier"
+   },
+   "sister": {
+    "pl": "siostra",
+    "es": "hermana",
+    "fr": "sœur"
+   },
+   "stadium": {
+    "pl": "stadion",
+    "es": "estadio",
+    "fr": "stade"
+   },
+   "street": {
+    "pl": "ulica",
+    "es": "calle",
+    "fr": "rue"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "thousands": {
     "pl": "tysiące",
     "es": "miles",
     "fr": "milliers"
    },
+   "times": {
+    "pl": "razy, czasy",
+    "es": "veces",
+    "fr": "fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "up": {
+    "pl": "w górę, do góry",
+    "es": "arriba",
+    "fr": "en haut"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "walked": {
+    "pl": "chodzić, iść",
+    "es": "caminar, andar",
+    "fr": "marcher"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "why": {
+    "pl": "dlaczego",
+    "es": "por qué",
+    "fr": "pourquoi"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "acerqué": {
+    "pl": "zbliżać się, podejść",
+    "fr": "approcher, s'approcher"
+   },
    "aficionados": {
-    "pl": "kibice",
-    "fr": "supporters / fans"
+    "pl": "kibice, fani",
+    "fr": "supporters, fans"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "alegría": {
-    "pl": "radość",
-    "fr": "joie"
+    "pl": "radość, radośnie",
+    "fr": "joie, avec joie"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "atrapó": {
     "pl": "złapało",
     "fr": "a attrapé"
    },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "buenas": {
     "pl": "dobre",
     "fr": "bonnes"
    },
+   "calle": {
+    "pl": "ulica",
+    "fr": "rue"
+   },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "club": {
     "pl": "klub",
     "fr": "club"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "desde": {
+    "pl": "od, od czasu",
+    "fr": "depuis"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "estadio": {
+    "pl": "stadion",
+    "fr": "stade"
+   },
+   "estuviéramos": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "final": {
-    "pl": "koniec",
-    "fr": "fin"
+    "pl": "finał, końcowy",
+    "fr": "final, dernier"
+   },
+   "fuerte": {
+    "pl": "głośny, mocny, silny",
+    "fr": "fort, puissant"
    },
    "fuerza": {
-    "pl": "siła",
-    "fr": "force"
+    "pl": "siła, mocno",
+    "fr": "force, fort"
    },
    "gente": {
-    "pl": "ludzie",
-    "fr": "gens"
+    "pl": "ludzie, lud",
+    "fr": "gens, monde"
    },
    "grita": {
-    "pl": "krzyczy",
-    "fr": "crie"
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritabais": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
    },
    "gritaban": {
-    "pl": "krzyczeli",
-    "fr": "criaient"
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritado": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritando": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritar": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritara": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritará": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "gritaríamos": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "griten": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "grito": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "grité": {
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
    },
    "gritó": {
-    "pl": "krzyknął",
-    "fr": "cria"
+    "pl": "krzyczeć (do kogoś)",
+    "fr": "crier"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
+   },
+   "hermano": {
+    "pl": "brat",
+    "fr": "frère"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lado": {
+    "pl": "strona, bok",
+    "fr": "côté"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "llegue": {
+    "pl": "przybywać, przyjeżdżać",
+    "fr": "arriver"
+   },
+   "llegáramos": {
+    "pl": "przybywać, docierać",
+    "fr": "arriver"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
    "mano": {
-    "pl": "dłoń",
+    "pl": "ręka, dłoń",
     "fr": "main"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
    },
    "miles": {
     "pl": "tysiące",
     "fr": "milliers"
    },
+   "muchas": {
+    "pl": "wiele, dużo",
+    "fr": "beaucoup de, nombreuses"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "niños": {
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
    "nombre": {
-    "pl": "imię",
-    "fr": "nom"
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "otro": {
+    "pl": "inny, kolejny",
+    "fr": "autre, un autre"
    },
    "partes": {
-    "pl": "części",
-    "fr": "parties"
+    "pl": "części, strony",
+    "fr": "parties, endroits"
+   },
+   "partido": {
+    "pl": "mecz, mecz (sportowy)",
+    "fr": "match"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "qué": {
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "raúl": {
     "pl": "Raúl (imię)",
     "fr": "Raúl (nombre)"
    },
    "salida": {
-    "pl": "wyjście",
-    "fr": "sortie"
+    "pl": "wyjście, wyjazd, wyjście (miejsce)",
+    "fr": "sortie, départ"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siento": {
+    "pl": "czuć, żałować",
+    "fr": "sentir, regretter"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tardes": {
     "pl": "popołudnia",
     "fr": "après-midis"
    },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todas": {
     "pl": "wszystkie",
     "fr": "toutes"
    },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
    "tuvo": {
-    "pl": "miała",
-    "fr": "elle a eu"
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
+   },
+   "vecinos": {
+    "pl": "sąsiedzi",
+    "fr": "voisins"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
    },
    "visado": {
     "pl": "wiza",
     "fr": "visa"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "árbitro": {
+    "pl": "sędzia (sportowy)",
+    "fr": "arbitre"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "arrivera": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "arrivions": {
+    "pl": "przyjeżdżać, przybywać (my)",
+    "es": "llegar (nosotros)"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "criai": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "crie": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "crient": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "crier": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "criera": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "crierions": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "cries-tu": {
+    "pl": "krzyczeć (ty, pyt.)",
+    "es": "gritar (tú, preg.)"
+   },
+   "criiez": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "crié": {
+    "pl": "krzyczeć (do kogoś)",
+    "es": "gritar"
+   },
+   "côté": {
+    "pl": "strona, bok",
+    "es": "lado"
+   },
+   "d'elle": {
+    "pl": "jej",
+    "es": "de ella"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "depuis": {
+    "pl": "od, od czasu, przez",
+    "es": "desde"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "enfants": {
+    "pl": "dzieci",
+    "es": "niños, hijos"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
+   "fort": {
+    "pl": "głośno, mocno",
+    "es": "fuerte, con fuerza"
+   },
+   "frère": {
+    "pl": "brat",
+    "es": "hermano"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'aie": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'arbitre": {
+    "pl": "sędzia",
+    "es": "el árbitro"
+   },
+   "l'autre": {
+    "pl": "drugi, tamten",
+    "es": "el otro, la otra"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "m'approchai": {
+    "pl": "zbliżać się, podchodzić",
+    "es": "acercarse (a mí)"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "match": {
+    "pl": "mecz",
+    "es": "partido"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "nom": {
+    "pl": "nazwisko, imię, nazwa",
+    "es": "nombre, apellido"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "plusieurs": {
+    "pl": "kilka, wielu",
+    "es": "varios, varios"
+   },
+   "pourquoi": {
+    "pl": "dlaczego, po co",
+    "es": "por qué"
+   },
+   "près": {
+    "pl": "blisko, niedaleko",
+    "es": "cerca"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "regrette": {
+    "pl": "żałować, przepraszać",
+    "es": "lamentar, arrepentirse"
+   },
+   "rue": {
+    "pl": "ulica",
+    "es": "calle"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "stade": {
+    "pl": "stadion",
+    "es": "estadio"
+   },
+   "sur": {
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "voisins": {
+    "pl": "sąsiedzi",
+    "es": "vecinos"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
+   }
+  }
  },
  "audio": {
   "en": {
    "to shout": "en/tts/e2fb45fb54a9.m4a",
    "had shouted": "en/tts/64d6b16f89ff.m4a",
-   "shouted": "en/tts/6f402a3aeb51.m4a",
    "have shouted": "en/tts/8c86454f1c4a.m4a",
    "has shouted": "en/tts/70339e9d137b.m4a",
-   "shout": "en/tts/4c7985b98532.m4a",
    "shouts": "en/tts/2a4cd5fa99f8.m4a",
    "am going to shout": "en/tts/972b4304711d.m4a",
    "are going to shout": "en/tts/7a6acb8bf699.m4a",
@@ -768,36 +1616,98 @@
    "am shouting": "en/tts/c1e6e67b03cb.m4a",
    "are shouting": "en/tts/d92e28731705.m4a",
    "is shouting": "en/tts/77f7942c0d5d.m4a",
+   "They had shouted to us before we arrived.": "en/tts/c838a5ae9c27.m4a",
+   "I walked up to her and shouted her name.": "en/tts/1aadfad1b963.m4a",
+   "You were shouting at the neighbours last night.": "en/tts/dbe8211d8da9.m4a",
+   "He shouted to us from the window yesterday.": "en/tts/d6319c6115fd.m4a",
+   "We have shouted at the match many times.": "en/tts/20cc7603b638.m4a",
+   "I shout to my brother across the street.": "en/tts/0232016cc378.m4a",
+   "Why are you shouting at your sister now?": "en/tts/30fa0425332d.m4a",
+   "You are going to shout at the referee.": "en/tts/3ceed9c9e65d.m4a",
+   "He will shout to you when he arrives.": "en/tts/887c4111d850.m4a",
+   "We would shout if we sat closer.": "en/tts/d7a52c56d504.m4a",
+   "You would have shouted louder at the stadium.": "en/tts/32e94557254b.m4a",
+   "I want them to shout to the children.": "en/tts/f7ca33bc4cc7.m4a",
+   "I regret that I shouted at my brother.": "en/tts/122338bfd418.m4a",
    "On the day of the final, thousands of fans were shouting her name.": "en/tts/cfcbcec8f2ca.m4a",
    "She shouted and people caught him near the exit.": "en/tts/64469c09457f.m4a",
    "The teacher shouts good evening all around the club.": "en/tts/61de8153c03a.m4a",
-   "club": "en/tts/0962c3c337f5.m4a",
    "exit": "en/tts/beed91e3130b.m4a",
    "fans": "en/tts/5a1b57c250c6.m4a",
+   "louder": "en/tts/b3bee1fdaba3.m4a",
    "shouting": "en/tts/f2c5218ff187.m4a",
    "thousands": "en/tts/a0e1add7f8ec.m4a",
+   "shouted": "en/tts/6f402a3aeb51.m4a",
+   "shout": "en/tts/4c7985b98532.m4a",
+   "across": "en/tts/d5c17ef63762.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "around": "en/tts/f7e61ff6b9d6.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "arrives": "en/tts/b374891661a9.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "brother": "en/tts/5f7ea644aea5.m4a",
    "caught": "en/tts/aeb8960b0130.m4a",
+   "children": "en/tts/2f44d8409353.m4a",
+   "closer": "en/tts/c9230a7d6531.m4a",
+   "club": "en/tts/0962c3c337f5.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "final": "en/tts/c0588964bd0a.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "good": "en/tts/1622d122f4ad.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "many": "en/tts/d20722091198.m4a",
+   "match": "en/tts/5b953b348658.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "name": "en/tts/70898901d530.m4a",
    "near": "en/tts/668b06ab275c.m4a",
+   "neighbours": "en/tts/bcf5bd9dc2c6.m4a",
+   "night": "en/tts/fe961551436c.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "people": "en/tts/4da335980063.m4a",
+   "referee": "en/tts/b9cba9cb983c.m4a",
+   "regret": "en/tts/9c9531a7cc0d.m4a",
+   "sat": "en/tts/fa8b6273bed7.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "sister": "en/tts/86c533782a5b.m4a",
+   "stadium": "en/tts/c49dd47092f7.m4a",
+   "street": "en/tts/ddf1e40791f7.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "were": "en/tts/73035781558e.m4a"
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "times": "en/tts/00f966994e36.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "up": "en/tts/0f4f8cac1f87.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "walked": "en/tts/3fea0d3321a4.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "why": "en/tts/a50ed6585858.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "window": "en/tts/40a8346d19c8.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
-   "gritar": "es/tts/a8901a9179e7.m4a",
    "había gritado": "es/tts/099af53e70f0.m4a",
    "habías gritado": "es/tts/577c53c04d37.m4a",
    "habíamos gritado": "es/tts/250906830a02.m4a",
@@ -808,7 +1718,6 @@
    "gritábamos": "es/tts/9f06717e9a6d.m4a",
    "gritabais": "es/tts/6375ce4beb46.m4a",
    "gritaban": "es/tts/4c91f5aedd9a.m4a",
-   "grité": "es/tts/cf25d3a5afb2.m4a",
    "gritaste": "es/tts/cb3c1bacd106.m4a",
    "gritó": "es/tts/fc84e52c62a9.m4a",
    "gritamos": "es/tts/f6131c264d1a.m4a",
@@ -863,45 +1772,124 @@
    "gritáramos": "es/tts/1098c6e31758.m4a",
    "gritarais": "es/tts/3db39135cca9.m4a",
    "gritaran": "es/tts/668e3c14d868.m4a",
+   "Ellos nos habían gritado antes de que llegáramos.": "es/tts/0f5094dd2eac.m4a",
+   "Me acerqué a ella y grité su nombre.": "es/tts/f8d2556804fe.m4a",
+   "Ayer por la noche gritabais a los vecinos.": "es/tts/b01620f2da26.m4a",
+   "Ayer nos gritó desde la ventana.": "es/tts/641ce8a64b26.m4a",
+   "Ya hemos gritado muchas veces en el partido.": "es/tts/f2f9f6118df5.m4a",
+   "Grito a mi hermano desde el otro lado de la calle.": "es/tts/e957cf835a9d.m4a",
+   "¿Por qué le estás gritando a tu hermana ahora?": "es/tts/8504428d820c.m4a",
+   "Vas a gritar al árbitro.": "es/tts/d53581ae77b1.m4a",
+   "Te gritará cuando llegue.": "es/tts/4161536295fc.m4a",
+   "Gritaríamos si estuviéramos más cerca.": "es/tts/c03c0f1a07e0.m4a",
+   "Habríais gritado más fuerte en el estadio.": "es/tts/b90cc245a7bd.m4a",
+   "Quiero que griten a los niños.": "es/tts/87f59a791046.m4a",
+   "Siento que le gritara a mi hermano.": "es/tts/697682ec9190.m4a",
    "El día de la final, miles de aficionados gritaban su nombre.": "es/tts/509b92c44883.m4a",
    "Ella gritó y la gente lo atrapó cerca de la salida.": "es/tts/478902f815d2.m4a",
    "Cuando tuvo el visado en la mano, Raúl gritó de alegría con toda su fuerza.": "es/tts/b1be14f2357c.m4a",
    "El profesor grita buenas tardes en todas partes del club.": "es/tts/f9a8c93b4721.m4a",
+   "acerqué": "es/tts/88b9e9df3357.m4a",
    "aficionados": "es/tts/1685d9f8fa8f.m4a",
    "atrapó": "es/tts/0f21313ce973.m4a",
+   "gritado": "es/tts/f36ab2ec7afb.m4a",
+   "gritando": "es/tts/48f5cb28db31.m4a",
    "miles": "es/tts/5553c5d590eb.m4a",
    "raúl": "es/tts/e5a2468a9cb3.m4a",
    "salida": "es/tts/da7017148e1b.m4a",
+   "árbitro": "es/tts/733000a14646.m4a",
+   "gritar": "es/tts/a8901a9179e7.m4a",
+   "grité": "es/tts/cf25d3a5afb2.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
    "alegría": "es/tts/af5c805f593f.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "buenas": "es/tts/53f175dda520.m4a",
+   "calle": "es/tts/de77b0abb8e5.m4a",
    "cerca": "es/tts/10aaca59ed2c.m4a",
    "club": "es/tts/645d03a0e7ff.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "desde": "es/tts/67d6c65e2731.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "estadio": "es/tts/d7777b46531d.m4a",
+   "estuviéramos": "es/tts/b8c9f229a100.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "final": "es/tts/ceb9fcfaa8c1.m4a",
+   "fuerte": "es/tts/e315f2dc9f37.m4a",
    "fuerza": "es/tts/a566317dd87d.m4a",
    "gente": "es/tts/624c29acf2cb.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
+   "hermano": "es/tts/dfb223b9ed3d.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "lado": "es/tts/dd98eea18ed9.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "llegue": "es/tts/21a43110ac94.m4a",
+   "llegáramos": "es/tts/390907572e43.m4a",
    "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "mano": "es/tts/d6a3dec55a60.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "muchas": "es/tts/01b04af7be28.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "niños": "es/tts/c2c331220f78.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
    "nombre": "es/tts/a38aa7aff036.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "otro": "es/tts/d06e0f9acecf.m4a",
    "partes": "es/tts/f8943acf8959.m4a",
+   "partido": "es/tts/febe2e8ab106.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siento": "es/tts/770ce5132803.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "tardes": "es/tts/45b45c9710de.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "todas": "es/tts/cfe57650a8ba.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
    "tuvo": "es/tts/e5e060d06049.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "vecinos": "es/tts/b915bf60c3f5.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a",
    "visado": "es/tts/0269dc4b7789.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
+   "Ils nous avaient crié avant que nous arrivions.": "fr/tts/5d8dce1885bd.m4a",
+   "Je m'approchai d'elle et criai son nom.": "fr/tts/58a2978847b4.m4a",
+   "Hier soir, vous criiez sur les voisins.": "fr/tts/b971ecfabb55.m4a",
+   "Hier, il nous a crié depuis la fenêtre.": "fr/tts/8d1d76af31be.m4a",
+   "Nous avons déjà crié plusieurs fois au match.": "fr/tts/ca6273141d37.m4a",
+   "Je crie à mon frère de l'autre côté de la rue.": "fr/tts/45267585b7f1.m4a",
+   "Pourquoi cries-tu sur ta sœur maintenant ?": "fr/tts/bc2506c4e576.m4a",
+   "Tu vas crier sur l'arbitre.": "fr/tts/7e137ccc1e96.m4a",
+   "Il te criera quand il arrivera.": "fr/tts/b8d8f14f44b0.m4a",
+   "Nous crierions si nous étions plus près.": "fr/tts/643ef9cf2c75.m4a",
+   "Vous auriez crié plus fort au stade.": "fr/tts/65cb248ca992.m4a",
+   "Je veux qu'ils crient aux enfants.": "fr/tts/e4c7fb405b1f.m4a",
+   "Je regrette que j'aie crié sur mon frère.": "fr/tts/a8f09589b7bb.m4a",
+   "cries-tu": "fr/tts/5043630dd41a.m4a",
+   "l'arbitre": "fr/tts/de4e30065177.m4a",
+   "m'approchai": "fr/tts/c2196527f467.m4a",
    "crier": "fr/tts/bfa6ded207b5.m4a",
    "avais crié": "fr/tts/a3ca30a5bc22.m4a",
    "avait crié": "fr/tts/d153ac7ca10e.m4a",
@@ -963,7 +1951,65 @@
    "ait crié": "fr/tts/30c354fc844d.m4a",
    "ayons crié": "fr/tts/7e07ad3ed41e.m4a",
    "ayez crié": "fr/tts/61cce766fd24.m4a",
-   "aient crié": "fr/tts/ee122f9f16bd.m4a"
+   "aient crié": "fr/tts/ee122f9f16bd.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrivera": "fr/tts/e63a7e49bee8.m4a",
+   "arrivions": "fr/tts/19468ef1d751.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "crié": "fr/tts/76a50e4c6b55.m4a",
+   "côté": "fr/tts/6e9a96a6cd2f.m4a",
+   "d'elle": "fr/tts/d20247ec3308.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "depuis": "fr/tts/ce9276f35d3d.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "fort": "fr/tts/62a0f0654db2.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'aie": "fr/tts/e545d12facac.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'autre": "fr/tts/892d4f366a44.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "match": "fr/tts/92886adfd17b.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nom": "fr/tts/1c7f2dce7aac.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "plusieurs": "fr/tts/229abc976f9a.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "regrette": "fr/tts/82f3ff0c0cc0.m4a",
+   "rue": "fr/tts/2f9af3b1d50d.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "stade": "fr/tts/7ba837a17b9d.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "voisins": "fr/tts/f26236180574.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a"
   }
  }
 }

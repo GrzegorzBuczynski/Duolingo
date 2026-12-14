@@ -411,7 +411,7 @@
  },
  "examples": {
   "PQP": {
-   "pl": "Kiedy dotarliśmy na miejsce, wcześniej już padało.",
+   "pl": "Kiedy dotarliśmy na miejsce, już wcześniej padało.",
    "en": "When we arrived, it had already snowed.",
    "es": "Cuando llegamos, ya había nevado.",
    "fr": "Quand nous sommes arrivés, il avait déjà neigé."
@@ -477,14 +477,14 @@
    "fr": "Hier, il aurait neigé s'il avait fait plus froid."
   },
   "SUBJ": {
-   "pl": "Mamy nadzieję, że w górach znowu zacznie padać.",
+   "pl": "Mamy nadzieję, że wkrótce znów zacznie padać w górach.",
    "en": "We hope it snows in the mountains soon.",
-   "es": "Esperamos que nieve pronto en la montaña.",
+   "es": "Esperamos que nieve pronto en las montañas.",
    "fr": "Nous espérons qu'il neige bientôt en montagne."
   },
   "SUBJ2": {
    "pl": "Nie wierzyłem, że w kwietniu padało.",
-   "en": "I did not think that it had snowed in April.",
+   "en": "I did not believe that it had snowed in April.",
    "es": "No creía que nevara en abril.",
    "fr": "Je ne croyais pas qu'il ait neigé en avril."
   }
@@ -528,6 +528,11 @@
      "es": "Esta mañana nieva mucho.",
      "pl": "Dziś rano bardzo pada śnieg.",
      "fr": "Ce matin, il neige beaucoup."
+    },
+    {
+     "es": "En su ciudad no nieva y eso le molesta.",
+     "pl": "W jego mieście nie pada śnieg i to mu przeszkadza.",
+     "fr": "Dans sa ville, il ne neige pas et cela le dérange."
     }
    ]
   },
@@ -548,14 +553,14 @@
      "fr": "Regarde, il neige en ce moment."
     },
     {
+     "fr": "Ce matin, il neige beaucoup.",
+     "pl": "Dziś rano bardzo pada śnieg.",
+     "es": "Esta mañana nieva mucho."
+    },
+    {
      "fr": "Dans sa ville, il ne neige pas et cela le dérange.",
      "pl": "W jego mieście nie pada śnieg i to mu przeszkadza.",
      "es": "En su ciudad no nieva y eso le molesta."
-    },
-    {
-     "fr": "Dans le premier virage, Raphaël a senti la neige fondre sous ses pieds.",
-     "pl": "W pierwszym zakręcie Raphaël poczuł, jak śnieg topnieje pod jego stopami.",
-     "es": "En la primera curva, Raphaël sintió la nieve derretirse bajo sus pies."
     }
    ]
   }
@@ -563,14 +568,14 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -578,7 +583,7 @@
     "fr": "déjà"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
@@ -588,19 +593,29 @@
     "fr": "avril"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "been": {
-    "pl": "był",
-    "es": "sido",
-    "fr": "été"
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "believe": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
    },
    "city": {
     "pl": "miasto",
     "es": "ciudad",
     "fr": "ville"
+   },
+   "colder": {
+    "pl": "zimniejszy, zimniej",
+    "es": "más frío",
+    "fr": "plus froid"
    },
    "day": {
     "pl": "dzień",
@@ -608,9 +623,9 @@
     "fr": "jour"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "disturbs": {
     "pl": "przeszkadza mu",
@@ -618,54 +633,54 @@
     "fr": "le dérange"
    },
    "forecast": {
-    "pl": "zapowiedziano",
-    "es": "pronosticado",
-    "fr": "pronostic, prévision"
+    "pl": "prognoza",
+    "es": "pronóstico, previsión",
+    "fr": "prévision, prévisions météo"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "here": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "es": "aquí",
     "fr": "ici"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "hope": {
-    "pl": "nadziei",
-    "es": "esperanza",
-    "fr": "espoir"
+    "pl": "mieć nadzieję",
+    "es": "esperar",
+    "fr": "espérer"
    },
    "i": {
     "pl": "ja",
@@ -673,42 +688,42 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "left": {
-    "pl": "zostawił",
-    "es": "dejó",
-    "fr": "a quitté"
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
    },
    "look": {
-    "pl": "patrzą",
-    "es": "miran",
+    "pl": "patrzeć, spójrz",
+    "es": "mirar",
     "fr": "regarder"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
@@ -719,7 +734,7 @@
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "night": {
@@ -743,67 +758,77 @@
     "fr": "souvent"
    },
    "over": {
-    "pl": "nad",
-    "es": "sobre",
-    "fr": "sur"
+    "pl": "ponad, powyżej",
+    "es": "más de, por encima de",
+    "fr": "plus de, au-dessus de"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "says": {
-    "pl": "mówi",
-    "es": "dice",
-    "fr": "dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "snow": {
-    "pl": "śnieg",
-    "es": "nieve",
-    "fr": "neige"
+    "pl": "padać (o śniegu)",
+    "es": "nevar",
+    "fr": "neiger"
+   },
+   "snowed": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar",
+    "fr": "neiger"
+   },
+   "snowing": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar",
+    "fr": "neiger"
    },
    "snows": {
-    "pl": "pada (śnieg)",
-    "es": "nieva",
-    "fr": "neige (il neige)"
+    "pl": "padać (o śniegu)",
+    "es": "nevar",
+    "fr": "neiger"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "surely": {
-    "pl": "na pewno",
-    "es": "seguramente",
-    "fr": "sûrement"
+    "pl": "na pewno, z pewnością",
+    "es": "seguramente, sin duda",
+    "fr": "sûrement, certainement"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "think": {
-    "pl": "myśleć",
-    "es": "pensar",
-    "fr": "penser"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -813,14 +838,14 @@
     "fr": "demain"
    },
    "tonight": {
-    "pl": "dziś wieczorem",
+    "pl": "dziś wieczorem, dziś nocą",
     "es": "esta noche",
     "fr": "ce soir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -828,9 +853,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -838,9 +863,9 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "winter": {
     "pl": "zima",
@@ -848,9 +873,9 @@
     "fr": "hiver"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -860,23 +885,23 @@
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abril": {
     "pl": "kwiecień",
     "fr": "avril"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "aquella": {
     "pl": "tamta",
-    "fr": "cette"
+    "fr": "celle-là, cette"
    },
    "aquí": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "fr": "ici"
    },
    "ayer": {
@@ -892,213 +917,293 @@
     "fr": "ville"
    },
    "creo": {
-    "pl": "uważam",
-    "fr": "je crois"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "creía": {
-    "pl": "wierzył",
-    "fr": "croyait"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "dice": {
-    "pl": "mówi",
-    "fr": "dit"
+    "pl": "mówić, powiedzieć",
+    "fr": "dire"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela, ça"
+   },
+   "esperamos": {
+    "pl": "mieć nadzieję, czekać, oczekiwać",
+    "fr": "espérer, attendre"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "frío": {
-    "pl": "zimny",
-    "fr": "froid"
+    "pl": "smażyć, usmażyć",
+    "fr": "frire"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hecho": {
-    "pl": "zrobił (había hecho)",
-    "fr": "fait"
+    "pl": "robić, zrobić",
+    "fr": "faire"
    },
    "hiciera": {
-    "pl": "było (tryb łączący)",
-    "fr": "hiciera – il faisait (subjonctif)"
+    "pl": "robić, zrobić",
+    "fr": "faire"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "invierno": {
     "pl": "zima",
     "fr": "hiver"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
    },
    "mira": {
-    "pl": "patrzy",
-    "fr": "regarde"
+    "pl": "patrzeć, patrz!",
+    "fr": "regarder, regarde !"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
-   "montaña": {
-    "pl": "góra",
-    "fr": "montagne"
+   "molesta": {
+    "pl": "przeszkadzać, niepokoić",
+    "fr": "déranger"
+   },
+   "montañas": {
+    "pl": "góry",
+    "fr": "montagnes"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nevaba": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
    },
    "nevado": {
-    "pl": "śnieżny",
-    "fr": "enneigé"
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevando": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevar": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevara": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevará": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevaría": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
+   },
+   "nevó": {
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
    },
    "nieva": {
-    "pl": "pada śnieg",
-    "fr": "il neige"
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
    },
    "nieve": {
-    "pl": "śnieg",
-    "fr": "neige"
+    "pl": "padać (o śniegu)",
+    "fr": "neiger"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
+   "previsión": {
+    "pl": "prognoza, przewidywanie",
+    "fr": "prévision"
+   },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "salimos": {
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
    },
    "seguro": {
-    "pl": "pewny",
-    "fr": "sûr"
+    "pl": "pewnie, na pewno, pewny",
+    "fr": "sûr, certainement"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avril": {
+    "pl": "kwiecień",
+    "es": "abril"
+   },
+   "beaucoup": {
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cela": {
     "pl": "to",
     "es": "eso"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "croyais": {
+    "pl": "wierzyć, myśleć",
+    "es": "creer"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1106,39 +1211,39 @@
     "es": "mañana"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
    "dérange": {
-    "pl": "przeszkadza",
-    "es": "molesta"
+    "pl": "przeszkadzać, niepokoić",
+    "es": "molestar, perturbar"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "espérons": {
+    "pl": "mieć nadzieję, esperer",
+    "es": "esperar"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "faisait": {
-    "pl": "robiła",
-    "es": "hacía"
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "fait": {
-    "pl": "robi",
-    "es": "hace"
-   },
-   "fondre": {
-    "pl": "topnieć",
-    "es": "derretirse"
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "froid": {
-    "pl": "zimny",
+    "pl": "zimno, zimny",
     "es": "frío"
    },
    "hier": {
@@ -1162,42 +1267,66 @@
     "es": "yo"
    },
    "journée": {
-    "pl": "dzień",
-    "es": "día (entero)"
+    "pl": "dzień, doba",
+    "es": "día, jornada"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "montagne": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "es": "montaña"
    },
    "météo": {
-    "pl": "pogoda",
-    "es": "el tiempo (meteorología)"
+    "pl": "prognoza pogody",
+    "es": "el tiempo, pronóstico"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "neige": {
-    "pl": "śnieg",
-    "es": "nieve"
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
+   },
+   "neigea": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
+   },
+   "neigeait": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
    },
    "neiger": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
+   },
+   "neigera": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
+   },
+   "neigerait": {
+    "pl": "padać (o śniegu)",
+    "es": "nevar"
+   },
+   "neigé": {
     "pl": "padać (o śniegu)",
     "es": "nevar"
    },
@@ -1206,28 +1335,20 @@
     "es": "nosotros"
    },
    "nuit-là": {
-    "pl": "tamtej nocy",
-    "es": "aquella noche"
+    "pl": "tej nocy",
+    "es": "esa noche"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "pense": {
-    "pl": "myśli",
-    "es": "piensa"
-   },
-   "pieds": {
-    "pl": "stopy",
-    "es": "pies"
+    "pl": "myśleć",
+    "es": "pensar"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
-   },
-   "premier": {
-    "pl": "pierwszy",
-    "es": "primero"
    },
    "qu'il": {
     "pl": "że on",
@@ -1237,73 +1358,53 @@
     "pl": "kiedy",
     "es": "cuando"
    },
-   "raphaël": {
-    "pl": "Raphaël (imię)",
-    "es": "Raphaël (nombre)"
-   },
    "regarde": {
-    "pl": "patrzy na",
-    "es": "mira"
+    "pl": "patrzeć, spoglądać",
+    "es": "mirar"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
-   },
-   "senti": {
-    "pl": "poczuł",
-    "es": "sintió"
-   },
-   "ses": {
-    "pl": "swoje",
-    "es": "sus"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sortis": {
-    "pl": "wyszli",
-    "es": "salido (sortir)"
-   },
-   "sous": {
-    "pl": "pod",
-    "es": "bajo"
+    "pl": "wyjść, wyjechać",
+    "es": "salir"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "sûrement": {
-    "pl": "z pewnością",
-    "es": "seguramente"
+    "pl": "na pewno, z pewnością",
+    "es": "seguramente, seguro"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "va": {
-    "pl": "idzie",
-    "es": "va"
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "ville": {
     "pl": "miasto",
     "es": "ciudad"
-   },
-   "virage": {
-    "pl": "skręt",
-    "es": "curva"
    }
   }
  },
@@ -1320,13 +1421,6 @@
    "would have snowed": "en/tts/25f269aa46ae.m4a",
    "was snowing": "en/tts/c28fadd15db5.m4a",
    "is snowing": "en/tts/9b49a8d37a05.m4a",
-   "This morning it snows a lot.": "en/tts/bff0532bde78.m4a",
-   "It never snows in his city and that disturbs him.": "en/tts/af0ed7bc7066.m4a",
-   "april": "en/tts/6c30e7593d73.m4a",
-   "disturbs": "en/tts/23826ff57eee.m4a",
-   "forecast": "en/tts/42ee9a2f445a.m4a",
-   "snow": "en/tts/e177d054076a.m4a",
-   "surely": "en/tts/db6be362fae3.m4a",
    "When we arrived, it had already snowed.": "en/tts/b6950d4565ca.m4a",
    "That night, it snowed over the city.": "en/tts/f970f828a917.m4a",
    "It was snowing when we left home.": "en/tts/9e7cddb1fd60.m4a",
@@ -1339,13 +1433,23 @@
    "I think it would snow if it were colder.": "en/tts/20507a5fd05c.m4a",
    "It would have snowed yesterday if it had been colder.": "en/tts/154708afe9ff.m4a",
    "We hope it snows in the mountains soon.": "en/tts/6ec734bd8ac8.m4a",
-   "I did not think that it had snowed in April.": "en/tts/311f4ed60f8e.m4a",
+   "I did not believe that it had snowed in April.": "en/tts/23ee472ead9a.m4a",
+   "This morning it snows a lot.": "en/tts/bff0532bde78.m4a",
+   "It never snows in his city and that disturbs him.": "en/tts/af0ed7bc7066.m4a",
+   "april": "en/tts/6c30e7593d73.m4a",
+   "colder": "en/tts/600990710ae4.m4a",
+   "disturbs": "en/tts/23826ff57eee.m4a",
+   "forecast": "en/tts/42ee9a2f445a.m4a",
+   "snow": "en/tts/e177d054076a.m4a",
+   "snowing": "en/tts/936fd542078d.m4a",
+   "surely": "en/tts/db6be362fae3.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
    "been": "en/tts/1cebdbb00bda.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
    "city": "en/tts/67868734165a.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
@@ -1407,10 +1511,6 @@
    "nevaría": "es/tts/b878c3f03c1a.m4a",
    "habría nevado": "es/tts/4ab700325db9.m4a",
    "nevara": "es/tts/36b55b0eb2e2.m4a",
-   "Esta mañana nieva mucho.": "es/tts/118ad466c76b.m4a",
-   "abril": "es/tts/ba01696dfa50.m4a",
-   "hiciera": "es/tts/9d21c272e616.m4a",
-   "nevado": "es/tts/5716b105ebdf.m4a",
    "Cuando llegamos, ya había nevado.": "es/tts/c147d7a30f55.m4a",
    "Aquella noche nevó sobre la ciudad.": "es/tts/bdbf2a5b8d64.m4a",
    "Nevaba cuando salimos de casa.": "es/tts/141594c52a84.m4a",
@@ -1422,8 +1522,17 @@
    "Seguro que nevará mañana.": "es/tts/a3f80886f3cb.m4a",
    "Creo que nevaría si hiciera más frío.": "es/tts/9915c856d919.m4a",
    "Ayer habría nevado si hubiera hecho más frío.": "es/tts/fdc9bb686911.m4a",
-   "Esperamos que nieve pronto en la montaña.": "es/tts/b268829a5345.m4a",
+   "Esperamos que nieve pronto en las montañas.": "es/tts/0ae77d1d9eac.m4a",
    "No creía que nevara en abril.": "es/tts/3862967a12c5.m4a",
+   "Esta mañana nieva mucho.": "es/tts/118ad466c76b.m4a",
+   "En su ciudad no nieva y eso le molesta.": "es/tts/655f6eca5076.m4a",
+   "abril": "es/tts/ba01696dfa50.m4a",
+   "esperamos": "es/tts/6aea2457f68a.m4a",
+   "hiciera": "es/tts/9d21c272e616.m4a",
+   "molesta": "es/tts/dbb65faa1770.m4a",
+   "nevado": "es/tts/5716b105ebdf.m4a",
+   "nevando": "es/tts/9770e7ff8aaf.m4a",
+   "previsión": "es/tts/2a7b90b54690.m4a",
    "nieve": "es/tts/4be7a4386e14.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
@@ -1440,6 +1549,7 @@
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
    "frío": "es/tts/cd24ace6a9b3.m4a",
@@ -1451,22 +1561,28 @@
    "hubiera": "es/tts/470086c455b2.m4a",
    "invierno": "es/tts/1bc3a6f7a917.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "menudo": "es/tts/77584304d60c.m4a",
    "mira": "es/tts/73e08cbaecb3.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
-   "montaña": "es/tts/82c07698e72c.m4a",
+   "montañas": "es/tts/25d64be9917b.m4a",
    "mucho": "es/tts/196202287aeb.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "salimos": "es/tts/ddaea970888a.m4a",
    "seguro": "es/tts/8e1d865a7537.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "va": "es/tts/f3f0df750441.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
@@ -1482,28 +1598,80 @@
    "neigerait": "fr/tts/195bf60f4303.m4a",
    "aurait neigé": "fr/tts/611fad6a3ad1.m4a",
    "ait neigé": "fr/tts/077495e5e04e.m4a",
+   "Quand nous sommes arrivés, il avait déjà neigé.": "fr/tts/5186323335b2.m4a",
+   "Cette nuit-là, il neigea sur la ville.": "fr/tts/29dfe0c6a111.m4a",
+   "Il neigeait quand nous sommes sortis de la maison.": "fr/tts/d42faf7dec98.m4a",
+   "Hier, il a neigé toute la journée.": "fr/tts/968a1870d41d.m4a",
+   "Il a déjà neigé aujourd'hui.": "fr/tts/532f832aa019.m4a",
+   "Ici, il neige souvent en hiver.": "fr/tts/5b03365f0770.m4a",
+   "Regarde, il neige en ce moment.": "fr/tts/c446c8eb49f2.m4a",
+   "La météo dit qu'il va neiger ce soir.": "fr/tts/c8bd7f71e9ef.m4a",
+   "Il neigera sûrement demain.": "fr/tts/af59580e0ba8.m4a",
+   "Je pense qu'il neigerait s'il faisait plus froid.": "fr/tts/86949047f5ca.m4a",
+   "Hier, il aurait neigé s'il avait fait plus froid.": "fr/tts/f4168eea78a6.m4a",
+   "Nous espérons qu'il neige bientôt en montagne.": "fr/tts/4ae6e5441d69.m4a",
+   "Je ne croyais pas qu'il ait neigé en avril.": "fr/tts/143927641089.m4a",
+   "Ce matin, il neige beaucoup.": "fr/tts/68231e451c9c.m4a",
    "Dans sa ville, il ne neige pas et cela le dérange.": "fr/tts/26d7831aabb1.m4a",
-   "Dans le premier virage, Raphaël a senti la neige fondre sous ses pieds.": "fr/tts/c50f37183109.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "cela": "fr/tts/699a7bb82f5d.m4a",
-   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "avril": "fr/tts/fc50535bd302.m4a",
    "dérange": "fr/tts/c800b0980ca7.m4a",
+   "espérons": "fr/tts/b43a8cb071d0.m4a",
+   "météo": "fr/tts/744714d053c8.m4a",
+   "neigé": "fr/tts/b7fd8e312e24.m4a",
+   "sûrement": "fr/tts/8a9879b16c4c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "croyais": "fr/tts/975b38231819.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dit": "fr/tts/df4f83eaebe1.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "fondre": "fr/tts/8de809abe74f.m4a",
+   "faisait": "fr/tts/9561f7a83233.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "froid": "fr/tts/5ae187f62fd7.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "hiver": "fr/tts/ca6ed6f2bb06.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "montagne": "fr/tts/153dba4e4322.m4a",
    "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nuit-là": "fr/tts/851c1eaa49d7.m4a",
    "pas": "fr/tts/14392fbcfcc5.m4a",
-   "pieds": "fr/tts/0d5f9142995a.m4a",
-   "premier": "fr/tts/44dfd15d3c08.m4a",
-   "raphaël": "fr/tts/c33a894fb889.m4a",
+   "pense": "fr/tts/1067ce8a4838.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "regarde": "fr/tts/5a4619c29bcf.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
-   "senti": "fr/tts/9ed86ec8163f.m4a",
-   "ses": "fr/tts/5052088167bf.m4a",
-   "sous": "fr/tts/3bb717fa58e9.m4a",
-   "ville": "fr/tts/542bcc3096a5.m4a",
-   "virage": "fr/tts/fbe8c5fc3916.m4a"
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sortis": "fr/tts/080bd108d975.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a"
   }
  }
 }

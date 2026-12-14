@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ona zgubiła mapę jeszcze przed podróżą.",
+   "en": "She had lost the map before the trip.",
+   "es": "Había perdido el mapa antes del viaje.",
+   "fr": "Elle avait perdu la carte avant le voyage."
+  },
+  "LIT": {
+   "pl": "Rycerz zgubił miecz w bitwie.",
+   "en": "The knight lost his sword in the battle.",
+   "es": "El caballero perdió su espada en la batalla.",
+   "fr": "Le chevalier perdit son épée dans la bataille."
+  },
+  "IMPF": {
+   "pl": "Przegrywaliśmy mecz, gdy zaczęło padać.",
+   "en": "We were losing the match when it started to rain.",
+   "es": "Perdíamos el partido cuando empezó a llover.",
+   "fr": "Nous perdions le match quand il a commencé à pleuvoir."
+  },
+  "PAST": {
+   "pl": "Wczoraj on zgubił telefon.",
+   "en": "Yesterday he lost his phone.",
+   "es": "Ayer perdió su móvil.",
+   "fr": "Hier, il a perdu son téléphone."
+  },
+  "PERF": {
+   "pl": "Czy ty kiedykolwiek gubiłeś paszport?",
+   "en": "Have you ever lost a passport?",
+   "es": "¿Has perdido alguna vez un pasaporte?",
+   "fr": "As-tu déjà perdu un passeport ?"
+  },
+  "PRES": {
+   "pl": "Często gubię klucze.",
+   "en": "I often lose my keys.",
+   "es": "A menudo pierdo las llaves.",
+   "fr": "Je perds souvent mes clés."
+  },
+  "CONT": {
+   "pl": "Znowu tracisz czas!",
+   "en": "You are losing time again!",
+   "es": "¡Estás perdiendo el tiempo otra vez!",
+   "fr": "Tu es en train de perdre du temps encore !"
+  },
+  "NEAR": {
+   "pl": "Zaraz przegapię pociąg!",
+   "en": "I am going to lose the train!",
+   "es": "¡Voy a perder el tren!",
+   "fr": "Je vais perdre le train !"
+  },
+  "FUT": {
+   "pl": "Oni przegrają ten finał.",
+   "en": "They will lose the final.",
+   "es": "Perderán la final.",
+   "fr": "Ils perdront la finale."
+  },
+  "COND": {
+   "pl": "Zgubiłbyś drogę bez mapy.",
+   "en": "You would lose your way without a map.",
+   "es": "Perderías el camino sin mapa.",
+   "fr": "Tu perdrais ton chemin sans carte."
+  },
+  "COND2": {
+   "pl": "Przegralibyśmy ten mecz bez ciebie.",
+   "en": "We would have lost the match without you.",
+   "es": "Habríamos perdido el partido sin ti.",
+   "fr": "Nous aurions perdu le match sans toi."
+  },
+  "SUBJ": {
+   "pl": "Mam nadzieję, że nie zgubicie biletów.",
+   "en": "I hope you do not lose the tickets.",
+   "es": "Espero que no perdáis las entradas.",
+   "fr": "J'espère que vous ne perdiez pas les billets."
+  },
+  "SUBJ2": {
+   "pl": "Byłem zły, że zgubiłeś bilety.",
+   "en": "I was angry that you lost the tickets.",
+   "es": "Estaba enfadado de que perdieras los billetes.",
+   "fr": "J'étais fâché que tu aies perdu les billets."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -422,10 +501,22 @@
    ],
    "PAST": [
     {
+     "pl": "Rycerz zgubił miecz w bitwie.",
+     "en": "The knight lost his sword in the battle.",
+     "es": "El caballero perdió su espada en la batalla.",
+     "fr": "Le chevalier perdit son épée dans la bataille."
+    },
+    {
      "en": "Yesterday I lost my wallet.",
      "pl": "Wczoraj zgubiłem portfel.",
      "es": "Ayer perdí mi cartera.",
      "fr": "Hier, j'ai perdu mon portefeuille."
+    },
+    {
+     "en": "She had a fear of getting lost in Madrid.",
+     "pl": "Bała się zgubić w Madrycie.",
+     "es": "Tenía miedo de perderse en Madrid.",
+     "fr": "Elle avait peur de se perdre à Madrid."
     },
     {
      "en": "Tom lost his white glove in the middle of the skaters.",
@@ -487,14 +578,25 @@
    ],
    "PAST": [
     {
+     "pl": "Rycerz zgubił miecz w bitwie.",
+     "en": "The knight lost his sword in the battle.",
+     "es": "El caballero perdió su espada en la batalla.",
+     "fr": "Le chevalier perdit son épée dans la bataille."
+    },
+    {
+     "es": "Ayer perdí mi cartera.",
+     "pl": "Wczoraj zgubiłem portfel.",
+     "fr": "Hier, j'ai perdu mon portefeuille."
+    },
+    {
      "es": "Tom perdió su guante blanco en medio de los patinadores.",
      "pl": "Tom zgubił swoją białą rękawiczkę wśród łyżwiarzy.",
      "fr": "Tom a perdu son gant blanc au milieu des patineurs."
     },
     {
-     "es": "Cayó violentamente y perdió el conocimiento durante unos minutos.",
-     "pl": "Upadł gwałtownie i stracił przytomność na kilka minut.",
-     "fr": "Il est tombé violemment et il a perdu connaissance pendant quelques minutes."
+     "es": "En realidad casi perdieron su tren directo a las montañas.",
+     "pl": "Właściwie prawie spóźnili się na swój bezpośredni pociąg w góry.",
+     "fr": "En fait, ils ont presque raté leur train direct pour la montagne."
     }
    ],
    "PRES": [
@@ -580,34 +682,59 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "acted": {
-    "pl": "działali",
-    "es": "actuó",
-    "fr": "agissait"
+    "pl": "działać, reagować",
+    "es": "actuar, obrar",
+    "fr": "agir, agir (réagir)"
    },
    "again": {
-    "pl": "znowu",
-    "es": "otra vez",
-    "fr": "de nouveau"
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "also": {
-    "pl": "także",
+    "pl": "także, również",
     "es": "también",
     "fr": "aussi"
    },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "angry": {
+    "pl": "zły, gniewny",
+    "es": "enfadado, enfadarse",
+    "fr": "fâché, en colère"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "battle": {
+    "pl": "bitwa, walka",
+    "es": "batalla",
+    "fr": "bataille"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
    "boss": {
-    "pl": "szef",
-    "es": "jefe",
-    "fr": "chef"
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
    },
    "brilliant": {
     "pl": "znakomity, genialny",
@@ -620,9 +747,9 @@
     "fr": "complicité"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "didn't": {
     "pl": "nie (przeczenie)",
@@ -630,34 +757,64 @@
     "fr": "négation (ne... pas)"
    },
    "disappeared": {
-    "pl": "zniknął",
-    "es": "desapareció",
-    "fr": "a disparu"
+    "pl": "znikać, zniknąć",
+    "es": "desaparecer",
+    "fr": "disparaître"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "ever": {
+    "pl": "kiedykolwiek, w ogóle",
+    "es": "alguna vez, nunca",
+    "fr": "déjà, jamais"
+   },
+   "fear": {
+    "pl": "strach, lęk",
+    "es": "miedo",
+    "fr": "peur"
    },
    "figure": {
-    "pl": "suma, kwota",
-    "es": "cifra",
-    "fr": "chiffre, somme"
+    "pl": "figura, postać, rzeźba",
+    "es": "figura, escultura",
+    "fr": "figure, silhouette, sculpture"
+   },
+   "final": {
+    "pl": "finałowy, ostatni; finał",
+    "es": "final",
+    "fr": "final"
    },
    "find": {
-    "pl": "znaleźć",
+    "pl": "znajdować, znaleźć",
     "es": "encontrar",
     "fr": "trouver"
+   },
+   "getting": {
+    "pl": "wstawać, dostawać",
+    "es": "levantarse, conseguir",
+    "fr": "se lever, obtenir"
    },
    "glove": {
     "pl": "rękawiczka",
     "es": "guante",
     "fr": "gant"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -666,18 +823,23 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "hope": {
+    "pl": "mieć nadzieję",
+    "es": "esperar",
+    "fr": "espérer"
    },
    "hoped": {
-    "pl": "miał nadzieję",
-    "es": "esperaba",
-    "fr": "espérait"
+    "pl": "mieć nadzieję, liczyć na",
+    "es": "esperar",
+    "fr": "espérer"
    },
    "i": {
     "pl": "ja",
@@ -685,39 +847,49 @@
     "fr": "je"
    },
    "idea": {
-    "pl": "pomysł",
+    "pl": "pomysł, idea",
     "es": "idea",
     "fr": "idée"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "improve": {
-    "pl": "poprawić",
+    "pl": "ulepszać, poprawiać",
     "es": "mejorar",
     "fr": "améliorer"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "its": {
-    "pl": "jego",
+    "pl": "jego, swój",
     "es": "su",
-    "fr": "ses"
+    "fr": "son, sa"
    },
    "job": {
-    "pl": "praca",
+    "pl": "praca, zajęcie",
     "es": "trabajo",
     "fr": "travail"
+   },
+   "keys": {
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
    },
    "life": {
     "pl": "życie",
@@ -725,33 +897,53 @@
     "fr": "vie"
    },
    "lose": {
-    "pl": "stracić",
+    "pl": "gubić, tracić",
+    "es": "perder",
+    "fr": "perdre"
+   },
+   "losing": {
+    "pl": "gubić, tracić",
     "es": "perder",
     "fr": "perdre"
    },
    "lost": {
-    "pl": "stracił",
-    "es": "perdido",
-    "fr": "perdu"
+    "pl": "gubić, tracić",
+    "es": "perder",
+    "fr": "perdre"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)",
+    "fr": "Madrid (ville)"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
+   "map": {
+    "pl": "mapa",
+    "es": "mapa",
+    "fr": "carte, plan"
+   },
+   "match": {
+    "pl": "mecz, mecz (zapałka)",
+    "es": "partido, cerilla",
+    "fr": "match, allumette"
+   },
    "middle": {
     "pl": "środek",
-    "es": "centro",
+    "es": "medio, centro",
     "fr": "milieu"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "not": {
@@ -760,19 +952,34 @@
     "fr": "ne... pas"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "once": {
-    "pl": "kiedyś",
-    "es": "una vez",
-    "fr": "autrefois"
+    "pl": "raz, natychmiast",
+    "es": "una vez, enseguida",
+    "fr": "une fois, immédiatement"
+   },
+   "passport": {
+    "pl": "paszport",
+    "es": "pasaporte",
+    "fr": "passeport"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
    },
    "police": {
     "pl": "policja",
@@ -780,9 +987,9 @@
     "fr": "police"
    },
    "position": {
-    "pl": "stanowisko",
-    "es": "puesto",
-    "fr": "poste"
+    "pl": "pozycja, stanowisko",
+    "es": "posición, puesto",
+    "fr": "position, poste"
    },
    "prosperity": {
     "pl": "dobrobyt",
@@ -790,19 +997,24 @@
     "fr": "prospérité"
    },
    "quickly": {
-    "pl": "szybko",
-    "es": "rápidamente",
-    "fr": "vite"
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rain": {
+    "pl": "deszcz",
+    "es": "lluvia",
+    "fr": "pluie"
    },
    "regain": {
-    "pl": "odzyskać",
-    "es": "recuperar",
-    "fr": "retrouver"
+    "pl": "odzyskiwać, odzyskać",
+    "es": "recuperar, recobrar",
+    "fr": "recouvrer, retrouver"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "she": {
     "pl": "ona",
@@ -816,38 +1028,63 @@
    },
    "skills": {
     "pl": "umiejętności",
-    "es": "habilidades",
+    "es": "habilidades, destrezas",
     "fr": "compétences"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "sword": {
+    "pl": "miecz",
+    "es": "espada",
+    "fr": "épée"
    },
    "team": {
-    "pl": "zespół",
+    "pl": "zespół, drużyna",
     "es": "equipo",
     "fr": "équipe"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "tickets": {
+    "pl": "bilety",
+    "es": "billetes, entradas",
+    "fr": "billets, tickets"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tom": {
     "pl": "Tom (imię)",
@@ -859,20 +1096,50 @@
     "es": "turismo",
     "fr": "tourisme"
    },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren",
+    "fr": "train"
+   },
+   "trip": {
+    "pl": "podróż, wycieczka",
+    "es": "viaje",
+    "fr": "voyage"
+   },
    "village": {
-    "pl": "wioska",
-    "es": "pueblo",
+    "pl": "wieś, miejscowość",
+    "es": "pueblo, aldea",
     "fr": "village"
    },
    "wallet": {
     "pl": "portfel",
-    "es": "cartera",
+    "es": "cartera, billetera",
     "fr": "portefeuille"
    },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
    "way": {
-    "pl": "sposób",
-    "es": "manera",
-    "fr": "manière"
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "white": {
     "pl": "biały",
@@ -880,105 +1147,188 @@
     "fr": "blanc"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
     "es": "ayer",
     "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "alguna": {
+    "pl": "jakaś, jakakolwiek",
+    "fr": "quelque, aucune"
    },
    "amigos": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "fr": "amis"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquel": {
     "pl": "tamten",
-    "fr": "cet"
+    "fr": "ce, cet (là-bas)"
    },
    "así": {
-    "pl": "tak",
-    "fr": "ainsi"
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "batalla": {
+    "pl": "bitwa, walka",
+    "fr": "bataille"
+   },
+   "billetes": {
+    "pl": "bilety, banknoty",
+    "fr": "billets, billets (argent)"
    },
    "blanco": {
     "pl": "biały",
     "fr": "blanc"
    },
    "brillante": {
-    "pl": "błyszczący",
+    "pl": "błyszczący, lśniący",
     "fr": "brillant"
    },
    "bruno": {
     "pl": "Bruno (imię)",
     "fr": "Bruno (prénom)"
    },
-   "cayó": {
-    "pl": "spadł",
-    "fr": "tomba"
+   "caballero": {
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "camino": {
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
+   },
+   "cartera": {
+    "pl": "portfel, torebka",
+    "fr": "portefeuille, sac à main"
+   },
+   "casi": {
+    "pl": "prawie, niemal",
+    "fr": "presque"
    },
    "complicidad": {
     "pl": "zażyłość, porozumienie",
     "fr": "complicité"
    },
-   "conocimiento": {
-    "pl": "wiedza",
-    "fr": "savoir"
-   },
    "creo": {
-    "pl": "uważam",
-    "fr": "je crois"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
    "desaparecía": {
-    "pl": "znikała",
-    "fr": "disparaissait"
+    "pl": "znikać, zniknąć",
+    "fr": "disparaître"
    },
    "dicen": {
-    "pl": "mówią",
-    "fr": "disent"
+    "pl": "mówić",
+    "fr": "dire"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
    },
-   "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+   "directo": {
+    "pl": "na żywo, bezpośrednio",
+    "fr": "en direct, en direct"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezó": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "encontraba": {
     "pl": "znajdowała się",
     "fr": "se trouvait"
    },
+   "enfadado": {
+    "pl": "zły, zdenerwowany",
+    "fr": "fâché, en colère"
+   },
+   "entradas": {
+    "pl": "bilety, wejścia",
+    "fr": "billets, entrées"
+   },
    "equipo": {
-    "pl": "zespół",
+    "pl": "zespół, drużyna",
     "fr": "équipe"
    },
+   "espada": {
+    "pl": "miecz",
+    "fr": "épée"
+   },
    "esperaba": {
-    "pl": "czekała",
-    "fr": "attendait"
+    "pl": "oczekiwać, spodziewać się",
+    "fr": "attendre, s'attendre à"
+   },
+   "espero": {
+    "pl": "mieć nadzieję, oczekiwać",
+    "fr": "espérer, attendre"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "final": {
+    "pl": "finał, końcowy",
+    "fr": "final, dernier"
    },
    "guante": {
     "pl": "rękawiczkę",
@@ -986,225 +1336,401 @@
    },
    "habilidades": {
     "pl": "umiejętności",
-    "fr": "compétences"
+    "fr": "compétences, aptitudes"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hubieran": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
    },
    "idea": {
-    "pl": "pomysł",
+    "pl": "pomysł, idea",
     "fr": "idée"
    },
    "jefe": {
-    "pl": "szef",
-    "fr": "chef"
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llaves": {
+    "pl": "klucze",
+    "fr": "clés"
+   },
+   "llover": {
+    "pl": "padać (o deszczu)",
+    "fr": "pleuvoir"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lugar": {
-    "pl": "miejsce",
-    "fr": "endroit"
+    "pl": "miejsce, zamiast",
+    "fr": "lieu, place"
+   },
+   "mapa": {
+    "pl": "mapa",
+    "fr": "carte"
    },
    "medio": {
-    "pl": "przeciętny",
-    "fr": "moitié / demi"
+    "pl": "środek, sposób",
+    "fr": "moyen, milieu"
    },
    "mejoraba": {
-    "pl": "poprawiła",
-    "fr": "améliorait (si no mejoraba – si elle n'améliorait pas)"
+    "pl": "poprawiać",
+    "fr": "améliorer"
    },
-   "minutos": {
-    "pl": "minuty",
-    "fr": "minutes"
+   "menudo": {
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
    },
    "mis": {
-    "pl": "moi",
+    "pl": "moje, moi (zaimek dzierż.)",
     "fr": "mes"
+   },
+   "montañas": {
+    "pl": "góry",
+    "fr": "montagnes"
+   },
+   "móvil": {
+    "pl": "telefon komórkowy, komórka",
+    "fr": "portable"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nunca": {
     "pl": "nigdy",
     "fr": "jamais"
    },
    "otra": {
-    "pl": "inna",
+    "pl": "inna, druga",
     "fr": "autre"
    },
+   "partido": {
+    "pl": "mecz, mecz (sportowy)",
+    "fr": "match"
+   },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "pasaporte": {
+    "pl": "paszport",
+    "fr": "passeport"
    },
    "patinadores": {
     "pl": "łyżwiarzy",
     "fr": "patineurs"
    },
    "perder": {
-    "pl": "stracić",
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perderán": {
+    "pl": "gubić, tracić",
     "fr": "perdre"
    },
    "perdería": {
-    "pl": "straciłby",
-    "fr": "perdrait"
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perderías": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
    },
    "perdido": {
-    "pl": "zagubiony",
-    "fr": "perdu"
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdiendo": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdieras": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdieron": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
    },
    "perdió": {
-    "pl": "zgubił",
-    "fr": "a perdu"
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdáis": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdí": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "perdíamos": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "pierdo": {
-    "pl": "tracę",
-    "fr": "je perds"
+    "pl": "gubić, tracić",
+    "fr": "perdre"
    },
    "prosperidad": {
     "pl": "dobrobyt",
     "fr": "prospérité"
    },
    "pueblo": {
-    "pl": "miasteczko",
-    "fr": "village"
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
    },
    "puesto": {
-    "pl": "stanowisko",
-    "fr": "poste"
+    "pl": "położyć, postawić",
+    "fr": "mettre, posé"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "realidad": {
+    "pl": "rzeczywistość",
+    "fr": "réalité"
    },
    "recuperar": {
-    "pl": "odzyskać",
-    "fr": "récupérer"
+    "pl": "odzyskać, odzyskiwać",
+    "fr": "récupérer, recouvrer"
    },
    "rendido": {
     "pl": "poddala się (rendirse – poddawać się)",
     "fr": "s’était rendue (rendirse – se rendre)"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
+   },
+   "ti": {
+    "pl": "ciebie, tobie",
+    "fr": "toi, te"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "tom": {
     "pl": "Tom (imię)",
     "fr": "Tom (prénom)"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tren": {
+    "pl": "pociąg",
+    "fr": "train"
    },
    "turismo": {
     "pl": "turystyka",
     "fr": "tourisme"
    },
-   "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
-   "unos": {
-    "pl": "kilka",
-    "fr": "quelques"
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vez": {
-    "pl": "raz",
-    "fr": "fois"
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
    },
-   "violentamente": {
-    "pl": "gwałtownie",
-    "fr": "violemment"
+   "viaje": {
+    "pl": "podróż, wyjazd",
+    "fr": "voyage"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
-   },
-   "y": {
-    "pl": "i",
-    "fr": "et"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
    "amis": {
     "pl": "przyjaciele",
     "es": "amigos"
    },
+   "as-tu": {
+    "pl": "ty (czy ty masz)",
+    "es": "tú (¿tú tienes?)"
+   },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bataille": {
+    "pl": "bitwa",
+    "es": "batalla"
+   },
+   "billets": {
+    "pl": "banknoty, bilety",
+    "es": "billetes"
    },
    "blanc": {
     "pl": "biały",
     "es": "blanco"
    },
+   "carte": {
+    "pl": "mapa, karta, pocztówka",
+    "es": "mapa, tarjeta"
+   },
+   "chemin": {
+    "pl": "droga, ścieżka",
+    "es": "camino"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
    "clé": {
     "pl": "klucz",
-    "es": "llave"
+    "es": "llave, clave"
+   },
+   "clés": {
+    "pl": "klucze",
+    "es": "llaves"
+   },
+   "commencé": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
    },
    "disent": {
-    "pl": "mówią",
-    "es": "dicen"
+    "pl": "mówić, powiedzieć",
+    "es": "decir"
    },
    "disparaissait": {
-    "pl": "znikała",
-    "es": "desaparecía"
+    "pl": "znikać, ginąć",
+    "es": "desaparecer"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "finale": {
+    "pl": "finał",
+    "es": "final"
+   },
+   "fâché": {
+    "pl": "zły, zdenerwowany",
+    "es": "enojado, enfadado"
    },
    "gant": {
     "pl": "rękawiczkę",
@@ -1214,13 +1740,29 @@
     "pl": "wczoraj",
     "es": "ayer"
    },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'espère": {
+    "pl": "mieć nadzieję (ja)",
+    "es": "esperar (yo)"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
@@ -1231,120 +1773,220 @@
     "es": "Julie (nombre)"
    },
    "l'appartement": {
-    "pl": "mieszkanie",
-    "es": "el piso"
+    "pl": "mieszkanie, apartament",
+    "es": "el apartamento, el piso"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "match": {
+    "pl": "mecz",
+    "es": "partido"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
    },
    "milieu": {
-    "pl": "środek",
-    "es": "medio"
+    "pl": "środek, środek (pół)",
+    "es": "en medio, centro"
    },
    "mon": {
     "pl": "mój",
     "es": "mi"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "passeport": {
+    "pl": "paszport",
+    "es": "pasaporte"
    },
    "patineurs": {
     "pl": "łyżwiarzy",
     "es": "patinadores"
    },
    "pense": {
-    "pl": "myśli",
-    "es": "piensa"
+    "pl": "myśleć",
+    "es": "pensar"
+   },
+   "perdiez": {
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "perdions": {
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "perdit": {
+    "pl": "gubić, tracić",
+    "es": "perder"
    },
    "perdrai": {
-    "pl": "zgubię (czas przyszły)",
-    "es": "perderé (futuro)"
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "perdrais": {
+    "pl": "gubić, tracić",
+    "es": "perder"
    },
    "perdrait": {
-    "pl": "straciłby",
-    "es": "perdería"
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "perdre": {
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "perdront": {
+    "pl": "gubić, tracić",
+    "es": "perder"
    },
    "perds": {
-    "pl": "tracę",
-    "es": "pierdo"
+    "pl": "gubić, tracić",
+    "es": "perder"
    },
    "perdu": {
-    "pl": "stracił",
-    "es": "perdido"
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "pleuvoir": {
+    "pl": "padać (o deszczu)",
+    "es": "llover"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "portefeuille": {
     "pl": "portfel",
-    "es": "cartera"
+    "es": "la cartera, el portamonedas"
    },
    "prospérité": {
     "pl": "dobrobyt",
     "es": "prosperidad"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo, frecuentemente"
+   },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
+   },
+   "toi": {
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
    },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
    },
    "tourisme": {
     "pl": "turystyka",
     "es": "turismo"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "village": {
     "pl": "wioska",
-    "es": "pueblo"
+    "es": "pueblo, aldea"
    },
    "voisine": {
     "pl": "sąsiadka",
     "es": "vecina"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "voyage": {
+    "pl": "podróż, wyjazd",
+    "es": "viaje"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "épée": {
+    "pl": "miecz, szpada",
+    "es": "espada"
    }
   }
  },
@@ -1367,7 +2009,21 @@
    "am losing": "en/tts/af2aa1b1d229.m4a",
    "are losing": "en/tts/621792757449.m4a",
    "is losing": "en/tts/72172a684ae4.m4a",
+   "She had lost the map before the trip.": "en/tts/8b0d45997f63.m4a",
+   "The knight lost his sword in the battle.": "en/tts/a72548a69ebc.m4a",
+   "We were losing the match when it started to rain.": "en/tts/e389beda8e09.m4a",
+   "Yesterday he lost his phone.": "en/tts/2ab8581f96db.m4a",
+   "Have you ever lost a passport?": "en/tts/4aad717a6888.m4a",
+   "I often lose my keys.": "en/tts/19f8bda6142b.m4a",
+   "You are losing time again!": "en/tts/7067c39bbf55.m4a",
+   "I am going to lose the train!": "en/tts/d9be3231b494.m4a",
+   "They will lose the final.": "en/tts/72792afd4fee.m4a",
+   "You would lose your way without a map.": "en/tts/b92fc2794400.m4a",
+   "We would have lost the match without you.": "en/tts/e44c66775cd0.m4a",
+   "I hope you do not lose the tickets.": "en/tts/583726324823.m4a",
+   "I was angry that you lost the tickets.": "en/tts/f1f33e12a7f1.m4a",
    "Yesterday I lost my wallet.": "en/tts/e99152b2c6b9.m4a",
+   "She had a fear of getting lost in Madrid.": "en/tts/9979d47efc20.m4a",
    "Tom lost his white glove in the middle of the skaters.": "en/tts/8bdf64ab0400.m4a",
    "I will never lose it again.": "en/tts/74f712b41c10.m4a",
    "If tourism disappeared, the village would lose all its prosperity.": "en/tts/733e0025bba7.m4a",
@@ -1377,10 +2033,9 @@
    "If they had not acted so quickly, the old man would have lost his life.": "en/tts/4cdde3e8c92d.m4a",
    "brilliant": "en/tts/ba4890011565.m4a",
    "didn't": "en/tts/13467a79136b.m4a",
-   "position": "en/tts/2a3361dbdd0f.m4a",
+   "losing": "en/tts/f4a43cd16f7f.m4a",
    "prosperity": "en/tts/f7fda6a3578a.m4a",
    "skaters": "en/tts/26530550817f.m4a",
-   "skills": "en/tts/9f223a06faa3.m4a",
    "tourism": "en/tts/1d5a228eff72.m4a",
    "lost": "en/tts/e5bccdfec9ee.m4a",
    "He hoped in this way to regain the closeness they had once lost.": "en/tts/a142fb148d46.m4a",
@@ -1389,18 +2044,30 @@
    "again": "en/tts/fbb5fd67a4c3.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "also": "en/tts/ee1d47090611.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "angry": "en/tts/44ed195ec1da.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "battle": "en/tts/ae7463c65f5d.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "boss": "en/tts/91e41edc33a9.m4a",
    "closeness": "en/tts/da6534121c30.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
    "disappeared": "en/tts/e0941b3e8963.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "ever": "en/tts/68074ecfc292.m4a",
+   "fear": "en/tts/52aa222fc442.m4a",
    "figure": "en/tts/b4e2b8e614e5.m4a",
+   "final": "en/tts/c0588964bd0a.m4a",
    "find": "en/tts/d73e9eda738b.m4a",
+   "getting": "en/tts/72c72a0cdb35.m4a",
    "glove": "en/tts/665d0c4e5153.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "hope": "en/tts/12c0ce1b3be7.m4a",
    "hoped": "en/tts/599be9b9f7a5.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "idea": "en/tts/470b2aee4234.m4a",
@@ -1410,34 +2077,59 @@
    "it": "en/tts/841fa5675358.m4a",
    "its": "en/tts/8b129796cfcf.m4a",
    "job": "en/tts/6a6d123677f0.m4a",
+   "keys": "en/tts/2c0539e31b63.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
    "life": "en/tts/123c0e64db9a.m4a",
+   "madrid": "en/tts/5dc6ab605d46.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
+   "map": "en/tts/b9400f267e6e.m4a",
+   "match": "en/tts/5b953b348658.m4a",
    "middle": "en/tts/16ee5b4419ba.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "never": "en/tts/f6b288fe8dd2.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "of": "en/tts/9429daefc494.m4a",
+   "often": "en/tts/161662829025.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
    "once": "en/tts/7e5b0fc03142.m4a",
+   "passport": "en/tts/321deeb9ce84.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
    "police": "en/tts/e03a10a75d80.m4a",
+   "position": "en/tts/2a3361dbdd0f.m4a",
    "quickly": "en/tts/ee61681974ed.m4a",
+   "rain": "en/tts/6cb7c4849a8c.m4a",
    "regain": "en/tts/4724227b25cc.m4a",
    "said": "en/tts/094d41662475.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "skills": "en/tts/9f223a06faa3.m4a",
    "so": "en/tts/eea444251607.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "sword": "en/tts/63ad7f3abbbb.m4a",
    "team": "en/tts/ceefda73e493.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
+   "tickets": "en/tts/31e1470e4f5e.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "tom": "en/tts/f671cd79de78.m4a",
+   "train": "en/tts/2b8eedfeb212.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
    "village": "en/tts/4ec88fa658e7.m4a",
    "wallet": "en/tts/d90ae7cfc2c3.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "way": "en/tts/0516218f1d3d.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "white": "en/tts/eda4f30bf5d4.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
    "would": "en/tts/006058baabf0.m4a",
-   "yesterday": "en/tts/3a6b60816e6b.m4a"
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "perder": "es/tts/b1e408ae7ab0.m4a",
@@ -1453,7 +2145,6 @@
    "perdían": "es/tts/6039ad175008.m4a",
    "perdí": "es/tts/9df7e03e5bc9.m4a",
    "perdiste": "es/tts/6034acfff6c6.m4a",
-   "perdimos": "es/tts/0162b8d33611.m4a",
    "perdisteis": "es/tts/dde216bdaf99.m4a",
    "he perdido": "es/tts/150247198487.m4a",
    "has perdido": "es/tts/d07909980401.m4a",
@@ -1500,100 +2191,145 @@
    "perdáis": "es/tts/611ff9f1acdd.m4a",
    "pierdan": "es/tts/7d8dfbbc89b8.m4a",
    "perdiera": "es/tts/01f11081bf00.m4a",
-   "perdieras": "es/tts/7828cc836f7d.m4a",
    "perdiéramos": "es/tts/e0d5299d4622.m4a",
    "perdierais": "es/tts/54a36185d59d.m4a",
    "perdieran": "es/tts/620b4734e209.m4a",
+   "Había perdido el mapa antes del viaje.": "es/tts/1db3056a8419.m4a",
+   "El caballero perdió su espada en la batalla.": "es/tts/f7a8793396cf.m4a",
+   "Perdíamos el partido cuando empezó a llover.": "es/tts/e87c971a9230.m4a",
+   "Ayer perdió su móvil.": "es/tts/78518e486943.m4a",
+   "¿Has perdido alguna vez un pasaporte?": "es/tts/c346288dbc4e.m4a",
+   "A menudo pierdo las llaves.": "es/tts/f7ebd352628a.m4a",
+   "¡Estás perdiendo el tiempo otra vez!": "es/tts/a6bded4cbe91.m4a",
+   "¡Voy a perder el tren!": "es/tts/96a9588dc243.m4a",
+   "Perderán la final.": "es/tts/ae2390b1f485.m4a",
+   "Perderías el camino sin mapa.": "es/tts/6fa7b0bac2bd.m4a",
+   "Habríamos perdido el partido sin ti.": "es/tts/2172b5422835.m4a",
+   "Espero que no perdáis las entradas.": "es/tts/02d5d25b822b.m4a",
+   "Estaba enfadado de que perdieras los billetes.": "es/tts/912567ef4676.m4a",
+   "Así esperaba recuperar la complicidad que habían perdido en el pasado.": "es/tts/3fd705ba3e73.m4a",
+   "Ayer perdí mi cartera.": "es/tts/8f8ad8c32126.m4a",
    "Tom perdió su guante blanco en medio de los patinadores.": "es/tts/1ddbfa02f496.m4a",
-   "Cayó violentamente y perdió el conocimiento durante unos minutos.": "es/tts/701051960e44.m4a",
+   "En realidad casi perdieron su tren directo a las montañas.": "es/tts/b9d7cf4f2b71.m4a",
    "¡Nunca la voy a perder otra vez!": "es/tts/4be30b38c994.m4a",
    "Si el turismo desaparecía, el pueblo perdería toda su prosperidad.": "es/tts/418a0ef4f455.m4a",
    "Su jefe dijo que perdería su trabajo si no mejoraba sus habilidades.": "es/tts/bd5f8fc23a88.m4a",
    "Si no encontraba una idea brillante, perdería su puesto en el equipo.": "es/tts/8c7957c6858a.m4a",
    "Bruno dijo que si se hubieran rendido, habrían perdido aquel lugar.": "es/tts/28d33d90d782.m4a",
    "brillante": "es/tts/6bfb1de6e27a.m4a",
-   "cayó": "es/tts/7883a8ffa529.m4a",
+   "complicidad": "es/tts/f1d181d0fe07.m4a",
    "desaparecía": "es/tts/4c61a6a4e39c.m4a",
-   "habilidades": "es/tts/19f032f6080a.m4a",
+   "directo": "es/tts/114a6f0eb067.m4a",
+   "pasaporte": "es/tts/a4be63a552dd.m4a",
    "patinadores": "es/tts/490377411325.m4a",
+   "perdiendo": "es/tts/d4cb8a9c0582.m4a",
    "prosperidad": "es/tts/3de3305d768c.m4a",
+   "realidad": "es/tts/298b3c7a1925.m4a",
+   "recuperar": "es/tts/f18cd8942b58.m4a",
    "rendido": "es/tts/0d8ef75e6bc3.m4a",
    "turismo": "es/tts/1ff0cbe0558a.m4a",
-   "violentamente": "es/tts/dd41ff5a1e8e.m4a",
    "perdió": "es/tts/eec8da86084c.m4a",
+   "perdimos": "es/tts/0162b8d33611.m4a",
    "perdieron": "es/tts/885931dd0914.m4a",
    "pierdo": "es/tts/5fa610436ebc.m4a",
-   "Así esperaba recuperar la complicidad que habían perdido en el pasado.": "es/tts/3fd705ba3e73.m4a",
+   "perdieras": "es/tts/7828cc836f7d.m4a",
    "Mis amigos dicen que pierdo el tiempo, pero yo creo que no.": "es/tts/719d1ff26a7e.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "alguna": "es/tts/6a5c147d94ba.m4a",
    "amigos": "es/tts/e0f09ad5d0dc.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "aquel": "es/tts/df509937b101.m4a",
    "así": "es/tts/f022a3dbcaf0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "batalla": "es/tts/a76e30335777.m4a",
+   "billetes": "es/tts/046cf703d136.m4a",
    "blanco": "es/tts/5ae53ef77fda.m4a",
    "bruno": "es/tts/4b406e776c0d.m4a",
-   "complicidad": "es/tts/f1d181d0fe07.m4a",
-   "conocimiento": "es/tts/835382178718.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "camino": "es/tts/8c2494a8054d.m4a",
+   "cartera": "es/tts/357f00dbea70.m4a",
+   "casi": "es/tts/35094e62ed92.m4a",
    "creo": "es/tts/1baf22d177ee.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
    "dicen": "es/tts/e1d51c89a57d.m4a",
    "dijo": "es/tts/86b37d4b2623.m4a",
-   "durante": "es/tts/6b99a8aa204c.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "empezó": "es/tts/d764d9335d3f.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "encontraba": "es/tts/709138a3d1f7.m4a",
+   "enfadado": "es/tts/c2b04ac00689.m4a",
+   "entradas": "es/tts/74c182d6e7c2.m4a",
    "equipo": "es/tts/fee7813a7f34.m4a",
+   "espada": "es/tts/928b57104885.m4a",
    "esperaba": "es/tts/6c8ea3708b59.m4a",
+   "espero": "es/tts/1451aaf96154.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "final": "es/tts/ceb9fcfaa8c1.m4a",
    "guante": "es/tts/32c4f3e6a502.m4a",
+   "habilidades": "es/tts/19f032f6080a.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
    "habían": "es/tts/8539146f0255.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
    "hubieran": "es/tts/c4ef2aadb0d8.m4a",
    "idea": "es/tts/081770b41fba.m4a",
    "jefe": "es/tts/7d3325b17b31.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "llover": "es/tts/c1a8c0e1edf6.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "lugar": "es/tts/add788c2f982.m4a",
+   "mapa": "es/tts/064dfd24b1af.m4a",
    "medio": "es/tts/c5687223ef73.m4a",
    "mejoraba": "es/tts/2af7a294f37f.m4a",
-   "minutos": "es/tts/43e647cc6f33.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
    "mis": "es/tts/041ac78571b8.m4a",
+   "montañas": "es/tts/25d64be9917b.m4a",
+   "móvil": "es/tts/3b578b25a3b4.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "nunca": "es/tts/e591bba3f03f.m4a",
    "otra": "es/tts/0b74a9f3806b.m4a",
+   "partido": "es/tts/febe2e8ab106.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
    "perdido": "es/tts/b8788168cf2c.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "pueblo": "es/tts/e5cab4a8a7e6.m4a",
    "puesto": "es/tts/2906fec3b473.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
-   "recuperar": "es/tts/f18cd8942b58.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "si": "es/tts/daede5ff506e.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
+   "ti": "es/tts/2b0f2112f2fb.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "tom": "es/tts/18b604f47c51.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tren": "es/tts/983bd14cae4d.m4a",
+   "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "unos": "es/tts/147ce06db4f1.m4a",
    "vez": "es/tts/1a7abac0a758.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
    "voy": "es/tts/b07aea63923c.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a",
    "yo": "es/tts/2ab923a76cd7.m4a"
   },
   "fr": {
-   "perdre": "fr/tts/d24647cd5b41.m4a",
    "avais perdu": "fr/tts/c04851cf57e9.m4a",
    "avait perdu": "fr/tts/83f8ef59c8ef.m4a",
    "avions perdu": "fr/tts/c4222e8e6b51.m4a",
    "aviez perdu": "fr/tts/f40608b16b28.m4a",
    "avaient perdu": "fr/tts/fc365112f427.m4a",
    "perdis": "fr/tts/a82a85f46ebf.m4a",
-   "perdit": "fr/tts/b256bf62a3c6.m4a",
    "perdîmes": "fr/tts/5cac23281b4b.m4a",
    "perdîtes": "fr/tts/a31cad340921.m4a",
    "perdirent": "fr/tts/9ca2c6f378ed.m4a",
-   "perdais": "fr/tts/6df32651ebb8.m4a",
    "perdait": "fr/tts/a523bdbe1255.m4a",
    "perdions": "fr/tts/6cda2ce6ef38.m4a",
    "perdiez": "fr/tts/1f3c23df4b99.m4a",
@@ -1645,53 +2381,113 @@
    "ayons perdu": "fr/tts/58c3a8b635a0.m4a",
    "ayez perdu": "fr/tts/704444f134f6.m4a",
    "aient perdu": "fr/tts/d8d14bb7cd38.m4a",
+   "Elle avait perdu la carte avant le voyage.": "fr/tts/62d1e3a93c60.m4a",
+   "Le chevalier perdit son épée dans la bataille.": "fr/tts/a16ee1ff6659.m4a",
+   "Nous perdions le match quand il a commencé à pleuvoir.": "fr/tts/9ebb8dfb98cf.m4a",
+   "Hier, il a perdu son téléphone.": "fr/tts/c89a84eca813.m4a",
+   "As-tu déjà perdu un passeport ?": "fr/tts/bfffb4d0f07c.m4a",
+   "Je perds souvent mes clés.": "fr/tts/3e2026fb8c24.m4a",
+   "Tu es en train de perdre du temps encore !": "fr/tts/73509176f59c.m4a",
+   "Je vais perdre le train !": "fr/tts/ffbce956e7e0.m4a",
+   "Ils perdront la finale.": "fr/tts/702719808945.m4a",
+   "Tu perdrais ton chemin sans carte.": "fr/tts/eb492ea88dc5.m4a",
+   "Nous aurions perdu le match sans toi.": "fr/tts/eb3280cacc5b.m4a",
+   "J'espère que vous ne perdiez pas les billets.": "fr/tts/dafbf91ab3ce.m4a",
+   "J'étais fâché que tu aies perdu les billets.": "fr/tts/ddfecf5cc422.m4a",
    "Hier, j'ai perdu mon portefeuille.": "fr/tts/5d1231fda472.m4a",
    "Tom a perdu son gant blanc au milieu des patineurs.": "fr/tts/f938c4f3b889.m4a",
    "Hier soir, Julie a perdu la clé de l'appartement de sa voisine.": "fr/tts/c6f3251f4959.m4a",
    "Mes amis disent que je perds mon temps, mais je ne le pense pas.": "fr/tts/5f1976eeee47.m4a",
    "Je ne le perdrai plus jamais.": "fr/tts/984fd08ac444.m4a",
    "Si le tourisme disparaissait, le village perdrait toute sa prospérité.": "fr/tts/775d876b8d81.m4a",
+   "disparaissait": "fr/tts/ff190dfbbd71.m4a",
+   "milieu": "fr/tts/bbdc06012ff4.m4a",
+   "patineurs": "fr/tts/bc4f7c9b8b2e.m4a",
+   "prospérité": "fr/tts/708c08cdc7a1.m4a",
+   "tourisme": "fr/tts/c3f4bde54a30.m4a",
+   "perdre": "fr/tts/d24647cd5b41.m4a",
+   "perdit": "fr/tts/b256bf62a3c6.m4a",
+   "perdais": "fr/tts/6df32651ebb8.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
    "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "as-tu": "fr/tts/416bec575e14.m4a",
    "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bataille": "fr/tts/f966378e0184.m4a",
+   "billets": "fr/tts/fbee40ee4d75.m4a",
    "blanc": "fr/tts/bbe5a6c53a3e.m4a",
+   "carte": "fr/tts/f301611b8c9b.m4a",
+   "chemin": "fr/tts/de64a427db84.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
    "clé": "fr/tts/3a23e600ad80.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
    "des": "fr/tts/68e6c5f1e802.m4a",
    "disent": "fr/tts/680a017832a7.m4a",
-   "disparaissait": "fr/tts/ff190dfbbd71.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "finale": "fr/tts/9c52deebd05f.m4a",
+   "fâché": "fr/tts/f1ca6aea6287.m4a",
    "gant": "fr/tts/76b659d57565.m4a",
    "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
    "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'espère": "fr/tts/6988c0bd63ae.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
    "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
    "je": "fr/tts/0c7fbd4fc62f.m4a",
    "julie": "fr/tts/b69f1a456b12.m4a",
    "l'appartement": "fr/tts/4eea5422b15d.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
+   "match": "fr/tts/92886adfd17b.m4a",
    "mes": "fr/tts/09348577138b.m4a",
-   "milieu": "fr/tts/bbdc06012ff4.m4a",
    "mon": "fr/tts/43c8ea83ff9b.m4a",
    "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "pas": "fr/tts/14392fbcfcc5.m4a",
-   "patineurs": "fr/tts/bc4f7c9b8b2e.m4a",
+   "passeport": "fr/tts/99efde0864a4.m4a",
    "pense": "fr/tts/1067ce8a4838.m4a",
    "perdu": "fr/tts/1f021fd42d79.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
    "plus": "fr/tts/2519710e399d.m4a",
    "portefeuille": "fr/tts/d56f49fe33cc.m4a",
-   "prospérité": "fr/tts/708c08cdc7a1.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
    "que": "fr/tts/2af00b49fabd.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
    "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
    "temps": "fr/tts/87d650df85b7.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
    "tom": "fr/tts/3e62ae997c14.m4a",
-   "tourisme": "fr/tts/c3f4bde54a30.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
    "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
    "village": "fr/tts/f462e5a3971a.m4a",
-   "voisine": "fr/tts/c0d3033ebbf2.m4a"
+   "voisine": "fr/tts/c0d3033ebbf2.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "épée": "fr/tts/2cbbd9409226.m4a"
   }
  }
 }

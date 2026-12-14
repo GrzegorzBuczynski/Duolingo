@@ -422,11 +422,29 @@
    "es": "Pedí prestada una barca y descendí el río.",
    "fr": "J'empruntai une barque et je descendis le fleuve."
   },
+  "IMPF": {
+   "pl": "Pożyczałem jego rower, kiedy przyszedł.",
+   "en": "I was borrowing his bike when he arrived.",
+   "es": "Pedía prestado su bici cuando llegó.",
+   "fr": "J'empruntais son vélo quand il est arrivé."
+  },
   "PAST": {
    "pl": "On wczoraj pożyczył pieniądze od brata.",
    "en": "He borrowed money from his brother yesterday.",
    "es": "Él pidió prestado dinero a su hermano ayer.",
    "fr": "Il a emprunté de l'argent à son frère hier."
+  },
+  "PERF": {
+   "pl": "On już dwa razy pożyczył od nas pieniądze.",
+   "en": "He has borrowed money from us twice already.",
+   "es": "Ya nos ha pedido prestado dinero dos veces.",
+   "fr": "Il nous a déjà emprunté de l'argent deux fois."
+  },
+  "PRES": {
+   "pl": "Czy często pożyczasz pieniądze od brata?",
+   "en": "Do you often borrow money from your brother?",
+   "es": "¿Pides prestado dinero a tu hermano a menudo?",
+   "fr": "Est-ce que tu empruntes souvent de l'argent à ton frère ?"
   },
   "CONT": {
    "pl": "Ty właśnie pożyczasz mój długopis.",
@@ -445,6 +463,12 @@
    "en": "She will borrow a dress from her sister.",
    "es": "Ella pedirá prestado un vestido a su hermana.",
    "fr": "Elle empruntera une robe à sa sœur."
+  },
+  "COND": {
+   "pl": "Pożyczyliby książkę, gdyby biblioteka była otwarta.",
+   "en": "They would borrow a book if the library were open.",
+   "es": "Pedirían prestado un libro si la biblioteca estuviera abierta.",
+   "fr": "Ils emprunteraient un livre si la bibliothèque était ouverte."
   },
   "COND2": {
    "pl": "Wy pożyczylibyście mój samochód, gdybym się zgodził.",
@@ -494,6 +518,14 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "On już dwa razy pożyczył od nas pieniądze.",
+     "en": "He has borrowed money from us twice already.",
+     "es": "Ya nos ha pedido prestado dinero dos veces.",
+     "fr": "Il nous a déjà emprunté de l'argent deux fois."
+    }
+   ],
    "PRES": [
     {
      "pl": "Ty właśnie pożyczasz mój długopis.",
@@ -512,54 +544,84 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "agreed": {
-    "pl": "zgodziła się",
-    "es": "aceptó",
-    "fr": "a accepté"
+    "pl": "zgadzać się, zgodzić się",
+    "es": "estar de acuerdo, aceptar",
+    "fr": "être d'accord, accepter"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
    },
    "although": {
-    "pl": "chociaż",
+    "pl": "chociaż, choć",
     "es": "aunque",
-    "fr": "bien que"
+    "fr": "bien que, quoique"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "bike": {
+    "pl": "rower",
+    "es": "bici, bicicleta",
+    "fr": "vélo"
    },
    "boat": {
-    "pl": "łódź",
-    "es": "barco",
+    "pl": "łódź, łódka",
+    "es": "barco, bote",
     "fr": "bateau"
    },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "borrow": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado",
+    "fr": "emprunter"
+   },
    "borrowed": {
-    "pl": "pożyczył (od kogoś)",
-    "es": "pidió prestado",
-    "fr": "a emprunté"
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado",
+    "fr": "emprunter"
+   },
+   "borrowing": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado",
+    "fr": "emprunter"
    },
    "borrows": {
-    "pl": "borrow – pożyczać (od kogoś)",
-    "es": "borrow – pedir prestado (a alguien)",
-    "fr": "borrow – emprunter"
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado",
+    "fr": "emprunter"
    },
    "bought": {
-    "pl": "kupił",
-    "es": "compró",
-    "fr": "a acheté"
+    "pl": "kupować, kupić",
+    "es": "comprar",
+    "fr": "acheter"
    },
    "brother": {
     "pl": "brat",
@@ -568,53 +630,63 @@
    },
    "car": {
     "pl": "samochód",
-    "es": "coche",
+    "es": "coche, auto",
     "fr": "voiture"
    },
    "contest": {
-    "pl": "konkurs",
-    "es": "el concurso",
-    "fr": "concours"
+    "pl": "konkurs, zawody",
+    "es": "concurso, competición",
+    "fr": "concours, compétition"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "down": {
-    "pl": "w dół",
+    "pl": "w dół, na dół",
     "es": "abajo",
     "fr": "en bas"
    },
    "dress": {
-    "pl": "sukienka",
+    "pl": "sukienka, suknia",
     "es": "vestido",
-    "fr": "la robe"
+    "fr": "robe"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -623,13 +695,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -637,29 +709,34 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "less": {
     "pl": "mniej",
     "es": "menos",
     "fr": "moins"
+   },
+   "library": {
+    "pl": "biblioteka",
+    "es": "biblioteca",
+    "fr": "bibliothèque"
    },
    "money": {
     "pl": "pieniądze",
@@ -667,9 +744,9 @@
     "fr": "argent"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "not": {
     "pl": "nie",
@@ -681,30 +758,45 @@
     "es": "ahora",
     "fr": "maintenant"
    },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
+   "open": {
+    "pl": "otwarty, otwierać",
+    "es": "abierto, abrir",
+    "fr": "ouvert, ouvrir"
+   },
    "own": {
-    "pl": "własne",
+    "pl": "własny",
     "es": "propio",
     "fr": "propre"
    },
    "pen": {
-    "pl": "długopis",
-    "es": "bolígrafo",
+    "pl": "długopis, pióro",
+    "es": "bolígrafo, pluma",
     "fr": "stylo"
    },
    "repay": {
-    "pl": "spłacił",
-    "es": "reembolsar",
-    "fr": "rembourser"
+    "pl": "spłacać, oddać (pieniądze)",
+    "es": "devolver, pagar",
+    "fr": "rembourser, rendre"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "river": {
     "pl": "rzeka",
     "es": "río",
-    "fr": "rivière"
+    "fr": "rivière, fleuve"
+   },
+   "sailed": {
+    "pl": "płynąć (żaglówką), żeglować",
+    "es": "navegar, ir en barco",
+    "fr": "naviguer, faire de la voile"
    },
    "she": {
     "pl": "ona",
@@ -717,44 +809,69 @@
     "fr": "sœur"
    },
    "some": {
-    "pl": "kilka",
-    "es": "algunas",
-    "fr": "quelques"
+    "pl": "trochę, kilka",
+    "es": "algo de, algunos",
+    "fr": "du, quelques"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "twice": {
+    "pl": "dwa razy",
+    "es": "dos veces",
+    "fr": "deux fois"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -762,83 +879,132 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abierta": {
+    "pl": "otwarta",
+    "fr": "ouverte"
    },
    "aceptado": {
-    "pl": "zaakceptowała",
-    "fr": "accepté"
+    "pl": "zaakceptować, przyjąć",
+    "fr": "accepter"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "algo": {
     "pl": "coś",
     "fr": "quelque chose"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aunque": {
-    "pl": "chociaż",
-    "fr": "bien que"
+    "pl": "chociaż, choć",
+    "fr": "bien que, même si"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
+   "barca": {
+    "pl": "łódka, łódź",
+    "fr": "barque"
+   },
+   "biblioteca": {
+    "pl": "biblioteka",
+    "fr": "bibliothèque"
+   },
+   "bici": {
+    "pl": "rower",
+    "fr": "vélo"
+   },
    "bolígrafo": {
     "pl": "długopis",
-    "fr": "stylo"
+    "fr": "stylo à bille"
    },
    "coche": {
     "pl": "samochód",
     "fr": "voiture"
    },
    "comprar": {
-    "pl": "kupić",
+    "pl": "kupować, kupić",
     "fr": "acheter"
    },
    "concurso": {
     "pl": "konkurs",
     "fr": "concours"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "descendí": {
+    "pl": "zjechać, schodzić w dół",
+    "fr": "descendre"
+   },
    "devolvió": {
-    "pl": "oddał",
-    "fr": "a rendu"
+    "pl": "oddawać, zwracać",
+    "fr": "rendre, retourner"
    },
    "dinero": {
     "pl": "pieniądze",
     "fr": "argent"
    },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "estuviera": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hermana": {
     "pl": "siostra",
@@ -849,162 +1015,290 @@
     "fr": "frère"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "llegó": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "menos": {
     "pl": "mniej",
     "fr": "moins"
    },
+   "menudo": {
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pedido": {
-    "pl": "zamówienie",
-    "fr": "commande"
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
    },
    "pedir": {
-    "pl": "prosić",
-    "fr": "demander"
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pedirá": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pedirían": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pedí": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pedía": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pidan": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
    },
    "pide": {
-    "pl": "prosi",
-    "fr": "demande"
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pides": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pidiendo": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "pidiera": {
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
    },
    "pidió": {
-    "pl": "poprosił",
-    "fr": "a demandé"
+    "pl": "pożyczać (od kogoś) (pedir prestado)",
+    "fr": "emprunter (pedir prestado)"
+   },
+   "prestada": {
+    "pl": "pożyczona",
+    "fr": "prêtée"
    },
    "prestado": {
-    "pl": "pożyczony (pedir prestado – pożyczać)",
-    "fr": "emprunté (pedir prestado – emprunter)"
+    "pl": "pożyczać, pożyczyć",
+    "fr": "prêter"
    },
    "propio": {
-    "pl": "własny",
-    "fr": "propre"
+    "pl": "własny, sam",
+    "fr": "propre, même"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "río": {
     "pl": "rzeka",
-    "fr": "rivière"
+    "fr": "rivière, fleuve"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "uno": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, ktoś",
+    "fr": "un, l'un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veces": {
+    "pl": "razy, razy (l.mn. od vez)",
+    "fr": "fois"
    },
    "vestido": {
     "pl": "sukienka",
     "fr": "robe"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "accepté": {
-    "pl": "zgodził się",
-    "es": "aceptó"
+    "pl": "akceptować, przyjmować",
+    "es": "aceptar"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "barque": {
+    "pl": "łódka",
+    "es": "barca, bote"
+   },
+   "bibliothèque": {
+    "pl": "biblioteka",
+    "es": "biblioteca"
+   },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "concours": {
     "pl": "konkurs",
     "es": "concurso"
    },
    "d'acheter": {
-    "pl": "kupić",
+    "pl": "kupować, kupić",
     "es": "comprar"
    },
    "d'argent": {
-    "pl": "pieniędzy",
-    "es": "dinero"
+    "pl": "pieniędzy, srebra",
+    "es": "de dinero"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "descendis": {
+    "pl": "zejść, zejść na dół",
+    "es": "bajar"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "empruntent": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "emprunter": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "empruntera": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "emprunteraient": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "empruntes": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "emprunté": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
@@ -1013,6 +1307,10 @@
    "fleuve": {
     "pl": "rzeka",
     "es": "río"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
    },
    "frère": {
     "pl": "brat",
@@ -1031,43 +1329,55 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "j'empruntai": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
+   },
+   "j'empruntais": {
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "l'a": {
-    "pl": "ją (zaimek + avoir)",
-    "es": "la (pronombre + avoir)"
+    "pl": "mieć (on/ona) + go/ją",
+    "es": "haber (él/ella) + lo/la"
    },
    "l'argent": {
     "pl": "pieniądze",
     "es": "el dinero"
    },
    "l'emprunte": {
-    "pl": "emprunter – pożycza (go)",
-    "es": "emprunter – la pide prestada"
+    "pl": "pożyczać (od kogoś)",
+    "es": "pedir prestado"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "leur": {
-    "pl": "ich",
-    "es": "su (de ellos)"
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "moins": {
@@ -1075,7 +1385,7 @@
     "es": "menos"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -1083,16 +1393,24 @@
     "es": "mi"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
-   },
-   "pas": {
-    "pl": "nie",
+    "pl": "nie (przeczenie)",
     "es": "no"
    },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "ouverte": {
+    "pl": "otwarta",
+    "es": "abierta"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'il": {
     "pl": "że on",
@@ -1102,49 +1420,85 @@
     "pl": "że oni",
     "es": "que ellos"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "remboursé": {
+    "pl": "spłacać, zwracać (pieniądze)",
+    "es": "reembolsar, devolver"
+   },
    "robe": {
-    "pl": "suknia",
+    "pl": "sukienka, suknia",
     "es": "vestido"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo, frecuentemente"
+   },
    "stylo": {
-    "pl": "długopis",
+    "pl": "długopis, pióro",
     "es": "bolígrafo"
    },
    "sœur": {
     "pl": "siostra",
     "es": "hermana"
    },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "voiture": {
     "pl": "samochód",
-    "es": "coche"
+    "es": "coche, carro"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bici, bicicleta"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1168,38 +1522,54 @@
    "am borrowing": "en/tts/307cb91b5e75.m4a",
    "are borrowing": "en/tts/669773a5b411.m4a",
    "is borrowing": "en/tts/bec0834791b4.m4a",
+   "They had borrowed a car before they bought their own.": "en/tts/b73ba15ce81f.m4a",
+   "I borrowed a boat and sailed down the river.": "en/tts/02af0b063165.m4a",
+   "I was borrowing his bike when he arrived.": "en/tts/cb19aee3f04f.m4a",
+   "He borrowed money from his brother yesterday.": "en/tts/52b4a9e21d91.m4a",
+   "He has borrowed money from us twice already.": "en/tts/0e02657c1069.m4a",
+   "Do you often borrow money from your brother?": "en/tts/7790cfb4a67d.m4a",
+   "You are borrowing my pen right now.": "en/tts/123e29283da2.m4a",
+   "You are going to borrow some money.": "en/tts/ebb515f8228f.m4a",
+   "She will borrow a dress from her sister.": "en/tts/5d873431a0e3.m4a",
+   "They would borrow a book if the library were open.": "en/tts/b18533bed35c.m4a",
+   "You would have borrowed my car if I had agreed.": "en/tts/cc5efe25ca31.m4a",
+   "It is important that they borrow less money.": "en/tts/768cb446fc75.m4a",
+   "Although he had borrowed money, he did not repay it.": "en/tts/32dbb1f3e083.m4a",
    "She borrows it for the contest.": "en/tts/d54e295ed750.m4a",
    "agreed": "en/tts/83c10e2505bf.m4a",
+   "borrowing": "en/tts/c2e012796cd9.m4a",
    "brother": "en/tts/5f7ea644aea5.m4a",
    "contest": "en/tts/82c9bb256d30.m4a",
    "down": "en/tts/224fad890167.m4a",
    "dress": "en/tts/3a29ce97f2c9.m4a",
    "less": "en/tts/1cae1f9eff1e.m4a",
+   "library": "en/tts/f4869b85a160.m4a",
+   "open": "en/tts/cc78eaebb3e3.m4a",
    "pen": "en/tts/4ec4c3f2ff72.m4a",
    "repay": "en/tts/92d1827c693e.m4a",
+   "sailed": "en/tts/ade114f5dfc1.m4a",
+   "some": "en/tts/42100ca8fee0.m4a",
    "their": "en/tts/b1acbd76f218.m4a",
-   "They had borrowed a car before they bought their own.": "en/tts/b73ba15ce81f.m4a",
-   "I borrowed a boat and sailed down the river.": "en/tts/02af0b063165.m4a",
-   "He borrowed money from his brother yesterday.": "en/tts/52b4a9e21d91.m4a",
-   "You are borrowing my pen right now.": "en/tts/123e29283da2.m4a",
-   "You are going to borrow some money.": "en/tts/ebb515f8228f.m4a",
-   "She will borrow a dress from her sister.": "en/tts/5d873431a0e3.m4a",
-   "You would have borrowed my car if I had agreed.": "en/tts/cc5efe25ca31.m4a",
-   "It is important that they borrow less money.": "en/tts/768cb446fc75.m4a",
-   "Although he had borrowed money, he did not repay it.": "en/tts/32dbb1f3e083.m4a",
+   "twice": "en/tts/73ede48658f9.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
    "although": "en/tts/f532ec7a563c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "before": "en/tts/66a411ca9632.m4a",
+   "bike": "en/tts/7de39d6fa462.m4a",
    "boat": "en/tts/14a2c4770a3e.m4a",
+   "book": "en/tts/a63977104f80.m4a",
    "bought": "en/tts/a4b22748aebe.m4a",
    "car": "en/tts/1bd9e9d89354.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "from": "en/tts/7495922c08ea.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
@@ -1213,20 +1583,25 @@
    "my": "en/tts/16ac312bf4e7.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
+   "often": "en/tts/161662829025.m4a",
    "own": "en/tts/29f102ac89d7.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
    "river": "en/tts/5117da40b0de.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "sister": "en/tts/86c533782a5b.m4a",
-   "some": "en/tts/42100ca8fee0.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "would": "en/tts/006058baabf0.m4a",
    "yesterday": "en/tts/3a6b60816e6b.m4a",
-   "you": "en/tts/4527f17f8347.m4a"
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "pedir prestado": "es/tts/a5ee490d19be.m4a",
@@ -1295,60 +1670,93 @@
    "pidiéramos prestado": "es/tts/7719caf9701b.m4a",
    "pidierais prestado": "es/tts/a180749733e0.m4a",
    "pidieran prestado": "es/tts/1544c3e6958e.m4a",
-   "Ella lo pide prestado para el concurso.": "es/tts/18ddf2120d06.m4a",
-   "aceptado": "es/tts/bc530d89bff8.m4a",
-   "algo": "es/tts/fee633b1b001.m4a",
-   "aunque": "es/tts/1bdfdbe47dc8.m4a",
-   "bolígrafo": "es/tts/79325422d674.m4a",
-   "comprar": "es/tts/482878b77b7d.m4a",
-   "concurso": "es/tts/7d39b29ec824.m4a",
-   "menos": "es/tts/e211428b5a4b.m4a",
-   "pedido": "es/tts/83ee7f2140ef.m4a",
-   "pedir": "es/tts/4e59d5e4b6aa.m4a",
-   "pide": "es/tts/98a93d94999c.m4a",
-   "prestado": "es/tts/908ac3030f46.m4a",
-   "propio": "es/tts/7652e424f309.m4a",
-   "uno": "es/tts/7978d20fe5f1.m4a",
    "Habían pedido prestado un coche antes de comprar uno propio.": "es/tts/b05a7c2fef1e.m4a",
    "Pedí prestada una barca y descendí el río.": "es/tts/110afd25de39.m4a",
+   "Pedía prestado su bici cuando llegó.": "es/tts/0a026888b820.m4a",
    "Él pidió prestado dinero a su hermano ayer.": "es/tts/c49c7bd6342a.m4a",
+   "Ya nos ha pedido prestado dinero dos veces.": "es/tts/0e41ef68b9b5.m4a",
+   "¿Pides prestado dinero a tu hermano a menudo?": "es/tts/09af78d3af29.m4a",
    "Me estás pidiendo prestado un bolígrafo ahora mismo.": "es/tts/c1bf64aa9fdd.m4a",
    "Vas a pedir prestado algo de dinero.": "es/tts/d34c3b1c90be.m4a",
    "Ella pedirá prestado un vestido a su hermana.": "es/tts/ab47e4db95d6.m4a",
+   "Pedirían prestado un libro si la biblioteca estuviera abierta.": "es/tts/1ca0842aed18.m4a",
    "Habríais pedido prestado mi coche si hubiera aceptado.": "es/tts/d22f103f0793.m4a",
    "Es importante que pidan prestado menos dinero.": "es/tts/b717ae10a0cb.m4a",
    "Aunque pidiera prestado dinero, no lo devolvió.": "es/tts/ad9ed937a5e5.m4a",
+   "Ella lo pide prestado para el concurso.": "es/tts/18ddf2120d06.m4a",
+   "abierta": "es/tts/2516af5990ea.m4a",
+   "aceptado": "es/tts/bc530d89bff8.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
+   "aunque": "es/tts/1bdfdbe47dc8.m4a",
+   "barca": "es/tts/a50526b4f848.m4a",
+   "biblioteca": "es/tts/8613b6e9b481.m4a",
+   "bolígrafo": "es/tts/79325422d674.m4a",
+   "comprar": "es/tts/482878b77b7d.m4a",
+   "concurso": "es/tts/7d39b29ec824.m4a",
+   "descendí": "es/tts/2f01bf580484.m4a",
+   "estuviera": "es/tts/1f8effdb1d50.m4a",
+   "llegó": "es/tts/840a23d24a1e.m4a",
+   "menos": "es/tts/e211428b5a4b.m4a",
+   "pedido": "es/tts/83ee7f2140ef.m4a",
+   "pedir": "es/tts/4e59d5e4b6aa.m4a",
+   "pedirá": "es/tts/b87dfc3381d0.m4a",
+   "pedirían": "es/tts/ce8fe13e74f0.m4a",
+   "pedí": "es/tts/f5147f37d563.m4a",
+   "pedía": "es/tts/603f9acb9359.m4a",
+   "pidan": "es/tts/b2d536af2cfa.m4a",
+   "pide": "es/tts/98a93d94999c.m4a",
+   "pides": "es/tts/349401934ff5.m4a",
+   "pidiendo": "es/tts/d41682b64811.m4a",
+   "pidiera": "es/tts/d4fc71b54e7e.m4a",
+   "prestada": "es/tts/ade22dc303ca.m4a",
+   "prestado": "es/tts/908ac3030f46.m4a",
+   "propio": "es/tts/7652e424f309.m4a",
+   "uno": "es/tts/7978d20fe5f1.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
+   "bici": "es/tts/87a324e72ffd.m4a",
    "coche": "es/tts/1318baea465a.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "devolvió": "es/tts/3af360d32309.m4a",
    "dinero": "es/tts/3d39d128368b.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hermana": "es/tts/9d669adfc56b.m4a",
    "hermano": "es/tts/dfb223b9ed3d.m4a",
    "hubiera": "es/tts/470086c455b2.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
    "lo": "es/tts/a03885567316.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
    "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
    "para": "es/tts/95891f770908.m4a",
    "pidió": "es/tts/8fd82845b8f0.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "río": "es/tts/e845820e8aa3.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "vestido": "es/tts/dccf3770b99c.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
@@ -1414,12 +1822,93 @@
    "ayons emprunté": "fr/tts/0626872f2d1b.m4a",
    "ayez emprunté": "fr/tts/e805b7184c0e.m4a",
    "aient emprunté": "fr/tts/d43edbe16c40.m4a",
+   "Ils avaient emprunté une voiture avant d'acheter la leur.": "fr/tts/ccde148d1f00.m4a",
+   "J'empruntai une barque et je descendis le fleuve.": "fr/tts/32a8a62f125f.m4a",
+   "J'empruntais son vélo quand il est arrivé.": "fr/tts/901ae4a956c1.m4a",
+   "Il a emprunté de l'argent à son frère hier.": "fr/tts/cf400ca79916.m4a",
+   "Il nous a déjà emprunté de l'argent deux fois.": "fr/tts/db108b4e8046.m4a",
+   "Est-ce que tu empruntes souvent de l'argent à ton frère ?": "fr/tts/2c5271c7e211.m4a",
+   "Tu empruntes mon stylo en ce moment.": "fr/tts/411b64931859.m4a",
+   "Tu vas emprunter de l'argent.": "fr/tts/b11401ef76a1.m4a",
+   "Elle empruntera une robe à sa sœur.": "fr/tts/c7bcad5fdb30.m4a",
+   "Ils emprunteraient un livre si la bibliothèque était ouverte.": "fr/tts/bf1ef2788bd0.m4a",
+   "Vous auriez emprunté ma voiture si j'avais accepté.": "fr/tts/8fb9ee370a85.m4a",
+   "Il est important qu'ils empruntent moins d'argent.": "fr/tts/aa6630719bc9.m4a",
+   "Bien qu'il ait emprunté de l'argent, il ne l'a pas remboursé.": "fr/tts/7e1314226f1f.m4a",
    "Elle l'emprunte pour le concours.": "fr/tts/dd866a77558a.m4a",
+   "accepté": "fr/tts/1d09dc703f31.m4a",
+   "bibliothèque": "fr/tts/15e1cdea705c.m4a",
    "concours": "fr/tts/5de7496ad0f3.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
+   "d'acheter": "fr/tts/659907b54e12.m4a",
+   "descendis": "fr/tts/58234efab34d.m4a",
+   "emprunté": "fr/tts/cd6b9b7ed078.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "j'empruntai": "fr/tts/442ce762e5ac.m4a",
+   "j'empruntais": "fr/tts/5b2e521e1d68.m4a",
    "l'emprunte": "fr/tts/7d69af00ce5e.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "ouverte": "fr/tts/b8948ff90086.m4a",
+   "remboursé": "fr/tts/9d148e946086.m4a",
+   "robe": "fr/tts/24f6c1fe16da.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "barque": "fr/tts/cea2ddc1bfb2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "d'argent": "fr/tts/fa8e9d08121e.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fleuve": "fr/tts/e07f7a04129e.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "pour": "fr/tts/665ff7b5234e.m4a"
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "moins": "fr/tts/dee42588197b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "stylo": "fr/tts/f94a026c2027.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "vélo": "fr/tts/fc0b6d907a21.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

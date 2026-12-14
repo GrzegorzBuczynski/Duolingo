@@ -409,10 +409,106 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni przebrali się już przed przyjściem gości.",
+   "en": "They had got changed before the guests arrived.",
+   "es": "Se habían cambiado antes de que llegaran los invitados.",
+   "fr": "Ils s'étaient changés avant l'arrivée des invités."
+  },
+  "LIT": {
+   "pl": "Tego ranka przebrałem się i wyszedłem z domu.",
+   "en": "That morning I got changed and went out.",
+   "es": "Esa mañana me cambié y salí de casa.",
+   "fr": "Ce matin-là, je me changeai et je sortis."
+  },
+  "IMPF": {
+   "pl": "Oni przebierali się, gdy zadzwonił telefon.",
+   "en": "They were getting changed when the telephone rang.",
+   "es": "Se cambiaban cuando sonó el teléfono.",
+   "fr": "Ils se changeaient quand le téléphone a sonné."
+  },
+  "PAST": {
+   "pl": "On szybko się przebrał przed kolacją.",
+   "en": "He got changed quickly before dinner.",
+   "es": "Se cambió rápido antes de la cena.",
+   "fr": "Il s'est changé vite avant le dîner."
+  },
+  "PERF": {
+   "pl": "Właśnie już się przebraliśmy.",
+   "en": "We have just got changed.",
+   "es": "Ya nos hemos cambiado.",
+   "fr": "Nous nous sommes déjà changés."
+  },
+  "PRES": {
+   "pl": "Zawsze przebieram się po pracy.",
+   "en": "I always get changed after work.",
+   "es": "Siempre me cambio después del trabajo.",
+   "fr": "Je me change toujours après le travail."
+  },
+  "CONT": {
+   "pl": "Dlaczego znowu się przebierasz?",
+   "en": "Why are you getting changed again?",
+   "es": "¿Por qué te estás cambiando otra vez?",
+   "fr": "Pourquoi est-ce que tu te changes encore ?"
+  },
+  "NEAR": {
+   "pl": "Czy zamierzasz się przebrać przed imprezą?",
+   "en": "Are you going to get changed before the party?",
+   "es": "¿Vas a cambiarte antes de la fiesta?",
+   "fr": "Est-ce que tu vas te changer avant la fête ?"
+  },
+  "FUT": {
+   "pl": "Przebierzemy się w hotelu.",
+   "en": "We will get changed at the hotel.",
+   "es": "Nos cambiaremos en el hotel.",
+   "fr": "Nous nous changerons à l'hôtel."
+  },
+  "COND": {
+   "pl": "Przebrałby się, gdyby miał więcej czasu.",
+   "en": "He would get changed if he had more time.",
+   "es": "Se cambiaría si tuviera más tiempo.",
+   "fr": "Il se changerait s'il avait plus de temps."
+  },
+  "COND2": {
+   "pl": "Przebralibyście się, gdybyście wiedzieli wcześniej.",
+   "en": "You would have got changed if you had known earlier.",
+   "es": "Os habríais cambiado si lo hubierais sabido antes.",
+   "fr": "Vous vous seriez changés si vous l'aviez su plus tôt."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby oni przebrali się przed kolacją.",
+   "en": "I want them to get changed before dinner.",
+   "es": "Quiero que se cambien antes de la cena.",
+   "fr": "Je veux qu'ils se changent avant le dîner."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żebyś szybko się przebrał.",
+   "en": "It was important that you got changed quickly.",
+   "es": "Era importante que te cambiaras rápido.",
+   "fr": "C'était important que tu te sois changé rapidement."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Tego ranka przebrałem się i wyszedłem z domu.",
+     "en": "That morning I got changed and went out.",
+     "es": "Esa mañana me cambié y salí de casa.",
+     "fr": "Ce matin-là, je me changeai et je sortis."
+    }
+   ]
+  },
   "es": {
+   "PAST": [
+    {
+     "pl": "Tego ranka przebrałem się i wyszedłem z domu.",
+     "en": "That morning I got changed and went out.",
+     "es": "Esa mañana me cambié y salí de casa.",
+     "fr": "Ce matin-là, je me changeai et je sortis."
+    }
+   ],
    "PRES": [
     {
      "es": "Después de una caminata, se cambia y se pone un perfume fresco.",
@@ -422,7 +518,21 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Właśnie już się przebraliśmy.",
+     "en": "We have just got changed.",
+     "es": "Ya nos hemos cambiado.",
+     "fr": "Nous nous sommes déjà changés."
+    }
+   ],
    "PRES": [
+    {
+     "pl": "Dlaczego znowu się przebierasz?",
+     "en": "Why are you getting changed again?",
+     "es": "¿Por qué te estás cambiando otra vez?",
+     "fr": "Pourquoi est-ce que tu te changes encore ?"
+    },
     {
      "fr": "Après une marche, elle se change et met un parfum frais.",
      "pl": "Po spacerze przebiera się i nakłada świeże perfumy.",
@@ -432,97 +542,828 @@
   }
  },
  "glossary": {
-  "en": {},
-  "es": {
-   "cambia": {
-    "pl": "przebiera się (cambiarse)",
-    "fr": "se change (cambiarse)"
-   },
-   "caminata": {
-    "pl": "wędrówka",
-    "fr": "randonnée"
-   },
-   "de": {
-    "pl": "z",
-    "fr": "de"
-   },
-   "después": {
-    "pl": "potem",
+  "en": {
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
     "fr": "après"
    },
+   "again": {
+    "pl": "znowu, ponownie",
+    "es": "otra vez, de nuevo",
+    "fr": "encore, de nouveau"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "changed": {
+    "pl": "zmieniać, zmienić",
+    "es": "cambiar",
+    "fr": "changer"
+   },
+   "dinner": {
+    "pl": "obiad, kolacja",
+    "es": "cena",
+    "fr": "dîner"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
+   "get": {
+    "pl": "przebierać się (to get changed)",
+    "es": "cambiarse (to get changed)",
+    "fr": "se changer (to get changed)"
+   },
+   "getting": {
+    "pl": "przebierać się (to get changed)",
+    "es": "cambiarse (to get changed)",
+    "fr": "se changer (to get changed)"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "got": {
+    "pl": "przebierać się (to get changed)",
+    "es": "cambiarse (to get changed)",
+    "fr": "se changer (to get changed)"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "just": {
+    "pl": "właśnie, dopiero co",
+    "es": "justo, recién",
+    "fr": "juste, à peine"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "out": {
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
+   },
+   "party": {
+    "pl": "impreza, przyjęcie",
+    "es": "fiesta",
+    "fr": "fête, soirée"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
+   },
+   "telephone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "why": {
+    "pl": "dlaczego",
+    "es": "por qué",
+    "fr": "pourquoi"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "cambia": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiaban": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiado": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiando": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiaras": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiaremos": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiarte": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambiaría": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambien": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambio": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambié": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "cambió": {
+    "pl": "przebierać się",
+    "fr": "se changer"
+   },
+   "caminata": {
+    "pl": "wędrówka, spacer",
+    "fr": "randonnée, marche"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cena": {
+    "pl": "kolacja, obiad",
+    "fr": "dîner, souper"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fiesta": {
+    "pl": "impreza, przyjęcie, święto",
+    "fr": "fête"
+   },
    "fresco": {
-    "pl": "świeży",
-    "fr": "frais"
+    "pl": "świeży, chłodny",
+    "fr": "frais, frais (air)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "invitados": {
+    "pl": "goście, zaproszeni",
+    "fr": "invités"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegaran": {
+    "pl": "przyjeżdżać, przybywać",
+    "fr": "arriver"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "otra": {
+    "pl": "inna, druga",
+    "fr": "autre"
    },
    "perfume": {
-    "pl": "perfumy",
+    "pl": "perfumy, zapach",
     "fr": "parfum"
    },
    "pone": {
-    "pl": "kładzie",
-    "fr": "met (mettre)"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "qué": {
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "sabido": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "salí": {
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tuviera": {
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vez": {
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "change": {
-    "pl": "przebiera się (se changer)",
-    "es": "se cambia (se changer)"
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changeai": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changeaient": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changent": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changer": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changerait": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changerons": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changes": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changé": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "changés": {
+    "pl": "przebierać się",
+    "es": "cambiarse"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "dîner": {
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "frais": {
-    "pl": "świeże",
+    "pl": "świeży",
     "es": "fresco"
    },
+   "fête": {
+    "pl": "impreza, święto",
+    "es": "fiesta"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
+   "l'aviez": {
+    "pl": "mieć (to, wy)",
+    "es": "haber (lo, ustedes)"
+   },
+   "l'hôtel": {
+    "pl": "hotel",
+    "es": "el hotel"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
    "marche": {
-    "pl": "idzie",
-    "es": "camina"
+    "pl": "chodzić (on, czas teraźniejszy)",
+    "es": "caminar (él, presente)"
+   },
+   "matin-là": {
+    "pl": "tego ranka",
+    "es": "esa mañana"
+   },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "met": {
     "pl": "zakłada (mettre)",
     "es": "se pone (mettre)"
    },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
    "parfum": {
-    "pl": "zapach",
-    "es": "perfume"
+    "pl": "perfumy, zapach",
+    "es": "perfume, olor"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "pourquoi": {
+    "pl": "dlaczego, po co",
+    "es": "por qué"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapidement": {
+    "pl": "szybko",
+    "es": "rápidamente, rápido"
+   },
+   "s'est": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "s'étaient": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
+   "seriez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
+   },
+   "sortis": {
+    "pl": "wyjść, wyjechać",
+    "es": "salir"
+   },
+   "su": {
+    "pl": "wiedzieć, znać",
+    "es": "saber"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -545,7 +1386,70 @@
    "were getting changed": "en/tts/a2a7161b2275.m4a",
    "am getting changed": "en/tts/d2808356fb8f.m4a",
    "are getting changed": "en/tts/32cfe538249d.m4a",
-   "is getting changed": "en/tts/dbac705a7690.m4a"
+   "is getting changed": "en/tts/dbac705a7690.m4a",
+   "They had got changed before the guests arrived.": "en/tts/9d6742f6ac99.m4a",
+   "That morning I got changed and went out.": "en/tts/a43af15338e5.m4a",
+   "They were getting changed when the telephone rang.": "en/tts/e5ff1136d739.m4a",
+   "He got changed quickly before dinner.": "en/tts/8281d493ec7b.m4a",
+   "We have just got changed.": "en/tts/f93c2e214cef.m4a",
+   "I always get changed after work.": "en/tts/8b8d013831fa.m4a",
+   "Why are you getting changed again?": "en/tts/7c91abcb15d1.m4a",
+   "Are you going to get changed before the party?": "en/tts/d877ec9babb1.m4a",
+   "We will get changed at the hotel.": "en/tts/7ff363cae35b.m4a",
+   "He would get changed if he had more time.": "en/tts/8b94f08a5156.m4a",
+   "You would have got changed if you had known earlier.": "en/tts/47f264c432af.m4a",
+   "I want them to get changed before dinner.": "en/tts/a3bacc609adb.m4a",
+   "It was important that you got changed quickly.": "en/tts/f06b172c19d3.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "again": "en/tts/fbb5fd67a4c3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "changed": "en/tts/464eb3d81acb.m4a",
+   "dinner": "en/tts/28ea5a5d8e1a.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "get": "en/tts/bee89653615d.m4a",
+   "getting": "en/tts/72c72a0cdb35.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "got": "en/tts/bfab7935dcb2.m4a",
+   "guests": "en/tts/000daf4c58dd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "hotel": "en/tts/a4a65d7ccb16.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "just": "en/tts/9ea11cc65032.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "out": "en/tts/ea5e94e05b01.m4a",
+   "party": "en/tts/b35ca02f5e94.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
+   "telephone": "en/tts/f3e3ca9001b7.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "why": "en/tts/a50ed6585858.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "cambiarse": "es/tts/794c4a2ce852.m4a",
@@ -620,18 +1524,89 @@
    "nos cambiáramos": "es/tts/08941af579c9.m4a",
    "os cambiarais": "es/tts/9b7081b67619.m4a",
    "se cambiaran": "es/tts/f0ba6d327719.m4a",
+   "Se habían cambiado antes de que llegaran los invitados.": "es/tts/cd412afda407.m4a",
+   "Esa mañana me cambié y salí de casa.": "es/tts/1722802d9fba.m4a",
+   "Se cambiaban cuando sonó el teléfono.": "es/tts/233187bd218e.m4a",
+   "Se cambió rápido antes de la cena.": "es/tts/e1018aa39628.m4a",
+   "Ya nos hemos cambiado.": "es/tts/ae92dc18d726.m4a",
+   "Siempre me cambio después del trabajo.": "es/tts/6780c240f27a.m4a",
+   "¿Por qué te estás cambiando otra vez?": "es/tts/50f421ff0be8.m4a",
+   "¿Vas a cambiarte antes de la fiesta?": "es/tts/ccaada75d453.m4a",
+   "Nos cambiaremos en el hotel.": "es/tts/8d8f9d2161a1.m4a",
+   "Se cambiaría si tuviera más tiempo.": "es/tts/bbe3aca4aa37.m4a",
+   "Os habríais cambiado si lo hubierais sabido antes.": "es/tts/2338064d8683.m4a",
+   "Quiero que se cambien antes de la cena.": "es/tts/128363927173.m4a",
+   "Era importante que te cambiaras rápido.": "es/tts/c8bf66dbe5ee.m4a",
    "Después de una caminata, se cambia y se pone un perfume fresco.": "es/tts/8b681215dfda.m4a",
-   "caminata": "es/tts/23c133091ed2.m4a",
+   "cambiarte": "es/tts/ec4c8aef52e3.m4a",
    "perfume": "es/tts/98f49987bea0.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "cambia": "es/tts/ab67566495e1.m4a",
+   "cambiaban": "es/tts/4bd4474e3b59.m4a",
+   "cambiado": "es/tts/70a74534efa2.m4a",
+   "cambiando": "es/tts/5ec10917c505.m4a",
+   "cambiaras": "es/tts/81c40134f7e7.m4a",
+   "cambiaremos": "es/tts/e2a835a9746c.m4a",
+   "cambiaría": "es/tts/0eb3048d10f7.m4a",
+   "cambien": "es/tts/4e954d56642c.m4a",
+   "cambio": "es/tts/7b252cfeea16.m4a",
+   "cambié": "es/tts/60532e533e4a.m4a",
+   "cambió": "es/tts/cdbf03bb956d.m4a",
+   "caminata": "es/tts/23c133091ed2.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cena": "es/tts/1d150d0cf494.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fiesta": "es/tts/c6dfe416c1a4.m4a",
    "fresco": "es/tts/3619356d7f88.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hotel": "es/tts/125fe03fe0d1.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "invitados": "es/tts/5e1a16cc2562.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llegaran": "es/tts/f4a258b60994.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "otra": "es/tts/0b74a9f3806b.m4a",
    "pone": "es/tts/c6cd6c6f7e1d.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
+   "salí": "es/tts/5443525226d4.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tuviera": "es/tts/56596e86fc44.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "vas": "es/tts/498e48484fe6.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "se changer": "fr/tts/fdadbac7c37e.m4a",
@@ -701,18 +1676,93 @@
    "nous soyons changé(e)s": "fr/tts/9fa162c19943.m4a",
    "vous soyez changé(e)(s)": "fr/tts/de93aecceb0b.m4a",
    "se soient changé(e)s": "fr/tts/e3f34dfb293c.m4a",
+   "Ils s'étaient changés avant l'arrivée des invités.": "fr/tts/25cf6a424280.m4a",
+   "Ce matin-là, je me changeai et je sortis.": "fr/tts/ed791ba09d2c.m4a",
+   "Ils se changeaient quand le téléphone a sonné.": "fr/tts/0ba8c89192e0.m4a",
+   "Il s'est changé vite avant le dîner.": "fr/tts/3105bd022e59.m4a",
+   "Nous nous sommes déjà changés.": "fr/tts/46c166e61116.m4a",
+   "Je me change toujours après le travail.": "fr/tts/e511833d1e07.m4a",
+   "Pourquoi est-ce que tu te changes encore ?": "fr/tts/6279a66e9ca9.m4a",
+   "Est-ce que tu vas te changer avant la fête ?": "fr/tts/4d0d0e5c1aea.m4a",
+   "Nous nous changerons à l'hôtel.": "fr/tts/9d1692425f0a.m4a",
+   "Il se changerait s'il avait plus de temps.": "fr/tts/3e8c9822d87d.m4a",
+   "Vous vous seriez changés si vous l'aviez su plus tôt.": "fr/tts/db87f42d0813.m4a",
+   "Je veux qu'ils se changent avant le dîner.": "fr/tts/29190d6b9880.m4a",
+   "C'était important que tu te sois changé rapidement.": "fr/tts/7ecb10349751.m4a",
    "Après une marche, elle se change et met un parfum frais.": "fr/tts/082c9bcd61a4.m4a",
+   "changés": "fr/tts/3d539a50bb8d.m4a",
+   "parfum": "fr/tts/1d9addf77b6c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
    "après": "fr/tts/6364ba6c9f90.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
    "change": "fr/tts/a3df44cf7a21.m4a",
+   "changeai": "fr/tts/2d19685406b4.m4a",
+   "changeaient": "fr/tts/a337e3f4ed01.m4a",
+   "changent": "fr/tts/241a7970c634.m4a",
+   "changer": "fr/tts/25a1a16a761b.m4a",
+   "changerait": "fr/tts/c10c89d4d536.m4a",
+   "changerons": "fr/tts/78965b9aaf3f.m4a",
+   "changes": "fr/tts/8f377ecc1f6a.m4a",
+   "changé": "fr/tts/c470b8516faf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "frais": "fr/tts/bedba352aec4.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "l'aviez": "fr/tts/12a2995343ae.m4a",
+   "l'hôtel": "fr/tts/5770d884a42e.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
    "marche": "fr/tts/27518f8647f9.m4a",
+   "matin-là": "fr/tts/a7c0c37809ca.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
    "met": "fr/tts/671e5ae1a634.m4a",
-   "parfum": "fr/tts/1d9addf77b6c.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
+   "seriez": "fr/tts/452390de61a9.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "sortis": "fr/tts/080bd108d975.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

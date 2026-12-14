@@ -465,7 +465,7 @@
    "fr": "Je dînerai après le travail."
   },
   "COND": {
-   "pl": "My jadalibyśmy kolację razem codziennie.",
+   "pl": "Jedlibyśmy kolację razem codziennie.",
    "en": "We would have dinner together every day.",
    "es": "Cenaríamos juntos todos los días.",
    "fr": "Nous dînerions ensemble tous les jours."
@@ -481,6 +481,12 @@
    "en": "I want you to have dinner with us.",
    "es": "Quiero que cenes con nosotros.",
    "fr": "Je veux que tu dînes avec nous."
+  },
+  "SUBJ2": {
+   "pl": "Mama była szczęśliwa, że w końcu zjedliśmy kolację razem.",
+   "en": "Mum was happy that we had finally had dinner together.",
+   "es": "Mi madre estaba contenta de que cenáramos juntos por fin.",
+   "fr": "Maman était contente que nous ayons enfin dîné ensemble."
   }
  },
  "more": {
@@ -513,16 +519,6 @@
      "es": "Isabel cena feliz con toda la familia.",
      "pl": "Isabel je kolację szczęśliwa z całą rodziną.",
      "fr": "Isabel prend son dîner heureuse avec toute la famille."
-    },
-    {
-     "es": "Su abuela prepara la cena en una vieja cocina.",
-     "pl": "Babcia przygotowuje kolację na starej kuchence.",
-     "fr": "Sa grand-mère prépare le dîner sur une vieille cuisinière."
-    },
-    {
-     "es": "Zosia quería agradecerle, así que cocinó una gran cena.",
-     "pl": "Zosia chciała mu podziękować, więc ugotowała wielką kolację.",
-     "fr": "Zosia a voulu le remercier, alors elle a préparé un grand dîner."
     }
    ]
   },
@@ -553,12 +549,12 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
@@ -573,19 +569,19 @@
     "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bed": {
     "pl": "łóżko",
@@ -593,9 +589,9 @@
     "fr": "lit"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "brother": {
     "pl": "brat",
@@ -603,12 +599,12 @@
     "fr": "frère"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "come": {
-    "pl": "przyjechać",
+    "pl": "przychodzić, przyjść",
     "es": "venir",
     "fr": "venir"
    },
@@ -623,7 +619,7 @@
     "fr": "jour"
    },
    "dinner": {
-    "pl": "kolacja",
+    "pl": "obiad, kolacja",
     "es": "cena",
     "fr": "dîner"
    },
@@ -637,25 +633,35 @@
     "es": "cada",
     "fr": "chaque"
    },
+   "finally": {
+    "pl": "w końcu, nareszcie",
+    "es": "finalmente, por fin",
+    "fr": "enfin, finalement"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "jeść kolację (to have dinner)",
+    "es": "cenar (to have dinner)",
+    "fr": "dîner (to have dinner)"
+   },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "jeść kolację (to have dinner)",
+    "es": "cenar (to have dinner)",
+    "fr": "dîner (to have dinner)"
    },
    "having": {
-    "pl": "have breakfast – jeść śniadanie",
-    "es": "have breakfast – desayunar",
-    "fr": "have breakfast – prendre son petit déjeuner"
+    "pl": "jeść kolację (to have dinner)",
+    "es": "cenar (to have dinner)",
+    "fr": "dîner (to have dinner)"
    },
    "he": {
     "pl": "on",
@@ -668,19 +674,24 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "now": {
     "pl": "teraz",
@@ -688,9 +699,9 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "phone": {
     "pl": "telefon",
@@ -698,9 +709,9 @@
     "fr": "téléphone"
    },
    "rang": {
-    "pl": "zadzwonił",
-    "es": "sonó (sonar)",
-    "fr": "a sonné"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "restaurant": {
     "pl": "restauracja",
@@ -717,28 +728,33 @@
     "es": "ella",
     "fr": "elle"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -748,14 +764,19 @@
     "fr": "ensemble"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -763,14 +784,14 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -778,24 +799,24 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -803,90 +824,102 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
-   },
-   "abuela": {
-    "pl": "babcia",
-    "fr": "grand-mère"
-   },
-   "agradecerle": {
-    "pl": "podziękować mu",
-    "fr": "le remercier"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
-   },
-   "así": {
-    "pl": "tak",
-    "fr": "ainsi"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "cena": {
-    "pl": "kolacja",
+    "pl": "jeść kolację",
     "fr": "dîner"
    },
    "cenaban": {
-    "pl": "jedli kolację",
-    "fr": "dînaient"
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenado": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenamos": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
    },
    "cenan": {
-    "pl": "jedzą kolację",
-    "fr": "dînent"
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenando": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
    },
    "cenar": {
-    "pl": "zjeść kolację",
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenaré": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenaríamos": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenes": {
+    "pl": "jeść kolację",
+    "fr": "dîner"
+   },
+   "cenáramos": {
+    "pl": "jeść kolację",
     "fr": "dîner"
    },
    "cenó": {
-    "pl": "zjadł kolację",
-    "fr": "a dîné"
-   },
-   "cocina": {
-    "pl": "kuchnia",
-    "fr": "cuisine"
-   },
-   "cocinó": {
-    "pl": "ugotowała",
-    "fr": "cuisina"
+    "pl": "jeść kolację",
+    "fr": "dîner"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "contenta": {
+    "pl": "zadowolona, zadowolony",
+    "fr": "contente, content"
+   },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "dormir": {
-    "pl": "spać",
+    "pl": "spać, przespać",
     "fr": "dormir"
    },
    "días": {
@@ -894,40 +927,48 @@
     "fr": "jours"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "familia": {
     "pl": "rodzina",
     "fr": "famille"
    },
    "feliz": {
-    "pl": "szczęśliwa",
-    "fr": "heureux"
+    "pl": "szczęśliwy",
+    "fr": "heureux, heureuse"
+   },
+   "fin": {
+    "pl": "koniec, cel",
+    "fr": "fin"
    },
    "fue": {
-    "pl": "był",
-    "fr": "fut"
-   },
-   "gran": {
-    "pl": "wielki",
-    "fr": "grand"
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
    },
    "habrías": {
-    "pl": "byś (habrías entendido – zrozumiałabyś)",
-    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hermano": {
     "pl": "brat",
@@ -938,12 +979,12 @@
     "fr": "hôtel"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubieras": {
-    "pl": "gdybyś (hubieras visto – gdybyś widziała)",
-    "fr": "si tu avais (hubieras visto – si tu avais vu)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "isabel": {
     "pl": "Isabel (imię)",
@@ -954,27 +995,31 @@
     "fr": "ensemble"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "llegado": {
-    "pl": "przybyły",
-    "fr": "arrivant"
+    "pl": "przyjechać, przybyć",
+    "fr": "arriver"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "madre": {
+    "pl": "matka",
+    "fr": "mère"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "noche": {
@@ -982,7 +1027,7 @@
     "fr": "nuit"
    },
    "nosotros": {
-    "pl": "my / nami",
+    "pl": "my, nas",
     "fr": "nous"
    },
    "ocho": {
@@ -994,31 +1039,27 @@
     "fr": "papa"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
-   },
-   "prepara": {
-    "pl": "przygotowuje",
-    "fr": "prépare"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
-   "quería": {
-    "pl": "chciał",
-    "fr": "voulait"
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "restaurante": {
     "pl": "restauracja",
     "fr": "restaurant"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siempre": {
@@ -1030,12 +1071,8 @@
     "fr": "sept"
    },
    "sonó": {
-    "pl": "zadzwonił",
-    "fr": "a sonné"
-   },
-   "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
    },
    "teléfono": {
     "pl": "telefon",
@@ -1046,118 +1083,150 @@
     "fr": "temps"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
-   "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
-   },
-   "vieja": {
-    "pl": "stara",
-    "fr": "vieille"
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
-   },
-   "zosia": {
-    "pl": "Zosia (imię)",
-    "fr": "Zosia (prénom)"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "alla": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "arrive": {
-    "pl": "przychodzi",
-    "es": "llega"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "aurais": {
-    "pl": "miałbyś",
-    "es": "habría / tendrías"
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayons": {
+    "pl": "mieć (my, tryb łączący)",
+    "es": "haber (nosotros, subjuntivo)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "contente": {
+    "pl": "zadowolona, zadowolony",
+    "es": "contento, satisfecho"
    },
    "coucher": {
-    "pl": "zachód (słońca)",
-    "es": "se coucher – acostarse"
+    "pl": "kłaść, położyć",
+    "es": "acostar"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
+   "dîna": {
+    "pl": "jeść kolację",
+    "es": "cenar"
+   },
    "dînaient": {
-    "pl": "jedli kolację",
-    "es": "cenaban"
+    "pl": "jeść kolację",
+    "es": "cenar"
    },
    "dînent": {
-    "pl": "jedzą kolację",
-    "es": "cenan"
+    "pl": "jeść kolację",
+    "es": "cenar"
    },
    "dîner": {
-    "pl": "kolacja",
-    "es": "cena"
+    "pl": "jeść kolację",
+    "es": "cenar"
+   },
+   "dînerai": {
+    "pl": "jeść kolację",
+    "es": "cenar"
+   },
+   "dînerions": {
+    "pl": "jeść kolację",
+    "es": "cenar"
+   },
+   "dînes": {
+    "pl": "jeść kolację",
+    "es": "cenar"
+   },
+   "dînons": {
+    "pl": "jeść kolację",
+    "es": "cenar"
    },
    "dîné": {
-    "pl": "zjedli kolację (ont dîné)",
-    "es": "cenaron (ont dîné)"
+    "pl": "jeść kolację",
+    "es": "cenar"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "enfin": {
+    "pl": "wreszcie, na koniec",
+    "es": "por fin, finalmente"
    },
    "ensemble": {
     "pl": "razem",
@@ -1192,15 +1261,15 @@
     "es": "ellos"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "jours": {
-    "pl": "dni",
+    "pl": "dni, doby",
     "es": "días"
    },
    "l'heure": {
@@ -1212,15 +1281,19 @@
     "es": "el hotel"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -1240,7 +1313,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "restaurant": {
@@ -1248,7 +1321,7 @@
     "es": "restaurante"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
    "sept": {
@@ -1256,27 +1329,27 @@
     "es": "siete"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "sonné": {
-    "pl": "zadzwonił",
-    "es": "sonó"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -1287,13 +1360,25 @@
     "pl": "telefon",
     "es": "teléfono"
    },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étais": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1329,6 +1414,7 @@
    "We would have dinner together every day.": "en/tts/42424331c395.m4a",
    "You would have had dinner with us if you had come on time.": "en/tts/a8846e597082.m4a",
    "I want you to have dinner with us.": "en/tts/03700f5cfd4c.m4a",
+   "Mum was happy that we had finally had dinner together.": "en/tts/989d05483fbd.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
@@ -1346,14 +1432,17 @@
    "dinner": "en/tts/28ea5a5d8e1a.m4a",
    "eight": "en/tts/3b40c9008784.m4a",
    "every": "en/tts/211066daa8aa.m4a",
+   "finally": "en/tts/a4bb793ebe3a.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "having": "en/tts/094dc5f90b0e.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
@@ -1362,6 +1451,7 @@
    "restaurant": "en/tts/226fe2597b06.m4a",
    "seven": "en/tts/28c31a0c2499.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "time": "en/tts/ae2a2b5b8f3c.m4a",
@@ -1370,6 +1460,7 @@
    "together": "en/tts/fd63558b96ff.m4a",
    "us": "en/tts/fcfcd1e631e6.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "went": "en/tts/02e0d661c971.m4a",
    "were": "en/tts/73035781558e.m4a",
@@ -1446,12 +1537,6 @@
    "cenáramos": "es/tts/d20ce327db13.m4a",
    "cenarais": "es/tts/86a8143fb0eb.m4a",
    "cenaran": "es/tts/0de090f676c1.m4a",
-   "Por la noche cenan en el hotel.": "es/tts/b503c6c44e4e.m4a",
-   "Isabel cena feliz con toda la familia.": "es/tts/b51bfc84e43d.m4a",
-   "Su abuela prepara la cena en una vieja cocina.": "es/tts/6ec20f5a5e05.m4a",
-   "isabel": "es/tts/b1a8f05439fa.m4a",
-   "llegado": "es/tts/c54ec2fc0eac.m4a",
-   "prepara": "es/tts/25b4fb5bc55b.m4a",
    "Había cenado antes de que llegara mi hermano.": "es/tts/bb390b7f2da9.m4a",
    "Cenó y se fue a dormir.": "es/tts/ad6952723aaa.m4a",
    "Cenaban cuando sonó el teléfono.": "es/tts/602af54b6e2b.m4a",
@@ -1464,19 +1549,21 @@
    "Cenaríamos juntos todos los días.": "es/tts/3ed3b7310e1f.m4a",
    "Habrías cenado con nosotros si hubieras llegado a tiempo.": "es/tts/4513a71a6697.m4a",
    "Quiero que cenes con nosotros.": "es/tts/8d24384da9af.m4a",
+   "Mi madre estaba contenta de que cenáramos juntos por fin.": "es/tts/ab70303c3d5c.m4a",
+   "Por la noche cenan en el hotel.": "es/tts/b503c6c44e4e.m4a",
+   "Isabel cena feliz con toda la familia.": "es/tts/b51bfc84e43d.m4a",
+   "cenado": "es/tts/25d0a235e8a2.m4a",
+   "cenando": "es/tts/f0257c9e8730.m4a",
+   "isabel": "es/tts/b1a8f05439fa.m4a",
+   "llegado": "es/tts/c54ec2fc0eac.m4a",
    "cenar": "es/tts/4468d7cceb40.m4a",
    "cena": "es/tts/1d150d0cf494.m4a",
-   "Zosia quería agradecerle, así que cocinó una gran cena.": "es/tts/6556a6d70139.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
-   "abuela": "es/tts/3405ba84b9d9.m4a",
-   "agradecerle": "es/tts/1e6886923d25.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
-   "así": "es/tts/f022a3dbcaf0.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
-   "cocina": "es/tts/05a15a3a07d4.m4a",
-   "cocinó": "es/tts/212002a0d4b0.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "contenta": "es/tts/b8f208d95ab9.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
@@ -1485,10 +1572,12 @@
    "días": "es/tts/a0c8003bbfa0.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
    "feliz": "es/tts/77b92e8dfce2.m4a",
+   "fin": "es/tts/fecc819718a7.m4a",
    "fue": "es/tts/17e5466a5aef.m4a",
-   "gran": "es/tts/0fdd39fe0665.m4a",
    "habrías": "es/tts/d0a57c5929d9.m4a",
    "había": "es/tts/4c0b601de720.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1501,6 +1590,7 @@
    "las": "es/tts/03eae3cd147b.m4a",
    "llegara": "es/tts/d6913bac1057.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
+   "madre": "es/tts/2284a07610bf.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "nosotros": "es/tts/a1c4c65aa981.m4a",
@@ -1508,28 +1598,24 @@
    "papá": "es/tts/a4b831c45f53.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
-   "quería": "es/tts/419192c4f40e.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "restaurante": "es/tts/f0ec087baaf7.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
    "siete": "es/tts/e5cf06c18c5a.m4a",
    "sonó": "es/tts/ef219237451f.m4a",
-   "su": "es/tts/c619ffd5590a.m4a",
    "teléfono": "es/tts/802f752ef421.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "un": "es/tts/fc4940493590.m4a",
-   "una": "es/tts/1d958126de4a.m4a",
-   "vieja": "es/tts/6cc74dda5e74.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
-   "ya": "es/tts/e597311f3c35.m4a",
-   "zosia": "es/tts/fc4be34ade6f.m4a"
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
-   "dîner": "fr/tts/2560eab4688e.m4a",
    "avais dîné": "fr/tts/03eea8389e08.m4a",
    "avait dîné": "fr/tts/05688421258e.m4a",
    "avions dîné": "fr/tts/e79a96c89606.m4a",
@@ -1591,12 +1677,80 @@
    "ayons dîné": "fr/tts/450595fa8565.m4a",
    "ayez dîné": "fr/tts/5d48dc856a6d.m4a",
    "aient dîné": "fr/tts/0fa0520c3a87.m4a",
+   "J'avais dîné avant que mon frère arrive.": "fr/tts/23854e5bc27d.m4a",
+   "Elle dîna et alla se coucher.": "fr/tts/d2968c795360.m4a",
+   "Ils dînaient quand le téléphone a sonné.": "fr/tts/e8a36d39cf54.m4a",
+   "Hier, il a dîné au restaurant.": "fr/tts/33bcd7607b07.m4a",
+   "Nous avons déjà dîné aujourd'hui.": "fr/tts/2afffa295945.m4a",
+   "Nous dînons toujours à sept heures.": "fr/tts/3fa8f9a457cb.m4a",
+   "Tu dînes avec papa en ce moment ?": "fr/tts/3a3e2a6c27af.m4a",
+   "Vous allez dîner à huit heures.": "fr/tts/d87c8d141bd0.m4a",
+   "Je dînerai après le travail.": "fr/tts/1c70e2489431.m4a",
+   "Nous dînerions ensemble tous les jours.": "fr/tts/262d15edeb79.m4a",
+   "Tu aurais dîné avec nous si tu étais arrivé à l'heure.": "fr/tts/48aaed7fb100.m4a",
+   "Je veux que tu dînes avec nous.": "fr/tts/7beb7390fc51.m4a",
+   "Maman était contente que nous ayons enfin dîné ensemble.": "fr/tts/ef1ceca086b2.m4a",
    "Le soir, ils dînent à l'hôtel.": "fr/tts/8f23f776603f.m4a",
+   "alla": "fr/tts/320c9e2e56d5.m4a",
+   "dîné": "fr/tts/96a960c3360d.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayons": "fr/tts/debb2bdfd641.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "contente": "fr/tts/f5c6cff0f09f.m4a",
+   "coucher": "fr/tts/e69ca8cb2906.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "ensemble": "fr/tts/910f3681683f.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "huit": "fr/tts/d1a720c38560.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
    "ils": "fr/tts/c9a95b123570.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jours": "fr/tts/a04d8816fd4c.m4a",
+   "l'heure": "fr/tts/3910005cf7e1.m4a",
    "l'hôtel": "fr/tts/5770d884a42e.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "papa": "fr/tts/251773efd48b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "restaurant": "fr/tts/2c6affc2e050.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "sept": "fr/tts/719723a9531d.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
-   "à": "fr/tts/699ce4d45287.m4a"
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étais": "fr/tts/13de887eb46c.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

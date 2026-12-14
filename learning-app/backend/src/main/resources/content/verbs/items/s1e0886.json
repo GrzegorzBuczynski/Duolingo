@@ -385,10 +385,89 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Powiedzieli, że nigdy wcześniej nie nienawidzili nikogo.",
+   "en": "They said that they had never hated anyone.",
+   "es": "Dijeron que nunca habían odiado a nadie.",
+   "fr": "Ils ont dit qu'ils n'avaient jamais détesté personne."
+  },
+  "LIT": {
+   "pl": "Ona nienawidziła tego miejsca i odeszła.",
+   "en": "She hated the place and left.",
+   "es": "Odió aquel lugar y se fue.",
+   "fr": "Elle détesta cet endroit et s'en alla."
+  },
+  "IMPF": {
+   "pl": "Kiedy byliście mali, czy nienawidziliście szpinaku?",
+   "en": "When you were little, did you hate spinach?",
+   "es": "Cuando erais pequeños, ¿odiabais las espinacas?",
+   "fr": "Quand vous étiez petits, détestiez-vous les épinards ?"
+  },
+  "PAST": {
+   "pl": "W zeszłym roku nienawidził swojej nowej pracy.",
+   "en": "He hated his new job last year.",
+   "es": "El año pasado odió su nuevo trabajo.",
+   "fr": "L'année dernière, il a détesté son nouveau travail."
+  },
+  "PERF": {
+   "pl": "My zawsze nienawidziliśmy wczesnego wstawania.",
+   "en": "We have always hated getting up early.",
+   "es": "Siempre hemos odiado madrugar.",
+   "fr": "Nous avons toujours détesté nous lever tôt."
+  },
+  "PRES": {
+   "pl": "Nienawidzę takich zimnych poranków.",
+   "en": "I hate such cold mornings.",
+   "es": "Odio estas mañanas tan frías.",
+   "fr": "Je déteste ces matins si froids."
+  },
+  "NEAR": {
+   "pl": "Jutro będziemy nienawidzić tej kolejki.",
+   "en": "We are going to hate that queue tomorrow.",
+   "es": "Mañana vamos a odiar esa cola.",
+   "fr": "Demain, nous allons détester cette file."
+  },
+  "FUT": {
+   "pl": "Będziesz nienawidzić tej serii, uwierz mi.",
+   "en": "You will hate this series, trust me.",
+   "es": "Odiarás esta serie, confía en mí.",
+   "fr": "Tu détesteras cette série, crois-moi."
+  },
+  "COND": {
+   "pl": "Nienawidziłbym przegapić ten koncert.",
+   "en": "I would hate to miss that concert.",
+   "es": "Odiaría perder ese concierto.",
+   "fr": "Je détesterais manquer ce concert."
+  },
+  "COND2": {
+   "pl": "Nienawidzilibyście tamtego starego filmu.",
+   "en": "You would have hated that old film.",
+   "es": "Habríais odiado aquella película.",
+   "fr": "Vous auriez détesté ce vieux film."
+  },
+  "SUBJ": {
+   "pl": "Mama nie chce, żeby nienawidzili matematyki.",
+   "en": "Mum does not want them to hate maths.",
+   "es": "Mamá no quiere que odien las matemáticas.",
+   "fr": "Maman ne veut pas qu'ils détestent les maths."
+  },
+  "SUBJ2": {
+   "pl": "Zaskoczyło mnie, że nienawidzili swojej pracy.",
+   "en": "It surprised me that they hated their job.",
+   "es": "Me sorprendió que odiaran su trabajo.",
+   "fr": "Cela m'a surpris qu'ils aient détesté leur travail."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Ona nienawidziła tego miejsca i odeszła.",
+     "en": "She hated the place and left.",
+     "es": "Odió aquel lugar y se fue.",
+     "fr": "Elle détesta cet endroit et s'en alla."
+    },
     {
      "en": "Daniel said nothing because he hated singing in front of people.",
      "pl": "Daniel nic nie powiedział, bo nienawidził śpiewania przed ludźmi.",
@@ -422,6 +501,14 @@
      "fr": "Il lui a raconté qu'il détestait se vanter et que ce type de luxe l'ennuyait."
     }
    ],
+   "PAST": [
+    {
+     "pl": "Ona nienawidziła tego miejsca i odeszła.",
+     "en": "She hated the place and left.",
+     "es": "Odió aquel lugar y se fue.",
+     "fr": "Elle détesta cet endroit et s'en alla."
+    }
+   ],
    "PRES": [
     {
      "es": "Confiesa que odia el humo, pero que no es antipático.",
@@ -437,18 +524,41 @@
      "pl": "Daniel nic nie powiedział, bo nienawidził śpiewać przed ludźmi.",
      "es": "Daniel no dijo nada porque odiaba cantar delante de la gente."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "My zawsze nienawidziliśmy wczesnego wstawania.",
+     "en": "We have always hated getting up early.",
+     "es": "Siempre hemos odiado madrugar.",
+     "fr": "Nous avons toujours détesté nous lever tôt."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "anyone": {
+    "pl": "ktokolwiek, ktokolwiek",
+    "es": "alguien, nadie",
+    "fr": "quelqu'un, personne"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
    },
@@ -464,8 +574,18 @@
    },
    "cars": {
     "pl": "samochody",
-    "es": "coches",
+    "es": "coches, autos",
     "fr": "voitures"
+   },
+   "cold": {
+    "pl": "zimny, zimno",
+    "es": "frío",
+    "fr": "froid"
+   },
+   "concert": {
+    "pl": "koncert",
+    "es": "concierto",
+    "fr": "concert"
    },
    "daniel": {
     "pl": "Daniel (imię)",
@@ -473,59 +593,169 @@
     "fr": "Daniel (prénom)"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "does": {
+    "pl": "robić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "early": {
+    "pl": "wcześnie, rano",
+    "es": "temprano",
+    "fr": "tôt"
    },
    "electric": {
-    "pl": "elektryczne",
+    "pl": "elektryczny",
     "es": "eléctrico",
     "fr": "électrique"
    },
    "explained": {
-    "pl": "wyjaśnił",
-    "es": "explicó",
-    "fr": "a expliqué"
+    "pl": "wyjaśniać, tłumaczyć",
+    "es": "explicar",
+    "fr": "expliquer"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
    },
    "front": {
-    "pl": "przed (in front of)",
-    "es": "principal",
-    "fr": "devant (in front of)"
+    "pl": "przód, przed",
+    "es": "frente, delante de",
+    "fr": "devant, face"
+   },
+   "getting": {
+    "pl": "wstawać, dostawać",
+    "es": "levantarse, conseguir",
+    "fr": "se lever, obtenir"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hate": {
+    "pl": "nienawidzić",
+    "es": "odiar",
+    "fr": "détester"
    },
    "hated": {
-    "pl": "nienawidził",
-    "es": "odiaba",
-    "fr": "détestait"
+    "pl": "nienawidzić",
+    "es": "odiar",
+    "fr": "détester"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "job": {
+    "pl": "praca, zajęcie",
+    "es": "trabajo",
+    "fr": "travail"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "left": {
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
    },
    "like": {
-    "pl": "jak",
-    "es": "como",
-    "fr": "comme"
+    "pl": "lubić, tak, jak",
+    "es": "gustar, como",
+    "fr": "aimer, comme"
+   },
+   "little": {
+    "pl": "mały, trochę",
+    "es": "pequeño, poco",
+    "fr": "petit, peu"
    },
    "long": {
-    "pl": "długi",
-    "es": "largo",
-    "fr": "long"
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
    },
    "loved": {
-    "pl": "kochał",
-    "es": "amaba",
-    "fr": "adorait"
+    "pl": "kochać, uwielbiać",
+    "es": "amar, encantar",
+    "fr": "aimer"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
+   },
+   "maths": {
+    "pl": "matematyka",
+    "es": "matemáticas",
+    "fr": "maths"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "miss": {
+    "pl": "przegapić, tęsknić",
+    "es": "perder, echar de menos",
+    "fr": "manquer, rater"
+   },
+   "mornings": {
+    "pl": "poranki, rana",
+    "es": "mañanas",
+    "fr": "matins, matinées"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
    },
    "newcomers": {
     "pl": "nowi przybysze",
@@ -543,14 +773,14 @@
     "fr": "rien"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "park": {
     "pl": "park",
@@ -558,198 +788,793 @@
     "fr": "parc"
    },
    "people": {
-    "pl": "ludzie",
-    "es": "la gente",
-    "fr": "gens"
+    "pl": "ludzie, osoby",
+    "es": "gente, personas",
+    "fr": "gens, personnes"
+   },
+   "place": {
+    "pl": "miejsce, dom",
+    "es": "lugar, casa",
+    "fr": "endroit, chez"
+   },
+   "queue": {
+    "pl": "kolejka",
+    "es": "cola, fila",
+    "fr": "file, queue"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
+   },
+   "series": {
+    "pl": "serial, seria",
+    "es": "serie",
+    "fr": "série"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
    },
    "singing": {
-    "pl": "śpiewał",
-    "es": "cantando",
+    "pl": "śpiewać, zaśpiewać",
+    "es": "cantar",
     "fr": "chanter"
    },
+   "spinach": {
+    "pl": "szpinak",
+    "es": "espinacas",
+    "fr": "épinards"
+   },
+   "such": {
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "their": {
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "trust": {
+    "pl": "ufać, zaufać",
+    "es": "confiar",
+    "fr": "faire confiance, croire"
+   },
+   "up": {
+    "pl": "w górę, do góry",
+    "es": "arriba",
+    "fr": "en haut"
    },
    "walk": {
-    "pl": "chodzić",
-    "es": "caminar",
+    "pl": "iść pieszo, spacerować",
+    "es": "caminar, andar",
     "fr": "marcher"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
    "aburría": {
-    "pl": "nudził się",
-    "fr": "s'ennuyait"
+    "pl": "nudzić, znudzić",
+    "fr": "ennuyer"
    },
    "alardear": {
-    "pl": "chełpić się",
-    "fr": "se vanter"
+    "pl": "chlubić się, przechwalać się",
+    "fr": "se vanter de"
    },
    "antipático": {
     "pl": "antypatyczny",
     "fr": "antipathique"
    },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "ce, cet (là-bas)"
+   },
+   "aquella": {
+    "pl": "tamta",
+    "fr": "celle-là, cette"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
    "cantar": {
-    "pl": "śpiewać",
+    "pl": "śpiewać, zaśpiewać",
     "fr": "chanter"
+   },
+   "cola": {
+    "pl": "kolejka; ogon",
+    "fr": "queue"
+   },
+   "concierto": {
+    "pl": "koncert",
+    "fr": "concert"
    },
    "confiesa": {
     "pl": "przyznaje",
     "fr": "avoue"
    },
+   "confía": {
+    "pl": "ufać, wierzyć",
+    "fr": "avoir confiance, faire confiance"
+   },
    "contó": {
-    "pl": "opowiedział",
-    "fr": "a raconté"
+    "pl": "liczyć, opowiadać",
+    "fr": "compter, raconter"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "daniel": {
     "pl": "Daniel (imię)",
     "fr": "Daniel (prénom)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "delante": {
-    "pl": "przed (delante de)",
-    "fr": "devant (delante de)"
+    "pl": "przed, naprzeciw",
+    "fr": "devant"
+   },
+   "dijeron": {
+    "pl": "powiedzieć, mówić",
+    "fr": "dire"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "erais": {
+    "pl": "być",
+    "fr": "être"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "espinacas": {
+    "pl": "szpinak",
+    "fr": "épinards"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estas": {
+    "pl": "te (rodz. żeński, l. mn.)",
+    "fr": "ces (féminin pluriel)"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "frías": {
+    "pl": "smażyć",
+    "fr": "frire"
+   },
+   "fue": {
+    "pl": "być; iść, pójść",
+    "fr": "être; aller"
    },
    "gente": {
-    "pl": "ludzie",
-    "fr": "gens"
+    "pl": "ludzie, lud",
+    "fr": "gens, monde"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "humo": {
     "pl": "dym",
     "fr": "fumée"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
+   },
+   "lugar": {
+    "pl": "miejsce, zamiast",
+    "fr": "lieu, place"
    },
    "lujo": {
     "pl": "luksus",
     "fr": "luxe"
    },
+   "madrugar": {
+    "pl": "wstawać wcześnie rano",
+    "fr": "se lever tôt"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "matemáticas": {
+    "pl": "matematyka",
+    "fr": "mathématiques"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mañanas": {
+    "pl": "poranki, rano",
+    "fr": "matins, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mí": {
+    "pl": "mnie, mi",
+    "fr": "moi"
+   },
    "nada": {
     "pl": "nic",
     "fr": "rien"
    },
+   "nadie": {
+    "pl": "nikt",
+    "fr": "personne"
+   },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
    },
    "odia": {
-    "pl": "nienawidzi",
-    "fr": "déteste"
+    "pl": "nienawidzić",
+    "fr": "détester"
    },
    "odiaba": {
-    "pl": "nienawidził",
-    "fr": "détestait"
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiabais": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiado": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiar": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiaran": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiarás": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odiaría": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odien": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odio": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "odió": {
+    "pl": "nienawidzić",
+    "fr": "détester"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "pequeños": {
+    "pl": "małe, mali",
+    "fr": "petits, petites"
+   },
+   "perder": {
+    "pl": "gubić, przegrywać",
+    "fr": "perdre"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "porque": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "fr": "parce que"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "serie": {
+    "pl": "serial, seria",
+    "fr": "série"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sorprendió": {
+    "pl": "zaskakiwać, zaskoczyć",
+    "fr": "surprendre"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "tipo": {
-    "pl": "rodzaj",
-    "fr": "type"
+    "pl": "typ, rodzaj",
+    "fr": "type, genre"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
+   },
+   "alla": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "estos, estas"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
    "chanter": {
-    "pl": "śpiewać",
+    "pl": "śpiewać, zaśpiewać",
     "es": "cantar"
+   },
+   "concert": {
+    "pl": "koncert",
+    "es": "concierto"
+   },
+   "crois-moi": {
+    "pl": "wierz mi",
+    "es": "créeme"
    },
    "daniel": {
     "pl": "Daniel (imię)",
     "es": "Daniel (nombre)"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
    "devant": {
     "pl": "przed",
-    "es": "delante de"
+    "es": "delante de, ante"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
+   },
+   "détesta": {
+    "pl": "nienawidzić",
+    "es": "odiar"
    },
    "détestait": {
-    "pl": "nienawidził",
-    "es": "odiaba"
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "déteste": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "détestent": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "détester": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "détesterais": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "détesteras": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "détestiez-vous": {
+    "pl": "nienawidzić (wy)",
+    "es": "odiar (vosotros)"
+   },
+   "détesté": {
+    "pl": "nienawidzić",
+    "es": "odiar"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "endroit": {
+    "pl": "miejsce",
+    "es": "lugar"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "file": {
+    "pl": "kolejka, rząd",
+    "es": "fila, cola"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "froids": {
+    "pl": "zimne",
+    "es": "fríos"
    },
    "gens": {
     "pl": "ludzie",
     "es": "gente"
    },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "lever": {
+    "pl": "wstawać, wstać",
+    "es": "levantarse"
+   },
+   "m'a": {
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
+   },
+   "manquer": {
+    "pl": "przegapić, tęsknić",
+    "es": "perder, echar de menos"
+   },
+   "maths": {
+    "pl": "matematyka",
+    "es": "mates"
+   },
+   "matins": {
+    "pl": "poranki",
+    "es": "mañanas"
    },
    "n'a": {
-    "pl": "nie ma",
-    "es": "no (negación)"
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "n'avaient": {
+    "pl": "mieć (nie)",
+    "es": "tener (negación)"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveau": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "ont": {
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
    },
    "parce": {
     "pl": "ponieważ (parce que)",
     "es": "porque (parce que)"
    },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "personne": {
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
+   },
+   "petits": {
+    "pl": "mały, małe",
+    "es": "pequeño, pequeños"
+   },
    "qu'il": {
     "pl": "że on",
     "es": "que él"
    },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
    "rien": {
     "pl": "nic",
     "es": "nada"
+   },
+   "s'en": {
+    "pl": "się, stamtąd (zaimek)",
+    "es": "se, de allí (pronombre)"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "surpris": {
+    "pl": "zaskoczony",
+    "es": "sorprendido"
+   },
+   "série": {
+    "pl": "serial, seria",
+    "es": "serie"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "épinards": {
+    "pl": "szpinak",
+    "es": "espinacas"
+   },
+   "étiez": {
+    "pl": "być",
+    "es": "ser, estar"
    }
   }
  },
@@ -767,38 +1592,99 @@
    "will hate": "en/tts/2813d42ea00c.m4a",
    "would hate": "en/tts/dbc7984ca533.m4a",
    "would have hated": "en/tts/03499917cf6d.m4a",
+   "They said that they had never hated anyone.": "en/tts/2d8d965cafcf.m4a",
+   "She hated the place and left.": "en/tts/90ce848d0ac2.m4a",
+   "When you were little, did you hate spinach?": "en/tts/bb33f89c2e85.m4a",
+   "He hated his new job last year.": "en/tts/55b99fbd8fac.m4a",
+   "We have always hated getting up early.": "en/tts/456d85ac1a6b.m4a",
+   "I hate such cold mornings.": "en/tts/3fb9f2944d46.m4a",
+   "We are going to hate that queue tomorrow.": "en/tts/6b0d8ac19405.m4a",
+   "You will hate this series, trust me.": "en/tts/b1aea66f6882.m4a",
+   "I would hate to miss that concert.": "en/tts/9cc81662e626.m4a",
+   "You would have hated that old film.": "en/tts/d8d09b0f8c9a.m4a",
+   "Mum does not want them to hate maths.": "en/tts/5d69ba03f1b6.m4a",
+   "It surprised me that they hated their job.": "en/tts/539ac1d10538.m4a",
    "Daniel said nothing because he hated singing in front of people.": "en/tts/cb8b3a472abe.m4a",
    "The old man hated electric cars and did not like the newcomers.": "en/tts/9c7e22307408.m4a",
    "The man explained that Bruno loved the park but hated the long walk.": "en/tts/79e072c93c99.m4a",
    "electric": "en/tts/1246737d6292.m4a",
+   "mornings": "en/tts/ef0ba5ee9313.m4a",
    "newcomers": "en/tts/80cd533788cd.m4a",
+   "series": "en/tts/d917c3912895.m4a",
+   "spinach": "en/tts/d1dcfaab2f78.m4a",
    "hates": "en/tts/bebf93f4f440.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "anyone": "en/tts/31d2ad0cb1e4.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "because": "en/tts/436652023fd7.m4a",
    "bruno": "en/tts/84095b0f34a0.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
    "cars": "en/tts/db79972e3449.m4a",
+   "cold": "en/tts/efe63506f034.m4a",
+   "concert": "en/tts/4e04298086e5.m4a",
    "daniel": "en/tts/31a41fb40976.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
+   "does": "en/tts/bfa1b07fd5ab.m4a",
+   "early": "en/tts/553d6140d8bf.m4a",
    "explained": "en/tts/85e0e0943197.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
    "front": "en/tts/3e36d518a8ed.m4a",
+   "getting": "en/tts/72c72a0cdb35.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "job": "en/tts/6a6d123677f0.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
    "like": "en/tts/5d1abfa968c9.m4a",
+   "little": "en/tts/915caf88ae14.m4a",
    "long": "en/tts/8a02dc5627fa.m4a",
    "loved": "en/tts/dda5bb4a4a8d.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
+   "maths": "en/tts/245ebb6692e4.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "miss": "en/tts/ff13418e24a9.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "nothing": "en/tts/3e19b761cdc5.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
    "park": "en/tts/731e0554ded5.m4a",
    "people": "en/tts/4da335980063.m4a",
+   "place": "en/tts/eefe96116838.m4a",
+   "queue": "en/tts/6865c04689c4.m4a",
    "said": "en/tts/094d41662475.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "singing": "en/tts/e3c997f5276a.m4a",
+   "such": "en/tts/de1878e4d921.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "walk": "en/tts/b148851be7ad.m4a"
+   "their": "en/tts/b1acbd76f218.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "trust": "en/tts/f9bcfdd9511c.m4a",
+   "up": "en/tts/0f4f8cac1f87.m4a",
+   "walk": "en/tts/b148851be7ad.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "odiar": "es/tts/4bc9536983c9.m4a",
@@ -861,34 +1747,93 @@
    "odiáramos": "es/tts/2548935d272d.m4a",
    "odiarais": "es/tts/4111c370288f.m4a",
    "odiaran": "es/tts/82977e84a8ae.m4a",
+   "Dijeron que nunca habían odiado a nadie.": "es/tts/a0951d3a1f24.m4a",
+   "Odió aquel lugar y se fue.": "es/tts/81bf3b5252df.m4a",
+   "Cuando erais pequeños, ¿odiabais las espinacas?": "es/tts/bde66b5a098d.m4a",
+   "El año pasado odió su nuevo trabajo.": "es/tts/e7c4367f5509.m4a",
+   "Siempre hemos odiado madrugar.": "es/tts/b886fb4fa173.m4a",
+   "Odio estas mañanas tan frías.": "es/tts/8bdfb6c4c8dc.m4a",
+   "Mañana vamos a odiar esa cola.": "es/tts/e46f4833b01c.m4a",
+   "Odiarás esta serie, confía en mí.": "es/tts/915183fd7722.m4a",
+   "Odiaría perder ese concierto.": "es/tts/cb8267f55884.m4a",
+   "Habríais odiado aquella película.": "es/tts/690bbb554965.m4a",
+   "Mamá no quiere que odien las matemáticas.": "es/tts/566d48d0307a.m4a",
+   "Me sorprendió que odiaran su trabajo.": "es/tts/4a0c08ae99c3.m4a",
    "Daniel no dijo nada porque odiaba cantar delante de la gente.": "es/tts/12c569d78d1c.m4a",
    "Él le contó que odiaba alardear y que este tipo de lujo lo aburría.": "es/tts/eee50f475fe7.m4a",
    "Confiesa que odia el humo, pero que no es antipático.": "es/tts/0e61a5bc1c01.m4a",
    "aburría": "es/tts/4a1119762410.m4a",
    "alardear": "es/tts/118595397b09.m4a",
-   "humo": "es/tts/395cf22d754a.m4a",
+   "confía": "es/tts/a4ba14ccdc36.m4a",
+   "espinacas": "es/tts/d2545959d8fd.m4a",
+   "mañanas": "es/tts/9514955cec2a.m4a",
+   "odiado": "es/tts/ebe77418cd3f.m4a",
+   "serie": "es/tts/0895a233e9e8.m4a",
    "tipo": "es/tts/4d8412b87bac.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
    "antipático": "es/tts/5518375f36d4.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "aquella": "es/tts/823ee6cc0682.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
    "cantar": "es/tts/50a9aa64d2a6.m4a",
+   "cola": "es/tts/5eb1175fcda5.m4a",
+   "concierto": "es/tts/d6b8e0f31f86.m4a",
    "confiesa": "es/tts/31688dd2e306.m4a",
    "contó": "es/tts/fbfc44fc4b5b.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "daniel": "es/tts/cc765c514252.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "delante": "es/tts/c43d94c741b1.m4a",
+   "dijeron": "es/tts/7f741b11cc29.m4a",
    "dijo": "es/tts/86b37d4b2623.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "erais": "es/tts/430b2df68eb9.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estas": "es/tts/f9ec6d85e818.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
+   "frías": "es/tts/c11ac5fe173f.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
    "gente": "es/tts/624c29acf2cb.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "humo": "es/tts/395cf22d754a.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
    "lo": "es/tts/a03885567316.m4a",
+   "lugar": "es/tts/add788c2f982.m4a",
    "lujo": "es/tts/6c19f37472fb.m4a",
+   "madrugar": "es/tts/0e7b4beae2ae.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
+   "matemáticas": "es/tts/7596f228bae4.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mí": "es/tts/625fb6325917.m4a",
    "nada": "es/tts/07acdd2a923e.m4a",
+   "nadie": "es/tts/13b44cc03efd.m4a",
    "no": "es/tts/69d6c411f209.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
+   "pequeños": "es/tts/23727b8e30c5.m4a",
+   "perder": "es/tts/b1e408ae7ab0.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "porque": "es/tts/06cb5908915f.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sorprendió": "es/tts/ac9d526b7542.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
@@ -955,17 +1900,88 @@
    "ayons détesté": "fr/tts/b12fdcaac103.m4a",
    "ayez détesté": "fr/tts/dc3d1fae2d8d.m4a",
    "aient détesté": "fr/tts/01525935cac8.m4a",
+   "Ils ont dit qu'ils n'avaient jamais détesté personne.": "fr/tts/cf837cdd2027.m4a",
+   "Elle détesta cet endroit et s'en alla.": "fr/tts/d38beef24d8e.m4a",
+   "Quand vous étiez petits, détestiez-vous les épinards ?": "fr/tts/fb6e941c7b9e.m4a",
+   "L'année dernière, il a détesté son nouveau travail.": "fr/tts/b649b56d08e3.m4a",
+   "Nous avons toujours détesté nous lever tôt.": "fr/tts/f6b79aac66df.m4a",
+   "Je déteste ces matins si froids.": "fr/tts/8f673b5b3c49.m4a",
+   "Demain, nous allons détester cette file.": "fr/tts/78a278db0b5e.m4a",
+   "Tu détesteras cette série, crois-moi.": "fr/tts/b3238f65b492.m4a",
+   "Je détesterais manquer ce concert.": "fr/tts/95661c4306b8.m4a",
+   "Vous auriez détesté ce vieux film.": "fr/tts/f520769688ac.m4a",
+   "Maman ne veut pas qu'ils détestent les maths.": "fr/tts/0e25a937581a.m4a",
+   "Cela m'a surpris qu'ils aient détesté leur travail.": "fr/tts/e5c8e1bf8196.m4a",
    "Daniel n'a rien dit parce qu'il détestait chanter devant les gens.": "fr/tts/859334a52fa1.m4a",
+   "crois-moi": "fr/tts/014d36a56f8e.m4a",
+   "détestiez-vous": "fr/tts/8ebe4bdb3c69.m4a",
+   "détesté": "fr/tts/6dbdc377151b.m4a",
+   "froids": "fr/tts/ae345dd32b0f.m4a",
+   "série": "fr/tts/3fb68dadba9c.m4a",
+   "épinards": "fr/tts/37ffdf4603a4.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "alla": "fr/tts/320c9e2e56d5.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
    "chanter": "fr/tts/ce20adeaa44e.m4a",
+   "concert": "fr/tts/1ab6eac62a43.m4a",
    "daniel": "fr/tts/e887bc90d862.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
    "devant": "fr/tts/211d2f2a4dc7.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "endroit": "fr/tts/435e9f153b19.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "file": "fr/tts/8680b578a697.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
    "gens": "fr/tts/a9f83025a6d4.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "lever": "fr/tts/186e63f04f8e.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "manquer": "fr/tts/608929521d80.m4a",
+   "maths": "fr/tts/b34e3e6455d7.m4a",
+   "matins": "fr/tts/a98feb3263d3.m4a",
    "n'a": "fr/tts/85a75fdc6865.m4a",
+   "n'avaient": "fr/tts/bc21513fb740.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
    "parce": "fr/tts/88c52bb15e09.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "petits": "fr/tts/fbb8535aae9a.m4a",
    "qu'il": "fr/tts/b4d69cbe602b.m4a",
-   "rien": "fr/tts/0ece4b13a350.m4a"
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "s'en": "fr/tts/1bcee8ff9744.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "étiez": "fr/tts/2bd088490269.m4a"
   }
  }
 }

@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ząb bolał go całą noc przed wizytą u dentysty.",
+   "en": "His tooth had hurt all night before the dentist visit.",
+   "es": "Le había dolido el diente toda la noche antes de la visita al dentista.",
+   "fr": "Il avait eu mal à la dent toute la nuit avant la visite chez le dentiste."
+  },
+  "LIT": {
+   "pl": "Tamtej nocy żołnierzowi bardzo bolała noga.",
+   "en": "That night, the soldier's leg hurt terribly.",
+   "es": "Aquella noche al soldado le dolió mucho la pierna.",
+   "fr": "Cette nuit-là, le soldat eut très mal à la jambe."
+  },
+  "IMPF": {
+   "pl": "Jego plecy bolały, kiedy pracował w ogrodzie.",
+   "en": "His back was hurting while he worked in the garden.",
+   "es": "Le dolía la espalda mientras trabajaba en el jardín.",
+   "fr": "Il avait mal au dos pendant qu'il travaillait au jardin."
+  },
+  "PAST": {
+   "pl": "Wczoraj bolało go kolano.",
+   "en": "His knee hurt yesterday.",
+   "es": "Ayer le dolió la rodilla.",
+   "fr": "Hier, il a eu mal au genou."
+  },
+  "PERF": {
+   "pl": "Boli mnie ząb cały dzień.",
+   "en": "My tooth has hurt all day.",
+   "es": "El diente me ha dolido todo el día.",
+   "fr": "J'ai eu mal à la dent toute la journée."
+  },
+  "PRES": {
+   "pl": "Boli go noga po treningu.",
+   "en": "His leg hurts after training.",
+   "es": "Le duele la pierna después del entrenamiento.",
+   "fr": "Il a mal à la jambe après le sport."
+  },
+  "CONT": {
+   "pl": "Teraz bardzo boli mnie brzuch.",
+   "en": "My stomach is hurting a lot now.",
+   "es": "Me está doliendo mucho el estómago ahora.",
+   "fr": "J'ai mal au ventre en ce moment."
+  },
+  "NEAR": {
+   "pl": "Ten ząb będzie bolał.",
+   "en": "This tooth is going to hurt.",
+   "es": "Este diente va a doler.",
+   "fr": "Cette dent va avoir mal."
+  },
+  "FUT": {
+   "pl": "Blizna jeszcze będzie boleć.",
+   "en": "The scar will still hurt.",
+   "es": "La cicatriz todavía dolerá.",
+   "fr": "La cicatrice aura encore mal."
+  },
+  "COND": {
+   "pl": "Ta operacja bolałaby trochę.",
+   "en": "The operation would hurt a little.",
+   "es": "La operación dolería un poco.",
+   "fr": "On aurait un peu mal après l'opération."
+  },
+  "COND2": {
+   "pl": "Po tak długiej wędrówce bolałaby go noga.",
+   "en": "His leg would have hurt after such a long walk.",
+   "es": "Le habría dolido la pierna después de una caminata tan larga.",
+   "fr": "Il aurait eu mal à la jambe après une randonnée si longue."
+  },
+  "SUBJ": {
+   "pl": "Boję się, że jutro znowu będzie ją bolała głowa.",
+   "en": "I am afraid that her head will hurt tomorrow.",
+   "es": "Temo que mañana le duela la cabeza.",
+   "fr": "Je crains qu'elle ait mal à la tête demain."
+  },
+  "SUBJ2": {
+   "pl": "Było dziwne, że jeszcze bolało po tygodniu.",
+   "en": "It was strange that it still hurt after a week.",
+   "es": "Era extraño que todavía doliera después de una semana.",
+   "fr": "C'était bizarre qu'il ait encore eu mal après une semaine."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Tamtej nocy żołnierzowi bardzo bolała noga.",
+     "en": "That night, the soldier's leg hurt terribly.",
+     "es": "Aquella noche al soldado le dolió mucho la pierna.",
+     "fr": "Cette nuit-là, le soldat eut très mal à la jambe."
+    }
+   ],
    "PRES": [
     {
      "en": "My tooth hurts.",
@@ -436,12 +523,6 @@
      "pl": "Teraz bardzo boli go duży palec u stopy.",
      "es": "Su dedo gordo del pie ahora le duele mucho.",
      "fr": "Son gros orteil fait maintenant très mal."
-    },
-    {
-     "en": "My head hurts and I have a fever.",
-     "pl": "Boli mnie głowa i mam gorączkę.",
-     "es": "Me duele la cabeza y tengo fiebre.",
-     "fr": "J'ai mal à la tête et j'ai de la fièvre."
     }
    ],
    "COND": [
@@ -468,6 +549,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Tamtej nocy żołnierzowi bardzo bolała noga.",
+     "en": "That night, the soldier's leg hurt terribly.",
+     "es": "Aquella noche al soldado le dolió mucho la pierna.",
+     "fr": "Cette nuit-là, le soldat eut très mal à la jambe."
+    }
+   ],
    "PRES": [
     {
      "es": "Me duele un diente.",
@@ -488,11 +577,6 @@
      "es": "Me duele la cabeza y tengo fiebre.",
      "pl": "Boli mnie głowa i mam gorączkę.",
      "fr": "J'ai mal à la tête et j'ai de la fièvre."
-    },
-    {
-     "es": "Su dedo gordo del pie ahora le duele mucho.",
-     "pl": "Teraz bardzo boli go duży palec u stopy.",
-     "fr": "Son gros orteil fait maintenant très mal."
     }
    ],
    "COND2": [
@@ -508,19 +592,34 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "afraid": {
+    "pl": "przestraszony, bać się",
+    "es": "asustado, tener miedo",
+    "fr": "effrayé, avoir peur"
+   },
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
-   },
-   "and": {
-    "pl": "i",
-    "es": "y",
-    "fr": "et"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "anna": {
     "pl": "Anna (imię)",
@@ -532,14 +631,24 @@
     "es": "brazo",
     "fr": "bras"
    },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "boat": {
-    "pl": "łódź",
-    "es": "barco",
+    "pl": "łódź, łódka",
+    "es": "barco, bote",
     "fr": "bateau"
    },
    "but": {
@@ -548,34 +657,54 @@
     "fr": "mais"
    },
    "careful": {
-    "pl": "ostrożny",
-    "es": "cuidadosa",
-    "fr": "prudent"
+    "pl": "ostrożny, uważaj",
+    "es": "cuidado, atento",
+    "fr": "attention, prudent"
    },
-   "fever": {
-    "pl": "gorączka",
-    "es": "fiebre",
-    "fr": "fièvre (avoir de la fièvre)"
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "dentist": {
+    "pl": "dentysta",
+    "es": "dentista",
+    "fr": "dentiste"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
    },
    "get": {
-    "pl": "dostają",
-    "es": "reciben",
-    "fr": "get hurt – se blesser"
+    "pl": "wstawać, dostawać",
+    "es": "levantarse, conseguir",
+    "fr": "se lever, obtenir"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "gossip": {
     "pl": "plotki",
-    "es": "cotilleos",
-    "fr": "ragots"
+    "es": "cotilleos, chismes",
+    "fr": "ragots, commérages"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -594,28 +723,33 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "honest": {
-    "pl": "uczciwy",
-    "es": "honesto",
+    "pl": "uczciwy, szczery",
+    "es": "honesto, sincero",
     "fr": "honnête"
    },
    "hurt": {
     "pl": "boleć",
     "es": "doler",
-    "fr": "faire mal"
+    "fr": "avoir mal"
+   },
+   "hurting": {
+    "pl": "boleć",
+    "es": "doler",
+    "fr": "avoir mal"
    },
    "hurts": {
-    "pl": "boli",
-    "es": "duele",
-    "fr": "faire mal (avoir mal à la dent)"
+    "pl": "boleć",
+    "es": "doler",
+    "fr": "avoir mal"
    },
    "i": {
     "pl": "ja",
@@ -623,27 +757,62 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "knee": {
+    "pl": "kolano",
+    "es": "rodilla",
+    "fr": "genou"
+   },
+   "leg": {
+    "pl": "noga",
+    "es": "pierna",
+    "fr": "jambe"
+   },
    "listened": {
-    "pl": "słuchał",
-    "es": "escuchaba",
-    "fr": "écoutait"
+    "pl": "słuchać, posłuchać",
+    "es": "escuchar",
+    "fr": "écouter"
+   },
+   "little": {
+    "pl": "mały, trochę",
+    "es": "pequeño, poco",
+    "fr": "petit, peu"
+   },
+   "long": {
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
    },
    "longer": {
     "pl": "dłużej",
-    "es": "más tiempo",
+    "es": "más tiempo, más largo",
     "fr": "plus longtemps"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
@@ -653,14 +822,19 @@
     "fr": "plus"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
    },
    "nina's": {
     "pl": "Niny (jej)",
@@ -678,69 +852,159 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "operation": {
+    "pl": "operacja",
+    "es": "operación",
+    "fr": "opération"
    },
    "rested": {
-    "pl": "odpoczęła (had rested)",
-    "es": "descansado",
-    "fr": "s'était reposée (had rested)"
+    "pl": "odpoczywać, odpocząć",
+    "es": "descansar",
+    "fr": "se reposer"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
+   },
+   "scar": {
+    "pl": "blizna",
+    "es": "cicatriz",
+    "fr": "cicatrice"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "soldier's": {
+    "pl": "żołnierza (dopełniacz)",
+    "es": "del soldado",
+    "fr": "du soldat"
+   },
+   "still": {
+    "pl": "jeszcze, nadal",
+    "es": "todavía, aún",
+    "fr": "encore, toujours"
+   },
+   "stomach": {
+    "pl": "żołądek, brzuch",
+    "es": "estómago",
+    "fr": "estomac, ventre"
+   },
+   "strange": {
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
+   },
+   "such": {
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
+   },
+   "terribly": {
+    "pl": "strasznie, okropnie",
+    "es": "terriblemente",
+    "fr": "terriblement"
+   },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "toe": {
     "pl": "palec u stopy",
     "es": "dedo (del pie)",
     "fr": "orteil"
    },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
    "tooth": {
     "pl": "ząb",
     "es": "diente",
     "fr": "dent"
    },
+   "training": {
+    "pl": "trening, szkolenie",
+    "es": "entrenamiento",
+    "fr": "entraînement"
+   },
+   "visit": {
+    "pl": "odwiedzać, zwiedzać",
+    "es": "visitar",
+    "fr": "visiter"
+   },
+   "walk": {
+    "pl": "iść pieszo, spacerować",
+    "es": "caminar, andar",
+    "fr": "marcher"
+   },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "week": {
+    "pl": "tydzień",
+    "es": "semana",
+    "fr": "semaine"
+   },
+   "while": {
+    "pl": "podczas gdy, kiedy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "worked": {
+    "pl": "pracować, działać",
+    "es": "trabajar, funcionar",
+    "fr": "travailler, fonctionner"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
    },
    "zoe's": {
     "pl": "Zoe (dopełniacz)",
@@ -750,96 +1014,208 @@
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquella": {
+    "pl": "tamta",
+    "fr": "celle-là, cette"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
    },
    "barco": {
-    "pl": "statek",
-    "fr": "bateau"
+    "pl": "statek, okręt",
+    "fr": "bateau, navire"
    },
    "brazo": {
-    "pl": "ramię",
+    "pl": "ramię, ramię (część ciała)",
     "fr": "bras"
    },
    "cabeza": {
     "pl": "głowa",
     "fr": "tête"
    },
-   "dedo": {
-    "pl": "palec (u stopy)",
-    "fr": "orteil"
+   "caminata": {
+    "pl": "wędrówka, spacer",
+    "fr": "randonnée, marche"
+   },
+   "cicatriz": {
+    "pl": "blizna",
+    "fr": "cicatrice"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "dentista": {
+    "pl": "dentysta",
+    "fr": "dentiste"
    },
    "descansado": {
-    "pl": "odpoczywała (imiesłów)",
-    "fr": "reposée (s'était reposée)"
+    "pl": "odpoczywać (imiesłów)",
+    "fr": "se reposer (participe passé)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "diente": {
     "pl": "ząb",
     "fr": "dent"
    },
+   "doler": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "dolerá": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "dolería": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
    "dolido": {
-    "pl": "boleć (habría dolido – zabolałaby)",
-    "fr": "souffrir (n'aurait pas souffert)"
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "doliendo": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "doliera": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "dolió": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "dolía": {
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "duela": {
+    "pl": "boleć",
+    "fr": "avoir mal"
    },
    "duele": {
-    "pl": "boli",
-    "fr": "fait mal (avoir mal)"
+    "pl": "boleć",
+    "fr": "avoir mal"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entrenamiento": {
+    "pl": "trening, szkolenie",
+    "fr": "entraînement"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "espalda": {
+    "pl": "plecy, plecy (tył)",
+    "fr": "dos"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "estómago": {
+    "pl": "żołądek",
+    "fr": "estomac"
+   },
+   "extraño": {
+    "pl": "dziwny, osobliwy",
+    "fr": "étrange, bizarre"
    },
    "fiebre": {
     "pl": "gorączka",
     "fr": "fièvre"
    },
-   "gordo": {
-    "pl": "gruby",
-    "fr": "gros"
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "larga": {
+    "pl": "długa",
+    "fr": "longue"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mientras": {
+    "pl": "podczas gdy, kiedy",
+    "fr": "pendant que, tandis que"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "nina": {
     "pl": "Nina (imię)",
@@ -847,42 +1223,102 @@
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "operación": {
+    "pl": "operacja",
+    "fr": "opération"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
-   "pie": {
-    "pl": "stopa",
-    "fr": "le pied"
+   "pierna": {
+    "pl": "noga",
+    "fr": "jambe"
+   },
+   "poco": {
+    "pl": "mało, trochę",
+    "fr": "peu, un peu"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "rodilla": {
+    "pl": "kolano",
+    "fr": "genou"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
-   "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+   "soldado": {
+    "pl": "żołnierz",
+    "fr": "soldat"
    },
    "talón": {
     "pl": "pięta",
     "fr": "talon"
    },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "temo": {
+    "pl": "obawiać się, bać się",
+    "fr": "craindre, avoir peur"
+   },
    "tengo": {
-    "pl": "mam",
-    "fr": "j'ai"
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "todavía": {
+    "pl": "jeszcze, nadal",
+    "fr": "encore, toujours"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "trabajaba": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "visita": {
+    "pl": "wizyta, odwiedziny",
+    "fr": "visite"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "zoe": {
@@ -890,7 +1326,248 @@
     "fr": "Zoe (prénom)"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "ait": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aura": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "aurait": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "avait": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avoir": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "bizarre": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chez": {
+    "pl": "u, w domu",
+    "es": "en casa de"
+   },
+   "cicatrice": {
+    "pl": "blizna",
+    "es": "cicatriz"
+   },
+   "crains": {
+    "pl": "obawiać się, bać się",
+    "es": "temer"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dent": {
+    "pl": "ząb",
+    "es": "diente"
+   },
+   "dentiste": {
+    "pl": "dentysta",
+    "es": "dentista"
+   },
+   "dos": {
+    "pl": "plecy, tył",
+    "es": "espalda"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "eu": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "eut": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "genou": {
+    "pl": "kolano",
+    "es": "rodilla"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "j'ai": {
+    "pl": "boleć (avoir mal)",
+    "es": "doler (avoir mal)"
+   },
+   "jambe": {
+    "pl": "noga",
+    "es": "pierna"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "journée": {
+    "pl": "dzień, doba",
+    "es": "día, jornada"
+   },
+   "l'opération": {
+    "pl": "operacja",
+    "es": "operación"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "longue": {
+    "pl": "długa",
+    "es": "larga"
+   },
+   "mal": {
+    "pl": "zło, krzywda",
+    "es": "mal"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "nuit": {
+    "pl": "noc",
+    "es": "noche"
+   },
+   "nuit-là": {
+    "pl": "tej nocy",
+    "es": "esa noche"
+   },
+   "on": {
+    "pl": "się (zaimek nieokreślony)",
+    "es": "se (pronombre indefinido)"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "peu": {
+    "pl": "mało, trochę",
+    "es": "poco"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "randonnée": {
+    "pl": "wędrówka, wycieczka górska",
+    "es": "excursión, senderismo"
+   },
+   "semaine": {
+    "pl": "tydzień",
+    "es": "semana"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soldat": {
+    "pl": "żołnierz",
+    "es": "soldado"
+   },
+   "sport": {
+    "pl": "sport",
+    "es": "deporte"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "travaillait": {
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tête": {
+    "pl": "głowa",
+    "es": "cabeza"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
+   },
+   "ventre": {
+    "pl": "brzuch",
+    "es": "vientre, barriga"
+   },
+   "visite": {
+    "pl": "wizyta",
+    "es": "visita"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -908,35 +1585,63 @@
    "were hurting": "en/tts/ecd5b2c83a7b.m4a",
    "is hurting": "en/tts/bc88b69de696.m4a",
    "are hurting": "en/tts/f1fdaa40c410.m4a",
+   "His tooth had hurt all night before the dentist visit.": "en/tts/852ee00cc62b.m4a",
+   "That night, the soldier's leg hurt terribly.": "en/tts/7f64ab1eed04.m4a",
+   "His back was hurting while he worked in the garden.": "en/tts/7e749446e303.m4a",
+   "His knee hurt yesterday.": "en/tts/edb2d490488f.m4a",
+   "My tooth has hurt all day.": "en/tts/7803d9bff2ac.m4a",
+   "His leg hurts after training.": "en/tts/d6e60e84751c.m4a",
+   "My stomach is hurting a lot now.": "en/tts/1a98cd33f799.m4a",
+   "This tooth is going to hurt.": "en/tts/73338e4187ff.m4a",
+   "The scar will still hurt.": "en/tts/31c3bd9082d4.m4a",
+   "The operation would hurt a little.": "en/tts/e4ccd61fd60e.m4a",
+   "His leg would have hurt after such a long walk.": "en/tts/29ce21e3c5a3.m4a",
+   "I am afraid that her head will hurt tomorrow.": "en/tts/ed8a9f7769cc.m4a",
+   "It was strange that it still hurt after a week.": "en/tts/bba9016cd5f9.m4a",
    "My tooth hurts.": "en/tts/556acfe1c2fb.m4a",
    "Then Zoe's arm hurts.": "en/tts/75a95c63e5a3.m4a",
    "But Nina's tooth hurts.": "en/tts/b238e9ecab52.m4a",
    "His big toe hurts a lot now.": "en/tts/05d30981d828.m4a",
-   "My head hurts and I have a fever.": "en/tts/54632ee71a83.m4a",
    "She said that if Anna was more careful next time, she would not get hurt.": "en/tts/d71440abdef8.m4a",
    "If she had rested longer, her heel would not have hurt on the boat.": "en/tts/187c66e7cbd6.m4a",
    "arm": "en/tts/3cdfce559206.m4a",
    "careful": "en/tts/7702f39f5c15.m4a",
-   "fever": "en/tts/653cc825e95b.m4a",
    "head": "en/tts/34c0244bc9df.m4a",
    "heel": "en/tts/5ec939224c05.m4a",
+   "hurting": "en/tts/2851111e929a.m4a",
+   "knee": "en/tts/a10b7ce63a87.m4a",
    "nina's": "en/tts/07f5673fc197.m4a",
+   "operation": "en/tts/9bc49f0476d3.m4a",
    "rested": "en/tts/159034cb5b81.m4a",
+   "scar": "en/tts/7799f0562308.m4a",
+   "soldier's": "en/tts/822e93058b98.m4a",
+   "stomach": "en/tts/bb55ee4ac664.m4a",
+   "terribly": "en/tts/25ee7ba84f90.m4a",
    "toe": "en/tts/de6064188653.m4a",
    "tooth": "en/tts/fc0328723af1.m4a",
    "zoe's": "en/tts/a42841bc6f82.m4a",
    "hurt": "en/tts/97a1f063d7b9.m4a",
    "If he had listened to the gossip, he would have hurt an honest man.": "en/tts/3359f7207bf9.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "afraid": "en/tts/10660054080d.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
-   "and": "en/tts/9ecdfd42716c.m4a",
    "anna": "en/tts/103b40edc9ef.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
    "boat": "en/tts/14a2c4770a3e.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "dentist": "en/tts/3ee421391708.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
    "get": "en/tts/bee89653615d.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "gossip": "en/tts/184381d27200.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
@@ -944,25 +1649,45 @@
    "honest": "en/tts/f0f8d0bef202.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "leg": "en/tts/0fcd300f0480.m4a",
    "listened": "en/tts/ceea22c53856.m4a",
+   "little": "en/tts/915caf88ae14.m4a",
+   "long": "en/tts/8a02dc5627fa.m4a",
    "longer": "en/tts/3b7614d44e06.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "more": "en/tts/d1dabb7a8faa.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "next": "en/tts/7327c7e20728.m4a",
+   "night": "en/tts/fe961551436c.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "said": "en/tts/094d41662475.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "still": "en/tts/79e8db6a9689.m4a",
+   "strange": "en/tts/048fc67d24c3.m4a",
+   "such": "en/tts/de1878e4d921.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
    "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "training": "en/tts/6d7c65793a4b.m4a",
+   "visit": "en/tts/356fd9cf222f.m4a",
+   "walk": "en/tts/b148851be7ad.m4a",
    "was": "en/tts/558a123d259a.m4a",
-   "would": "en/tts/006058baabf0.m4a"
+   "week": "en/tts/0fa1db67b9b1.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "worked": "en/tts/79b6ce2ca324.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a"
   },
   "es": {
    "doler": "es/tts/b72b3ea7f847.m4a",
@@ -988,46 +1713,94 @@
    "habrían dolido": "es/tts/e8d479f4a4d4.m4a",
    "duela": "es/tts/54bb8eab330c.m4a",
    "duelan": "es/tts/26d622dbe77a.m4a",
-   "doliera": "es/tts/57905545a97a.m4a",
    "dolieran": "es/tts/ca2759fb9c8c.m4a",
+   "Le había dolido el diente toda la noche antes de la visita al dentista.": "es/tts/98ee8a534518.m4a",
+   "Aquella noche al soldado le dolió mucho la pierna.": "es/tts/332b33a2c259.m4a",
+   "Le dolía la espalda mientras trabajaba en el jardín.": "es/tts/7207844c027d.m4a",
+   "Ayer le dolió la rodilla.": "es/tts/21e43c720cbf.m4a",
+   "El diente me ha dolido todo el día.": "es/tts/21d75d39095b.m4a",
+   "Le duele la pierna después del entrenamiento.": "es/tts/fcfdec367c20.m4a",
+   "Me está doliendo mucho el estómago ahora.": "es/tts/ae57db090cc3.m4a",
+   "Este diente va a doler.": "es/tts/4557aeb35f32.m4a",
+   "La cicatriz todavía dolerá.": "es/tts/c8b66cef46d9.m4a",
+   "La operación dolería un poco.": "es/tts/a2732d0be744.m4a",
+   "Le habría dolido la pierna después de una caminata tan larga.": "es/tts/d556ad3eaae6.m4a",
+   "Temo que mañana le duela la cabeza.": "es/tts/7db9a4ffd62e.m4a",
+   "Era extraño que todavía doliera después de una semana.": "es/tts/7d8827218e09.m4a",
    "Me duele un diente.": "es/tts/1e62e607fd00.m4a",
    "Pero a Nina le duele el diente.": "es/tts/166240fb5ebf.m4a",
    "Después, a Zoe le duele el brazo.": "es/tts/fa090029007e.m4a",
    "Me duele la cabeza y tengo fiebre.": "es/tts/d2a20aa4d490.m4a",
-   "Su dedo gordo del pie ahora le duele mucho.": "es/tts/d3bc9fe5249a.m4a",
    "Si hubiera descansado más tiempo, no le habría dolido el talón en el barco.": "es/tts/cee11bd62541.m4a",
    "brazo": "es/tts/2c86377ebac7.m4a",
-   "dedo": "es/tts/2b7b5e23f88d.m4a",
+   "caminata": "es/tts/23c133091ed2.m4a",
+   "cicatriz": "es/tts/09abdab9e8f0.m4a",
    "descansado": "es/tts/99302fe99f64.m4a",
    "diente": "es/tts/864395851dea.m4a",
    "dolido": "es/tts/22f23fc42447.m4a",
+   "doliendo": "es/tts/93415e0f1938.m4a",
+   "estómago": "es/tts/2097c5366f24.m4a",
    "fiebre": "es/tts/867d95afcb7e.m4a",
+   "operación": "es/tts/8de1de0aa8d5.m4a",
+   "rodilla": "es/tts/217864a4689f.m4a",
    "talón": "es/tts/0d75e2505437.m4a",
+   "temo": "es/tts/fd2cb996cab1.m4a",
+   "doliera": "es/tts/57905545a97a.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquella": "es/tts/823ee6cc0682.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "barco": "es/tts/3aa208814c11.m4a",
    "cabeza": "es/tts/983d2c2f422a.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "dentista": "es/tts/9e0cda226822.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
-   "gordo": "es/tts/2d8fb88ed58e.m4a",
+   "entrenamiento": "es/tts/a7798bd0278a.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "espalda": "es/tts/93f91aa64717.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "extraño": "es/tts/fc3f3cc2121d.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
    "hubiera": "es/tts/470086c455b2.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "larga": "es/tts/deffc51e5afb.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "mientras": "es/tts/f5c3b8e1da89.m4a",
    "mucho": "es/tts/196202287aeb.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "nina": "es/tts/b8787c050f39.m4a",
    "no": "es/tts/69d6c411f209.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
    "pero": "es/tts/393ccf040658.m4a",
-   "pie": "es/tts/858a41f0a54c.m4a",
+   "pierna": "es/tts/9bacf96365ed.m4a",
+   "poco": "es/tts/303a7e17ec88.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "semana": "es/tts/bcb5e8bcb75d.m4a",
    "si": "es/tts/daede5ff506e.m4a",
-   "su": "es/tts/c619ffd5590a.m4a",
+   "soldado": "es/tts/917399f46057.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
    "tengo": "es/tts/e15376cdda37.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "todavía": "es/tts/97a2cf79a2a2.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "trabajaba": "es/tts/f7b5f75594ac.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "visita": "es/tts/1520f185a63f.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "zoe": "es/tts/05d3248efa8b.m4a"
   },
@@ -1056,7 +1829,80 @@
    "ait mal": "fr/tts/b84829baf9f9.m4a",
    "aient mal": "fr/tts/0bf438414c76.m4a",
    "ait eu mal": "fr/tts/64d74b82e8d3.m4a",
-   "aient eu mal": "fr/tts/0e056a1874e0.m4a"
+   "aient eu mal": "fr/tts/0e056a1874e0.m4a",
+   "Il avait eu mal à la dent toute la nuit avant la visite chez le dentiste.": "fr/tts/5e4f57a40c68.m4a",
+   "Cette nuit-là, le soldat eut très mal à la jambe.": "fr/tts/6716d5c1f99d.m4a",
+   "Il avait mal au dos pendant qu'il travaillait au jardin.": "fr/tts/7003436327f2.m4a",
+   "Hier, il a eu mal au genou.": "fr/tts/c8cb8a259810.m4a",
+   "J'ai eu mal à la dent toute la journée.": "fr/tts/7c4d9eb893d1.m4a",
+   "Il a mal à la jambe après le sport.": "fr/tts/a987368ee10f.m4a",
+   "J'ai mal au ventre en ce moment.": "fr/tts/8401c06c883a.m4a",
+   "Cette dent va avoir mal.": "fr/tts/5e4e7d74dab5.m4a",
+   "La cicatrice aura encore mal.": "fr/tts/ccfbf0b30e06.m4a",
+   "On aurait un peu mal après l'opération.": "fr/tts/48e3499cc98d.m4a",
+   "Il aurait eu mal à la jambe après une randonnée si longue.": "fr/tts/07316502d1f0.m4a",
+   "Je crains qu'elle ait mal à la tête demain.": "fr/tts/8ea85ca283e0.m4a",
+   "C'était bizarre qu'il ait encore eu mal après une semaine.": "fr/tts/b7f881d187b8.m4a",
+   "cicatrice": "fr/tts/341ee933f103.m4a",
+   "crains": "fr/tts/7637066a6113.m4a",
+   "dent": "fr/tts/f55d8f8c03c0.m4a",
+   "genou": "fr/tts/69b672bceb4f.m4a",
+   "l'opération": "fr/tts/91c3e9bc57f8.m4a",
+   "randonnée": "fr/tts/ef2286984d69.m4a",
+   "soldat": "fr/tts/dcb9b321e760.m4a",
+   "sport": "fr/tts/82143046fe04.m4a",
+   "ventre": "fr/tts/c7323d1cd674.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aura": "fr/tts/bd0477f35234.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avoir": "fr/tts/d0a1f519b207.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dentiste": "fr/tts/da2bffa841ae.m4a",
+   "dos": "fr/tts/b014fa718282.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "eut": "fr/tts/8966e9420797.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "jambe": "fr/tts/dca20bfd6b28.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "longue": "fr/tts/283886a73d5e.m4a",
+   "mal": "fr/tts/d97c5c4f1832.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "nuit": "fr/tts/b49670cdb4d4.m4a",
+   "nuit-là": "fr/tts/851c1eaa49d7.m4a",
+   "on": "fr/tts/355a4a23a93c.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "peu": "fr/tts/74729f472e29.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "semaine": "fr/tts/2844c2241eaf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "travaillait": "fr/tts/88ad07d70277.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "tête": "fr/tts/79d29056e64a.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "visite": "fr/tts/5321d5df3fc7.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

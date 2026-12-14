@@ -412,14 +412,14 @@
  "examples": {
   "PQP": {
    "pl": "Oni już zeszli, kiedy przyjechaliśmy.",
-   "en": "They had gone down when we arrived.",
+   "en": "They had already gone down when we arrived.",
    "es": "Ellos ya habían bajado cuando llegamos.",
    "fr": "Ils étaient déjà descendus quand nous sommes arrivés."
   },
   "LIT": {
    "pl": "Zszedłem do cichego ogrodu.",
    "en": "I went down to the quiet garden.",
-   "es": "Bajé al jardín callado.",
+   "es": "Bajé al jardín silencioso.",
    "fr": "Je descendis au jardin silencieux."
   },
   "IMPF": {
@@ -476,6 +476,12 @@
    "es": "Habría bajado contigo ayer, pero llovía.",
    "fr": "Je serais descendu avec toi hier, mais il pleuvait."
   },
+  "SUBJ": {
+   "pl": "Chcę, żebyś zszedł teraz na dół.",
+   "en": "I want you to go down right now.",
+   "es": "Quiero que bajes ahora mismo.",
+   "fr": "Je veux que tu descendes tout de suite."
+  },
   "SUBJ2": {
    "pl": "Było dziwne, że oni zeszli tak szybko.",
    "en": "It was strange that they had gone down so fast.",
@@ -489,7 +495,7 @@
     {
      "pl": "Zszedłem do cichego ogrodu.",
      "en": "I went down to the quiet garden.",
-     "es": "Bajé al jardín callado.",
+     "es": "Bajé al jardín silencioso.",
      "fr": "Je descendis au jardin silencieux."
     }
    ]
@@ -499,13 +505,18 @@
     {
      "pl": "Zszedłem do cichego ogrodu.",
      "en": "I went down to the quiet garden.",
-     "es": "Bajé al jardín callado.",
+     "es": "Bajé al jardín silencioso.",
      "fr": "Je descendis au jardin silencieux."
     },
     {
      "es": "Un altavoz indicó el nombre de la función y las luces bajaron.",
      "pl": "Głośnik podał nazwę przedstawienia i światła przygaszyły.",
      "fr": "Le haut-parleur a indiqué la représentation et les lumières se sont abaissées."
+    },
+    {
+     "es": "Léa bajó con los demás para esperar en el andén.",
+     "pl": "Léa wysiadła z innymi, żeby czekać na peronie.",
+     "fr": "Léa est descendue avec les autres pour attendre sur le quai."
     },
     {
      "es": "Marta la sujetó rápido y las dos bajaron a salvo al jardín.",
@@ -582,15 +593,20 @@
  },
  "glossary": {
   "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "but": {
     "pl": "ale",
@@ -598,12 +614,12 @@
     "fr": "mais"
    },
    "called": {
-    "pl": "zwany",
-    "es": "llamó",
-    "fr": "a appelé"
+    "pl": "wołać, dzwonić, nazywać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "down": {
-    "pl": "w dół",
+    "pl": "w dół, na dół",
     "es": "abajo",
     "fr": "en bas"
    },
@@ -613,9 +629,9 @@
     "fr": "chaque"
    },
    "fast": {
-    "pl": "szybko",
+    "pl": "szybko; szybki",
     "es": "rápido",
-    "fr": "vite"
+    "fr": "vite, rapide"
    },
    "garden": {
     "pl": "ogród",
@@ -623,29 +639,29 @@
     "fr": "jardin"
    },
    "go": {
-    "pl": "iść",
-    "es": "ir",
-    "fr": "aller"
+    "pl": "schodzić (to go down)",
+    "es": "bajar (to go down)",
+    "fr": "descendre (to go down)"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "schodzić (to go down)",
+    "es": "bajar (to go down)",
+    "fr": "descendre (to go down)"
    },
    "gone": {
-    "pl": "wyjechać (go)",
-    "es": "irse (go)",
-    "fr": "partir (go)"
+    "pl": "schodzić (to go down)",
+    "es": "bajar (to go down)",
+    "fr": "descendre (to go down)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "i": {
     "pl": "ja",
@@ -653,22 +669,22 @@
     "fr": "je"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
@@ -678,19 +694,24 @@
     "fr": "maintenant"
    },
    "quickly": {
-    "pl": "szybko",
-    "es": "rápidamente",
-    "fr": "vite"
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
    },
    "quiet": {
-    "pl": "cichy",
-    "es": "tranquilo",
-    "fr": "calme"
+    "pl": "cichy, spokojny",
+    "es": "tranquilo, silencioso",
+    "fr": "calme, silencieux"
    },
    "raining": {
-    "pl": "pada (deszcz)",
-    "es": "lloviendo (it is raining – llueve / está lloviendo)",
-    "fr": "il pleut (pleuvoir)"
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -700,50 +721,50 @@
    "shop": {
     "pl": "sklep",
     "es": "tienda",
-    "fr": "magasin"
+    "fr": "boutique, magasin"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "stairs": {
     "pl": "schody",
     "es": "escaleras",
-    "fr": "escalier"
+    "fr": "escaliers"
    },
    "strange": {
-    "pl": "dziwny",
-    "es": "extraño",
-    "fr": "étrange"
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -753,14 +774,19 @@
     "fr": "demain"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -768,14 +794,14 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "schodzić (to go down)",
+    "es": "bajar (to go down)",
+    "fr": "descendre (to go down)"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -783,19 +809,19 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -803,87 +829,127 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "altavoz": {
     "pl": "głośnik",
     "fr": "haut-parleur"
+   },
+   "andén": {
+    "pl": "peron",
+    "fr": "quai"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "baja": {
-    "pl": "schodzi",
-    "fr": "descend"
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajabais": {
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajado": {
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajando": {
+    "pl": "schodzić",
+    "fr": "descendre"
    },
    "bajar": {
-    "pl": "schodząc",
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajaran": {
+    "pl": "schodzić",
     "fr": "descendre"
    },
    "bajaron": {
-    "pl": "przygaszyły",
-    "fr": "se sont abaissées"
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajaréis": {
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajarías": {
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajes": {
+    "pl": "schodzić",
+    "fr": "descendre"
    },
    "bajo": {
-    "pl": "pod",
-    "fr": "sous"
+    "pl": "schodzić",
+    "fr": "descendre"
+   },
+   "bajé": {
+    "pl": "schodzić",
+    "fr": "descendre"
    },
    "bajó": {
-    "pl": "zszedł",
-    "fr": "descendit"
+    "pl": "schodzić",
+    "fr": "descendre"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
-   },
-   "callado": {
-    "pl": "milczący",
-    "fr": "silencieux"
    },
    "calle": {
     "pl": "ulica",
     "fr": "rue"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "conmigo": {
     "pl": "ze mną",
     "fr": "avec moi"
    },
+   "contigo": {
+    "pl": "z tobą",
+    "fr": "avec toi"
+   },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
+   },
+   "demás": {
+    "pl": "inni, pozostali",
+    "fr": "les autres"
    },
    "dos": {
     "pl": "dwa",
     "fr": "deux"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -891,63 +957,95 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "enseguida": {
-    "pl": "od razu",
-    "fr": "tout de suite"
+    "pl": "zaraz, natychmiast",
+    "fr": "tout de suite, immédiatement"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "escalera": {
-    "pl": "schody",
-    "fr": "escalier"
+    "pl": "schody, drabina",
+    "fr": "escalier, échelle"
+   },
+   "esperar": {
+    "pl": "czekać, oczekiwać",
+    "fr": "attendre"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "extraño": {
-    "pl": "dziwny",
-    "fr": "étrange"
+    "pl": "dziwny, osobliwy",
+    "fr": "étrange, bizarre"
    },
    "función": {
-    "pl": "widowisko/przedstawienie",
-    "fr": "représentation"
+    "pl": "funkcja, spektakl, przedstawienie",
+    "fr": "fonction, séance, représentation"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "indicó": {
-    "pl": "wskazał",
-    "fr": "a indiqué"
+    "pl": "wskazać, wskazywać",
+    "fr": "indiquer"
    },
    "jardín": {
     "pl": "ogród",
     "fr": "jardin"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llamé": {
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
+   "llovía": {
+    "pl": "padać (deszcz)",
+    "fr": "pleuvoir"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "luces": {
     "pl": "światła",
     "fr": "lumières"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "fr": "Léa (prénom)"
    },
    "léo": {
     "pl": "Léo (imię)",
@@ -958,16 +1056,24 @@
     "fr": "Marta (prénom)"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
    "nombre": {
-    "pl": "imię",
-    "fr": "nom"
+    "pl": "imię, nazwa",
+    "fr": "nom, prénom"
+   },
+   "para": {
+    "pl": "dla, aby, na",
+    "fr": "pour"
    },
    "pastel": {
     "pl": "ciasto",
@@ -982,129 +1088,141 @@
     "fr": "piscine"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "pueblo": {
-    "pl": "miasteczko",
-    "fr": "village"
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "rápidamente": {
     "pl": "szybko",
-    "fr": "rapidement"
+    "fr": "rapidement, vite"
    },
    "rápido": {
-    "pl": "szybko",
-    "fr": "vite"
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
    },
    "salvo": {
-    "pl": "oprócz",
-    "fr": "sauf"
+    "pl": "chyba że, z wyjątkiem",
+    "fr": "sauf si, à moins que"
+   },
+   "silencioso": {
+    "pl": "cichy, cisi",
+    "fr": "silencieux"
    },
    "sonrisa": {
     "pl": "uśmiech",
     "fr": "sourire"
    },
    "sujetó": {
-    "pl": "przytrzymała",
-    "fr": "elle a tenu fermement"
+    "pl": "przymocowywać, trzymać",
+    "fr": "fixer, attacher"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "tienda": {
-    "pl": "sklep",
-    "fr": "magasin"
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ana": {
     "pl": "Ana (imię)",
     "es": "Ana (nombre)"
    },
    "appelé": {
-    "pl": "wezwała",
-    "es": "llamado"
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
    },
    "arbres": {
     "pl": "drzewa",
     "es": "árboles"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
    },
    "attendre": {
     "pl": "czekać",
     "es": "esperar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "autres": {
-    "pl": "inni",
-    "es": "otros"
+    "pl": "inni, inne",
+    "es": "otros, otras"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "bas": {
-    "pl": "niski",
-    "es": "bajo"
+    "pl": "niski, nisko",
+    "es": "bajo, abajo"
    },
    "bizarre": {
-    "pl": "dziwny",
-    "es": "extraño"
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
    },
    "c'était": {
     "pl": "to było",
-    "es": "era"
+    "es": "era, fue"
    },
    "chaque": {
     "pl": "każdy",
     "es": "cada"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1112,32 +1230,56 @@
     "es": "mañana"
    },
    "descend": {
-    "pl": "schodzi",
-    "es": "baja"
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descendes": {
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descendiez": {
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descendis": {
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descendrais": {
+    "pl": "schodzić",
+    "es": "bajar"
    },
    "descendre": {
-    "pl": "zejść",
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descendrez": {
+    "pl": "schodzić",
+    "es": "bajar"
+   },
+   "descends": {
+    "pl": "schodzić",
     "es": "bajar"
    },
    "descendu": {
-    "pl": "wysiadł",
-    "es": "bajó, se bajó"
+    "pl": "schodzić",
+    "es": "bajar"
    },
    "descendue": {
-    "pl": "wysiadła",
-    "es": "bajó"
+    "pl": "schodzić",
+    "es": "bajar"
    },
    "descendus": {
-    "pl": "wysiedli (descendre – wysiadać)",
-    "es": "se hospedaron (descendre – bajarse, alojarse)"
+    "pl": "schodzić",
+    "es": "bajar"
    },
    "deux": {
-    "pl": "dwa",
+    "pl": "dwa, dwie",
     "es": "dos"
    },
    "disparu": {
-    "pl": "zniknął",
-    "es": "desaparecido"
+    "pl": "zniknąć, zniknąć (imiesłów)",
+    "es": "desaparecer"
    },
    "déjà": {
     "pl": "już",
@@ -1148,7 +1290,7 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "ensuite": {
@@ -1156,12 +1298,12 @@
     "es": "después"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
@@ -1180,8 +1322,8 @@
     "es": "ellos"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "jardin": {
     "pl": "ogród",
@@ -1192,24 +1334,24 @@
     "es": "yo"
    },
    "l'escalier": {
-    "pl": "schody",
-    "es": "la escalera"
+    "pl": "schody, schodki",
+    "es": "escalera"
    },
    "l'immeuble": {
-    "pl": "budynek",
-    "es": "el edificio"
+    "pl": "budynek, kamienica",
+    "es": "edificio"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "léa": {
     "pl": "Léa (imię)",
@@ -1228,23 +1370,23 @@
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "moi": {
-    "pl": "mnie",
-    "es": "mí"
+    "pl": "ja, mnie",
+    "es": "mí, yo"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "parmi": {
-    "pl": "wśród",
+    "pl": "wśród, pomiędzy",
     "es": "entre"
    },
    "piscine": {
@@ -1252,120 +1394,128 @@
     "es": "piscina"
    },
    "pleuvait": {
-    "pl": "padało (pleuvoir – padać)",
-    "es": "llovía (pleuvoir – llover)"
+    "pl": "padać (deszcz)",
+    "es": "llover"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "puis": {
-    "pl": "potem",
-    "es": "luego"
+    "pl": "potem, następnie",
+    "es": "luego, después"
    },
    "qu'ils": {
     "pl": "że oni",
     "es": "que ellos"
    },
    "quai": {
-    "pl": "peron",
-    "es": "andén"
+    "pl": "peron, nabrzeże",
+    "es": "andén, muelle"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "queue": {
-    "pl": "kolejka",
-    "es": "la cola"
+    "pl": "kolejka, ogon",
+    "es": "cola, fila"
    },
    "rapidement": {
     "pl": "szybko",
-    "es": "rápidamente"
+    "es": "rápidamente, rápido"
    },
    "remué": {
-    "pl": "zamachał (remuer – poruszać)",
-    "es": "movió (remuer – mover)"
+    "pl": "mieszać, poruszać",
+    "es": "remover, mezclar"
    },
    "ri": {
-    "pl": "roześmiała się (a ri)",
-    "es": "se rió (a ri)"
+    "pl": "śmiać się",
+    "es": "reír, reírse"
    },
    "rue": {
     "pl": "ulica",
     "es": "calle"
    },
+   "serais": {
+    "pl": "być (ja, tryb warunkowy)",
+    "es": "ser/estar (yo, condicional)"
+   },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "silencieux": {
-    "pl": "cichy",
+    "pl": "cichy, milczący",
     "es": "silencioso"
    },
    "soient": {
-    "pl": "są (subjonctif)",
-    "es": "sean (subjuntivo)"
+    "pl": "być",
+    "es": "ser, estar"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "toi": {
-    "pl": "ty (forma akcentowana)",
-    "es": "ti (forma tónica)"
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "va": {
-    "pl": "idzie",
-    "es": "va"
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "valises": {
-    "pl": "walizki (liczba mnoga od valise)",
-    "es": "maletas (plural de valise)"
+    "pl": "walizki",
+    "es": "maletas"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "village": {
     "pl": "wioska",
-    "es": "pueblo"
+    "es": "pueblo, aldea"
    },
    "vite": {
-    "pl": "szybko",
-    "es": "rápido"
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "vu": {
-    "pl": "zobaczył",
-    "es": "visto"
+    "pl": "widzieć, zobaczyć (imiesłów)",
+    "es": "ver, visto (participio)"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "étaient": {
-    "pl": "były",
-    "es": "eran"
+    "pl": "być (oni, czas przeszły)",
+    "es": "ser/estar (ellos, pasado)"
    }
   }
  },
@@ -1389,7 +1539,7 @@
    "am going down": "en/tts/a73005618a30.m4a",
    "are going down": "en/tts/76abb23ce4e2.m4a",
    "is going down": "en/tts/4b9b53ac5062.m4a",
-   "They had gone down when we arrived.": "en/tts/f4e8cf0f51af.m4a",
+   "They had already gone down when we arrived.": "en/tts/89c5c4e5760a.m4a",
    "I went down to the quiet garden.": "en/tts/5ccd81e28a5c.m4a",
    "You were going down the stairs when I called.": "en/tts/15ff82a15ce6.m4a",
    "She went down the stairs quickly.": "en/tts/04d4d17e5f64.m4a",
@@ -1400,7 +1550,9 @@
    "You will go down to the town with me tomorrow.": "en/tts/3e4172aa654f.m4a",
    "Would you go down with me?": "en/tts/c0baedc56a11.m4a",
    "I would have gone down with you yesterday, but it was raining.": "en/tts/d8ef978175fe.m4a",
+   "I want you to go down right now.": "en/tts/154960d2219e.m4a",
    "It was strange that they had gone down so fast.": "en/tts/2cfc561f88cf.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
@@ -1423,6 +1575,7 @@
    "quickly": "en/tts/ee61681974ed.m4a",
    "quiet": "en/tts/690e97c8f410.m4a",
    "raining": "en/tts/5ebfd4efeb0e.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "shop": "en/tts/b2d853748d65.m4a",
    "so": "en/tts/eea444251607.m4a",
@@ -1436,6 +1589,7 @@
    "today": "en/tts/395d37117a81.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "town": "en/tts/66419330c0e6.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "went": "en/tts/02e0d661c971.m4a",
@@ -1511,17 +1665,8 @@
    "bajáramos": "es/tts/054c644e7a44.m4a",
    "bajarais": "es/tts/83c4f2e55690.m4a",
    "bajaran": "es/tts/26b14c038cae.m4a",
-   "Un altavoz indicó el nombre de la función y las luces bajaron.": "es/tts/54572ee47f2c.m4a",
-   "Marta la sujetó rápido y las dos bajaron a salvo al jardín.": "es/tts/00344832380d.m4a",
-   "Léo baja a la calle.": "es/tts/f4eea520a9c4.m4a",
-   "Cada mañana baja a la piscina.": "es/tts/73afb9b5efc3.m4a",
-   "Por la noche, baja con un pastel y una sonrisa.": "es/tts/56567bd4f0a8.m4a",
-   "altavoz": "es/tts/2ef5b017500b.m4a",
-   "indicó": "es/tts/fc9b99b18e99.m4a",
-   "salvo": "es/tts/31cb05c77014.m4a",
-   "sujetó": "es/tts/8e6a45ffa6e4.m4a",
    "Ellos ya habían bajado cuando llegamos.": "es/tts/bf53b1a4eaa4.m4a",
-   "Bajé al jardín callado.": "es/tts/539688b4341e.m4a",
+   "Bajé al jardín silencioso.": "es/tts/066b788a0f05.m4a",
    "Vosotros bajabais la escalera cuando llamé.": "es/tts/75c822132e58.m4a",
    "Ella bajó la escalera rápidamente.": "es/tts/2f9bfadd6a32.m4a",
    "Hoy hemos bajado al pueblo.": "es/tts/0285df49f729.m4a",
@@ -1531,28 +1676,47 @@
    "Bajaréis al pueblo conmigo mañana.": "es/tts/24eeb09e825d.m4a",
    "¿Bajarías conmigo?": "es/tts/4665601619b7.m4a",
    "Habría bajado contigo ayer, pero llovía.": "es/tts/b9ca3f901e52.m4a",
+   "Quiero que bajes ahora mismo.": "es/tts/2c126ce76cf8.m4a",
    "Era extraño que bajaran tan rápido.": "es/tts/5b9620de3cba.m4a",
+   "Un altavoz indicó el nombre de la función y las luces bajaron.": "es/tts/54572ee47f2c.m4a",
+   "Léa bajó con los demás para esperar en el andén.": "es/tts/5a39376d4cc6.m4a",
+   "Marta la sujetó rápido y las dos bajaron a salvo al jardín.": "es/tts/00344832380d.m4a",
+   "Léo baja a la calle.": "es/tts/f4eea520a9c4.m4a",
+   "Cada mañana baja a la piscina.": "es/tts/73afb9b5efc3.m4a",
+   "Por la noche, baja con un pastel y una sonrisa.": "es/tts/56567bd4f0a8.m4a",
+   "altavoz": "es/tts/2ef5b017500b.m4a",
+   "bajado": "es/tts/339434dd8265.m4a",
+   "bajando": "es/tts/959bcd8ae160.m4a",
+   "demás": "es/tts/2fa3856af1ad.m4a",
+   "indicó": "es/tts/fc9b99b18e99.m4a",
+   "salvo": "es/tts/31cb05c77014.m4a",
+   "silencioso": "es/tts/568a37913d00.m4a",
+   "sujetó": "es/tts/8e6a45ffa6e4.m4a",
    "bajar": "es/tts/252328cfb1d6.m4a",
    "bajo": "es/tts/a572cdebb212.m4a",
    "baja": "es/tts/5e7156bf3d57.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "andén": "es/tts/4fa0ae9f85bc.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
-   "callado": "es/tts/6f0cc5898d38.m4a",
    "calle": "es/tts/de77b0abb8e5.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "conmigo": "es/tts/5c79bfb6895a.m4a",
+   "contigo": "es/tts/de1cf90a08dd.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "dos": "es/tts/b496f8c2f023.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
    "enseguida": "es/tts/970582973cd6.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
    "escalera": "es/tts/fad131dc8da9.m4a",
+   "esperar": "es/tts/f4666ef4ab20.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "extraño": "es/tts/fc3f3cc2121d.m4a",
    "función": "es/tts/34eb69d9b52d.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
@@ -1562,18 +1726,26 @@
    "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "llamé": "es/tts/94c1087d6ef9.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
+   "llovía": "es/tts/d02961a3ec65.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "luces": "es/tts/5d29c43f0846.m4a",
+   "léa": "es/tts/d2d5850a258b.m4a",
    "léo": "es/tts/049f7f751948.m4a",
    "marta": "es/tts/d339f358476d.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "nombre": "es/tts/a38aa7aff036.m4a",
+   "para": "es/tts/95891f770908.m4a",
    "pastel": "es/tts/7c7c033fa9cb.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "piscina": "es/tts/e5a66a028528.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "pueblo": "es/tts/e5cab4a8a7e6.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rápidamente": "es/tts/1363672ddf43.m4a",
    "rápido": "es/tts/ec79abfa4f44.m4a",
    "sonrisa": "es/tts/113df3dd9832.m4a",
@@ -1582,6 +1754,7 @@
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
@@ -1592,7 +1765,6 @@
    "étions descendu(e)s": "fr/tts/3fa72058644a.m4a",
    "étiez descendu(e)(s)": "fr/tts/b2bd7852e151.m4a",
    "étaient descendu(e)s": "fr/tts/1b6901bd539b.m4a",
-   "descendis": "fr/tts/58234efab34d.m4a",
    "descendit": "fr/tts/d8385f8c7dd5.m4a",
    "descendîmes": "fr/tts/3fc8d3465d9b.m4a",
    "descendîtes": "fr/tts/a788979ea192.m4a",
@@ -1648,54 +1820,107 @@
    "soyons descendu(e)s": "fr/tts/2de30bd615d1.m4a",
    "soyez descendu(e)(s)": "fr/tts/c611b8742afa.m4a",
    "soient descendu(e)s": "fr/tts/412b20911cca.m4a",
+   "Ils étaient déjà descendus quand nous sommes arrivés.": "fr/tts/278e822a0f97.m4a",
+   "Je descendis au jardin silencieux.": "fr/tts/321298e7f4ef.m4a",
+   "Vous descendiez l'escalier quand j'ai appelé.": "fr/tts/51470b306c14.m4a",
+   "Elle est descendue rapidement.": "fr/tts/70ee4a47f7c1.m4a",
+   "Nous sommes descendus au village aujourd'hui.": "fr/tts/4dc9f0cc8fb9.m4a",
+   "Je descends au magasin chaque matin.": "fr/tts/20125d0340c3.m4a",
+   "Tu descends maintenant ?": "fr/tts/62e3d5dc2f9b.m4a",
+   "Elle va descendre tout de suite.": "fr/tts/4075ebe449e4.m4a",
+   "Vous descendrez au village avec moi demain.": "fr/tts/86661b0b89a2.m4a",
+   "Est-ce que tu descendrais avec moi ?": "fr/tts/4b90bfae7968.m4a",
+   "Je serais descendu avec toi hier, mais il pleuvait.": "fr/tts/91315e38e503.m4a",
+   "Je veux que tu descendes tout de suite.": "fr/tts/6a711f38a38f.m4a",
+   "C'était bizarre qu'ils soient descendus si vite.": "fr/tts/bbb9f9877a35.m4a",
    "Léa est descendue avec les autres pour attendre sur le quai.": "fr/tts/ba010cd9e8e2.m4a",
    "Ana est vite descendue et a ri quand elle a vu les deux valises.": "fr/tts/ef5a5dfc6001.m4a",
    "Puis il est descendu, a remué la queue et a disparu parmi les arbres.": "fr/tts/e1eeb42eb80e.m4a",
    "Léo descend dans la rue.": "fr/tts/b734abd840c2.m4a",
    "Chaque matin, elle descend à la piscine.": "fr/tts/62eb78ef65cb.m4a",
    "Ensuite, il descend en bas de l'immeuble.": "fr/tts/edff791d13eb.m4a",
+   "bas": "fr/tts/8e1b202d13ab.m4a",
+   "descendu": "fr/tts/1db620354cee.m4a",
+   "descendue": "fr/tts/191c6d11c568.m4a",
+   "descendus": "fr/tts/ab0dbd55a655.m4a",
+   "disparu": "fr/tts/e2e271ed94a5.m4a",
+   "parmi": "fr/tts/583d2ae4edc3.m4a",
+   "queue": "fr/tts/2f2163393916.m4a",
+   "remué": "fr/tts/ef333ff232ac.m4a",
+   "silencieux": "fr/tts/1d9dad406fec.m4a",
+   "descendis": "fr/tts/58234efab34d.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "ana": "fr/tts/fc49002c5bc6.m4a",
+   "appelé": "fr/tts/346d4631be26.m4a",
    "arbres": "fr/tts/5873a671ff6c.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
    "attendre": "fr/tts/315be9eab66c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
    "autres": "fr/tts/c0096b45a536.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
-   "bas": "fr/tts/8e1b202d13ab.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
    "chaque": "fr/tts/2b5d40ed29de.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
-   "descendu": "fr/tts/1db620354cee.m4a",
-   "descendue": "fr/tts/191c6d11c568.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "deux": "fr/tts/a849b6ae3077.m4a",
-   "disparu": "fr/tts/e2e271ed94a5.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "en": "fr/tts/dfb18faab84a.m4a",
    "ensuite": "fr/tts/43b23dfa9b2c.m4a",
    "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'escalier": "fr/tts/a360dbe5f900.m4a",
    "l'immeuble": "fr/tts/433c7d86fd49.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
    "léa": "fr/tts/a38c00afa5a7.m4a",
    "léo": "fr/tts/7df1bd71c6a5.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
    "matin": "fr/tts/318824213110.m4a",
-   "parmi": "fr/tts/583d2ae4edc3.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "piscine": "fr/tts/813f87869208.m4a",
+   "pleuvait": "fr/tts/da4d2015a5eb.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
    "puis": "fr/tts/444f793d7cdf.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
    "quai": "fr/tts/6137c6ac0c93.m4a",
    "quand": "fr/tts/f035fe99212f.m4a",
-   "queue": "fr/tts/2f2163393916.m4a",
-   "remué": "fr/tts/ef333ff232ac.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
    "ri": "fr/tts/70bc501e7243.m4a",
    "rue": "fr/tts/2f9af3b1d50d.m4a",
+   "serais": "fr/tts/91d3d233b5e7.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soient": "fr/tts/824b9f244e88.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "suite": "fr/tts/2d33b7180149.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
    "valises": "fr/tts/2aa7918906a1.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
    "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "vu": "fr/tts/0080b2a0e6f8.m4a",
-   "à": "fr/tts/699ce4d45287.m4a"
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étaient": "fr/tts/3316b47c2f40.m4a"
   }
  }
 }

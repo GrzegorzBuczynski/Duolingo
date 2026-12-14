@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy przyszedłem, już zabraliście ze sobą wszystko.",
+   "en": "When I arrived, you had taken away everything.",
+   "es": "Cuando llegué, ya os habíais llevado todo.",
+   "fr": "Quand je suis arrivé, vous aviez emporté tout."
+  },
+  "LIT": {
+   "pl": "Czarownica zabrała dziecko o północy.",
+   "en": "The witch took the child away at midnight.",
+   "es": "La bruja se llevó al niño a medianoche.",
+   "fr": "La sorcière emporta l'enfant à minuit."
+  },
+  "IMPF": {
+   "pl": "Zabieraliśmy ze sobą piknik każdej niedzieli.",
+   "en": "We were taking away a picnic every Sunday.",
+   "es": "Nos llevábamos un picnic todos los domingos.",
+   "fr": "Nous emportions un pique-nique tous les dimanches."
+  },
+  "PAST": {
+   "pl": "Wczoraj zabrał ze sobą klucze.",
+   "en": "He took away the keys yesterday.",
+   "es": "Ayer se llevó las llaves.",
+   "fr": "Hier, il a emporté les clés."
+  },
+  "PERF": {
+   "pl": "Zabrałeś już talerze?",
+   "en": "Have you taken away the plates?",
+   "es": "¿Te has llevado los platos?",
+   "fr": "As-tu emporté les assiettes ?"
+  },
+  "PRES": {
+   "pl": "Zawsze zabieram ze sobą kanapkę do pracy.",
+   "en": "I always take away a sandwich to work.",
+   "es": "Me llevo siempre un sándwich al trabajo.",
+   "fr": "J'emporte toujours un sandwich au travail."
+  },
+  "CONT": {
+   "pl": "Zabierasz ze sobą za dużo rzeczy do walizki.",
+   "en": "You are taking away too many things in the suitcase.",
+   "es": "Te estás llevando demasiadas cosas en la maleta.",
+   "fr": "Tu emportes trop de choses dans la valise."
+  },
+  "NEAR": {
+   "pl": "Oni zamierzają zabrać dzieci na plażę.",
+   "en": "They are going to take the children away to the beach.",
+   "es": "Van a llevarse a los niños a la playa.",
+   "fr": "Ils vont emporter les enfants à la plage."
+  },
+  "FUT": {
+   "pl": "Zabiorę ze sobą aparat jutro.",
+   "en": "I will take away my camera tomorrow.",
+   "es": "Me llevaré la cámara mañana.",
+   "fr": "J'emporterai mon appareil demain."
+  },
+  "COND": {
+   "pl": "Czy zabralibyście te kubki?",
+   "en": "Would you take away the cups?",
+   "es": "¿Os llevaríais las tazas?",
+   "fr": "Emporteriez-vous les tasses ?"
+  },
+  "COND2": {
+   "pl": "Zabrałabyś ze sobą parasol, gdybyś go nie zapomniała.",
+   "en": "You would have taken away the umbrella if you had not forgotten it.",
+   "es": "Te habrías llevado el paraguas si no lo hubieras olvidado.",
+   "fr": "Tu aurais emporté le parapluie si tu ne l'avais pas oublié."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś zabrał lekarstwo ze sobą.",
+   "en": "I want you to take the medicine away with you.",
+   "es": "Quiero que te lleves la medicina.",
+   "fr": "Je veux que tu emportes le médicament."
+  },
+  "SUBJ2": {
+   "pl": "Dziwne było, że zabrał ze sobą pudełko.",
+   "en": "It was strange that he took away the box.",
+   "es": "Era raro que se llevara la caja.",
+   "fr": "C'était bizarre qu'il ait emporté la boîte."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -418,6 +497,14 @@
      "pl": "Głodny kot z podwórka zabrał kaczkę.",
      "es": "Un gato hambriento del patio se había llevado el pato.",
      "fr": "Un chat affamé de la cour avait emporté le canard."
+    }
+   ],
+   "PAST": [
+    {
+     "pl": "Czarownica zabrała dziecko o północy.",
+     "en": "The witch took the child away at midnight.",
+     "es": "La bruja se llevó al niño a medianoche.",
+     "fr": "La sorcière emporta l'enfant à minuit."
     }
    ]
   },
@@ -430,6 +517,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Czarownica zabrała dziecko o północy.",
+     "en": "The witch took the child away at midnight.",
+     "es": "La bruja se llevó al niño a medianoche.",
+     "fr": "La sorcière emporta l'enfant à minuit."
+    },
     {
      "es": "El lunes se llevó el trabajo a la escuela.",
      "pl": "W poniedziałek zabrał pracę do szkoły.",
@@ -461,6 +554,12 @@
    ],
    "PRES": [
     {
+     "pl": "Zabierasz ze sobą za dużo rzeczy do walizki.",
+     "en": "You are taking away too many things in the suitcase.",
+     "es": "Te estás llevando demasiadas cosas en la maleta.",
+     "fr": "Tu emportes trop de choses dans la valise."
+    },
+    {
      "fr": "Ils emportent un grand sac avec de l'eau et des sandwichs.",
      "pl": "Zabierają ze sobą duży worek z wodą i kanapkami.",
      "es": "Se llevan una bolsa grande con agua y sándwiches."
@@ -471,170 +570,708 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
+   },
+   "beach": {
+    "pl": "plaża",
+    "es": "playa",
+    "fr": "plage"
+   },
+   "box": {
+    "pl": "pudełko, skrzynka",
+    "es": "caja",
+    "fr": "boîte"
+   },
+   "camera": {
+    "pl": "aparat, kamera",
+    "es": "cámara",
+    "fr": "appareil photo, caméra"
    },
    "cat": {
     "pl": "kot",
     "es": "gato",
     "fr": "chat"
    },
+   "child": {
+    "pl": "dziecko",
+    "es": "niño, hijo",
+    "fr": "enfant"
+   },
+   "children": {
+    "pl": "dzieci",
+    "es": "niños, hijos",
+    "fr": "enfants"
+   },
+   "cups": {
+    "pl": "kubki, filiżanki",
+    "es": "tazas",
+    "fr": "tasses"
+   },
    "duck": {
     "pl": "kaczka",
     "es": "pato",
     "fr": "canard"
    },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "everything": {
+    "pl": "wszystko",
+    "es": "todo",
+    "fr": "tout"
+   },
+   "forgotten": {
+    "pl": "zapominać, zapomnieć",
+    "es": "olvidar, olvidarse",
+    "fr": "oublier"
+   },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
    },
    "hungry": {
     "pl": "głodny",
-    "es": "hambriento",
-    "fr": "affamé"
+    "es": "hambriento, con hambre",
+    "fr": "affamé, avoir faim"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "keys": {
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
+   },
+   "many": {
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
+   },
+   "medicine": {
+    "pl": "medycyna",
+    "es": "medicina",
+    "fr": "médecine"
+   },
+   "midnight": {
+    "pl": "północ",
+    "es": "medianoche",
+    "fr": "minuit"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "picnic": {
+    "pl": "piknik",
+    "es": "picnic, excursión",
+    "fr": "pique-nique"
+   },
+   "plates": {
+    "pl": "talerze",
+    "es": "platos",
+    "fr": "assiettes"
+   },
+   "sandwich": {
+    "pl": "kanapka",
+    "es": "sándwich",
+    "fr": "sandwich"
+   },
+   "strange": {
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
+   },
+   "suitcase": {
+    "pl": "walizka",
+    "es": "maleta",
+    "fr": "valise"
+   },
+   "sunday": {
+    "pl": "niedziela",
+    "es": "domingo",
+    "fr": "dimanche"
+   },
+   "take": {
+    "pl": "zabierać (ze sobą) (to take away)",
+    "es": "llevarse (to take away)",
+    "fr": "emporter (to take away)"
    },
    "taken": {
-    "pl": "wzięte",
-    "es": "sacado / tomado",
-    "fr": "pris"
+    "pl": "zabierać (ze sobą) (to take away)",
+    "es": "llevarse (to take away)",
+    "fr": "emporter (to take away)"
+   },
+   "taking": {
+    "pl": "zabierać (ze sobą) (to take away)",
+    "es": "llevarse (to take away)",
+    "fr": "emporter (to take away)"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "things": {
+    "pl": "rzeczy",
+    "es": "cosas",
+    "fr": "choses"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "took": {
+    "pl": "zabierać (ze sobą) (to take away)",
+    "es": "llevarse (to take away)",
+    "fr": "emporter (to take away)"
+   },
+   "umbrella": {
+    "pl": "parasol",
+    "es": "paraguas",
+    "fr": "parapluie"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "witch": {
+    "pl": "czarownica, wiedźma",
+    "es": "bruja",
+    "fr": "sorcière"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yard": {
-    "pl": "podwórka",
+    "pl": "podwórko, dziedziniec",
     "es": "patio",
     "fr": "cour"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "agua": {
     "pl": "woda",
     "fr": "eau"
    },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "bolsa": {
-    "pl": "torba",
+    "pl": "torba, torebka",
     "fr": "sac"
    },
+   "bruja": {
+    "pl": "czarownica",
+    "fr": "sorcière"
+   },
+   "caja": {
+    "pl": "pudełko, skrzynka",
+    "fr": "boîte, caisse"
+   },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "cosas": {
+    "pl": "rzeczy",
+    "fr": "choses, affaires"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "cámara": {
+    "pl": "aparat, kamera",
+    "fr": "appareil photo, caméra"
+   },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "demasiadas": {
+    "pl": "zbyt wiele, za dużo",
+    "fr": "trop de, trop nombreuses"
+   },
+   "domingos": {
+    "pl": "niedziele",
+    "fr": "dimanches"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "escuela": {
     "pl": "szkoła",
     "fr": "école"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "gato": {
     "pl": "kot",
     "fr": "chat"
    },
    "grande": {
-    "pl": "duży",
-    "fr": "grand"
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
+   },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hambriento": {
     "pl": "głodny",
     "fr": "affamé"
    },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llaves": {
+    "pl": "klucze",
+    "fr": "clés"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
    },
    "llevado": {
-    "pl": "llevarse – zabrać; se había llevado – zabrał",
-    "fr": "llevarse – emporter ; se había llevado – avait emporté"
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
    },
    "llevan": {
-    "pl": "niosą",
-    "fr": "portent"
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevando": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevara": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevarse": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevaré": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevaríais": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "lleves": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevo": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "llevábamos": {
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
    },
    "llevó": {
-    "pl": "zabrał",
-    "fr": "a emporté"
+    "pl": "zabierać (ze sobą)",
+    "fr": "emporter"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lunes": {
     "pl": "poniedziałek",
     "fr": "lundi"
    },
+   "maleta": {
+    "pl": "walizka",
+    "fr": "valise"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "medianoche": {
+    "pl": "północ",
+    "fr": "minuit"
+   },
+   "medicina": {
+    "pl": "medycyna",
+    "fr": "médecine"
+   },
+   "niño": {
+    "pl": "chłopiec, dziecko",
+    "fr": "garçon, enfant"
+   },
+   "niños": {
+    "pl": "dzieci, chłopcy",
+    "fr": "enfants, garçons"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "olvidado": {
+    "pl": "zapominać, zapomnieć",
+    "fr": "oublier"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "paraguas": {
+    "pl": "parasol",
+    "fr": "parapluie"
+   },
    "patio": {
-    "pl": "podwórko",
-    "fr": "cour"
+    "pl": "podwórko, patio",
+    "fr": "patio, cour"
    },
    "pato": {
     "pl": "kaczka",
     "fr": "canard"
    },
+   "picnic": {
+    "pl": "piknik",
+    "fr": "pique-nique"
+   },
+   "platos": {
+    "pl": "talerze, naczynia",
+    "fr": "assiettes, plats"
+   },
+   "playa": {
+    "pl": "plaża",
+    "fr": "plage"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "raro": {
+    "pl": "dziwny, rzadki",
+    "fr": "étrange, rare"
+   },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sándwich": {
+    "pl": "kanapka",
+    "fr": "sandwich"
    },
    "sándwiches": {
     "pl": "kanapki",
     "fr": "sandwichs"
    },
+   "tazas": {
+    "pl": "filiżanki, kubki",
+    "fr": "tasses"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "van": {
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "affamé": {
     "pl": "głodny",
     "es": "hambriento"
    },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "appareil": {
+    "pl": "aparat, urządzenie",
+    "es": "cámara, aparato"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "as-tu": {
+    "pl": "ty (czy ty masz)",
+    "es": "tú (¿tú tienes?)"
+   },
+   "assiettes": {
+    "pl": "talerze",
+    "es": "platos"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurais": {
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
+   },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
+   },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
+   "bizarre": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
+   },
+   "boîte": {
+    "pl": "pudełko, skrzynka",
+    "es": "caja"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
    },
    "canard": {
     "pl": "kaczka",
@@ -644,33 +1281,81 @@
     "pl": "kot",
     "es": "gato"
    },
+   "choses": {
+    "pl": "rzeczy",
+    "es": "cosas"
+   },
+   "clés": {
+    "pl": "klucze",
+    "es": "llaves"
+   },
    "cour": {
-    "pl": "podwórko",
+    "pl": "podwórko, dziedziniec",
     "es": "patio"
    },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "dimanches": {
+    "pl": "niedziele",
+    "es": "domingos"
+   },
+   "emporta": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
    },
    "emportent": {
-    "pl": "zabierają (emporter)",
-    "es": "llevan consigo (emporter)"
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "emporter": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "emporteriez-vous": {
+    "pl": "zabierać, zabrać (wy)",
+    "es": "llevar (ustedes)"
+   },
+   "emportes": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "emportions": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
    },
    "emporté": {
-    "pl": "zabrał",
-    "es": "se había llevado"
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "enfants": {
+    "pl": "dzieci",
+    "es": "niños, hijos"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "grand": {
-    "pl": "duży",
-    "es": "grande"
+    "pl": "wielki, duży",
+    "es": "grande, gran"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
    },
    "il": {
     "pl": "on",
@@ -680,45 +1365,177 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'emporte": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "j'emporterai": {
+    "pl": "zabierać (ze sobą)",
+    "es": "llevarse"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'avais": {
+    "pl": "mieć (ty, czas zaprzeszły)",
+    "es": "haber (tú)"
+   },
    "l'eau": {
     "pl": "woda",
     "es": "el agua"
+   },
+   "l'enfant": {
+    "pl": "dziecko",
+    "es": "el niño, el niño/la niña"
    },
    "l'école": {
     "pl": "szkoła",
     "es": "la escuela"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lundi": {
     "pl": "poniedziałek",
     "es": "lunes"
    },
+   "minuit": {
+    "pl": "północ (pora dnia)",
+    "es": "medianoche"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "médicament": {
+    "pl": "lekarstwo, medykament",
+    "es": "medicamento, medicina"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "oublié": {
+    "pl": "zapominać, zapomnieć",
+    "es": "olvidar"
+   },
+   "parapluie": {
+    "pl": "parasol",
+    "es": "paraguas"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pique-nique": {
+    "pl": "piknik",
+    "es": "picnic"
+   },
+   "plage": {
+    "pl": "plaża",
+    "es": "playa"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
    "sac": {
-    "pl": "torba",
-    "es": "bolsa"
+    "pl": "torba, torebka",
+    "es": "bolso, saco"
+   },
+   "sandwich": {
+    "pl": "kanapka",
+    "es": "sándwich, bocadillo"
    },
    "sandwichs": {
-    "pl": "kanapki",
+    "pl": "kanapki, sandwicze",
     "es": "sándwiches"
    },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sorcière": {
+    "pl": "czarownica, wiedźma",
+    "es": "bruja"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "tasses": {
+    "pl": "filiżanki, kubki",
+    "es": "tazas"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "valise": {
+    "pl": "walizka",
+    "es": "maleta"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -742,17 +1559,84 @@
    "am taking away": "en/tts/ddc5fb57ca6f.m4a",
    "are taking away": "en/tts/404764537ecc.m4a",
    "is taking away": "en/tts/bd78196d2227.m4a",
+   "When I arrived, you had taken away everything.": "en/tts/49ef5a02795c.m4a",
+   "The witch took the child away at midnight.": "en/tts/3b81ba0a3ec4.m4a",
+   "We were taking away a picnic every Sunday.": "en/tts/46acdd0368a5.m4a",
+   "He took away the keys yesterday.": "en/tts/ab8908398b34.m4a",
+   "Have you taken away the plates?": "en/tts/ea3873742c63.m4a",
+   "I always take away a sandwich to work.": "en/tts/693fd4a91717.m4a",
+   "You are taking away too many things in the suitcase.": "en/tts/8a00063a1fd9.m4a",
+   "They are going to take the children away to the beach.": "en/tts/f5b3f176666d.m4a",
+   "I will take away my camera tomorrow.": "en/tts/e2ef8b09bbdb.m4a",
+   "Would you take away the cups?": "en/tts/2c0feacd2032.m4a",
+   "You would have taken away the umbrella if you had not forgotten it.": "en/tts/3c283b67aa61.m4a",
+   "I want you to take the medicine away with you.": "en/tts/c34ff0f5321d.m4a",
+   "It was strange that he took away the box.": "en/tts/064bb4a33091.m4a",
    "A hungry cat from the yard had taken the duck away.": "en/tts/676dbf820271.m4a",
-   "duck": "en/tts/e62e2bc7474d.m4a",
+   "cups": "en/tts/dda30cfc4f52.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
    "away": "en/tts/6b3d297c51e7.m4a",
+   "beach": "en/tts/bcc433191195.m4a",
+   "box": "en/tts/9aad5f08fd5a.m4a",
+   "camera": "en/tts/89e94d1d8251.m4a",
    "cat": "en/tts/c449caec9ca1.m4a",
+   "child": "en/tts/9c717724753a.m4a",
+   "children": "en/tts/2f44d8409353.m4a",
+   "duck": "en/tts/e62e2bc7474d.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "everything": "en/tts/55db578ae716.m4a",
+   "forgotten": "en/tts/bb7f4f08df81.m4a",
    "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "hungry": "en/tts/e2b330d70e38.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "keys": "en/tts/2c0539e31b63.m4a",
+   "many": "en/tts/d20722091198.m4a",
+   "medicine": "en/tts/2622c106c4ea.m4a",
+   "midnight": "en/tts/c1ed55e890c2.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "picnic": "en/tts/2b54b17f43f1.m4a",
+   "plates": "en/tts/57fef31e3b9c.m4a",
+   "sandwich": "en/tts/6e659ffc12bb.m4a",
+   "strange": "en/tts/048fc67d24c3.m4a",
+   "suitcase": "en/tts/37a515dcf901.m4a",
+   "sunday": "en/tts/2a77db85b3d6.m4a",
+   "take": "en/tts/8ec78aba3bb6.m4a",
    "taken": "en/tts/8d99395c412d.m4a",
+   "taking": "en/tts/9140f074ba18.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "yard": "en/tts/1413f21d3f4b.m4a"
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "things": "en/tts/c9677f56899f.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "took": "en/tts/9e6aa5d43b20.m4a",
+   "umbrella": "en/tts/86b7c361e05e.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "witch": "en/tts/5e50a3598046.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yard": "en/tts/1413f21d3f4b.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "llevarse": "es/tts/7b7f99cbeb1f.m4a",
@@ -827,33 +1711,101 @@
    "nos lleváramos": "es/tts/3afdae20f8b1.m4a",
    "os llevarais": "es/tts/a3c167ec16ec.m4a",
    "se llevaran": "es/tts/2989e1e51e54.m4a",
+   "Cuando llegué, ya os habíais llevado todo.": "es/tts/ce726f262bec.m4a",
+   "La bruja se llevó al niño a medianoche.": "es/tts/3a2e8ec6d64c.m4a",
+   "Nos llevábamos un picnic todos los domingos.": "es/tts/3e696450b349.m4a",
+   "Ayer se llevó las llaves.": "es/tts/e85133b2f708.m4a",
+   "¿Te has llevado los platos?": "es/tts/9696d5b7238b.m4a",
+   "Me llevo siempre un sándwich al trabajo.": "es/tts/5a203cc1bda9.m4a",
+   "Te estás llevando demasiadas cosas en la maleta.": "es/tts/b4646f8342f0.m4a",
+   "Van a llevarse a los niños a la playa.": "es/tts/86c69664432b.m4a",
+   "Me llevaré la cámara mañana.": "es/tts/77efb1baee83.m4a",
+   "¿Os llevaríais las tazas?": "es/tts/369f33930d88.m4a",
+   "Te habrías llevado el paraguas si no lo hubieras olvidado.": "es/tts/3d4bf59e4657.m4a",
+   "Quiero que te lleves la medicina.": "es/tts/8aa21e17c312.m4a",
+   "Era raro que se llevara la caja.": "es/tts/fb7fbed4d61a.m4a",
    "Un gato hambriento del patio se había llevado el pato.": "es/tts/ddebcd8500cb.m4a",
    "El lunes se llevó el trabajo a la escuela.": "es/tts/c3f786845a4d.m4a",
    "Se llevan una bolsa grande con agua y sándwiches.": "es/tts/e95fa80ff249.m4a",
+   "demasiadas": "es/tts/f09d76cb9b54.m4a",
+   "sándwich": "es/tts/ea5bcd1fecc1.m4a",
+   "sándwiches": "es/tts/04d55201dd56.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "bolsa": "es/tts/e8acfcae2108.m4a",
+   "bruja": "es/tts/628f0ed5036f.m4a",
+   "caja": "es/tts/72e066021819.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "cosas": "es/tts/45d0a5f5b982.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "cámara": "es/tts/5e965118b89b.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "domingos": "es/tts/e9000c62eb21.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
    "escuela": "es/tts/a07350b343cf.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "gato": "es/tts/a91152707cda.m4a",
    "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
    "había": "es/tts/4c0b601de720.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
    "hambriento": "es/tts/f35da9f9c666.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
    "llevado": "es/tts/ba2d98fa7f27.m4a",
    "llevan": "es/tts/a3a32f79c047.m4a",
+   "llevando": "es/tts/426586f31a66.m4a",
+   "llevara": "es/tts/7323d8519fbb.m4a",
+   "llevaré": "es/tts/9e3d6e34cd6f.m4a",
+   "llevaríais": "es/tts/791eefdd8709.m4a",
+   "lleves": "es/tts/7160faaca450.m4a",
+   "llevo": "es/tts/24805d89661c.m4a",
+   "llevábamos": "es/tts/38695c72c094.m4a",
    "llevó": "es/tts/9f3cfa7d180e.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "lunes": "es/tts/10081070029b.m4a",
+   "maleta": "es/tts/47b959a7667c.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "medianoche": "es/tts/329d704abdde.m4a",
+   "medicina": "es/tts/c60e4a5ae59b.m4a",
+   "niño": "es/tts/c83346f70e8c.m4a",
+   "niños": "es/tts/c2c331220f78.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "olvidado": "es/tts/205b65d5629a.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "paraguas": "es/tts/0366ad586d0e.m4a",
    "patio": "es/tts/5f20048730d7.m4a",
    "pato": "es/tts/d215c0c0caf0.m4a",
+   "picnic": "es/tts/1fcc8ee76a33.m4a",
+   "platos": "es/tts/c97663fe1dab.m4a",
+   "playa": "es/tts/474d47ba57ff.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "raro": "es/tts/4f7ece2bf6a7.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
-   "sándwiches": "es/tts/04d55201dd56.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "tazas": "es/tts/677ecfd6ec48.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "van": "es/tts/8d9771a5cd84.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "emporter": "fr/tts/a0a63b7eb0d5.m4a",
@@ -918,32 +1870,97 @@
    "ayons emporté": "fr/tts/d5d81f68d75a.m4a",
    "ayez emporté": "fr/tts/d0dc8e27e015.m4a",
    "aient emporté": "fr/tts/7a757841c883.m4a",
+   "Quand je suis arrivé, vous aviez emporté tout.": "fr/tts/70279506f9b8.m4a",
+   "La sorcière emporta l'enfant à minuit.": "fr/tts/5803ab4aa740.m4a",
+   "Nous emportions un pique-nique tous les dimanches.": "fr/tts/1c57a0f56d39.m4a",
+   "Hier, il a emporté les clés.": "fr/tts/dc9aed11d469.m4a",
+   "As-tu emporté les assiettes ?": "fr/tts/307899ddcda8.m4a",
+   "J'emporte toujours un sandwich au travail.": "fr/tts/97ad5802e8d9.m4a",
+   "Tu emportes trop de choses dans la valise.": "fr/tts/595aad50b849.m4a",
+   "Ils vont emporter les enfants à la plage.": "fr/tts/5d38a041c59b.m4a",
+   "J'emporterai mon appareil demain.": "fr/tts/caaf5eb72f21.m4a",
+   "Emporteriez-vous les tasses ?": "fr/tts/c240a78074e2.m4a",
+   "Tu aurais emporté le parapluie si tu ne l'avais pas oublié.": "fr/tts/66a6099ad7eb.m4a",
+   "Je veux que tu emportes le médicament.": "fr/tts/5588d8aa0046.m4a",
+   "C'était bizarre qu'il ait emporté la boîte.": "fr/tts/6dc48f82c5e6.m4a",
    "Un chat affamé de la cour avait emporté le canard.": "fr/tts/fb1f22360612.m4a",
    "Lundi, il a emporté le travail à l'école.": "fr/tts/78cd24501daa.m4a",
    "Ils emportent un grand sac avec de l'eau et des sandwichs.": "fr/tts/91015765b917.m4a",
+   "emporteriez-vous": "fr/tts/06860fcbf49d.m4a",
+   "emporté": "fr/tts/c40071f46385.m4a",
+   "j'emporte": "fr/tts/69420810db57.m4a",
+   "j'emporterai": "fr/tts/56c9209a7747.m4a",
+   "sandwichs": "fr/tts/356a421af441.m4a",
+   "sorcière": "fr/tts/a7f2a5176317.m4a",
+   "tasses": "fr/tts/287295fac2f8.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "affamé": "fr/tts/7cfba2dfb2de.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "appareil": "fr/tts/507c39ae9b1d.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "as-tu": "fr/tts/416bec575e14.m4a",
+   "assiettes": "fr/tts/b43aec9219b9.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
    "avait": "fr/tts/a1dbb7a858a9.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "boîte": "fr/tts/1d4fa57eb91f.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
    "canard": "fr/tts/7f0a5005be73.m4a",
    "chat": "fr/tts/e00a5ac95613.m4a",
+   "choses": "fr/tts/66ce43ccd705.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
    "cour": "fr/tts/53939239a53b.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "des": "fr/tts/68e6c5f1e802.m4a",
-   "emporté": "fr/tts/c40071f46385.m4a",
+   "dimanches": "fr/tts/32efbbe3f142.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "grand": "fr/tts/17d990ce5964.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
    "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'avais": "fr/tts/a9a30252288b.m4a",
    "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "l'enfant": "fr/tts/92559a366750.m4a",
    "l'école": "fr/tts/4af104fe575d.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "lundi": "fr/tts/3a7d0c525e2e.m4a",
+   "minuit": "fr/tts/c7b86f22c0db.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "médicament": "fr/tts/7679924f80c3.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "oublié": "fr/tts/7ac9daca51cf.m4a",
+   "parapluie": "fr/tts/400433f33e9e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pique-nique": "fr/tts/a9b36b7ce039.m4a",
+   "plage": "fr/tts/c2ef9d8a888e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "sac": "fr/tts/160ca6c4fbc9.m4a",
-   "sandwichs": "fr/tts/356a421af441.m4a",
+   "sandwich": "fr/tts/40e800339824.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
+   "valise": "fr/tts/9ddd6163fd52.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

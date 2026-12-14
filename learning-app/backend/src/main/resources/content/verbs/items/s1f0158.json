@@ -452,6 +452,12 @@
    "es": "¿Estás cepillando al perro ahora mismo?",
    "fr": "Tu es en train de brosser le chien ?"
   },
+  "NEAR": {
+   "pl": "Zaraz będę szczotkować zęby.",
+   "en": "I am going to brush my teeth now.",
+   "es": "Voy a cepillarme los dientes.",
+   "fr": "Je vais me brosser les dents."
+  },
   "FUT": {
    "pl": "Będę codziennie szczotkować psa.",
    "en": "I will brush the dog every day.",
@@ -459,13 +465,13 @@
    "fr": "Je brosserai le chien tous les jours."
   },
   "COND": {
-   "pl": "Czy ty byś mi szczotkował włosy?",
+   "pl": "Czy szczotkowałabyś mi włosy?",
    "en": "Would you brush my hair for me?",
    "es": "¿Me cepillarías el pelo?",
    "fr": "Est-ce que tu me brosserais les cheveux ?"
   },
   "COND2": {
-   "pl": "My byśmy dziś rano szczotkowali psa.",
+   "pl": "My byśmy dziś rano wyszczotkowali psa.",
    "en": "We would have brushed the dog this morning.",
    "es": "Nosotros habríamos cepillado al perro esta mañana.",
    "fr": "Nous aurions brossé le chien ce matin."
@@ -475,6 +481,12 @@
    "en": "I want her to brush her teeth in the evening.",
    "es": "Quiero que se cepille los dientes por la noche.",
    "fr": "Je veux qu'elle se brosse les dents le soir."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że wyszczotkowałeś zęby.",
+   "en": "I was happy that you brushed your teeth.",
+   "es": "Estaba contento de que te cepillaras los dientes.",
+   "fr": "J'étais content que tu aies brossé tes dents."
   }
  },
  "more": {
@@ -526,44 +538,54 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
     "es": "ya",
     "fr": "déjà"
    },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "brush": {
-    "pl": "szczotka",
-    "es": "cepillo",
-    "fr": "brosse"
+    "pl": "szczotkować",
+    "es": "cepillar",
+    "fr": "brosser"
    },
    "brushed": {
-    "pl": "strząsnął",
-    "es": "apartó (brushed away – apartó)",
-    "fr": "essuya"
+    "pl": "szczotkować",
+    "es": "cepillar",
+    "fr": "brosser"
    },
    "brushes": {
-    "pl": "szczotkuje",
-    "es": "cepilla",
-    "fr": "brosse"
+    "pl": "szczotkować",
+    "es": "cepillar",
+    "fr": "brosser"
+   },
+   "brushing": {
+    "pl": "szczotkować",
+    "es": "cepillar",
+    "fr": "brosser"
    },
    "carefully": {
-    "pl": "starannie",
-    "es": "con cuidado",
-    "fr": "soigneusement"
+    "pl": "uważnie, ostrożnie",
+    "es": "cuidadosamente, con cuidado",
+    "fr": "attentivement, soigneusement"
    },
    "day": {
     "pl": "dzień",
@@ -577,7 +599,7 @@
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "every": {
@@ -586,34 +608,44 @@
     "fr": "chaque"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hair": {
     "pl": "włosy",
-    "es": "el pelo",
+    "es": "pelo, cabello",
     "fr": "cheveux"
    },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
+   },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "horse": {
     "pl": "koń",
     "es": "caballo",
-    "fr": "un cheval"
+    "fr": "cheval"
    },
    "horses": {
     "pl": "konie",
@@ -626,24 +658,24 @@
     "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "now": {
     "pl": "teraz",
@@ -651,14 +683,14 @@
     "fr": "maintenant"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "out": {
-    "pl": "na zewnątrz",
-    "es": "fuera, hacia fuera",
-    "fr": "dehors"
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
    },
    "phone": {
     "pl": "telefon",
@@ -666,14 +698,14 @@
     "fr": "téléphone"
    },
    "rang": {
-    "pl": "zadzwonił",
-    "es": "sonó (sonar)",
-    "fr": "a sonné"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -681,37 +713,42 @@
     "fr": "elle"
    },
    "teeth": {
-    "pl": "zęby",
+    "pl": "zęby, zęby (l.mn.)",
     "es": "dientes",
     "fr": "dents"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -721,14 +758,14 @@
     "fr": "deux fois"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -736,9 +773,9 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
    },
    "when": {
     "pl": "kiedy",
@@ -746,17 +783,17 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yard": {
-    "pl": "podwórka",
+    "pl": "podwórko, dziedziniec",
     "es": "patio",
     "fr": "cour"
    },
@@ -766,23 +803,32 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -797,32 +843,76 @@
     "fr": "chevaux"
    },
    "cepilla": {
-    "pl": "szczotkuje",
-    "fr": "brosse"
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillaba": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillado": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillamos": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillando": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillaras": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillarme": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillaré": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepillarías": {
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepille": {
+    "pl": "szczotkować",
+    "fr": "brosser"
    },
    "cepillo": {
-    "pl": "szczotka",
-    "fr": "une brosse"
+    "pl": "szczotkować",
+    "fr": "brosser"
+   },
+   "cepilló": {
+    "pl": "szczotkować",
+    "fr": "brosser"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "contento": {
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
+   },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cuidado": {
-    "pl": "ostrożnością",
-    "fr": "soin"
+    "pl": "ostrożność, staranność",
+    "fr": "soin, attention"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "dientes": {
     "pl": "zęby",
@@ -834,15 +924,15 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "días": {
     "pl": "dni",
     "fr": "jours"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -850,54 +940,62 @@
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "noche": {
@@ -905,16 +1003,16 @@
     "fr": "nuit"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nosotros": {
-    "pl": "my / nami",
+    "pl": "my, nas",
     "fr": "nous"
    },
    "patio": {
-    "pl": "podwórko",
-    "fr": "cour"
+    "pl": "podwórko, patio",
+    "fr": "patio, cour"
    },
    "pelo": {
     "pl": "włosy",
@@ -925,78 +1023,114 @@
     "fr": "chien"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "salir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "fr": "sortir"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "sonó": {
-    "pl": "zadzwonił",
-    "fr": "a sonné"
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "teléfono": {
     "pl": "telefon",
     "fr": "téléphone"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "veces": {
-    "pl": "razy",
+    "pl": "razy, razy (l.mn. od vez)",
     "fr": "fois"
    },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "brossais": {
+    "pl": "szczotkować",
+    "es": "cepillar"
+   },
    "brosse": {
-    "pl": "szczotkuje",
-    "es": "cepilla"
+    "pl": "szczotkować",
+    "es": "cepillar"
    },
    "brosser": {
-    "pl": "myć (se brosser les dents – myć zęby)",
-    "es": "cepillar (se brosser les dents – cepillarse los dientes)"
+    "pl": "szczotkować",
+    "es": "cepillar"
+   },
+   "brosserai": {
+    "pl": "szczotkować",
+    "es": "cepillar"
+   },
+   "brosserais": {
+    "pl": "szczotkować",
+    "es": "cepillar"
+   },
+   "brossâmes": {
+    "pl": "szczotkować",
+    "es": "cepillar"
+   },
+   "brossé": {
+    "pl": "szczotkować",
+    "es": "cepillar"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cheval": {
     "pl": "koń",
@@ -1008,22 +1142,26 @@
    },
    "cheveux": {
     "pl": "włosy",
-    "es": "pelo"
+    "es": "pelo, cabello"
    },
    "chien": {
     "pl": "pies",
     "es": "perro"
    },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
    "cour": {
-    "pl": "podwórko",
+    "pl": "podwórko, dziedziniec",
     "es": "patio"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "dents": {
@@ -1031,7 +1169,7 @@
     "es": "dientes"
    },
    "deux": {
-    "pl": "dwa",
+    "pl": "dwa, dwie",
     "es": "dos"
    },
    "déjà": {
@@ -1043,19 +1181,23 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "ensuite": {
     "pl": "potem",
     "es": "después"
    },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
    },
    "hier": {
@@ -1066,6 +1208,10 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -1075,35 +1221,35 @@
     "es": "día"
    },
    "jours": {
-    "pl": "dni",
+    "pl": "dni, doby",
     "es": "días"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "par": {
-    "pl": "przez",
+    "pl": "przez, po",
     "es": "por"
    },
    "qu'elle": {
@@ -1115,44 +1261,48 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "soigneusement": {
-    "pl": "starannie",
+    "pl": "starannie, dokładnie",
     "es": "cuidadosamente"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sonné": {
-    "pl": "zadzwonił",
-    "es": "sonó"
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
    },
    "sortir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "es": "salir"
    },
+   "tes": {
+    "pl": "twoje",
+    "es": "tus"
+   },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
@@ -1161,6 +1311,14 @@
    "téléphone": {
     "pl": "telefon",
     "es": "teléfono"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    }
   }
  },
@@ -1184,14 +1342,6 @@
    "am brushing": "en/tts/aed8ef4c4325.m4a",
    "are brushing": "en/tts/c82bfb61f873.m4a",
    "is brushing": "en/tts/675396a838b5.m4a",
-   "Then she brushes her teeth carefully.": "en/tts/f844f6e49826.m4a",
-   "carefully": "en/tts/a28a82fe4bd5.m4a",
-   "hair": "en/tts/1c7ace8a9689.m4a",
-   "horse": "en/tts/660cd6361ea0.m4a",
-   "horses": "en/tts/893ef85b3a02.m4a",
-   "teeth": "en/tts/bafe5cf98352.m4a",
-   "twice": "en/tts/73ede48658f9.m4a",
-   "yard": "en/tts/1413f21d3f4b.m4a",
    "They had already brushed the dog before they went out.": "en/tts/e6be8f696ded.m4a",
    "Then we brushed the horses in the yard.": "en/tts/2b9f8b1a4974.m4a",
    "I was brushing my hair when the phone rang.": "en/tts/90aca10057dc.m4a",
@@ -1199,12 +1349,23 @@
    "We have already brushed our teeth today.": "en/tts/10572730d6ca.m4a",
    "I brush my teeth twice a day.": "en/tts/e359244b166e.m4a",
    "Are you brushing the dog right now?": "en/tts/3c5891720853.m4a",
+   "I am going to brush my teeth now.": "en/tts/86daedba79a8.m4a",
    "I will brush the dog every day.": "en/tts/a2e1018f805a.m4a",
    "Would you brush my hair for me?": "en/tts/e14e19e7e24a.m4a",
    "We would have brushed the dog this morning.": "en/tts/d53b5e7f7a78.m4a",
    "I want her to brush her teeth in the evening.": "en/tts/ee4a57b905e5.m4a",
+   "I was happy that you brushed your teeth.": "en/tts/aedb5e89a3a2.m4a",
+   "Then she brushes her teeth carefully.": "en/tts/f844f6e49826.m4a",
+   "brushing": "en/tts/27d989112af3.m4a",
+   "carefully": "en/tts/a28a82fe4bd5.m4a",
+   "hair": "en/tts/1c7ace8a9689.m4a",
+   "horse": "en/tts/660cd6361ea0.m4a",
+   "horses": "en/tts/893ef85b3a02.m4a",
+   "teeth": "en/tts/bafe5cf98352.m4a",
+   "yard": "en/tts/1413f21d3f4b.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "day": "en/tts/372506c15c6a.m4a",
@@ -1212,7 +1373,9 @@
    "evening": "en/tts/b5d418d08fdf.m4a",
    "every": "en/tts/211066daa8aa.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
@@ -1227,12 +1390,14 @@
    "rang": "en/tts/40e12736d286.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
+   "twice": "en/tts/73ede48658f9.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
@@ -1241,7 +1406,8 @@
    "will": "en/tts/23d3b59864a9.m4a",
    "would": "en/tts/006058baabf0.m4a",
    "yesterday": "en/tts/3a6b60816e6b.m4a",
-   "you": "en/tts/4527f17f8347.m4a"
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "cepillar": "es/tts/26232555b8bc.m4a",
@@ -1310,12 +1476,6 @@
    "cepilláramos": "es/tts/49796d9a88f9.m4a",
    "cepillarais": "es/tts/b4b4ef9958a9.m4a",
    "cepillaran": "es/tts/e865e51ac1d0.m4a",
-   "Después cepilla los dientes con cuidado.": "es/tts/7ef40b16db40.m4a",
-   "caballos": "es/tts/8b9b28361b55.m4a",
-   "cuidado": "es/tts/d9e52b102a5f.m4a",
-   "dientes": "es/tts/90731ad0fdcc.m4a",
-   "patio": "es/tts/5f20048730d7.m4a",
-   "pelo": "es/tts/c47285557bef.m4a",
    "Ellos ya habían cepillado al perro antes de salir.": "es/tts/127d93a9bccf.m4a",
    "Entonces cepillamos los caballos en el patio.": "es/tts/c2132d206650.m4a",
    "Me cepillaba el pelo cuando sonó el teléfono.": "es/tts/2dbd951067da.m4a",
@@ -1323,19 +1483,32 @@
    "Ya nos hemos cepillado los dientes hoy.": "es/tts/c903526e4ee6.m4a",
    "Me cepillo los dientes dos veces al día.": "es/tts/5f122cfde54d.m4a",
    "¿Estás cepillando al perro ahora mismo?": "es/tts/a12e4c958b1f.m4a",
+   "Voy a cepillarme los dientes.": "es/tts/deca3fc9af9a.m4a",
    "Cepillaré al perro todos los días.": "es/tts/04177299db45.m4a",
    "¿Me cepillarías el pelo?": "es/tts/057e81c2cdd3.m4a",
    "Nosotros habríamos cepillado al perro esta mañana.": "es/tts/cdbccf8dc462.m4a",
    "Quiero que se cepille los dientes por la noche.": "es/tts/2ad21dbc5f4b.m4a",
+   "Estaba contento de que te cepillaras los dientes.": "es/tts/37b3165ca019.m4a",
+   "Después cepilla los dientes con cuidado.": "es/tts/7ef40b16db40.m4a",
+   "caballos": "es/tts/8b9b28361b55.m4a",
+   "cepillado": "es/tts/825bbd414c6f.m4a",
+   "cepillando": "es/tts/d65ef5c7b3f5.m4a",
+   "cepillarme": "es/tts/685e1dc731aa.m4a",
+   "cuidado": "es/tts/d9e52b102a5f.m4a",
+   "patio": "es/tts/5f20048730d7.m4a",
+   "pelo": "es/tts/c47285557bef.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "caballo": "es/tts/c358182bcb72.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "contento": "es/tts/01dc0f8b2aa1.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "dientes": "es/tts/90731ad0fdcc.m4a",
    "dos": "es/tts/b496f8c2f023.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "días": "es/tts/a0c8003bbfa0.m4a",
@@ -1345,6 +1518,8 @@
    "en": "es/tts/d1aea7899263.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1360,12 +1535,15 @@
    "perro": "es/tts/87ad436e72aa.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "salir": "es/tts/e2c6bc5356b8.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "sonó": "es/tts/ef219237451f.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
    "teléfono": "es/tts/802f752ef421.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
    "veces": "es/tts/b085983711c0.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
@@ -1431,12 +1609,76 @@
    "ayons brossé": "fr/tts/6c4400581be0.m4a",
    "ayez brossé": "fr/tts/ed0b2335ca07.m4a",
    "aient brossé": "fr/tts/44f1dc1f1b8a.m4a",
+   "Ils avaient déjà brossé le chien avant de sortir.": "fr/tts/0b95ac3759eb.m4a",
+   "Alors nous brossâmes les chevaux dans la cour.": "fr/tts/c46c58b9698c.m4a",
+   "Je me brossais les cheveux quand le téléphone a sonné.": "fr/tts/c246deffd739.m4a",
+   "Elle a brossé le cheval hier.": "fr/tts/c1d352d43799.m4a",
+   "Nous nous sommes déjà brossé les dents aujourd'hui.": "fr/tts/8eeb600a3f8d.m4a",
+   "Je me brosse les dents deux fois par jour.": "fr/tts/a46772f15752.m4a",
+   "Tu es en train de brosser le chien ?": "fr/tts/1fa412ae89a9.m4a",
+   "Je vais me brosser les dents.": "fr/tts/05d7d09e522d.m4a",
+   "Je brosserai le chien tous les jours.": "fr/tts/e251f0bdae41.m4a",
+   "Est-ce que tu me brosserais les cheveux ?": "fr/tts/4b31fd436296.m4a",
+   "Nous aurions brossé le chien ce matin.": "fr/tts/5372681569d7.m4a",
+   "Je veux qu'elle se brosse les dents le soir.": "fr/tts/44e63cb919c4.m4a",
+   "J'étais content que tu aies brossé tes dents.": "fr/tts/61855a674ad8.m4a",
    "Ensuite, elle brosse ses dents soigneusement.": "fr/tts/39f7a3edef75.m4a",
+   "brossé": "fr/tts/afd546f14ec5.m4a",
+   "chevaux": "fr/tts/4d651d73fb2e.m4a",
+   "cheveux": "fr/tts/8afc55915633.m4a",
+   "cour": "fr/tts/53939239a53b.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "soigneusement": "fr/tts/d77b276bbf95.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cheval": "fr/tts/8682e5bb1b5e.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
    "dents": "fr/tts/1ba85bdd660c.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "ensuite": "fr/tts/43b23dfa9b2c.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "jours": "fr/tts/a04d8816fd4c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "par": "fr/tts/654b07c9444f.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
-   "soigneusement": "fr/tts/d77b276bbf95.m4a"
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "sortir": "fr/tts/9d7df3f28c1e.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a"
   }
  }
 }

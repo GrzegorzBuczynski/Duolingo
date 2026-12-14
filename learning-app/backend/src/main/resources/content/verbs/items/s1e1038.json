@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy wróciła, posprzątaliśmy już dom.",
+   "en": "When she came back, we had already cleaned the house.",
+   "es": "Cuando volvió, ya habíamos limpiado la casa.",
+   "fr": "Quand elle est rentrée, nous avions déjà nettoyé la maison."
+  },
+  "LIT": {
+   "pl": "Dziewczynka posprzątała stół i uśmiechnęła się.",
+   "en": "The girl cleaned the table and smiled.",
+   "es": "La niña limpió la mesa y sonrió.",
+   "fr": "La petite fille nettoya la table et sourit."
+  },
+  "IMPF": {
+   "pl": "Oni sprzątali całą klasę po lekcjach.",
+   "en": "They were cleaning the whole classroom after the lesson.",
+   "es": "Ellos limpiaban toda el aula después de la clase.",
+   "fr": "Ils nettoyaient toute la classe après le cours."
+  },
+  "PAST": {
+   "pl": "W zeszły weekend posprzątaliśmy garaż.",
+   "en": "We cleaned the garage last weekend.",
+   "es": "El fin de semana pasado limpiamos el garaje.",
+   "fr": "Le week-end dernier, nous avons nettoyé le garage."
+  },
+  "PERF": {
+   "pl": "Czy już posprzątałeś swój pokój?",
+   "en": "Have you cleaned your room yet?",
+   "es": "¿Ya has limpiado tu habitación?",
+   "fr": "Est-ce que tu as déjà nettoyé ta chambre ?"
+  },
+  "PRES": {
+   "pl": "On sprząta kuchnię w soboty.",
+   "en": "He cleans the kitchen on Saturdays.",
+   "es": "Él limpia la cocina los sábados.",
+   "fr": "Il nettoie la cuisine le samedi."
+  },
+  "CONT": {
+   "pl": "Właśnie sprzątam swój pokój.",
+   "en": "I am cleaning my room now.",
+   "es": "Estoy limpiando mi habitación ahora.",
+   "fr": "Je suis en train de nettoyer ma chambre."
+  },
+  "NEAR": {
+   "pl": "Czy zaraz posprzątacie kuchnię?",
+   "en": "Are you going to clean the kitchen soon?",
+   "es": "¿Vais a limpiar la cocina pronto?",
+   "fr": "Vous allez nettoyer la cuisine bientôt ?"
+  },
+  "FUT": {
+   "pl": "Jutro posprzątam samochód.",
+   "en": "I will clean the car tomorrow.",
+   "es": "Mañana limpiaré el coche.",
+   "fr": "Demain, je nettoierai la voiture."
+  },
+  "COND": {
+   "pl": "On posprzątałby okna, ale nie ma czasu.",
+   "en": "He would clean the windows, but he has no time.",
+   "es": "Él limpiaría las ventanas, pero no tiene tiempo.",
+   "fr": "Il nettoierait les fenêtres, mais il n'a pas le temps."
+  },
+  "COND2": {
+   "pl": "Posprzątalibyśmy ogród, gdyby nie padało.",
+   "en": "We would have cleaned the garden if it had not rained.",
+   "es": "Habríamos limpiado el jardín si no hubiera llovido.",
+   "fr": "Nous aurions nettoyé le jardin s'il n'avait pas plu."
+  },
+  "SUBJ": {
+   "pl": "Mama chce, żebyśmy posprzątali pokoje.",
+   "en": "Mum wants us to clean the rooms.",
+   "es": "Mamá quiere que limpiemos las habitaciones.",
+   "fr": "Maman veut que nous nettoyions les chambres."
+  },
+  "SUBJ2": {
+   "pl": "Mama była zadowolona, że posprzątaliście kuchnię.",
+   "en": "Mum was glad that you had cleaned the kitchen.",
+   "es": "Mamá estaba contenta de que limpiarais la cocina.",
+   "fr": "Maman était contente que vous ayez nettoyé la cuisine."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Dziewczynka posprzątała stół i uśmiechnęła się.",
+     "en": "The girl cleaned the table and smiled.",
+     "es": "La niña limpió la mesa y sonrió.",
+     "fr": "La petite fille nettoya la table et sourit."
+    },
     {
      "en": "Later, in the taxi, the driver carefully cleaned ice from the windscreen.",
      "pl": "Później, w taksówce, kierowca ostrożnie zdrapywał lód z przedniej szyby.",
@@ -430,7 +515,20 @@
    ]
   },
   "es": {
+   "IMPF": [
+    {
+     "es": "Mientras limpiaba la suciedad bajo el suelo, algo duro golpeó su mano.",
+     "pl": "Kiedy czyścił brud pod podłogą, coś twardego uderzyło go w rękę.",
+     "fr": "Pendant qu'il nettoyait la saleté sous le plancher, quelque chose de dur a frappé sa main."
+    }
+   ],
    "PAST": [
+    {
+     "pl": "Dziewczynka posprzątała stół i uśmiechnęła się.",
+     "en": "The girl cleaned the table and smiled.",
+     "es": "La niña limpió la mesa y sonrió.",
+     "fr": "La petite fille nettoya la table et sourit."
+    },
     {
      "es": "Mamá quitó con delicadeza la arena de la herida y la limpió con agua.",
      "pl": "Mama delikatnie usunęła piasek z rany i oczyściła ją wodą.",
@@ -446,6 +544,14 @@
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Czy już posprzątałeś swój pokój?",
+     "en": "Have you cleaned your room yet?",
+     "es": "¿Ya has limpiado tu habitación?",
+     "fr": "Est-ce que tu as déjà nettoyé ta chambre ?"
+    }
+   ],
    "PRES": [
     {
      "fr": "Il nettoie la cuisine puis la salle de bain.",
@@ -457,110 +563,440 @@
  },
  "glossary": {
   "en": {
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
    },
    "bathroom": {
     "pl": "łazienka",
     "es": "baño",
-    "fr": "salle de bains"
+    "fr": "salle de bain"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche, auto",
+    "fr": "voiture"
    },
    "carefully": {
-    "pl": "starannie",
-    "es": "con cuidado",
-    "fr": "soigneusement"
+    "pl": "uważnie, ostrożnie",
+    "es": "cuidadosamente, con cuidado",
+    "fr": "attentivement, soigneusement"
+   },
+   "classroom": {
+    "pl": "sala klasyczna, klasa",
+    "es": "aula",
+    "fr": "salle de classe"
+   },
+   "clean": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar",
+    "fr": "nettoyer"
    },
    "cleaned": {
-    "pl": "wyczyści",
-    "es": "limpiaba",
-    "fr": "nettoyait (de clean)"
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar",
+    "fr": "nettoyer"
+   },
+   "cleaning": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar",
+    "fr": "nettoyer"
    },
    "cleans": {
-    "pl": "sprząta",
-    "es": "limpia",
-    "fr": "nettoie"
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar",
+    "fr": "nettoyer"
    },
    "driver": {
-    "pl": "kierowca",
-    "es": "conductor",
-    "fr": "chauffeur"
+    "pl": "kierowca, szofer",
+    "es": "conductor, chófer",
+    "fr": "conducteur, chauffeur"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
+   },
+   "garage": {
+    "pl": "garaż",
+    "es": "garaje",
+    "fr": "garage"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "girl": {
+    "pl": "dziewczynka, dziewczyna",
+    "es": "niña, chica",
+    "fr": "fille"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
    "ice": {
     "pl": "lód",
     "es": "hielo",
     "fr": "glace"
    },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "kitchen": {
     "pl": "kuchnia",
     "es": "cocina",
     "fr": "cuisine"
    },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
    "later": {
     "pl": "później",
-    "es": "más tarde",
+    "es": "más tarde, después",
     "fr": "plus tard"
+   },
+   "lesson": {
+    "pl": "lekcja",
+    "es": "lección, clase",
+    "fr": "leçon, cours"
+   },
+   "mum": {
+    "pl": "mama, mamusia",
+    "es": "mamá",
+    "fr": "maman"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "no": {
+    "pl": "nie, żaden",
+    "es": "no, ningún",
+    "fr": "non, aucun"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "rained": {
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
+   },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
+   "rooms": {
+    "pl": "pokoje",
+    "es": "habitaciones",
+    "fr": "chambres"
+   },
+   "saturdays": {
+    "pl": "soboty",
+    "es": "sábados",
+    "fr": "samedis"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "smiled": {
+    "pl": "uśmiechać się, uśmiechnąć się",
+    "es": "sonreír",
+    "fr": "sourire"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "table": {
+    "pl": "stół, stolik",
+    "es": "mesa",
+    "fr": "table"
    },
    "taxi": {
     "pl": "taksówka",
     "es": "taxi",
     "fr": "taxi"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "wants": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "weekend": {
+    "pl": "weekend",
+    "es": "fin de semana",
+    "fr": "week-end"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "whole": {
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "windows": {
+    "pl": "okna",
+    "es": "ventanas",
+    "fr": "fenêtres"
+   },
    "windscreen": {
-    "pl": "przednia szyba",
+    "pl": "przednia szyba samochodu",
     "es": "parabrisas",
     "fr": "pare-brise"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
    "agua": {
     "pl": "woda",
     "fr": "eau"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "algo": {
+    "pl": "coś",
+    "fr": "quelque chose"
    },
    "arena": {
     "pl": "piasek",
     "fr": "sable"
    },
+   "aula": {
+    "pl": "sala lekcyjna, klasa",
+    "fr": "salle de classe"
+   },
+   "bajo": {
+    "pl": "pod, nisko",
+    "fr": "sous, bas"
+   },
    "baño": {
-    "pl": "łazienka",
-    "fr": "salle de bains"
+    "pl": "kąpiel, łazienka",
+    "fr": "bain, salle de bain"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "clase": {
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
    },
    "cocina": {
     "pl": "kuchnia",
     "fr": "cuisine"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "contenta": {
+    "pl": "zadowolona, zadowolony",
+    "fr": "contente, content"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "delicadeza": {
@@ -568,74 +1004,550 @@
     "fr": "délicatesse"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "duro": {
+    "pl": "twardy, ciężki",
+    "fr": "dur, difficile"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "fin": {
+    "pl": "koniec, cel",
+    "fr": "fin"
+   },
+   "garaje": {
+    "pl": "garaż",
+    "fr": "garage"
+   },
+   "golpeó": {
+    "pl": "uderzyć, bić",
+    "fr": "frapper, taper"
+   },
+   "habitaciones": {
+    "pl": "pokoje, sale",
+    "fr": "chambres, salles"
+   },
+   "habitación": {
+    "pl": "pokój",
+    "fr": "chambre"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "herida": {
     "pl": "rana",
-    "fr": "blessure"
+    "fr": "blessure, plaie"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "limpia": {
-    "pl": "czysta",
-    "fr": "propre"
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiaba": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiaban": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiado": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiamos": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiando": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiar": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiarais": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiaré": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiaría": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "limpiemos": {
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
    },
    "limpió": {
-    "pl": "oczyściła",
-    "fr": "a nettoyé"
+    "pl": "sprzątać, czyścić",
+    "fr": "nettoyer"
+   },
+   "llovido": {
+    "pl": "padać (imiesłów)",
+    "fr": "pleuvoir (participe passé)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mamá": {
     "pl": "mama",
     "fr": "maman"
    },
+   "mano": {
+    "pl": "ręka, dłoń",
+    "fr": "main"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mesa": {
+    "pl": "stół",
+    "fr": "table"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mientras": {
+    "pl": "podczas gdy, kiedy",
+    "fr": "pendant que, tandis que"
+   },
+   "niña": {
+    "pl": "dziewczynka",
+    "fr": "petite fille, fillette"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
    "quitó": {
-    "pl": "usunęła",
-    "fr": "a enlevé"
+    "pl": "ściągać, zdejmować",
+    "fr": "enlever, ôter"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "sonrió": {
+    "pl": "uśmiechać się",
+    "fr": "sourire"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "suciedad": {
+    "pl": "brud",
+    "fr": "saleté"
+   },
+   "suelo": {
+    "pl": "podłoga, ziemia",
+    "fr": "sol, plancher"
+   },
+   "sábados": {
+    "pl": "soboty",
+    "fr": "samedis"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "tiene": {
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
+   },
+   "ventanas": {
+    "pl": "okna",
+    "fr": "fenêtres"
+   },
+   "volvió": {
+    "pl": "wracać, powracać",
+    "fr": "revenir, rentrer"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
    "bain": {
-    "pl": "kąpiel",
+    "pl": "kąpiel, wanna",
     "es": "baño"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "chambre": {
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
+   },
+   "chambres": {
+    "pl": "pokoje",
+    "es": "habitaciones"
+   },
+   "classe": {
+    "pl": "klasa, lekcja",
+    "es": "clase, aula"
+   },
+   "contente": {
+    "pl": "zadowolona, zadowolony",
+    "es": "contento, satisfecho"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
    },
    "cuisine": {
     "pl": "kuchnia",
     "es": "cocina"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "dernier": {
+    "pl": "ostatni, ubiegły",
+    "es": "último"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fenêtres": {
+    "pl": "okna",
+    "es": "ventanas"
+   },
+   "fille": {
+    "pl": "córka, dziewczyna, dziewczynka",
+    "es": "hija, niña"
+   },
+   "garage": {
+    "pl": "garaż",
+    "es": "garaje"
    },
    "il": {
     "pl": "on",
     "es": "él"
    },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
+   },
+   "n'a": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "n'avait": {
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "nettoie": {
-    "pl": "sprząta, czyści",
-    "es": "limpia"
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoierai": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoierait": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoya": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoyaient": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoyer": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoyions": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nettoyé": {
+    "pl": "sprzątać, czyścić",
+    "es": "limpiar"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "plu": {
+    "pl": "padać (deszcz)",
+    "es": "llover"
    },
    "puis": {
-    "pl": "potem",
-    "es": "luego"
+    "pl": "potem, następnie",
+    "es": "luego, después"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rentrée": {
+    "pl": "wrócić do domu, wrócić",
+    "es": "volver, regresar"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
    },
    "salle": {
-    "pl": "sala",
-    "es": "sala"
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "samedi": {
+    "pl": "sobota",
+    "es": "sábado"
+   },
+   "sourit": {
+    "pl": "uśmiechać się",
+    "es": "sonreír"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "table": {
+    "pl": "stół, stolik",
+    "es": "mesa"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche, carro"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "week-end": {
+    "pl": "weekend",
+    "es": "fin de semana"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -658,23 +1570,93 @@
    "am cleaning": "en/tts/ae03cd7eb272.m4a",
    "are cleaning": "en/tts/b7bfef979fa4.m4a",
    "is cleaning": "en/tts/dc7221a41ebd.m4a",
+   "When she came back, we had already cleaned the house.": "en/tts/cbc9f9267ec3.m4a",
+   "The girl cleaned the table and smiled.": "en/tts/9407cb8868bd.m4a",
+   "They were cleaning the whole classroom after the lesson.": "en/tts/381fb96d1dc6.m4a",
+   "We cleaned the garage last weekend.": "en/tts/ab30f21aa35b.m4a",
+   "Have you cleaned your room yet?": "en/tts/61b15d80c2f6.m4a",
+   "He cleans the kitchen on Saturdays.": "en/tts/398feec487f4.m4a",
+   "I am cleaning my room now.": "en/tts/9d9ab0b8dbff.m4a",
+   "Are you going to clean the kitchen soon?": "en/tts/311d2d001ff7.m4a",
+   "I will clean the car tomorrow.": "en/tts/0b16101dbdb5.m4a",
+   "He would clean the windows, but he has no time.": "en/tts/6fb47536c8fa.m4a",
+   "We would have cleaned the garden if it had not rained.": "en/tts/57867be3a3e5.m4a",
+   "Mum wants us to clean the rooms.": "en/tts/2eebe62db8e7.m4a",
+   "Mum was glad that you had cleaned the kitchen.": "en/tts/fe4fb0be22d3.m4a",
    "Later, in the taxi, the driver carefully cleaned ice from the windscreen.": "en/tts/ffaa865502db.m4a",
    "Then he cleans the kitchen and the bathroom.": "en/tts/16eb7ccc9418.m4a",
    "bathroom": "en/tts/146a946ca92c.m4a",
+   "cleaning": "en/tts/f83ce78c6e46.m4a",
    "windscreen": "en/tts/91ae109715b0.m4a",
    "clean": "en/tts/e297f60ed692.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
    "carefully": "en/tts/a28a82fe4bd5.m4a",
+   "classroom": "en/tts/1a03464e40f0.m4a",
    "driver": "en/tts/80a2ed3d2cda.m4a",
    "from": "en/tts/7495922c08ea.m4a",
+   "garage": "en/tts/a868ad832872.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
+   "girl": "en/tts/5c7cd88f538a.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
    "ice": "en/tts/9fa88bcaa72a.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "kitchen": "en/tts/a0708424217b.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
    "later": "en/tts/7741bd1098d2.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "no": "en/tts/38526582a235.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "rained": "en/tts/417b263672bf.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "rooms": "en/tts/94abab593030.m4a",
+   "saturdays": "en/tts/98d42c356c3d.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "smiled": "en/tts/21b08e7e4665.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "table": "en/tts/c30a62b420ec.m4a",
    "taxi": "en/tts/871bc23f23f0.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "then": "en/tts/93e76da41afb.m4a"
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "weekend": "en/tts/f680fa433fa7.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "windows": "en/tts/198a69ba9202.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "había limpiado": "es/tts/18e4b30d4dc1.m4a",
@@ -741,27 +1723,97 @@
    "limpiáramos": "es/tts/33d7818f81db.m4a",
    "limpiarais": "es/tts/97a034fbfc21.m4a",
    "limpiaran": "es/tts/192ffa8c58e9.m4a",
+   "Cuando volvió, ya habíamos limpiado la casa.": "es/tts/86b522169b9e.m4a",
+   "La niña limpió la mesa y sonrió.": "es/tts/ad8a06f45395.m4a",
+   "Ellos limpiaban toda el aula después de la clase.": "es/tts/3581b01c0724.m4a",
+   "El fin de semana pasado limpiamos el garaje.": "es/tts/a00621a5f3e2.m4a",
+   "¿Ya has limpiado tu habitación?": "es/tts/7bf36421d197.m4a",
+   "Él limpia la cocina los sábados.": "es/tts/80388b50744b.m4a",
+   "Estoy limpiando mi habitación ahora.": "es/tts/00b3338a9bac.m4a",
+   "¿Vais a limpiar la cocina pronto?": "es/tts/e7d4473b0dd8.m4a",
+   "Mañana limpiaré el coche.": "es/tts/21236f014b11.m4a",
+   "Él limpiaría las ventanas, pero no tiene tiempo.": "es/tts/0689e5ec383c.m4a",
+   "Habríamos limpiado el jardín si no hubiera llovido.": "es/tts/d30caa6c0d04.m4a",
+   "Mamá quiere que limpiemos las habitaciones.": "es/tts/acd71e02d224.m4a",
+   "Mamá estaba contenta de que limpiarais la cocina.": "es/tts/139994193536.m4a",
+   "Mientras limpiaba la suciedad bajo el suelo, algo duro golpeó su mano.": "es/tts/19eb8b3ede43.m4a",
    "Mamá quitó con delicadeza la arena de la herida y la limpió con agua.": "es/tts/652ff7bb9c94.m4a",
    "Después limpia la cocina y el baño.": "es/tts/995ae1e79683.m4a",
    "delicadeza": "es/tts/cc9f71dc981b.m4a",
    "herida": "es/tts/6f555cae1dea.m4a",
+   "limpiado": "es/tts/0082322ec169.m4a",
+   "limpiando": "es/tts/57d7e4a909a1.m4a",
+   "suciedad": "es/tts/026737eb1acc.m4a",
    "limpiar": "es/tts/9076a274c514.m4a",
    "limpio": "es/tts/5955884ae642.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
    "arena": "es/tts/6b5aa86d90c1.m4a",
+   "aula": "es/tts/8bd5e3693b30.m4a",
+   "bajo": "es/tts/a572cdebb212.m4a",
    "baño": "es/tts/f5c2e7a8dc7f.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "clase": "es/tts/d399c32c62d7.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
    "cocina": "es/tts/05a15a3a07d4.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "contenta": "es/tts/b8f208d95ab9.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "duro": "es/tts/9737221b2b99.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "fin": "es/tts/fecc819718a7.m4a",
+   "garaje": "es/tts/a71d6317d826.m4a",
+   "golpeó": "es/tts/2b23e1e9d85a.m4a",
+   "habitaciones": "es/tts/bec572871e49.m4a",
+   "habitación": "es/tts/841652aa93db.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llovido": "es/tts/5970a8664e54.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "mamá": "es/tts/6869434ed2d4.m4a",
+   "mano": "es/tts/d6a3dec55a60.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mesa": "es/tts/f3b30cee4f47.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mientras": "es/tts/f5c3b8e1da89.m4a",
+   "niña": "es/tts/0f7e273570f3.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
    "quitó": "es/tts/55a93446fb41.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sonrió": "es/tts/e06c0c55b5ba.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "suelo": "es/tts/f63812d63a9a.m4a",
+   "sábados": "es/tts/4c981c98a785.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "tiene": "es/tts/82bccfd74f2c.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "ventanas": "es/tts/f8f232ee4c0e.m4a",
+   "volvió": "es/tts/ec28e032c7d7.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
-   "nettoyer": "fr/tts/a4146178bc8c.m4a",
    "avais nettoyé": "fr/tts/c0c97d81d892.m4a",
    "avait nettoyé": "fr/tts/075674ac251a.m4a",
    "avions nettoyé": "fr/tts/41a1e7a36884.m4a",
@@ -823,14 +1875,86 @@
    "ayons nettoyé": "fr/tts/780112d5ff80.m4a",
    "ayez nettoyé": "fr/tts/addb1e76fb63.m4a",
    "aient nettoyé": "fr/tts/c224a46ca849.m4a",
+   "Quand elle est rentrée, nous avions déjà nettoyé la maison.": "fr/tts/f681641dfe74.m4a",
+   "La petite fille nettoya la table et sourit.": "fr/tts/357d9dc8f338.m4a",
+   "Ils nettoyaient toute la classe après le cours.": "fr/tts/361d108b5445.m4a",
+   "Le week-end dernier, nous avons nettoyé le garage.": "fr/tts/8209a92aabbd.m4a",
+   "Est-ce que tu as déjà nettoyé ta chambre ?": "fr/tts/202445e8c63c.m4a",
+   "Il nettoie la cuisine le samedi.": "fr/tts/dc1fd3b7c227.m4a",
+   "Je suis en train de nettoyer ma chambre.": "fr/tts/c33120738f82.m4a",
+   "Vous allez nettoyer la cuisine bientôt ?": "fr/tts/20b0425a3ce1.m4a",
+   "Demain, je nettoierai la voiture.": "fr/tts/a4b9800d62b8.m4a",
+   "Il nettoierait les fenêtres, mais il n'a pas le temps.": "fr/tts/16e580c156b5.m4a",
+   "Nous aurions nettoyé le jardin s'il n'avait pas plu.": "fr/tts/966813301da8.m4a",
+   "Maman veut que nous nettoyions les chambres.": "fr/tts/ed9ea3e1c34f.m4a",
+   "Maman était contente que vous ayez nettoyé la cuisine.": "fr/tts/c66e1dd4b3a4.m4a",
    "Il nettoie la cuisine puis la salle de bain.": "fr/tts/d30f617d992f.m4a",
    "bain": "fr/tts/ee941588933d.m4a",
+   "nettoyé": "fr/tts/982af418e240.m4a",
+   "nettoyer": "fr/tts/a4146178bc8c.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "chambres": "fr/tts/3261c2364b2b.m4a",
+   "classe": "fr/tts/6ae170261741.m4a",
+   "contente": "fr/tts/f5c6cff0f09f.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
    "cuisine": "fr/tts/a72666f9fca0.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fenêtres": "fr/tts/a261e8309d51.m4a",
+   "fille": "fr/tts/904c0dd590bb.m4a",
+   "garage": "fr/tts/622447a33acc.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "n'a": "fr/tts/85a75fdc6865.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "plu": "fr/tts/fc88931e23c1.m4a",
    "puis": "fr/tts/444f793d7cdf.m4a",
-   "salle": "fr/tts/8a5302870f91.m4a"
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentrée": "fr/tts/34675f87b6e6.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "sourit": "fr/tts/592f61403594.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "week-end": "fr/tts/0b69b4de34a3.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

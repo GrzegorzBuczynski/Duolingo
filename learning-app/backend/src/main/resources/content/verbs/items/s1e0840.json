@@ -287,10 +287,25 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "Ona polubiła już wiele francuskich filmów.",
+   "en": "She had liked many French films.",
+   "fr": "Elle avait aimé bien des films français."
+  },
+  "LIT": {
+   "pl": "Król polubił wiele historii na zamku.",
+   "en": "The king liked many stories at the castle.",
+   "fr": "Le roi aima bien des histoires au château."
+  },
   "IMPF": {
    "pl": "Wy lubiliście zimę jako dzieci.",
    "en": "As children, you liked winter.",
    "fr": "Vous aimiez bien l'hiver quand vous étiez enfants."
+  },
+  "PAST": {
+   "pl": "Polubiliśmy wiele piosenek z tego albumu.",
+   "en": "We liked many songs from that album.",
+   "fr": "Nous avons aimé bien des chansons de cet album."
   },
   "PERF": {
    "pl": "My zawsze lubiliśmy nowego nauczyciela.",
@@ -316,11 +331,31 @@
    "pl": "My lubilibyśmy większy ogród.",
    "en": "We would like a bigger garden.",
    "fr": "Nous aimerions bien un plus grand jardin."
+  },
+  "COND2": {
+   "pl": "Polubiłbyś wiele japońskich potraw.",
+   "en": "You would have liked many Japanese dishes.",
+   "fr": "Tu aurais aimé bien des plats japonais."
+  },
+  "SUBJ": {
+   "pl": "Nie sądzę, żebyś lubił ten ser.",
+   "en": "I do not think you like this cheese.",
+   "fr": "Je ne pense pas que tu aimes bien ce fromage."
+  },
+  "SUBJ2": {
+   "pl": "Wątpię, żeby polubiła wiele obrazów.",
+   "en": "I doubt that she liked many paintings.",
+   "fr": "Je doute qu'elle ait aimé bien des tableaux."
   }
  },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Król polubił wiele historii na zamku.",
+     "en": "The king liked many stories at the castle.",
+     "fr": "Le roi aima bien des histoires au château."
+    },
     {
      "en": "The man liked to quote a philosopher and to simplify complicated ideas.",
      "pl": "Mężczyzna lubił cytować filozofa i upraszczać skomplikowane idee.",
@@ -360,9 +395,14 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "album": {
+    "pl": "album, płyta",
+    "es": "álbum",
+    "fr": "album"
    },
    "always": {
     "pl": "zawsze",
@@ -370,33 +410,48 @@
     "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "as": {
-    "pl": "jako",
-    "es": "como",
-    "fr": "comme"
+    "pl": "jak, gdy, ponieważ",
+    "es": "como, cuando, pues",
+    "fr": "comme, lorsque, car"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bigger": {
-    "pl": "większe",
+    "pl": "większy",
     "es": "más grande",
     "fr": "plus grand"
    },
    "cakes": {
     "pl": "ciasta",
-    "es": "pasteles",
+    "es": "pasteles, tartas",
     "fr": "gâteaux"
+   },
+   "castle": {
+    "pl": "zamek",
+    "es": "castillo",
+    "fr": "château"
+   },
+   "cheese": {
+    "pl": "ser",
+    "es": "queso",
+    "fr": "fromage"
    },
    "children": {
     "pl": "dzieci",
-    "es": "niños",
+    "es": "niños, hijos",
     "fr": "enfants"
    },
    "coffee": {
@@ -405,9 +460,24 @@
     "fr": "café"
    },
    "complicated": {
-    "pl": "skomplikowane",
-    "es": "complicada",
-    "fr": "compliqué(e)"
+    "pl": "komplikować, skomplikować",
+    "es": "complicar",
+    "fr": "compliquer"
+   },
+   "dishes": {
+    "pl": "naczynia, talerze",
+    "es": "platos, vajilla",
+    "fr": "vaisselle, plats"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "doubt": {
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda",
+    "fr": "douter, doute"
    },
    "family": {
     "pl": "rodzina",
@@ -419,10 +489,25 @@
     "es": "película",
     "fr": "film"
    },
+   "films": {
+    "pl": "filmy",
+    "es": "películas",
+    "fr": "films"
+   },
    "flat": {
-    "pl": "mieszkanie",
-    "es": "piso",
-    "fr": "appartement"
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
+   "french": {
+    "pl": "francuski (język)",
+    "es": "francés (idioma)",
+    "fr": "français (langue)"
+   },
+   "from": {
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "garden": {
     "pl": "ogród",
@@ -430,14 +515,19 @@
     "fr": "jardin"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "i": {
     "pl": "ja",
@@ -445,39 +535,51 @@
     "fr": "je"
    },
    "ideas": {
-    "pl": "pomysły",
+    "pl": "pomysły, idee",
     "es": "ideas",
     "fr": "idées"
    },
+   "japanese": {
+    "pl": "japoński",
+    "es": "japonés",
+    "fr": "japonais"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
    "like": {
-    "pl": "jak",
-    "es": "como",
-    "fr": "comme"
+    "pl": "lubić",
+    "fr": "aimer bien"
    },
    "liked": {
-    "pl": "lubiła",
-    "es": "gustaba",
-    "fr": "aimait"
+    "pl": "lubić",
+    "fr": "aimer bien"
    },
    "likes": {
-    "pl": "lubi",
-    "es": "le gusta",
-    "fr": "aime"
+    "pl": "lubić",
+    "fr": "aimer bien"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
+   "many": {
+    "pl": "wiele, wielu",
+    "es": "muchos, muchas",
+    "fr": "beaucoup de, nombreux"
+   },
    "much": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "es": "mucho",
-    "fr": "beaucoup"
+    "fr": "beaucoup, tant"
    },
    "music": {
     "pl": "muzyka",
@@ -485,14 +587,24 @@
     "fr": "musique"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "new": {
     "pl": "nowy",
     "es": "nuevo",
     "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "paintings": {
+    "pl": "obrazy, malarstwo",
+    "es": "cuadros, pinturas",
+    "fr": "tableaux, peintures"
    },
    "philosopher": {
     "pl": "filozof",
@@ -519,10 +631,20 @@
     "es": "hermana",
     "fr": "sœur"
    },
+   "songs": {
+    "pl": "piosenki, pieśni",
+    "es": "canciones",
+    "fr": "chansons"
+   },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "stories": {
+    "pl": "historie, opowiadania",
+    "es": "historias, cuentos",
+    "fr": "histoires"
    },
    "sugar": {
     "pl": "cukier",
@@ -530,24 +652,34 @@
     "fr": "sucre"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "think": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "vase": {
     "pl": "wazon",
@@ -565,9 +697,9 @@
     "fr": "nous"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "winter": {
     "pl": "zima",
@@ -580,77 +712,169 @@
     "fr": "sans"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "fr": {
+   "aima": {
+    "pl": "lubić (aimer bien)"
+   },
+   "aimer": {
+    "pl": "lubić (aimer bien)"
+   },
+   "aimerions": {
+    "pl": "lubić (aimer bien)"
+   },
+   "aimes": {
+    "pl": "lubić (aimer bien)"
+   },
+   "aimiez": {
+    "pl": "lubić (aimer bien)"
+   },
    "aimé": {
-    "pl": "lubiany; kochany",
-    "es": "querido"
+    "pl": "lubić (aimer bien)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "album": {
+    "pl": "album, płyta",
+    "es": "álbum"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aurais": {
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "café": {
-    "pl": "kawa",
+    "pl": "kawa, kawiarnia",
     "es": "café"
    },
    "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cet": {
     "pl": "ten",
     "es": "este"
    },
+   "chansons": {
+    "pl": "piosenki, pieśni",
+    "es": "canciones"
+   },
+   "château": {
+    "pl": "zamek",
+    "es": "castillo"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "doute": {
+    "pl": "wątpić, wątpliwość",
+    "es": "dudar, duda"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
    "enfants": {
     "pl": "dzieci",
-    "es": "niños"
+    "es": "niños, hijos"
    },
    "film": {
     "pl": "film",
     "es": "película"
    },
+   "films": {
+    "pl": "filmy",
+    "es": "películas"
+   },
+   "français": {
+    "pl": "francuski",
+    "es": "francés"
+   },
+   "fromage": {
+    "pl": "ser",
+    "es": "queso"
+   },
    "grand": {
-    "pl": "duży",
-    "es": "grande"
+    "pl": "wielki, duży",
+    "es": "grande, gran"
    },
    "gâteaux": {
     "pl": "ciasta",
-    "es": "pasteles"
+    "es": "pasteles, tortas"
+   },
+   "histoires": {
+    "pl": "historie, opowiadania",
+    "es": "historias, cuentos"
    },
    "j'aime": {
-    "pl": "lubię",
-    "es": "me gusta"
+    "pl": "lubić (aimer bien)"
+   },
+   "j'aimerai": {
+    "pl": "lubić (aimer bien)"
+   },
+   "japonais": {
+    "pl": "japoński",
+    "es": "japonés"
    },
    "jardin": {
     "pl": "ogród",
     "es": "jardín"
    },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
    "l'hiver": {
     "pl": "zima",
-    "es": "el invierno"
+    "es": "invierno"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
@@ -660,17 +884,41 @@
     "pl": "nowy",
     "es": "nuevo"
    },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pense": {
+    "pl": "myśleć",
+    "es": "pensar"
+   },
+   "plats": {
+    "pl": "dania, potrawy",
+    "es": "platos"
+   },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
    },
    "sans": {
     "pl": "bez",
@@ -680,12 +928,16 @@
     "pl": "cukier",
     "es": "azúcar"
    },
+   "tableaux": {
+    "pl": "obrazy, tablice",
+    "es": "cuadros"
+   },
    "tes": {
     "pl": "twoje",
     "es": "tus"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tu": {
@@ -693,12 +945,20 @@
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "étiez": {
+    "pl": "być",
+    "es": "ser, estar"
    }
   }
  },
@@ -715,7 +975,18 @@
    "will like": "en/tts/b2e5f802ca6d.m4a",
    "would like": "en/tts/3a54811774d5.m4a",
    "would have liked": "en/tts/1984471e30b2.m4a",
+   "She had liked many French films.": "en/tts/99c4aac851f2.m4a",
+   "The king liked many stories at the castle.": "en/tts/8e7cf9536ff7.m4a",
+   "As children, you liked winter.": "en/tts/576594235453.m4a",
+   "We liked many songs from that album.": "en/tts/a33ab64e3ab4.m4a",
+   "We have always liked the new teacher.": "en/tts/90bb24707ce3.m4a",
    "I like coffee without sugar.": "en/tts/15509c8cc80c.m4a",
+   "You are going to like this film soon.": "en/tts/fd9266e080fa.m4a",
+   "I will always like your cakes.": "en/tts/fe064fc71d38.m4a",
+   "We would like a bigger garden.": "en/tts/c7826ae3fb20.m4a",
+   "You would have liked many Japanese dishes.": "en/tts/6d4b7f217224.m4a",
+   "I do not think you like this cheese.": "en/tts/1138428015ea.m4a",
+   "I doubt that she liked many paintings.": "en/tts/74e4c24b16fa.m4a",
    "The man liked to quote a philosopher and to simplify complicated ideas.": "en/tts/0170650fa1e9.m4a",
    "My sister likes music.": "en/tts/f1c9708a9e61.m4a",
    "I like my family a lot!": "en/tts/840f64b609c9.m4a",
@@ -723,44 +994,59 @@
    "She likes the vase very much.": "en/tts/bbeeb24ce565.m4a",
    "complicated": "en/tts/c8929dab55ce.m4a",
    "ideas": "en/tts/9efe161800ed.m4a",
+   "japanese": "en/tts/35bd814d50da.m4a",
+   "paintings": "en/tts/4d347f155b76.m4a",
    "philosopher": "en/tts/67a56f621d0e.m4a",
    "quote": "en/tts/ad4a9c8dded8.m4a",
    "simplify": "en/tts/ba98c77967fd.m4a",
-   "As children, you liked winter.": "en/tts/576594235453.m4a",
-   "We have always liked the new teacher.": "en/tts/90bb24707ce3.m4a",
-   "You are going to like this film soon.": "en/tts/fd9266e080fa.m4a",
-   "I will always like your cakes.": "en/tts/fe064fc71d38.m4a",
-   "We would like a bigger garden.": "en/tts/c7826ae3fb20.m4a",
    "liked": "en/tts/54f5f2881d4c.m4a",
    "like": "en/tts/5d1abfa968c9.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "album": "en/tts/ac43801d9949.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "as": "en/tts/19f5483ac769.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
    "bigger": "en/tts/c307bcd8e764.m4a",
    "cakes": "en/tts/67e2ff5389cd.m4a",
+   "castle": "en/tts/4d0c63878619.m4a",
+   "cheese": "en/tts/5bc3126c8f98.m4a",
    "children": "en/tts/2f44d8409353.m4a",
    "coffee": "en/tts/4d8a5f9d49c7.m4a",
+   "dishes": "en/tts/6551930eba6a.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "doubt": "en/tts/5cf7d7806ae9.m4a",
    "family": "en/tts/12c072c2c9a5.m4a",
    "film": "en/tts/03ae1164025b.m4a",
+   "films": "en/tts/a1244986fbe2.m4a",
    "flat": "en/tts/9bcd2310b5bf.m4a",
+   "french": "en/tts/51c236183cce.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
    "garden": "en/tts/77ab264938dd.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "king": "en/tts/bcd10cd93ca0.m4a",
    "lot": "en/tts/11f1060eabb1.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
+   "many": "en/tts/d20722091198.m4a",
    "much": "en/tts/1525392035fc.m4a",
    "music": "en/tts/6b00f4ef444f.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "new": "en/tts/e46a6c60c331.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "sister": "en/tts/86c533782a5b.m4a",
+   "songs": "en/tts/e24e45d58003.m4a",
    "soon": "en/tts/635aee2e4e0e.m4a",
+   "stories": "en/tts/54e061b5e7b1.m4a",
    "sugar": "en/tts/ab4865f21e49.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "think": "en/tts/b7d855abcb4e.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "vase": "en/tts/1b4cffe60f16.m4a",
@@ -835,7 +1121,79 @@
    "ait aimé bien": "fr/tts/8661e041b052.m4a",
    "ayons aimé bien": "fr/tts/fc2e5ee42d0b.m4a",
    "ayez aimé bien": "fr/tts/f0480742f54d.m4a",
-   "aient aimé bien": "fr/tts/627904c8a2f3.m4a"
+   "aient aimé bien": "fr/tts/627904c8a2f3.m4a",
+   "Elle avait aimé bien des films français.": "fr/tts/e783372e6d5e.m4a",
+   "Le roi aima bien des histoires au château.": "fr/tts/dbd08fc089b1.m4a",
+   "Vous aimiez bien l'hiver quand vous étiez enfants.": "fr/tts/145abaeab35a.m4a",
+   "Nous avons aimé bien des chansons de cet album.": "fr/tts/d6e1e424be4d.m4a",
+   "Nous avons toujours bien aimé le nouveau professeur.": "fr/tts/6c9c9281c5a9.m4a",
+   "J'aime bien le café sans sucre.": "fr/tts/37b879861bbb.m4a",
+   "Tu vas bientôt aimer bien ce film.": "fr/tts/4ac8a1813e80.m4a",
+   "J'aimerai toujours bien tes gâteaux.": "fr/tts/e4806f1b57b9.m4a",
+   "Nous aimerions bien un plus grand jardin.": "fr/tts/885faf101520.m4a",
+   "Tu aurais aimé bien des plats japonais.": "fr/tts/e3cc73bc4607.m4a",
+   "Je ne pense pas que tu aimes bien ce fromage.": "fr/tts/771806b1c4d0.m4a",
+   "Je doute qu'elle ait aimé bien des tableaux.": "fr/tts/3c9506d5413e.m4a",
+   "aima": "fr/tts/6f79052042aa.m4a",
+   "aimer": "fr/tts/d5f0483b3d7f.m4a",
+   "aimerions": "fr/tts/8207104afb7d.m4a",
+   "aimes": "fr/tts/5273ab2bfcd2.m4a",
+   "aimiez": "fr/tts/30d6c74560c6.m4a",
+   "histoires": "fr/tts/64aee333020a.m4a",
+   "j'aime": "fr/tts/93d767d47310.m4a",
+   "j'aimerai": "fr/tts/a15ca77dffa8.m4a",
+   "japonais": "fr/tts/136c230e1fea.m4a",
+   "plats": "fr/tts/2401ec4afa60.m4a",
+   "aimé": "fr/tts/f9b0e0537606.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "album": "fr/tts/c4df47d08445.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "chansons": "fr/tts/df100510e722.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "doute": "fr/tts/0a3968099433.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "enfants": "fr/tts/57bd1a3682a2.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "films": "fr/tts/3ce98cd1b90a.m4a",
+   "français": "fr/tts/48d140297e3f.m4a",
+   "fromage": "fr/tts/c5ab78023d69.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "gâteaux": "fr/tts/16540f79ec61.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'hiver": "fr/tts/bc96f05d1221.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pense": "fr/tts/1067ce8a4838.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "sucre": "fr/tts/1254baad6fd5.m4a",
+   "tableaux": "fr/tts/6362bc391ca9.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "étiez": "fr/tts/2bd088490269.m4a"
   }
  }
 }

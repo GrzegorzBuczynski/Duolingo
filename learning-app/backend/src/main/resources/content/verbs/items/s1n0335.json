@@ -410,11 +410,29 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "On podziękował mi przed wyjściem z domu.",
+   "en": "He had thanked me before he left home.",
+   "es": "Me había agradecido antes de salir de casa.",
+   "fr": "Il m'avait remercié avant de partir de la maison."
+  },
   "LIT": {
    "pl": "Księżniczka podziękowała dzielnemu rycerzowi.",
    "en": "The princess thanked the brave knight.",
    "es": "La princesa agradeció al valiente caballero.",
    "fr": "La princesse remercia le vaillant chevalier."
+  },
+  "IMPF": {
+   "pl": "Dziękowaliśmy babci za obiad.",
+   "en": "We were thanking our grandmother for the dinner.",
+   "es": "Agradecíamos a la abuela la cena.",
+   "fr": "Nous remerciions la grand-mère pour le dîner."
+  },
+  "PAST": {
+   "pl": "Podziękowałem ci wczoraj za książkę.",
+   "en": "I thanked you yesterday for the book.",
+   "es": "Te agradecí ayer el libro.",
+   "fr": "Je t'ai remercié hier pour le livre."
   },
   "PERF": {
    "pl": "Oni już podziękowali nam wszystkim.",
@@ -592,14 +610,14 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -612,34 +630,44 @@
     "fr": "toujours"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
    },
    "brave": {
-    "pl": "odważny",
-    "es": "valiente",
-    "fr": "courageux"
+    "pl": "odważny, dzielny",
+    "es": "valiente, bravo",
+    "fr": "brave, courageux"
    },
    "captain": {
     "pl": "kapitan",
@@ -651,15 +679,20 @@
     "es": "café",
     "fr": "café"
    },
+   "dinner": {
+    "pl": "obiad, kolacja",
+    "es": "cena",
+    "fr": "dîner"
+   },
    "driver": {
-    "pl": "kierowca",
-    "es": "conductor",
-    "fr": "chauffeur"
+    "pl": "kierowca, szofer",
+    "es": "conductor, chófer",
+    "fr": "conducteur, chauffeur"
    },
    "everyone": {
-    "pl": "wszyscy",
-    "es": "todos",
-    "fr": "tout le monde"
+    "pl": "wszyscy, każdy",
+    "es": "todos, cada uno",
+    "fr": "tout le monde, chacun"
    },
    "everything": {
     "pl": "wszystko",
@@ -667,34 +700,44 @@
     "fr": "tout"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "front": {
-    "pl": "przed (in front of)",
-    "es": "principal",
-    "fr": "devant (in front of)"
+    "pl": "przód, przed",
+    "es": "frente, delante de",
+    "fr": "devant, face"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "grandmother": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "grand-mère"
    },
    "great": {
-    "pl": "wielki",
-    "es": "gran",
-    "fr": "grande"
+    "pl": "wielki, świetny",
+    "es": "gran, estupendo",
+    "fr": "grand, génial"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "happy": {
-    "pl": "szczęśliwa",
+    "pl": "szczęśliwy",
     "es": "feliz",
     "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -707,24 +750,34 @@
     "fr": "cœur"
    },
    "help": {
-    "pl": "pomóc",
-    "es": "ayudar",
-    "fr": "aider"
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "home": {
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
+   },
+   "hosts": {
+    "pl": "gospodarze, gospodarze (gospodarz)",
+    "es": "anfitriones",
+    "fr": "hôtes"
    },
    "i": {
     "pl": "ja",
@@ -732,24 +785,24 @@
     "fr": "je"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "joy": {
     "pl": "radość",
@@ -761,10 +814,25 @@
     "es": "Julie (nombre)",
     "fr": "Julie (prénom)"
    },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
    "lady": {
-    "pl": "pani",
-    "es": "señora",
-    "fr": "dame"
+    "pl": "pani, dama",
+    "es": "señora, dama",
+    "fr": "dame, madame"
+   },
+   "left": {
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "neighbor": {
     "pl": "sąsiad",
@@ -777,19 +845,24 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "offered": {
-    "pl": "zaproponował",
-    "es": "ofreció",
-    "fr": "a proposé"
+    "pl": "oferować, zaproponować",
+    "es": "ofrecer",
+    "fr": "offrir, proposer"
+   },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "party": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie",
     "es": "fiesta",
-    "fr": "fête"
+    "fr": "fête, soirée"
    },
    "person": {
     "pl": "osoba",
@@ -812,9 +885,9 @@
     "fr": "Samuel (prénom)"
    },
    "says": {
-    "pl": "mówi",
-    "es": "dice",
-    "fr": "dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "she": {
     "pl": "ona",
@@ -822,49 +895,49 @@
     "fr": "elle"
    },
    "smile": {
-    "pl": "uśmiech",
-    "es": "sonrisa",
+    "pl": "uśmiech, uśmiechać się",
+    "es": "sonrisa, sonreír",
     "fr": "sourire"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "thank": {
-    "pl": "podziękować",
+    "pl": "dziękować",
     "es": "agradecer",
     "fr": "remercier"
    },
    "thanked": {
-    "pl": "podziękował",
-    "es": "agradeció",
-    "fr": "a remercié"
+    "pl": "dziękować",
+    "es": "agradecer",
+    "fr": "remercier"
    },
    "thanking": {
-    "pl": "podziękował (dziękować)",
-    "es": "dar las gracias (agradecer)",
-    "fr": "le remercier (remercier)"
+    "pl": "dziękować",
+    "es": "agradecer",
+    "fr": "remercier"
    },
    "thanks": {
-    "pl": "dziękuje",
-    "es": "agradece",
-    "fr": "remercie"
+    "pl": "dziękować",
+    "es": "agradecer",
+    "fr": "remercier"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "thousand": {
     "pl": "tysiąc",
@@ -872,14 +945,14 @@
     "fr": "mille"
    },
    "times": {
-    "pl": "razy",
+    "pl": "razy, czasy",
     "es": "veces",
     "fr": "fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -887,34 +960,39 @@
     "fr": "demain"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
     "es": "nosotros",
     "fr": "nous"
    },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -922,56 +1000,96 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
    },
    "agradece": {
-    "pl": "dziękuje",
-    "fr": "remercie"
+    "pl": "dziękować",
+    "fr": "remercier"
    },
    "agradecer": {
-    "pl": "podziękować",
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradeceré": {
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradecerían": {
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradeces": {
+    "pl": "dziękować",
     "fr": "remercier"
    },
    "agradecido": {
-    "pl": "wdzięczny",
-    "fr": "reconnaissant"
+    "pl": "dziękować",
+    "fr": "remercier"
    },
    "agradeciendo": {
-    "pl": "dziękując",
-    "fr": "remerciant"
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradeciera": {
+    "pl": "dziękować",
+    "fr": "remercier"
    },
    "agradeció": {
-    "pl": "podziękował",
-    "fr": "remercia"
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradecí": {
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradecíamos": {
+    "pl": "dziękować",
+    "fr": "remercier"
+   },
+   "agradezcas": {
+    "pl": "dziękować",
+    "fr": "remercier"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "alegría": {
-    "pl": "radość",
-    "fr": "joie"
+    "pl": "radość, radośnie",
+    "fr": "joie, avec joie"
    },
    "amable": {
-    "pl": "miły",
-    "fr": "gentil"
+    "pl": "uprzejmy, miły",
+    "fr": "gentil, aimable"
    },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
+   },
+   "anfitriones": {
+    "pl": "gospodarze, gospodarze (przyjęcia)",
+    "fr": "hôtes"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -982,112 +1100,140 @@
     "fr": "aide"
    },
    "caballero": {
-    "pl": "dżentelmen",
-    "fr": "gentleman"
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cena": {
+    "pl": "kolacja, obiad",
+    "fr": "dîner, souper"
    },
    "científico": {
-    "pl": "naukowiec",
+    "pl": "naukowiec, naukowy",
     "fr": "scientifique"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "conductor": {
     "pl": "kierowca",
-    "fr": "chauffeur"
+    "fr": "conducteur"
    },
    "contenta": {
-    "pl": "zadowolona",
-    "fr": "contente"
+    "pl": "zadowolona, zadowolony",
+    "fr": "contente, content"
    },
    "corazón": {
     "pl": "serce",
     "fr": "cœur"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "formulario": {
     "pl": "formularz",
     "fr": "formulaire"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hugo": {
     "pl": "Hugo (imię)",
     "fr": "Hugo (prénom)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "leo": {
-    "pl": "Leo (imię)",
-    "fr": "Leo (prénom)"
+    "pl": "czytać, przeczytać",
+    "fr": "lire"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
    },
    "llena": {
-    "pl": "pełna",
-    "fr": "pleine"
+    "pl": "pełna, napełniona",
+    "fr": "pleine, remplie"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "mucha": {
-    "pl": "dużo",
-    "fr": "beaucoup de"
+    "pl": "dużo, wiele",
+    "fr": "beaucoup (mucho)"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
    },
    "personalmente": {
     "pl": "osobiście",
@@ -1098,76 +1244,84 @@
     "fr": "princesse"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "responde": {
-    "pl": "odpowiada",
-    "fr": "répond"
+    "pl": "odpowiadać",
+    "fr": "répondre"
+   },
+   "salir": {
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
    },
    "samuel": {
     "pl": "Samuel (imię)",
     "fr": "Samuel (prénom)"
    },
    "señora": {
-    "pl": "pani",
-    "fr": "dame"
+    "pl": "pani, kobieta",
+    "fr": "dame, madame"
    },
    "siempre": {
     "pl": "zawsze",
     "fr": "toujours"
    },
    "sonríe": {
-    "pl": "uśmiecha się",
-    "fr": "sourit"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "tus": {
-    "pl": "swoje",
+    "pl": "twoje",
     "fr": "tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "valiente": {
-    "pl": "odważny",
-    "fr": "courageux"
+    "pl": "odważny, dzielny",
+    "fr": "courageux, vaillant"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "zoe": {
     "pl": "Zoe (imię)",
@@ -1175,28 +1329,32 @@
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "ami": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "es": "amigo"
    },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
    },
    "café": {
-    "pl": "kawa",
+    "pl": "kawa, kawiarnia",
     "es": "café"
    },
    "capitaine": {
@@ -1204,16 +1362,24 @@
     "es": "capitán"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chauffeur": {
-    "pl": "kierowca",
-    "es": "conductor"
+    "pl": "kierowca, szofer",
+    "es": "conductor, chófer"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
    },
    "contente": {
-    "pl": "zadowolona",
-    "es": "contenta"
+    "pl": "zadowolona, zadowolony",
+    "es": "contento, satisfecho"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
    },
    "demain": {
     "pl": "jutro",
@@ -1221,34 +1387,38 @@
    },
    "devant": {
     "pl": "przed",
-    "es": "delante de"
+    "es": "delante de, ante"
    },
    "dès": {
-    "pl": "już od",
-    "es": "desde"
+    "pl": "od, już (dès que - jak tylko)",
+    "es": "desde, ya (dès que - en cuanto)"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
+   },
+   "dîner": {
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
    },
    "formulaire": {
@@ -1256,12 +1426,16 @@
     "es": "formulario"
    },
    "fête": {
-    "pl": "impreza",
+    "pl": "impreza, święto",
     "es": "fiesta"
    },
    "gentil": {
-    "pl": "miły",
-    "es": "amable"
+    "pl": "miły, uprzejmy",
+    "es": "amable, simpático"
+   },
+   "grand-mère": {
+    "pl": "babcia",
+    "es": "abuela"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1272,8 +1446,8 @@
     "es": "Hugo (nombre)"
    },
    "hôtes": {
-    "pl": "gości",
-    "es": "huéspedes"
+    "pl": "gospodarze, goście",
+    "es": "anfitriones, huéspedes"
    },
    "il": {
     "pl": "on",
@@ -1284,7 +1458,7 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "je": {
@@ -1296,35 +1470,47 @@
     "es": "Julie (nombre)"
    },
    "l'a": {
-    "pl": "ją (zaimek + avoir)",
-    "es": "la (pronombre + avoir)"
+    "pl": "mieć (on/ona) + go/ją",
+    "es": "haber (él/ella) + lo/la"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "leo": {
     "pl": "Leo (imię)",
     "es": "Leo (nombre)"
    },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
+   },
    "longtemps": {
     "pl": "długo",
-    "es": "mucho tiempo"
+    "es": "mucho tiempo, largo"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "m'avait": {
+    "pl": "mieć (mnie)",
+    "es": "tener (me)"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
    },
    "mille": {
     "pl": "tysiąc",
     "es": "mil"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "nous": {
@@ -1332,31 +1518,35 @@
     "es": "nosotros"
    },
    "offert": {
-    "pl": "postawiła (kawę)",
-    "es": "regalado"
+    "pl": "ofiarować, podarować",
+    "es": "ofrecer, regalar"
    },
    "ont": {
-    "pl": "mają (czasownik pomocniczy)",
-    "es": "han (auxiliar avoir)"
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "partir": {
+    "pl": "od (à partir de - od)",
+    "es": "desde (a partir de - desde)"
    },
    "personne": {
-    "pl": "nikt",
-    "es": "nadie"
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
    },
    "pierre": {
     "pl": "kamień",
     "es": "piedra"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "princesse": {
     "pl": "księżniczka",
     "es": "princesa"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "qu'il": {
@@ -1364,47 +1554,75 @@
     "es": "que él"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "remercia": {
-    "pl": "podziękował",
-    "es": "agradeció"
+    "pl": "dziękować",
+    "es": "agradecer"
    },
    "remercie": {
-    "pl": "dziękuje",
-    "es": "agradece"
+    "pl": "dziękować",
+    "es": "agradecer"
    },
    "remercier": {
-    "pl": "podziękować",
+    "pl": "dziękować",
+    "es": "agradecer"
+   },
+   "remercierai": {
+    "pl": "dziękować",
+    "es": "agradecer"
+   },
+   "remercieraient": {
+    "pl": "dziękować",
+    "es": "agradecer"
+   },
+   "remercies": {
+    "pl": "dziękować",
+    "es": "agradecer"
+   },
+   "remerciions": {
+    "pl": "dziękować",
     "es": "agradecer"
    },
    "remercié": {
-    "pl": "podziękował",
-    "es": "agradeció"
+    "pl": "dziękować",
+    "es": "agradecer"
+   },
+   "remerciés": {
+    "pl": "dziękować",
+    "es": "agradecer"
    },
    "remplit": {
-    "pl": "wypełnia",
-    "es": "llena"
+    "pl": "wypełniać, wypełnić",
+    "es": "rellenar, llenar"
    },
    "répond": {
-    "pl": "odpowiada",
-    "es": "responde"
+    "pl": "odpowiadać, odpisać",
+    "es": "responder, contestar"
    },
    "scientifique": {
-    "pl": "naukowej",
-    "es": "científica"
+    "pl": "naukowiec, naukowy",
+    "es": "científico, científica"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sourit": {
-    "pl": "uśmiecha się",
-    "es": "sonríe"
+    "pl": "uśmiechać się",
+    "es": "sonreír"
+   },
+   "t'ai": {
+    "pl": "mieć (ja) tobie",
+    "es": "haber (yo) te"
+   },
+   "t'aurions": {
+    "pl": "mieć (my) + tobie",
+    "es": "haber (nosotros) + te"
    },
    "te": {
-    "pl": "się",
+    "pl": "cię, tobie",
     "es": "te"
    },
    "tes": {
@@ -1412,48 +1630,56 @@
     "es": "tus"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vaillant": {
+    "pl": "waleczny, dzielny",
+    "es": "valiente"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "voisine": {
     "pl": "sąsiadka",
     "es": "vecina"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "zoe": {
     "pl": "Zoe (imię)",
     "es": "Zoe (nombre)"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1476,6 +1702,19 @@
    "am thanking": "en/tts/7a3db02bfd12.m4a",
    "are thanking": "en/tts/88750e6a314b.m4a",
    "is thanking": "en/tts/a78af750a71c.m4a",
+   "He had thanked me before he left home.": "en/tts/392260b51191.m4a",
+   "The princess thanked the brave knight.": "en/tts/78344932243f.m4a",
+   "We were thanking our grandmother for the dinner.": "en/tts/a2302cc2ef74.m4a",
+   "I thanked you yesterday for the book.": "en/tts/494f99f7a403.m4a",
+   "They have already thanked us all.": "en/tts/7b51df099fcf.m4a",
+   "You always thank the driver.": "en/tts/142b0f708f70.m4a",
+   "I am thanking the teacher for his help now.": "en/tts/991862790320.m4a",
+   "You are going to thank your hosts.": "en/tts/fec8e906b7b0.m4a",
+   "I will thank you in person tomorrow.": "en/tts/4082e6c08906.m4a",
+   "They would thank you for everything.": "en/tts/635bbf55c479.m4a",
+   "We would have thanked you yesterday.": "en/tts/88a5aa1f50c5.m4a",
+   "It is important that you thank your teacher.": "en/tts/5b40fdbc8cbe.m4a",
+   "She was happy that he thanked the teacher.": "en/tts/13797d976304.m4a",
    "Pierre thanked his neighbor for her help.": "en/tts/36051dc35c97.m4a",
    "At the party, the captain thanked him in front of everyone.": "en/tts/c63692436ebd.m4a",
    "Julie thanked him a thousand times and offered him a coffee.": "en/tts/b2c9ed6037a7.m4a",
@@ -1486,6 +1725,7 @@
    "driver": "en/tts/80a2ed3d2cda.m4a",
    "great": "en/tts/5c9a2d7b4b37.m4a",
    "heart": "en/tts/6159980d0e3d.m4a",
+   "hosts": "en/tts/12e706d43f82.m4a",
    "julie": "en/tts/c2ee36c032aa.m4a",
    "offered": "en/tts/f2a61dc31ff2.m4a",
    "person": "en/tts/a4b02db55d1c.m4a",
@@ -1493,16 +1733,6 @@
    "princess": "en/tts/0a39c13b13d9.m4a",
    "samuel": "en/tts/b60749f30a6c.m4a",
    "thanking": "en/tts/3c99a9e5f7d2.m4a",
-   "The princess thanked the brave knight.": "en/tts/78344932243f.m4a",
-   "They have already thanked us all.": "en/tts/7b51df099fcf.m4a",
-   "You always thank the driver.": "en/tts/142b0f708f70.m4a",
-   "I am thanking the teacher for his help now.": "en/tts/991862790320.m4a",
-   "You are going to thank your hosts.": "en/tts/fec8e906b7b0.m4a",
-   "I will thank you in person tomorrow.": "en/tts/4082e6c08906.m4a",
-   "They would thank you for everything.": "en/tts/635bbf55c479.m4a",
-   "We would have thanked you yesterday.": "en/tts/88a5aa1f50c5.m4a",
-   "It is important that you thank your teacher.": "en/tts/5b40fdbc8cbe.m4a",
-   "She was happy that he thanked the teacher.": "en/tts/13797d976304.m4a",
    "thanks": "en/tts/b2f685e51b36.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
@@ -1512,13 +1742,18 @@
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "book": "en/tts/a63977104f80.m4a",
    "coffee": "en/tts/4d8a5f9d49c7.m4a",
+   "dinner": "en/tts/28ea5a5d8e1a.m4a",
    "everyone": "en/tts/78ad997072a0.m4a",
    "everything": "en/tts/55db578ae716.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "front": "en/tts/3e36d518a8ed.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "grandmother": "en/tts/88f74dfe38c0.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
    "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -1526,16 +1761,21 @@
    "her": "en/tts/02a7eba1daa9.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "important": "en/tts/afeece58ebc5.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "joy": "en/tts/975aa199327b.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
    "lady": "en/tts/2be33b8d6faf.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
    "neighbor": "en/tts/c4edda00f049.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
    "party": "en/tts/b35ca02f5e94.m4a",
    "says": "en/tts/ddb969a81980.m4a",
    "she": "en/tts/ba88166c0592.m4a",
@@ -1551,6 +1791,7 @@
    "us": "en/tts/fcfcd1e631e6.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
    "would": "en/tts/006058baabf0.m4a",
@@ -1559,7 +1800,6 @@
    "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
-   "agradecer": "es/tts/f1f4626faee6.m4a",
    "había agradecido": "es/tts/000eeff47a7b.m4a",
    "habías agradecido": "es/tts/afe7f4ac90bb.m4a",
    "habíamos agradecido": "es/tts/afc56800d1a7.m4a",
@@ -1626,26 +1866,10 @@
    "agradeciéramos": "es/tts/c89d8eca9713.m4a",
    "agradecierais": "es/tts/4c1b6c84619f.m4a",
    "agradecieran": "es/tts/317f772e708a.m4a",
-   "Leo sonríe y agradece a su amable amigo.": "es/tts/3c103b9cefee.m4a",
-   "Él llena un formulario y le agradece mucho a Zoe.": "es/tts/382e9cf34f5d.m4a",
-   "Samuel agradece a la señora con mucha alegría en el corazón.": "es/tts/f1e90348dac7.m4a",
-   "El científico responde durante mucho tiempo y agradece a Hugo.": "es/tts/0982f550a233.m4a",
-   "agradecido": "es/tts/2c646f38c896.m4a",
-   "agradeciendo": "es/tts/0f60de7a615a.m4a",
-   "alegría": "es/tts/af5c805f593f.m4a",
-   "científico": "es/tts/ad664dcf53ef.m4a",
-   "conductor": "es/tts/70de5887cf35.m4a",
-   "contenta": "es/tts/b8f208d95ab9.m4a",
-   "corazón": "es/tts/49591099f259.m4a",
-   "formulario": "es/tts/1e9b07c20c56.m4a",
-   "hugo": "es/tts/4ce4eb2d04c6.m4a",
-   "leo": "es/tts/95f513003952.m4a",
-   "llena": "es/tts/078513cfb15a.m4a",
-   "personalmente": "es/tts/a9525c578415.m4a",
-   "princesa": "es/tts/d925838cc49a.m4a",
-   "responde": "es/tts/f37b12696dbd.m4a",
-   "samuel": "es/tts/a2a3479c2ecc.m4a",
+   "Me había agradecido antes de salir de casa.": "es/tts/f66c131e2d07.m4a",
    "La princesa agradeció al valiente caballero.": "es/tts/eb7ad92986b3.m4a",
+   "Agradecíamos a la abuela la cena.": "es/tts/2d945bfb07a2.m4a",
+   "Te agradecí ayer el libro.": "es/tts/c43d165ba915.m4a",
    "Ellos ya nos han agradecido a todos.": "es/tts/a81023652ba8.m4a",
    "Siempre agradeces al conductor.": "es/tts/0805712837ea.m4a",
    "Estoy agradeciendo al profesor su ayuda.": "es/tts/b9e2c5717c89.m4a",
@@ -1655,14 +1879,41 @@
    "Te habríamos agradecido ayer mismo.": "es/tts/dfa06d8bc4d9.m4a",
    "Es importante que agradezcas a tu profesor.": "es/tts/07dc1045aec3.m4a",
    "Estaba contenta de que agradeciera al profesor.": "es/tts/803f1030f179.m4a",
+   "Leo sonríe y agradece a su amable amigo.": "es/tts/3c103b9cefee.m4a",
+   "Él llena un formulario y le agradece mucho a Zoe.": "es/tts/382e9cf34f5d.m4a",
+   "Samuel agradece a la señora con mucha alegría en el corazón.": "es/tts/f1e90348dac7.m4a",
+   "El científico responde durante mucho tiempo y agradece a Hugo.": "es/tts/0982f550a233.m4a",
+   "agradecido": "es/tts/2c646f38c896.m4a",
+   "agradeciendo": "es/tts/0f60de7a615a.m4a",
+   "alegría": "es/tts/af5c805f593f.m4a",
+   "anfitriones": "es/tts/b7c4bcd1f753.m4a",
+   "científico": "es/tts/ad664dcf53ef.m4a",
+   "conductor": "es/tts/70de5887cf35.m4a",
+   "corazón": "es/tts/49591099f259.m4a",
+   "formulario": "es/tts/1e9b07c20c56.m4a",
+   "hugo": "es/tts/4ce4eb2d04c6.m4a",
+   "leo": "es/tts/95f513003952.m4a",
+   "llena": "es/tts/078513cfb15a.m4a",
+   "personalmente": "es/tts/a9525c578415.m4a",
+   "princesa": "es/tts/d925838cc49a.m4a",
+   "responde": "es/tts/f37b12696dbd.m4a",
+   "samuel": "es/tts/a2a3479c2ecc.m4a",
+   "señora": "es/tts/b80c246bb2a4.m4a",
+   "valiente": "es/tts/e140b4577c65.m4a",
+   "agradecer": "es/tts/f1f4626faee6.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "amable": "es/tts/e25e35155916.m4a",
    "amigo": "es/tts/b9b30cb37992.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "ayuda": "es/tts/a805e63c32d9.m4a",
    "caballero": "es/tts/63511a48e79a.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cena": "es/tts/1d150d0cf494.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "contenta": "es/tts/b8f208d95ab9.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "durante": "es/tts/6b99a8aa204c.m4a",
    "el": "es/tts/fda9ff138810.m4a",
@@ -1672,17 +1923,22 @@
    "estaba": "es/tts/bbdb152ff5f7.m4a",
    "estoy": "es/tts/48b839d1eada.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "han": "es/tts/a5669167626e.m4a",
    "importante": "es/tts/7b2dc8fd0ee4.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mismo": "es/tts/32459ca85f1e.m4a",
    "mucha": "es/tts/57f924b2b662.m4a",
    "mucho": "es/tts/196202287aeb.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
-   "señora": "es/tts/b80c246bb2a4.m4a",
+   "salir": "es/tts/e2c6bc5356b8.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
    "sonríe": "es/tts/f7be567195ba.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -1693,7 +1949,7 @@
    "tu": "es/tts/f54343f232f5.m4a",
    "tus": "es/tts/22b9e641aa34.m4a",
    "un": "es/tts/fc4940493590.m4a",
-   "valiente": "es/tts/e140b4577c65.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "zoe": "es/tts/05d3248efa8b.m4a",
@@ -1762,46 +2018,105 @@
    "ayons remercié": "fr/tts/c93a2d1b221d.m4a",
    "ayez remercié": "fr/tts/5cbfb10ab753.m4a",
    "aient remercié": "fr/tts/84a54bc4cd3d.m4a",
+   "Il m'avait remercié avant de partir de la maison.": "fr/tts/35c6e43f5499.m4a",
+   "La princesse remercia le vaillant chevalier.": "fr/tts/b90bcab6ae5a.m4a",
+   "Nous remerciions la grand-mère pour le dîner.": "fr/tts/b60568ca8ae4.m4a",
+   "Je t'ai remercié hier pour le livre.": "fr/tts/07b345056e51.m4a",
+   "Ils nous ont déjà tous remerciés.": "fr/tts/a1fa7c13e701.m4a",
+   "Tu remercies toujours le chauffeur.": "fr/tts/3c1637814d27.m4a",
+   "Je remercie le professeur en ce moment.": "fr/tts/6967d59dd81b.m4a",
+   "Tu vas remercier tes hôtes.": "fr/tts/bc9011264368.m4a",
+   "Je te remercierai demain en personne.": "fr/tts/9253a24c3520.m4a",
+   "Ils vous remercieraient pour tout.": "fr/tts/8628ee535f2a.m4a",
+   "Nous t'aurions remercié dès hier.": "fr/tts/5cc548a65581.m4a",
+   "Il est important que tu remercies ton professeur.": "fr/tts/3f3a02d03e95.m4a",
+   "Elle était contente qu'il ait remercié le professeur.": "fr/tts/5cabbe0871a7.m4a",
    "Pierre a remercié la voisine.": "fr/tts/fc7d53f6731c.m4a",
    "À la fête, le capitaine l'a remercié devant tous.": "fr/tts/d842ae3a30b1.m4a",
    "Julie l'a remercié mille fois et lui a offert un café.": "fr/tts/f59d43ba5ecb.m4a",
    "Leo sourit et remercie son gentil ami.": "fr/tts/10dbc314f0c6.m4a",
    "Il remplit un formulaire et remercie beaucoup Zoe.": "fr/tts/9e4c9cc67972.m4a",
    "Le scientifique répond longtemps et remercie Hugo.": "fr/tts/b922e4e4e471.m4a",
+   "capitaine": "fr/tts/da284676f047.m4a",
+   "chauffeur": "fr/tts/b95b569dc36c.m4a",
+   "contente": "fr/tts/f5c6cff0f09f.m4a",
+   "formulaire": "fr/tts/691c820948cb.m4a",
+   "hôtes": "fr/tts/a76c3f5a85f8.m4a",
+   "leo": "fr/tts/eaaac72ea2ec.m4a",
+   "m'avait": "fr/tts/fd30ff44a5d1.m4a",
+   "offert": "fr/tts/b0b679332a2a.m4a",
+   "pierre": "fr/tts/12a6fc5de18b.m4a",
+   "princesse": "fr/tts/974956bbca1d.m4a",
+   "remercié": "fr/tts/3eae8b9b7203.m4a",
+   "remerciés": "fr/tts/d81539eee9d5.m4a",
+   "remplit": "fr/tts/402580429cfa.m4a",
+   "répond": "fr/tts/6908e8b63537.m4a",
+   "scientifique": "fr/tts/5b5540d4e8ff.m4a",
+   "t'aurions": "fr/tts/9b574c0ab841.m4a",
+   "vaillant": "fr/tts/dc901e2d643d.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
    "ami": "fr/tts/4e3708a438f4.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
    "beaucoup": "fr/tts/412b59b3bfae.m4a",
    "café": "fr/tts/053891f3a999.m4a",
-   "capitaine": "fr/tts/da284676f047.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "devant": "fr/tts/211d2f2a4dc7.m4a",
+   "dès": "fr/tts/25bb92e4c283.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "fois": "fr/tts/8c4c98c38eef.m4a",
-   "formulaire": "fr/tts/691c820948cb.m4a",
    "fête": "fr/tts/81872b1cf21a.m4a",
    "gentil": "fr/tts/37edb380a64a.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "hugo": "fr/tts/a4d2a81d5461.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "julie": "fr/tts/b69f1a456b12.m4a",
    "l'a": "fr/tts/b0576db81431.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "leo": "fr/tts/eaaac72ea2ec.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
    "longtemps": "fr/tts/442c34a0fa67.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
    "mille": "fr/tts/1c35cbbc5c38.m4a",
-   "offert": "fr/tts/b0b679332a2a.m4a",
-   "pierre": "fr/tts/12a6fc5de18b.m4a",
-   "remercié": "fr/tts/3eae8b9b7203.m4a",
-   "remplit": "fr/tts/402580429cfa.m4a",
-   "répond": "fr/tts/6908e8b63537.m4a",
-   "scientifique": "fr/tts/5b5540d4e8ff.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "partir": "fr/tts/3f5891d08743.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "sourit": "fr/tts/592f61403594.m4a",
+   "t'ai": "fr/tts/dd14c8620650.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
    "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
    "voisine": "fr/tts/c0d3033ebbf2.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "zoe": "fr/tts/30fa93339768.m4a",
-   "à": "fr/tts/699ce4d45287.m4a"
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

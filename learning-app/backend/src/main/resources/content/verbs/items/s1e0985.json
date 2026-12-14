@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Coś się zdarzyło, zanim zaczęła się lekcja.",
+   "en": "Something had happened before the lesson started.",
+   "es": "Algo había pasado antes de empezar la clase.",
+   "fr": "Quelque chose s'était passé avant le début du cours."
+  },
+  "LIT": {
+   "pl": "Pewnego dnia zdarzyło się coś dziwnego.",
+   "en": "One day, something strange happened.",
+   "es": "Un día pasó algo extraño.",
+   "fr": "Un jour, il se passa quelque chose d'étrange."
+  },
+  "IMPF": {
+   "pl": "Coś się działo, kiedy zadzwonił telefon.",
+   "en": "Something was happening when the telephone rang.",
+   "es": "Pasaba algo cuando sonó el teléfono.",
+   "fr": "Quelque chose se passait quand le téléphone a sonné."
+  },
+  "PAST": {
+   "pl": "Wczoraj zdarzył się dziwny wypadek.",
+   "en": "A strange accident happened yesterday.",
+   "es": "Ayer pasó un accidente extraño.",
+   "fr": "Hier, un accident étrange s'est passé."
+  },
+  "PERF": {
+   "pl": "Dzisiaj zdarzyło się tu coś ważnego.",
+   "en": "Something important has happened here today.",
+   "es": "Hoy ha pasado algo importante aquí.",
+   "fr": "Aujourd'hui, il s'est passé quelque chose d'important ici."
+  },
+  "PRES": {
+   "pl": "W tym mieście zawsze coś się dzieje.",
+   "en": "Something always happens in this city.",
+   "es": "En esta ciudad siempre pasa algo.",
+   "fr": "Dans cette ville, il se passe toujours quelque chose."
+  },
+  "CONT": {
+   "pl": "Co tu się dzieje?",
+   "en": "What is happening here?",
+   "es": "¿Qué está pasando aquí?",
+   "fr": "Qu'est-ce qui se passe ici ?"
+  },
+  "NEAR": {
+   "pl": "Zaraz tu zdarzy się coś dziwnego.",
+   "en": "Something strange is going to happen here soon.",
+   "es": "Algo extraño va a pasar aquí pronto.",
+   "fr": "Ici, il va se passer quelque chose d'étrange bientôt."
+  },
+  "FUT": {
+   "pl": "Jutro zdarzy się coś wspaniałego.",
+   "en": "Something wonderful will happen tomorrow.",
+   "es": "Mañana pasará algo maravilloso.",
+   "fr": "Demain, il se passera quelque chose de merveilleux."
+  },
+  "COND": {
+   "pl": "Co by się zdarzyło bez twojej pomocy?",
+   "en": "What would happen without your help?",
+   "es": "¿Qué pasaría sin tu ayuda?",
+   "fr": "Que se passerait-il sans ton aide ?"
+  },
+  "COND2": {
+   "pl": "Co by się zdarzyło, gdyby autobus się spóźnił?",
+   "en": "What would have happened if the bus had been late?",
+   "es": "¿Qué habría pasado si el autobús se hubiera retrasado?",
+   "fr": "Qu'est-ce qui se serait passé si le bus était arrivé en retard ?"
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby na imprezie zdarzyło się coś fajnego.",
+   "en": "I want something fun to happen at the party.",
+   "es": "Quiero que pase algo divertido en la fiesta.",
+   "fr": "Je veux que quelque chose d'amusant se passe à la fête."
+  },
+  "SUBJ2": {
+   "pl": "Było dziwne, że to się stało.",
+   "en": "It was strange that it happened.",
+   "es": "Era extraño que pasara eso.",
+   "fr": "C'était bizarre que ça se soit passé."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -421,6 +500,12 @@
     }
    ],
    "PAST": [
+    {
+     "pl": "Pewnego dnia zdarzyło się coś dziwnego.",
+     "en": "One day, something strange happened.",
+     "es": "Un día pasó algo extraño.",
+     "fr": "Un jour, il se passa quelque chose d'étrange."
+    },
     {
      "en": "The doctors say his recovery happened faster than they expected.",
      "pl": "Lekarze mówią, że jego wyzdrowienie nastąpiło szybciej, niż oczekiwali.",
@@ -451,125 +536,273 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Pewnego dnia zdarzyło się coś dziwnego.",
+     "en": "One day, something strange happened.",
+     "es": "Un día pasó algo extraño.",
+     "fr": "Un jour, il se passa quelque chose d'étrange."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj zdarzyło się tu coś ważnego.",
+     "en": "Something important has happened here today.",
+     "es": "Hoy ha pasado algo importante aquí.",
+     "fr": "Aujourd'hui, il s'est passé quelque chose d'important ici."
+    },
+    {
+     "fr": "Tout s'est bien passé jusqu'à ce que Max oublie ses mots au deuxième acte.",
+     "pl": "Wszystko poszło dobrze, aż Max zapomniał swoich słów w drugim akcie.",
+     "es": "Todo salió bien hasta que Max olvidó sus palabras en el segundo acto."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Co tu się dzieje?",
+     "en": "What is happening here?",
+     "es": "¿Qué está pasando aquí?",
+     "fr": "Qu'est-ce qui se passe ici ?"
+    },
+    {
+     "fr": "Il est nerveux, mais tout se passe avec succès.",
+     "pl": "Jest zdenerwowany, ale wszystko przebiega z powodzeniem.",
+     "es": "Está nervioso, pero todo sale con éxito."
+    },
+    {
+     "fr": "Rien ne se passe, c'est seulement de la fatigue.",
+     "pl": "Nic się nie dzieje, to tylko zmęczenie.",
+     "es": "No pasa nada, es solo un poco de cansancio."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Le client lira le texte demain et tout se passera bien.",
+     "pl": "Klient przeczyta tekst jutro i wszystko pójdzie dobrze.",
+     "es": "El cliente leerá el texto mañana y todo saldrá bien."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "accident": {
+    "pl": "wypadek",
+    "es": "accidente",
+    "fr": "accident"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "audience": {
-    "pl": "publiczność",
+    "pl": "publiczność, widownia",
     "es": "público",
     "fr": "public"
    },
    "became": {
-    "pl": "stał się",
-    "es": "se volvió",
-    "fr": "est devenu"
+    "pl": "stawać się, zostać",
+    "es": "llegar a ser, convertirse",
+    "fr": "devenir"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús",
+    "fr": "bus"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
    },
    "doctors": {
-    "pl": "lekarze",
-    "es": "médicos",
-    "fr": "médecins"
+    "pl": "lekarze, doktorzy",
+    "es": "médicos, doctores",
+    "fr": "médecins, docteurs"
    },
    "event": {
-    "pl": "wydarzenie",
+    "pl": "wydarzenie, impreza",
     "es": "evento",
     "fr": "événement"
    },
    "expected": {
-    "pl": "oczekiwali",
-    "es": "esperaba",
-    "fr": "s'attendait à"
+    "pl": "oczekiwać, spodziewać się",
+    "es": "esperar, prever",
+    "fr": "attendre, s'attendre à"
    },
    "faster": {
     "pl": "szybciej",
-    "es": "más rápido",
+    "es": "más rápido, más deprisa",
     "fr": "plus vite"
    },
+   "fun": {
+    "pl": "zabawa, frajda",
+    "es": "diversión",
+    "fr": "amusement, plaisir"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "happen": {
-    "pl": "wydarzyć się",
+    "pl": "zdarzać się",
     "es": "pasar",
     "fr": "se passer"
    },
    "happened": {
-    "pl": "wydarzyła się",
-    "es": "ocurrió",
-    "fr": "est arrivée"
+    "pl": "zdarzać się",
+    "es": "pasar",
+    "fr": "se passer"
+   },
+   "happening": {
+    "pl": "zdarzać się",
+    "es": "pasar",
+    "fr": "se passer"
    },
    "happens": {
-    "pl": "dzieje się",
-    "es": "pasa",
-    "fr": "se passe"
+    "pl": "zdarzać się",
+    "es": "pasar",
+    "fr": "se passer"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "here": {
+    "pl": "tu, tutaj",
+    "es": "aquí",
+    "fr": "ici"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "knew": {
-    "pl": "wiedział",
-    "es": "sabía",
-    "fr": "savait"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "late": {
+    "pl": "późno, spóźniony",
+    "es": "tarde",
+    "fr": "tard, en retard"
+   },
+   "lesson": {
+    "pl": "lekcja",
+    "es": "lección, clase",
+    "fr": "leçon, cours"
    },
    "little": {
-    "pl": "mały",
-    "es": "pequeño",
-    "fr": "petit"
+    "pl": "mały, trochę",
+    "es": "pequeño, poco",
+    "fr": "petit, peu"
    },
    "mistake": {
-    "pl": "błąd",
-    "es": "error",
-    "fr": "erreur"
+    "pl": "błąd, pomyłka",
+    "es": "error, equivocación",
+    "fr": "erreur, faute"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "nobody": {
     "pl": "nikt",
@@ -581,10 +814,25 @@
     "es": "nada",
     "fr": "rien"
    },
+   "one": {
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
+   },
    "only": {
-    "pl": "tylko",
-    "es": "solo",
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
     "fr": "seulement"
+   },
+   "party": {
+    "pl": "impreza, przyjęcie",
+    "es": "fiesta",
+    "fr": "fête, soirée"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "recovery": {
     "pl": "powrót do zdrowia",
@@ -592,17 +840,17 @@
     "fr": "rétablissement"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "same": {
-    "pl": "ten sam",
-    "es": "mismo",
+    "pl": "ten sam, takie samo",
+    "es": "mismo, misma",
     "fr": "même"
    },
    "say": {
-    "pl": "mówią",
+    "pl": "mówić, powiedzieć",
     "es": "decir",
     "fr": "dire"
    },
@@ -617,29 +865,59 @@
     "fr": "elle"
    },
    "silent": {
-    "pl": "cichy",
+    "pl": "cichy, milczący",
     "es": "silencioso",
     "fr": "silencieux"
    },
+   "something": {
+    "pl": "coś",
+    "es": "algo",
+    "fr": "quelque chose"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "strange": {
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
+   },
+   "telephone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
    "than": {
     "pl": "niż",
-    "es": "que (comparativo)",
-    "fr": "que"
-   },
-   "that": {
-    "pl": "że",
     "es": "que",
     "fr": "que"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "tiredness": {
     "pl": "zmęczenie",
@@ -647,39 +925,661 @@
     "fr": "fatigue"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
    "what": {
-    "pl": "co",
-    "es": "lo que",
-    "fr": "ce que"
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "wonderful": {
+    "pl": "cudowny, wspaniały",
+    "es": "maravilloso",
+    "fr": "merveilleux"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "accidente": {
+    "pl": "wypadek, wypadek drogowy",
+    "fr": "accident"
+   },
+   "algo": {
+    "pl": "coś",
+    "fr": "quelque chose"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquí": {
+    "pl": "tu, tutaj",
+    "fr": "ici"
+   },
+   "autobús": {
+    "pl": "autobus",
+    "fr": "bus, autobus"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "clase": {
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "divertido": {
+    "pl": "bawić się, zabawić się",
+    "fr": "s'amuser"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezar": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela, ça"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "extraño": {
+    "pl": "dziwny, osobliwy",
+    "fr": "étrange, bizarre"
+   },
+   "fiesta": {
+    "pl": "impreza, przyjęcie, święto",
+    "fr": "fête"
+   },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "maravilloso": {
+    "pl": "wspaniały, cudowny",
+    "fr": "merveilleux"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "pasa": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasaba": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasado": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasando": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasar": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasara": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasará": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasaría": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pase": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pasó": {
+    "pl": "zdarzać się",
+    "fr": "se passer"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "qué": {
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
+   },
+   "retrasado": {
+    "pl": "opóźniony, spóźniony",
+    "fr": "en retard"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "accident": {
+    "pl": "wypadek",
+    "es": "accidente"
+   },
+   "acte": {
+    "pl": "czyn",
+    "es": "acto, acción"
+   },
+   "aide": {
+    "pl": "pomoc; pomagać",
+    "es": "ayuda; ayudar"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "bien": {
+    "pl": "dobrze, dobrze jest",
+    "es": "bien"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "bizarre": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús, bus"
+   },
+   "c'est": {
+    "pl": "to jest, to",
+    "es": "es, esto es"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chose": {
+    "pl": "rzecz, coś (jako część quelque chose)",
+    "es": "cosa, algo (parte de quelque chose)"
+   },
+   "client": {
+    "pl": "klient",
+    "es": "cliente"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
+   "d'amusant": {
+    "pl": "zabawny, śmieszny",
+    "es": "divertido"
+   },
+   "d'important": {
+    "pl": "ważny, ważne",
+    "es": "importante"
+   },
+   "d'étrange": {
+    "pl": "dziwny, dziwne",
+    "es": "extraño"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deuxième": {
+    "pl": "drugi",
+    "es": "segundo"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio, comienzo"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fatigue": {
+    "pl": "zmęczenie",
+    "es": "cansancio, fatiga"
+   },
+   "fête": {
+    "pl": "impreza, święto",
+    "es": "fiesta"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "jusqu'à": {
+    "pl": "aż do, do",
+    "es": "hasta"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lira": {
+    "pl": "czytać",
+    "es": "leer"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "es": "Max (nombre)"
+   },
+   "merveilleux": {
+    "pl": "cudowny, wspaniały",
+    "es": "maravilloso"
+   },
+   "mots": {
+    "pl": "słowa",
+    "es": "palabras"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nerveux": {
+    "pl": "nerwowy",
+    "es": "nervioso"
+   },
+   "oublie": {
+    "pl": "zapominać",
+    "es": "olvidar"
+   },
+   "passa": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "passait": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "passe": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "passer": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "passera": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "passerait-il": {
+    "pl": "dziać się, mijać, przechodzić",
+    "es": "pasar, suceder"
+   },
+   "passé": {
+    "pl": "zdarzać się",
+    "es": "pasar"
+   },
+   "qu'est-ce": {
+    "pl": "co (pytanie)",
+    "es": "qué (pregunta)"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "quelque": {
+    "pl": "jakiś, coś (jako część quelque chose)",
+    "es": "algo (parte de quelque chose)"
+   },
+   "qui": {
+    "pl": "kto, który",
+    "es": "quién, que"
+   },
+   "retard": {
+    "pl": "spóźnienie, opóźnienie",
+    "es": "retraso"
+   },
+   "rien": {
+    "pl": "nic",
+    "es": "nada"
+   },
+   "s'est": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
+   },
+   "s'était": {
+    "pl": "się (czas zaprzeszły, mieć)",
+    "es": "se (pluscuamperfecto, haber)"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "es": "se"
+   },
+   "serait": {
+    "pl": "być (on, tryb warunkowy)",
+    "es": "ser/estar (él, condicional)"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
+   },
+   "seulement": {
+    "pl": "tylko",
+    "es": "solo, solamente"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soit": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
+   },
+   "succès": {
+    "pl": "sukces",
+    "es": "éxito"
+   },
+   "texte": {
+    "pl": "tekst",
+    "es": "texto"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "ça": {
+    "pl": "to, to coś",
+    "es": "eso"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
+   },
+   "étrange": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño"
+   }
+  }
  },
  "audio": {
   "en": {
    "to happen": "en/tts/59e50398e566.m4a",
    "had happened": "en/tts/5cc6a2e9cb6f.m4a",
-   "happened": "en/tts/bc8af5750c60.m4a",
    "has happened": "en/tts/a6bb7175e04d.m4a",
    "have happened": "en/tts/937f9bd2b288.m4a",
    "happens": "en/tts/fa210051cc57.m4a",
@@ -693,53 +1593,118 @@
    "were happening": "en/tts/5635c526f740.m4a",
    "is happening": "en/tts/e8a127c4759c.m4a",
    "are happening": "en/tts/14e8d9dfc903.m4a",
+   "Something had happened before the lesson started.": "en/tts/f7501728c7d1.m4a",
+   "One day, something strange happened.": "en/tts/995a2203cf6f.m4a",
+   "Something was happening when the telephone rang.": "en/tts/b2d502d6042d.m4a",
+   "A strange accident happened yesterday.": "en/tts/77d1e8c00349.m4a",
+   "Something important has happened here today.": "en/tts/35c2bee7c03b.m4a",
+   "Something always happens in this city.": "en/tts/14781eaf33fc.m4a",
+   "What is happening here?": "en/tts/4f5fd53dd11f.m4a",
+   "Something strange is going to happen here soon.": "en/tts/90bc75e16773.m4a",
+   "Something wonderful will happen tomorrow.": "en/tts/d70c1bd3c37f.m4a",
+   "What would happen without your help?": "en/tts/09706205c1e9.m4a",
+   "What would have happened if the bus had been late?": "en/tts/b19bc1082293.m4a",
+   "I want something fun to happen at the party.": "en/tts/72babce58ac4.m4a",
+   "It was strange that it happened.": "en/tts/59f3ee0f7700.m4a",
    "She said that the same mistake had happened to her last year.": "en/tts/ba6d5f505a0d.m4a",
    "The doctors say his recovery happened faster than they expected.": "en/tts/ac9fcb146ef6.m4a",
    "Today, a big event happens at school.": "en/tts/02ea6ce96858.m4a",
    "Nothing happens, it is only a little tiredness.": "en/tts/82f2a19eec50.m4a",
    "The audience became silent, and nobody knew what would happen next.": "en/tts/8112468b60e4.m4a",
+   "accident": "en/tts/7f1e3dddf699.m4a",
    "audience": "en/tts/3f5ade502e66.m4a",
    "became": "en/tts/d19ae7688105.m4a",
    "doctors": "en/tts/ef2b142974e3.m4a",
    "event": "en/tts/4c4c44463359.m4a",
    "expected": "en/tts/332c9658b44e.m4a",
+   "happening": "en/tts/a328c6314984.m4a",
    "recovery": "en/tts/62cf55e17713.m4a",
+   "wonderful": "en/tts/99206a0e621c.m4a",
+   "happened": "en/tts/bc8af5750c60.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "bus": "en/tts/e8b8ca702ac7.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
    "faster": "en/tts/d1f6ee4165d2.m4a",
+   "fun": "en/tts/e13588dfea86.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
    "her": "en/tts/02a7eba1daa9.m4a",
+   "here": "en/tts/e49f0a9937ad.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "knew": "en/tts/2490c17c58d2.m4a",
    "last": "en/tts/e6f0e70b1eb3.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
    "little": "en/tts/915caf88ae14.m4a",
    "mistake": "en/tts/27a8be3d3d54.m4a",
    "next": "en/tts/7327c7e20728.m4a",
    "nobody": "en/tts/da8cb609b189.m4a",
    "nothing": "en/tts/3e19b761cdc5.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
    "only": "en/tts/fd3894a174c6.m4a",
+   "party": "en/tts/b35ca02f5e94.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
    "said": "en/tts/094d41662475.m4a",
    "same": "en/tts/de2c3e9eb565.m4a",
    "say": "en/tts/750103579080.m4a",
    "school": "en/tts/7f2e537ae7d7.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "silent": "en/tts/87b90900a75d.m4a",
+   "something": "en/tts/5df2455ed892.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "strange": "en/tts/048fc67d24c3.m4a",
+   "telephone": "en/tts/f3e3ca9001b7.m4a",
    "than": "en/tts/bde89601e5e8.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
    "tiredness": "en/tts/583dcead691e.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "what": "en/tts/545169d0dca4.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
    "would": "en/tts/006058baabf0.m4a",
-   "year": "en/tts/afbf88820a50.m4a"
+   "year": "en/tts/afbf88820a50.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
+   "Algo había pasado antes de empezar la clase.": "es/tts/2e221284037a.m4a",
+   "Un día pasó algo extraño.": "es/tts/eb4e32dbd52d.m4a",
+   "Pasaba algo cuando sonó el teléfono.": "es/tts/37b8d0f5c855.m4a",
+   "Ayer pasó un accidente extraño.": "es/tts/da351b2af56c.m4a",
+   "Hoy ha pasado algo importante aquí.": "es/tts/022d1f435e5f.m4a",
+   "En esta ciudad siempre pasa algo.": "es/tts/59e79642cec6.m4a",
+   "¿Qué está pasando aquí?": "es/tts/d3f82611172a.m4a",
+   "Algo extraño va a pasar aquí pronto.": "es/tts/07a941c89e58.m4a",
+   "Mañana pasará algo maravilloso.": "es/tts/f39f54075ed2.m4a",
+   "¿Qué pasaría sin tu ayuda?": "es/tts/1b5c1aef48ab.m4a",
+   "¿Qué habría pasado si el autobús se hubiera retrasado?": "es/tts/3fade7875d53.m4a",
+   "Quiero que pase algo divertido en la fiesta.": "es/tts/87b53ed82751.m4a",
+   "Era extraño que pasara eso.": "es/tts/e7a4cec9a85c.m4a",
    "pasar": "es/tts/ffd3eb33672c.m4a",
    "había pasado": "es/tts/8864237ec2c2.m4a",
    "habían pasado": "es/tts/0239d8d9ce46.m4a",
@@ -764,7 +1729,55 @@
    "pase": "es/tts/f636e4065be2.m4a",
    "pasen": "es/tts/ec3b4c0068c3.m4a",
    "pasara": "es/tts/85788b9ae05c.m4a",
-   "pasaran": "es/tts/0dc289291e64.m4a"
+   "pasaran": "es/tts/0dc289291e64.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "accidente": "es/tts/f4d9ecbbdcda.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquí": "es/tts/c279256f977c.m4a",
+   "autobús": "es/tts/2cc916966cb0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "clase": "es/tts/d399c32c62d7.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "divertido": "es/tts/c07d61d4fa42.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "empezar": "es/tts/098788027245.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "extraño": "es/tts/fc3f3cc2121d.m4a",
+   "fiesta": "es/tts/c6dfe416c1a4.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "maravilloso": "es/tts/86cdd6c4fdcf.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "pasando": "es/tts/ec1ad78ba10f.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "retrasado": "es/tts/ae387c70e282.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "va": "es/tts/f3f0df750441.m4a"
   },
   "fr": {
    "se passer": "fr/tts/6969ae13f99e.m4a",
@@ -789,7 +1802,112 @@
    "se serait passé(e)": "fr/tts/369f1db627db.m4a",
    "se seraient passé(e)s": "fr/tts/af2c2662c91e.m4a",
    "se soit passé(e)": "fr/tts/5a9ece0378cc.m4a",
-   "se soient passé(e)s": "fr/tts/e861686a7621.m4a"
+   "se soient passé(e)s": "fr/tts/e861686a7621.m4a",
+   "Quelque chose s'était passé avant le début du cours.": "fr/tts/aaf459832e58.m4a",
+   "Un jour, il se passa quelque chose d'étrange.": "fr/tts/0a1ffd2c6ceb.m4a",
+   "Quelque chose se passait quand le téléphone a sonné.": "fr/tts/7248b845a4b4.m4a",
+   "Hier, un accident étrange s'est passé.": "fr/tts/954d10e14e46.m4a",
+   "Aujourd'hui, il s'est passé quelque chose d'important ici.": "fr/tts/ca954f9fb70c.m4a",
+   "Dans cette ville, il se passe toujours quelque chose.": "fr/tts/b204fe66c919.m4a",
+   "Qu'est-ce qui se passe ici ?": "fr/tts/dfbccb16816b.m4a",
+   "Ici, il va se passer quelque chose d'étrange bientôt.": "fr/tts/ea085e0d13a8.m4a",
+   "Demain, il se passera quelque chose de merveilleux.": "fr/tts/6fd04e0d7d66.m4a",
+   "Que se passerait-il sans ton aide ?": "fr/tts/f65510cf1e54.m4a",
+   "Qu'est-ce qui se serait passé si le bus était arrivé en retard ?": "fr/tts/0b658ba16b58.m4a",
+   "Je veux que quelque chose d'amusant se passe à la fête.": "fr/tts/4387411fbf35.m4a",
+   "C'était bizarre que ça se soit passé.": "fr/tts/af6afd0b977d.m4a",
+   "Tout s'est bien passé jusqu'à ce que Max oublie ses mots au deuxième acte.": "fr/tts/4418665ac136.m4a",
+   "Il est nerveux, mais tout se passe avec succès.": "fr/tts/6475dc36515a.m4a",
+   "Rien ne se passe, c'est seulement de la fatigue.": "fr/tts/1ad5685155e0.m4a",
+   "Le client lira le texte demain et tout se passera bien.": "fr/tts/490880be569a.m4a",
+   "accident": "fr/tts/6bf4d110145b.m4a",
+   "acte": "fr/tts/3438f2f8cd5d.m4a",
+   "d'amusant": "fr/tts/5d77b2332853.m4a",
+   "max": "fr/tts/5520fb43bc83.m4a",
+   "passerait-il": "fr/tts/6d4b5cb75212.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aide": "fr/tts/1777d8bfe924.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "c'est": "fr/tts/4e62205f1b98.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chose": "fr/tts/c669084ab6eb.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "d'important": "fr/tts/d62e365dae4d.m4a",
+   "d'étrange": "fr/tts/c9a4a20439a8.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "deuxième": "fr/tts/b9b764ba88db.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fatigue": "fr/tts/d797e1c45293.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "jusqu'à": "fr/tts/b58d3fc21187.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lira": "fr/tts/c0b6c60b62cb.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "merveilleux": "fr/tts/e2b9f3a4866a.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nerveux": "fr/tts/b86571c1eabe.m4a",
+   "oublie": "fr/tts/0b59c89814be.m4a",
+   "passa": "fr/tts/c79b0d871e12.m4a",
+   "passait": "fr/tts/087cdf1def6d.m4a",
+   "passe": "fr/tts/d050ce034038.m4a",
+   "passer": "fr/tts/adafe25339e6.m4a",
+   "passera": "fr/tts/48e2af0edf36.m4a",
+   "passé": "fr/tts/e9978b339b9c.m4a",
+   "qu'est-ce": "fr/tts/62d6ee29d53e.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "quelque": "fr/tts/b597ebb612b4.m4a",
+   "qui": "fr/tts/5858ff8072d2.m4a",
+   "retard": "fr/tts/9c4df05e2d27.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'était": "fr/tts/fca6fa312aea.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "serait": "fr/tts/378f6d42610b.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "seulement": "fr/tts/8af3fd119428.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soit": "fr/tts/4b722c5606f0.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "succès": "fr/tts/51bbef1c0bf5.m4a",
+   "texte": "fr/tts/8f0d964312c3.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "ça": "fr/tts/ef78d28e0b42.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
+   "étrange": "fr/tts/27b06314e861.m4a"
   }
  }
 }

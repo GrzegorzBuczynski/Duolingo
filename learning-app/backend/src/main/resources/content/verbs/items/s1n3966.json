@@ -409,20 +409,1554 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wykonali testy, zanim wypuścili program.",
+   "en": "They had executed the tests before they released the programme.",
+   "es": "Habían ejecutado las pruebas antes de lanzar el programa.",
+   "fr": "Ils avaient exécuté les tests avant de lancer le programme."
+  },
+  "LIT": {
+   "pl": "Kapitan wykonał rozkaz bez wahania.",
+   "en": "The captain executed the order without hesitation.",
+   "es": "El capitán ejecutó la orden sin dudar.",
+   "fr": "Le capitaine exécuta l'ordre sans hésiter."
+  },
+  "IMPF": {
+   "pl": "Technicy wykonywali plan, gdy zabrzmiał alarm.",
+   "en": "The technicians were executing the plan when the alarm rang.",
+   "es": "Los técnicos ejecutaban el plan cuando sonó la alarma.",
+   "fr": "Les techniciens exécutaient le plan quand l'alarme a sonné."
+  },
+  "PAST": {
+   "pl": "Wczoraj wykonaliśmy pierwszy etap planu.",
+   "en": "Yesterday we executed the first stage of the plan.",
+   "es": "Ayer ejecutamos la primera fase del plan.",
+   "fr": "Hier nous avons exécuté la première phase du plan."
+  },
+  "PERF": {
+   "pl": "Dzisiaj już wykonałem oba zlecenia.",
+   "en": "Today I have already executed both orders.",
+   "es": "Hoy ya he ejecutado los dos encargos.",
+   "fr": "Aujourd'hui j'ai déjà exécuté les deux commandes."
+  },
+  "PRES": {
+   "pl": "Ten sąd wykonuje wyroki szybko, ale sprawiedliwie.",
+   "en": "This court executes sentences quickly but fairly.",
+   "es": "Este tribunal ejecuta las sentencias con rapidez pero con justicia.",
+   "fr": "Ce tribunal exécute les peines rapidement mais avec justice."
+  },
+  "CONT": {
+   "pl": "Technik właśnie wykonuje ostatnie polecenie systemu.",
+   "en": "The technician is executing the last command of the system.",
+   "es": "El técnico está ejecutando la última orden del sistema.",
+   "fr": "Le technicien est en train d'exécuter la dernière commande du système."
+  },
+  "NEAR": {
+   "pl": "Zaraz wykonam tę operację na serwerze.",
+   "en": "I am going to execute this operation on the server now.",
+   "es": "Voy a ejecutar esta operación en el servidor ahora mismo.",
+   "fr": "Je vais exécuter cette opération sur le serveur tout de suite."
+  },
+  "FUT": {
+   "pl": "Wykonacie ten projekt bez mojej pomocy.",
+   "en": "You will execute this project without my help.",
+   "es": "Ejecutaréis este proyecto sin mi ayuda.",
+   "fr": "Vous exécuterez ce projet sans mon aide."
+  },
+  "COND": {
+   "pl": "Wykonałby ten ruch, gdyby miał więcej informacji.",
+   "en": "He would execute this move if he had more information.",
+   "es": "Ejecutaría este movimiento si tuviera más información.",
+   "fr": "Il exécuterait ce mouvement s'il avait plus d'informations."
+  },
+  "COND2": {
+   "pl": "Wykonaliśmy ten manewr, gdybyśmy mieli więcej paliwa.",
+   "en": "We would have executed that manoeuvre if we had had more fuel.",
+   "es": "Habríamos ejecutado esa maniobra si hubiéramos tenido más combustible.",
+   "fr": "Nous aurions exécuté cette manœuvre si nous avions eu plus de carburant."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś wykonał ten skrypt przed piątką.",
+   "en": "I want you to execute this script before Friday.",
+   "es": "Quiero que ejecutes este script antes del viernes.",
+   "fr": "Je veux que tu exécutes ce script avant vendredi."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żebyśmy wykonali polecenie natychmiast.",
+   "en": "It was important that we execute the command immediately.",
+   "es": "Era importante que ejecutáramos la orden inmediatamente.",
+   "fr": "Il était important que nous ayons exécuté l'ordre immédiatement."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Kapitan wykonał rozkaz bez wahania.",
+     "en": "The captain executed the order without hesitation.",
+     "es": "El capitán ejecutó la orden sin dudar.",
+     "fr": "Le capitaine exécuta l'ordre sans hésiter."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Kapitan wykonał rozkaz bez wahania.",
+     "en": "The captain executed the order without hesitation.",
+     "es": "El capitán ejecutó la orden sin dudar.",
+     "fr": "Le capitaine exécuta l'ordre sans hésiter."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj już wykonałem oba zlecenia.",
+     "en": "Today I have already executed both orders.",
+     "es": "Hoy ya he ejecutado los dos encargos.",
+     "fr": "Aujourd'hui j'ai déjà exécuté les deux commandes."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "alarm": {
+    "pl": "budzik, alarm",
+    "es": "despertador, alarma",
+    "fr": "réveil, alarme"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "both": {
+    "pl": "oba, obie",
+    "es": "ambos, los dos",
+    "fr": "les deux, tous les deux"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "captain": {
+    "pl": "kapitan",
+    "es": "capitán",
+    "fr": "capitaine"
+   },
+   "command": {
+    "pl": "polecenie, komenda",
+    "es": "orden, comando",
+    "fr": "commande, ordre"
+   },
+   "court": {
+    "pl": "sąd, kort",
+    "es": "tribunal, pista",
+    "fr": "tribunal, court"
+   },
+   "execute": {
+    "pl": "wykonywać",
+    "es": "ejecutar",
+    "fr": "exécuter"
+   },
+   "executed": {
+    "pl": "wykonywać",
+    "es": "ejecutar",
+    "fr": "exécuter"
+   },
+   "executes": {
+    "pl": "wykonywać",
+    "es": "ejecutar",
+    "fr": "exécuter"
+   },
+   "executing": {
+    "pl": "wykonywać",
+    "es": "ejecutar",
+    "fr": "exécuter"
+   },
+   "fairly": {
+    "pl": "sprawiedliwie, uczciwie",
+    "es": "justamente, equitativamente",
+    "fr": "équitablement, justement"
+   },
+   "first": {
+    "pl": "pierwszy, najpierw",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "friday": {
+    "pl": "piątek",
+    "es": "viernes",
+    "fr": "vendredi"
+   },
+   "fuel": {
+    "pl": "paliwo",
+    "es": "combustible",
+    "fr": "carburant"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "hesitation": {
+    "pl": "wahanie, zawahanie",
+    "es": "vacilación, duda",
+    "fr": "hésitation"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "immediately": {
+    "pl": "natychmiast, zaraz",
+    "es": "inmediatamente, enseguida",
+    "fr": "immédiatement, tout de suite"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "information": {
+    "pl": "informacja, informacje",
+    "es": "información",
+    "fr": "information, renseignement"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "manoeuvre": {
+    "pl": "manewr",
+    "es": "maniobra",
+    "fr": "manœuvre"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "move": {
+    "pl": "przeprowadzka, ruch",
+    "es": "mudanza, movimiento",
+    "fr": "déménagement, mouvement"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "of": {
+    "pl": "od, z (przyimek)",
+    "es": "de",
+    "fr": "de"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "operation": {
+    "pl": "operacja",
+    "es": "operación",
+    "fr": "opération"
+   },
+   "order": {
+    "pl": "zamówienie, porządek; rozkazywać",
+    "es": "pedido, orden; ordenar",
+    "fr": "commande, ordre; ordonner"
+   },
+   "orders": {
+    "pl": "zamówienia, rozkazy",
+    "es": "pedidos, órdenes",
+    "fr": "commandes, ordres"
+   },
+   "plan": {
+    "pl": "plan",
+    "es": "plan",
+    "fr": "plan"
+   },
+   "programme": {
+    "pl": "program",
+    "es": "programa",
+    "fr": "programme"
+   },
+   "project": {
+    "pl": "projekt",
+    "es": "proyecto",
+    "fr": "projet"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
+   },
+   "released": {
+    "pl": "uwalniać, wypuścić",
+    "es": "liberar, soltar",
+    "fr": "libérer, relâcher"
+   },
+   "script": {
+    "pl": "scenariusz",
+    "es": "guion",
+    "fr": "scénario"
+   },
+   "sentences": {
+    "pl": "zdania",
+    "es": "frases, oraciones",
+    "fr": "phrases"
+   },
+   "server": {
+    "pl": "serwer",
+    "es": "servidor",
+    "fr": "serveur"
+   },
+   "stage": {
+    "pl": "scena, estrada; etap",
+    "es": "escenario; etapa",
+    "fr": "scène; étape"
+   },
+   "system": {
+    "pl": "system",
+    "es": "sistema",
+    "fr": "système"
+   },
+   "technician": {
+    "pl": "technik",
+    "es": "técnico",
+    "fr": "technicien"
+   },
+   "technicians": {
+    "pl": "technicy",
+    "es": "técnicos",
+    "fr": "techniciens"
+   },
+   "tests": {
+    "pl": "testy, sprawdziany",
+    "es": "tests, exámenes",
+    "fr": "tests, contrôles"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alarma": {
+    "pl": "alarm",
+    "fr": "alarme"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "capitán": {
+    "pl": "kapitan",
+    "fr": "capitaine"
+   },
+   "combustible": {
+    "pl": "paliwo",
+    "fr": "carburant, combustible"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "dudar": {
+    "pl": "wątpić",
+    "fr": "douter"
+   },
+   "ejecuta": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutaban": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutado": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutamos": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutando": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutar": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutaréis": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutaría": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutes": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutáramos": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "ejecutó": {
+    "pl": "wykonywać",
+    "fr": "exécuter"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encargos": {
+    "pl": "zlecenia, zadania",
+    "fr": "tâches, commissions"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "fase": {
+    "pl": "faza, etap",
+    "fr": "phase, étape"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiéramos": {
+    "pl": "mieć (tryb łączący, my)",
+    "fr": "avoir (subjonctif, nous)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "información": {
+    "pl": "informacja, informacje",
+    "fr": "information, informations"
+   },
+   "inmediatamente": {
+    "pl": "natychmiast, zaraz",
+    "fr": "immédiatement, tout de suite"
+   },
+   "justicia": {
+    "pl": "sprawiedliwość",
+    "fr": "justice"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lanzar": {
+    "pl": "rzucać, wypuszczać",
+    "fr": "lancer"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "maniobra": {
+    "pl": "manewr",
+    "fr": "manœuvre"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "movimiento": {
+    "pl": "ruch",
+    "fr": "mouvement"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "operación": {
+    "pl": "operacja",
+    "fr": "opération"
+   },
+   "orden": {
+    "pl": "rozkaz, porządek",
+    "fr": "ordre"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "plan": {
+    "pl": "plan",
+    "fr": "plan, projet"
+   },
+   "primera": {
+    "pl": "pierwsza",
+    "fr": "première"
+   },
+   "programa": {
+    "pl": "program",
+    "fr": "programme"
+   },
+   "proyecto": {
+    "pl": "projekt",
+    "fr": "projet"
+   },
+   "pruebas": {
+    "pl": "dowody, próby",
+    "fr": "preuves, essais"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "rapidez": {
+    "pl": "szybkość, tempo",
+    "fr": "rapidité, vitesse"
+   },
+   "script": {
+    "pl": "skrypt",
+    "fr": "script"
+   },
+   "sentencias": {
+    "pl": "wyroki, sentencje",
+    "fr": "jugements, sentences"
+   },
+   "servidor": {
+    "pl": "serwer",
+    "fr": "serveur"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "sistema": {
+    "pl": "system",
+    "fr": "système"
+   },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
+   },
+   "tribunal": {
+    "pl": "sąd, trybunał",
+    "fr": "tribunal"
+   },
+   "tuviera": {
+    "pl": "mieć",
+    "fr": "avoir"
+   },
+   "técnico": {
+    "pl": "technik",
+    "fr": "technicien"
+   },
+   "técnicos": {
+    "pl": "technicy",
+    "fr": "techniciens"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "última": {
+    "pl": "ostatnia",
+    "fr": "dernière"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aide": {
+    "pl": "pomoc; pomagać",
+    "es": "ayuda; ayudar"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayons": {
+    "pl": "mieć (my, tryb łączący)",
+    "es": "haber (nosotros, subjuntivo)"
+   },
+   "capitaine": {
+    "pl": "kapitan",
+    "es": "capitán"
+   },
+   "carburant": {
+    "pl": "paliwo",
+    "es": "combustible"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "commande": {
+    "pl": "zamówienie",
+    "es": "pedido"
+   },
+   "commandes": {
+    "pl": "zamówienia",
+    "es": "pedidos"
+   },
+   "d'exécuter": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "d'informations": {
+    "pl": "informacje",
+    "es": "información"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
+   "exécuta": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécutaient": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécute": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécuter": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécuterait": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécuterez": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécutes": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "exécuté": {
+    "pl": "wykonywać",
+    "es": "ejecutar"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "hésiter": {
+    "pl": "wahać się, zawahać się",
+    "es": "dudar, vacilar"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "immédiatement": {
+    "pl": "natychmiast, zaraz",
+    "es": "inmediatamente, enseguida"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "justice": {
+    "pl": "sprawiedliwość",
+    "es": "justicia"
+   },
+   "l'alarme": {
+    "pl": "alarm",
+    "es": "la alarma"
+   },
+   "l'ordre": {
+    "pl": "rozkaz, porządek",
+    "es": "la orden, el orden"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "lancer": {
+    "pl": "rzucać, uruchamiać, wypuszczać",
+    "es": "lanzar, iniciar"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "manœuvre": {
+    "pl": "manewr",
+    "es": "maniobra"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "mouvement": {
+    "pl": "ruch",
+    "es": "movimiento"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "opération": {
+    "pl": "operacja, działanie",
+    "es": "operación"
+   },
+   "peines": {
+    "pl": "kary, wyroki",
+    "es": "penas, condenas"
+   },
+   "phase": {
+    "pl": "faza, etap",
+    "es": "fase, etapa"
+   },
+   "plan": {
+    "pl": "plan, mapa",
+    "es": "plan, plano"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "première": {
+    "pl": "pierwsza",
+    "es": "primera"
+   },
+   "programme": {
+    "pl": "program",
+    "es": "programa"
+   },
+   "projet": {
+    "pl": "projekt",
+    "es": "proyecto"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapidement": {
+    "pl": "szybko",
+    "es": "rápidamente, rápido"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "script": {
+    "pl": "skrypt, scenariusz",
+    "es": "script, guion"
+   },
+   "serveur": {
+    "pl": "kelner",
+    "es": "camarero"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
+   },
+   "suite": {
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
+   },
+   "sur": {
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "système": {
+    "pl": "system",
+    "es": "sistema"
+   },
+   "technicien": {
+    "pl": "technik",
+    "es": "técnico"
+   },
+   "techniciens": {
+    "pl": "technicy",
+    "es": "técnicos"
+   },
+   "tests": {
+    "pl": "testy",
+    "es": "pruebas, tests"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tribunal": {
+    "pl": "sąd, trybunał",
+    "es": "tribunal"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "vendredi": {
+    "pl": "piątek",
+    "es": "viernes"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
+   }
+  }
  },
  "audio": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "to execute": "en/tts/ec46dc929a41.m4a",
+   "had executed": "en/tts/57e9fb8359d9.m4a",
+   "executed": "en/tts/4861537512bf.m4a",
+   "have executed": "en/tts/b8463415292a.m4a",
+   "has executed": "en/tts/19331ca9ac5f.m4a",
+   "execute": "en/tts/d05e46bde0a7.m4a",
+   "executes": "en/tts/dd49684e1e44.m4a",
+   "am going to execute": "en/tts/8ac860b5effc.m4a",
+   "are going to execute": "en/tts/daa91b3e37d9.m4a",
+   "is going to execute": "en/tts/1d130b530604.m4a",
+   "will execute": "en/tts/8b48bd664131.m4a",
+   "would execute": "en/tts/dae3ea0d44e1.m4a",
+   "would have executed": "en/tts/7b27ca7eaa94.m4a",
+   "was executing": "en/tts/df9dbf5db04c.m4a",
+   "were executing": "en/tts/50d4b1660020.m4a",
+   "am executing": "en/tts/0962e0afd1d8.m4a",
+   "are executing": "en/tts/ac0dacd17014.m4a",
+   "is executing": "en/tts/2453fcd23dd4.m4a",
+   "They had executed the tests before they released the programme.": "en/tts/7a547c3c9782.m4a",
+   "The captain executed the order without hesitation.": "en/tts/d2fa25602166.m4a",
+   "The technicians were executing the plan when the alarm rang.": "en/tts/d8e09b842d92.m4a",
+   "Yesterday we executed the first stage of the plan.": "en/tts/f5b057701348.m4a",
+   "Today I have already executed both orders.": "en/tts/23e317c77f1a.m4a",
+   "This court executes sentences quickly but fairly.": "en/tts/4f0e66ec0182.m4a",
+   "The technician is executing the last command of the system.": "en/tts/a63097ce39d5.m4a",
+   "I am going to execute this operation on the server now.": "en/tts/b7105056e9bd.m4a",
+   "You will execute this project without my help.": "en/tts/e98141e937af.m4a",
+   "He would execute this move if he had more information.": "en/tts/c55945fc5e58.m4a",
+   "We would have executed that manoeuvre if we had had more fuel.": "en/tts/4a0a46d655f7.m4a",
+   "I want you to execute this script before Friday.": "en/tts/2256b499ab1a.m4a",
+   "It was important that we execute the command immediately.": "en/tts/fb4164ec5079.m4a",
+   "command": "en/tts/0e9ab7cd471c.m4a",
+   "executing": "en/tts/28f6a90713e9.m4a",
+   "manoeuvre": "en/tts/ae5bbb69490a.m4a",
+   "technicians": "en/tts/64481293f5ff.m4a",
+   "alarm": "en/tts/206260e00e42.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "both": "en/tts/1fb624be90ad.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "captain": "en/tts/442cd77e1dd7.m4a",
+   "court": "en/tts/a0f567cc55b3.m4a",
+   "fairly": "en/tts/b41cdf7fa438.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "friday": "en/tts/ee194f0becb0.m4a",
+   "fuel": "en/tts/51b257f6b242.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
+   "hesitation": "en/tts/d24c77491c77.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "immediately": "en/tts/f0a6de6c7dde.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "information": "en/tts/7476bf97e945.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "move": "en/tts/8da1065ca563.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "operation": "en/tts/9bc49f0476d3.m4a",
+   "order": "en/tts/a5606c0978bf.m4a",
+   "orders": "en/tts/174d4196ac7b.m4a",
+   "plan": "en/tts/3a3aebb9afef.m4a",
+   "programme": "en/tts/51b3605954a4.m4a",
+   "project": "en/tts/813eb9bd90e3.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
+   "released": "en/tts/92f216a57343.m4a",
+   "script": "en/tts/380532455f53.m4a",
+   "sentences": "en/tts/cdd7d07565a5.m4a",
+   "server": "en/tts/65ea5525ab8c.m4a",
+   "stage": "en/tts/175832b16c3f.m4a",
+   "system": "en/tts/d77a78a43139.m4a",
+   "technician": "en/tts/65f368edbf5e.m4a",
+   "tests": "en/tts/d453c55a563e.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
+  },
+  "es": {
+   "ejecutar": "es/tts/87f32532f02d.m4a",
+   "había ejecutado": "es/tts/ee0121af1ce1.m4a",
+   "habías ejecutado": "es/tts/7249c2398a97.m4a",
+   "habíamos ejecutado": "es/tts/022c3620093d.m4a",
+   "habíais ejecutado": "es/tts/ef656ef45c44.m4a",
+   "habían ejecutado": "es/tts/4312cdc55b14.m4a",
+   "ejecutaba": "es/tts/cb67a480157c.m4a",
+   "ejecutabas": "es/tts/e939c8e8077f.m4a",
+   "ejecutábamos": "es/tts/e3421fa10f8c.m4a",
+   "ejecutabais": "es/tts/31d2eaa0afa8.m4a",
+   "ejecutaban": "es/tts/d583b74c2f93.m4a",
+   "ejecuté": "es/tts/360d4bb628cf.m4a",
+   "ejecutaste": "es/tts/55ffe7da6515.m4a",
+   "ejecutó": "es/tts/4ae25755d347.m4a",
+   "ejecutamos": "es/tts/b184d483978f.m4a",
+   "ejecutasteis": "es/tts/3d8d34fe6579.m4a",
+   "ejecutaron": "es/tts/0dc4cfca9480.m4a",
+   "he ejecutado": "es/tts/9256fb68e213.m4a",
+   "has ejecutado": "es/tts/7a02ef2bfe89.m4a",
+   "ha ejecutado": "es/tts/0d180a908bf7.m4a",
+   "hemos ejecutado": "es/tts/3ec46646a990.m4a",
+   "habéis ejecutado": "es/tts/daf6ebbb933d.m4a",
+   "han ejecutado": "es/tts/829dde7d6523.m4a",
+   "ejecuto": "es/tts/36e151cb0636.m4a",
+   "ejecutas": "es/tts/6ae4bacad7eb.m4a",
+   "ejecuta": "es/tts/eb259e285ad5.m4a",
+   "ejecutáis": "es/tts/9fcc04d7ecba.m4a",
+   "ejecutan": "es/tts/1966fe83e338.m4a",
+   "estoy ejecutando": "es/tts/ab66ae8a8199.m4a",
+   "estás ejecutando": "es/tts/89a16828b58b.m4a",
+   "está ejecutando": "es/tts/e6b812adef65.m4a",
+   "estamos ejecutando": "es/tts/1b2b6de2e425.m4a",
+   "estáis ejecutando": "es/tts/77d330284343.m4a",
+   "están ejecutando": "es/tts/1d981046e8e1.m4a",
+   "voy a ejecutar": "es/tts/b8b24be9a2e5.m4a",
+   "vas a ejecutar": "es/tts/a232de04a378.m4a",
+   "va a ejecutar": "es/tts/189b5cf9ebd9.m4a",
+   "vamos a ejecutar": "es/tts/88569a660298.m4a",
+   "vais a ejecutar": "es/tts/895dae631f55.m4a",
+   "van a ejecutar": "es/tts/0d91d848a37c.m4a",
+   "ejecutaré": "es/tts/a2b381522c23.m4a",
+   "ejecutarás": "es/tts/96b342eb5554.m4a",
+   "ejecutará": "es/tts/7fa203e63080.m4a",
+   "ejecutaremos": "es/tts/8913fb82d8ee.m4a",
+   "ejecutaréis": "es/tts/fc61d7a7236a.m4a",
+   "ejecutarán": "es/tts/2f437ac80008.m4a",
+   "ejecutaría": "es/tts/6aa7872220b4.m4a",
+   "ejecutarías": "es/tts/cd895654d4ee.m4a",
+   "ejecutaríamos": "es/tts/3e54f70ed7a5.m4a",
+   "ejecutaríais": "es/tts/97adec09d16f.m4a",
+   "ejecutarían": "es/tts/e327c66820c2.m4a",
+   "habría ejecutado": "es/tts/ce824020afa0.m4a",
+   "habrías ejecutado": "es/tts/510b91ff1439.m4a",
+   "habríamos ejecutado": "es/tts/02155592248b.m4a",
+   "habríais ejecutado": "es/tts/cbe6cee5d09d.m4a",
+   "habrían ejecutado": "es/tts/5d6f0db83c8d.m4a",
+   "ejecute": "es/tts/b38fae2ab25b.m4a",
+   "ejecutes": "es/tts/3a53228c4ab8.m4a",
+   "ejecutemos": "es/tts/394c18dad328.m4a",
+   "ejecutéis": "es/tts/45964509d519.m4a",
+   "ejecuten": "es/tts/28ef046b40a1.m4a",
+   "ejecutara": "es/tts/ff6a13fe2498.m4a",
+   "ejecutaras": "es/tts/c3f88a67dc3e.m4a",
+   "ejecutáramos": "es/tts/a701481e8085.m4a",
+   "ejecutarais": "es/tts/45af4373f9ec.m4a",
+   "ejecutaran": "es/tts/2041011b069b.m4a",
+   "Habían ejecutado las pruebas antes de lanzar el programa.": "es/tts/ed3f335314c4.m4a",
+   "El capitán ejecutó la orden sin dudar.": "es/tts/7e422195be71.m4a",
+   "Los técnicos ejecutaban el plan cuando sonó la alarma.": "es/tts/8b012013a58b.m4a",
+   "Ayer ejecutamos la primera fase del plan.": "es/tts/66af65740dd1.m4a",
+   "Hoy ya he ejecutado los dos encargos.": "es/tts/38663833fe3f.m4a",
+   "Este tribunal ejecuta las sentencias con rapidez pero con justicia.": "es/tts/bae5145860c9.m4a",
+   "El técnico está ejecutando la última orden del sistema.": "es/tts/22702e4c7ca0.m4a",
+   "Voy a ejecutar esta operación en el servidor ahora mismo.": "es/tts/9f5a5cc89432.m4a",
+   "Ejecutaréis este proyecto sin mi ayuda.": "es/tts/eeeae129c7bf.m4a",
+   "Ejecutaría este movimiento si tuviera más información.": "es/tts/9851eb06088a.m4a",
+   "Habríamos ejecutado esa maniobra si hubiéramos tenido más combustible.": "es/tts/5ec84f4c6a95.m4a",
+   "Quiero que ejecutes este script antes del viernes.": "es/tts/bbfe9daa43b3.m4a",
+   "Era importante que ejecutáramos la orden inmediatamente.": "es/tts/c7033521701c.m4a",
+   "ejecutado": "es/tts/e26b61ab9fd0.m4a",
+   "ejecutando": "es/tts/2fb92d86f3cb.m4a",
+   "encargos": "es/tts/6303222ca204.m4a",
+   "fase": "es/tts/4801b7ad2889.m4a",
+   "maniobra": "es/tts/e38bb9ac61e0.m4a",
+   "movimiento": "es/tts/2f660abb37d5.m4a",
+   "script": "es/tts/91fe38f4af3b.m4a",
+   "sentencias": "es/tts/e2430db7fab8.m4a",
+   "técnicos": "es/tts/e42c2d93b928.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alarma": "es/tts/0b944c0aa935.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "capitán": "es/tts/1830a4f876b1.m4a",
+   "combustible": "es/tts/31ba337003a0.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "dudar": "es/tts/bc0d3b028808.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiéramos": "es/tts/682a52da4f8d.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "información": "es/tts/c5b7ecb6b0a0.m4a",
+   "inmediatamente": "es/tts/b573f29acf14.m4a",
+   "justicia": "es/tts/3212cd867b63.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lanzar": "es/tts/7a731ebb0c58.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "operación": "es/tts/8de1de0aa8d5.m4a",
+   "orden": "es/tts/aee586172d61.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "plan": "es/tts/c40200b936c3.m4a",
+   "primera": "es/tts/1b77b12b4b69.m4a",
+   "programa": "es/tts/b61a827eced7.m4a",
+   "proyecto": "es/tts/380605b0c4e0.m4a",
+   "pruebas": "es/tts/532c43c90a25.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "rapidez": "es/tts/02bd71a07dff.m4a",
+   "servidor": "es/tts/d41bbfa22b45.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "sistema": "es/tts/a3fccecd391a.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "tribunal": "es/tts/74684ef699f1.m4a",
+   "tuviera": "es/tts/56596e86fc44.m4a",
+   "técnico": "es/tts/e41c805acf99.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "última": "es/tts/7bdae2a1581a.m4a"
+  },
+  "fr": {
+   "exécuter": "fr/tts/e033796263bd.m4a",
+   "avais exécuté": "fr/tts/7c30cbac22cd.m4a",
+   "avait exécuté": "fr/tts/83e2111aca57.m4a",
+   "avions exécuté": "fr/tts/927c9b121c38.m4a",
+   "aviez exécuté": "fr/tts/aee8d6b48039.m4a",
+   "avaient exécuté": "fr/tts/cf452cbac921.m4a",
+   "exécutai": "fr/tts/4b25aeea4282.m4a",
+   "exécutas": "fr/tts/e92ad2decf02.m4a",
+   "exécuta": "fr/tts/6d1a1d09e20b.m4a",
+   "exécutâmes": "fr/tts/69806aa664e9.m4a",
+   "exécutâtes": "fr/tts/8018d428a20e.m4a",
+   "exécutèrent": "fr/tts/17afc379c740.m4a",
+   "exécutais": "fr/tts/95f05a281e8b.m4a",
+   "exécutait": "fr/tts/12e8617a10ea.m4a",
+   "exécutions": "fr/tts/e61bfa37b63c.m4a",
+   "exécutiez": "fr/tts/c62eca97076f.m4a",
+   "exécutaient": "fr/tts/34a14218ca3a.m4a",
+   "ai exécuté": "fr/tts/ec8dcd9c922e.m4a",
+   "as exécuté": "fr/tts/e3cf2dfea577.m4a",
+   "a exécuté": "fr/tts/0391d487301d.m4a",
+   "avons exécuté": "fr/tts/508ad03cd6bd.m4a",
+   "avez exécuté": "fr/tts/1e8869f44c7b.m4a",
+   "ont exécuté": "fr/tts/2000cf175618.m4a",
+   "exécute": "fr/tts/ad8f3425c283.m4a",
+   "exécutes": "fr/tts/3e106ca328da.m4a",
+   "exécutons": "fr/tts/75435e3343ec.m4a",
+   "exécutez": "fr/tts/64cd421f4428.m4a",
+   "exécutent": "fr/tts/c338f45346e1.m4a",
+   "suis en train d'exécuter": "fr/tts/7a1a6dc020ff.m4a",
+   "es en train d'exécuter": "fr/tts/37bc12db0a95.m4a",
+   "est en train d'exécuter": "fr/tts/d582434c9bb0.m4a",
+   "sommes en train d'exécuter": "fr/tts/57615b51585c.m4a",
+   "êtes en train d'exécuter": "fr/tts/354f8382f7b9.m4a",
+   "sont en train d'exécuter": "fr/tts/928d07e7956d.m4a",
+   "vais exécuter": "fr/tts/cd5a4dc41598.m4a",
+   "vas exécuter": "fr/tts/b4bf2d5148a5.m4a",
+   "va exécuter": "fr/tts/2b6837fbe810.m4a",
+   "allons exécuter": "fr/tts/134c44b41321.m4a",
+   "allez exécuter": "fr/tts/e093cb41d868.m4a",
+   "vont exécuter": "fr/tts/d3eed958d2e5.m4a",
+   "exécuterai": "fr/tts/1e8aea95853b.m4a",
+   "exécuteras": "fr/tts/0c908c148f84.m4a",
+   "exécutera": "fr/tts/5552910bc6fe.m4a",
+   "exécuterons": "fr/tts/a4f0522eed96.m4a",
+   "exécuterez": "fr/tts/a83680e2d673.m4a",
+   "exécuteront": "fr/tts/bbca92299a8b.m4a",
+   "exécuterais": "fr/tts/9ca9a8a73bfe.m4a",
+   "exécuterait": "fr/tts/40f63dfb6e17.m4a",
+   "exécuterions": "fr/tts/d82589d5ffe2.m4a",
+   "exécuteriez": "fr/tts/d3d2288ed656.m4a",
+   "exécuteraient": "fr/tts/8e6f20ec154f.m4a",
+   "aurais exécuté": "fr/tts/362510dec1c7.m4a",
+   "aurait exécuté": "fr/tts/e5c0318d4b63.m4a",
+   "aurions exécuté": "fr/tts/e6d01c0b981a.m4a",
+   "auriez exécuté": "fr/tts/8293b57c4c8e.m4a",
+   "auraient exécuté": "fr/tts/10965f6a2d37.m4a",
+   "aie exécuté": "fr/tts/df1fbf9de19b.m4a",
+   "aies exécuté": "fr/tts/ebf720d6b16f.m4a",
+   "ait exécuté": "fr/tts/dc3c95e1c1ad.m4a",
+   "ayons exécuté": "fr/tts/f370d835b6ec.m4a",
+   "ayez exécuté": "fr/tts/dac22af52e3f.m4a",
+   "aient exécuté": "fr/tts/b668729478c6.m4a",
+   "Ils avaient exécuté les tests avant de lancer le programme.": "fr/tts/cd1afd8702f3.m4a",
+   "Le capitaine exécuta l'ordre sans hésiter.": "fr/tts/017f11513a4f.m4a",
+   "Les techniciens exécutaient le plan quand l'alarme a sonné.": "fr/tts/7ace228a525d.m4a",
+   "Hier nous avons exécuté la première phase du plan.": "fr/tts/05248539e1f5.m4a",
+   "Aujourd'hui j'ai déjà exécuté les deux commandes.": "fr/tts/c99896f6e982.m4a",
+   "Ce tribunal exécute les peines rapidement mais avec justice.": "fr/tts/1ea51bde3a1d.m4a",
+   "Le technicien est en train d'exécuter la dernière commande du système.": "fr/tts/a688381a8773.m4a",
+   "Je vais exécuter cette opération sur le serveur tout de suite.": "fr/tts/29acdeda77ed.m4a",
+   "Vous exécuterez ce projet sans mon aide.": "fr/tts/954b313ab369.m4a",
+   "Il exécuterait ce mouvement s'il avait plus d'informations.": "fr/tts/e7cc63e31296.m4a",
+   "Nous aurions exécuté cette manœuvre si nous avions eu plus de carburant.": "fr/tts/b7fc52c7947c.m4a",
+   "Je veux que tu exécutes ce script avant vendredi.": "fr/tts/1e9cb4d794de.m4a",
+   "Il était important que nous ayons exécuté l'ordre immédiatement.": "fr/tts/8c0eee634c66.m4a",
+   "d'exécuter": "fr/tts/5a79218c293d.m4a",
+   "exécuté": "fr/tts/235e0a492beb.m4a",
+   "manœuvre": "fr/tts/6392db588aec.m4a",
+   "peines": "fr/tts/1af6ce26d8be.m4a",
+   "phase": "fr/tts/82afc0c9d93b.m4a",
+   "script": "fr/tts/3564b804a71b.m4a",
+   "techniciens": "fr/tts/be83474398d4.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aide": "fr/tts/1777d8bfe924.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayons": "fr/tts/debb2bdfd641.m4a",
+   "capitaine": "fr/tts/da284676f047.m4a",
+   "carburant": "fr/tts/347fc103e4e0.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "commande": "fr/tts/a0292457dbc8.m4a",
+   "commandes": "fr/tts/6b518e342f04.m4a",
+   "d'informations": "fr/tts/2dbf833fc1ed.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "hésiter": "fr/tts/f9183d19d22a.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "immédiatement": "fr/tts/266637b45ae9.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "justice": "fr/tts/e29cba552b52.m4a",
+   "l'alarme": "fr/tts/2fe58cdeb07d.m4a",
+   "l'ordre": "fr/tts/39443665da8e.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lancer": "fr/tts/5fbf8f2308ab.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "mouvement": "fr/tts/ed2648dcad48.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "opération": "fr/tts/7c6163ccc5be.m4a",
+   "plan": "fr/tts/ed49c4f34f7c.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "première": "fr/tts/d1313c8080cd.m4a",
+   "programme": "fr/tts/6004b58f4072.m4a",
+   "projet": "fr/tts/dc8dfdd60b86.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "serveur": "fr/tts/55dcb58496c4.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "suite": "fr/tts/2d33b7180149.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "système": "fr/tts/8ecb80790abb.m4a",
+   "technicien": "fr/tts/6f4fff8a845a.m4a",
+   "tests": "fr/tts/58c353060c0a.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tribunal": "fr/tts/81c91c0e31bd.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
+  }
  }
 }

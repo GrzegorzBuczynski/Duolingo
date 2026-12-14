@@ -481,6 +481,12 @@
    "en": "I want you to leave your number here.",
    "es": "Quiero que dejes aquí tu número.",
    "fr": "Je veux que tu laisses ton numéro ici."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że zostawiła drzwi otwarte.",
+   "en": "I was happy that she had left the door open.",
+   "es": "Estaba contento de que dejara la puerta abierta.",
+   "fr": "J'étais content qu'elle ait laissé la porte ouverte."
   }
  },
  "more": {
@@ -514,6 +520,11 @@
      "fr": "Après trois semaines, Toby me laissait lui toucher la tête."
     },
     {
+     "es": "También encontraron un tubo roto que dejaba escapar agua sin parar.",
+     "pl": "Znaleźli też pękniętą rurę, która bez przerwy wypuszczała wodę.",
+     "fr": "Ils ont aussi trouvé un tuyau cassé qui laissait échapper de l'eau sans arrêt."
+    },
+    {
      "es": "El viento frío le dejaba la piel roja, pero él no pensaba rendirse.",
      "pl": "Od zimnego wiatru robiła mu się czerwona skóra, ale on nie zamierzał się poddawać.",
      "fr": "Le vent froid lui laissait la peau rouge, mais il ne comptait pas abandonner."
@@ -542,6 +553,13 @@
      "fr": "Le grand-père d'Ernesto lui a laissé une vieille maison dans un village de montagne."
     }
    ],
+   "PERF": [
+    {
+     "es": "Ha dejado de llover, pero ya es tarde.",
+     "pl": "Przestało padać, ale jest już późno.",
+     "fr": "Il a arrêté de pleuvoir, mais il est déjà tard."
+    }
+   ],
    "PRES": [
     {
      "es": "Esta mañana Bruno deja su bolso en la piscina.",
@@ -563,6 +581,18 @@
    ]
   },
   "fr": {
+   "IMPF": [
+    {
+     "fr": "Après trois semaines, Toby me laissait enfin toucher sa tête.",
+     "pl": "Po trzech tygodniach Toby wreszcie pozwalał mi dotknąć swojej głowy.",
+     "es": "Después de tres semanas, Toby dejaba que yo le tocara la cabeza."
+    },
+    {
+     "fr": "Après ce jour triste, il ne laissait personne entrer dans le jardin.",
+     "pl": "Po tym smutnym dniu nie pozwalał nikomu wejść do ogrodu.",
+     "es": "Después de aquel día triste, no permitía que nadie entrara en el jardín."
+    }
+   ],
    "PAST": [
     {
      "pl": "Zostawiliśmy ciasto w lodówce.",
@@ -599,9 +629,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -614,14 +644,14 @@
     "fr": "toujours"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bus": {
     "pl": "autobus",
@@ -635,13 +665,13 @@
    },
    "cake": {
     "pl": "ciasto",
-    "es": "pastel",
+    "es": "pastel, tarta",
     "fr": "gâteau"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "day": {
     "pl": "dzień",
@@ -653,6 +683,11 @@
     "es": "perro",
     "fr": "chien"
    },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
    "everything": {
     "pl": "wszystko",
     "es": "todo",
@@ -660,43 +695,48 @@
    },
    "everywhere": {
     "pl": "wszędzie",
-    "es": "por todas partes",
+    "es": "en todas partes, por todas partes",
     "fr": "partout"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "forgot": {
-    "pl": "zapomniał",
-    "es": "olvidó",
-    "fr": "a oublié"
+    "pl": "zapominać, zapomnieć",
+    "es": "olvidar, olvidarse",
+    "fr": "oublier"
    },
    "fridge": {
     "pl": "lodówka",
-    "es": "nevera",
-    "fr": "réfrigérateur"
+    "es": "nevera, frigorífico",
+    "fr": "réfrigérateur, frigo"
    },
    "girl": {
-    "pl": "dziewczynka",
-    "es": "chica",
+    "pl": "dziewczynka, dziewczyna",
+    "es": "niña, chica",
     "fr": "fille"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -704,19 +744,19 @@
     "fr": "il"
    },
    "here": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "es": "aquí",
     "fr": "ici"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "hotel": {
     "pl": "hotel",
@@ -729,49 +769,49 @@
     "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "keys": {
-    "pl": "key – klucze",
-    "es": "key – llaves",
-    "fr": "key – les clés"
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
    },
    "leave": {
-    "pl": "zostawić",
+    "pl": "zostawiać",
     "es": "dejar",
-    "fr": "quitter"
+    "fr": "laisser"
    },
    "leaving": {
-    "pl": "wyjazdem",
-    "es": "marcharse",
-    "fr": "partir"
+    "pl": "zostawiać",
+    "es": "dejar",
+    "fr": "laisser"
    },
    "left": {
-    "pl": "zostawił",
-    "es": "dejó",
-    "fr": "a quitté"
+    "pl": "zostawiać",
+    "es": "dejar",
+    "fr": "laisser"
    },
    "lived": {
-    "pl": "mieszkał",
-    "es": "vivía",
-    "fr": "vivait"
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "habiter, vivre"
    },
    "mess": {
     "pl": "bałagan",
-    "es": "desorden",
-    "fr": "désordre"
+    "es": "desorden, lío",
+    "fr": "désordre, bordel"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "note": {
-    "pl": "karteczka",
-    "es": "nota",
-    "fr": "mot (courte note)"
+    "pl": "karteczka, notatka",
+    "es": "nota, billete",
+    "fr": "petit mot, note"
    },
    "number": {
     "pl": "numer",
@@ -779,44 +819,59 @@
     "fr": "numéro"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "open": {
-    "pl": "otwarte",
-    "es": "abierta",
-    "fr": "ouverte"
+    "pl": "otwarty, otwierać",
+    "es": "abierto, abrir",
+    "fr": "ouvert, ouvrir"
    },
    "parcel": {
-    "pl": "paczkę",
+    "pl": "paczka",
     "es": "paquete",
-    "fr": "colis"
+    "fr": "colis, paquet"
    },
    "postman": {
     "pl": "listonosz",
     "es": "cartero",
     "fr": "facteur"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "suitcases": {
+    "pl": "walizki",
+    "es": "maletas",
+    "fr": "valises"
+   },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "things": {
     "pl": "rzeczy",
@@ -824,9 +879,9 @@
     "fr": "choses"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "together": {
     "pl": "razem",
@@ -840,13 +895,18 @@
    },
    "umbrella": {
     "pl": "parasol",
-    "es": "parasol",
-    "fr": "parasol"
+    "es": "paraguas",
+    "fr": "parapluie"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -854,9 +914,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -864,9 +924,9 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "window": {
     "pl": "okno",
@@ -874,9 +934,9 @@
     "fr": "fenêtre"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -884,23 +944,23 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abierta": {
-    "pl": "otwarte",
+    "pl": "otwarta",
     "fr": "ouverte"
    },
    "abuela": {
@@ -911,33 +971,41 @@
     "pl": "dziadek",
     "fr": "grand-père"
    },
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "animador": {
-    "pl": "prezenter",
+    "pl": "animator",
     "fr": "animateur"
    },
    "anterior": {
-    "pl": "poprzedni",
-    "fr": "précédent"
+    "pl": "poprzedni, wcześniejszy",
+    "fr": "précédent, antérieur"
    },
    "aquí": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "fr": "ici"
    },
    "autobús": {
     "pl": "autobus",
-    "fr": "bus"
+    "fr": "bus, autobus"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
+   "bizcocho": {
+    "pl": "biszkopt, ciasto",
+    "fr": "gâteau, biscuit"
+   },
    "bolso": {
     "pl": "torebka",
-    "fr": "sac"
+    "fr": "sac à main"
    },
    "bruno": {
     "pl": "Bruno (imię)",
@@ -948,87 +1016,111 @@
     "fr": "tête"
    },
    "calor": {
-    "pl": "upał",
+    "pl": "upał, ciepło",
     "fr": "chaleur"
    },
    "cartero": {
-    "pl": "el cartero – listonosz",
-    "fr": "el cartero – le facteur"
+    "pl": "listonosz",
+    "fr": "facteur"
    },
    "casa": {
     "pl": "dom",
     "fr": "maison"
    },
+   "contento": {
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
+   },
    "cosas": {
     "pl": "rzeczy",
-    "fr": "choses"
+    "fr": "choses, affaires"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cómodo": {
     "pl": "wygodny",
     "fr": "confortable"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "deja": {
-    "pl": "zostawia",
-    "fr": "laisse"
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejaba": {
-    "pl": "zostawiał",
-    "fr": "laissait"
+    "pl": "zostawiać",
+    "fr": "laisser"
+   },
+   "dejaban": {
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejado": {
-    "pl": "zostawiony",
-    "fr": "laissé"
+    "pl": "zostawiać",
+    "fr": "laisser"
+   },
+   "dejando": {
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejar": {
-    "pl": "opuścić",
-    "fr": "quitter, laisser"
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejara": {
-    "pl": "przestał (żeby przestał)",
-    "fr": "qu'il cesse (subjuntivo)"
+    "pl": "zostawiać",
+    "fr": "laisser"
+   },
+   "dejaréis": {
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejaría": {
-    "pl": "nie pozwoli (dejar)",
-    "fr": "laisserait (dejar)"
+    "pl": "zostawiać",
+    "fr": "laisser"
+   },
+   "dejes": {
+    "pl": "zostawiać",
+    "fr": "laisser"
+   },
+   "dejo": {
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "dejó": {
-    "pl": "zostawił",
-    "fr": "a laissé"
+    "pl": "zostawiać",
+    "fr": "laisser"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "demasiado": {
-    "pl": "zbyt",
+    "pl": "zbyt, za bardzo",
     "fr": "trop"
    },
    "desorden": {
-    "pl": "bałagan",
-    "fr": "désordre"
+    "pl": "bałagan, nieporządek",
+    "fr": "désordre, pagaille"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "diego": {
     "pl": "Diego (imię)",
     "fr": "Diego (prénom)"
    },
    "dio": {
-    "pl": "dał",
-    "fr": "a donné"
+    "pl": "dawać, dać",
+    "fr": "donner"
    },
    "dormir": {
-    "pl": "spać",
+    "pl": "spać, przespać",
     "fr": "dormir"
    },
    "dueño": {
@@ -1037,62 +1129,86 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encontraron": {
+    "pl": "znaleźć, znaleźć się",
+    "fr": "trouver, se trouver"
    },
    "entraba": {
-    "pl": "wchodziła (entrar)",
-    "fr": "entrait"
+    "pl": "wchodzić, wjeżdżać",
+    "fr": "entrer"
    },
    "entre": {
-    "pl": "między",
-    "fr": "entre"
+    "pl": "między, wśród",
+    "fr": "entre, parmi"
    },
    "ernesto": {
     "pl": "Ernesto (imię)",
     "fr": "Ernesto (prénom)"
    },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "escapar": {
+    "pl": "uciec, uciekać",
+    "fr": "séchapper"
+   },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
    },
    "estado": {
-    "pl": "stan",
-    "fr": "état"
+    "pl": "być (imiesłów), stan",
+    "fr": "être (participe), état"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "exterior": {
     "pl": "zewnętrzne",
     "fr": "extérieur"
    },
    "frío": {
-    "pl": "zimny",
-    "fr": "froid"
+    "pl": "smażyć, usmażyć",
+    "fr": "frire"
+   },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hablar": {
-    "pl": "mówić",
+    "pl": "mówić, rozmawiać",
     "fr": "parler"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "horno": {
-    "pl": "piec",
+    "pl": "piekarnik, piec",
     "fr": "four"
    },
    "hotel": {
@@ -1108,55 +1224,59 @@
     "fr": "ensemble"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "llaves": {
     "pl": "klucze",
     "fr": "clés"
    },
    "llegó": {
-    "pl": "dotarł",
-    "fr": "est arrivé"
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
+   "llover": {
+    "pl": "padać (o deszczu)",
+    "fr": "pleuvoir"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "lugar": {
-    "pl": "miejsce",
-    "fr": "endroit"
+    "pl": "miejsce, zamiast",
+    "fr": "lieu, place"
    },
    "maletas": {
-    "pl": "walizki, bagaż",
-    "fr": "valises, bagages"
+    "pl": "walizki",
+    "fr": "valises"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mesa": {
     "pl": "stół",
     "fr": "table"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "montaña": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "fr": "montagne"
    },
    "montañas": {
@@ -1169,19 +1289,19 @@
    },
    "nevera": {
     "pl": "lodówka",
-    "fr": "réfrigérateur"
+    "fr": "réfrigérateur, frigo"
    },
    "niña": {
     "pl": "dziewczynka",
-    "fr": "enfant"
+    "fr": "petite fille, fillette"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nota": {
-    "pl": "kartka",
-    "fr": "note"
+    "pl": "ocena, notatka",
+    "fr": "note, appréciation"
    },
    "número": {
     "pl": "numer",
@@ -1192,32 +1312,36 @@
     "fr": "évidemment"
    },
    "olvidó": {
-    "pl": "zapomniał",
-    "fr": "a oublié"
+    "pl": "zapominać, zapomnieć",
+    "fr": "oublier"
    },
    "paquete": {
-    "pl": "paczka",
+    "pl": "paczka, pakiet",
     "fr": "paquet"
    },
    "paraguas": {
-    "pl": "parasole",
-    "fr": "parapluies"
+    "pl": "parasol",
+    "fr": "parapluie"
+   },
+   "parar": {
+    "pl": "zatrzymać się, zatrzymać",
+    "fr": "s'arrêter, arrêter"
    },
    "partes": {
-    "pl": "części",
-    "fr": "parties"
+    "pl": "części, strony",
+    "fr": "parties, endroits"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pastel": {
     "pl": "ciasto",
     "fr": "gâteau"
    },
    "pensaba": {
-    "pl": "myślał",
-    "fr": "pensait"
+    "pl": "myśleć, sądzić",
+    "fr": "penser"
    },
    "pequeña": {
     "pl": "mała",
@@ -1232,8 +1356,8 @@
     "fr": "chien"
    },
    "pidió": {
-    "pl": "poprosił",
-    "fr": "a demandé"
+    "pl": "prosić, zamawiać",
+    "fr": "demander, commander"
    },
    "piel": {
     "pl": "skóra",
@@ -1244,48 +1368,60 @@
     "fr": "piscine"
    },
    "piso": {
-    "pl": "mieszkanie",
-    "fr": "appartement"
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "preguntó": {
-    "pl": "zapytał",
-    "fr": "a demandé"
+    "pl": "pytać, zapytać",
+    "fr": "demander"
    },
    "premio": {
-    "pl": "nagroda",
-    "fr": "prix"
+    "pl": "nagroda, premia",
+    "fr": "prix, récompense"
    },
    "pueblo": {
-    "pl": "miasteczko",
-    "fr": "village"
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "rendirse": {
-    "pl": "poddawać się (rendirse)",
-    "fr": "abandonner"
+    "pl": "poddawać się, poddać się",
+    "fr": "se rendre, abandonner"
    },
    "risas": {
-    "pl": "śmiech",
-    "fr": "rires"
+    "pl": "śmiechy, śmiech",
+    "fr": "rires, rire"
    },
    "roja": {
     "pl": "czerwona",
     "fr": "rouge"
    },
+   "roto": {
+    "pl": "łamać, psuć, rozbijać",
+    "fr": "casser, briser"
+   },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "semanas": {
     "pl": "tygodnie",
@@ -1295,21 +1431,37 @@
     "pl": "zawsze",
     "fr": "toujours"
    },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
    "sinceramente": {
-    "pl": "szczerze",
-    "fr": "sincèrement"
+    "pl": "szczerze, szczerze mówiąc",
+    "fr": "sincèrement, franchement"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "también": {
+    "pl": "też, również",
+    "fr": "aussi, également"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "terrible": {
-    "pl": "okropny",
-    "fr": "terrible"
+    "pl": "straszny, okropny",
+    "fr": "terrible, affreux"
+   },
+   "ti": {
+    "pl": "ciebie, tobie",
+    "fr": "toi, te"
    },
    "tiempo": {
     "pl": "czas",
@@ -1320,40 +1472,44 @@
     "fr": "Toby (prénom du chien)"
    },
    "tocara": {
-    "pl": "pogłaskać (le tocara – żebym pogłaskała)",
-    "fr": "toucher (le tocara – que je le touche)"
+    "pl": "grać (na instrumencie), dotykać",
+    "fr": "jouer (d'un instrument), toucher"
    },
    "todas": {
     "pl": "wszystkie",
     "fr": "toutes"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tres": {
     "pl": "trzy",
     "fr": "trois"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "tubo": {
+    "pl": "rura, tuba",
+    "fr": "tube, tuyau"
    },
    "tus": {
-    "pl": "swoje",
+    "pl": "twoje",
     "fr": "tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "ventana": {
     "pl": "okno",
@@ -1368,50 +1524,62 @@
     "fr": "vent"
    },
    "vivían": {
-    "pl": "żyli",
-    "fr": "vivaient"
+    "pl": "mieszkać, żyć",
+    "fr": "habiter, vivre"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "affaires": {
-    "pl": "sprawy",
-    "es": "asuntos"
+    "pl": "rzeczy, sprawy",
+    "es": "cosas, asuntos"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bus": {
     "pl": "autobus",
-    "es": "autobús"
+    "es": "autobús, bus"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chien": {
     "pl": "pies",
@@ -1422,15 +1590,19 @@
     "es": "llaves"
    },
    "colis": {
-    "pl": "paczka",
-    "es": "paquete"
+    "pl": "paczki",
+    "es": "paquetes"
    },
    "conductrice": {
     "pl": "kierowczyni",
     "es": "conductora"
    },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "demain": {
@@ -1442,32 +1614,40 @@
     "es": "Diego (nombre)"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
    "désordre": {
-    "pl": "bałagan",
+    "pl": "bałagan, nieporządek",
     "es": "desorden"
+   },
+   "enfin": {
+    "pl": "wreszcie, na koniec",
+    "es": "por fin, finalmente"
    },
    "ensemble": {
     "pl": "razem",
     "es": "juntos"
    },
+   "entrer": {
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
@@ -1478,32 +1658,32 @@
     "es": "cartero"
    },
    "femme": {
-    "pl": "kobieta",
-    "es": "mujer"
+    "pl": "kobieta, żona",
+    "es": "mujer, esposa"
    },
    "fenêtre": {
     "pl": "okno",
     "es": "ventana"
    },
    "fille": {
-    "pl": "dziewczyna",
-    "es": "hija"
+    "pl": "córka, dziewczyna, dziewczynka",
+    "es": "hija, niña"
    },
    "four": {
-    "pl": "piekarnik",
+    "pl": "piec, piekarnik",
     "es": "horno"
    },
    "frigo": {
     "pl": "lodówka",
-    "es": "nevera"
+    "es": "frigorífico, nevera"
    },
    "gâteau": {
     "pl": "ciasto",
-    "es": "pastel"
+    "es": "pastel, tarta"
    },
    "habitaient": {
-    "pl": "mieszkały",
-    "es": "vivían"
+    "pl": "mieszkać, zamieszkiwać",
+    "es": "vivir, habitar"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1522,12 +1702,20 @@
     "es": "ellos"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
    },
    "je": {
     "pl": "ja",
@@ -1546,72 +1734,92 @@
     "es": "Kate (nombre)"
    },
    "l'a": {
-    "pl": "ją (zaimek + avoir)",
-    "es": "la (pronombre + avoir)"
+    "pl": "mieć (on/ona) + go/ją",
+    "es": "haber (él/ella) + lo/la"
    },
    "l'homme": {
     "pl": "mężczyzna",
-    "es": "el hombre"
+    "es": "hombre"
    },
    "l'hôtel": {
     "pl": "hotel",
     "es": "el hotel"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "laissa": {
-    "pl": "upuściła (laisser)",
-    "es": "dejó (laisser)"
+    "pl": "zostawiać",
+    "es": "dejar"
+   },
+   "laissaient": {
+    "pl": "zostawiać",
+    "es": "dejar"
+   },
+   "laissait": {
+    "pl": "zostawiać",
+    "es": "dejar"
    },
    "laisse": {
-    "pl": "zostawia",
-    "es": "deja"
+    "pl": "zostawiać",
+    "es": "dejar"
    },
    "laisser": {
-    "pl": "zostawić",
+    "pl": "zostawiać",
     "es": "dejar"
    },
    "laisserait": {
-    "pl": "pozwoli (tryb warunkowy w mowie zależnej)",
-    "es": "permitiría (condicional en estilo indirecto)"
+    "pl": "zostawiać",
+    "es": "dejar"
+   },
+   "laisserez": {
+    "pl": "zostawiać",
+    "es": "dejar"
    },
    "laisses": {
-    "pl": "pozwolisz",
-    "es": "dejas"
+    "pl": "zostawiać",
+    "es": "dejar"
    },
    "laissé": {
-    "pl": "zostawił",
-    "es": "dejado, dejó"
+    "pl": "zostawiać",
+    "es": "dejar"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "longtemps": {
     "pl": "długo",
-    "es": "mucho tiempo"
+    "es": "mucho tiempo, largo"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
+   "me": {
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
    },
    "mot": {
     "pl": "słowo",
     "es": "palabra"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nommée": {
     "pl": "o nazwisku (nommer)",
@@ -1626,11 +1834,11 @@
     "es": "número"
    },
    "oublié": {
-    "pl": "zapomniał",
-    "es": "olvidado"
+    "pl": "zapominać, zapomnieć",
+    "es": "olvidar"
    },
    "ouverte": {
-    "pl": "otwarte",
+    "pl": "otwarta",
     "es": "abierta"
    },
    "parapluie": {
@@ -1643,111 +1851,152 @@
    },
    "partout": {
     "pl": "wszędzie",
-    "es": "por todas partes"
+    "es": "en todas partes, por todas partes"
+   },
+   "personne": {
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
    },
    "petite": {
     "pl": "mała",
     "es": "pequeña"
    },
+   "porte": {
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
+   },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "pâtisserie": {
-    "pl": "ciasto",
-    "es": "pastel"
+    "pl": "cukiernia, ciastko",
+    "es": "pastelería, dulce"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rester": {
-    "pl": "pozostać",
-    "es": "quedarse"
+    "pl": "zostać, pozostawać",
+    "es": "quedarse, permanecer"
    },
    "ri": {
-    "pl": "roześmiała się (a ri)",
-    "es": "se rió (a ri)"
+    "pl": "śmiać się",
+    "es": "reír, reírse"
+   },
+   "sa": {
+    "pl": "swój, jego, jej",
+    "es": "su"
    },
    "sac": {
-    "pl": "torba",
-    "es": "bolsa"
+    "pl": "torba, torebka",
+    "es": "bolso, saco"
+   },
+   "semaines": {
+    "pl": "tygodnie",
+    "es": "semanas"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "t'aurais": {
-    "pl": "t'aurais – ci (te + aurais, tryb warunkowy)",
-    "es": "t'aurais – te (te + aurais, condicional)"
+    "pl": "miałbyś (ty)",
+    "es": "habrías (tú)"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa"
    },
    "tes": {
     "pl": "twoje",
     "es": "tus"
    },
+   "toby": {
+    "pl": "Toby (imię psa)",
+    "es": "Toby (nombre del perro)"
+   },
    "toi": {
-    "pl": "ty (forma akcentowana)",
-    "es": "ti (forma tónica)"
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toucher": {
+    "pl": "dotykać, dotknąć",
+    "es": "tocar"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "triste": {
+    "pl": "smutny, smutna",
+    "es": "triste"
+   },
+   "trois": {
+    "pl": "trzy",
+    "es": "tres"
    },
    "trop": {
-    "pl": "zbyt",
-    "es": "demasiado"
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "tête": {
+    "pl": "głowa",
+    "es": "cabeza"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "valises": {
-    "pl": "walizki (liczba mnoga od valise)",
-    "es": "maletas (plural de valise)"
+    "pl": "walizki",
+    "es": "maletas"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
  "audio": {
   "en": {
-   "everywhere": "en/tts/035074394385.m4a",
-   "fridge": "en/tts/840129c6e254.m4a",
-   "mess": "en/tts/69ec0748c1ab.m4a",
    "When the postman came, I had already left the parcel here.": "en/tts/be8d0216cdeb.m4a",
    "One day, the girl left the window open.": "en/tts/59d97072b7dc.m4a",
    "When they lived together, they were always leaving a mess.": "en/tts/6e5f52d40a36.m4a",
@@ -1760,6 +2009,11 @@
    "He would leave everything for you.": "en/tts/6b6d8a2edaf7.m4a",
    "I would have left you a note, but I forgot.": "en/tts/e0807e28ab25.m4a",
    "I want you to leave your number here.": "en/tts/6e115f537aa0.m4a",
+   "I was happy that she had left the door open.": "en/tts/8a2708ca0d2b.m4a",
+   "everywhere": "en/tts/035074394385.m4a",
+   "fridge": "en/tts/840129c6e254.m4a",
+   "mess": "en/tts/69ec0748c1ab.m4a",
+   "suitcases": "en/tts/f954d53b997e.m4a",
    "to leave": "en/tts/f4bc01884744.m4a",
    "had left": "en/tts/03b14445cb94.m4a",
    "left": "en/tts/18ce1b4e0b62.m4a",
@@ -1789,12 +2043,14 @@
    "came": "en/tts/5a6ecdef4498.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "dog": "en/tts/41b7899376f4.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
    "everything": "en/tts/55db578ae716.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "forgot": "en/tts/484ef26408c6.m4a",
    "girl": "en/tts/5c7cd88f538a.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "here": "en/tts/e49f0a9937ad.m4a",
@@ -1814,7 +2070,9 @@
    "open": "en/tts/cc78eaebb3e3.m4a",
    "parcel": "en/tts/82da6bf6ddef.m4a",
    "postman": "en/tts/02f4eede35f7.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "table": "en/tts/c30a62b420ec.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "things": "en/tts/c9677f56899f.m4a",
@@ -1823,6 +2081,7 @@
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "umbrella": "en/tts/86b7c361e05e.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
@@ -1898,29 +2157,6 @@
    "dejáramos": "es/tts/5a1601594ab9.m4a",
    "dejarais": "es/tts/9766a6e3af6a.m4a",
    "dejaran": "es/tts/d53e8984a728.m4a",
-   "Sinceramente, se preguntó por qué había dejado su piso cómodo.": "es/tts/9251826ba902.m4a",
-   "Obviamente, el dueño anterior había dejado el lugar en un estado terrible.": "es/tts/f47a98c4684a.m4a",
-   "El calor del exterior entraba en la casa y no dejaba dormir a nadie.": "es/tts/26d0c944e3cf.m4a",
-   "El invierno pasado mi abuela me dejó su pequeña casa en las montañas.": "es/tts/8f10036b36e1.m4a",
-   "El abuelo de Ernesto le dejó una casa vieja en un pueblo de la montaña.": "es/tts/528fcd269942.m4a",
-   "Esta mañana Bruno deja su bolso en la piscina.": "es/tts/98e1102e4b43.m4a",
-   "Diego deja el pastel demasiado tiempo en el horno.": "es/tts/064ac3720d41.m4a",
-   "El animador le dio el premio y le pidió, entre risas, que dejara de hablar.": "es/tts/9f4a2c153e82.m4a",
-   "animador": "es/tts/efd7aea76359.m4a",
-   "cómodo": "es/tts/c2ca2a2e0c2c.m4a",
-   "dejado": "es/tts/96b2dd6e210d.m4a",
-   "desorden": "es/tts/112dcebad681.m4a",
-   "entraba": "es/tts/0c0369f8af3f.m4a",
-   "ernesto": "es/tts/46c61cc63213.m4a",
-   "exterior": "es/tts/d69431cef84a.m4a",
-   "horno": "es/tts/98545ff23f22.m4a",
-   "maletas": "es/tts/9f889a24f1bf.m4a",
-   "nevera": "es/tts/bc189d548b24.m4a",
-   "obviamente": "es/tts/cbd32fcca3fe.m4a",
-   "premio": "es/tts/a9dad239038c.m4a",
-   "risas": "es/tts/65c88320621c.m4a",
-   "sinceramente": "es/tts/ce9143f6e7d3.m4a",
-   "terrible": "es/tts/300e3624dd3f.m4a",
    "Cuando llegó el cartero, ya había dejado aquí el paquete.": "es/tts/05225cb8027c.m4a",
    "Un día, la niña dejó la ventana abierta.": "es/tts/fd8cdd2ff390.m4a",
    "Cuando vivían juntos, siempre dejaban desorden.": "es/tts/082c262be369.m4a",
@@ -1933,6 +2169,37 @@
    "Lo dejaría todo por ti.": "es/tts/ae4088ac8091.m4a",
    "Te habría dejado una nota, pero se me olvidó.": "es/tts/3c7326cc1d95.m4a",
    "Quiero que dejes aquí tu número.": "es/tts/9bc00bfc52a8.m4a",
+   "Estaba contento de que dejara la puerta abierta.": "es/tts/5862bf0ecc22.m4a",
+   "Sinceramente, se preguntó por qué había dejado su piso cómodo.": "es/tts/9251826ba902.m4a",
+   "Obviamente, el dueño anterior había dejado el lugar en un estado terrible.": "es/tts/f47a98c4684a.m4a",
+   "También encontraron un tubo roto que dejaba escapar agua sin parar.": "es/tts/ac40152e7cda.m4a",
+   "El calor del exterior entraba en la casa y no dejaba dormir a nadie.": "es/tts/26d0c944e3cf.m4a",
+   "El invierno pasado mi abuela me dejó su pequeña casa en las montañas.": "es/tts/8f10036b36e1.m4a",
+   "El abuelo de Ernesto le dejó una casa vieja en un pueblo de la montaña.": "es/tts/528fcd269942.m4a",
+   "Ha dejado de llover, pero ya es tarde.": "es/tts/6ec08c22a523.m4a",
+   "Esta mañana Bruno deja su bolso en la piscina.": "es/tts/98e1102e4b43.m4a",
+   "Diego deja el pastel demasiado tiempo en el horno.": "es/tts/064ac3720d41.m4a",
+   "El animador le dio el premio y le pidió, entre risas, que dejara de hablar.": "es/tts/9f4a2c153e82.m4a",
+   "animador": "es/tts/efd7aea76359.m4a",
+   "bizcocho": "es/tts/adcd41318d19.m4a",
+   "cómodo": "es/tts/c2ca2a2e0c2c.m4a",
+   "dejado": "es/tts/96b2dd6e210d.m4a",
+   "dejando": "es/tts/710dcba13997.m4a",
+   "desorden": "es/tts/112dcebad681.m4a",
+   "entraba": "es/tts/0c0369f8af3f.m4a",
+   "ernesto": "es/tts/46c61cc63213.m4a",
+   "escapar": "es/tts/e30feff84b64.m4a",
+   "exterior": "es/tts/d69431cef84a.m4a",
+   "horno": "es/tts/98545ff23f22.m4a",
+   "maletas": "es/tts/9f889a24f1bf.m4a",
+   "nevera": "es/tts/bc189d548b24.m4a",
+   "obviamente": "es/tts/cbd32fcca3fe.m4a",
+   "parar": "es/tts/09f863dab9e4.m4a",
+   "premio": "es/tts/a9dad239038c.m4a",
+   "risas": "es/tts/65c88320621c.m4a",
+   "roto": "es/tts/322874a2988c.m4a",
+   "sinceramente": "es/tts/ce9143f6e7d3.m4a",
+   "terrible": "es/tts/300e3624dd3f.m4a",
    "dejar": "es/tts/97d7e192b299.m4a",
    "dejaba": "es/tts/648558143db9.m4a",
    "Después de tres semanas, Toby dejaba que yo le tocara la cabeza.": "es/tts/d5037561429e.m4a",
@@ -1941,6 +2208,7 @@
    "abierta": "es/tts/2516af5990ea.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "abuelo": "es/tts/a21cec211fb7.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "anterior": "es/tts/8a79621e47d2.m4a",
    "aquí": "es/tts/c279256f977c.m4a",
@@ -1952,6 +2220,7 @@
    "calor": "es/tts/b5c5fdecfd57.m4a",
    "cartero": "es/tts/6a2603a9594d.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "contento": "es/tts/01dc0f8b2aa1.m4a",
    "cosas": "es/tts/45d0a5f5b982.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
@@ -1965,10 +2234,15 @@
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "encontraron": "es/tts/04a6cb1f4283.m4a",
    "entre": "es/tts/90aaacec35cd.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
    "estado": "es/tts/55cdd2da05b9.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "frío": "es/tts/cd24ace6a9b3.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
    "hablar": "es/tts/3e50f6649d00.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
    "había": "es/tts/4c0b601de720.m4a",
@@ -1981,6 +2255,7 @@
    "le": "es/tts/daff42d8baf5.m4a",
    "llaves": "es/tts/dcd0dbc1382f.m4a",
    "llegó": "es/tts/840a23d24a1e.m4a",
+   "llover": "es/tts/c1a8c0e1edf6.m4a",
    "lo": "es/tts/a03885567316.m4a",
    "lugar": "es/tts/add788c2f982.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
@@ -2011,15 +2286,21 @@
    "por": "es/tts/532bb7f9ed99.m4a",
    "preguntó": "es/tts/ea208e7855c8.m4a",
    "pueblo": "es/tts/e5cab4a8a7e6.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
    "rendirse": "es/tts/7ab105810fba.m4a",
    "roja": "es/tts/82e61d30cc95.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "semanas": "es/tts/c2deb4ab11a9.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "también": "es/tts/b01ae36917e4.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
+   "ti": "es/tts/2b0f2112f2fb.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
    "toby": "es/tts/31901e276732.m4a",
    "tocara": "es/tts/c67f98300829.m4a",
@@ -2027,6 +2308,7 @@
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "tres": "es/tts/94a27c449a44.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
+   "tubo": "es/tts/458317303e2e.m4a",
    "tus": "es/tts/22b9e641aa34.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
@@ -2103,33 +2385,128 @@
    "ayons laissé": "fr/tts/9e2c588eb94d.m4a",
    "ayez laissé": "fr/tts/71fb2a99b8f3.m4a",
    "aient laissé": "fr/tts/10785985d358.m4a",
+   "Quand le facteur est arrivé, j'avais déjà laissé le colis ici.": "fr/tts/965eaaf5d9a2.m4a",
+   "Un jour, la petite fille laissa la fenêtre ouverte.": "fr/tts/52bb33fdb7a6.m4a",
+   "Quand ils habitaient ensemble, ils laissaient toujours du désordre.": "fr/tts/ce7e8f6ea060.m4a",
+   "Hier, il a laissé son parapluie dans le bus.": "fr/tts/08d1520cc468.m4a",
+   "Nous avons laissé le gâteau dans le frigo.": "fr/tts/7fcb5e99810d.m4a",
+   "Je laisse toujours mes clés sur la table.": "fr/tts/46c269800caf.m4a",
+   "Tu laisses tes affaires partout !": "fr/tts/d5fac0fb747b.m4a",
+   "Nous allons laisser les valises à l'hôtel.": "fr/tts/25d73a577518.m4a",
+   "Est-ce que vous laisserez le chien à la maison demain ?": "fr/tts/498a900139d4.m4a",
+   "Il laisserait tout pour toi.": "fr/tts/f4885c403199.m4a",
+   "Je t'aurais laissé un mot, mais j'ai oublié.": "fr/tts/de56dcad26c7.m4a",
+   "Je veux que tu laisses ton numéro ici.": "fr/tts/b0f38ab020d6.m4a",
+   "J'étais content qu'elle ait laissé la porte ouverte.": "fr/tts/1014ecb58bad.m4a",
+   "Après trois semaines, Toby me laissait enfin toucher sa tête.": "fr/tts/6bf4d27355da.m4a",
+   "Après ce jour triste, il ne laissait personne entrer dans le jardin.": "fr/tts/7ee53c5ea31c.m4a",
    "La conductrice, une jeune femme nommée Kate, a ri et l'a laissé rester.": "fr/tts/feb16de14577.m4a",
    "L'homme dit pardon et laisse le sac.": "fr/tts/c230cb10adcf.m4a",
    "Diego laisse la pâtisserie trop longtemps dans le four.": "fr/tts/d80caaeba1af.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
+   "affaires": "fr/tts/65b1ec54486c.m4a",
    "conductrice": "fr/tts/2a58e3ea00ac.m4a",
+   "désordre": "fr/tts/28584718ca2d.m4a",
+   "entrer": "fr/tts/6b0ee53737cc.m4a",
+   "four": "fr/tts/b798ab1b3042.m4a",
+   "frigo": "fr/tts/5bfe78a4fcda.m4a",
+   "kate": "fr/tts/9da5798c126b.m4a",
+   "laissé": "fr/tts/905951bc9f74.m4a",
+   "nommée": "fr/tts/8a3dfe79f4d6.m4a",
+   "semaines": "fr/tts/72cafadf5823.m4a",
+   "toby": "fr/tts/99364d6fab7f.m4a",
+   "toucher": "fr/tts/6f0ad629eefd.m4a",
+   "tête": "fr/tts/79d29056e64a.m4a",
+   "valises": "fr/tts/2aa7918906a1.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
+   "colis": "fr/tts/5568713c4716.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "diego": "fr/tts/e6981071b865.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "ensemble": "fr/tts/910f3681683f.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "facteur": "fr/tts/0ebdbfc7d193.m4a",
    "femme": "fr/tts/75e9061d332b.m4a",
-   "four": "fr/tts/b798ab1b3042.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "fille": "fr/tts/904c0dd590bb.m4a",
+   "gâteau": "fr/tts/ceff49293c52.m4a",
+   "habitaient": "fr/tts/885948dc9062.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "jeune": "fr/tts/21e3bf55027d.m4a",
-   "kate": "fr/tts/9da5798c126b.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
    "l'a": "fr/tts/b0576db81431.m4a",
    "l'homme": "fr/tts/d372767bfbaf.m4a",
+   "l'hôtel": "fr/tts/5770d884a42e.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
-   "laissé": "fr/tts/905951bc9f74.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
    "longtemps": "fr/tts/442c34a0fa67.m4a",
-   "nommée": "fr/tts/8a3dfe79f4d6.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "mot": "fr/tts/7ba134906019.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "numéro": "fr/tts/62bac60c9743.m4a",
+   "oublié": "fr/tts/7ac9daca51cf.m4a",
+   "ouverte": "fr/tts/b8948ff90086.m4a",
+   "parapluie": "fr/tts/400433f33e9e.m4a",
    "pardon": "fr/tts/238cc2e0cf32.m4a",
+   "partout": "fr/tts/15843c79b762.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
    "pâtisserie": "fr/tts/4f3e29042133.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "rester": "fr/tts/a4826f1d4448.m4a",
    "ri": "fr/tts/70bc501e7243.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
    "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "t'aurais": "fr/tts/46c5eb66e97d.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "triste": "fr/tts/1c58205063d3.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
    "trop": "fr/tts/8f88ce89ff9c.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

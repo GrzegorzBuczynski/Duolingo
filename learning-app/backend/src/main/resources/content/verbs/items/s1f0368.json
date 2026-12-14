@@ -423,10 +423,10 @@
    "fr": "Il enleva son chapeau et salua."
   },
   "IMPF": {
-   "pl": "Wczoraj o siedmej zdejmowaliście rękawiczki.",
-   "en": "Yesterday at seven, you were taking off your gloves.",
-   "es": "Ayer a las siete os quitabais los guantes.",
-   "fr": "Hier à sept heures, vous enleviez vos gants."
+   "pl": "Zdejmowałam buty, gdy zadzwonił telefon.",
+   "en": "I was taking off my shoes when the phone rang.",
+   "es": "Me quitaba los zapatos cuando sonó el teléfono.",
+   "fr": "J'enlevais mes chaussures quand le téléphone a sonné."
   },
   "PAST": {
    "pl": "Wczoraj zdjął buty w przedpokoju.",
@@ -450,7 +450,7 @@
    "pl": "Zdejmujesz teraz płaszcz?",
    "en": "Are you taking off your coat now?",
    "es": "¿Te estás quitando el abrigo ahora?",
-   "fr": "Tu enlèves ton manteau là ?"
+   "fr": "Tu es en train d'enlever ton manteau ?"
   },
   "NEAR": {
    "pl": "Zaraz zdejmę okulary.",
@@ -469,6 +469,12 @@
    "en": "She would take off her hat at home.",
    "es": "Se quitaría el gorro en casa.",
    "fr": "Elle enlèverait son bonnet à la maison."
+  },
+  "COND2": {
+   "pl": "Zdjąłbyś był buty, gdybyś wiedział, że są mokre?",
+   "en": "Would you have taken off your shoes if you had known they were wet?",
+   "es": "¿Te habrías quitado los zapatos si hubieras sabido que estaban mojados?",
+   "fr": "Tu aurais enlevé tes chaussures si tu avais su qu'elles étaient mouillées ?"
   },
   "SUBJ": {
    "pl": "Chcę, żebyś zdjął sweter.",
@@ -527,14 +533,6 @@
      "es": "Ya nos hemos quitado la ropa mojada.",
      "fr": "Nous avons déjà enlevé nos vêtements mouillés."
     }
-   ],
-   "PRES": [
-    {
-     "pl": "Zdejmujesz teraz płaszcz?",
-     "en": "Are you taking off your coat now?",
-     "es": "¿Te estás quitando el abrigo ahora?",
-     "fr": "Tu enlèves ton manteau là ?"
-    }
    ]
   }
  },
@@ -551,49 +549,54 @@
     "fr": "toujours"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "boots": {
-    "pl": "buty",
+    "pl": "buty, botki",
     "es": "botas",
     "fr": "bottes"
    },
+   "bowed": {
+    "pl": "skłaniać się, kłaniać się",
+    "es": "inclinarse, hacer una reverencia",
+    "fr": "s'incliner, saluer"
+   },
    "clothes": {
-    "pl": "ubrania",
+    "pl": "ubrania, ubrania",
     "es": "ropa",
     "fr": "vêtements"
    },
    "coat": {
-    "pl": "płaszcz",
+    "pl": "płaszcz, kurtka",
     "es": "abrigo",
     "fr": "manteau"
    },
    "coming": {
-    "pl": "zbliżają się (was coming)",
-    "es": "se acercaba (was coming)",
-    "fr": "approche"
+    "pl": "przychodzenie, przyjście",
+    "es": "venir, llegada",
+    "fr": "venir, arrivée"
    },
    "door": {
     "pl": "drzwi",
@@ -601,24 +604,24 @@
     "fr": "porte"
    },
    "glasses": {
-    "pl": "okulary",
-    "es": "las gafas",
-    "fr": "lunettes"
+    "pl": "okulary, szklanki",
+    "es": "gafas, vasos",
+    "fr": "lunettes, verres"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hall": {
-    "pl": "sala",
-    "es": "sala",
-    "fr": "salle"
+    "pl": "sala, hol",
+    "es": "sala, vestíbulo",
+    "fr": "salle, hall"
    },
    "hat": {
     "pl": "kapelusz",
@@ -626,54 +629,69 @@
     "fr": "chapeau"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "helmets": {
+    "pl": "hełmy, kaski",
+    "es": "cascos, cascos",
+    "fr": "casques"
+   },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "herself": {
-    "pl": "sama",
-    "es": "ella misma",
+    "pl": "sama, siebie",
+    "es": "ella misma, se",
     "fr": "elle-même"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "i": {
     "pl": "ja",
     "es": "yo",
     "fr": "je"
    },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "needed": {
-    "pl": "potrzebował",
-    "es": "necesitaba",
-    "fr": "avait besoin de"
+    "pl": "potrzebować",
+    "es": "necesitar",
+    "fr": "avoir besoin de"
    },
    "now": {
     "pl": "teraz",
@@ -681,24 +699,29 @@
     "fr": "maintenant"
    },
    "off": {
-    "pl": "zgaszone",
-    "es": "apagadas",
-    "fr": "éteintes"
+    "pl": "wyłączyć (off)",
+    "es": "apagado, fuera",
+    "fr": "éteint, hors"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
    },
    "pyjamas": {
     "pl": "piżama",
     "es": "pijama",
     "fr": "pyjama"
    },
-   "seven": {
-    "pl": "siedem",
-    "es": "siete",
-    "fr": "sept"
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "she": {
     "pl": "ona",
@@ -712,63 +735,68 @@
    },
    "sweater": {
     "pl": "sweter",
-    "es": "el jersey",
-    "fr": "un pull"
+    "es": "suéter, jersey",
+    "fr": "pull"
    },
    "take": {
-    "pl": "zabierają",
-    "es": "se llevan",
-    "fr": "prendre"
+    "pl": "zdejmować (to take off)",
+    "es": "quitarse (to take off)",
+    "fr": "enlever (to take off)"
    },
    "taken": {
-    "pl": "wzięte",
-    "es": "sacado / tomado",
-    "fr": "pris"
+    "pl": "zdejmować (to take off)",
+    "es": "quitarse (to take off)",
+    "fr": "enlever (to take off)"
    },
    "takes": {
-    "pl": "bierze",
-    "es": "toma",
-    "fr": "prend"
+    "pl": "zdejmować (to take off)",
+    "es": "quitarse (to take off)",
+    "fr": "enlever (to take off)"
    },
    "taking": {
-    "pl": "dostarczał (had been taking)",
-    "es": "tomando",
-    "fr": "apportait / portait (had been taking)"
+    "pl": "zdejmować (to take off)",
+    "es": "quitarse (to take off)",
+    "fr": "enlever (to take off)"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "took": {
-    "pl": "wziął",
-    "es": "tomó",
-    "fr": "a pris"
+    "pl": "zdejmować (to take off)",
+    "es": "quitarse (to take off)",
+    "fr": "enlever (to take off)"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "washes": {
-    "pl": "myje się",
-    "es": "se lava",
-    "fr": "se lave"
+    "pl": "myć się",
+    "es": "lavarse",
+    "fr": "se laver"
    },
    "we": {
     "pl": "my",
@@ -776,24 +804,29 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "wet": {
-    "pl": "mokrej",
-    "es": "mojado",
-    "fr": "mouillé"
+    "pl": "mokry, mokra",
+    "es": "mojado, húmedo",
+    "fr": "mouillé, humide"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -801,188 +834,264 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abrigo": {
-    "pl": "płaszcz",
+    "pl": "płaszcz, płaszczyk",
     "fr": "manteau"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "botas": {
-    "pl": "buty",
+    "pl": "buty, kozaki",
     "fr": "bottes"
    },
    "casa": {
     "pl": "dom",
     "fr": "maison"
    },
+   "cascos": {
+    "pl": "kaski",
+    "fr": "casques"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entrada": {
-    "pl": "wejście",
+    "pl": "wejście, wstęp",
     "fr": "entrée"
    },
    "entrar": {
-    "pl": "wejść",
+    "pl": "wchodzić, wejść",
     "fr": "entrer"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "estaban": {
+    "pl": "być (oni)",
+    "fr": "être (ils)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "gafas": {
-    "pl": "okulary",
+    "pl": "okulary, okulary (l.mn. od gafa)",
     "fr": "lunettes"
    },
    "gorro": {
     "pl": "czapka",
     "fr": "bonnet"
    },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "jersey": {
     "pl": "sweter",
     "fr": "pull"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "lava": {
-    "pl": "myje",
-    "fr": "lave (laver)"
+    "pl": "prać, myć",
+    "fr": "laver"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mojada": {
-    "pl": "mokrej",
+    "pl": "mokra",
     "fr": "mouillée"
    },
+   "mojados": {
+    "pl": "mokre, przemoczone",
+    "fr": "mouillés, trempés"
+   },
    "necesario": {
-    "pl": "konieczne",
+    "pl": "potrzebny, konieczny",
     "fr": "nécessaire"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "pasillo": {
-    "pl": "korytarz",
-    "fr": "couloir"
+    "pl": "przejście (w samolocie), korytarz",
+    "fr": "couloir, allée"
    },
    "pijama": {
     "pl": "piżama",
     "fr": "pyjama"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "quita": {
-    "pl": "quitar – zdejmować",
-    "fr": "quitar – enlever"
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitaba": {
+    "pl": "zdejmować",
+    "fr": "enlever"
    },
    "quitado": {
-    "pl": "usunął (había quitado)",
-    "fr": "retiré (había quitado)"
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitando": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitaran": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitarme": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitarás": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quitaría": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quites": {
+    "pl": "zdejmować",
+    "fr": "enlever"
+   },
+   "quito": {
+    "pl": "zdejmować",
+    "fr": "enlever"
    },
    "quitó": {
-    "pl": "usunęła",
-    "fr": "a enlevé"
+    "pl": "zdejmować",
+    "fr": "enlever"
    },
    "ropa": {
-    "pl": "ubrania",
+    "pl": "ubrania, odzież",
     "fr": "vêtements"
    },
+   "sabido": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
    "saludó": {
-    "pl": "powitało",
-    "fr": "salua"
+    "pl": "witać, pozdrawiać",
+    "fr": "saluer, dire bonjour"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
    },
    "siempre": {
     "pl": "zawsze",
     "fr": "toujours"
    },
-   "siete": {
-    "pl": "siedem",
-    "fr": "sept"
-   },
    "sombrero": {
     "pl": "kapelusz",
     "fr": "chapeau"
    },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "zapatos": {
     "pl": "buty",
@@ -991,47 +1100,63 @@
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aient": {
-    "pl": "mieli (tryb łączący)",
-    "es": "hubieran (subjuntivo, auxiliar avoir)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
+   },
+   "aurais": {
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avais": {
+    "pl": "mieć",
+    "es": "tener"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bonnet": {
-    "pl": "czapce",
+    "pl": "czapka (bez daszka)",
     "es": "gorro"
    },
    "bottes": {
-    "pl": "buty",
+    "pl": "buty, botki",
     "es": "botas"
    },
+   "casques": {
+    "pl": "kaski",
+    "es": "cascos"
+   },
    "chapeau": {
-    "pl": "kapelusz",
+    "pl": "kapelusz, czapka",
     "es": "sombrero"
    },
    "chaussures": {
     "pl": "buty",
     "es": "zapatos"
    },
+   "d'enlever": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
    "d'entrer": {
-    "pl": "wejść (de przed samogłosem)",
-    "es": "entrar (de delante de vocal)"
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "déjà": {
@@ -1042,9 +1167,37 @@
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "enleva": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "enlever": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
    "enlevé": {
-    "pl": "enlever – usunąć",
-    "es": "enlever – quitar"
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "enlèverait": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "enlèveras": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "enlèves": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "et": {
     "pl": "i",
@@ -1052,11 +1205,7 @@
    },
    "fallait": {
     "pl": "trzeba było",
-    "es": "había que"
-   },
-   "heures": {
-    "pl": "godziny",
-    "es": "horas"
+    "es": "haber que (pasado)"
    },
    "hier": {
     "pl": "wczoraj",
@@ -1070,6 +1219,14 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'enlevais": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
+   "j'enlève": {
+    "pl": "zdejmować",
+    "es": "quitarse"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -1079,8 +1236,12 @@
     "es": "la entrada"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "leurs": {
     "pl": "ich",
@@ -1090,25 +1251,29 @@
     "pl": "okulary",
     "es": "gafas"
    },
-   "là": {
-    "pl": "tam",
-    "es": "allí"
-   },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
    "manteau": {
-    "pl": "płaszcz",
+    "pl": "płaszcz, płaszczyk",
     "es": "abrigo"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
+   },
+   "mouillées": {
+    "pl": "mokre",
+    "es": "mojadas"
+   },
+   "mouillés": {
+    "pl": "mokre, zmoczone",
+    "es": "mojados"
    },
    "nos": {
     "pl": "nasze",
-    "es": "nuestros"
+    "es": "nuestros, nuestras"
    },
    "nous": {
     "pl": "my",
@@ -1116,63 +1281,91 @@
    },
    "pull": {
     "pl": "sweter",
-    "es": "suéter"
+    "es": "suéter, jersey"
+   },
+   "qu'elles": {
+    "pl": "że one",
+    "es": "que ellas"
    },
    "qu'ils": {
     "pl": "że oni",
     "es": "que ellos"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "salua": {
-    "pl": "pożegnał",
-    "es": "saludó"
-   },
-   "sept": {
-    "pl": "siedem",
-    "es": "siete"
+    "pl": "witać, pozdrawiać",
+    "es": "saludar"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
+   },
+   "su": {
+    "pl": "wiedzieć, znać",
+    "es": "saber"
    },
    "tes": {
     "pl": "twoje",
     "es": "tus"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
-   "vais": {
-    "pl": "idę",
-    "es": "voy"
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
    },
-   "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vêtements": {
-    "pl": "ubrania",
+    "pl": "ubrania, odzież",
     "es": "ropa"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étaient": {
+    "pl": "być (oni, czas przeszły)",
+    "es": "ser/estar (ellos, pasado)"
    }
   }
  },
@@ -1196,17 +1389,9 @@
    "am taking off": "en/tts/5c1d23b712a4.m4a",
    "are taking off": "en/tts/2c5e787bd11c.m4a",
    "is taking off": "en/tts/ad61fbb7e9a7.m4a",
-   "She takes off her pyjamas and washes herself.": "en/tts/6daf13351f77.m4a",
-   "coming": "en/tts/545d0e6da9ed.m4a",
-   "glasses": "en/tts/a8139019c08b.m4a",
-   "hall": "en/tts/f31c9ea0bcb3.m4a",
-   "off": "en/tts/661cd583d028.m4a",
-   "pyjamas": "en/tts/18a50eecb93a.m4a",
-   "sweater": "en/tts/4e445a0fb90c.m4a",
-   "wet": "en/tts/8234d2700728.m4a",
    "They had taken off their helmets before coming in.": "en/tts/c459e4c759cf.m4a",
    "He took off his hat and bowed.": "en/tts/12c362d26cc6.m4a",
-   "Yesterday at seven, you were taking off your gloves.": "en/tts/c1708f428632.m4a",
+   "I was taking off my shoes when the phone rang.": "en/tts/01b4a9cab705.m4a",
    "He took off his boots in the hall yesterday.": "en/tts/ec9780002cb1.m4a",
    "We have already taken off our wet clothes.": "en/tts/5ed9fc1eb86f.m4a",
    "I always take off my shoes at home.": "en/tts/8a945edf1fe2.m4a",
@@ -1214,8 +1399,18 @@
    "I am going to take off my glasses.": "en/tts/0051a705531c.m4a",
    "You will take off your shoes at the door.": "en/tts/ae7a7e96813f.m4a",
    "She would take off her hat at home.": "en/tts/3d27bb507905.m4a",
+   "Would you have taken off your shoes if you had known they were wet?": "en/tts/e13bd7e29861.m4a",
    "I want you to take off your sweater.": "en/tts/4a531902d610.m4a",
    "They needed to take off their shoes before coming in.": "en/tts/34f80b715ff0.m4a",
+   "She takes off her pyjamas and washes herself.": "en/tts/6daf13351f77.m4a",
+   "bowed": "en/tts/908cd44f7807.m4a",
+   "glasses": "en/tts/a8139019c08b.m4a",
+   "hall": "en/tts/f31c9ea0bcb3.m4a",
+   "helmets": "en/tts/5cb899dae434.m4a",
+   "off": "en/tts/661cd583d028.m4a",
+   "pyjamas": "en/tts/18a50eecb93a.m4a",
+   "sweater": "en/tts/4e445a0fb90c.m4a",
+   "wet": "en/tts/8234d2700728.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
    "am": "en/tts/0404d55093fd.m4a",
@@ -1226,6 +1421,7 @@
    "boots": "en/tts/0572610d604e.m4a",
    "clothes": "en/tts/fdbb00275573.m4a",
    "coat": "en/tts/ceeb027c14af.m4a",
+   "coming": "en/tts/545d0e6da9ed.m4a",
    "door": "en/tts/a825a0202b3f.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
@@ -1237,12 +1433,15 @@
    "his": "en/tts/6d10857b8e80.m4a",
    "home": "en/tts/8f0684e0edcc.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "needed": "en/tts/27494cecf30e.m4a",
    "now": "en/tts/ea12061777e4.m4a",
    "our": "en/tts/df715eab84b7.m4a",
-   "seven": "en/tts/28c31a0c2499.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "shoes": "en/tts/08f63fc6be6f.m4a",
    "take": "en/tts/8ec78aba3bb6.m4a",
@@ -1255,9 +1454,11 @@
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "took": "en/tts/9e6aa5d43b20.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "washes": "en/tts/f236515ad8e4.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "would": "en/tts/006058baabf0.m4a",
    "yesterday": "en/tts/3a6b60816e6b.m4a",
@@ -1337,16 +1538,9 @@
    "nos quitáramos": "es/tts/63a66060359b.m4a",
    "os quitarais": "es/tts/2358d50ee6d0.m4a",
    "se quitaran": "es/tts/42b680c3dd99.m4a",
-   "gafas": "es/tts/fc6525067f5c.m4a",
-   "gorro": "es/tts/61767721404a.m4a",
-   "mojada": "es/tts/2ea09433067f.m4a",
-   "pasillo": "es/tts/8937cadcfd5e.m4a",
-   "quitado": "es/tts/7eb6fed2c64e.m4a",
-   "quitó": "es/tts/55a93446fb41.m4a",
-   "saludó": "es/tts/81561e72074d.m4a",
    "Se habían quitado los cascos antes de entrar.": "es/tts/130284eaf526.m4a",
    "Se quitó el sombrero y saludó.": "es/tts/e93ee2d50c57.m4a",
-   "Ayer a las siete os quitabais los guantes.": "es/tts/c3a55c8e8aa8.m4a",
+   "Me quitaba los zapatos cuando sonó el teléfono.": "es/tts/a10df4afe95d.m4a",
    "Ayer se quitó las botas en el pasillo.": "es/tts/56fae05fab98.m4a",
    "Ya nos hemos quitado la ropa mojada.": "es/tts/57c7ea292b57.m4a",
    "Siempre me quito los zapatos en casa.": "es/tts/32cc43f378d7.m4a",
@@ -1354,8 +1548,28 @@
    "Voy a quitarme las gafas.": "es/tts/4f69e77a56f0.m4a",
    "Te quitarás los zapatos en la entrada.": "es/tts/0f93a046a813.m4a",
    "Se quitaría el gorro en casa.": "es/tts/7c4864df3839.m4a",
+   "¿Te habrías quitado los zapatos si hubieras sabido que estaban mojados?": "es/tts/b028dd62aac4.m4a",
    "Quiero que te quites el jersey.": "es/tts/8e9e672d0257.m4a",
    "Era necesario que se quitaran los zapatos antes de entrar.": "es/tts/25d535b72aba.m4a",
+   "cascos": "es/tts/cc13ee422f92.m4a",
+   "estaban": "es/tts/8e2888e27b4c.m4a",
+   "gafas": "es/tts/fc6525067f5c.m4a",
+   "gorro": "es/tts/61767721404a.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
+   "mojada": "es/tts/2ea09433067f.m4a",
+   "mojados": "es/tts/c6dbbf3e874b.m4a",
+   "quitaba": "es/tts/2168a4c6f910.m4a",
+   "quitado": "es/tts/7eb6fed2c64e.m4a",
+   "quitando": "es/tts/af13b0b8d295.m4a",
+   "quitaran": "es/tts/5423a2fd8e2d.m4a",
+   "quitarme": "es/tts/658f71440899.m4a",
+   "quitarás": "es/tts/dbd51b12e19a.m4a",
+   "quitaría": "es/tts/0735ab113b7a.m4a",
+   "quites": "es/tts/ff8253cfc67a.m4a",
+   "quito": "es/tts/2d80f8856c38.m4a",
+   "quitó": "es/tts/55a93446fb41.m4a",
+   "saludó": "es/tts/81561e72074d.m4a",
    "Ella se quita el pijama y se lava.": "es/tts/846b7dcea962.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abrigo": "es/tts/f8b3b3f3a96e.m4a",
@@ -1364,6 +1578,7 @@
    "ayer": "es/tts/4e9768bc6861.m4a",
    "botas": "es/tts/5b20d949008e.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
@@ -1371,6 +1586,7 @@
    "entrada": "es/tts/fcaaea708913.m4a",
    "entrar": "es/tts/1287aa022779.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "jersey": "es/tts/cbd87696084e.m4a",
@@ -1381,15 +1597,20 @@
    "me": "es/tts/7ef51c0638c2.m4a",
    "necesario": "es/tts/5c26a92b71c4.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
+   "pasillo": "es/tts/8937cadcfd5e.m4a",
    "pijama": "es/tts/98f310602ca0.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "quita": "es/tts/cef560eddae6.m4a",
    "ropa": "es/tts/67cefaff59e3.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
-   "siete": "es/tts/e5cf06c18c5a.m4a",
    "sombrero": "es/tts/da4b82c1af2d.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
    "voy": "es/tts/b07aea63923c.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
@@ -1419,7 +1640,6 @@
    "avons enlevé": "fr/tts/08087b74a066.m4a",
    "avez enlevé": "fr/tts/fdc3ff5d52bf.m4a",
    "ont enlevé": "fr/tts/bb5b418578b9.m4a",
-   "enlève": "fr/tts/e14d96d518e9.m4a",
    "enlèves": "fr/tts/5d7f05fa0adc.m4a",
    "enlevons": "fr/tts/598283395471.m4a",
    "enlevez": "fr/tts/141d150eeee0.m4a",
@@ -1457,7 +1677,83 @@
    "ait enlevé": "fr/tts/22e916792366.m4a",
    "ayons enlevé": "fr/tts/10e422d4b3a8.m4a",
    "ayez enlevé": "fr/tts/7f95bc3d1e67.m4a",
-   "aient enlevé": "fr/tts/b3e3b675d7ed.m4a"
+   "aient enlevé": "fr/tts/b3e3b675d7ed.m4a",
+   "Ils avaient enlevé leurs casques avant d'entrer.": "fr/tts/01a1b62d595c.m4a",
+   "Il enleva son chapeau et salua.": "fr/tts/fd1d1cb8e3cf.m4a",
+   "J'enlevais mes chaussures quand le téléphone a sonné.": "fr/tts/5983c6a3858f.m4a",
+   "Hier, il a enlevé ses bottes dans l'entrée.": "fr/tts/3663d6a9f9a2.m4a",
+   "Nous avons déjà enlevé nos vêtements mouillés.": "fr/tts/fca105097765.m4a",
+   "J'enlève toujours mes chaussures à la maison.": "fr/tts/459ffc9ebbd6.m4a",
+   "Tu es en train d'enlever ton manteau ?": "fr/tts/d143d597f980.m4a",
+   "Je vais enlever mes lunettes.": "fr/tts/56ba8e3475ca.m4a",
+   "Tu enlèveras tes chaussures à l'entrée.": "fr/tts/2b978c15bcba.m4a",
+   "Elle enlèverait son bonnet à la maison.": "fr/tts/86caa077fb09.m4a",
+   "Tu aurais enlevé tes chaussures si tu avais su qu'elles étaient mouillées ?": "fr/tts/e8a027b8a501.m4a",
+   "Je veux que tu enlèves ton pull.": "fr/tts/319cc3817fd4.m4a",
+   "Il fallait qu'ils aient enlevé leurs chaussures avant d'entrer.": "fr/tts/e5f0b75cdc4b.m4a",
+   "bonnet": "fr/tts/a2a9d8803f45.m4a",
+   "casques": "fr/tts/d4d9e065744d.m4a",
+   "d'enlever": "fr/tts/8917c1e67177.m4a",
+   "d'entrer": "fr/tts/af081ac9f9da.m4a",
+   "enlevé": "fr/tts/82718a4cb22c.m4a",
+   "j'enlevais": "fr/tts/58c64381c129.m4a",
+   "j'enlève": "fr/tts/8fefdd6efa33.m4a",
+   "lunettes": "fr/tts/883344256c4c.m4a",
+   "mouillées": "fr/tts/defcc03bdd26.m4a",
+   "mouillés": "fr/tts/92d9a84e40cb.m4a",
+   "salua": "fr/tts/e8d1024470e3.m4a",
+   "enlève": "fr/tts/e14d96d518e9.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bottes": "fr/tts/7690ba8bc5f9.m4a",
+   "chapeau": "fr/tts/e5e1c312f9d0.m4a",
+   "chaussures": "fr/tts/e795208c4354.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fallait": "fr/tts/f57f99b44d30.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'entrée": "fr/tts/d104ef736c94.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leurs": "fr/tts/2908150a6ce6.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "manteau": "fr/tts/e25865e780ed.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pull": "fr/tts/5bda8766af99.m4a",
+   "qu'elles": "fr/tts/a86c742f0db3.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vêtements": "fr/tts/ea33f8e9fcd4.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étaient": "fr/tts/3316b47c2f40.m4a"
   }
  }
 }

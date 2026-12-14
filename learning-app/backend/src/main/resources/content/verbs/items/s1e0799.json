@@ -422,6 +422,12 @@
    "es": "Puse la espada en la mesa y miré al rey.",
    "fr": "Je posai l'épée sur la table et je regardai le roi."
   },
+  "IMPF": {
+   "pl": "Kładałem książki na stół.",
+   "en": "I was putting the books on the table.",
+   "es": "Ponía los libros en la mesa.",
+   "fr": "Je posais les livres sur la table."
+  },
   "PAST": {
    "pl": "Wczoraj postawił telewizor na stole.",
    "en": "Yesterday he put the TV on the table.",
@@ -429,10 +435,10 @@
    "fr": "Hier, il a posé le téléviseur sur la table."
   },
   "PERF": {
-   "pl": "Dziś już odłożyliśmy wszystkie zakupy do lodówki.",
-   "en": "We have already put all the shopping in the fridge.",
-   "es": "Hoy ya hemos puesto toda la compra en la nevera.",
-   "fr": "Aujourd'hui, nous avons déjà posé toutes les courses dans le frigo."
+   "pl": "Dziś już odłożyliśmy wszystkie zakupy na stół.",
+   "en": "We have already put all the shopping on the table.",
+   "es": "Hoy ya hemos puesto toda la compra en la mesa.",
+   "fr": "Aujourd'hui, nous avons déjà posé toutes les courses sur la table."
   },
   "PRES": {
    "pl": "Zawsze stawiam klucze na półce.",
@@ -475,6 +481,12 @@
    "en": "I want them to put their phones away before dinner.",
    "es": "Quiero que pongan sus móviles antes de la cena.",
    "fr": "Je veux qu'ils posent leurs téléphones avant le dîner."
+  },
+  "SUBJ2": {
+   "pl": "Zdziwiło mnie, że położyłeś tam klucze.",
+   "en": "It surprised me that you had put the keys there.",
+   "es": "Me sorprendió que pusieras las llaves allí.",
+   "fr": "Cela m'a surpris que tu aies posé les clés là."
   }
  },
  "more": {
@@ -549,9 +561,9 @@
      "fr": "Ce soir-là, il a mis le canard à bouillir sur la grande cuisinière."
     },
     {
-     "es": "Puso en la bolsa una nevera portátil pequeña, agua y sándwiches.",
-     "pl": "Włożyła do torby małą lodówkę turystyczną, wodę i kanapki.",
-     "fr": "Elle a mis une petite glacière, de l'eau et des sandwichs dans son sac."
+     "es": "La abuela puso servilletas nuevas en la mesa grande.",
+     "pl": "Babcia położyła nowe serwetki na dużym stole.",
+     "fr": "La mamie a mis de nouvelles serviettes sur la grande table."
     }
    ],
    "PRES": [
@@ -569,16 +581,35 @@
      "es": "El profesor pone nueve gambas en la paella.",
      "pl": "Nauczyciel wkłada dziewięć krewetek do paelli.",
      "fr": "Le professeur met neuf gambas dans la paella."
+    },
+    {
+     "es": "Pone sus libros en un estante simple cerca de la ventana.",
+     "pl": "Stawia swoje książki na prostej półce przy oknie.",
+     "fr": "Elle met ses livres sur une étagère simple près de la fenêtre."
+    }
+   ],
+   "SUBJ2": [
+    {
+     "es": "Klara, que es una pianista dotada, le pidió que pusiera la grabación.",
+     "pl": "Klara, utalentowana pianistka, poprosiła go, żeby włączył nagranie.",
+     "fr": "Klara, qui est une pianiste douée, a demandé à son grand-père de le passer bruyamment."
     }
    ]
   },
   "fr": {
+   "LIT": [
+    {
+     "fr": "Elle lui posa une devinette amusante pour savoir d'où venait sa musique.",
+     "pl": "Zadała mu zabawną zagadkę, żeby dowiedzieć się, skąd pochodzi jego muzyka.",
+     "es": "Le hizo una adivinanza divertida para saber de dónde venía su música."
+    }
+   ],
    "PAST": [
     {
-     "pl": "Dziś już odłożyliśmy wszystkie zakupy do lodówki.",
-     "en": "We have already put all the shopping in the fridge.",
-     "es": "Hoy ya hemos puesto toda la compra en la nevera.",
-     "fr": "Aujourd'hui, nous avons déjà posé toutes les courses dans le frigo."
+     "pl": "Dziś już odłożyliśmy wszystkie zakupy na stół.",
+     "en": "We have already put all the shopping on the table.",
+     "es": "Hoy ya hemos puesto toda la compra en la mesa.",
+     "fr": "Aujourd'hui, nous avons déjà posé toutes les courses sur la table."
     },
     {
      "fr": "Marta a posé la lettre sur la table et a aidé Manuel.",
@@ -588,9 +619,19 @@
    ],
    "PRES": [
     {
+     "fr": "Son cerveau pose une grande question.",
+     "pl": "Jej mózg zadaje jedno wielkie pytanie.",
+     "es": "Su cerebro hace una gran pregunta."
+    },
+    {
      "fr": "Le voisin pose les mains sur son coeur.",
      "pl": "Sąsiad kładzie ręce na sercu.",
      "es": "El vecino pone las manos en el corazón."
+    },
+    {
+     "fr": "Le directeur pose des questions simples.",
+     "pl": "Dyrektor zadaje proste pytania.",
+     "es": "El director hace preguntas simples."
     },
     {
      "fr": "Il pose le haricot dans son petit panier.",
@@ -603,14 +644,14 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -623,29 +664,29 @@
     "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
    },
    "backpack": {
     "pl": "plecak",
@@ -658,9 +699,9 @@
     "fr": "lit"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "books": {
     "pl": "książki",
@@ -673,12 +714,12 @@
     "fr": "étagère"
    },
    "clean": {
-    "pl": "czyste",
-    "es": "limpio",
-    "fr": "propre"
+    "pl": "sprzątać, czysty",
+    "es": "limpiar, limpio",
+    "fr": "nettoyer, propre"
    },
    "dinner": {
-    "pl": "kolacja",
+    "pl": "obiad, kolacja",
     "es": "cena",
     "fr": "dîner"
    },
@@ -687,8 +728,13 @@
     "es": "documentos",
     "fr": "documents"
    },
+   "dresser": {
+    "pl": "komoda",
+    "es": "cómoda",
+    "fr": "commode"
+   },
    "dust": {
-    "pl": "kurz",
+    "pl": "kurz, pył",
     "es": "polvo",
     "fr": "poussière"
    },
@@ -698,14 +744,14 @@
     "fr": "tout"
    },
    "explained": {
-    "pl": "wyjaśnił",
-    "es": "explicó",
-    "fr": "a expliqué"
+    "pl": "wyjaśniać, tłumaczyć",
+    "es": "explicar",
+    "fr": "expliquer"
    },
    "figure": {
-    "pl": "suma, kwota",
-    "es": "cifra",
-    "fr": "chiffre, somme"
+    "pl": "figura, postać, rzeźba",
+    "es": "figura, escultura",
+    "fr": "figure, silhouette, sculpture"
    },
    "flowers": {
     "pl": "kwiaty",
@@ -713,39 +759,34 @@
     "fr": "fleurs"
    },
    "found": {
-    "pl": "znalazł",
-    "es": "encontró",
-    "fr": "a trouvé"
-   },
-   "fridge": {
-    "pl": "lodówka",
-    "es": "nevera",
-    "fr": "réfrigérateur"
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
    },
    "get": {
-    "pl": "dostają",
-    "es": "reciben",
-    "fr": "get hurt – se blesser"
+    "pl": "wstawać, dostawać",
+    "es": "levantarse, conseguir",
+    "fr": "se lever, obtenir"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hands": {
-    "pl": "ręce",
+    "pl": "ręce, dłonie",
     "es": "manos",
     "fr": "mains"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -759,18 +800,18 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "i": {
     "pl": "ja",
@@ -778,34 +819,34 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "into": {
-    "pl": "do",
-    "es": "en",
+    "pl": "w, do (wewnątrz)",
+    "es": "en, dentro de",
     "fr": "dans"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "its": {
-    "pl": "jego",
+    "pl": "jego, swój",
     "es": "su",
-    "fr": "ses"
+    "fr": "son, sa"
    },
    "keys": {
-    "pl": "key – klucze",
-    "es": "key – llaves",
-    "fr": "key – les clés"
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
    },
    "king": {
     "pl": "król",
@@ -813,24 +854,29 @@
     "fr": "roi"
    },
    "looked": {
-    "pl": "wyglądał",
-    "es": "parecía",
-    "fr": "ressemblait"
+    "pl": "patrzeć, spojrzeć",
+    "es": "mirar",
+    "fr": "regarder"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
    "neighbour": {
-    "pl": "sąsiad",
-    "es": "vecino",
-    "fr": "voisin"
+    "pl": "sąsiad, sąsiadka",
+    "es": "vecino, vecina",
+    "fr": "voisin, voisine"
    },
    "nine": {
     "pl": "dziewięć",
@@ -843,9 +889,9 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "paella": {
     "pl": "paella",
@@ -853,14 +899,14 @@
     "fr": "paella (plat)"
    },
    "phones": {
-    "pl": "dzwoni",
-    "es": "llama (por teléfono)",
-    "fr": "téléphone"
+    "pl": "telefony",
+    "es": "teléfonos",
+    "fr": "téléphones"
    },
    "place": {
-    "pl": "miejsce",
-    "es": "lugar",
-    "fr": "endroit"
+    "pl": "miejsce, dom",
+    "es": "lugar, casa",
+    "fr": "endroit, chez"
    },
    "prawns": {
     "pl": "krewetki",
@@ -868,14 +914,19 @@
     "fr": "crevettes"
    },
    "put": {
-    "pl": "położyła",
-    "es": "puso",
-    "fr": "a mis"
+    "pl": "kłaść, stawiać",
+    "es": "poner",
+    "fr": "poser"
    },
    "puts": {
-    "pl": "kładzie",
-    "es": "pone",
-    "fr": "met (put on)"
+    "pl": "kłaść, stawiać",
+    "es": "poner",
+    "fr": "poser"
+   },
+   "putting": {
+    "pl": "kłaść, stawiać",
+    "es": "poner",
+    "fr": "poser"
    },
    "she": {
     "pl": "ona",
@@ -883,68 +934,83 @@
     "fr": "elle"
    },
    "shelf": {
-    "pl": "regał",
-    "es": "el estante",
+    "pl": "półka",
+    "es": "estante, repisa",
     "fr": "étagère"
    },
    "shopping": {
-    "pl": "zakupy",
-    "es": "compras",
-    "fr": "commerce (achats)"
+    "pl": "zakupy; robienie zakupów",
+    "es": "compras; hacer la compra",
+    "fr": "courses; faire les courses"
    },
    "simple": {
-    "pl": "prosty",
-    "es": "sencillo",
+    "pl": "prosty, prosty (w formie żeńskiej: prosta)",
+    "es": "sencillo, simple",
     "fr": "simple"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
+   "sword": {
+    "pl": "miecz",
+    "es": "espada",
+    "fr": "épée"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tv": {
-    "pl": "telewizja",
-    "es": "televisión",
+    "pl": "telewizor",
+    "es": "televisor",
     "fr": "télévision"
    },
    "vase": {
@@ -953,9 +1019,14 @@
     "fr": "vase"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -963,9 +1034,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -973,19 +1044,24 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "window": {
     "pl": "okno",
     "es": "ventana",
     "fr": "fenêtre"
    },
+   "windowsill": {
+    "pl": "parapet",
+    "es": "repisa de la ventana",
+    "fr": "rebord de fenêtre"
+   },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -993,40 +1069,48 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
-   "agua": {
-    "pl": "woda",
-    "fr": "eau"
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alféizar": {
+    "pl": "parapet",
+    "fr": "rebord de fenêtre"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là, là-bas"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "ayudó": {
-    "pl": "pomógł",
-    "fr": "a aidé"
+    "pl": "pomagać, pomóc",
+    "fr": "aider"
    },
    "azules": {
     "pl": "niebieskie",
@@ -1036,24 +1120,24 @@
     "pl": "balkon",
     "fr": "balcon"
    },
-   "bolsa": {
-    "pl": "torba",
-    "fr": "sac"
-   },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
    },
    "casa": {
     "pl": "dom",
     "fr": "maison"
    },
    "cena": {
-    "pl": "kolacja",
-    "fr": "dîner"
+    "pl": "kolacja, obiad",
+    "fr": "dîner, souper"
+   },
+   "cerca": {
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "cesta": {
-    "pl": "koszyk",
+    "pl": "kosz",
     "fr": "panier"
    },
    "cocina": {
@@ -1061,8 +1145,8 @@
     "fr": "cuisine"
    },
    "compra": {
-    "pl": "kupuje",
-    "fr": "achète"
+    "pl": "zakupy, zakup",
+    "fr": "achats, achat"
    },
    "corazón": {
     "pl": "serce",
@@ -1073,44 +1157,64 @@
     "fr": "tableaux"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cómoda": {
     "pl": "komoda",
     "fr": "commode"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "documentos": {
     "pl": "dokumenty",
     "fr": "documents"
    },
+   "dotada": {
+    "pl": "utalentowana",
+    "fr": "douée"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "encontrado": {
-    "pl": "znalazła",
-    "fr": "trouvé"
+    "pl": "znajdować, znaleźć",
+    "fr": "trouver"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
    },
    "esa": {
-    "pl": "ta",
-    "fr": "cette"
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "espada": {
+    "pl": "miecz",
+    "fr": "épée"
+   },
+   "estante": {
+    "pl": "półka",
+    "fr": "étagère"
    },
    "estantería": {
-    "pl": "regał (na książki)",
-    "fr": "bibliothèque (étagère)"
+    "pl": "półka, regał",
+    "fr": "étagère"
    },
    "estuviera": {
-    "pl": "był (podjuntor estar)",
-    "fr": "soit (subjonctif de estar)"
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "flores": {
     "pl": "kwiaty",
@@ -1120,33 +1224,41 @@
     "pl": "krewetki",
     "fr": "crevettes"
    },
+   "grabación": {
+    "pl": "nagranie",
+    "fr": "enregistrement"
+   },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
    "grande": {
-    "pl": "duży",
-    "fr": "grand"
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
    },
    "green": {
     "pl": "Green (nazwisko)",
     "fr": "Green (nom de famille)"
    },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hervir": {
-    "pl": "gotować (we wrzątku); poner a hervir – włożyć do gotowania",
-    "fr": "bouillir ; poner a hervir – mettre à bouillir"
+    "pl": "gotować (się), wrzeć",
+    "fr": "bouillir"
    },
    "hip": {
     "pl": "hip hop – hip-hop",
@@ -1157,8 +1269,12 @@
     "fr": "hip hop – hip-hop"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
+   },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
    },
    "jarrón": {
     "pl": "wazon",
@@ -1168,13 +1284,21 @@
     "pl": "fasolka",
     "fr": "haricot"
    },
+   "klara": {
+    "pl": "Klara (imię)",
+    "fr": "Klara (prénom)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "libros": {
     "pl": "książki",
@@ -1188,13 +1312,17 @@
     "pl": "klucze",
     "fr": "clés"
    },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
    "llegar": {
-    "pl": "dotrzeć",
+    "pl": "przyjeżdżać, przychodzić",
     "fr": "arriver"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "manos": {
     "pl": "ręce",
@@ -1212,29 +1340,37 @@
     "pl": "Marta (imię)",
     "fr": "Marta (prénom)"
    },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
    },
    "mesa": {
     "pl": "stół",
     "fr": "table"
+   },
+   "miré": {
+    "pl": "patrzeć, spojrzeć",
+    "fr": "regarder"
    },
    "mochila": {
     "pl": "plecak",
     "fr": "sac à dos"
    },
    "móviles": {
-    "pl": "telefony",
-    "fr": "téléphones (portables)"
-   },
-   "nevera": {
-    "pl": "lodówka",
-    "fr": "réfrigérateur"
+    "pl": "telefony komórkowe",
+    "fr": "portables"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
    },
    "nueve": {
     "pl": "dziewięć",
@@ -1252,155 +1388,231 @@
     "pl": "mała",
     "fr": "petite"
    },
+   "pianista": {
+    "pl": "pianista",
+    "fr": "pianiste"
+   },
+   "pidió": {
+    "pl": "prosić, zamawiać",
+    "fr": "demander, commander"
+   },
+   "pondremos": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
    "pondría": {
-    "pl": "znalazłoby (se pondría en peligro – narażać)",
-    "fr": "mettrait (se pondría en peligro – être mis en danger)"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "pone": {
-    "pl": "kładzie",
-    "fr": "met (mettre)"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "poner": {
-    "pl": "postawić",
-    "fr": "mettre/poser"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "pongan": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "pongo": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "poniendo": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "ponía": {
-    "pl": "odwracała (poner)",
-    "fr": "renversait (poner)"
-   },
-   "portátil": {
-    "pl": "laptop",
-    "fr": "ordinateur portable"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "puesto": {
-    "pl": "stanowisko",
-    "fr": "poste"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "puse": {
-    "pl": "wstawiłem",
-    "fr": "j'ai mis"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "pusiera": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
+   },
+   "pusieras": {
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "puso": {
-    "pl": "położyła",
-    "fr": "a posé"
+    "pl": "kłaść, stawiać",
+    "fr": "poser"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "rey": {
     "pl": "król",
     "fr": "roi"
    },
+   "servilletas": {
+    "pl": "serwetki",
+    "fr": "serviettes"
+   },
    "señor": {
-    "pl": "pan",
-    "fr": "monsieur"
+    "pl": "pan, pan (tytuł)",
+    "fr": "monsieur, seigneur"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siempre": {
     "pl": "zawsze",
     "fr": "toujours"
    },
+   "simple": {
+    "pl": "prosty, zwykły",
+    "fr": "simple"
+   },
    "sitio": {
     "pl": "miejsce",
-    "fr": "site (internet)"
+    "fr": "place, endroit"
    },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
+   },
+   "sorprendió": {
+    "pl": "zaskakiwać, zaskoczyć",
+    "fr": "surprendre"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
-   "sándwiches": {
-    "pl": "kanapki",
-    "fr": "sandwichs"
+   "televisor": {
+    "pl": "telewizor",
+    "fr": "téléviseur"
    },
    "terraza": {
     "pl": "taras",
     "fr": "terrasse"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vecino": {
     "pl": "sąsiad",
     "fr": "voisin"
    },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aidé": {
-    "pl": "pomogła",
-    "es": "ayudó"
+    "pl": "pomagać, pomóc",
+    "es": "ayudar"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "amusante": {
+    "pl": "zabawna, śmieszna",
+    "es": "divertida, graciosa"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bon": {
     "pl": "dobry",
     "es": "bueno"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
+   },
+   "cerveau": {
+    "pl": "mózg",
+    "es": "cerebro"
    },
    "clés": {
     "pl": "klucze",
@@ -1415,16 +1627,32 @@
     "es": "cómoda"
    },
    "courses": {
-    "pl": "wyścigi",
-    "es": "carreras"
+    "pl": "zakupy",
+    "es": "compras"
+   },
+   "d'où": {
+    "pl": "skąd, dlatego",
+    "es": "de donde, por lo tanto"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "devinette": {
+    "pl": "zagadkę",
+    "es": "adivinanza"
+   },
+   "directeur": {
+    "pl": "dyrektor",
+    "es": "director"
    },
    "documents": {
     "pl": "dokumenty",
@@ -1435,16 +1663,24 @@
     "es": "ya"
    },
    "dîner": {
-    "pl": "kolacja",
-    "es": "cena"
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "endroit": {
     "pl": "miejsce",
     "es": "lugar"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "et": {
     "pl": "i",
@@ -1458,9 +1694,9 @@
     "pl": "kwiaty",
     "es": "flores"
    },
-   "frigo": {
-    "pl": "lodówka",
-    "es": "nevera"
+   "grande": {
+    "pl": "duża, wielka",
+    "es": "grande"
    },
    "haricot": {
     "pl": "fasolka",
@@ -1482,25 +1718,33 @@
     "pl": "ja",
     "es": "yo"
    },
+   "l'appui": {
+    "pl": "parapet, podparcie",
+    "es": "repisa, apoyo"
+   },
+   "l'épée": {
+    "pl": "miecz",
+    "es": "la espada"
+   },
    "l'étagère": {
-    "pl": "półkę",
-    "es": "el estante"
+    "pl": "półka",
+    "es": "estante"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lettre": {
-    "pl": "list",
-    "es": "carta"
+    "pl": "list, litera",
+    "es": "carta, letra"
    },
    "leurs": {
     "pl": "ich",
@@ -1510,61 +1754,101 @@
     "pl": "książki",
     "es": "libros"
    },
+   "lui": {
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "là": {
+    "pl": "tam, tu",
+    "es": "allí, ahí"
+   },
+   "m'a": {
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
    "mains": {
-    "pl": "ręce",
+    "pl": "ręce, dłonie",
     "es": "manos"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
    "manuel": {
     "pl": "podręcznik",
-    "es": "manual, libro de texto"
+    "es": "manual"
    },
    "marta": {
     "pl": "Marta (imię)",
     "es": "Marta (nombre)"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
+   },
+   "musique": {
+    "pl": "muzyka",
+    "es": "música"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "panier": {
-    "pl": "koszyk",
-    "es": "cesta"
+    "pl": "kosz, koszyk",
+    "es": "cesta, cesto"
    },
    "petit": {
-    "pl": "mały",
+    "pl": "mały, niewielki",
     "es": "pequeño"
    },
    "place": {
-    "pl": "plac",
-    "es": "plaza"
+    "pl": "miejsce, plac",
+    "es": "sitio, plaza"
+   },
+   "posa": {
+    "pl": "kłaść, stawiać",
+    "es": "poner"
+   },
+   "posai": {
+    "pl": "kłaść, stawiać",
+    "es": "poner"
+   },
+   "posais": {
+    "pl": "kłaść, stawiać",
+    "es": "poner"
    },
    "pose": {
-    "pl": "zadaje",
-    "es": "hace, formula (una pregunta)"
+    "pl": "kłaść, stawiać",
+    "es": "poner"
+   },
+   "posent": {
+    "pl": "kłaść, stawiać",
+    "es": "poner"
    },
    "poser": {
-    "pl": "zadawać (pytania)",
-    "es": "hacer (preguntas)"
+    "pl": "kłaść, stawiać",
+    "es": "poner"
    },
    "poserait": {
-    "pl": "poser sa candidature – aplikowałby",
-    "es": "poser sa candidature – solicitaría (el puesto)"
+    "pl": "kłaść, stawiać",
+    "es": "poner"
+   },
+   "poserons": {
+    "pl": "kłaść, stawiać",
+    "es": "poner"
    },
    "posé": {
-    "pl": "położony",
-    "es": "puso"
+    "pl": "kłaść, stawiać",
+    "es": "poner"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "propre": {
-    "pl": "własny",
-    "es": "propio"
+    "pl": "czysty, własny",
+    "es": "limpio, propio"
    },
    "qu'ils": {
     "pl": "że oni",
@@ -1574,116 +1858,156 @@
     "pl": "kiedy",
     "es": "cuando"
    },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "question": {
+    "pl": "pytanie, kwestia",
+    "es": "pregunta, cuestión"
+   },
+   "questions": {
+    "pl": "pytania",
+    "es": "preguntas"
+   },
+   "regardai": {
+    "pl": "patrzeć, spoglądać",
+    "es": "mirar"
+   },
    "rentrant": {
-    "pl": "wracając",
-    "es": "volviendo (gerundio de rentrer)"
+    "pl": "wracać, wracając",
+    "es": "volver, regresando"
    },
    "roi": {
     "pl": "król",
     "es": "rey"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sac": {
-    "pl": "torba",
-    "es": "bolsa"
+    "pl": "torba, torebka",
+    "es": "bolso, saco"
+   },
+   "savoir": {
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "simples": {
+    "pl": "proste, zwykłe",
+    "es": "simples, sencillos"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "surpris": {
+    "pl": "zaskoczony",
+    "es": "sorprendido"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toutes": {
     "pl": "wszystkie",
     "es": "todas"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "trouvés": {
-    "pl": "znalazł ich (trouver – znaleźć)",
-    "es": "los encontró (trouver – encontrar)"
+    "pl": "znaleźć",
+    "es": "encontrar"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "téléphones": {
-    "pl": "telefony",
-    "es": "teléfonos"
+    "pl": "dzwonić, telefonować",
+    "es": "llamar"
+   },
+   "téléviseur": {
+    "pl": "telewizor",
+    "es": "televisor"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "vase": {
     "pl": "wazon",
     "es": "jarrón"
+   },
+   "venait": {
+    "pl": "pochodziła",
+    "es": "venía"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "voisin": {
     "pl": "sąsiad",
     "es": "vecino"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
  "audio": {
   "en": {
    "to put": "en/tts/fb19ea6542af.m4a",
-   "She explained that she had put the figure on her bed to dust the shelf.": "en/tts/b69d3d972053.m4a",
-   "The neighbour puts his hands on his heart.": "en/tts/4a13ff1ca2f4.m4a",
-   "The teacher puts nine prawns in the paella.": "en/tts/b121a7032d71.m4a",
-   "She puts her books on a simple bookshelf near the window.": "en/tts/5dab1c7b5462.m4a",
-   "backpack": "en/tts/65c91b6bdc39.m4a",
-   "dust": "en/tts/b10625d3eb97.m4a",
-   "figure": "en/tts/b4e2b8e614e5.m4a",
-   "prawns": "en/tts/1f9d1de841b5.m4a",
-   "tv": "en/tts/9f3011e95d74.m4a",
    "When we arrived, they had already put everything in its place.": "en/tts/fd76d49fa7ca.m4a",
    "I put the sword on the table and looked at the king.": "en/tts/7f61e7fde313.m4a",
+   "I was putting the books on the table.": "en/tts/1c0cf2c3e2f4.m4a",
    "Yesterday he put the TV on the table.": "en/tts/7e26085d2bee.m4a",
-   "We have already put all the shopping in the fridge.": "en/tts/a471e7e152f1.m4a",
+   "We have already put all the shopping on the table.": "en/tts/f1d1a2be9ce3.m4a",
    "I always put my keys on the shelf.": "en/tts/f97bed36ff2c.m4a",
    "You are putting the books into your backpack now.": "en/tts/dcba003365d1.m4a",
    "You are going to put the flowers on the windowsill soon.": "en/tts/b97d5dd41bfe.m4a",
@@ -1691,6 +2015,18 @@
    "He would put the vase on the dresser if it were clean.": "en/tts/4e47c3385c04.m4a",
    "You would have put the documents away if you had found them.": "en/tts/32f8f50f4afd.m4a",
    "I want them to put their phones away before dinner.": "en/tts/f213f2a1b41f.m4a",
+   "It surprised me that you had put the keys there.": "en/tts/b798bbc84b8b.m4a",
+   "She explained that she had put the figure on her bed to dust the shelf.": "en/tts/b69d3d972053.m4a",
+   "The neighbour puts his hands on his heart.": "en/tts/4a13ff1ca2f4.m4a",
+   "The teacher puts nine prawns in the paella.": "en/tts/b121a7032d71.m4a",
+   "She puts her books on a simple bookshelf near the window.": "en/tts/5dab1c7b5462.m4a",
+   "backpack": "en/tts/65c91b6bdc39.m4a",
+   "dresser": "en/tts/d9ab51c13819.m4a",
+   "dust": "en/tts/b10625d3eb97.m4a",
+   "figure": "en/tts/b4e2b8e614e5.m4a",
+   "prawns": "en/tts/1f9d1de841b5.m4a",
+   "tv": "en/tts/9f3011e95d74.m4a",
+   "windowsill": "en/tts/afc2f00e3c70.m4a",
    "had put": "en/tts/796957507f7f.m4a",
    "put": "en/tts/62d782dfca90.m4a",
    "have put": "en/tts/0de9c224a6fa.m4a",
@@ -1727,7 +2063,6 @@
    "explained": "en/tts/85e0e0943197.m4a",
    "flowers": "en/tts/8fedf4734327.m4a",
    "found": "en/tts/c7f207b838c0.m4a",
-   "fridge": "en/tts/840129c6e254.m4a",
    "get": "en/tts/bee89653615d.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
@@ -1747,6 +2082,7 @@
    "keys": "en/tts/2c0539e31b63.m4a",
    "king": "en/tts/bcd10cd93ca0.m4a",
    "looked": "en/tts/f9141fdb3fe2.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "near": "en/tts/668b06ab275c.m4a",
    "neighbour": "en/tts/52def2e18ad2.m4a",
@@ -1756,21 +2092,26 @@
    "paella": "en/tts/6a61d8eca48b.m4a",
    "phones": "en/tts/2c9cb7ff0b91.m4a",
    "place": "en/tts/eefe96116838.m4a",
+   "putting": "en/tts/21357b71c8db.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "shelf": "en/tts/a0e7bbdf9dc0.m4a",
    "shopping": "en/tts/afebc5259546.m4a",
    "simple": "en/tts/6f3eef45d93c.m4a",
    "soon": "en/tts/635aee2e4e0e.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
+   "sword": "en/tts/63ad7f3abbbb.m4a",
    "table": "en/tts/c30a62b420ec.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "their": "en/tts/b1acbd76f218.m4a",
    "them": "en/tts/fbc00526c170.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "vase": "en/tts/1b4cffe60f16.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
@@ -1789,7 +2130,6 @@
    "habían puesto": "es/tts/a2fdd27c73ac.m4a",
    "ponías": "es/tts/377c1dc325ed.m4a",
    "poníamos": "es/tts/921e83f798ff.m4a",
-   "poníais": "es/tts/a59b53084fcc.m4a",
    "ponían": "es/tts/5f091bcacc19.m4a",
    "pusiste": "es/tts/5a4af5bdd641.m4a",
    "pusimos": "es/tts/787f12a8539f.m4a",
@@ -1800,7 +2140,6 @@
    "hemos puesto": "es/tts/6124ac7ede92.m4a",
    "habéis puesto": "es/tts/fc5978d81a60.m4a",
    "han puesto": "es/tts/67d9336faa4d.m4a",
-   "pongo": "es/tts/691ba24b83b2.m4a",
    "pones": "es/tts/bede0b7cdc18.m4a",
    "ponemos": "es/tts/e2481e80f2e5.m4a",
    "ponéis": "es/tts/637e8b609f56.m4a",
@@ -1818,13 +2157,10 @@
    "vais a poner": "es/tts/881ad33f255e.m4a",
    "van a poner": "es/tts/ad5f82e2519c.m4a",
    "pondré": "es/tts/fd197e0598d8.m4a",
-   "pondrás": "es/tts/f604b8824a07.m4a",
-   "pondrá": "es/tts/c890f6869165.m4a",
    "pondremos": "es/tts/ed13363547c9.m4a",
    "pondréis": "es/tts/a8a0b7a6cae5.m4a",
    "pondrán": "es/tts/7f01f2cd41e9.m4a",
    "pondrías": "es/tts/e3c8554373d2.m4a",
-   "pondríamos": "es/tts/306b196d47de.m4a",
    "pondríais": "es/tts/563a19c16b2e.m4a",
    "pondrían": "es/tts/d6e0326cdbf8.m4a",
    "habría puesto": "es/tts/9f51f4d71435.m4a",
@@ -1833,42 +2169,16 @@
    "habríais puesto": "es/tts/e1e2cbdf78c0.m4a",
    "habrían puesto": "es/tts/b61fca19019b.m4a",
    "ponga": "es/tts/d43ae807ae92.m4a",
-   "pongas": "es/tts/c64c49fdfaf5.m4a",
    "pongamos": "es/tts/0d2e8fd321be.m4a",
    "pongáis": "es/tts/2ca289b6be19.m4a",
-   "pongan": "es/tts/999cacfff2f9.m4a",
    "pusieras": "es/tts/c4252f2f3858.m4a",
    "pusiéramos": "es/tts/270788b75ef4.m4a",
    "pusierais": "es/tts/3ffa8c5ccaa7.m4a",
-   "Sobre la gran mesa de la terraza, había puesto un mantel de cuadros azules.": "es/tts/7c5e758c3a1e.m4a",
-   "Su vecino, el señor Green, a menudo ponía hip hop en su balcón.": "es/tts/e16f9641242a.m4a",
-   "Marta puso la carta sobre la mesa y ayudó a Manuel.": "es/tts/a5f349c40c32.m4a",
-   "Esa noche puso el pato a hervir en la cocina grande.": "es/tts/5e8bc399aed6.m4a",
-   "Puso en la bolsa una nevera portátil pequeña, agua y sándwiches.": "es/tts/53300558f3bf.m4a",
-   "Pone la judía en su pequeña cesta.": "es/tts/9f98106f38c7.m4a",
-   "El vecino pone las manos en el corazón.": "es/tts/3d9c573acac5.m4a",
-   "El profesor pone nueve gambas en la paella.": "es/tts/f6b422a5026d.m4a",
-   "ayudó": "es/tts/d3962c2ea5cc.m4a",
-   "azules": "es/tts/39ce9b207cf3.m4a",
-   "cesta": "es/tts/670f63b55747.m4a",
-   "cómoda": "es/tts/bb2badeb262c.m4a",
-   "estantería": "es/tts/5519c524430d.m4a",
-   "gambas": "es/tts/2bb8f17355ff.m4a",
-   "green": "es/tts/598f14061d8b.m4a",
-   "hervir": "es/tts/ae206b633125.m4a",
-   "hip": "es/tts/8a2f8bcf7288.m4a",
-   "hop": "es/tts/9db75a0f8d2c.m4a",
-   "judía": "es/tts/5a91a2c53199.m4a",
-   "limpio": "es/tts/5955884ae642.m4a",
-   "mantel": "es/tts/10832fe1c46b.m4a",
-   "mochila": "es/tts/ac930f957102.m4a",
-   "móviles": "es/tts/f8b22b3d7048.m4a",
-   "sitio": "es/tts/1af7a4c178c6.m4a",
-   "sándwiches": "es/tts/04d55201dd56.m4a",
    "Cuando llegamos, ya habían puesto todo en su sitio.": "es/tts/85f562e1235a.m4a",
    "Puse la espada en la mesa y miré al rey.": "es/tts/c615021300a3.m4a",
+   "Ponía los libros en la mesa.": "es/tts/015d09e45994.m4a",
    "Ayer puso el televisor en la mesa.": "es/tts/fe525c5066ce.m4a",
-   "Hoy ya hemos puesto toda la compra en la nevera.": "es/tts/85a0da8b8303.m4a",
+   "Hoy ya hemos puesto toda la compra en la mesa.": "es/tts/c281da490c84.m4a",
    "Siempre pongo las llaves en la estantería.": "es/tts/52f39a5e80cc.m4a",
    "Estás poniendo los libros en la mochila.": "es/tts/a87e44ba8d1e.m4a",
    "Vas a poner las flores en el alféizar.": "es/tts/a4b1bb72c17c.m4a",
@@ -1876,25 +2186,67 @@
    "Él pondría el jarrón en la cómoda si estuviera limpio.": "es/tts/6e45a6e234a7.m4a",
    "Habríais puesto los documentos a su sitio si los hubierais encontrado.": "es/tts/dfc166758af9.m4a",
    "Quiero que pongan sus móviles antes de la cena.": "es/tts/d88ed9fad25e.m4a",
+   "Me sorprendió que pusieras las llaves allí.": "es/tts/bcd2e96fc62e.m4a",
+   "Sobre la gran mesa de la terraza, había puesto un mantel de cuadros azules.": "es/tts/7c5e758c3a1e.m4a",
+   "Su vecino, el señor Green, a menudo ponía hip hop en su balcón.": "es/tts/e16f9641242a.m4a",
+   "Marta puso la carta sobre la mesa y ayudó a Manuel.": "es/tts/a5f349c40c32.m4a",
+   "Esa noche puso el pato a hervir en la cocina grande.": "es/tts/5e8bc399aed6.m4a",
+   "La abuela puso servilletas nuevas en la mesa grande.": "es/tts/7160d5b9a493.m4a",
+   "Pone la judía en su pequeña cesta.": "es/tts/9f98106f38c7.m4a",
+   "El vecino pone las manos en el corazón.": "es/tts/3d9c573acac5.m4a",
+   "El profesor pone nueve gambas en la paella.": "es/tts/f6b422a5026d.m4a",
+   "Pone sus libros en un estante simple cerca de la ventana.": "es/tts/929912c52369.m4a",
+   "Klara, que es una pianista dotada, le pidió que pusiera la grabación.": "es/tts/2532efca9c8a.m4a",
+   "alféizar": "es/tts/c9a11120ceff.m4a",
+   "azules": "es/tts/39ce9b207cf3.m4a",
+   "cesta": "es/tts/670f63b55747.m4a",
+   "cómoda": "es/tts/bb2badeb262c.m4a",
+   "dotada": "es/tts/c7a9a261691f.m4a",
+   "estantería": "es/tts/5519c524430d.m4a",
+   "gambas": "es/tts/2bb8f17355ff.m4a",
+   "grabación": "es/tts/40c667892d04.m4a",
+   "green": "es/tts/598f14061d8b.m4a",
+   "hervir": "es/tts/ae206b633125.m4a",
+   "hip": "es/tts/8a2f8bcf7288.m4a",
+   "hop": "es/tts/9db75a0f8d2c.m4a",
+   "judía": "es/tts/5a91a2c53199.m4a",
+   "klara": "es/tts/adbd20b58b26.m4a",
+   "limpio": "es/tts/5955884ae642.m4a",
+   "mantel": "es/tts/10832fe1c46b.m4a",
+   "mochila": "es/tts/ac930f957102.m4a",
+   "móviles": "es/tts/f8b22b3d7048.m4a",
+   "pianista": "es/tts/bba7f401e4e5.m4a",
+   "servilletas": "es/tts/cf75757252fa.m4a",
+   "sitio": "es/tts/1af7a4c178c6.m4a",
+   "televisor": "es/tts/4b3993b5060e.m4a",
    "poner": "es/tts/efe470075e5c.m4a",
    "ponía": "es/tts/4637bb8beae8.m4a",
+   "poníais": "es/tts/a59b53084fcc.m4a",
    "puse": "es/tts/e8876e3a388e.m4a",
    "puso": "es/tts/34d1648df53b.m4a",
    "pusieron": "es/tts/82c6ef6f95ff.m4a",
+   "pongo": "es/tts/691ba24b83b2.m4a",
    "pone": "es/tts/c6cd6c6f7e1d.m4a",
+   "pondrás": "es/tts/f604b8824a07.m4a",
+   "pondrá": "es/tts/c890f6869165.m4a",
    "pondría": "es/tts/c1b20ac8854b.m4a",
+   "pondríamos": "es/tts/306b196d47de.m4a",
+   "pongas": "es/tts/c64c49fdfaf5.m4a",
+   "pongan": "es/tts/999cacfff2f9.m4a",
    "pusiera": "es/tts/f73ae56f76a7.m4a",
    "pusieran": "es/tts/50c6dc663131.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
-   "agua": "es/tts/37b1609278b2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "allí": "es/tts/26322c630c66.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayudó": "es/tts/d3962c2ea5cc.m4a",
    "balcón": "es/tts/ea2cbef0d1a4.m4a",
-   "bolsa": "es/tts/e8acfcae2108.m4a",
    "carta": "es/tts/52fe2f71dcca.m4a",
    "casa": "es/tts/36882712a721.m4a",
    "cena": "es/tts/1d150d0cf494.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
    "cocina": "es/tts/05a15a3a07d4.m4a",
    "compra": "es/tts/b4c58b8450b4.m4a",
    "corazón": "es/tts/49591099f259.m4a",
@@ -1905,42 +2257,56 @@
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "encontrado": "es/tts/d8633b5fe689.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
    "esa": "es/tts/5337f9227419.m4a",
+   "espada": "es/tts/928b57104885.m4a",
+   "estante": "es/tts/240a1a49ea08.m4a",
    "estuviera": "es/tts/1f8effdb1d50.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "flores": "es/tts/2f722e7cc0c6.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
    "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "había": "es/tts/4c0b601de720.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
    "jarrón": "es/tts/4e41f06a1295.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
    "libros": "es/tts/c79ddad5a583.m4a",
    "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
    "llegar": "es/tts/7228df891668.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "manos": "es/tts/826bf1c83d05.m4a",
    "manuel": "es/tts/7edc8c99cbdc.m4a",
    "marta": "es/tts/d339f358476d.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "menudo": "es/tts/77584304d60c.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
-   "nevera": "es/tts/bc189d548b24.m4a",
+   "miré": "es/tts/f230a9b66beb.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
    "nueve": "es/tts/a8ee591777c4.m4a",
    "paella": "es/tts/84cad42851b2.m4a",
    "pato": "es/tts/d215c0c0caf0.m4a",
    "pequeña": "es/tts/ab5a6aa54002.m4a",
-   "portátil": "es/tts/bf850c86fd76.m4a",
+   "pidió": "es/tts/8fd82845b8f0.m4a",
+   "poniendo": "es/tts/591f5cd2c39d.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
    "puesto": "es/tts/2906fec3b473.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
    "señor": "es/tts/e44d3c9fbd80.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "siempre": "es/tts/aa77f334b779.m4a",
+   "simple": "es/tts/5f7c8b376a74.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "sorprendió": "es/tts/ac9d526b7542.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
    "terraza": "es/tts/bfc5d9cfd85c.m4a",
@@ -1948,7 +2314,9 @@
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "vecino": "es/tts/e1830b3124ec.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
@@ -1962,7 +2330,6 @@
    "avaient posé": "fr/tts/ea34ff2d37b3.m4a",
    "posai": "fr/tts/f792907346a6.m4a",
    "posas": "fr/tts/24855d7a91ec.m4a",
-   "posa": "fr/tts/d9639f0a28b3.m4a",
    "posâmes": "fr/tts/02798a877fd0.m4a",
    "posâtes": "fr/tts/5ddc62c176f8.m4a",
    "posèrent": "fr/tts/3ff1e51e63a6.m4a",
@@ -2016,30 +2383,129 @@
    "ayons posé": "fr/tts/2eecc2b63f59.m4a",
    "ayez posé": "fr/tts/7770a36e6be9.m4a",
    "aient posé": "fr/tts/5be0d26830ac.m4a",
+   "Quand nous sommes arrivés, ils avaient déjà tout posé à sa place.": "fr/tts/b42f68391916.m4a",
+   "Je posai l'épée sur la table et je regardai le roi.": "fr/tts/b1be23d9d2ec.m4a",
+   "Je posais les livres sur la table.": "fr/tts/e4b03c593713.m4a",
+   "Hier, il a posé le téléviseur sur la table.": "fr/tts/b1d5f8fabe63.m4a",
+   "Aujourd'hui, nous avons déjà posé toutes les courses sur la table.": "fr/tts/70c54b6527e6.m4a",
+   "Je pose toujours mes clés sur l'étagère.": "fr/tts/5530e89277dd.m4a",
+   "Tu es en train de poser les livres dans ton sac.": "fr/tts/29d2843ea164.m4a",
+   "Tu vas poser les fleurs sur l'appui de la fenêtre.": "fr/tts/16bd89cbd904.m4a",
+   "Nous poserons les courses en rentrant à la maison.": "fr/tts/00a4f41d7ccb.m4a",
+   "Il poserait le vase sur la commode s'il était propre.": "fr/tts/5870170f59d7.m4a",
+   "Vous auriez posé les documents au bon endroit si vous les aviez trouvés.": "fr/tts/fe4c946cdf04.m4a",
+   "Je veux qu'ils posent leurs téléphones avant le dîner.": "fr/tts/8f18ae5b4210.m4a",
+   "Cela m'a surpris que tu aies posé les clés là.": "fr/tts/d69e2fd0bc81.m4a",
    "Marta a posé la lettre sur la table et a aidé Manuel.": "fr/tts/cff750f3286e.m4a",
+   "Son cerveau pose une grande question.": "fr/tts/375d8395752a.m4a",
    "Le voisin pose les mains sur son coeur.": "fr/tts/a41f10901cdf.m4a",
+   "Le directeur pose des questions simples.": "fr/tts/f4796184af42.m4a",
    "Il pose le haricot dans son petit panier.": "fr/tts/6435e1739bb5.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "aidé": "fr/tts/eb4e086556d9.m4a",
+   "cerveau": "fr/tts/c24fa665ca05.m4a",
    "coeur": "fr/tts/4e6a723f70d4.m4a",
-   "dans": "fr/tts/70a3aa290ecf.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
+   "commode": "fr/tts/41b6da5affd9.m4a",
    "haricot": "fr/tts/45fb16880c7c.m4a",
+   "l'appui": "fr/tts/6a29dc79d806.m4a",
+   "panier": "fr/tts/9920f8d8739c.m4a",
+   "posé": "fr/tts/2df5bc8b2821.m4a",
+   "rentrant": "fr/tts/75cccda1483e.m4a",
+   "simples": "fr/tts/cd61a1cb3e1e.m4a",
+   "trouvés": "fr/tts/48378f9edcf4.m4a",
+   "téléviseur": "fr/tts/09828c523310.m4a",
+   "posa": "fr/tts/d9639f0a28b3.m4a",
+   "Elle lui posa une devinette amusante pour savoir d'où venait sa musique.": "fr/tts/f6f4fd1f75e8.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "amusante": "fr/tts/17ad8e06361b.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bon": "fr/tts/b8d0972fae04.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
+   "courses": "fr/tts/756c34d7f530.m4a",
+   "d'où": "fr/tts/cd264f65c160.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "devinette": "fr/tts/2691ca014cde.m4a",
+   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "documents": "fr/tts/f8e2b6eb6dbb.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "endroit": "fr/tts/435e9f153b19.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "fleurs": "fr/tts/86d54bb35c53.m4a",
+   "grande": "fr/tts/53e6217aea64.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'épée": "fr/tts/5fda6b03e0e5.m4a",
+   "l'étagère": "fr/tts/999fbbed84a3.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
    "lettre": "fr/tts/a4546c00b942.m4a",
+   "leurs": "fr/tts/2908150a6ce6.m4a",
+   "livres": "fr/tts/d6c47e88f033.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "là": "fr/tts/04a8d572ecd4.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
    "mains": "fr/tts/9e49c7295540.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
    "manuel": "fr/tts/e34250ea2416.m4a",
    "marta": "fr/tts/a520a086fe27.m4a",
-   "panier": "fr/tts/9920f8d8739c.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "petit": "fr/tts/e8bb5ea65f08.m4a",
-   "posé": "fr/tts/2df5bc8b2821.m4a",
+   "place": "fr/tts/385e4a51c2b3.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "propre": "fr/tts/dff597d1d988.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "question": "fr/tts/02236035110a.m4a",
+   "questions": "fr/tts/96c835d647ed.m4a",
+   "regardai": "fr/tts/1dca8e6e6027.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "savoir": "fr/tts/a24e73d050f4.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
    "table": "fr/tts/e1e61eeb2995.m4a",
-   "voisin": "fr/tts/10fc118df402.m4a"
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "toutes": "fr/tts/6a7993c1e090.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphones": "fr/tts/3cdc7bed5b4b.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "vase": "fr/tts/e91afc40fc88.m4a",
+   "venait": "fr/tts/784e46650dc8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

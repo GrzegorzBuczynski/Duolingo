@@ -422,6 +422,12 @@
    "es": "Entonces planeé un largo viaje.",
    "fr": "Alors je planifiai un long voyage."
   },
+  "IMPF": {
+   "pl": "W zeszły weekend planowałam przyjęcie.",
+   "en": "Last weekend I was planning a party.",
+   "es": "El fin de semana pasado planeaba una fiesta.",
+   "fr": "Le week-end dernier, je planifiais une fête."
+  },
   "PAST": {
    "pl": "Zaplanował wycieczkę wczoraj.",
    "en": "He planned the trip yesterday.",
@@ -469,6 +475,18 @@
    "en": "They would have planned the trip earlier, but they could not.",
    "es": "Habrían planeado el viaje antes, pero no pudieron.",
    "fr": "Ils auraient planifié le voyage plus tôt, mais ils n'ont pas pu."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś zaplanował imprezę.",
+   "en": "I want you to plan the party.",
+   "es": "Quiero que planees la fiesta.",
+   "fr": "Je veux que tu planifies la fête."
+  },
+  "SUBJ2": {
+   "pl": "Byliśmy smutni, że on nie zaplanował wyjazdu.",
+   "en": "We were sad that he had not planned the trip.",
+   "es": "Estábamos tristes de que él no planeara el viaje.",
+   "fr": "Nous étions tristes qu'il n'ait pas planifié le voyage."
   }
  },
  "more": {
@@ -511,6 +529,13 @@
    ]
   },
   "es": {
+   "PQP": [
+    {
+     "es": "Habían planeado un mínimo de diez días, pero extendieron su estancia.",
+     "pl": "Zaplanowali co najmniej dziesięć dni, ale przedłużyli pobyt.",
+     "fr": "Ils avaient prévu un séjour minimal de dix jours, mais ils l'ont prolongé."
+    }
+   ],
    "PAST": [
     {
      "pl": "Zaplanowałem wówczas długą podróż.",
@@ -554,9 +579,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -564,34 +589,34 @@
     "fr": "déjà"
    },
    "also": {
-    "pl": "także",
+    "pl": "także, również",
     "es": "también",
     "fr": "aussi"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "ball": {
     "pl": "piłka",
-    "es": "balón",
+    "es": "pelota, balón",
     "fr": "ballon"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "but": {
     "pl": "ale",
@@ -599,7 +624,7 @@
     "fr": "mais"
    },
    "buy": {
-    "pl": "kupić",
+    "pl": "kupować, kupić",
     "es": "comprar",
     "fr": "acheter"
    },
@@ -609,9 +634,9 @@
     "fr": "chat"
    },
    "could": {
-    "pl": "mógł",
-    "es": "podía",
-    "fr": "pouvait"
+    "pl": "móc, potrafić",
+    "es": "poder",
+    "fr": "pouvoir"
    },
    "day": {
     "pl": "dzień",
@@ -624,9 +649,9 @@
     "fr": "jours"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "every": {
     "pl": "każdy",
@@ -639,44 +664,44 @@
     "fr": "tout"
    },
    "extended": {
-    "pl": "przedłużyli",
-    "es": "extendieron / prolongaron",
-    "fr": "ont prolongé (prolonger)"
+    "pl": "rozszerzać, powiększać",
+    "es": "ampliar, extender",
+    "fr": "agrandir, étendre"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "frozen": {
-    "pl": "zamarznięte",
-    "es": "helado",
-    "fr": "gelées"
+    "pl": "zamarzać, zamarznąć",
+    "es": "helar(se), congelar(se)",
+    "fr": "geler, se glacer"
    },
    "go": {
-    "pl": "iść",
+    "pl": "iść, chodzić, jechać",
     "es": "ir",
     "fr": "aller"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "half": {
-    "pl": "połowa",
-    "es": "mitad",
-    "fr": "moitié"
+    "pl": "pół, połowa",
+    "es": "mitad, media",
+    "fr": "moitié, demi"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -684,14 +709,14 @@
     "fr": "il"
    },
    "holidays": {
-    "pl": "wakacje",
-    "es": "las vacaciones",
+    "pl": "wakacje, urlop",
+    "es": "vacaciones",
     "fr": "vacances"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "i": {
     "pl": "ja",
@@ -704,12 +729,12 @@
     "fr": "glace"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "journey": {
-    "pl": "podróż",
+    "pl": "podróż, wyprawa",
     "es": "viaje",
     "fr": "voyage"
    },
@@ -718,15 +743,20 @@
     "es": "lago",
     "fr": "lac"
    },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
    "long": {
-    "pl": "długi",
-    "es": "largo",
-    "fr": "long"
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
    },
    "minimum": {
-    "pl": "co najmniej (a minimum of ten days)",
-    "es": "un mínimo de (a minimum of ten days)",
-    "fr": "minimum (a minimum of ten days – un séjour minimal de dix jours)"
+    "pl": "minimum",
+    "es": "mínimo",
+    "fr": "minimum"
    },
    "mountains": {
     "pl": "góry",
@@ -734,14 +764,14 @@
     "fr": "montagnes"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "nearby": {
-    "pl": "niedaleko",
-    "es": "cerca",
-    "fr": "tout près, à proximité"
+    "pl": "pobliski, bliski",
+    "es": "cercano, próximo",
+    "fr": "proche, voisin"
    },
    "not": {
     "pl": "nie",
@@ -754,7 +784,7 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
@@ -764,34 +794,34 @@
     "fr": "Olivia (prénom)"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "party": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie",
     "es": "fiesta",
-    "fr": "fête"
+    "fr": "fête, soirée"
    },
    "plan": {
-    "pl": "plan",
-    "es": "plan",
-    "fr": "plan"
+    "pl": "planować",
+    "es": "planear",
+    "fr": "planifier"
    },
    "planned": {
-    "pl": "zaplanowali",
-    "es": "planificado / planeado",
-    "fr": "avaient planifié (planifier)"
+    "pl": "planować",
+    "es": "planear",
+    "fr": "planifier"
    },
    "planning": {
-    "pl": "planowanie",
-    "es": "planificación",
-    "fr": "planification"
+    "pl": "planować",
+    "es": "planear",
+    "fr": "planifier"
    },
    "plans": {
-    "pl": "plany",
-    "es": "planes",
-    "fr": "projets"
+    "pl": "planować",
+    "es": "planear",
+    "fr": "planifier"
    },
    "price": {
     "pl": "cena",
@@ -799,9 +829,14 @@
     "fr": "prix"
    },
    "quiet": {
-    "pl": "cichy",
-    "es": "tranquilo",
-    "fr": "calme"
+    "pl": "cichy, spokojny",
+    "es": "tranquilo, silencioso",
+    "fr": "calme, silencieux"
+   },
+   "sad": {
+    "pl": "smutny",
+    "es": "triste",
+    "fr": "triste"
    },
    "she": {
     "pl": "ona",
@@ -809,13 +844,13 @@
     "fr": "elle"
    },
    "skating": {
-    "pl": "jeździli na łyżwach",
-    "es": "patinaba",
-    "fr": "patinaient"
+    "pl": "jeździć na łyżwach",
+    "es": "patinar",
+    "fr": "patiner"
    },
    "stay": {
-    "pl": "zostać",
-    "es": "quedarse",
+    "pl": "zostawać, zostawać w domu",
+    "es": "quedarse, permanecer",
     "fr": "rester"
    },
    "ten": {
@@ -823,35 +858,50 @@
     "es": "diez",
     "fr": "dix"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "trip": {
-    "pl": "podróż",
+    "pl": "podróż, wycieczka",
     "es": "viaje",
     "fr": "voyage"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -863,30 +913,35 @@
     "es": "fin de semana",
     "fr": "week-end"
    },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "what": {
-    "pl": "co",
-    "es": "lo que",
-    "fr": "ce que"
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -894,23 +949,23 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -918,7 +973,7 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "cada": {
     "pl": "każdy",
@@ -928,142 +983,238 @@
     "pl": "dom",
     "fr": "maison"
    },
+   "contigo": {
+    "pl": "z tobą",
+    "fr": "avec toi"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
+   },
+   "diez": {
+    "pl": "dziesięć",
+    "fr": "dix"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
+   },
+   "días": {
+    "pl": "dni",
+    "fr": "jours"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
+   },
+   "estancia": {
+    "pl": "pokój, pobyt",
+    "fr": "séjour"
+   },
+   "estábamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "excursión": {
     "pl": "wycieczka",
-    "fr": "excursion"
+    "fr": "excursion, sortie"
+   },
+   "extendieron": {
+    "pl": "przedłużyli",
+    "fr": "ils ont prolongé"
    },
    "fiesta": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie, święto",
     "fr": "fête"
    },
    "fin": {
-    "pl": "koniec",
+    "pl": "koniec, cel",
     "fr": "fin"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "largo": {
     "pl": "długi",
     "fr": "long"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llegáramos": {
+    "pl": "przybywać, docierać",
+    "fr": "arriver"
    },
    "montaña": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "fr": "montagne"
+   },
+   "mínimo": {
+    "pl": "minimum",
+    "fr": "minimum"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "olivia": {
     "pl": "Olivia (imię)",
     "fr": "Olivia (prénom)"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "planea": {
-    "pl": "planuje",
-    "fr": "planifie (planear)"
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planeaba": {
+    "pl": "planować",
+    "fr": "planifier"
    },
    "planeado": {
-    "pl": "zaplanowany",
-    "fr": "prévu"
+    "pl": "planować",
+    "fr": "planifier"
    },
    "planeando": {
-    "pl": "planują (planear)",
-    "fr": "planifient (planear)"
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planear": {
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planeara": {
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planearemos": {
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planearía": {
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planees": {
+    "pl": "planować",
+    "fr": "planifier"
    },
    "planeo": {
-    "pl": "szybowanie",
-    "fr": "vol plané"
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planeé": {
+    "pl": "planować",
+    "fr": "planifier"
+   },
+   "planeó": {
+    "pl": "planować",
+    "fr": "planifier"
    },
    "pudieron": {
-    "pl": "mogły",
-    "fr": "purent (pouvoir)"
+    "pl": "móc, umieć (oni, czas przeszły)",
+    "fr": "pouvoir (ils, passé)"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "semana": {
     "pl": "tydzień",
     "fr": "semaine"
    },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tranquilo": {
-    "pl": "spokojny",
-    "fr": "calme"
+    "pl": "spokojnie, cicho",
+    "fr": "tranquille, calmement"
+   },
+   "tristes": {
+    "pl": "smutni, smutne",
+    "fr": "tristes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vacaciones": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "fr": "vacances"
    },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
    "viaje": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "fr": "voyage"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "année": {
@@ -1071,43 +1222,47 @@
     "es": "año"
    },
    "arrivée": {
-    "pl": "przybycie",
+    "pl": "przybycie, przyjazd",
     "es": "llegada"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "chaque": {
     "pl": "każdy",
     "es": "cada"
+   },
+   "dernier": {
+    "pl": "ostatni, ubiegły",
+    "es": "último"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "fête": {
-    "pl": "impreza",
+    "pl": "impreza, święto",
     "es": "fiesta"
    },
    "hier": {
@@ -1127,24 +1282,24 @@
     "es": "yo"
    },
    "journée": {
-    "pl": "dzień",
-    "es": "día (entero)"
+    "pl": "dzień, doba",
+    "es": "día, jornada"
    },
    "l'excursion": {
     "pl": "wycieczka",
     "es": "la excursión"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "long": {
     "pl": "długi",
@@ -1155,20 +1310,24 @@
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
    "montagne": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "es": "montaña"
    },
+   "n'ait": {
+    "pl": "mieć (tryb łączny, przeczeczenie)",
+    "es": "haber (subjuntivo, negación)"
+   },
    "n'ont": {
-    "pl": "nie mają (avoir z ne... pas)",
-    "es": "no tienen (avoir con ne... pas)"
+    "pl": "nie mieć (oni)",
+    "es": "no haber (ellos)"
    },
    "notre": {
     "pl": "nasz",
@@ -1183,40 +1342,76 @@
     "es": "Olivia (nombre)"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "planifiai": {
+    "pl": "planować",
+    "es": "planear"
+   },
+   "planifiais": {
+    "pl": "planować",
+    "es": "planear"
    },
    "planifie": {
-    "pl": "planuje",
-    "es": "planea"
+    "pl": "planować",
+    "es": "planear"
+   },
+   "planifier": {
+    "pl": "planować",
+    "es": "planear"
+   },
+   "planifierais": {
+    "pl": "planować",
+    "es": "planear"
+   },
+   "planifierons": {
+    "pl": "planować",
+    "es": "planear"
+   },
+   "planifies": {
+    "pl": "planować",
+    "es": "planear"
    },
    "planifié": {
-    "pl": "zaplanowali (planifier – planować)",
-    "es": "planificado (planifier – planificar)"
+    "pl": "planować",
+    "es": "planear"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pu": {
-    "pl": "mogła (pouvoir)",
-    "es": "podido (pouvoir)"
+    "pl": "móc, umieć",
+    "es": "poder"
+   },
+   "qu'est-ce": {
+    "pl": "co (pytanie)",
+    "es": "qué (pregunta)"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "toi": {
-    "pl": "ty (forma akcentowana)",
-    "es": "ti (forma tónica)"
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "tranquille": {
-    "pl": "spokojny",
-    "es": "tranquilo"
+    "pl": "spokojnie, cicho",
+    "es": "tranquilo, tranquilo (sin prisa)"
+   },
+   "tristes": {
+    "pl": "smutni, smutne",
+    "es": "tristes"
    },
    "tu": {
     "pl": "ty",
@@ -1224,22 +1419,30 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "vacances": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "es": "vacaciones"
    },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
    "voyage": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "es": "viaje"
    },
    "week-end": {
@@ -1247,8 +1450,12 @@
     "es": "fin de semana"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
    }
   }
  },
@@ -1270,6 +1477,19 @@
    "am planning": "en/tts/1381a1fadb11.m4a",
    "are planning": "en/tts/5dad92586ff7.m4a",
    "is planning": "en/tts/81a87d8d9427.m4a",
+   "They had planned everything before we arrived.": "en/tts/cd9d8775fd30.m4a",
+   "I then planned a long journey.": "en/tts/94e96a3bb417.m4a",
+   "Last weekend I was planning a party.": "en/tts/e3d71e44eb89.m4a",
+   "He planned the trip yesterday.": "en/tts/26e4c05f9ed7.m4a",
+   "We have already planned the party.": "en/tts/f4dbe65596e0.m4a",
+   "I plan my holidays every year.": "en/tts/a01c0d85de24.m4a",
+   "What are you planning now?": "en/tts/c40747d371ba.m4a",
+   "Are you going to plan the party?": "en/tts/9cf806aa5322.m4a",
+   "We will plan a weekend in the mountains.": "en/tts/810f44e8e1cd.m4a",
+   "I would plan the trip with you.": "en/tts/befe06862db0.m4a",
+   "They would have planned the trip earlier, but they could not.": "en/tts/b58337432824.m4a",
+   "I want you to plan the party.": "en/tts/8a1d84859cd9.m4a",
+   "We were sad that he had not planned the trip.": "en/tts/69cb6385e4ab.m4a",
    "She had also planned to go ice skating on the frozen lake nearby.": "en/tts/ad1e78543392.m4a",
    "They had planned a minimum of ten days, but they extended their stay.": "en/tts/978847660f33.m4a",
    "Olivia plans a quiet day at home.": "en/tts/540f09ac579f.m4a",
@@ -1282,16 +1502,6 @@
    "minimum": "en/tts/2b3df7c789e3.m4a",
    "planning": "en/tts/84ab6f68fcef.m4a",
    "skating": "en/tts/79e5ccee74e9.m4a",
-   "They had planned everything before we arrived.": "en/tts/cd9d8775fd30.m4a",
-   "I then planned a long journey.": "en/tts/94e96a3bb417.m4a",
-   "He planned the trip yesterday.": "en/tts/26e4c05f9ed7.m4a",
-   "We have already planned the party.": "en/tts/f4dbe65596e0.m4a",
-   "I plan my holidays every year.": "en/tts/a01c0d85de24.m4a",
-   "What are you planning now?": "en/tts/c40747d371ba.m4a",
-   "Are you going to plan the party?": "en/tts/9cf806aa5322.m4a",
-   "We will plan a weekend in the mountains.": "en/tts/810f44e8e1cd.m4a",
-   "I would plan the trip with you.": "en/tts/befe06862db0.m4a",
-   "They would have planned the trip earlier, but they could not.": "en/tts/b58337432824.m4a",
    "plan": "en/tts/3a3aebb9afef.m4a",
    "plans": "en/tts/2fefb0ab728d.m4a",
    "a": "en/tts/714d685ab288.m4a",
@@ -1322,6 +1532,7 @@
    "ice": "en/tts/9fa88bcaa72a.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "journey": "en/tts/8bd20c49ac21.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
    "long": "en/tts/8a02dc5627fa.m4a",
    "mountains": "en/tts/78bf0358893d.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
@@ -1334,17 +1545,22 @@
    "party": "en/tts/b35ca02f5e94.m4a",
    "price": "en/tts/67b4a46c01a9.m4a",
    "quiet": "en/tts/690e97c8f410.m4a",
+   "sad": "en/tts/982ff8bf4190.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "stay": "en/tts/91e46ec5bf77.m4a",
    "ten": "en/tts/9855f42b1ca2.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "their": "en/tts/b1acbd76f218.m4a",
    "then": "en/tts/93e76da41afb.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "trip": "en/tts/919cc1475e20.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "weekend": "en/tts/f680fa433fa7.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "what": "en/tts/545169d0dca4.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
@@ -1420,12 +1636,9 @@
    "planeáramos": "es/tts/b487cb25edc4.m4a",
    "planearais": "es/tts/41fa9f6d4c19.m4a",
    "planearan": "es/tts/9d45de7621eb.m4a",
-   "Olivia planea un día tranquilo en casa.": "es/tts/90394591bb0e.m4a",
-   "planeado": "es/tts/39b6bf7c604a.m4a",
-   "planeando": "es/tts/f4b8cff30b11.m4a",
-   "tranquilo": "es/tts/2817da9ebe30.m4a",
    "Habían planeado todo antes de que llegáramos.": "es/tts/483aa33daffa.m4a",
    "Entonces planeé un largo viaje.": "es/tts/2903ce7260e6.m4a",
+   "El fin de semana pasado planeaba una fiesta.": "es/tts/1f44f2d64227.m4a",
    "Ayer planeó la excursión.": "es/tts/f0c29eaf054b.m4a",
    "Ya hemos planeado la fiesta.": "es/tts/4561c0ab199d.m4a",
    "Planeo las vacaciones cada año.": "es/tts/46e7ac325ce1.m4a",
@@ -1434,6 +1647,17 @@
    "Planearemos un fin de semana en la montaña.": "es/tts/5410d65fde0f.m4a",
    "Planearía la excursión contigo.": "es/tts/a440dccb7bf9.m4a",
    "Habrían planeado el viaje antes, pero no pudieron.": "es/tts/a7223f9e0cbd.m4a",
+   "Quiero que planees la fiesta.": "es/tts/af6603abf770.m4a",
+   "Estábamos tristes de que él no planeara el viaje.": "es/tts/49ebc3e860ae.m4a",
+   "Habían planeado un mínimo de diez días, pero extendieron su estancia.": "es/tts/f1eb4931e3c9.m4a",
+   "Olivia planea un día tranquilo en casa.": "es/tts/90394591bb0e.m4a",
+   "estancia": "es/tts/62cff78679cb.m4a",
+   "extendieron": "es/tts/af1d7658dd2b.m4a",
+   "mínimo": "es/tts/b87fba727e4d.m4a",
+   "planeado": "es/tts/39b6bf7c604a.m4a",
+   "planeando": "es/tts/f4b8cff30b11.m4a",
+   "tranquilo": "es/tts/2817da9ebe30.m4a",
+   "tristes": "es/tts/7d82141df77e.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
@@ -1441,11 +1665,16 @@
    "año": "es/tts/ad359cef494b.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "contigo": "es/tts/de1cf90a08dd.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "diez": "es/tts/b064e5f29091.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
+   "días": "es/tts/a0c8003bbfa0.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
+   "estábamos": "es/tts/ada0db133c74.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "excursión": "es/tts/62e8e4f334a4.m4a",
    "fiesta": "es/tts/c6dfe416c1a4.m4a",
    "fin": "es/tts/fecc819718a7.m4a",
@@ -1455,19 +1684,26 @@
    "la": "es/tts/9416d4f35ecb.m4a",
    "largo": "es/tts/58699dd45825.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "llegáramos": "es/tts/390907572e43.m4a",
    "montaña": "es/tts/82c07698e72c.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "olivia": "es/tts/35efee8d53f2.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "pudieron": "es/tts/29a953767fff.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
    "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
    "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "viaje": "es/tts/ba178ae9eb2f.m4a",
-   "ya": "es/tts/e597311f3c35.m4a"
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "planifier": "fr/tts/0b7c999326c7.m4a",
@@ -1532,14 +1768,75 @@
    "ayons planifié": "fr/tts/b4f250d78526.m4a",
    "ayez planifié": "fr/tts/4d4370322662.m4a",
    "aient planifié": "fr/tts/653c1c9fe9e6.m4a",
+   "Ils avaient tout planifié avant notre arrivée.": "fr/tts/cc531cd9f4a0.m4a",
+   "Alors je planifiai un long voyage.": "fr/tts/77ae62d66035.m4a",
+   "Le week-end dernier, je planifiais une fête.": "fr/tts/2d00acd7f4d0.m4a",
+   "Il a planifié l'excursion hier.": "fr/tts/000a07c9a1b8.m4a",
+   "Nous avons déjà planifié la fête.": "fr/tts/09dcc2792a92.m4a",
+   "Je planifie les vacances chaque année.": "fr/tts/3ae1fed0d827.m4a",
+   "Qu'est-ce que tu planifies maintenant ?": "fr/tts/88bba266911e.m4a",
+   "Est-ce que tu vas planifier la fête ?": "fr/tts/1811c3fc59f4.m4a",
+   "Nous planifierons un week-end à la montagne.": "fr/tts/c0f53eac2a59.m4a",
+   "Je planifierais l'excursion avec toi.": "fr/tts/e1ef9d0088f5.m4a",
+   "Ils auraient planifié le voyage plus tôt, mais ils n'ont pas pu.": "fr/tts/ce81060664cd.m4a",
+   "Je veux que tu planifies la fête.": "fr/tts/5c855b5816c8.m4a",
+   "Nous étions tristes qu'il n'ait pas planifié le voyage.": "fr/tts/e7eb7c882d5c.m4a",
    "Olivia planifie une journée tranquille à la maison.": "fr/tts/0d3720cd2785.m4a",
+   "l'excursion": "fr/tts/70f275ff5318.m4a",
+   "planifié": "fr/tts/307237f975c7.m4a",
+   "tristes": "fr/tts/6b6de90e2f53.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "année": "fr/tts/d9848ba74696.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "journée": "fr/tts/559afd42bea2.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "long": "fr/tts/e979963881df.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
    "maison": "fr/tts/31763cf33933.m4a",
+   "montagne": "fr/tts/153dba4e4322.m4a",
+   "n'ait": "fr/tts/3770b060e8c6.m4a",
+   "n'ont": "fr/tts/2c5c7b2026f5.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "olivia": "fr/tts/383eda58369e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "pu": "fr/tts/c8a8d165d121.m4a",
+   "qu'est-ce": "fr/tts/62d6ee29d53e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "tranquille": "fr/tts/acdf73a04292.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "à": "fr/tts/699ce4d45287.m4a"
+   "vacances": "fr/tts/19a0e1c46bcb.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "week-end": "fr/tts/0b69b4de34a3.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a"
   }
  }
 }

@@ -409,16 +409,913 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wy skopiowaliście dokument przed rozpoczęciem zajęć.",
+   "en": "You had copied the document before the class started.",
+   "es": "Habíais copiado el documento antes de empezar la clase.",
+   "fr": "Vous aviez copié le document avant le début du cours."
+  },
+  "LIT": {
+   "pl": "Skryba skopiował starą księgę w ciszy.",
+   "en": "The scribe copied the old book in silence.",
+   "es": "El escriba copió el libro viejo en silencio.",
+   "fr": "Le scribe copia le vieux livre en silence."
+  },
+  "IMPF": {
+   "pl": "On kopiował notatki cały wieczór.",
+   "en": "He was copying the notes all evening.",
+   "es": "Copiaba los apuntes toda la tarde.",
+   "fr": "Il copiait les notes toute la soirée."
+  },
+  "PAST": {
+   "pl": "Wczoraj skopiowałem twój tekst.",
+   "en": "I copied your text yesterday.",
+   "es": "Ayer copié tu texto.",
+   "fr": "Hier, j'ai copié ton texte."
+  },
+  "PERF": {
+   "pl": "Oni skopiowali dzisiaj odpowiedzi.",
+   "en": "They have copied the answers today.",
+   "es": "Hoy han copiado las respuestas.",
+   "fr": "Ils ont copié les réponses aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Zawsze kopiujesz moje pomysły.",
+   "en": "You always copy my ideas.",
+   "es": "Siempre copias mis ideas.",
+   "fr": "Tu copies toujours mes idées."
+  },
+  "CONT": {
+   "pl": "Kopiujemy teraz nowe słówka.",
+   "en": "We are copying the new words now.",
+   "es": "Estamos copiando las palabras nuevas.",
+   "fr": "Nous copions les nouveaux mots en ce moment."
+  },
+  "NEAR": {
+   "pl": "Oni zaraz skopiują nową listę.",
+   "en": "They are going to copy the new list.",
+   "es": "Ellos van a copiar la lista nueva.",
+   "fr": "Ils vont copier la nouvelle liste."
+  },
+  "FUT": {
+   "pl": "Skopiuję klucz jutro rano.",
+   "en": "I will copy the key tomorrow morning.",
+   "es": "Copiaré la llave mañana por la mañana.",
+   "fr": "Je copierai la clé demain matin."
+  },
+  "COND": {
+   "pl": "Skopiowałbyś dla mnie list?",
+   "en": "Would you copy the letter for me?",
+   "es": "¿Copiarías la carta para mí?",
+   "fr": "Copierais-tu la lettre pour moi ?"
+  },
+  "COND2": {
+   "pl": "My skopilibyśmy ten klucz wcześniej.",
+   "en": "We would have copied this key earlier.",
+   "es": "Habríamos copiado esta llave antes.",
+   "fr": "Nous aurions copié cette clé avant."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żebyście skopiowali adres.",
+   "en": "It is important that you copy the address.",
+   "es": "Es importante que copiéis la dirección.",
+   "fr": "Il est important que vous copiiez l'adresse."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że on skopiował tekst.",
+   "en": "I am glad that he copied the text.",
+   "es": "Me alegro de que copiara el texto.",
+   "fr": "Je suis content qu'il ait copié le texte."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Skryba skopiował starą księgę w ciszy.",
+     "en": "The scribe copied the old book in silence.",
+     "es": "El escriba copió el libro viejo en silencio.",
+     "fr": "Le scribe copia le vieux livre en silence."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Skryba skopiował starą księgę w ciszy.",
+     "en": "The scribe copied the old book in silence.",
+     "es": "El escriba copió el libro viejo en silencio.",
+     "fr": "Le scribe copia le vieux livre en silence."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Oni skopiowali dzisiaj odpowiedzi.",
+     "en": "They have copied the answers today.",
+     "es": "Hoy han copiado las respuestas.",
+     "fr": "Ils ont copié les réponses aujourd'hui."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Kopiujemy teraz nowe słówka.",
+     "en": "We are copying the new words now.",
+     "es": "Estamos copiando las palabras nuevas.",
+     "fr": "Nous copions les nouveaux mots en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "address": {
+    "pl": "adres",
+    "es": "dirección",
+    "fr": "adresse"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "answers": {
+    "pl": "odpowiedzi",
+    "es": "respuestas",
+    "fr": "réponses"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "class": {
+    "pl": "klasa, lekcja",
+    "es": "clase",
+    "fr": "classe, cours"
+   },
+   "copied": {
+    "pl": "kopiować",
+    "es": "copiar",
+    "fr": "copier"
+   },
+   "copy": {
+    "pl": "kopiować",
+    "es": "copiar",
+    "fr": "copier"
+   },
+   "copying": {
+    "pl": "kopiować",
+    "es": "copiar",
+    "fr": "copier"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento",
+    "fr": "document"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "es": "ideas",
+    "fr": "idées"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "key": {
+    "pl": "klucz",
+    "es": "llave",
+    "fr": "clé"
+   },
+   "letter": {
+    "pl": "list",
+    "es": "carta",
+    "fr": "lettre"
+   },
+   "list": {
+    "pl": "lista",
+    "es": "lista",
+    "fr": "liste"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "notes": {
+    "pl": "notatki",
+    "es": "notas, apuntes",
+    "fr": "notes"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
+   "scribe": {
+    "pl": "skryba, pisarz",
+    "es": "escriba",
+    "fr": "scribe"
+   },
+   "silence": {
+    "pl": "cisza, milczenie",
+    "es": "silencio",
+    "fr": "silence"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "text": {
+    "pl": "tekst",
+    "es": "texto",
+    "fr": "texte"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "words": {
+    "pl": "słowa",
+    "es": "palabras",
+    "fr": "mots"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "alegro": {
+    "pl": "cieszyć się (ja)",
+    "fr": "se réjouir (je)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "apuntes": {
+    "pl": "notatki",
+    "fr": "notes"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "carta": {
+    "pl": "list, karta",
+    "fr": "lettre, carte"
+   },
+   "clase": {
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
+   },
+   "copiaba": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiado": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiando": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiar": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiara": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiaré": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiarías": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copias": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copié": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copiéis": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "copió": {
+    "pl": "kopiować",
+    "fr": "copier"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dirección": {
+    "pl": "adres, kierunek",
+    "fr": "adresse, direction"
+   },
+   "documento": {
+    "pl": "dokument",
+    "fr": "document"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ellos": {
+    "pl": "oni",
+    "fr": "ils, eux"
+   },
+   "empezar": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "escriba": {
+    "pl": "skryba, pisarz",
+    "fr": "scribe"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "fr": "idées"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "lista": {
+    "pl": "lista",
+    "fr": "liste"
+   },
+   "llave": {
+    "pl": "klucz",
+    "fr": "clé"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "mí": {
+    "pl": "mnie, mi",
+    "fr": "moi"
+   },
+   "nueva": {
+    "pl": "nowa, nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
+   },
+   "palabras": {
+    "pl": "słowa",
+    "fr": "mots, paroles"
+   },
+   "para": {
+    "pl": "dla, aby, na",
+    "fr": "pour"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "respuestas": {
+    "pl": "odpowiedzi",
+    "fr": "réponses"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "silencio": {
+    "pl": "cisza, milczenie",
+    "fr": "silence"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "texto": {
+    "pl": "tekst",
+    "fr": "texte"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "van": {
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
+   },
+   "viejo": {
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
+   }
+  },
+  "fr": {
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "clé": {
+    "pl": "klucz",
+    "es": "llave, clave"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "copia": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copiait": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copier": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copierai": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copierais-tu": {
+    "pl": "kopiować (ty, war.)",
+    "es": "copiar (tú, condicional)"
+   },
+   "copies": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copiiez": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copions": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "copié": {
+    "pl": "kopiować",
+    "es": "copiar"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio, comienzo"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "idées": {
+    "pl": "pomysły, idee",
+    "es": "ideas"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'adresse": {
+    "pl": "adres",
+    "es": "la dirección"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lettre": {
+    "pl": "list, litera",
+    "es": "carta, letra"
+   },
+   "liste": {
+    "pl": "lista",
+    "es": "lista"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "moi": {
+    "pl": "ja, mnie",
+    "es": "mí, yo"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mots": {
+    "pl": "słowa",
+    "es": "palabras"
+   },
+   "notes": {
+    "pl": "notatki, oceny",
+    "es": "notas, apuntes"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveaux": {
+    "pl": "nowe",
+    "es": "nuevos"
+   },
+   "nouvelle": {
+    "pl": "nowa, nowy",
+    "es": "nueva, nuevo"
+   },
+   "ont": {
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "réponses": {
+    "pl": "odpowiedzi",
+    "es": "respuestas"
+   },
+   "scribe": {
+    "pl": "skryba, pisarz",
+    "es": "escriba"
+   },
+   "silence": {
+    "pl": "cisza, milczenie",
+    "es": "silencio"
+   },
+   "soirée": {
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "texte": {
+    "pl": "tekst",
+    "es": "texto"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -439,7 +1336,74 @@
    "were copying": "en/tts/ef5f21d2512c.m4a",
    "am copying": "en/tts/283812644983.m4a",
    "are copying": "en/tts/0838361ee113.m4a",
-   "is copying": "en/tts/e51b94ab1013.m4a"
+   "is copying": "en/tts/e51b94ab1013.m4a",
+   "You had copied the document before the class started.": "en/tts/61b80b899ed4.m4a",
+   "The scribe copied the old book in silence.": "en/tts/f6819b121c42.m4a",
+   "He was copying the notes all evening.": "en/tts/2254bfb6184b.m4a",
+   "I copied your text yesterday.": "en/tts/221c1d8502ce.m4a",
+   "They have copied the answers today.": "en/tts/3bfe6a18ac60.m4a",
+   "You always copy my ideas.": "en/tts/74aa1631c057.m4a",
+   "We are copying the new words now.": "en/tts/85634f7ca494.m4a",
+   "They are going to copy the new list.": "en/tts/49a75966a260.m4a",
+   "I will copy the key tomorrow morning.": "en/tts/0645b2c0a2e9.m4a",
+   "Would you copy the letter for me?": "en/tts/216226557693.m4a",
+   "We would have copied this key earlier.": "en/tts/1a0e322ce1f5.m4a",
+   "It is important that you copy the address.": "en/tts/2951862a7ae7.m4a",
+   "I am glad that he copied the text.": "en/tts/adbe223b0ffa.m4a",
+   "copying": "en/tts/2e1cc9816a4f.m4a",
+   "scribe": "en/tts/342ce9c2dd6b.m4a",
+   "address": "en/tts/265fb6cea839.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "answers": "en/tts/1d01dda460be.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "book": "en/tts/a63977104f80.m4a",
+   "class": "en/tts/a2fbf97d5670.m4a",
+   "document": "en/tts/62d38000becf.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "ideas": "en/tts/9efe161800ed.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "letter": "en/tts/dbe4307beeeb.m4a",
+   "list": "en/tts/f43de9f93db6.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "notes": "en/tts/5493764d167e.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "silence": "en/tts/54c8f80475c6.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "text": "en/tts/9e688c3dc6f1.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "words": "en/tts/88f9ff56cf2b.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "copiar": "es/tts/b1bad7294e25.m4a",
@@ -507,7 +1471,71 @@
    "copiaras": "es/tts/a4b69d908536.m4a",
    "copiáramos": "es/tts/244939480272.m4a",
    "copiarais": "es/tts/a2448dad6c47.m4a",
-   "copiaran": "es/tts/365ad16b4793.m4a"
+   "copiaran": "es/tts/365ad16b4793.m4a",
+   "Habíais copiado el documento antes de empezar la clase.": "es/tts/5c19ccdbdb31.m4a",
+   "El escriba copió el libro viejo en silencio.": "es/tts/94a1d84365de.m4a",
+   "Copiaba los apuntes toda la tarde.": "es/tts/7f82ce15aa4d.m4a",
+   "Ayer copié tu texto.": "es/tts/4222d4c906ba.m4a",
+   "Hoy han copiado las respuestas.": "es/tts/d0f2594a545e.m4a",
+   "Siempre copias mis ideas.": "es/tts/ea8424ffd469.m4a",
+   "Estamos copiando las palabras nuevas.": "es/tts/a2d4b9287474.m4a",
+   "Ellos van a copiar la lista nueva.": "es/tts/03ab8a0309fa.m4a",
+   "Copiaré la llave mañana por la mañana.": "es/tts/b1a8c2659e66.m4a",
+   "¿Copiarías la carta para mí?": "es/tts/3f73cb76d71e.m4a",
+   "Habríamos copiado esta llave antes.": "es/tts/7a9fd53c1a17.m4a",
+   "Es importante que copiéis la dirección.": "es/tts/cabb1f58370c.m4a",
+   "Me alegro de que copiara el texto.": "es/tts/32c295ef3173.m4a",
+   "apuntes": "es/tts/65a6123735f1.m4a",
+   "copiado": "es/tts/d6990a06326d.m4a",
+   "copiando": "es/tts/99c0eea04995.m4a",
+   "respuestas": "es/tts/56be4cad763a.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "alegro": "es/tts/b2cfd827a8fd.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "clase": "es/tts/d399c32c62d7.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dirección": "es/tts/5a084ca264ed.m4a",
+   "documento": "es/tts/759dd795ee2f.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "empezar": "es/tts/098788027245.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "escriba": "es/tts/fa1bed5ae205.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
+   "han": "es/tts/a5669167626e.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "ideas": "es/tts/9f5d8ff8adc9.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
+   "lista": "es/tts/3be31dec98a5.m4a",
+   "llave": "es/tts/5837dfb7de55.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "mí": "es/tts/625fb6325917.m4a",
+   "nueva": "es/tts/62c72fbb11b2.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
+   "palabras": "es/tts/b6ed934f1968.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "silencio": "es/tts/7dc52b7769a7.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "texto": "es/tts/ed26635b054e.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "van": "es/tts/8d9771a5cd84.m4a",
+   "viejo": "es/tts/6ac5f54420dc.m4a"
   },
   "fr": {
    "copier": "fr/tts/009effb209c9.m4a",
@@ -571,7 +1599,78 @@
    "ait copié": "fr/tts/2fcd385d60f6.m4a",
    "ayons copié": "fr/tts/c665bd6d5077.m4a",
    "ayez copié": "fr/tts/8ec4001e4fa0.m4a",
-   "aient copié": "fr/tts/651bb5acca6f.m4a"
+   "aient copié": "fr/tts/651bb5acca6f.m4a",
+   "Vous aviez copié le document avant le début du cours.": "fr/tts/12a328b967b4.m4a",
+   "Le scribe copia le vieux livre en silence.": "fr/tts/9244f610b4d9.m4a",
+   "Il copiait les notes toute la soirée.": "fr/tts/1cb728200c57.m4a",
+   "Hier, j'ai copié ton texte.": "fr/tts/e08f3b719b70.m4a",
+   "Ils ont copié les réponses aujourd'hui.": "fr/tts/9a8ceac71cd9.m4a",
+   "Tu copies toujours mes idées.": "fr/tts/767470d6b615.m4a",
+   "Nous copions les nouveaux mots en ce moment.": "fr/tts/84d4bcab9919.m4a",
+   "Ils vont copier la nouvelle liste.": "fr/tts/57cbfae11894.m4a",
+   "Je copierai la clé demain matin.": "fr/tts/5cd5ee7ada7a.m4a",
+   "Copierais-tu la lettre pour moi ?": "fr/tts/253e19794318.m4a",
+   "Nous aurions copié cette clé avant.": "fr/tts/623321302134.m4a",
+   "Il est important que vous copiiez l'adresse.": "fr/tts/75e952820596.m4a",
+   "Je suis content qu'il ait copié le texte.": "fr/tts/dd4044529e3b.m4a",
+   "copierais-tu": "fr/tts/56f489e84a47.m4a",
+   "copié": "fr/tts/68ce1c7871e4.m4a",
+   "idées": "fr/tts/e1f51ce0aadc.m4a",
+   "réponses": "fr/tts/13059ef35fe0.m4a",
+   "scribe": "fr/tts/87f1ff21724b.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "clé": "fr/tts/3a23e600ad80.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "document": "fr/tts/8d3e8a87fac0.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'adresse": "fr/tts/a87312e2b4df.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "liste": "fr/tts/a4d03280e30f.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
+   "notes": "fr/tts/bf2147fb8373.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveaux": "fr/tts/4aaa64297fe1.m4a",
+   "nouvelle": "fr/tts/ba9c67781c17.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "silence": "fr/tts/3c7e19f516ba.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "texte": "fr/tts/8f0d964312c3.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

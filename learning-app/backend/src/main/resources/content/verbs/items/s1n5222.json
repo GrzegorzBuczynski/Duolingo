@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wygoili się, zanim wyjechali na wakacje.",
+   "en": "They had healed before they went on holiday.",
+   "es": "Se habían curado antes de irse de vacaciones.",
+   "fr": "Ils avaient guéri avant de partir en vacances."
+  },
+  "LIT": {
+   "pl": "Rana wtedy się zagoiła i rycerz ruszył w drogę.",
+   "en": "The wound healed then, and the knight set off.",
+   "es": "La herida se curó entonces y el caballero partió.",
+   "fr": "La plaie guérit alors et le chevalier partit."
+  },
+  "IMPF": {
+   "pl": "Wtedy goiliście się bardzo powoli.",
+   "en": "You were healing very slowly back then.",
+   "es": "Os curabais muy lentamente en aquel momento.",
+   "fr": "Vous guérissiez très lentement à ce moment-là."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku szybko się zagoił.",
+   "en": "He healed quickly last year.",
+   "es": "Se curó rápidamente el año pasado.",
+   "fr": "Il a guéri rapidement l'année dernière."
+  },
+  "PERF": {
+   "pl": "W końcu się zagoiliśmy.",
+   "en": "We have healed at last.",
+   "es": "Por fin nos hemos curado.",
+   "fr": "Nous avons enfin guéri."
+  },
+  "PRES": {
+   "pl": "Ta rana goi się powoli.",
+   "en": "This wound heals slowly.",
+   "es": "Esta herida se cura despacio.",
+   "fr": "Cette plaie guérit lentement."
+  },
+  "CONT": {
+   "pl": "Goisz się dobrze po operacji.",
+   "en": "You are healing well after the operation.",
+   "es": "Te estás curando bien después de la operación.",
+   "fr": "Tu guéris bien après l'opération."
+  },
+  "NEAR": {
+   "pl": "Wkrótce się zagoję.",
+   "en": "I am going to heal soon.",
+   "es": "Voy a curarme pronto.",
+   "fr": "Je vais guérir bientôt."
+  },
+  "FUT": {
+   "pl": "Całkowicie się wygoisz.",
+   "en": "You will heal completely.",
+   "es": "Te curarás por completo.",
+   "fr": "Tu guériras complètement."
+  },
+  "COND": {
+   "pl": "Z odpoczynkiem szybciej byśmy się goili.",
+   "en": "We would heal faster with some rest.",
+   "es": "Con descanso nos curaríamos más rápido.",
+   "fr": "Avec du repos, nous guéririons plus vite."
+  },
+  "COND2": {
+   "pl": "Zagoiliby się bez tego wysiłku.",
+   "en": "They would have healed without that strain.",
+   "es": "Se habrían curado sin ese esfuerzo.",
+   "fr": "Ils auraient guéri sans cet effort."
+  },
+  "SUBJ": {
+   "pl": "Lekarz chce, żebyś szybko się goił.",
+   "en": "The doctor wants you to heal quickly.",
+   "es": "El médico quiere que te cures rápido.",
+   "fr": "Le médecin veut que tu guérisses vite."
+  },
+  "SUBJ2": {
+   "pl": "Lekarz cieszył się, że rana zagoiła się tak szybko.",
+   "en": "The doctor was glad that the wound had healed so quickly.",
+   "es": "El médico estaba contento de que la herida se curara tan rápido.",
+   "fr": "Le médecin était content que la blessure ait guéri si vite."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Rana wtedy się zagoiła i rycerz ruszył w drogę.",
+     "en": "The wound healed then, and the knight set off.",
+     "es": "La herida se curó entonces y el caballero partió.",
+     "fr": "La plaie guérit alors et le chevalier partit."
+    }
+   ],
    "COND": [
     {
      "en": "The wound was shallow and with patience it would heal well in a week.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Rana wtedy się zagoiła i rycerz ruszył w drogę.",
+     "en": "The wound healed then, and the knight set off.",
+     "es": "La herida se curó entonces y el caballero partió.",
+     "fr": "La plaie guérit alors et le chevalier partit."
+    }
+   ],
    "PRES": [
     {
      "es": "El dentista cura el pequeño diente.",
@@ -430,54 +525,271 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "W końcu się zagoiliśmy.",
+     "en": "We have healed at last.",
+     "es": "Por fin nos hemos curado.",
+     "fr": "Nous avons enfin guéri."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Goisz się dobrze po operacji.",
+     "en": "You are healing well after the operation.",
+     "es": "Te estás curando bien después de la operación.",
+     "fr": "Tu guéris bien après l'opération."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "completely": {
+    "pl": "całkowicie, zupełnie",
+    "es": "completamente, totalmente",
+    "fr": "complètement, totalement"
+   },
+   "doctor": {
+    "pl": "lekarz, doktor",
+    "es": "médico, doctor",
+    "fr": "médecin, docteur"
+   },
+   "faster": {
+    "pl": "szybciej",
+    "es": "más rápido, más deprisa",
+    "fr": "plus vite"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
    "heal": {
-    "pl": "zagoić się",
-    "es": "sanar",
+    "pl": "goić (się)",
+    "es": "curar",
     "fr": "guérir"
    },
+   "healed": {
+    "pl": "goić (się)",
+    "es": "curar",
+    "fr": "guérir"
+   },
+   "healing": {
+    "pl": "goić (się)",
+    "es": "curar",
+    "fr": "guérir"
+   },
+   "heals": {
+    "pl": "goić (się)",
+    "es": "curar",
+    "fr": "guérir"
+   },
+   "holiday": {
+    "pl": "wakacje, urlop, święto",
+    "es": "vacaciones, fiesta",
+    "fr": "vacances, fête"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "off": {
+    "pl": "wyłączyć (off)",
+    "es": "apagado, fuera",
+    "fr": "éteint, hors"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "operation": {
+    "pl": "operacja",
+    "es": "operación",
+    "fr": "opération"
    },
    "patience": {
     "pl": "cierpliwość",
     "es": "paciencia",
     "fr": "patience"
    },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rest": {
+    "pl": "odpoczywać, odpocząć",
+    "es": "descansar",
+    "fr": "se reposer"
+   },
+   "set": {
+    "pl": "zestaw, komplet",
+    "es": "conjunto, juego",
+    "fr": "ensemble, série"
+   },
    "shallow": {
     "pl": "płytka",
     "es": "poco profunda",
     "fr": "peu profonde"
    },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente, despacio",
+    "fr": "lentement"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "some": {
+    "pl": "trochę, kilka",
+    "es": "algo de, algunos",
+    "fr": "du, quelques"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "strain": {
+    "pl": "szczep, odmiana",
+    "es": "cepa",
+    "fr": "souche"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "wants": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
    },
    "week": {
     "pl": "tydzień",
@@ -489,45 +801,560 @@
     "es": "bien",
     "fr": "bien"
    },
+   "went": {
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "wound": {
     "pl": "rana",
     "es": "herida",
     "fr": "blessure"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "ce, cet (là-bas)"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
+   },
+   "caballero": {
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "completo": {
+    "pl": "pełny, kompletny",
+    "fr": "complet, entier"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "contento": {
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
+   },
    "cura": {
-    "pl": "leczy",
-    "fr": "soigne"
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curabais": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curado": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curando": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curara": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curarme": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curarás": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curaríamos": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "cures": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "curó": {
+    "pl": "goić (się)",
+    "fr": "guérir"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
    },
    "dentista": {
     "pl": "dentysta",
     "fr": "dentiste"
+   },
+   "descanso": {
+    "pl": "odpoczywać (ja), odpoczynek",
+    "fr": "se reposer (je), repos"
+   },
+   "despacio": {
+    "pl": "powoli, wolno",
+    "fr": "lentement, doucement"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "diente": {
     "pl": "ząb",
     "fr": "dent"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "esfuerzo": {
+    "pl": "wysiłek",
+    "fr": "effort"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fin": {
+    "pl": "koniec, cel",
+    "fr": "fin"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "herida": {
+    "pl": "rana",
+    "fr": "blessure, plaie"
+   },
+   "irse": {
+    "pl": "wyjść, odejść",
+    "fr": "partir, s-en aller"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lentamente": {
+    "pl": "powoli, wolno",
+    "fr": "lentement"
+   },
+   "momento": {
+    "pl": "moment, chwila",
+    "fr": "moment"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "médico": {
+    "pl": "lekarz, medyczny",
+    "fr": "médecin, médical"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "operación": {
+    "pl": "operacja",
+    "fr": "opération"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "partió": {
+    "pl": "wyruszać, odjeżdżać, odchodzić",
+    "fr": "partir, s'en aller"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pequeño": {
     "pl": "mały",
     "fr": "petit"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
+   "rápidamente": {
+    "pl": "szybko",
+    "fr": "rapidement, vite"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "vacaciones": {
+    "pl": "wakacje, urlop",
+    "fr": "vacances"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "alors": {
+    "pl": "wtedy, wówczas",
+    "es": "entonces"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bien": {
+    "pl": "dobrze, dobrze jest",
+    "es": "bien"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "blessure": {
+    "pl": "rana, uraz, kontuzja",
+    "es": "herida, lesión"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
+   "complètement": {
+    "pl": "całkowicie, zupełnie",
+    "es": "completamente"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "effort": {
+    "pl": "wysiłek",
+    "es": "esfuerzo"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "enfin": {
+    "pl": "wreszcie, na koniec",
+    "es": "por fin, finalmente"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "guéri": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guérir": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guériras": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guéririons": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guéris": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guérisses": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guérissiez": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "guérit": {
+    "pl": "goić (się)",
+    "es": "curar"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "l'opération": {
+    "pl": "operacja",
+    "es": "operación"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "lentement": {
+    "pl": "powoli, wolno",
+    "es": "lentamente, despacio"
+   },
+   "moment-là": {
+    "pl": "wtedy, w tym momencie",
+    "es": "ese momento"
+   },
+   "médecin": {
+    "pl": "lekarz",
+    "es": "médico"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "partir": {
+    "pl": "od (à partir de - od)",
+    "es": "desde (a partir de - desde)"
+   },
+   "partit": {
+    "pl": "wyjechać, odjechać",
+    "es": "partir, irse"
+   },
+   "plaie": {
+    "pl": "rana",
+    "es": "herida"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapidement": {
+    "pl": "szybko",
+    "es": "rápidamente, rápido"
+   },
+   "repos": {
+    "pl": "odpoczynek",
+    "es": "el descanso"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vacances": {
+    "pl": "wakacje, urlop",
+    "es": "vacaciones"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -549,20 +1376,77 @@
    "am healing": "en/tts/6a9fbcb9b657.m4a",
    "are healing": "en/tts/581de9f38a85.m4a",
    "is healing": "en/tts/c5edc97cffdd.m4a",
+   "They had healed before they went on holiday.": "en/tts/cbe060bfa906.m4a",
+   "The wound healed then, and the knight set off.": "en/tts/1aaba3052333.m4a",
+   "You were healing very slowly back then.": "en/tts/e288e931bbb7.m4a",
+   "He healed quickly last year.": "en/tts/787ff8ea25eb.m4a",
+   "We have healed at last.": "en/tts/90db1635e1b4.m4a",
+   "This wound heals slowly.": "en/tts/fbba8e75526a.m4a",
+   "You are healing well after the operation.": "en/tts/ae13e9f19a72.m4a",
+   "I am going to heal soon.": "en/tts/7d4439315190.m4a",
+   "You will heal completely.": "en/tts/4a1ab9e82ea1.m4a",
+   "We would heal faster with some rest.": "en/tts/0cbf604a19cf.m4a",
+   "They would have healed without that strain.": "en/tts/012f49b427e7.m4a",
+   "The doctor wants you to heal quickly.": "en/tts/39a49c75f4b6.m4a",
+   "The doctor was glad that the wound had healed so quickly.": "en/tts/2df0c087f637.m4a",
    "The wound was shallow and with patience it would heal well in a week.": "en/tts/63a3d1a94c8e.m4a",
+   "healing": "en/tts/43eed7a76df9.m4a",
    "shallow": "en/tts/ea8070bf260a.m4a",
-   "wound": "en/tts/10301f4a9bb7.m4a",
+   "strain": "en/tts/34eee3150549.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "completely": "en/tts/8422dbc8e5c8.m4a",
+   "doctor": "en/tts/051edab52ce2.m4a",
+   "faster": "en/tts/d1f6ee4165d2.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "holiday": "en/tts/533424c279e6.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "off": "en/tts/661cd583d028.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "operation": "en/tts/9bc49f0476d3.m4a",
    "patience": "en/tts/e1cfe294b2fa.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "rest": "en/tts/f221f21e0fd3.m4a",
+   "set": "en/tts/280413b0c624.m4a",
+   "slowly": "en/tts/958c8f9a043c.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "some": "en/tts/42100ca8fee0.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "very": "en/tts/19f24c2c896c.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
    "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
    "week": "en/tts/0fa1db67b9b1.m4a",
    "well": "en/tts/7e7859a97c5c.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
-   "would": "en/tts/006058baabf0.m4a"
+   "without": "en/tts/aff139d8107a.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "wound": "en/tts/10301f4a9bb7.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "curar": "es/tts/0404996ad52e.m4a",
@@ -631,11 +1515,77 @@
    "curáramos": "es/tts/6de416029b6e.m4a",
    "curarais": "es/tts/95863aa9c84f.m4a",
    "curaran": "es/tts/6c875da5b5b4.m4a",
+   "Se habían curado antes de irse de vacaciones.": "es/tts/bcf6f30b56bc.m4a",
+   "La herida se curó entonces y el caballero partió.": "es/tts/4c9248e24847.m4a",
+   "Os curabais muy lentamente en aquel momento.": "es/tts/d1209eaf1c94.m4a",
+   "Se curó rápidamente el año pasado.": "es/tts/9c98fdc6d934.m4a",
+   "Por fin nos hemos curado.": "es/tts/f19698f0cabc.m4a",
+   "Esta herida se cura despacio.": "es/tts/99741b2f8bf6.m4a",
+   "Te estás curando bien después de la operación.": "es/tts/e2549069a2f4.m4a",
+   "Voy a curarme pronto.": "es/tts/7fbafb5f11dd.m4a",
+   "Te curarás por completo.": "es/tts/969f2237d669.m4a",
+   "Con descanso nos curaríamos más rápido.": "es/tts/55f48acb98dc.m4a",
+   "Se habrían curado sin ese esfuerzo.": "es/tts/08c0ab434690.m4a",
+   "El médico quiere que te cures rápido.": "es/tts/e6b28e0e64c3.m4a",
+   "El médico estaba contento de que la herida se curara tan rápido.": "es/tts/b56f703d5e71.m4a",
    "El dentista cura el pequeño diente.": "es/tts/51b6329f75a7.m4a",
+   "curado": "es/tts/729007783678.m4a",
+   "curando": "es/tts/5d9d0db96e9c.m4a",
+   "curarme": "es/tts/25ff2d9f99db.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "completo": "es/tts/e5e0d449f8b1.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "contento": "es/tts/01dc0f8b2aa1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "dentista": "es/tts/9e0cda226822.m4a",
+   "descanso": "es/tts/6d8762088954.m4a",
+   "despacio": "es/tts/0ea009245baf.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
    "diente": "es/tts/864395851dea.m4a",
    "el": "es/tts/fda9ff138810.m4a",
-   "pequeño": "es/tts/144a29923480.m4a"
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "esfuerzo": "es/tts/722daf079705.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fin": "es/tts/fecc819718a7.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "herida": "es/tts/6f555cae1dea.m4a",
+   "irse": "es/tts/6afd3918dc8f.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lentamente": "es/tts/5814c2e64853.m4a",
+   "momento": "es/tts/155c0641885a.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "médico": "es/tts/8059d5863eb7.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "operación": "es/tts/8de1de0aa8d5.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "partió": "es/tts/52e088013e03.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "pequeño": "es/tts/144a29923480.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "rápidamente": "es/tts/1363672ddf43.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "guérir": "fr/tts/50f78420b602.m4a",
@@ -650,7 +1600,6 @@
    "guérîtes": "fr/tts/b71989c52a30.m4a",
    "guérirent": "fr/tts/b992d3243dae.m4a",
    "guérissais": "fr/tts/5e575685adbf.m4a",
-   "guérissait": "fr/tts/153a50c60cf9.m4a",
    "guérissions": "fr/tts/7712073c5ac7.m4a",
    "guérissiez": "fr/tts/2140b5e92c0e.m4a",
    "guérissaient": "fr/tts/9e61f846aa5f.m4a",
@@ -698,7 +1647,76 @@
    "ait guéri": "fr/tts/c43a1a2ec1e0.m4a",
    "ayons guéri": "fr/tts/26f548774957.m4a",
    "ayez guéri": "fr/tts/d7416df56e9a.m4a",
-   "aient guéri": "fr/tts/12e4a54d66bd.m4a"
+   "aient guéri": "fr/tts/12e4a54d66bd.m4a",
+   "Ils avaient guéri avant de partir en vacances.": "fr/tts/c169a4f5c304.m4a",
+   "La plaie guérit alors et le chevalier partit.": "fr/tts/007511eff1ce.m4a",
+   "Vous guérissiez très lentement à ce moment-là.": "fr/tts/b4e2043677b3.m4a",
+   "Il a guéri rapidement l'année dernière.": "fr/tts/0ca79e049e26.m4a",
+   "Nous avons enfin guéri.": "fr/tts/a8b698b9c283.m4a",
+   "Cette plaie guérit lentement.": "fr/tts/9d0a0277f2ab.m4a",
+   "Tu guéris bien après l'opération.": "fr/tts/b7a1404d90f4.m4a",
+   "Je vais guérir bientôt.": "fr/tts/dacfed0f9982.m4a",
+   "Tu guériras complètement.": "fr/tts/0798359b9585.m4a",
+   "Avec du repos, nous guéririons plus vite.": "fr/tts/f644f3f16f47.m4a",
+   "Ils auraient guéri sans cet effort.": "fr/tts/4bc7d7ecf791.m4a",
+   "Le médecin veut que tu guérisses vite.": "fr/tts/65d458419f26.m4a",
+   "Le médecin était content que la blessure ait guéri si vite.": "fr/tts/c189ac23a3e1.m4a",
+   "blessure": "fr/tts/6a829331ca99.m4a",
+   "guéri": "fr/tts/abe084f4569f.m4a",
+   "plaie": "fr/tts/121ea60ba8ad.m4a",
+   "guérissait": "fr/tts/153a50c60cf9.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "complètement": "fr/tts/229ae21e80f7.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "effort": "fr/tts/cc268b78ef64.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'opération": "fr/tts/91c3e9bc57f8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lentement": "fr/tts/e58b8065ff53.m4a",
+   "moment-là": "fr/tts/266f1416555a.m4a",
+   "médecin": "fr/tts/e0912c9f78c8.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "partir": "fr/tts/3f5891d08743.m4a",
+   "partit": "fr/tts/993ecd2ce36e.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
+   "repos": "fr/tts/6fe7cf285e66.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vacances": "fr/tts/19a0e1c46bcb.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

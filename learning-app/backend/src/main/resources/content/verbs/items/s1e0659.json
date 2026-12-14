@@ -456,7 +456,7 @@
    "pl": "Jutro zamierzam pracować z domu.",
    "en": "Tomorrow I am going to work from home.",
    "es": "Mañana voy a trabajar desde casa.",
-   "fr": "Demain, je vais travailler à la maison."
+   "fr": "Demain, je vais travailler depuis chez moi."
   },
   "FUT": {
    "pl": "Za rok będziesz pracować z nami.",
@@ -630,6 +630,11 @@
      "fr": "Marie travaille dans une banque."
     },
     {
+     "es": "Soy ingeniero y amo mi trabajo.",
+     "pl": "Jestem inżynierem i kocham swoją pracę.",
+     "fr": "Je suis ingénieur et j'aime mon travail."
+    },
+    {
      "es": "Mi padre trabaja en un hospital.",
      "pl": "Mój tata pracuje w szpitalu.",
      "fr": "Mon père travaille dans un hôpital."
@@ -638,11 +643,6 @@
      "es": "Cada mañana trabaja con un ordenador.",
      "pl": "Każdego ranka pracuje przy komputerze.",
      "fr": "Chaque matin, il travaille sur un ordinateur."
-    },
-    {
-     "es": "Un chico trabaja en una granja pequeña.",
-     "pl": "Chłopak pracuje na małej farmie.",
-     "fr": "Un type travaille dans une petite ferme."
     }
    ],
    "FUT": [
@@ -740,9 +740,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "afternoon": {
     "pl": "popołudnie",
@@ -755,69 +755,69 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "any": {
-    "pl": "jakikolwiek",
-    "es": "cualquier",
-    "fr": "aucun"
+    "pl": "jakikolwiek, żaden",
+    "es": "algún, ninguno",
+    "fr": "de, aucun"
    },
    "anybody": {
-    "pl": "kogokolwiek",
-    "es": "a nadie",
-    "fr": "personne"
+    "pl": "ktokolwiek, ktokolwiek (w przecz.)",
+    "es": "alguien, nadie (en neg.)",
+    "fr": "quelqu'un, personne (en nég.)"
    },
    "area": {
-    "pl": "teren",
-    "es": "zona",
-    "fr": "zone"
+    "pl": "obszar, okolica",
+    "es": "zona, área",
+    "fr": "région, zone"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "as": {
-    "pl": "jako",
-    "es": "como",
-    "fr": "comme"
+    "pl": "jak, gdy, ponieważ",
+    "es": "como, cuando, pues",
+    "fr": "comme, lorsque, car"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bank": {
-    "pl": "bank",
-    "es": "banco",
-    "fr": "banque"
+    "pl": "bank, brzeg",
+    "es": "banco, orilla",
+    "fr": "banque, rive"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "better": {
-    "pl": "lepiej",
+    "pl": "lepszy, lepiej",
     "es": "mejor",
-    "fr": "mieux"
+    "fr": "meilleur, mieux"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "boss": {
-    "pl": "szef",
-    "es": "jefe",
-    "fr": "chef"
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
    },
    "brother": {
     "pl": "brat",
@@ -830,32 +830,32 @@
     "fr": "mais"
    },
    "company": {
-    "pl": "firma",
-    "es": "empresa",
-    "fr": "entreprise"
+    "pl": "firma, spółka, towarzystwo",
+    "es": "empresa, compañía",
+    "fr": "entreprise, société"
    },
    "computer": {
     "pl": "komputer",
-    "es": "ordenador",
+    "es": "ordenador, computadora",
     "fr": "ordinateur"
    },
    "contact": {
-    "pl": "skontaktować się",
-    "es": "contactar",
-    "fr": "contacter"
+    "pl": "kontakt",
+    "es": "contacto",
+    "fr": "contact"
    },
    "could": {
-    "pl": "mógł",
-    "es": "podía",
-    "fr": "pouvait"
+    "pl": "móc, potrafić",
+    "es": "poder",
+    "fr": "pouvoir"
    },
    "department": {
-    "pl": "dział",
+    "pl": "dział, departament",
     "es": "departamento",
-    "fr": "service"
+    "fr": "département, service"
    },
    "effort": {
-    "pl": "wysiłek",
+    "pl": "wysiłek, staranie",
     "es": "esfuerzo",
     "fr": "effort"
    },
@@ -880,7 +880,7 @@
     "fr": "usine"
    },
    "farm": {
-    "pl": "gospodarstwo",
+    "pl": "farma, gospodarstwo",
     "es": "granja",
     "fr": "ferme"
    },
@@ -900,24 +900,24 @@
     "fr": "quinze (ans)"
    },
    "fixed": {
-    "pl": "naprawił",
-    "es": "fijó",
-    "fr": "fixa"
+    "pl": "naprawiać, naprawić",
+    "es": "reparar, arreglar",
+    "fr": "réparer, arranger"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "guy": {
     "pl": "facet",
@@ -925,14 +925,14 @@
     "fr": "type, gars"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -941,23 +941,23 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "hidden": {
-    "pl": "ukryty",
-    "es": "escondido",
-    "fr": "caché"
+    "pl": "ukryty, schowany",
+    "es": "oculto, escondido",
+    "fr": "caché, dissimulé"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "hospital": {
     "pl": "szpital",
@@ -975,24 +975,24 @@
     "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "large": {
-    "pl": "duża",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grande"
+    "fr": "grand, gros"
    },
    "late": {
-    "pl": "późno",
+    "pl": "późno, spóźniony",
     "es": "tarde",
-    "fr": "tard"
+    "fr": "tard, en retard"
    },
    "less": {
     "pl": "mniej",
@@ -1000,9 +1000,9 @@
     "fr": "moins"
    },
    "made": {
-    "pl": "sprawiła",
-    "es": "hizo",
-    "fr": "a fait"
+    "pl": "robić, zrobić",
+    "es": "hacer",
+    "fr": "faire"
    },
    "marie": {
     "pl": "Marie (imię)",
@@ -1010,14 +1010,14 @@
     "fr": "Marie (prénom)"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "mechanic": {
     "pl": "mechanik",
-    "es": "mecánico",
-    "fr": "mécanicien"
+    "es": "mecánico, mecánica",
+    "fr": "mécanicien, mécanicienne"
    },
    "money": {
     "pl": "pieniądze",
@@ -1030,29 +1030,29 @@
     "fr": "plus"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "not": {
     "pl": "nie",
@@ -1065,19 +1065,19 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "pablo": {
     "pl": "Pablo (imię)",
@@ -1090,13 +1090,13 @@
     "fr": "Paul (prénom)"
    },
    "pipe": {
-    "pl": "rura",
-    "es": "tubo",
-    "fr": "tuyau"
+    "pl": "rura, fajka",
+    "es": "tubería, pipa",
+    "fr": "tuyau, pipe"
    },
    "plumber": {
     "pl": "hydraulik",
-    "es": "fontanero",
+    "es": "fontanero, plomero",
     "fr": "plombier"
    },
    "rain": {
@@ -1110,14 +1110,14 @@
     "fr": "Ramón (prénom)"
    },
    "remedy": {
-    "pl": "lek",
+    "pl": "lek, środek zaradczy",
     "es": "remedio",
     "fr": "remède"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "scientist": {
     "pl": "naukowiec",
@@ -1125,13 +1125,13 @@
     "fr": "scientifique"
    },
    "secret": {
-    "pl": "sekret",
+    "pl": "tajemnica, sekret",
     "es": "secreto",
     "fr": "secret"
    },
    "seeds": {
-    "pl": "nasiona",
-    "es": "las semillas",
+    "pl": "nasiona, ziarna",
+    "es": "semillas",
     "fr": "graines"
    },
    "she": {
@@ -1141,7 +1141,7 @@
    },
    "slowly": {
     "pl": "powoli",
-    "es": "lentamente",
+    "es": "lentamente, despacio",
     "fr": "lentement"
    },
    "small": {
@@ -1150,14 +1150,14 @@
     "fr": "petit"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "strange": {
-    "pl": "dziwny",
-    "es": "extraño",
-    "fr": "étrange"
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
    },
    "sunday": {
     "pl": "niedziela",
@@ -1165,42 +1165,42 @@
     "fr": "dimanche"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "thought": {
-    "pl": "pomyślał",
-    "es": "pensó",
-    "fr": "pensait"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -1210,14 +1210,14 @@
     "fr": "demain"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
    "toy": {
-    "pl": "zabawkowa",
-    "es": "de juguetes",
-    "fr": "de jouets (toy factory – usine de jouets)"
+    "pl": "zabawka",
+    "es": "juguete",
+    "fr": "jouet"
    },
    "two": {
     "pl": "dwa",
@@ -1225,12 +1225,12 @@
     "fr": "deux"
    },
    "unlikely": {
-    "pl": "mało prawdopodobne",
-    "es": "improbable",
+    "pl": "mało prawdopodobny",
+    "es": "poco probable",
     "fr": "peu probable"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
@@ -1240,19 +1240,19 @@
     "fr": "Vera (prénom)"
    },
    "wanted": {
-    "pl": "chciał",
-    "es": "quería",
-    "fr": "voulait"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1260,9 +1260,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -1270,29 +1270,29 @@
     "fr": "quand"
    },
    "who": {
-    "pl": "który",
-    "es": "que",
+    "pl": "kto",
+    "es": "quién",
     "fr": "qui"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
    },
    "worked": {
-    "pl": "pracował",
-    "es": "trabajaba",
-    "fr": "travaillait"
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
    },
    "working": {
     "pl": "pracować",
@@ -1300,24 +1300,24 @@
     "fr": "travailler"
    },
    "works": {
-    "pl": "pracuje",
-    "es": "trabaja",
-    "fr": "travaille"
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "years": {
     "pl": "lata",
     "es": "años",
-    "fr": "ans"
+    "fr": "années"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1325,32 +1325,36 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "young": {
-    "pl": "młody",
+    "pl": "młody, młoda",
     "es": "joven",
     "fr": "jeune"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "algún": {
-    "pl": "jakiś",
-    "fr": "quelque"
+    "pl": "jakiś, pewien",
+    "fr": "quelque, un"
+   },
+   "amo": {
+    "pl": "kochać",
+    "fr": "aimer"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "arregló": {
     "pl": "naprawił",
@@ -1362,11 +1366,11 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "banco": {
-    "pl": "bank",
-    "fr": "banque"
+    "pl": "ławka, bank",
+    "fr": "banc, banque"
    },
    "cada": {
     "pl": "każdy",
@@ -1377,48 +1381,44 @@
     "fr": "maison"
    },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
-   },
-   "chico": {
-    "pl": "chłopak",
-    "fr": "garçon"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cosecha": {
-    "pl": "zbiory",
+    "pl": "zbiory, żniwa",
     "fr": "récolte"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "desde": {
-    "pl": "od",
+    "pl": "od, od czasu",
     "fr": "depuis"
    },
    "despacio": {
-    "pl": "powoli",
-    "fr": "lentement"
+    "pl": "powoli, wolno",
+    "fr": "lentement, doucement"
    },
    "diego": {
     "pl": "Diego (imię)",
     "fr": "Diego (prénom)"
    },
    "diferente": {
-    "pl": "inne, inaczej",
+    "pl": "inny, różny",
     "fr": "différent"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
    },
    "dinero": {
     "pl": "pieniądze",
@@ -1434,30 +1434,30 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "empezó": {
-    "pl": "zaczęła",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "error": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "fr": "erreur"
    },
    "esfuerzo": {
@@ -1466,18 +1466,18 @@
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "felix": {
     "pl": "Felix (imię)",
     "fr": "Felix (prénom)"
    },
    "fiesta": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie, święto",
     "fr": "fête"
    },
    "fontanero": {
@@ -1489,35 +1489,35 @@
     "fr": "usine"
    },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
-   "granja": {
-    "pl": "farma",
-    "fr": "ferme"
-   },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hacía": {
-    "pl": "robił",
-    "fr": "faisait"
+    "pl": "robić; być (o pogodzie)",
+    "fr": "faire; être (temps)"
    },
    "hasta": {
-    "pl": "aż do",
-    "fr": "jusqu'à"
+    "pl": "aż, do, aż do",
+    "fr": "jusqu'à, jusqu'à ce que"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "horas": {
@@ -1529,20 +1529,24 @@
     "fr": "hôpital"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "improbable": {
-    "pl": "mało prawdopodobne",
+    "pl": "mało prawdopodobny",
     "fr": "improbable"
+   },
+   "ingeniero": {
+    "pl": "inżynier",
+    "fr": "ingénieur"
    },
    "jefa": {
     "pl": "szefowa",
-    "fr": "patronne"
+    "fr": "patronne, cheffe"
    },
    "jefe": {
-    "pl": "szef",
-    "fr": "chef"
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
    },
    "juguetes": {
     "pl": "zabawki",
@@ -1553,11 +1557,11 @@
     "fr": "Julia (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "llegada": {
-    "pl": "przybycie",
+    "pl": "przyjazd, przybycie",
     "fr": "arrivée"
    },
    "llover": {
@@ -1573,47 +1577,47 @@
     "fr": "Marie (prénom)"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mecánico": {
-    "pl": "mechanik",
-    "fr": "mécanicien"
+    "pl": "mechanik, mechaniczny",
+    "fr": "mécanicien, mécanique"
    },
    "mejor": {
-    "pl": "lepiej",
-    "fr": "meilleur"
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
    },
    "mejora": {
-    "pl": "poprawa, ulepszenie",
-    "fr": "amélioration"
+    "pl": "poprawić, ulepszyć",
+    "fr": "améliorer"
    },
    "menos": {
     "pl": "mniej",
     "fr": "moins"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
    "nosotros": {
-    "pl": "my / nami",
+    "pl": "my, nas",
     "fr": "nous"
    },
    "ocho": {
@@ -1633,11 +1637,11 @@
     "fr": "père"
    },
    "pagar": {
-    "pl": "zapłacić",
+    "pl": "płacić, zapłacić",
     "fr": "payer"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "paul": {
@@ -1653,217 +1657,253 @@
     "fr": "mais"
    },
    "poco": {
-    "pl": "trochę",
-    "fr": "un peu"
+    "pl": "mało, trochę",
+    "fr": "peu, un peu"
    },
    "podía": {
-    "pl": "mógł",
-    "fr": "pouvait"
+    "pl": "móc",
+    "fr": "pouvoir"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "prometió": {
-    "pl": "obiecał",
-    "fr": "a promis"
+    "pl": "obiecywać, obiecać",
+    "fr": "promettre"
    },
    "pueblo": {
-    "pl": "miasteczko",
-    "fr": "village"
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quería": {
-    "pl": "chciał",
-    "fr": "voulait"
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "ramón": {
     "pl": "Ramón (imię)",
     "fr": "Ramón (prénom)"
    },
    "real": {
-    "pl": "prawdziwy",
-    "fr": "réel"
+    "pl": "prawdziwy, rzeczywisty",
+    "fr": "réel, vrai"
+   },
+   "soy": {
+    "pl": "być (ja)",
+    "fr": "être (je)"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sueño": {
-    "pl": "marzenie",
-    "fr": "rêve"
+    "pl": "sen, marzenie",
+    "fr": "rêve, sommeil"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "trabaja": {
-    "pl": "pracuje",
-    "fr": "travaille"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajaba": {
-    "pl": "pracował",
-    "fr": "travaillait"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajaban": {
-    "pl": "pracują",
-    "fr": "travaillaient"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajado": {
-    "pl": "pracował",
-    "fr": "travaillé"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajando": {
-    "pl": "pracując",
-    "fr": "travaillant"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajar": {
     "pl": "pracować",
     "fr": "travailler"
    },
    "trabajara": {
-    "pl": "pracował",
-    "fr": "travaille (imparfait du subjonctif)"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajará": {
-    "pl": "będzie pracował",
-    "fr": "travaillera"
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajarás": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajaríamos": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajaste": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajes": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajo": {
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "trabajó": {
-    "pl": "pracował",
-    "fr": "il a travaillé"
+    "pl": "pracować",
+    "fr": "travailler"
    },
    "tubo": {
-    "pl": "rura",
-    "fr": "tuyau"
+    "pl": "rura, tuba",
+    "fr": "tube, tuyau"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "ver": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "fr": "voir"
    },
    "viene": {
-    "pl": "przychodzi (venir)",
-    "fr": "vient (venir)"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "zona": {
-    "pl": "obszar",
-    "fr": "zone"
+    "pl": "strefa, obszar, okolica",
+    "fr": "zone, région"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "arrivée": {
-    "pl": "przybycie",
+    "pl": "przybycie, przyjazd",
     "es": "llegada"
    },
    "as": {
-    "pl": "masz (avoir)",
-    "es": "tienes (avoir)"
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "banque": {
     "pl": "bank",
     "es": "banco"
    },
    "bureau": {
-    "pl": "biuro",
-    "es": "oficina"
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "centre-ville": {
     "pl": "centrum miasta",
-    "es": "centro de la ciudad"
+    "es": "centro (de la ciudad)"
    },
    "chaque": {
     "pl": "każdy",
     "es": "cada"
    },
    "chef": {
-    "pl": "szef",
+    "pl": "szef, przywódca",
     "es": "jefe"
    },
+   "chez": {
+    "pl": "u, w domu",
+    "es": "en casa de"
+   },
    "commencé": {
-    "pl": "zaczął",
-    "es": "empezado"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
    },
    "d'argent": {
-    "pl": "pieniędzy",
-    "es": "dinero"
+    "pl": "pieniędzy, srebra",
+    "es": "de dinero"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
+   "depuis": {
+    "pl": "od, od czasu, przez",
+    "es": "desde"
+   },
    "deux": {
-    "pl": "dwa",
+    "pl": "dwa, dwie",
     "es": "dos"
    },
    "diego": {
@@ -1871,12 +1911,12 @@
     "es": "Diego (nombre)"
    },
    "différent": {
-    "pl": "inny",
-    "es": "diferente"
+    "pl": "inny, różny",
+    "es": "diferente, distinto"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
    },
    "déjà": {
     "pl": "już",
@@ -1895,11 +1935,11 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "erreur": {
-    "pl": "błąd",
+    "pl": "błąd, pomyłka",
     "es": "error"
    },
    "et": {
@@ -1907,27 +1947,27 @@
     "es": "y"
    },
    "faisait": {
-    "pl": "robiła",
-    "es": "hacía"
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "felix": {
     "pl": "Felix (imię)",
     "es": "Felix (nombre)"
    },
    "ferme": {
-    "pl": "zamyka",
-    "es": "cierra"
+    "pl": "zamykać, zamykać (okno)",
+    "es": "cerrar"
    },
    "fête": {
-    "pl": "impreza",
+    "pl": "impreza, święto",
     "es": "fiesta"
    },
    "grand": {
-    "pl": "duży",
-    "es": "grande"
+    "pl": "wielki, duży",
+    "es": "grande, gran"
    },
    "grande": {
-    "pl": "wielka",
+    "pl": "duża, wielka",
     "es": "grande"
    },
    "heures": {
@@ -1942,6 +1982,10 @@
     "pl": "osiem",
     "es": "ocho"
    },
+   "hôpital": {
+    "pl": "szpital",
+    "es": "hospital"
+   },
    "il": {
     "pl": "on",
     "es": "él"
@@ -1949,6 +1993,10 @@
    "ils": {
     "pl": "oni",
     "es": "ellos"
+   },
+   "j'aie": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "je": {
     "pl": "ja",
@@ -1963,12 +2011,12 @@
     "es": "Julia (nombre)"
    },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
    "l'homme": {
     "pl": "mężczyzna",
-    "es": "el hombre"
+    "es": "hombre"
    },
    "l'hôpital": {
     "pl": "szpital",
@@ -1979,35 +2027,31 @@
     "es": "el ordenador"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lentement": {
-    "pl": "powoli",
-    "es": "lentamente"
+    "pl": "powoli, wolno",
+    "es": "lentamente, despacio"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
-   },
-   "maison": {
-    "pl": "dom",
-    "es": "casa"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
    "marie": {
@@ -2015,19 +2059,23 @@
     "es": "Marie (nombre)"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "meilleur": {
-    "pl": "najlepszy",
+    "pl": "lepszy",
     "es": "mejor"
+   },
+   "moi": {
+    "pl": "ja, mnie",
+    "es": "mí, yo"
    },
    "moins": {
     "pl": "mniej",
     "es": "menos"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -2051,7 +2099,7 @@
     "es": "Paul (nombre)"
    },
    "petit": {
-    "pl": "mały",
+    "pl": "mały, niewielki",
     "es": "pequeño"
    },
    "petite": {
@@ -2059,31 +2107,31 @@
     "es": "pequeña"
    },
    "pleuvoir": {
-    "pl": "padać (deszcz)",
+    "pl": "padać (o deszczu)",
     "es": "llover"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "prochaine": {
-    "pl": "przyszły",
-    "es": "próxima"
+    "pl": "przyszła, następna",
+    "es": "próxima, siguiente"
    },
    "promis": {
-    "pl": "obiecał",
-    "es": "prometió"
+    "pl": "obiecać, przyrzec",
+    "es": "prometer"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
    },
    "père": {
-    "pl": "ojciec",
+    "pl": "ojciec, tata",
     "es": "padre"
    },
    "qu'il": {
@@ -2095,7 +2143,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "restauration": {
@@ -2103,23 +2151,23 @@
     "es": "restauración de obras de arte"
    },
    "récolte": {
-    "pl": "żniwa, zbiory",
-    "es": "cosecha"
+    "pl": "zbiory, żniwa, plon",
+    "es": "la cosecha, la recolección"
    },
    "réparer": {
-    "pl": "naprawić",
-    "es": "reparar"
+    "pl": "naprawiać, naprawić",
+    "es": "reparar, arreglar"
    },
    "rêve": {
     "pl": "marzenie",
     "es": "sueño"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "studio": {
@@ -2127,96 +2175,108 @@
     "es": "estudio"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "tard": {
     "pl": "późno",
     "es": "tarde"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "travailla": {
-    "pl": "pracował",
-    "es": "trabajó"
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "travaillaient": {
-    "pl": "pracowali",
-    "es": "trabajaban"
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "travaillait": {
-    "pl": "pracował",
-    "es": "trabajaba"
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "travaille": {
-    "pl": "pracuje",
-    "es": "trabaja"
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "travailler": {
     "pl": "pracować",
     "es": "trabajar"
    },
    "travaillerait": {
-    "pl": "będzie pracował (czas przyszły przeszłego)",
-    "es": "trabajaría (condicional)"
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "travailleras": {
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "travaillerions": {
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "travailles": {
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "travaillé": {
-    "pl": "pracował",
-    "es": "trabajado"
+    "pl": "pracować",
+    "es": "trabajar"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "type": {
-    "pl": "facet",
+    "pl": "typ, rodzaj",
     "es": "tipo"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "usine": {
     "pl": "fabryka",
     "es": "fábrica"
    },
    "va": {
-    "pl": "idzie",
-    "es": "va"
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "ville": {
     "pl": "miasto",
     "es": "ciudad"
    },
    "voulait": {
-    "pl": "chciał",
-    "es": "quería"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -2237,6 +2297,19 @@
    "am working": "en/tts/89f5e0311dd4.m4a",
    "are working": "en/tts/d1e05c155e29.m4a",
    "is working": "en/tts/eda300a1e7cf.m4a",
+   "You had worked two hours before I arrived.": "en/tts/4dfddfa0d363.m4a",
+   "She worked in a big factory in 1960.": "en/tts/f66180e5666e.m4a",
+   "They were working when it started to rain.": "en/tts/5fc80cfc938d.m4a",
+   "You worked late yesterday.": "en/tts/517287a39cba.m4a",
+   "We have already worked eight hours today.": "en/tts/81068abd145a.m4a",
+   "She works in a hospital.": "en/tts/8179c6e92712.m4a",
+   "I am working on the computer right now.": "en/tts/25d38930baee.m4a",
+   "Tomorrow I am going to work from home.": "en/tts/c8fe06347882.m4a",
+   "You will work with us next year.": "en/tts/7b151441abd2.m4a",
+   "We would work more for more money.": "en/tts/b77a02bc5ef6.m4a",
+   "They would have worked more with a better boss.": "en/tts/f8a7937debde.m4a",
+   "Mum wants you to work less.": "en/tts/0194b4598bae.m4a",
+   "My boss wanted me to work before she arrived.": "en/tts/a0c3eb1ce1d5.m4a",
    "Ramón, who had worked as a plumber, fixed the pipe in one afternoon.": "en/tts/9c82bd50f38c.m4a",
    "Vera had worked in the IT department of a large company for fifteen years.": "en/tts/11eaac67aab5.m4a",
    "She had worked there as a young scientist and had hidden the seeds at home.": "en/tts/88d35b7d15d2.m4a",
@@ -2261,7 +2334,6 @@
    "fixed": "en/tts/2a255227b2b0.m4a",
    "guy": "en/tts/7966888f4e80.m4a",
    "hospital": "en/tts/ccf6beb37746.m4a",
-   "marie": "en/tts/569f5b563486.m4a",
    "pipe": "en/tts/2af55970ea7b.m4a",
    "plumber": "en/tts/75be220289b6.m4a",
    "ramón": "en/tts/3d9611376c22.m4a",
@@ -2269,19 +2341,6 @@
    "toy": "en/tts/108c79a5208c.m4a",
    "unlikely": "en/tts/398fb199aea0.m4a",
    "working": "en/tts/41b5816865c6.m4a",
-   "You had worked two hours before I arrived.": "en/tts/4dfddfa0d363.m4a",
-   "She worked in a big factory in 1960.": "en/tts/f66180e5666e.m4a",
-   "They were working when it started to rain.": "en/tts/5fc80cfc938d.m4a",
-   "You worked late yesterday.": "en/tts/517287a39cba.m4a",
-   "We have already worked eight hours today.": "en/tts/81068abd145a.m4a",
-   "She works in a hospital.": "en/tts/8179c6e92712.m4a",
-   "I am working on the computer right now.": "en/tts/25d38930baee.m4a",
-   "Tomorrow I am going to work from home.": "en/tts/c8fe06347882.m4a",
-   "You will work with us next year.": "en/tts/7b151441abd2.m4a",
-   "We would work more for more money.": "en/tts/b77a02bc5ef6.m4a",
-   "They would have worked more with a better boss.": "en/tts/f8a7937debde.m4a",
-   "Mum wants you to work less.": "en/tts/0194b4598bae.m4a",
-   "My boss wanted me to work before she arrived.": "en/tts/a0c3eb1ce1d5.m4a",
    "worked": "en/tts/79b6ce2ca324.m4a",
    "work": "en/tts/de00769dea24.m4a",
    "works": "en/tts/8a3b54d3bf68.m4a",
@@ -2326,6 +2385,7 @@
    "late": "en/tts/7f00b3d6f817.m4a",
    "less": "en/tts/1cae1f9eff1e.m4a",
    "made": "en/tts/8ef9f3b27dc8.m4a",
+   "marie": "en/tts/569f5b563486.m4a",
    "me": "en/tts/f9a2c584cc2b.m4a",
    "mechanic": "en/tts/360083f17720.m4a",
    "money": "en/tts/903cf8866804.m4a",
@@ -2389,7 +2449,6 @@
    "habíais trabajado": "es/tts/3170a39f069a.m4a",
    "habían trabajado": "es/tts/c383ce4edd63.m4a",
    "trabajabas": "es/tts/5425d7728ba6.m4a",
-   "trabajábamos": "es/tts/9684c67ce727.m4a",
    "trabajabais": "es/tts/790bce45b7d6.m4a",
    "trabajaban": "es/tts/627036fc9511.m4a",
    "trabajé": "es/tts/5d27cc927613.m4a",
@@ -2445,34 +2504,6 @@
    "trabajáramos": "es/tts/32abdf44ef44.m4a",
    "trabajarais": "es/tts/44ec12a12b1f.m4a",
    "trabajaran": "es/tts/8a0088f9c8bf.m4a",
-   "Ramón, que había trabajado de fontanero, arregló el tubo en una tarde.": "es/tts/960f84701ac2.m4a",
-   "Cada mañana Felix trabajaba despacio y hacía un gran esfuerzo.": "es/tts/a4ba9c50d1e0.m4a",
-   "Julia trabajaba en una oficina pequeña, pero su sueño era diferente.": "es/tts/68297107aa48.m4a",
-   "Paul trabajaba en una pequeña fábrica de juguetes cerca de su pueblo.": "es/tts/0357b44021f8.m4a",
-   "Trabajaba cada día, y poco a poco podía ver una mejora real.": "es/tts/ee0a6ab9e065.m4a",
-   "Diego me dijo que trabajó toda la noche en una fiesta.": "es/tts/8fb4cb66e90b.m4a",
-   "Marie trabaja en un banco.": "es/tts/51b7baa2c09a.m4a",
-   "Mi padre trabaja en un hospital.": "es/tts/f1243a2abf44.m4a",
-   "Cada mañana trabaja con un ordenador.": "es/tts/31cb68a718bf.m4a",
-   "Un chico trabaja en una granja pequeña.": "es/tts/a10a4b28b876.m4a",
-   "El hombre prometió que trabajará en la cosecha para pagar su error.": "es/tts/da80b90b8292.m4a",
-   "Era improbable que algún mecánico trabajara en domingo en esta zona.": "es/tts/2edf0f5a237e.m4a",
-   "algún": "es/tts/6b467134f13e.m4a",
-   "arregló": "es/tts/558aa6b881fd.m4a",
-   "cosecha": "es/tts/3bdb1dc4769b.m4a",
-   "esfuerzo": "es/tts/722daf079705.m4a",
-   "felix": "es/tts/78ca36d83e13.m4a",
-   "fontanero": "es/tts/0b18daac5f38.m4a",
-   "fábrica": "es/tts/82b19203d0ab.m4a",
-   "hospital": "es/tts/6664d8ab2309.m4a",
-   "improbable": "es/tts/be4e08b81dc3.m4a",
-   "juguetes": "es/tts/bf1dceaa5650.m4a",
-   "mejora": "es/tts/1cb135aa27fe.m4a",
-   "ramón": "es/tts/83efa7e6dc96.m4a",
-   "real": "es/tts/56ea65372304.m4a",
-   "trabajado": "es/tts/3181e8da5f55.m4a",
-   "trabajando": "es/tts/305a7b5ff393.m4a",
-   "tubo": "es/tts/458317303e2e.m4a",
    "Habíais trabajado dos horas antes de mi llegada.": "es/tts/33ee8074f9da.m4a",
    "Ella trabajó en una gran fábrica en 1960.": "es/tts/31fc5898b7fa.m4a",
    "Trabajaban cuando empezó a llover.": "es/tts/74838648b463.m4a",
@@ -2486,8 +2517,39 @@
    "Habrían trabajado más con un jefe mejor.": "es/tts/87d748ec9ee7.m4a",
    "Mamá quiere que trabajes menos.": "es/tts/645ff552493e.m4a",
    "Mi jefa quería que trabajara antes de su llegada.": "es/tts/9519f7dad8e9.m4a",
+   "Ramón, que había trabajado de fontanero, arregló el tubo en una tarde.": "es/tts/960f84701ac2.m4a",
+   "Cada mañana Felix trabajaba despacio y hacía un gran esfuerzo.": "es/tts/a4ba9c50d1e0.m4a",
+   "Julia trabajaba en una oficina pequeña, pero su sueño era diferente.": "es/tts/68297107aa48.m4a",
+   "Paul trabajaba en una pequeña fábrica de juguetes cerca de su pueblo.": "es/tts/0357b44021f8.m4a",
+   "Trabajaba cada día, y poco a poco podía ver una mejora real.": "es/tts/ee0a6ab9e065.m4a",
+   "Diego me dijo que trabajó toda la noche en una fiesta.": "es/tts/8fb4cb66e90b.m4a",
+   "Marie trabaja en un banco.": "es/tts/51b7baa2c09a.m4a",
+   "Soy ingeniero y amo mi trabajo.": "es/tts/06635e9b894c.m4a",
+   "Mi padre trabaja en un hospital.": "es/tts/f1243a2abf44.m4a",
+   "Cada mañana trabaja con un ordenador.": "es/tts/31cb68a718bf.m4a",
+   "El hombre prometió que trabajará en la cosecha para pagar su error.": "es/tts/da80b90b8292.m4a",
+   "Era improbable que algún mecánico trabajara en domingo en esta zona.": "es/tts/2edf0f5a237e.m4a",
+   "algún": "es/tts/6b467134f13e.m4a",
+   "amo": "es/tts/4ddcd508ef39.m4a",
+   "arregló": "es/tts/558aa6b881fd.m4a",
+   "cosecha": "es/tts/3bdb1dc4769b.m4a",
+   "esfuerzo": "es/tts/722daf079705.m4a",
+   "felix": "es/tts/78ca36d83e13.m4a",
+   "fontanero": "es/tts/0b18daac5f38.m4a",
+   "fábrica": "es/tts/82b19203d0ab.m4a",
+   "hospital": "es/tts/6664d8ab2309.m4a",
+   "improbable": "es/tts/be4e08b81dc3.m4a",
+   "ingeniero": "es/tts/2a9c68858025.m4a",
+   "juguetes": "es/tts/bf1dceaa5650.m4a",
+   "mejora": "es/tts/1cb135aa27fe.m4a",
+   "ramón": "es/tts/83efa7e6dc96.m4a",
+   "real": "es/tts/56ea65372304.m4a",
+   "trabajado": "es/tts/3181e8da5f55.m4a",
+   "trabajando": "es/tts/305a7b5ff393.m4a",
+   "tubo": "es/tts/458317303e2e.m4a",
    "trabajar": "es/tts/fca732ed8794.m4a",
    "trabajaba": "es/tts/f7b5f75594ac.m4a",
+   "trabajábamos": "es/tts/9684c67ce727.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
    "trabaja": "es/tts/a93c41efa3ba.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
@@ -2499,7 +2561,6 @@
    "cada": "es/tts/55cee790fbfc.m4a",
    "casa": "es/tts/36882712a721.m4a",
    "cerca": "es/tts/10aaca59ed2c.m4a",
-   "chico": "es/tts/54ca461a4df9.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
@@ -2522,9 +2583,9 @@
    "estoy": "es/tts/48b839d1eada.m4a",
    "fiesta": "es/tts/c6dfe416c1a4.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
-   "granja": "es/tts/4d4fef98d865.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
    "había": "es/tts/4c0b601de720.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
    "hacía": "es/tts/55783b444b21.m4a",
    "hasta": "es/tts/2255427a9705.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -2566,6 +2627,7 @@
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quería": "es/tts/419192c4f40e.m4a",
    "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "soy": "es/tts/02392d1f96fe.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sueño": "es/tts/15f793b5678a.m4a",
    "tarde": "es/tts/3ddc5aadb322.m4a",
@@ -2580,7 +2642,6 @@
    "zona": "es/tts/7965c16ac060.m4a"
   },
   "fr": {
-   "travailler": "fr/tts/c875fa3f3ce6.m4a",
    "avais travaillé": "fr/tts/bbf0b88da755.m4a",
    "avait travaillé": "fr/tts/0555e2057439.m4a",
    "avions travaillé": "fr/tts/69429078533c.m4a",
@@ -2593,7 +2654,6 @@
    "travaillâtes": "fr/tts/9cc304e853cc.m4a",
    "travaillèrent": "fr/tts/d52243dee363.m4a",
    "travaillais": "fr/tts/aa1407b0d78c.m4a",
-   "travaillait": "fr/tts/88ad07d70277.m4a",
    "travaillions": "fr/tts/100354a2df5e.m4a",
    "travailliez": "fr/tts/7ca5cbaccfa3.m4a",
    "travaillaient": "fr/tts/54f901b95e87.m4a",
@@ -2642,69 +2702,137 @@
    "ayons travaillé": "fr/tts/2adaee958432.m4a",
    "ayez travaillé": "fr/tts/e377d43ab549.m4a",
    "aient travaillé": "fr/tts/2d7bae3282c5.m4a",
+   "Vous aviez travaillé deux heures avant mon arrivée.": "fr/tts/74b0f1d52c35.m4a",
+   "Elle travailla dans une grande usine en 1960.": "fr/tts/8d9e14b1133c.m4a",
+   "Ils travaillaient quand il a commencé à pleuvoir.": "fr/tts/8288ebb3d641.m4a",
+   "Hier, tu as travaillé tard.": "fr/tts/d2506b595515.m4a",
+   "Aujourd'hui, nous avons déjà travaillé huit heures.": "fr/tts/5d3c21d3b9aa.m4a",
+   "Elle travaille dans un hôpital.": "fr/tts/c07551afc71a.m4a",
+   "Je travaille sur l'ordinateur en ce moment.": "fr/tts/8396f5009fc1.m4a",
+   "Demain, je vais travailler depuis chez moi.": "fr/tts/df914b4474a0.m4a",
+   "L'année prochaine, tu travailleras avec nous.": "fr/tts/f16be590bb22.m4a",
+   "Nous travaillerions plus pour plus d'argent.": "fr/tts/838b7bc569fc.m4a",
+   "Ils auraient travaillé plus avec un meilleur chef.": "fr/tts/b0677e82356e.m4a",
+   "Maman veut que tu travailles moins.": "fr/tts/17de6f53198b.m4a",
+   "Ma patronne voulait que j'aie travaillé avant son arrivée.": "fr/tts/82dad4edb38b.m4a",
    "Diego m'a dit qu'il avait travaillé toute la nuit à une fête.": "fr/tts/c9254fdaed9e.m4a",
    "Paul travaillait dans une petite usine de jouets près de sa ville.": "fr/tts/aeb065cf0067.m4a",
    "Chaque matin, Felix travaillait lentement et faisait un grand effort.": "fr/tts/c609bcf096b8.m4a",
    "Julia travaillait dans un petit bureau, mais son rêve était différent.": "fr/tts/f3de8e43f405.m4a",
+   "Elena travaillait dans un studio de restauration dans le centre-ville.": "fr/tts/4e975e306f3f.m4a",
    "Mon père travaille à l'hôpital.": "fr/tts/098c26967960.m4a",
    "Marie travaille dans une banque.": "fr/tts/c5114f39fc3f.m4a",
    "Un type travaille dans une petite ferme.": "fr/tts/01f5b930122a.m4a",
    "À huit heures il va travailler.": "fr/tts/304f8184104d.m4a",
    "L'homme a promis qu'il travaillerait à la récolte pour réparer son erreur.": "fr/tts/9bd49248fbc2.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "avait": "fr/tts/a1dbb7a858a9.m4a",
-   "banque": "fr/tts/06c9ac642361.m4a",
-   "bureau": "fr/tts/59695ddd370f.m4a",
-   "chaque": "fr/tts/2b5d40ed29de.m4a",
-   "dans": "fr/tts/70a3aa290ecf.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
    "diego": "fr/tts/e6981071b865.m4a",
    "différent": "fr/tts/a171cf76d57a.m4a",
-   "dit": "fr/tts/df4f83eaebe1.m4a",
    "effort": "fr/tts/cc268b78ef64.m4a",
+   "felix": "fr/tts/6a1cca1649bd.m4a",
+   "hôpital": "fr/tts/6a79b0e91413.m4a",
+   "jouets": "fr/tts/a409a12dbb9a.m4a",
+   "l'hôpital": "fr/tts/d4a55d97428c.m4a",
+   "restauration": "fr/tts/c7c0d005fc98.m4a",
+   "récolte": "fr/tts/6dd1d4732ddf.m4a",
+   "réparer": "fr/tts/c653f5844d0e.m4a",
+   "studio": "fr/tts/32e03d1b1622.m4a",
+   "travaillé": "fr/tts/3659ee3d026c.m4a",
+   "usine": "fr/tts/41022937de79.m4a",
+   "travailler": "fr/tts/c875fa3f3ce6.m4a",
+   "travaillait": "fr/tts/88ad07d70277.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "banque": "fr/tts/06c9ac642361.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "centre-ville": "fr/tts/ea5f090e4bcf.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "d'argent": "fr/tts/fa8e9d08121e.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "depuis": "fr/tts/ce9276f35d3d.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "dit": "fr/tts/df4f83eaebe1.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elena": "fr/tts/d0c6c35f676e.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "erreur": "fr/tts/c3947c2d32d1.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "faisait": "fr/tts/9561f7a83233.m4a",
-   "felix": "fr/tts/6a1cca1649bd.m4a",
    "ferme": "fr/tts/3a5151a7e091.m4a",
    "fête": "fr/tts/81872b1cf21a.m4a",
    "grand": "fr/tts/17d990ce5964.m4a",
+   "grande": "fr/tts/53e6217aea64.m4a",
    "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "huit": "fr/tts/d1a720c38560.m4a",
    "il": "fr/tts/263db663dbef.m4a",
-   "jouets": "fr/tts/a409a12dbb9a.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'aie": "fr/tts/e545d12facac.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "julia": "fr/tts/2f3bd92f2e54.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
    "l'homme": "fr/tts/d372767bfbaf.m4a",
-   "l'hôpital": "fr/tts/d4a55d97428c.m4a",
+   "l'ordinateur": "fr/tts/33538f7a1a2c.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
    "lentement": "fr/tts/e58b8065ff53.m4a",
    "m'a": "fr/tts/de0127bd55a3.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
    "marie": "fr/tts/1849441cc463.m4a",
    "matin": "fr/tts/318824213110.m4a",
+   "meilleur": "fr/tts/851a067ab126.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "moins": "fr/tts/dee42588197b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "nuit": "fr/tts/b49670cdb4d4.m4a",
+   "patronne": "fr/tts/1969b4ddf576.m4a",
    "paul": "fr/tts/7376869869d0.m4a",
    "petit": "fr/tts/e8bb5ea65f08.m4a",
    "petite": "fr/tts/c836caffb5a4.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "prochaine": "fr/tts/03cebd231455.m4a",
    "promis": "fr/tts/a302b92fe0d5.m4a",
    "près": "fr/tts/143182852b98.m4a",
    "père": "fr/tts/52e0ba7aef8b.m4a",
    "qu'il": "fr/tts/b4d69cbe602b.m4a",
-   "récolte": "fr/tts/6dd1d4732ddf.m4a",
-   "réparer": "fr/tts/c653f5844d0e.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "rêve": "fr/tts/d9409b5a5123.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
    "toute": "fr/tts/49b72cbd2ecb.m4a",
-   "travaillé": "fr/tts/3659ee3d026c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "type": "fr/tts/1073bcb6721a.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "usine": "fr/tts/41022937de79.m4a",
    "va": "fr/tts/e869473c73e3.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
    "ville": "fr/tts/542bcc3096a5.m4a",
+   "voulait": "fr/tts/332d634425d4.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a",
    "était": "fr/tts/557ef2a82082.m4a"
   }

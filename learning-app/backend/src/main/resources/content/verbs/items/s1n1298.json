@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Szukali domu, zanim zapadł zmrok.",
+   "en": "They had searched for the house before it got dark.",
+   "es": "Habían buscado la casa antes de que oscureciera.",
+   "fr": "Ils avaient cherché la maison avant la tombée de la nuit."
+  },
+  "LIT": {
+   "pl": "Rycerz szukał zaginionego króla przez trzy dni.",
+   "en": "The knight searched for the lost king for three days.",
+   "es": "El caballero buscó al rey perdido durante tres días.",
+   "fr": "Le chevalier chercha le roi perdu pendant trois jours."
+  },
+  "IMPF": {
+   "pl": "Szukaliśmy cię, kiedy zaczął się film.",
+   "en": "We were searching for you when the film started.",
+   "es": "Te buscábamos cuando empezó la película.",
+   "fr": "Nous te cherchions quand le film a commencé."
+  },
+  "PAST": {
+   "pl": "Wczoraj szukał pracy w mieście.",
+   "en": "He searched for a job in the city yesterday.",
+   "es": "Ayer buscó trabajo en la ciudad.",
+   "fr": "Hier, il a cherché du travail en ville."
+  },
+  "PERF": {
+   "pl": "On szukał już wszędzie, ale ich nie może znaleźć.",
+   "en": "He has searched everywhere, but he cannot find them.",
+   "es": "Ha buscado por todas partes, pero no las encuentra.",
+   "fr": "Il a cherché partout, mais il ne les trouve pas."
+  },
+  "PRES": {
+   "pl": "Ona szuka kluczy każdego ranka.",
+   "en": "She searches for her keys every morning.",
+   "es": "Busca las llaves cada mañana.",
+   "fr": "Elle cherche ses clés chaque matin."
+  },
+  "CONT": {
+   "pl": "Właśnie teraz szukam mojego telefonu.",
+   "en": "I am searching for my phone right now.",
+   "es": "Estoy buscando mi móvil ahora mismo.",
+   "fr": "Je cherche mon téléphone en ce moment."
+  },
+  "NEAR": {
+   "pl": "Wkrótce szukamy nowego mieszkania.",
+   "en": "We are going to search for a new flat soon.",
+   "es": "Vamos a buscar un piso nuevo pronto.",
+   "fr": "Nous allons bientôt chercher un nouvel appartement."
+  },
+  "FUT": {
+   "pl": "Czy jutro będziesz szukać biletów?",
+   "en": "Will you search for tickets tomorrow?",
+   "es": "¿Buscarás billetes mañana?",
+   "fr": "Chercheras-tu des billets demain ?"
+  },
+  "COND": {
+   "pl": "Szukałbym pomocy, gdybym zgubił drogę.",
+   "en": "I would search for help if I lost my way.",
+   "es": "Buscaría ayuda si perdiera el camino.",
+   "fr": "Je chercherais de l'aide si je perdais mon chemin."
+  },
+  "COND2": {
+   "pl": "Szukaliby innego wyjścia, gdyby drzwi były zamknięte.",
+   "en": "They would have searched for another exit if the door had been locked.",
+   "es": "Habrían buscado otra salida si la puerta hubiera estado cerrada.",
+   "fr": "Ils auraient cherché une autre sortie si la porte avait été fermée."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żebyśmy szukali prawdy.",
+   "en": "It is important that we search for the truth.",
+   "es": "Es importante que busquemos la verdad.",
+   "fr": "Il est important que nous cherchions la vérité."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że szukałeś innego rozwiązania.",
+   "en": "I was glad that you searched for another solution.",
+   "es": "Estaba contento de que buscaras otra solución.",
+   "fr": "J'étais content que tu aies cherché une autre solution."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Rycerz szukał zaginionego króla przez trzy dni.",
+     "en": "The knight searched for the lost king for three days.",
+     "es": "El caballero buscó al rey perdido durante tres días.",
+     "fr": "Le chevalier chercha le roi perdu pendant trois jours."
+    },
     {
      "en": "He searched the haven and found an old hammer hanging on a nail.",
      "pl": "Przeszukał schronisko i znalazł stary młotek wiszący na gwoździu.",
@@ -447,15 +532,41 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Rycerz szukał zaginionego króla przez trzy dni.",
+     "en": "The knight searched for the lost king for three days.",
+     "es": "El caballero buscó al rey perdido durante tres días.",
+     "fr": "Le chevalier chercha le roi perdu pendant trois jours."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "On szukał już wszędzie, ale ich nie może znaleźć.",
+     "en": "He has searched everywhere, but he cannot find them.",
+     "es": "Ha buscado por todas partes, pero no las encuentra.",
+     "fr": "Il a cherché partout, mais il ne les trouve pas."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie teraz szukam mojego telefonu.",
+     "en": "I am searching for my phone right now.",
+     "es": "Estoy buscando mi móvil ahora mismo.",
+     "fr": "Je cherche mon téléphone en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "aisles": {
     "pl": "przejścia (między półkami)",
@@ -463,59 +574,154 @@
     "fr": "allées"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
+   },
+   "another": {
+    "pl": "inny, jeszcze jeden",
+    "es": "otro",
+    "fr": "un autre"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "bed": {
     "pl": "łóżko",
     "es": "cama",
     "fr": "lit"
    },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
    "but": {
     "pl": "ale",
     "es": "pero",
     "fr": "mais"
    },
+   "cannot": {
+    "pl": "nie móc, nie potrafić",
+    "es": "no poder",
+    "fr": "ne pas pouvoir"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
+   "dark": {
+    "pl": "ciemny, ciemna",
+    "es": "oscuro, oscura",
+    "fr": "sombre, foncé"
+   },
+   "days": {
+    "pl": "dni",
+    "es": "días",
+    "fr": "jours"
+   },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
    "elsewhere": {
-    "pl": "gdzie indziej",
+    "pl": "gdzie indziej, gdziekolwiek indziej",
     "es": "en otra parte",
     "fr": "ailleurs"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "everywhere": {
+    "pl": "wszędzie",
+    "es": "en todas partes, por todas partes",
+    "fr": "partout"
+   },
+   "exit": {
+    "pl": "wyjście, zjazd",
+    "es": "salida",
+    "fr": "sortie"
+   },
    "figure": {
-    "pl": "suma, kwota",
-    "es": "cifra",
-    "fr": "chiffre, somme"
+    "pl": "figura, postać, rzeźba",
+    "es": "figura, escultura",
+    "fr": "figure, silhouette, sculpture"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
    },
    "find": {
-    "pl": "znaleźć",
+    "pl": "znajdować, znaleźć",
     "es": "encontrar",
     "fr": "trouver"
    },
+   "flat": {
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "found": {
-    "pl": "znalazł",
-    "es": "encontró",
-    "fr": "a trouvé"
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "got": {
+    "pl": "dostawać, dostać; wstawać (get up)",
+    "es": "conseguir, obtener",
+    "fr": "obtenir"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hammer": {
     "pl": "młotek",
@@ -523,9 +729,19 @@
     "fr": "marteau"
    },
    "hanging": {
-    "pl": "wiszący",
-    "es": "que cuelga (colgar)",
-    "fr": "suspendu"
+    "pl": "wieszać, powiesić",
+    "es": "colgar",
+    "fr": "suspendre, accrocher"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "haven": {
     "pl": "schronisko (przystań)",
@@ -537,134 +753,939 @@
     "es": "él",
     "fr": "il"
    },
+   "help": {
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
    "house": {
     "pl": "dom",
     "es": "casa",
     "fr": "maison"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
    "impossible": {
-    "pl": "niemożliwe",
+    "pl": "niemożliwy",
     "es": "imposible",
     "fr": "impossible"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "job": {
+    "pl": "praca, zajęcie",
+    "es": "trabajo",
+    "fr": "travail"
    },
    "karine": {
     "pl": "Karine (imię)",
     "es": "Karine (nombre)",
     "fr": "Karine (prénom)"
    },
+   "keys": {
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
+   },
+   "king": {
+    "pl": "król",
+    "es": "rey",
+    "fr": "roi"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
+   "locked": {
+    "pl": "zamknięty, zaryglowany",
+    "es": "cerrado con llave, encerrado",
+    "fr": "fermé à clé, enfermé"
+   },
+   "lost": {
+    "pl": "gubić, tracić, zgubić",
+    "es": "perder",
+    "fr": "perdre"
+   },
    "martín": {
     "pl": "Martín (imię)",
     "es": "Martín (nombre)",
     "fr": "Martín (prénom)"
    },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
    "nail": {
-    "pl": "gwóźdź",
-    "es": "clavo",
-    "fr": "clou"
+    "pl": "gwóźdź; paznokieć",
+    "es": "clavo; uña",
+    "fr": "clou; ongle"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
    },
    "recipe": {
-    "pl": "przepis",
+    "pl": "przepis (kulinarny)",
     "es": "receta",
     "fr": "recette"
    },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "search": {
+    "pl": "szukać",
+    "es": "buscar",
+    "fr": "chercher"
+   },
    "searched": {
-    "pl": "szukał",
-    "es": "buscó",
-    "fr": "elle cherchait"
+    "pl": "szukać",
+    "es": "buscar",
+    "fr": "chercher"
    },
    "searches": {
-    "pl": "szuka",
-    "es": "busca",
-    "fr": "cherche"
+    "pl": "szukać",
+    "es": "buscar",
+    "fr": "chercher"
+   },
+   "searching": {
+    "pl": "szukać",
+    "es": "buscar",
+    "fr": "chercher"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
    },
    "skis": {
-    "pl": "narty",
-    "es": "esquís",
-    "fr": "des skis"
+    "pl": "narty, jeździć na nartach",
+    "es": "esquís, esquiar",
+    "fr": "skis, skier"
+   },
+   "solution": {
+    "pl": "rozwiązanie",
+    "es": "solución",
+    "fr": "solution"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "store": {
     "pl": "sklep",
     "es": "tienda",
     "fr": "magasin"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "therefore": {
     "pl": "dlatego",
     "es": "por lo tanto",
     "fr": "donc"
    },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "three": {
+    "pl": "trzy",
+    "es": "tres",
+    "fr": "trois"
+   },
    "through": {
-    "pl": "przez",
-    "es": "a través de",
-    "fr": "à travers"
+    "pl": "przez, poprzez",
+    "es": "por, a través de",
+    "fr": "à travers, par"
+   },
+   "tickets": {
+    "pl": "bilety",
+    "es": "billetes, entradas",
+    "fr": "billets, tickets"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "truth": {
+    "pl": "prawda",
+    "es": "verdad",
+    "fr": "vérité"
    },
    "until": {
-    "pl": "aż",
+    "pl": "aż do, dopóki",
     "es": "hasta",
-    "fr": "jusqu'à ce que"
+    "fr": "jusqu'à"
    },
    "wardrobe": {
     "pl": "szafa",
     "es": "armario",
     "fr": "armoire"
    },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "way": {
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "billetes": {
+    "pl": "bilety, banknoty",
+    "fr": "billets, billets (argent)"
+   },
+   "busca": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscado": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscando": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscar": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscaras": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscarás": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscaría": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscábamos": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "buscó": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "busquemos": {
+    "pl": "szukać",
+    "fr": "chercher"
+   },
+   "caballero": {
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "camino": {
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerrada": {
+    "pl": "zamknięta",
+    "fr": "fermée"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "contento": {
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "días": {
+    "pl": "dni",
+    "fr": "jours"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezó": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encuentra": {
+    "pl": "znajdować",
+    "fr": "trouver, retrouver"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estaba": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estado": {
+    "pl": "być (imiesłów), stan",
+    "fr": "être (participe), état"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "ha": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llaves": {
+    "pl": "klucze",
+    "fr": "clés"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "móvil": {
+    "pl": "telefon komórkowy, komórka",
+    "fr": "portable"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "oscureciera": {
+    "pl": "ściemniać się, zapadać zmierzch",
+    "fr": "s'assombrir, faire nuit"
+   },
+   "otra": {
+    "pl": "inna, druga",
+    "fr": "autre"
+   },
+   "partes": {
+    "pl": "części, strony",
+    "fr": "parties, endroits"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "perdido": {
+    "pl": "gubić, tracić, zgubić",
+    "fr": "perdre, égarer"
+   },
+   "perdiera": {
+    "pl": "gubić, tracić",
+    "fr": "perdre"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "piso": {
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "rey": {
+    "pl": "król",
+    "fr": "roi"
+   },
+   "salida": {
+    "pl": "wyjście, wyjazd, wyjście (miejsce)",
+    "fr": "sortie, départ"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "solución": {
+    "pl": "rozwiązanie",
+    "fr": "solution"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tres": {
+    "pl": "trzy",
+    "fr": "trois"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "verdad": {
+    "pl": "prawda",
+    "fr": "vérité"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "appartement": {
+    "pl": "mieszkanie, apartament",
+    "es": "apartamento, piso"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "autre": {
+    "pl": "inny, inne",
+    "es": "otro"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "billets": {
+    "pl": "banknoty, bilety",
+    "es": "billetes"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "chemin": {
+    "pl": "droga, ścieżka",
+    "es": "camino"
+   },
+   "chercha": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "cherche": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "chercher": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "chercherais": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "chercheras-tu": {
+    "pl": "szukać (ty)",
+    "es": "buscar (tú)"
+   },
+   "cherchions": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "cherché": {
+    "pl": "szukać",
+    "es": "buscar"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
+   "clés": {
+    "pl": "klucze",
+    "es": "llaves"
+   },
+   "commencé": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "fermée": {
+    "pl": "zamknięta",
+    "es": "cerrada"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jours": {
+    "pl": "dni, doby",
+    "es": "días"
+   },
+   "l'aide": {
+    "pl": "pomoc",
+    "es": "ayuda"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvel": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "nuit": {
+    "pl": "noc",
+    "es": "noche"
+   },
+   "partout": {
+    "pl": "wszędzie",
+    "es": "en todas partes, por todas partes"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "perdais": {
+    "pl": "gubić się, tracić",
+    "es": "perderse, perder"
+   },
+   "perdu": {
+    "pl": "gubić, tracić",
+    "es": "perder"
+   },
+   "porte": {
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "roi": {
+    "pl": "król",
+    "es": "rey"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "solution": {
+    "pl": "rozwiązanie",
+    "es": "solución"
+   },
+   "sortie": {
+    "pl": "wyjazd, wyjście, zjazd",
+    "es": "salida"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "tombée": {
+    "pl": "upadek, zapadnięcie (zmierzchu)",
+    "es": "caída, anochecer"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
+   },
+   "trois": {
+    "pl": "trzy",
+    "es": "tres"
+   },
+   "trouve": {
+    "pl": "znajdować, uważać",
+    "es": "encontrar, considerar"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "vérité": {
+    "pl": "prawda",
+    "es": "verdad"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -673,6 +1694,7 @@
    "searched": "en/tts/d54554b0d0d0.m4a",
    "have searched": "en/tts/85ce457bc0c0.m4a",
    "has searched": "en/tts/a8bec6055b15.m4a",
+   "search": "en/tts/149f98c2f626.m4a",
    "searches": "en/tts/c405efd25fc4.m4a",
    "am going to search": "en/tts/2dbff7cc22d8.m4a",
    "are going to search": "en/tts/d3a24b40892b.m4a",
@@ -685,6 +1707,19 @@
    "am searching": "en/tts/f9157cec55fe.m4a",
    "are searching": "en/tts/a7fa7111b54a.m4a",
    "is searching": "en/tts/5efc3c0b619f.m4a",
+   "They had searched for the house before it got dark.": "en/tts/7f09a19300f2.m4a",
+   "The knight searched for the lost king for three days.": "en/tts/06c81b253bd3.m4a",
+   "We were searching for you when the film started.": "en/tts/8b7d71434f51.m4a",
+   "He searched for a job in the city yesterday.": "en/tts/871f76648f27.m4a",
+   "He has searched everywhere, but he cannot find them.": "en/tts/37f905494974.m4a",
+   "She searches for her keys every morning.": "en/tts/6ef6efe63ef1.m4a",
+   "I am searching for my phone right now.": "en/tts/75131502542a.m4a",
+   "We are going to search for a new flat soon.": "en/tts/db1eb1878768.m4a",
+   "Will you search for tickets tomorrow?": "en/tts/4f0114682cd0.m4a",
+   "I would search for help if I lost my way.": "en/tts/2208f48c84bf.m4a",
+   "They would have searched for another exit if the door had been locked.": "en/tts/4117dd23117c.m4a",
+   "It is important that we search for the truth.": "en/tts/c9a31b6dbc04.m4a",
+   "I was glad that you searched for another solution.": "en/tts/be18bd044cbf.m4a",
    "He searched the haven and found an old hammer hanging on a nail.": "en/tts/001eac423acd.m4a",
    "Then he searched the whole house until he found the figure on a bed.": "en/tts/3f5c79e1afce.m4a",
    "Martín searches for skis there but it is impossible.": "en/tts/b5b5da3b4e73.m4a",
@@ -694,45 +1729,117 @@
    "elsewhere": "en/tts/aa7f833919cc.m4a",
    "haven": "en/tts/688464a1725d.m4a",
    "nail": "en/tts/89500455a905.m4a",
-   "search": "en/tts/149f98c2f626.m4a",
+   "searching": "en/tts/3348e6db8211.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "another": "en/tts/0100d967d64b.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "bed": "en/tts/b5acf6f79eb5.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
+   "cannot": "en/tts/6f1277df454c.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "dark": "en/tts/3351b7f40a49.m4a",
+   "days": "en/tts/c4c7657b08a2.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "everywhere": "en/tts/035074394385.m4a",
+   "exit": "en/tts/beed91e3130b.m4a",
    "figure": "en/tts/b4e2b8e614e5.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
    "find": "en/tts/d73e9eda738b.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "found": "en/tts/c7f207b838c0.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "got": "en/tts/bfab7935dcb2.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
    "hammer": "en/tts/f1061ce1fb30.m4a",
    "hanging": "en/tts/08e1fef4755b.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "help": "en/tts/da69a79f188d.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
    "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
    "impossible": "en/tts/ac65589084cd.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "job": "en/tts/6a6d123677f0.m4a",
    "karine": "en/tts/59aa2d1c7a8b.m4a",
+   "keys": "en/tts/2c0539e31b63.m4a",
+   "king": "en/tts/bcd10cd93ca0.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
+   "locked": "en/tts/96ef32ebecc6.m4a",
+   "lost": "en/tts/e5bccdfec9ee.m4a",
    "martín": "en/tts/de49791f35fd.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
    "on": "en/tts/58b9801000b3.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
    "recipe": "en/tts/97b656290077.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
    "skis": "en/tts/9cac75097b67.m4a",
+   "solution": "en/tts/c207d6371694.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
    "store": "en/tts/b1ee10849215.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
    "then": "en/tts/93e76da41afb.m4a",
    "there": "en/tts/9c0ebb3779b5.m4a",
    "therefore": "en/tts/6b9e177772aa.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "three": "en/tts/8ab4037462c6.m4a",
    "through": "en/tts/75c083ae0fbe.m4a",
+   "tickets": "en/tts/31e1470e4f5e.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "truth": "en/tts/d20825b011bd.m4a",
    "until": "en/tts/cc1fc2dcc661.m4a",
    "wardrobe": "en/tts/b10459c753b6.m4a",
-   "whole": "en/tts/e79270787e40.m4a"
+   "was": "en/tts/558a123d259a.m4a",
+   "way": "en/tts/0516218f1d3d.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
+   "Habían buscado la casa antes de que oscureciera.": "es/tts/556d9b5de386.m4a",
+   "El caballero buscó al rey perdido durante tres días.": "es/tts/ff563fe7a3d0.m4a",
+   "Te buscábamos cuando empezó la película.": "es/tts/a4787360ac35.m4a",
+   "Ayer buscó trabajo en la ciudad.": "es/tts/36734ecec3c7.m4a",
+   "Ha buscado por todas partes, pero no las encuentra.": "es/tts/b3aadf904fc0.m4a",
+   "Busca las llaves cada mañana.": "es/tts/89fb423b33b9.m4a",
+   "Estoy buscando mi móvil ahora mismo.": "es/tts/f249c1faa52a.m4a",
+   "Vamos a buscar un piso nuevo pronto.": "es/tts/9a996a566c98.m4a",
+   "¿Buscarás billetes mañana?": "es/tts/208d39a11420.m4a",
+   "Buscaría ayuda si perdiera el camino.": "es/tts/dc7beec58689.m4a",
+   "Habrían buscado otra salida si la puerta hubiera estado cerrada.": "es/tts/b664d3ec4059.m4a",
+   "Es importante que busquemos la verdad.": "es/tts/9fb55557b9e0.m4a",
+   "Estaba contento de que buscaras otra solución.": "es/tts/3d9c6b81ca39.m4a",
+   "oscureciera": "es/tts/feae1d1b50d7.m4a",
    "buscar": "es/tts/6f4e6b6f9f37.m4a",
    "había buscado": "es/tts/af0a2762018b.m4a",
    "habías buscado": "es/tts/81d59ab59c39.m4a",
@@ -798,9 +1905,87 @@
    "buscaras": "es/tts/cf96d11dacf2.m4a",
    "buscáramos": "es/tts/adf42c63a8d0.m4a",
    "buscarais": "es/tts/71ea8f7b81ca.m4a",
-   "buscaran": "es/tts/1e5d59af52ef.m4a"
+   "buscaran": "es/tts/1e5d59af52ef.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "billetes": "es/tts/046cf703d136.m4a",
+   "buscado": "es/tts/da0a6744aba3.m4a",
+   "buscando": "es/tts/8c9b3787a727.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "camino": "es/tts/8c2494a8054d.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cerrada": "es/tts/f391e231f654.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "contento": "es/tts/01dc0f8b2aa1.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "días": "es/tts/a0c8003bbfa0.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "empezó": "es/tts/d764d9335d3f.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encuentra": "es/tts/7bb29b50928d.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "estado": "es/tts/55cdd2da05b9.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "móvil": "es/tts/3b578b25a3b4.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "otra": "es/tts/0b74a9f3806b.m4a",
+   "partes": "es/tts/f8943acf8959.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
+   "perdido": "es/tts/b8788168cf2c.m4a",
+   "perdiera": "es/tts/01f11081bf00.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "piso": "es/tts/8bab2703d23a.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "rey": "es/tts/0c368588bc23.m4a",
+   "salida": "es/tts/da7017148e1b.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "solución": "es/tts/aaa3b46d2050.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tres": "es/tts/94a27c449a44.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "verdad": "es/tts/2c551d3e8e8f.m4a"
   },
   "fr": {
+   "Ils avaient cherché la maison avant la tombée de la nuit.": "fr/tts/165827fadf0c.m4a",
+   "Le chevalier chercha le roi perdu pendant trois jours.": "fr/tts/97322f5fb9cb.m4a",
+   "Nous te cherchions quand le film a commencé.": "fr/tts/ff981e69611a.m4a",
+   "Hier, il a cherché du travail en ville.": "fr/tts/56b1dfe6de8c.m4a",
+   "Il a cherché partout, mais il ne les trouve pas.": "fr/tts/6e69b5c701cd.m4a",
+   "Elle cherche ses clés chaque matin.": "fr/tts/661046afec83.m4a",
+   "Je cherche mon téléphone en ce moment.": "fr/tts/5c4f8667c656.m4a",
+   "Nous allons bientôt chercher un nouvel appartement.": "fr/tts/8c6cb823514e.m4a",
+   "Chercheras-tu des billets demain ?": "fr/tts/3e5d48b49ded.m4a",
+   "Je chercherais de l'aide si je perdais mon chemin.": "fr/tts/b3aa747a8e32.m4a",
+   "Ils auraient cherché une autre sortie si la porte avait été fermée.": "fr/tts/05ac5fd56478.m4a",
+   "Il est important que nous cherchions la vérité.": "fr/tts/18510ef27ac8.m4a",
+   "J'étais content que tu aies cherché une autre solution.": "fr/tts/1679f5b7284f.m4a",
+   "chercheras-tu": "fr/tts/f01e72fb172a.m4a",
    "chercher": "fr/tts/0d2950d73b55.m4a",
    "avais cherché": "fr/tts/bc5e4f5662bf.m4a",
    "avait cherché": "fr/tts/f269aa90dac4.m4a",
@@ -862,7 +2047,80 @@
    "ait cherché": "fr/tts/74d5c0eb529e.m4a",
    "ayons cherché": "fr/tts/9ecd1d57fde1.m4a",
    "ayez cherché": "fr/tts/cd01c4f0db43.m4a",
-   "aient cherché": "fr/tts/62f3d9999b2b.m4a"
+   "aient cherché": "fr/tts/62f3d9999b2b.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "appartement": "fr/tts/b846b1d1bcba.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "autre": "fr/tts/0ae0c8215f24.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "billets": "fr/tts/fbee40ee4d75.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "chemin": "fr/tts/de64a427db84.m4a",
+   "cherché": "fr/tts/e1a811e251bb.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fermée": "fr/tts/f9a6db4c5619.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jours": "fr/tts/a04d8816fd4c.m4a",
+   "l'aide": "fr/tts/9cce7e09ef74.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvel": "fr/tts/37f90ccc2a61.m4a",
+   "nuit": "fr/tts/b49670cdb4d4.m4a",
+   "partout": "fr/tts/15843c79b762.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "perdais": "fr/tts/6df32651ebb8.m4a",
+   "perdu": "fr/tts/1f021fd42d79.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "solution": "fr/tts/236f3e1c116d.m4a",
+   "sortie": "fr/tts/d14891ad855e.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tombée": "fr/tts/d082a1b4a58d.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
+   "trouve": "fr/tts/6bfe9ece4530.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "vérité": "fr/tts/db345dbf4fb4.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

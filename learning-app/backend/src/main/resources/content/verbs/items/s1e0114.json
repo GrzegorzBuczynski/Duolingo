@@ -447,10 +447,10 @@
    "fr": "J'appelle le chat du jardin chaque jour."
   },
   "CONT": {
-   "pl": "Ty właśnie wołasz mamę?",
-   "en": "Are you calling your mother now?",
-   "es": "¿Estás llamando a tu madre?",
-   "fr": "Tu appelles ta mère maintenant ?"
+   "pl": "Teraz wołasz swojego psa.",
+   "en": "You are calling your dog now.",
+   "es": "Ahora estás llamando a tu perro.",
+   "fr": "Tu appelles ton chien maintenant."
   },
   "NEAR": {
    "pl": "My zamierzamy zawołać kelnera.",
@@ -471,7 +471,7 @@
    "fr": "Je t'appellerais, mais je suis occupé."
   },
   "COND2": {
-   "pl": "Oni zawołaliby na pomoc.",
+   "pl": "Oni zawołaliby wtedy na pomoc.",
    "en": "They would have called for help.",
    "es": "Habrían llamado en busca de ayuda.",
    "fr": "Ils auraient appelé au secours."
@@ -553,6 +553,11 @@
      "fr": "J'appelai au secours, mais personne ne vint."
     },
     {
+     "es": "Entonces llamó por teléfono a su vecina.",
+     "pl": "Wtedy zadzwonił do sąsiadki.",
+     "fr": "Alors, il a téléphoné à sa voisine."
+    },
+    {
      "es": "Entonces llamó a Olivia y le habló claramente de su miedo.",
      "pl": "Wtedy zadzwonił do Olivii i wyraźnie powiedział jej o swoim strachu.",
      "fr": "Alors il a appelé Olivia et a parlé clairement de sa peur."
@@ -561,11 +566,6 @@
      "es": "Julián llamó a los agricultores y el hombre devolvió todo el dinero.",
      "pl": "Julián zawołał rolników i człowiek oddał wszystkie pieniądze.",
      "fr": "Julián a appelé les agriculteurs et l'homme a rendu tout l'argent."
-    },
-    {
-     "es": "Una mañana, llamó a su amigo Lucas con mucho entusiasmo.",
-     "pl": "Pewnego ranka zadzwoniła do swojego przyjaciela Lucasa z wielkim zapałem.",
-     "fr": "Un matin, elle a téléphoné à son ami Lucas avec beaucoup d'enthousiasme."
     }
    ],
    "PRES": [
@@ -631,25 +631,25 @@
    ],
    "PRES": [
     {
-     "pl": "Ty właśnie wołasz mamę?",
-     "en": "Are you calling your mother now?",
-     "es": "¿Estás llamando a tu madre?",
-     "fr": "Tu appelles ta mère maintenant ?"
+     "pl": "Teraz wołasz swojego psa.",
+     "en": "You are calling your dog now.",
+     "es": "Ahora estás llamando a tu perro.",
+     "fr": "Tu appelles ton chien maintenant."
     },
     {
-     "fr": "Zoe appelle le zoo avec son téléphone.",
-     "pl": "Zoe dzwoni do zoo ze swojego telefonu.",
-     "es": "Zoe llama al zoológico con su teléfono."
+     "fr": "À l'arrêt, elle appelle sa maman.",
+     "pl": "Na przystanku dzwoni do swojej mamy.",
+     "es": "En la parada llama a su madre."
     },
     {
-     "fr": "L'infirmière appelle papa tout de suite.",
-     "pl": "Pielęgniarka od razu dzwoni do taty.",
-     "es": "La enfermera llama al papá enseguida."
+     "fr": "Lucy ne pleure pas, elle l'appelle.",
+     "pl": "Lucy nie płacze, tylko do niego dzwoni.",
+     "es": "Lucy no llora, ella le llama."
     },
     {
-     "fr": "Océane appelle la police, et une policière arrive tout de suite.",
-     "pl": "Océane wzywa policję i policjantka przyjeżdża natychmiast.",
-     "es": "Océane llama a la policía y una policía llega en seguida."
+     "fr": "L'agent appelle le type de la ferme.",
+     "pl": "Funkcjonariusz dzwoni do faceta z farmy.",
+     "es": "El agente llama al chico de la granja."
     }
    ],
    "COND": [
@@ -664,9 +664,9 @@
  "glossary": {
   "en": {
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -674,49 +674,49 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "ambulance": {
-    "pl": "karetka",
+    "pl": "karetka, ambulans",
     "es": "ambulancia",
     "fr": "ambulance"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "away": {
-    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
-    "es": "lejos",
-    "fr": "loin"
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bernard": {
     "pl": "Bernard (imię)",
@@ -734,29 +734,29 @@
     "fr": "mais"
    },
    "call": {
-    "pl": "zadzwonić",
+    "pl": "wołać",
     "es": "llamar",
     "fr": "appeler"
    },
    "called": {
-    "pl": "zwany",
-    "es": "llamó",
-    "fr": "a appelé"
+    "pl": "wołać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "calling": {
-    "pl": "nazywając",
-    "es": "llamando / llamándola",
-    "fr": "appelant"
+    "pl": "wołać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "calls": {
-    "pl": "dzwoni do",
-    "es": "llama a",
-    "fr": "appelle"
+    "pl": "wołać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "cat": {
     "pl": "kot",
@@ -764,9 +764,9 @@
     "fr": "chat"
    },
    "cry": {
-    "pl": "płacze",
-    "es": "llora",
-    "fr": "pleure"
+    "pl": "płakać",
+    "es": "llorar",
+    "fr": "pleurer"
    },
    "dad": {
     "pl": "tata",
@@ -779,19 +779,24 @@
     "fr": "jour"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "doctor": {
-    "pl": "lekarz",
-    "es": "médico",
-    "fr": "médecin"
+    "pl": "lekarz, doktor",
+    "es": "médico, doctor",
+    "fr": "médecin, docteur"
    },
    "does": {
-    "pl": "robi",
-    "es": "hace",
-    "fr": "fait"
+    "pl": "robić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "dog": {
+    "pl": "pies",
+    "es": "perro",
+    "fr": "chien"
    },
    "every": {
     "pl": "każdy",
@@ -799,19 +804,19 @@
     "fr": "chaque"
    },
    "farmers": {
-    "pl": "rolnicy",
-    "es": "agricultores",
-    "fr": "agriculteurs"
+    "pl": "rolnicy, farmerzy",
+    "es": "agricultores, campesinos",
+    "fr": "agriculteurs, fermiers"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "garden": {
     "pl": "ogród",
@@ -819,24 +824,24 @@
     "fr": "jardin"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hand": {
-    "pl": "dłoń",
+    "pl": "ręka",
     "es": "mano",
     "fr": "main"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -844,29 +849,29 @@
     "fr": "il"
    },
    "held": {
-    "pl": "trzymał",
-    "es": "sostenía",
-    "fr": "tenait"
+    "pl": "trzymać, trzymać się",
+    "es": "sostener, aguantar",
+    "fr": "tenir"
    },
    "help": {
-    "pl": "pomóc",
-    "es": "ayudar",
-    "fr": "aider"
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -874,9 +879,9 @@
     "fr": "je"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "juliette": {
     "pl": "Juliette (imię)",
@@ -894,14 +899,14 @@
     "fr": "Lucy (prénom)"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "money": {
     "pl": "pieniądze",
@@ -909,14 +914,9 @@
     "fr": "argent"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
-   },
-   "mother": {
-    "pl": "mama",
-    "es": "madre",
-    "fr": "mère"
    },
    "mrs": {
     "pl": "pani (tytuł)",
@@ -924,12 +924,12 @@
     "fr": "Madame (Mme)"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "name": {
-    "pl": "imię",
+    "pl": "imię, nazwa",
     "es": "nombre",
     "fr": "nom"
    },
@@ -954,19 +954,19 @@
     "fr": "maintenant"
    },
    "nurse": {
-    "pl": "pielęgniarka",
-    "es": "enfermera",
-    "fr": "infirmière"
+    "pl": "pielęgniarka, pielęgniarz",
+    "es": "enfermera, enfermero",
+    "fr": "infirmière, infirmier"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "playing": {
-    "pl": "grę",
-    "es": "tocar",
-    "fr": "façon de jouer"
+    "pl": "grać, bawić się",
+    "es": "jugar",
+    "fr": "jouer"
    },
    "police": {
     "pl": "policja",
@@ -974,14 +974,14 @@
     "fr": "police"
    },
    "returned": {
-    "pl": "wrócił",
-    "es": "volvió",
-    "fr": "est retourné"
+    "pl": "wracać, wrócić, zwracać",
+    "es": "volver, regresar, devolver",
+    "fr": "revenir, retourner, rendre"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -989,44 +989,44 @@
     "fr": "elle"
    },
    "stop": {
-    "pl": "przystanek",
-    "es": "parada",
-    "fr": "arrêt"
+    "pl": "zatrzymać się, przestać",
+    "es": "parar, detenerse",
+    "fr": "s'arrêter"
    },
    "telephone": {
     "pl": "telefon",
     "es": "teléfono",
-    "fr": "le téléphone"
+    "fr": "téléphone"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "think": {
-    "pl": "myśleć",
-    "es": "pensar",
-    "fr": "penser"
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
    },
    "tightly": {
-    "pl": "mocno",
-    "es": "firmemente",
-    "fr": "fermement"
+    "pl": "mocno, ściśle",
+    "es": "con fuerza, firmemente",
+    "fr": "fermement, fort"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -1039,14 +1039,14 @@
     "fr": "serveur"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1054,12 +1054,12 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "while": {
-    "pl": "podczas gdy",
+    "pl": "podczas gdy, kiedy",
     "es": "mientras",
     "fr": "pendant que"
    },
@@ -1069,14 +1069,14 @@
     "fr": "dont"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1084,14 +1084,14 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    },
    "zoe": {
     "pl": "Zoe (imię)",
@@ -1106,8 +1106,8 @@
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "agente": {
     "pl": "agent",
@@ -1117,17 +1117,17 @@
     "pl": "rolnicy",
     "fr": "agriculteurs"
    },
-   "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
-   "amigo": {
-    "pl": "przyjaciel",
-    "fr": "ami"
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -1138,12 +1138,12 @@
     "fr": "aide"
    },
    "bajo": {
-    "pl": "pod",
-    "fr": "sous"
+    "pl": "pod, nisko",
+    "fr": "sous, bas"
    },
    "busca": {
-    "pl": "szuka",
-    "fr": "cherche"
+    "pl": "szukać, poszukiwanie",
+    "fr": "chercher, recherche"
    },
    "cada": {
     "pl": "każdy",
@@ -1154,32 +1154,28 @@
     "fr": "serveur"
    },
    "chico": {
-    "pl": "chłopak",
+    "pl": "chłopiec, chłopak",
     "fr": "garçon"
    },
    "claramente": {
-    "pl": "wyraźnie",
+    "pl": "wyraźnie, jasno",
     "fr": "clairement"
    },
-   "con": {
-    "pl": "z",
-    "fr": "avec"
-   },
    "creía": {
-    "pl": "wierzył",
-    "fr": "croyait"
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "devolvió": {
-    "pl": "oddał",
-    "fr": "a rendu"
+    "pl": "oddawać, zwracać",
+    "fr": "rendre, retourner"
    },
    "dinero": {
     "pl": "pieniądze",
@@ -1187,39 +1183,39 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "enfermera": {
     "pl": "pielęgniarka",
     "fr": "infirmière"
    },
    "enseguida": {
-    "pl": "od razu",
-    "fr": "tout de suite"
+    "pl": "zaraz, natychmiast",
+    "fr": "tout de suite, immédiatement"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
-   },
-   "entusiasmo": {
-    "pl": "entuzjazm",
-    "fr": "enthousiasme"
+    "fr": "alors, à l'époque"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "gato": {
     "pl": "kot",
@@ -1230,23 +1226,23 @@
     "fr": "ferme"
    },
    "habló": {
-    "pl": "mówił",
-    "fr": "a parlé"
+    "pl": "mówić, rozmawiać (on/ona)",
+    "fr": "parler (il/elle)"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "jardín": {
@@ -1254,56 +1250,80 @@
     "fr": "jardin"
    },
    "jugaba": {
-    "pl": "jugar – grano (imperfecto)",
-    "fr": "jugar – on jouait (imparfait)"
+    "pl": "grać, bawić się",
+    "fr": "jouer"
    },
    "julián": {
     "pl": "Julián (imię)",
     "fr": "Julián (nombre)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "llama": {
-    "pl": "dzwoni",
-    "fr": "appelle"
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llamabais": {
+    "pl": "wołać",
+    "fr": "appeler"
    },
    "llamado": {
-    "pl": "zwany",
-    "fr": "nommé"
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llamando": {
+    "pl": "wołać",
+    "fr": "appeler"
    },
    "llamar": {
-    "pl": "dzwonić",
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llamaras": {
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llamarás": {
+    "pl": "wołać",
     "fr": "appeler"
    },
    "llamaría": {
-    "pl": "zadzwoni (tryb warunkowy)",
-    "fr": "appellerait (conditionnel)"
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llames": {
+    "pl": "wołać",
+    "fr": "appeler"
    },
    "llamo": {
-    "pl": "nazywam (się)",
-    "fr": "je m'appelle"
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llamé": {
+    "pl": "wołać",
+    "fr": "appeler"
    },
    "llamó": {
-    "pl": "zadzwonił",
-    "fr": "a appelé"
+    "pl": "wołać",
+    "fr": "appeler"
+   },
+   "llegáramos": {
+    "pl": "przybywać, docierać",
+    "fr": "arriver"
    },
    "llora": {
-    "pl": "płacze",
-    "fr": "pleure"
+    "pl": "płakać, płakać (on/ona)",
+    "fr": "pleurer (il/elle pleure)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
-   },
-   "lucas": {
-    "pl": "Lucas (imię)",
-    "fr": "Lucas (prénom)"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lucy": {
     "pl": "Lucy (imię)",
@@ -1314,32 +1334,28 @@
     "fr": "mère"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "miedo": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "fr": "peur"
    },
    "mientras": {
-    "pl": "podczas gdy",
-    "fr": "pendant que"
-   },
-   "mucho": {
-    "pl": "dużo",
-    "fr": "beaucoup"
+    "pl": "podczas gdy, kiedy",
+    "fr": "pendant que, tandis que"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "médico": {
-    "pl": "lekarz",
-    "fr": "médecin"
+    "pl": "lekarz, medyczny",
+    "fr": "médecin, médical"
    },
    "música": {
     "pl": "muzyka",
@@ -1351,7 +1367,7 @@
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "ocupado": {
     "pl": "zajęty",
@@ -1366,142 +1382,158 @@
     "fr": "papa"
    },
    "parada": {
-    "pl": "przystanek",
-    "fr": "arrêt"
+    "pl": "przystanek, postój",
+    "fr": "arrêt, arrêt de bus"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
+   },
+   "perro": {
+    "pl": "pies",
+    "fr": "chien"
    },
    "policía": {
     "pl": "policja",
     "fr": "police"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "sonara": {
-    "pl": "zadzwoniła (tryb łączący)",
-    "fr": "sonnât (imparfait du subjonctif, après para que)"
+    "pl": "dzwonić, brzmieć",
+    "fr": "sonner"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
-   },
-   "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vecina": {
+    "pl": "sąsiadka",
+    "fr": "voisine"
    },
    "vecino": {
     "pl": "sąsiad",
     "fr": "voisin"
    },
    "vino": {
-    "pl": "wino",
-    "fr": "vin"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "agriculteurs": {
     "pl": "rolnicy",
     "es": "agricultores, campesinos"
    },
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "appela": {
-    "pl": "zadzwonił do",
-    "es": "llamó"
+    "pl": "wołać",
+    "es": "llamar"
+   },
+   "appeler": {
+    "pl": "wołać",
+    "es": "llamar"
    },
    "appelle": {
-    "pl": "dzwoni do",
-    "es": "llama a"
+    "pl": "wołać",
+    "es": "llamar"
+   },
+   "appelles": {
+    "pl": "wołać",
+    "es": "llamar"
    },
    "appelé": {
-    "pl": "wezwała",
-    "es": "llamado"
-   },
-   "arrive": {
-    "pl": "przychodzi",
-    "es": "llega"
+    "pl": "wołać",
+    "es": "llamar"
    },
    "arrivée": {
-    "pl": "przybycie",
+    "pl": "przybycie, przyjazd",
     "es": "llegada"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
-   "avec": {
-    "pl": "z",
-    "es": "con"
-   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "calme": {
-    "pl": "spokojny",
-    "es": "tranquilo"
+    "pl": "spokojny, cichy",
+    "es": "tranquilo, tranquila"
    },
    "cependant": {
     "pl": "jednak",
@@ -1516,15 +1548,23 @@
     "es": "gato"
    },
    "chef": {
-    "pl": "szef",
+    "pl": "szef, przywódca",
     "es": "jefe"
    },
+   "chien": {
+    "pl": "pies",
+    "es": "perro"
+   },
    "clairement": {
-    "pl": "wyraźnie",
+    "pl": "wyraźnie, jasno",
     "es": "claramente"
    },
+   "croyais": {
+    "pl": "wierzyć, myśleć",
+    "es": "creer"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1532,28 +1572,36 @@
     "es": "mañana"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "découverte": {
-    "pl": "odkrycie",
-    "es": "descubrimiento"
+    "pl": "odkrycie, odkryta",
+    "es": "descubrimiento, descubierta"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "ferme": {
+    "pl": "zamykać, zamykać (okno)",
+    "es": "cerrar"
+   },
    "fort": {
-    "pl": "głośno",
-    "es": "fuerte"
+    "pl": "głośno, mocno",
+    "es": "fuerte, con fuerza"
    },
    "grand-mère": {
     "pl": "babcia",
@@ -1571,6 +1619,14 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "j'appelai": {
+    "pl": "wołać",
+    "es": "llamar"
+   },
+   "j'appelle": {
+    "pl": "wołać",
+    "es": "llamar"
+   },
    "jardin": {
     "pl": "ogród",
     "es": "jardín"
@@ -1579,9 +1635,13 @@
     "pl": "ja",
     "es": "yo"
    },
+   "jouais": {
+    "pl": "grać, bawić się",
+    "es": "jugar"
+   },
    "jouait": {
-    "pl": "grał",
-    "es": "tocaba"
+    "pl": "grać, bawić się, grał",
+    "es": "jugar, jugaba"
    },
    "jour": {
     "pl": "dzień",
@@ -1591,44 +1651,68 @@
     "pl": "Julián (imię)",
     "es": "Julián (nombre)"
    },
+   "l'agent": {
+    "pl": "agent",
+    "es": "el agente"
+   },
+   "l'appelle": {
+    "pl": "wołać",
+    "es": "llamar"
+   },
    "l'argent": {
     "pl": "pieniądze",
     "es": "el dinero"
    },
+   "l'arrêt": {
+    "pl": "przystanek",
+    "es": "la parada"
+   },
    "l'homme": {
     "pl": "mężczyzna",
-    "es": "el hombre"
-   },
-   "l'infirmière": {
-    "pl": "pielęgniarka",
-    "es": "la enfermera"
+    "es": "hombre"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lucy": {
+    "pl": "Lucy (imię)",
+    "es": "Lucy (nombre)"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "m'appeliez": {
+    "pl": "wołać",
+    "es": "llamar"
+   },
+   "m'appelleras": {
+    "pl": "wołać",
+    "es": "llamar"
    },
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maman": {
+    "pl": "mama, mamusia",
+    "es": "mamá"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "moins": {
@@ -1639,21 +1723,17 @@
     "pl": "muzyka",
     "es": "música"
    },
-   "mère": {
-    "pl": "matka",
-    "es": "madre"
-   },
    "médecin": {
     "pl": "lekarz",
     "es": "médico"
    },
    "n'appellerait": {
-    "pl": "appeler – wezwać (n'appellerait – nie wezwałby)",
-    "es": "appeler – llamar (n'appellerait – no llamaría)"
+    "pl": "wołać",
+    "es": "llamar"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "notre": {
     "pl": "nasz",
@@ -1667,68 +1747,60 @@
     "pl": "zajęty",
     "es": "ocupado"
    },
-   "océane": {
-    "pl": "Océane (imię)",
-    "es": "Océane (nombre)"
-   },
    "olivia": {
     "pl": "Olivia (imię)",
     "es": "Olivia (nombre)"
    },
-   "papa": {
-    "pl": "tata",
-    "es": "papá"
-   },
    "parlé": {
-    "pl": "rozmawiali",
-    "es": "hablado"
+    "pl": "mówić, rozmawiać",
+    "es": "hablar"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "paul": {
     "pl": "Paul (imię)",
     "es": "Paul (nombre)"
    },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
    "personne": {
-    "pl": "nikt",
-    "es": "nadie"
+    "pl": "nikt, osoba",
+    "es": "nadie, persona"
    },
    "peur": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "es": "miedo"
+   },
+   "pleure": {
+    "pl": "płakać, zapłakać",
+    "es": "llorar"
    },
    "police": {
     "pl": "policja",
     "es": "policía"
    },
-   "policière": {
-    "pl": "policjantka",
-    "es": "policía (mujer)"
-   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "raconta": {
-    "pl": "opowiedział",
-    "es": "contó"
+    "pl": "opowiadać, opowiedzieć",
+    "es": "contar"
    },
    "rendu": {
-    "pl": "oddał",
-    "es": "devolvió"
+    "pl": "odwiedzić (rendre visite)",
+    "es": "visitar (rendre visite)"
    },
    "resté": {
-    "pl": "pozostał",
-    "es": "quedado, quedó"
+    "pl": "zostawać, zostać",
+    "es": "quedarse"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sam": {
@@ -1736,80 +1808,76 @@
     "es": "Sam (nombre)"
    },
    "secours": {
-    "pl": "pomoc",
-    "es": "de emergencia (de secours)"
+    "pl": "pomoc, ratunek",
+    "es": "socorro, ayuda"
    },
    "serveur": {
     "pl": "kelner",
     "es": "camarero"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
-   },
-   "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
-   "ta": {
-    "pl": "twoje",
+   "t'appellerais": {
+    "pl": "wołać",
+    "es": "llamar"
+   },
+   "ton": {
+    "pl": "twój",
     "es": "tu"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
-   "téléphone": {
-    "pl": "telefon",
-    "es": "teléfono"
+   "type": {
+    "pl": "typ, rodzaj",
+    "es": "tipo"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
-   "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vint": {
-    "pl": "przyszedł (venir)",
-    "es": "vino"
+    "pl": "przyjść (on, czas przeszły)",
+    "es": "venir (él, pasado)"
    },
    "voisin": {
     "pl": "sąsiad",
     "es": "vecino"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
-   "zoe": {
-    "pl": "Zoe (imię)",
-    "es": "Zoe (nombre)"
-   },
-   "zoo": {
-    "pl": "zoo",
-    "es": "zoológico"
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1833,6 +1901,19 @@
    "am calling": "en/tts/5ee373a69e58.m4a",
    "are calling": "en/tts/1115983301d1.m4a",
    "is calling": "en/tts/74f380a8ab92.m4a",
+   "They had called the police before we arrived.": "en/tts/b851357a3be4.m4a",
+   "I called for help, but nobody came.": "en/tts/2c106aa202fa.m4a",
+   "You were calling me while I was playing.": "en/tts/a82913556563.m4a",
+   "He called the doctor yesterday.": "en/tts/b9ea6b23cd2e.m4a",
+   "We have already called the waiter.": "en/tts/e9f6a7eae6b9.m4a",
+   "I call the cat from the garden every day.": "en/tts/e3efd7b21172.m4a",
+   "You are calling your dog now.": "en/tts/5b8a8920fdd3.m4a",
+   "We are going to call the waiter.": "en/tts/fb304e7622ea.m4a",
+   "You will call me tomorrow morning.": "en/tts/f2d264427f39.m4a",
+   "I would call you, but I am busy.": "en/tts/10905862b8df.m4a",
+   "They would have called for help.": "en/tts/33f3e7fbb2b5.m4a",
+   "I want you to call the doctor.": "en/tts/8a05ad409eff.m4a",
+   "I did not think you would call the doctor.": "en/tts/1e6d677e6d49.m4a",
    "Julián called the farmers and the man returned all the money.": "en/tts/e3eb78fde946.m4a",
    "Juliette called an ambulance and held his hand tightly.": "en/tts/c6d54773c353.m4a",
    "She then called her neighbor, whose name is Mrs Bernard.": "en/tts/bfcfa08a2bb8.m4a",
@@ -1841,7 +1922,6 @@
    "Lucy does not cry, she calls him.": "en/tts/41d3e529202d.m4a",
    "Zoe calls the zoo on her telephone.": "en/tts/d14404650577.m4a",
    "ambulance": "en/tts/92aeb068d5ff.m4a",
-   "arrived": "en/tts/08b2246d7343.m4a",
    "away": "en/tts/6b3d297c51e7.m4a",
    "bernard": "en/tts/4b4e7aa0da85.m4a",
    "busy": "en/tts/5150aa83bafe.m4a",
@@ -1849,6 +1929,7 @@
    "cry": "en/tts/899d35fc2cb2.m4a",
    "dad": "en/tts/1050ac2f1708.m4a",
    "does": "en/tts/bfa1b07fd5ab.m4a",
+   "dog": "en/tts/41b7899376f4.m4a",
    "farmers": "en/tts/f814494a4129.m4a",
    "garden": "en/tts/77ab264938dd.m4a",
    "hand": "en/tts/cf0de9c94d3e.m4a",
@@ -1858,7 +1939,6 @@
    "lucy": "en/tts/bf1a5a8726b1.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "money": "en/tts/903cf8866804.m4a",
-   "mother": "en/tts/cb7899fd984e.m4a",
    "mrs": "en/tts/8ecafbcb3358.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "name": "en/tts/70898901d530.m4a",
@@ -1876,25 +1956,13 @@
    "while": "en/tts/65436a1b3ce3.m4a",
    "whose": "en/tts/574b473bd762.m4a",
    "zoo": "en/tts/a2399f04f87e.m4a",
-   "They had called the police before we arrived.": "en/tts/b851357a3be4.m4a",
-   "I called for help, but nobody came.": "en/tts/2c106aa202fa.m4a",
-   "You were calling me while I was playing.": "en/tts/a82913556563.m4a",
-   "He called the doctor yesterday.": "en/tts/b9ea6b23cd2e.m4a",
-   "We have already called the waiter.": "en/tts/e9f6a7eae6b9.m4a",
-   "I call the cat from the garden every day.": "en/tts/e3efd7b21172.m4a",
-   "Are you calling your mother now?": "en/tts/8cd318ff89b7.m4a",
-   "We are going to call the waiter.": "en/tts/fb304e7622ea.m4a",
-   "You will call me tomorrow morning.": "en/tts/f2d264427f39.m4a",
-   "I would call you, but I am busy.": "en/tts/10905862b8df.m4a",
-   "They would have called for help.": "en/tts/33f3e7fbb2b5.m4a",
-   "I want you to call the doctor.": "en/tts/8a05ad409eff.m4a",
-   "I did not think you would call the doctor.": "en/tts/1e6d677e6d49.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "am": "en/tts/0404d55093fd.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
@@ -2005,9 +2073,22 @@
    "llamáramos": "es/tts/e843facdc57f.m4a",
    "llamarais": "es/tts/f19afdc4521e.m4a",
    "llamaran": "es/tts/e1ff0231b6af.m4a",
+   "Habían llamado a la policía antes de que llegáramos.": "es/tts/7e2560ca7129.m4a",
+   "Llamé en busca de ayuda, pero nadie vino.": "es/tts/855415b83232.m4a",
+   "Me llamabais mientras yo jugaba.": "es/tts/3abba3eca23c.m4a",
+   "Ayer llamó al médico.": "es/tts/d4ece3258296.m4a",
+   "Ya hemos llamado al camarero.": "es/tts/0a4f4da7cae5.m4a",
+   "Llamo al gato del jardín cada día.": "es/tts/390108966da5.m4a",
+   "Ahora estás llamando a tu perro.": "es/tts/d3cfccb090a7.m4a",
+   "Vamos a llamar al camarero.": "es/tts/6f761d67fd2f.m4a",
+   "Me llamarás mañana por la mañana.": "es/tts/096f560aa290.m4a",
+   "Te llamaría, pero estoy ocupado.": "es/tts/e9360b9cd5cc.m4a",
+   "Habrían llamado en busca de ayuda.": "es/tts/fa68a578d758.m4a",
+   "Quiero que llames al médico.": "es/tts/dba32baab84e.m4a",
+   "No creía que llamaras al médico.": "es/tts/19d371308f4f.m4a",
+   "Entonces llamó por teléfono a su vecina.": "es/tts/d8356dde2700.m4a",
    "Entonces llamó a Olivia y le habló claramente de su miedo.": "es/tts/c5556c9bd9e2.m4a",
    "Julián llamó a los agricultores y el hombre devolvió todo el dinero.": "es/tts/44d7b4393a34.m4a",
-   "Una mañana, llamó a su amigo Lucas con mucho entusiasmo.": "es/tts/d2fd416bea64.m4a",
    "Lucy no llora, ella le llama.": "es/tts/b40968567ba1.m4a",
    "En la parada llama a su madre.": "es/tts/312825c2655a.m4a",
    "La enfermera llama al papá enseguida.": "es/tts/a28f60fe35f1.m4a",
@@ -2022,11 +2103,8 @@
    "claramente": "es/tts/2b716cb62335.m4a",
    "devolvió": "es/tts/3af360d32309.m4a",
    "dinero": "es/tts/3d39d128368b.m4a",
-   "día": "es/tts/2f0812f3a5d4.m4a",
    "enfermera": "es/tts/ee74f1b50778.m4a",
    "enseguida": "es/tts/970582973cd6.m4a",
-   "entusiasmo": "es/tts/c16cb55a11f4.m4a",
-   "estoy": "es/tts/48b839d1eada.m4a",
    "gato": "es/tts/a91152707cda.m4a",
    "granja": "es/tts/4d4fef98d865.m4a",
    "habló": "es/tts/3f49b12d7438.m4a",
@@ -2034,51 +2112,42 @@
    "jugaba": "es/tts/9b5444bf4ffd.m4a",
    "julián": "es/tts/d9cf9a86f442.m4a",
    "llamado": "es/tts/72b6cdc5a7be.m4a",
+   "llamando": "es/tts/b22b605a73fc.m4a",
+   "llegáramos": "es/tts/390907572e43.m4a",
    "llora": "es/tts/192151bbbcf0.m4a",
-   "lucas": "es/tts/9ac27ce50167.m4a",
    "lucy": "es/tts/f31f28286d62.m4a",
    "madre": "es/tts/2284a07610bf.m4a",
-   "miedo": "es/tts/6e4a21e47583.m4a",
    "mientras": "es/tts/f5c3b8e1da89.m4a",
-   "mucho": "es/tts/196202287aeb.m4a",
    "médico": "es/tts/8059d5863eb7.m4a",
    "ocupado": "es/tts/e9adc6b6048e.m4a",
    "olivia": "es/tts/35efee8d53f2.m4a",
    "papá": "es/tts/a4b831c45f53.m4a",
    "parada": "es/tts/f0b135b96a2d.m4a",
+   "perro": "es/tts/87ad436e72aa.m4a",
    "policía": "es/tts/4d4b7fbec6ed.m4a",
    "sonara": "es/tts/1ef2d9ab9c32.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "vecino": "es/tts/e1830b3124ec.m4a",
    "vino": "es/tts/6ea606220d8b.m4a",
    "yo": "es/tts/2ab923a76cd7.m4a",
-   "Habían llamado a la policía antes de que llegáramos.": "es/tts/7e2560ca7129.m4a",
-   "Llamé en busca de ayuda, pero nadie vino.": "es/tts/855415b83232.m4a",
-   "Me llamabais mientras yo jugaba.": "es/tts/3abba3eca23c.m4a",
-   "Ayer llamó al médico.": "es/tts/d4ece3258296.m4a",
-   "Ya hemos llamado al camarero.": "es/tts/0a4f4da7cae5.m4a",
-   "Llamo al gato del jardín cada día.": "es/tts/390108966da5.m4a",
-   "¿Estás llamando a tu madre?": "es/tts/372a7e8041a6.m4a",
-   "Vamos a llamar al camarero.": "es/tts/6f761d67fd2f.m4a",
-   "Me llamarás mañana por la mañana.": "es/tts/096f560aa290.m4a",
-   "Te llamaría, pero estoy ocupado.": "es/tts/e9360b9cd5cc.m4a",
-   "Habrían llamado en busca de ayuda.": "es/tts/fa68a578d758.m4a",
-   "Quiero que llames al médico.": "es/tts/dba32baab84e.m4a",
-   "No creía que llamaras al médico.": "es/tts/19d371308f4f.m4a",
    "llamo": "es/tts/d1e7c5bca131.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
-   "amigo": "es/tts/b9b30cb37992.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "ayuda": "es/tts/a805e63c32d9.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
-   "con": "es/tts/8b696e4cdcf8.m4a",
    "creía": "es/tts/f4a5ba85e91d.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -2088,6 +2157,7 @@
    "los": "es/tts/6ade7ad581fc.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "miedo": "es/tts/6e4a21e47583.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "música": "es/tts/1784777ebaae.m4a",
    "nadie": "es/tts/13b44cc03efd.m4a",
@@ -2095,14 +2165,14 @@
    "pero": "es/tts/393ccf040658.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
-   "una": "es/tts/1d958126de4a.m4a",
    "vamos": "es/tts/34b0167f92e1.m4a",
-   "vecino": "es/tts/e1830b3124ec.m4a",
+   "vecina": "es/tts/931af937805b.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
@@ -2169,69 +2239,126 @@
    "ayons appelé": "fr/tts/5653af8990c3.m4a",
    "ayez appelé": "fr/tts/aaf236231ee2.m4a",
    "aient appelé": "fr/tts/8485a5a52703.m4a",
+   "Ils avaient appelé la police avant notre arrivée.": "fr/tts/29d933611b8f.m4a",
+   "J'appelai au secours, mais personne ne vint.": "fr/tts/ae2d8113a8ff.m4a",
+   "Vous m'appeliez pendant que je jouais.": "fr/tts/3f69412f7dd8.m4a",
+   "Hier, il a appelé le médecin.": "fr/tts/c5acd3662cf6.m4a",
+   "Nous avons déjà appelé le serveur.": "fr/tts/8ae6a54850ba.m4a",
+   "J'appelle le chat du jardin chaque jour.": "fr/tts/7b187527bb3c.m4a",
+   "Tu appelles ton chien maintenant.": "fr/tts/04cb5520a984.m4a",
+   "Nous allons appeler le serveur.": "fr/tts/b77c2a03638a.m4a",
+   "Tu m'appelleras demain matin.": "fr/tts/f08da1583100.m4a",
+   "Je t'appellerais, mais je suis occupé.": "fr/tts/f8c3fb66aee4.m4a",
+   "Ils auraient appelé au secours.": "fr/tts/f50ed433980c.m4a",
+   "Je veux que tu appelles le médecin.": "fr/tts/957801801816.m4a",
+   "Je ne croyais pas que tu aies appelé le médecin.": "fr/tts/d7513fb34ce8.m4a",
    "Un soir, Sam appela sa grand-mère et lui raconta tout sur sa découverte.": "fr/tts/37631be33b99.m4a",
    "Cependant, Paul est resté calme et a appelé son chef.": "fr/tts/48904b89f4e5.m4a",
    "Alors il a appelé Olivia et a parlé clairement de sa peur.": "fr/tts/f6703cf3d0d4.m4a",
    "Julián a appelé les agriculteurs et l'homme a rendu tout l'argent.": "fr/tts/5e306649442c.m4a",
-   "Zoe appelle le zoo avec son téléphone.": "fr/tts/e4f1eb661ed5.m4a",
-   "L'infirmière appelle papa tout de suite.": "fr/tts/00ebb06259ba.m4a",
-   "Océane appelle la police, et une policière arrive tout de suite.": "fr/tts/5a02846912bc.m4a",
+   "À l'arrêt, elle appelle sa maman.": "fr/tts/d16d76c4f52d.m4a",
+   "Lucy ne pleure pas, elle l'appelle.": "fr/tts/72a7648c6ab3.m4a",
+   "L'agent appelle le type de la ferme.": "fr/tts/b6b345e2d461.m4a",
    "Si la musique jouait moins fort, le voisin n'appellerait pas la police.": "fr/tts/11a6f6767430.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "agriculteurs": "fr/tts/dd8fc0178f80.m4a",
-   "alors": "fr/tts/04ea69526227.m4a",
    "appelé": "fr/tts/346d4631be26.m4a",
-   "arrive": "fr/tts/6b5094d54e8b.m4a",
-   "avec": "fr/tts/515061469b8c.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
    "calme": "fr/tts/ca3a97944907.m4a",
    "cependant": "fr/tts/e4052f72ebeb.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "chat": "fr/tts/e00a5ac95613.m4a",
    "chef": "fr/tts/84fc95e75894.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
    "clairement": "fr/tts/78be2dfb6d19.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
+   "croyais": "fr/tts/975b38231819.m4a",
    "découverte": "fr/tts/23a14c6ac3d8.m4a",
-   "est": "fr/tts/b6b58ebc7413.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
+   "ferme": "fr/tts/3a5151a7e091.m4a",
    "fort": "fr/tts/62a0f0654db2.m4a",
-   "grand-mère": "fr/tts/c6281365b6aa.m4a",
-   "il": "fr/tts/263db663dbef.m4a",
+   "j'appelai": "fr/tts/5d9f3a3482c9.m4a",
+   "j'appelle": "fr/tts/338f32dfea3f.m4a",
+   "jouais": "fr/tts/d5a30c30d6c8.m4a",
    "jouait": "fr/tts/0a58ea41e27d.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
    "julián": "fr/tts/46d622b4f7cd.m4a",
+   "l'agent": "fr/tts/3b10d90c7f2d.m4a",
+   "l'appelle": "fr/tts/8ab790c27863.m4a",
    "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "l'arrêt": "fr/tts/38fdf9db5a13.m4a",
    "l'homme": "fr/tts/d372767bfbaf.m4a",
-   "l'infirmière": "fr/tts/b7f8442e3a0a.m4a",
-   "la": "fr/tts/b3e7a576a576.m4a",
-   "le": "fr/tts/3fe828f0ef39.m4a",
-   "les": "fr/tts/fec05e027d1c.m4a",
+   "lucy": "fr/tts/a4e30d721c65.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
+   "m'appeliez": "fr/tts/3a72d23beb64.m4a",
+   "m'appelleras": "fr/tts/34ee25be4ad8.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
    "moins": "fr/tts/dee42588197b.m4a",
-   "musique": "fr/tts/a6b5e17a6ded.m4a",
    "n'appellerait": "fr/tts/39c2a54c0dd4.m4a",
-   "océane": "fr/tts/d88d1093a465.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "occupé": "fr/tts/a6879fd34338.m4a",
    "olivia": "fr/tts/383eda58369e.m4a",
-   "papa": "fr/tts/251773efd48b.m4a",
    "parlé": "fr/tts/2aee8fdfaf4b.m4a",
-   "pas": "fr/tts/14392fbcfcc5.m4a",
    "paul": "fr/tts/7376869869d0.m4a",
    "peur": "fr/tts/43f012c4372a.m4a",
+   "pleure": "fr/tts/540aba48be28.m4a",
    "police": "fr/tts/914abb6dbcce.m4a",
-   "policière": "fr/tts/7eabfbaba041.m4a",
    "raconta": "fr/tts/c45e2f779581.m4a",
    "rendu": "fr/tts/8cbdb9962a2e.m4a",
    "resté": "fr/tts/d26fb8cea9b0.m4a",
-   "sa": "fr/tts/fabfceb01b1c.m4a",
    "sam": "fr/tts/91cbc5bb2cdd.m4a",
+   "secours": "fr/tts/f8d879df83b0.m4a",
+   "serveur": "fr/tts/55dcb58496c4.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "t'appellerais": "fr/tts/85dc25b98c7c.m4a",
+   "type": "fr/tts/1073bcb6721a.m4a",
+   "vint": "fr/tts/9cc86b3956d7.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "médecin": "fr/tts/e0912c9f78c8.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
    "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
-   "suite": "fr/tts/2d33b7180149.m4a",
-   "sur": "fr/tts/360ecc69052a.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
-   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a",
-   "voisin": "fr/tts/10fc118df402.m4a",
-   "zoe": "fr/tts/30fa93339768.m4a",
-   "zoo": "fr/tts/e640ab44bd76.m4a"
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

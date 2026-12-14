@@ -394,7 +394,7 @@
   },
   "LIT": {
    "pl": "Nigdy się nie dowiedział prawdy.",
-   "en": "He never knew the truth.",
+   "en": "He never found out the truth.",
    "es": "Nunca supo la verdad.",
    "fr": "Il ne sut jamais la vérité."
   },
@@ -405,10 +405,10 @@
    "fr": "Vous ne saviez pas où était la clé."
   },
   "PAST": {
-   "pl": "Wczoraj ona dowiedziała się prawdy.",
-   "en": "She knew the truth yesterday.",
-   "es": "Ayer supo la verdad.",
-   "fr": "Hier, elle a su la vérité."
+   "pl": "Dowiedziała się prawdy, jak tylko przeczytała list.",
+   "en": "She knew the truth as soon as she read the letter.",
+   "es": "Supo la verdad en cuanto leyó la carta.",
+   "fr": "Elle a su la vérité dès qu'elle a lu la lettre."
   },
   "PERF": {
    "pl": "Nigdy nie wiedzieliśmy, gdzie on mieszka.",
@@ -423,7 +423,7 @@
    "fr": "Je ne sais pas ce mot."
   },
   "NEAR": {
-   "pl": "Jutro się dowiem wyników.",
+   "pl": "Jutro będę już wiedział wyniki.",
    "en": "I am going to know the results tomorrow.",
    "es": "Voy a saber los resultados mañana.",
    "fr": "Je vais savoir les résultats demain."
@@ -454,7 +454,7 @@
   },
   "SUBJ2": {
    "pl": "Szkoda, że oni nie wiedzieli odpowiedzi.",
-   "en": "He was sorry that they had not known the answer.",
+   "en": "It was a pity that they had not known the answer.",
    "es": "Lamentaba que no supieran la respuesta.",
    "fr": "Il regrettait qu'ils n'aient pas su la réponse."
   }
@@ -477,12 +477,6 @@
    ],
    "PAST": [
     {
-     "pl": "Nigdy się nie dowiedział prawdy.",
-     "en": "He never knew the truth.",
-     "es": "Nunca supo la verdad.",
-     "fr": "Il ne sut jamais la vérité."
-    },
-    {
      "en": "Rosa knew that good neighbours are worth a fortune.",
      "pl": "Rosa wiedziała, że dobrzy sąsiedzi są warci fortuny.",
      "es": "Rosa sabía que los buenos vecinos valen una fortuna.",
@@ -499,6 +493,12 @@
      "pl": "Henry wiedział, że ta podróż zmieni jego lekcje na zawsze.",
      "es": "Henry sabía que este viaje cambiaría sus lecciones para siempre.",
      "fr": "Henry savait que ce voyage changerait ses leçons pour toujours."
+    },
+    {
+     "en": "He knew that his concentration had to rise to succeed at every leap.",
+     "pl": "Wiedział, że jego koncentracja musiała wzrosnąć, żeby dobrze mu szło przy każdym skoku.",
+     "es": "Sabía que su concentración tenía que aumentar para realizar bien cada salto.",
+     "fr": "Il savait que sa concentration devait augmenter pour réussir chaque saut."
     }
    ],
    "PRES": [
@@ -554,7 +554,7 @@
    "PAST": [
     {
      "pl": "Nigdy się nie dowiedział prawdy.",
-     "en": "He never knew the truth.",
+     "en": "He never found out the truth.",
      "es": "Nunca supo la verdad.",
      "fr": "Il ne sut jamais la vérité."
     }
@@ -647,24 +647,24 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "about": {
-    "pl": "o",
-    "es": "sobre",
-    "fr": "sur"
+    "pl": "o, o tym",
+    "es": "sobre, acerca de",
+    "fr": "à propos de, sur"
    },
    "admired": {
-    "pl": "podziwiany",
-    "es": "admirado",
-    "fr": "admiré"
+    "pl": "podziwiać",
+    "es": "admirar",
+    "fr": "admirer"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -672,39 +672,49 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "answer": {
     "pl": "odpowiedź",
-    "es": "responder",
-    "fr": "répondre"
+    "es": "respuesta",
+    "fr": "réponse"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "as": {
+    "pl": "jak, gdy, ponieważ",
+    "es": "como, cuando, pues",
+    "fr": "comme, lorsque, car"
    },
    "ask": {
-    "pl": "pytają",
-    "es": "pedir",
+    "pl": "pytać, zapytać",
+    "es": "preguntar",
     "fr": "demander"
    },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "best": {
     "pl": "najlepszy",
@@ -712,39 +722,49 @@
     "fr": "meilleur"
    },
    "called": {
-    "pl": "zwany",
-    "es": "llamó",
-    "fr": "a appelé"
+    "pl": "wołać, dzwonić, nazywać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "change": {
-    "pl": "zmienić",
-    "es": "cambiar",
-    "fr": "changer"
+    "pl": "zmieniać, zmiana",
+    "es": "cambiar, cambio",
+    "fr": "changer, changement"
+   },
+   "concentration": {
+    "pl": "koncentracja, skupienie",
+    "es": "concentración",
+    "fr": "concentration"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "disappearing": {
-    "pl": "zniknięciem (before disappearing – zanim zniknął)",
-    "es": "desaparecer (before disappearing – antes de desaparecer)",
-    "fr": "de disparaître (before disappearing – avant de disparaître)"
+    "pl": "znikać, zniknąć",
+    "es": "desaparecer",
+    "fr": "disparaître"
    },
    "do": {
-    "pl": "zrobić",
-    "es": "hacer",
-    "fr": "faire"
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
    },
    "everyone": {
-    "pl": "wszyscy",
-    "es": "todos",
-    "fr": "tout le monde"
+    "pl": "wszyscy, każdy",
+    "es": "todos, cada uno",
+    "fr": "tout le monde, chacun"
    },
    "example": {
     "pl": "przykład",
@@ -752,39 +772,44 @@
     "fr": "exemple"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "forever": {
-    "pl": "na zawsze",
+    "pl": "na zawsze, wiecznie",
     "es": "para siempre",
     "fr": "pour toujours"
    },
    "fortune": {
-    "pl": "fortuna",
-    "es": "fortuna",
-    "fr": "fortune"
+    "pl": "fortuna, majątek",
+    "es": "fortuna, riqueza",
+    "fr": "fortune, richesse"
+   },
+   "found": {
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
    },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
    },
    "friends": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "es": "amigos",
     "fr": "amis"
    },
    "glory": {
-    "pl": "chwała",
+    "pl": "chwała, sława",
     "es": "gloria",
     "fr": "gloire"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "good": {
     "pl": "dobry",
@@ -792,14 +817,14 @@
     "fr": "bon"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -813,13 +838,13 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "hola": {
     "pl": "hola (hiszp. cześć)",
@@ -832,59 +857,69 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "invited": {
-    "pl": "zaprosił",
-    "es": "invitó",
-    "fr": "a invité"
+    "pl": "zapraszać, zaprosić",
+    "es": "invitar",
+    "fr": "inviter"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "journey": {
-    "pl": "podróż",
+    "pl": "podróż, wyprawa",
     "es": "viaje",
     "fr": "voyage"
    },
    "key": {
     "pl": "klucz",
-    "es": "la llave",
+    "es": "llave",
     "fr": "clé"
    },
    "knew": {
-    "pl": "wiedział",
-    "es": "sabía",
-    "fr": "savait"
+    "pl": "wiedzieć, umieć",
+    "es": "saber",
+    "fr": "savoir"
    },
    "know": {
-    "pl": "zna",
+    "pl": "wiedzieć, umieć",
     "es": "saber",
     "fr": "savoir"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "wiedzieć, umieć",
+    "es": "saber",
+    "fr": "savoir"
    },
    "knows": {
-    "pl": "wie",
-    "es": "sabe",
-    "fr": "sait"
+    "pl": "wiedzieć, umieć",
+    "es": "saber",
+    "fr": "savoir"
    },
    "lawful": {
     "pl": "legalne",
     "es": "legal / lícito",
     "fr": "légal"
    },
+   "leap": {
+    "pl": "skokiem",
+    "es": "salto",
+    "fr": "un saut"
+   },
    "lessons": {
     "pl": "lekcje",
-    "es": "clases",
-    "fr": "cours"
+    "es": "lecciones",
+    "fr": "leçons"
    },
    "letter": {
     "pl": "list",
@@ -892,19 +927,19 @@
     "fr": "lettre"
    },
    "lie": {
-    "pl": "kłamstwo",
-    "es": "mentira",
-    "fr": "mensonge"
+    "pl": "kłamać, leżeć",
+    "es": "mentir, tumbarse",
+    "fr": "mentir, s'allonger"
    },
    "lives": {
-    "pl": "mieszka",
-    "es": "vive",
-    "fr": "habite"
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "vivre, habiter"
    },
    "miss": {
-    "pl": "panna (tytuł)",
-    "es": "señorita (título)",
-    "fr": "mademoiselle (titre)"
+    "pl": "przegapić, tęsknić",
+    "es": "perder, echar de menos",
+    "fr": "manquer, rater"
    },
    "neighbours": {
     "pl": "sąsiedzi",
@@ -912,13 +947,13 @@
     "fr": "voisins"
    },
    "nervous": {
-    "pl": "zdenerwowany",
+    "pl": "zdenerwowany, nerwowy",
     "es": "nervioso",
     "fr": "nerveux"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "not": {
@@ -937,14 +972,19 @@
     "fr": "maintenant"
    },
    "opened": {
-    "pl": "otworzył",
-    "es": "abrió",
-    "fr": "a ouvert"
+    "pl": "otwierać, otworzyć",
+    "es": "abrir",
+    "fr": "ouvrir"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
+   "out": {
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
    },
    "outstanding": {
     "pl": "zaległy, niezapłacony",
@@ -952,14 +992,24 @@
     "fr": "impayé, en souffrance"
    },
    "people": {
-    "pl": "ludzie",
-    "es": "la gente",
-    "fr": "gens"
+    "pl": "ludzie, osoby",
+    "es": "gente, personas",
+    "fr": "gens, personnes"
+   },
+   "pity": {
+    "pl": "szkoda, litość",
+    "es": "lástima, pena",
+    "fr": "dommage, pitié"
    },
    "practising": {
-    "pl": "ćwiczenie",
-    "es": "practicar",
-    "fr": "s'exercer"
+    "pl": "ćwiczyć, trenować",
+    "es": "practicar, entrenar",
+    "fr": "pratiquer, s'entraîner"
+   },
+   "read": {
+    "pl": "czytać, przeczytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "result": {
     "pl": "wynik",
@@ -970,6 +1020,11 @@
     "pl": "wyniki",
     "es": "resultados",
     "fr": "résultats"
+   },
+   "rise": {
+    "pl": "wzrost, podwyżka",
+    "es": "aumento, subida",
+    "fr": "augmentation, hausse"
    },
    "rosa": {
     "pl": "Rosa (imię)",
@@ -991,20 +1046,25 @@
     "es": "alguien",
     "fr": "quelqu'un"
    },
-   "sorry": {
-    "pl": "przepraszam",
-    "es": "lo siento",
-    "fr": "désolée"
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "story": {
-    "pl": "historia",
-    "es": "historia",
-    "fr": "histoire"
+    "pl": "historia, opowieść",
+    "es": "historia, cuento",
+    "fr": "histoire, récit"
+   },
+   "succeed": {
+    "pl": "odnieść sukces, udać się",
+    "es": "tener éxito, lograrlo",
+    "fr": "réussir"
    },
    "such": {
-    "pl": "taki",
-    "es": "tal",
-    "fr": "un tel"
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
    },
    "ten": {
     "pl": "dziesięć",
@@ -1012,24 +1072,24 @@
     "fr": "dix"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "thomas": {
     "pl": "Thomas (imię)",
@@ -1037,9 +1097,9 @@
     "fr": "Thomas (prénom)"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -1052,14 +1112,14 @@
     "fr": "vérité"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1073,21 +1133,21 @@
    },
    "where": {
     "pl": "gdzie",
-    "es": "donde",
+    "es": "dónde",
     "fr": "où"
    },
    "who": {
-    "pl": "który",
-    "es": "que",
+    "pl": "kto",
+    "es": "quién",
     "fr": "qui"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
@@ -1102,86 +1162,81 @@
     "fr": "mots"
    },
    "worth": {
-    "pl": "wart",
-    "es": "valía",
-    "fr": "vaut"
+    "pl": "warto, wart",
+    "es": "vale la pena, valer",
+    "fr": "valoir la peine, valoir"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "writer": {
-    "pl": "pisarza",
+    "pl": "pisarz",
     "es": "escritor",
     "fr": "écrivain"
    },
-   "yesterday": {
-    "pl": "wczoraj",
-    "es": "ayer",
-    "fr": "hier"
-   },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abrieron": {
-    "pl": "otworzyli",
-    "fr": "ouvrirent"
+    "pl": "otworzyć, otworzyć sobie",
+    "fr": "ouvrir"
    },
    "agua": {
     "pl": "woda",
     "fr": "eau"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "alguien": {
-    "pl": "ktoś",
+    "pl": "ktoś, ktokolwiek",
     "fr": "quelqu'un"
    },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
-   },
-   "ayer": {
-    "pl": "wczoraj",
-    "fr": "hier"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "bien": {
     "pl": "dobrze",
     "fr": "bien"
    },
    "buenos": {
-    "pl": "dobrzy",
-    "fr": "bons"
+    "pl": "dobrzy, dobre",
+    "fr": "bons, bonnes"
    },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "cuanto": {
+    "pl": "ile, jak dużo",
+    "fr": "combien, autant"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "diez": {
@@ -1197,24 +1252,28 @@
     "fr": "exemple"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "esa": {
-    "pl": "ta",
-    "fr": "cette"
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
    },
    "escuela": {
     "pl": "szkoła",
@@ -1222,46 +1281,46 @@
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "faltar": {
-    "pl": "brakować",
-    "fr": "manquer (à quelqu'un)"
+    "pl": "brakować, nie wystarczać",
+    "fr": "manquer"
    },
    "fiesta": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie, święto",
     "fr": "fête"
    },
    "fortuna": {
-    "pl": "fortuna",
+    "pl": "fortuna, majątek",
     "fr": "fortune"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hacer": {
-    "pl": "zrobić",
+    "pl": "robić, zrobić",
     "fr": "faire"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "historia": {
-    "pl": "historia",
+    "pl": "historia, opowieść",
     "fr": "histoire"
    },
    "hola": {
@@ -1269,52 +1328,56 @@
     "fr": "salut"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "irene": {
     "pl": "Irene (imię)",
     "fr": "Irene (prénom)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "lamentaba": {
-    "pl": "żałował",
-    "fr": "regrettait"
+    "pl": "żałować, ubolewać",
+    "fr": "regretter, déplorer"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "leyó": {
+    "pl": "czytać, przeczytać",
+    "fr": "lire"
    },
    "llamado": {
-    "pl": "zwany",
-    "fr": "nommé"
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
    },
    "llamó": {
-    "pl": "zadzwonił",
-    "fr": "a appelé"
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
    },
    "llave": {
     "pl": "klucz",
     "fr": "clé"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mejor": {
-    "pl": "lepiej",
-    "fr": "meilleur"
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
    },
    "nada": {
     "pl": "nic",
@@ -1326,7 +1389,7 @@
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nunca": {
     "pl": "nigdy",
@@ -1338,46 +1401,54 @@
    },
    "palabras": {
     "pl": "słowa",
-    "fr": "mots"
+    "fr": "mots, paroles"
    },
    "partes": {
-    "pl": "części",
-    "fr": "parties"
+    "pl": "części, strony",
+    "fr": "parties, endroits"
    },
    "personas": {
-    "pl": "osoby",
-    "fr": "personnes"
+    "pl": "osoby, ludzie",
+    "fr": "personnes, gens"
    },
    "policía": {
     "pl": "policja",
     "fr": "police"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "porque": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "fr": "parce que"
    },
    "practicar": {
-    "pl": "ćwiczyć",
-    "fr": "s'exercer"
+    "pl": "ćwiczyć, praktykować",
+    "fr": "pratiquer"
+   },
+   "pregúntale": {
+    "pl": "zapytać ją/go",
+    "fr": "lui demander"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "respuesta": {
     "pl": "odpowiedź",
     "fr": "réponse"
    },
    "resultado": {
-    "pl": "wynik",
+    "pl": "wynik, rezultat",
     "fr": "résultat"
    },
    "resultados": {
@@ -1385,44 +1456,64 @@
     "fr": "résultats"
    },
    "rosa": {
-    "pl": "Rosa (imię)",
-    "fr": "Rosa (prénom)"
+    "pl": "róża",
+    "fr": "rose"
    },
    "sabe": {
-    "pl": "wie",
-    "fr": "sait"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "saber": {
-    "pl": "wiedzieć, dowiedzieć się",
+    "pl": "wiedzieć, umieć",
     "fr": "savoir"
    },
    "sabido": {
-    "pl": "wiedział (haber sabido)",
-    "fr": "su (participe passé)"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "sabrás": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "sabría": {
-    "pl": "wiedziałby",
-    "fr": "saurait"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "sabía": {
-    "pl": "wiedział",
-    "fr": "savait"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "sabíais": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "salía": {
-    "pl": "wychodził",
-    "fr": "quittait (sortait)"
+    "pl": "wychodzić, odjeżdżać",
+    "fr": "sortir, partir"
+   },
+   "sepáis": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "supieran": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "supo": {
-    "pl": "dowiedział się (saber)",
-    "fr": "il apprit (saber)"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "sé": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "texto": {
     "pl": "tekst",
@@ -1437,12 +1528,12 @@
     "fr": "toutes"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "valen": {
     "pl": "mają wartość",
@@ -1461,29 +1552,29 @@
     "fr": "vérité"
    },
    "vive": {
-    "pl": "mieszka",
-    "fr": "habite"
+    "pl": "mieszkać, żyć",
+    "fr": "habiter, vivre"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ami": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "es": "amigo"
    },
    "amis": {
@@ -1491,35 +1582,35 @@
     "es": "amigos"
    },
    "appelé": {
-    "pl": "wezwała",
-    "es": "llamado"
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
    },
    "astronaute": {
     "pl": "astronauta",
     "es": "astronauta"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avions": {
-    "pl": "mieliśmy (tu: avions su – wiedzieliśmy)",
-    "es": "habíamos (aquí: avions su – hubiéramos sabido)"
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
    },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "bons": {
-    "pl": "dobrzy",
+    "pl": "dobrzy, dobrzy (przyjaciele)",
     "es": "buenos"
    },
    "carol": {
@@ -1527,36 +1618,44 @@
     "es": "Carol (nombre)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "changerait": {
-    "pl": "zmieni (tryb warunkowy)",
-    "es": "cambiaría (condicional)"
+    "pl": "zmieniać (się)",
+    "es": "cambiarse"
    },
    "clé": {
     "pl": "klucz",
-    "es": "llave"
+    "es": "llave, clave"
    },
    "coulait": {
     "pl": "lała się (couler)",
     "es": "corría (couler)"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
+   "demande-lui": {
+    "pl": "zapytaj go/ją",
+    "es": "pregúntale"
+   },
    "dix": {
     "pl": "dziesięć",
     "es": "diez"
+   },
+   "dès": {
+    "pl": "od, już (dès que - jak tylko)",
+    "es": "desde, ya (dès que - en cuanto)"
    },
    "déjà": {
     "pl": "już",
@@ -1567,8 +1666,8 @@
     "es": "ella"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
@@ -1579,28 +1678,24 @@
     "es": "ejemplo"
    },
    "faire": {
-    "pl": "zrobić",
+    "pl": "robić, zrobić",
     "es": "hacer"
    },
    "fortune": {
-    "pl": "fortuna",
+    "pl": "fortuna, majątek",
     "es": "fortuna"
    },
    "habite": {
-    "pl": "mieszka",
-    "es": "vive"
+    "pl": "mieszkać",
+    "es": "vivir, habitar"
    },
    "henry": {
     "pl": "Henry (imię)",
     "es": "Henry (nombre)"
    },
-   "hier": {
-    "pl": "wczoraj",
-    "es": "ayer"
-   },
    "histoire": {
-    "pl": "historia",
-    "es": "historia"
+    "pl": "historia, opowieść",
+    "es": "historia, cuento"
    },
    "hola": {
     "pl": "hola (cześć po hiszpańsku)",
@@ -1615,8 +1710,8 @@
     "es": "ellos"
    },
    "invité": {
-    "pl": "zaprosiła",
-    "es": "invitado"
+    "pl": "zaproszony, zaprosić",
+    "es": "invitado, invitar"
    },
    "irene": {
     "pl": "Irena (imię)",
@@ -1624,7 +1719,7 @@
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
@@ -1639,32 +1734,36 @@
     "es": "el agua"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lettre": {
-    "pl": "list",
-    "es": "carta"
+    "pl": "list, litera",
+    "es": "carta, letra"
    },
    "leçons": {
     "pl": "lekcje",
     "es": "lecciones"
    },
+   "lu": {
+    "pl": "czytać, przeczytany",
+    "es": "leer, leído"
+   },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
    },
    "manquer": {
-    "pl": "brakować",
-    "es": "echar de menos / faltar"
+    "pl": "przegapić, tęsknić",
+    "es": "perder, echar de menos"
    },
    "mot": {
     "pl": "słowo",
@@ -1675,12 +1774,16 @@
     "es": "palabras"
    },
    "n'aient": {
-    "pl": "ne avoir – nie (subjonctif passé)",
-    "es": "ne avoir – no (subjuntivo pluscuamperfecto)"
+    "pl": "mieć (nie)",
+    "es": "tener (no)"
+   },
+   "n'avons": {
+    "pl": "mieć (my, przeczenie)",
+    "es": "tener (nosotros, negación)"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nerveuse": {
     "pl": "zdenerwowana",
@@ -1688,26 +1791,26 @@
    },
    "nos": {
     "pl": "nasze",
-    "es": "nuestros"
+    "es": "nuestros, nuestras"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "ont": {
-    "pl": "mają (czasownik pomocniczy)",
-    "es": "han (auxiliar avoir)"
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
    },
    "ouvert": {
-    "pl": "otworzył",
-    "es": "abrió"
+    "pl": "otworzyć, otwarty",
+    "es": "abrir, abierto"
    },
    "où": {
     "pl": "gdzie",
-    "es": "donde"
+    "es": "dónde, donde"
    },
    "par": {
-    "pl": "przez",
+    "pl": "przez, po",
     "es": "por"
    },
    "parce": {
@@ -1716,23 +1819,23 @@
    },
    "partout": {
     "pl": "wszędzie",
-    "es": "por todas partes"
+    "es": "en todas partes, por todas partes"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "petit-fils": {
     "pl": "wnuk",
     "es": "nieto"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'elle": {
     "pl": "że ona",
@@ -1747,7 +1850,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "quelqu'un": {
@@ -1759,8 +1862,8 @@
     "es": "qué"
    },
    "regrettait": {
-    "pl": "żałował",
-    "es": "lamentaba"
+    "pl": "żałować",
+    "es": "lamentar, arrepentirse"
    },
    "rien": {
     "pl": "nic",
@@ -1779,64 +1882,80 @@
     "es": "resultado"
    },
    "résultats": {
-    "pl": "wyniki",
+    "pl": "wyniki, rezultaty",
     "es": "resultados"
    },
+   "sachiez": {
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
+   },
+   "sais": {
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
+   },
    "sait": {
-    "pl": "wie",
-    "es": "sabe"
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "saurait": {
-    "pl": "potrafiłby",
-    "es": "sabría"
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
+   },
+   "sauras": {
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "savait": {
-    "pl": "wiedział",
-    "es": "sabía"
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
+   },
+   "saviez": {
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "savoir": {
-    "pl": "wiedzieć",
+    "pl": "wiedzieć, umieć",
     "es": "saber"
    },
    "sera": {
-    "pl": "będzie",
-    "es": "será"
+    "pl": "być (czas przyszły)",
+    "es": "ser (futuro)"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "su": {
-    "pl": "wiedział (savoir, imiesłów)",
-    "es": "sabido (savoir, participio)"
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "sut": {
-    "pl": "dowiedziano się (savoir)",
-    "es": "se supo (savoir)"
+    "pl": "wiedzieć, umieć",
+    "es": "saber"
    },
    "texte": {
     "pl": "tekst",
     "es": "texto"
    },
    "thomas": {
-    "pl": "Thomas (imię)",
-    "es": "Thomas (nombre)"
+    "pl": "Tomasz (imię)",
+    "es": "Tomás (nombre)"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "tu": {
     "pl": "ty",
@@ -1844,42 +1963,46 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "va": {
-    "pl": "idzie",
-    "es": "va"
+    "pl": "iść, jechać",
+    "es": "ir"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "valent": {
     "pl": "mają wartość",
     "es": "valen"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "voisins": {
     "pl": "sąsiedzi",
     "es": "vecinos"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "voyage": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "es": "viaje"
    },
    "vrai": {
-    "pl": "prawdziwy",
+    "pl": "prawdziwy, prawy",
     "es": "verdadero"
    },
    "vérité": {
@@ -1887,8 +2010,8 @@
     "es": "verdad"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1907,9 +2030,9 @@
    "would know": "en/tts/477286c8e7c2.m4a",
    "would have known": "en/tts/9eeb40c6adf4.m4a",
    "They had already known the result when they opened the letter.": "en/tts/b440b5e1452d.m4a",
-   "He never knew the truth.": "en/tts/dc01c8ca7e02.m4a",
+   "He never found out the truth.": "en/tts/bab701908128.m4a",
    "You did not know where the key was.": "en/tts/f1b4206ac84d.m4a",
-   "She knew the truth yesterday.": "en/tts/39a5cb317c39.m4a",
+   "She knew the truth as soon as she read the letter.": "en/tts/9ef160f82c37.m4a",
    "We have never known where he lives.": "en/tts/2bfc7f9dfc36.m4a",
    "I do not know this word.": "en/tts/b12e49bcb590.m4a",
    "I am going to know the results tomorrow.": "en/tts/18470c8dcbe4.m4a",
@@ -1917,18 +2040,21 @@
    "Ask her, she would know that.": "en/tts/af872445c0ad.m4a",
    "We would have known earlier if someone had called.": "en/tts/74854f79fe7b.m4a",
    "I want you to know the truth.": "en/tts/ed3d3bca7ade.m4a",
-   "He was sorry that they had not known the answer.": "en/tts/61c185c5137c.m4a",
+   "It was a pity that they had not known the answer.": "en/tts/b57b3b445da3.m4a",
    "If we had known, we would have invited all our friends.": "en/tts/b3da3590bffb.m4a",
    "He admired an outstanding writer who had known glory before disappearing.": "en/tts/69a5daf98d10.m4a",
    "Rosa knew that good neighbours are worth a fortune.": "en/tts/39cf7e3e7071.m4a",
    "She was nervous because she knew nothing about that story.": "en/tts/3c8e5b486b52.m4a",
+   "He knew that his concentration had to rise to succeed at every leap.": "en/tts/8de9a86053d8.m4a",
    "She knows ten words, for example hola.": "en/tts/57973eced8d3.m4a",
    "Thomas knows that he will miss his friend.": "en/tts/459bbdd6db33.m4a",
    "Now she knows that practising with people is the best school.": "en/tts/d1030bf55bf4.m4a",
    "Everyone knows that such a lie is not lawful.": "en/tts/362a1a2b5492.m4a",
    "admired": "en/tts/7ae12bcffd36.m4a",
+   "as": "en/tts/19f5483ac769.m4a",
    "ask": "en/tts/91ba0a79872a.m4a",
    "best": "en/tts/af33c48f4312.m4a",
+   "concentration": "en/tts/814fc102c9c4.m4a",
    "disappearing": "en/tts/d144dca2dbbe.m4a",
    "example": "en/tts/319dea7edef1.m4a",
    "fortune": "en/tts/897e1f794c51.m4a",
@@ -1937,6 +2063,7 @@
    "hola": "en/tts/fe44cc4266f5.m4a",
    "invited": "en/tts/7abf8cd87f1a.m4a",
    "lawful": "en/tts/9f87602f4ee9.m4a",
+   "leap": "en/tts/8fa4c281ede2.m4a",
    "letter": "en/tts/dbe4307beeeb.m4a",
    "lie": "en/tts/44a9b2c20816.m4a",
    "miss": "en/tts/ff13418e24a9.m4a",
@@ -1944,7 +2071,10 @@
    "nervous": "en/tts/1e9018cbb5c8.m4a",
    "outstanding": "en/tts/d3941910fcac.m4a",
    "practising": "en/tts/08061f315cbc.m4a",
+   "read": "en/tts/841c4f4eb6e7.m4a",
    "result": "en/tts/d8bc7a7ce015.m4a",
+   "rise": "en/tts/67230507be53.m4a",
+   "succeed": "en/tts/92cbd529e435.m4a",
    "such": "en/tts/de1878e4d921.m4a",
    "truth": "en/tts/d20825b011bd.m4a",
    "where": "en/tts/1a134c4da651.m4a",
@@ -1961,6 +2091,7 @@
    "an": "en/tts/731e3bd3b105.m4a",
    "answer": "en/tts/eaea9f78d782.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
    "because": "en/tts/436652023fd7.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "called": "en/tts/e1137837b3e2.m4a",
@@ -1968,9 +2099,11 @@
    "did": "en/tts/2a9658bb90b5.m4a",
    "do": "en/tts/6843dbd751d1.m4a",
    "earlier": "en/tts/af7a7603cd8e.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
    "everyone": "en/tts/78ad997072a0.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "forever": "en/tts/b1098417c2f9.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
    "friends": "en/tts/791455aa44a3.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "good": "en/tts/1622d122f4ad.m4a",
@@ -1983,6 +2116,7 @@
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "journey": "en/tts/8bd20c49ac21.m4a",
    "key": "en/tts/ef0f291c3b17.m4a",
    "known": "en/tts/db0c2321afdb.m4a",
@@ -1994,13 +2128,15 @@
    "now": "en/tts/ea12061777e4.m4a",
    "opened": "en/tts/c5d1ff1691a5.m4a",
    "our": "en/tts/df715eab84b7.m4a",
+   "out": "en/tts/ea5e94e05b01.m4a",
    "people": "en/tts/4da335980063.m4a",
+   "pity": "en/tts/8a3cc88c14c5.m4a",
    "results": "en/tts/f1cc2713a0ab.m4a",
    "rosa": "en/tts/bff647510dc3.m4a",
    "school": "en/tts/7f2e537ae7d7.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "someone": "en/tts/c66ddd921bff.m4a",
-   "sorry": "en/tts/f204e32b6b15.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
    "story": "en/tts/2325cf4bfbf2.m4a",
    "ten": "en/tts/9855f42b1ca2.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
@@ -2019,7 +2155,6 @@
    "with": "en/tts/d8fb5a994a11.m4a",
    "words": "en/tts/88f9ff56cf2b.m4a",
    "would": "en/tts/006058baabf0.m4a",
-   "yesterday": "en/tts/3a6b60816e6b.m4a",
    "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
@@ -2047,7 +2182,6 @@
    "han sabido": "es/tts/a305d99b9b3b.m4a",
    "sé": "es/tts/7d1b69ccbf62.m4a",
    "sabes": "es/tts/c0aac378d7f5.m4a",
-   "sabe": "es/tts/1a31e68d8293.m4a",
    "sabemos": "es/tts/109863505775.m4a",
    "sabéis": "es/tts/06adf5ee3c35.m4a",
    "saben": "es/tts/b8490397233e.m4a",
@@ -2086,7 +2220,7 @@
    "Ya habían sabido el resultado cuando abrieron la carta.": "es/tts/c621997e9c35.m4a",
    "Nunca supo la verdad.": "es/tts/166e3b988f9f.m4a",
    "No sabíais dónde estaba la llave.": "es/tts/8fba8cb611a2.m4a",
-   "Ayer supo la verdad.": "es/tts/2971a0d5e377.m4a",
+   "Supo la verdad en cuanto leyó la carta.": "es/tts/c47e26bfb417.m4a",
    "Nunca hemos sabido dónde vive.": "es/tts/ba551497778f.m4a",
    "No sé esta palabra.": "es/tts/06b0a4f37ab6.m4a",
    "Voy a saber los resultados mañana.": "es/tts/e553eb7d841c.m4a",
@@ -2105,6 +2239,7 @@
    "Ahora sabe que practicar con personas es la mejor escuela.": "es/tts/c70d8c709651.m4a",
    "abrieron": "es/tts/8ebcfebbc4cd.m4a",
    "buenos": "es/tts/2c4992767a53.m4a",
+   "cuanto": "es/tts/b512e4e37a00.m4a",
    "dónde": "es/tts/17b0948da5be.m4a",
    "ejemplo": "es/tts/b51d5d4bc5b8.m4a",
    "faltar": "es/tts/e45681cd742e.m4a",
@@ -2113,28 +2248,28 @@
    "hacer": "es/tts/1cdab88fd962.m4a",
    "hola": "es/tts/37fda3606f1e.m4a",
    "irene": "es/tts/52d47f8e30f8.m4a",
-   "lamentaba": "es/tts/ea71366b223e.m4a",
+   "leyó": "es/tts/38a77e5236f8.m4a",
    "nerviosa": "es/tts/dbb83dc5750b.m4a",
    "palabra": "es/tts/9b208ab2a878.m4a",
    "palabras": "es/tts/b6ed934f1968.m4a",
    "partes": "es/tts/f8943acf8959.m4a",
    "personas": "es/tts/d3d890e14b6a.m4a",
    "practicar": "es/tts/1e2ee43fbe63.m4a",
+   "pregúntale": "es/tts/a61bc004c9f5.m4a",
    "resultado": "es/tts/092ac0c79097.m4a",
-   "rosa": "es/tts/e5ba9b494251.m4a",
    "salía": "es/tts/bbae8ec8db95.m4a",
    "texto": "es/tts/ed26635b054e.m4a",
    "valen": "es/tts/0f78a601a13f.m4a",
    "vecinos": "es/tts/b915bf60c3f5.m4a",
    "verdad": "es/tts/2c551d3e8e8f.m4a",
    "sabía": "es/tts/cc1230fdf462.m4a",
+   "sabe": "es/tts/1a31e68d8293.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "alguien": "es/tts/84681767ed98.m4a",
    "amigo": "es/tts/b9b30cb37992.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
-   "ayer": "es/tts/4e9768bc6861.m4a",
    "bien": "es/tts/92a28fb4ebb8.m4a",
    "carta": "es/tts/52fe2f71dcca.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
@@ -2143,6 +2278,7 @@
    "diez": "es/tts/b064e5f29091.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
    "esa": "es/tts/5337f9227419.m4a",
@@ -2156,6 +2292,7 @@
    "historia": "es/tts/1daa2e48207e.m4a",
    "hubiera": "es/tts/470086c455b2.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "lamentaba": "es/tts/ea71366b223e.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
    "llamado": "es/tts/72b6cdc5a7be.m4a",
    "llamó": "es/tts/bccaf74803d7.m4a",
@@ -2171,9 +2308,11 @@
    "por": "es/tts/532bb7f9ed99.m4a",
    "porque": "es/tts/06cb5908915f.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
    "respuesta": "es/tts/71cbdf6d568a.m4a",
    "resultados": "es/tts/e80936413ea7.m4a",
+   "rosa": "es/tts/e5ba9b494251.m4a",
    "sabido": "es/tts/61141ad1a188.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -2200,7 +2339,6 @@
    "sûtes": "fr/tts/204c70dfe2eb.m4a",
    "surent": "fr/tts/5b11e2faa3d2.m4a",
    "savais": "fr/tts/c6afb7fa2d28.m4a",
-   "savait": "fr/tts/b74ac44a93b4.m4a",
    "savions": "fr/tts/ffa063665331.m4a",
    "saviez": "fr/tts/17255e88fd59.m4a",
    "savaient": "fr/tts/cd7339200ea1.m4a",
@@ -2257,7 +2395,7 @@
    "Ils avaient déjà su le résultat quand ils ont ouvert la lettre.": "fr/tts/898fe1467e92.m4a",
    "Il ne sut jamais la vérité.": "fr/tts/f584134ae185.m4a",
    "Vous ne saviez pas où était la clé.": "fr/tts/634e94af97b1.m4a",
-   "Hier, elle a su la vérité.": "fr/tts/346f0be213f0.m4a",
+   "Elle a su la vérité dès qu'elle a lu la lettre.": "fr/tts/f679d6114782.m4a",
    "Nous n'avons jamais su où il habite.": "fr/tts/c2f3db5d652a.m4a",
    "Je ne sais pas ce mot.": "fr/tts/9070e4487970.m4a",
    "Je vais savoir les résultats demain.": "fr/tts/969167352b67.m4a",
@@ -2269,80 +2407,114 @@
    "Si nous avions su, nous aurions invité tous nos amis.": "fr/tts/bf6ba99995dd.m4a",
    "Rosa savait que les bons voisins valent une fortune.": "fr/tts/e949a0ea09f7.m4a",
    "L'eau coulait partout et elle ne savait pas quoi faire.": "fr/tts/47ff50075f29.m4a",
+   "Elle était nerveuse parce qu'elle ne savait rien de cette histoire.": "fr/tts/722d82133f49.m4a",
    "Elle sait dix mots, par exemple hola.": "fr/tts/9b71c261b7b9.m4a",
    "Thomas sait que son ami va lui manquer.": "fr/tts/f379117e46d3.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
+   "Irene ne sait pas bien le texte et elle est nerveuse.": "fr/tts/5e37d26aa3cf.m4a",
+   "Carol sait que son petit-fils sera un vrai astronaute un jour.": "fr/tts/e68cd64cbdac.m4a",
    "ami": "fr/tts/4e3708a438f4.m4a",
+   "astronaute": "fr/tts/d33b56ec79e4.m4a",
+   "bons": "fr/tts/a99a66c911db.m4a",
+   "carol": "fr/tts/747aef4da37d.m4a",
+   "coulait": "fr/tts/08cd0b7899a3.m4a",
+   "demande-lui": "fr/tts/985bf0502077.m4a",
+   "dès": "fr/tts/25bb92e4c283.m4a",
+   "exemple": "fr/tts/a0b1946768f4.m4a",
+   "fortune": "fr/tts/74dcf9f19456.m4a",
+   "hola": "fr/tts/457cb8620706.m4a",
+   "invité": "fr/tts/a6c0398a287d.m4a",
+   "irene": "fr/tts/2b30e33d3fd1.m4a",
+   "lu": "fr/tts/30bd5499fc2b.m4a",
+   "manquer": "fr/tts/608929521d80.m4a",
+   "mot": "fr/tts/7ba134906019.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
+   "nerveuse": "fr/tts/80f71b6af225.m4a",
+   "ouvert": "fr/tts/8bd0af221f25.m4a",
+   "partout": "fr/tts/15843c79b762.m4a",
+   "petit-fils": "fr/tts/1c2a0aeaaa62.m4a",
+   "regrettait": "fr/tts/753b2bcbb1e3.m4a",
+   "résultat": "fr/tts/f113f017cd3b.m4a",
+   "texte": "fr/tts/8f0d964312c3.m4a",
+   "valent": "fr/tts/cbeb095a2eb9.m4a",
+   "voisins": "fr/tts/f26236180574.m4a",
+   "vrai": "fr/tts/6265c5695c40.m4a",
+   "vérité": "fr/tts/db345dbf4fb4.m4a",
+   "savait": "fr/tts/b74ac44a93b4.m4a",
+   "Henry savait que ce voyage changerait ses leçons pour toujours.": "fr/tts/7cae5c6f2ffe.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
    "amis": "fr/tts/98dd3f7aa6fe.m4a",
    "appelé": "fr/tts/346d4631be26.m4a",
    "aurions": "fr/tts/e99d4a7bb330.m4a",
    "avaient": "fr/tts/2fd4220a6ba8.m4a",
    "avait": "fr/tts/a1dbb7a858a9.m4a",
    "avions": "fr/tts/0fee30e274d7.m4a",
-   "bons": "fr/tts/a99a66c911db.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
    "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "changerait": "fr/tts/c10c89d4d536.m4a",
    "clé": "fr/tts/3a23e600ad80.m4a",
-   "coulait": "fr/tts/08cd0b7899a3.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
    "demain": "fr/tts/5348753a0652.m4a",
    "dix": "fr/tts/f221a94211df.m4a",
    "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "exemple": "fr/tts/a0b1946768f4.m4a",
    "faire": "fr/tts/7f4831386793.m4a",
-   "fortune": "fr/tts/74dcf9f19456.m4a",
    "habite": "fr/tts/2552279f370d.m4a",
-   "hier": "fr/tts/0ca9ed1317e1.m4a",
-   "hola": "fr/tts/457cb8620706.m4a",
+   "henry": "fr/tts/825097532aee.m4a",
+   "histoire": "fr/tts/b2948592bfad.m4a",
    "il": "fr/tts/263db663dbef.m4a",
    "ils": "fr/tts/c9a95b123570.m4a",
-   "invité": "fr/tts/a6c0398a287d.m4a",
    "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
    "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
    "l'eau": "fr/tts/b83e80c4e894.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
    "lettre": "fr/tts/a4546c00b942.m4a",
+   "leçons": "fr/tts/feca31e8841b.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
-   "manquer": "fr/tts/608929521d80.m4a",
-   "mot": "fr/tts/7ba134906019.m4a",
-   "mots": "fr/tts/c34dbe5fcc85.m4a",
    "n'aient": "fr/tts/0e0153b2a6e1.m4a",
+   "n'avons": "fr/tts/d8bc04b4ee8b.m4a",
    "ne": "fr/tts/5f64c002e188.m4a",
    "nos": "fr/tts/4e748380eb87.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
    "ont": "fr/tts/01b43edbb498.m4a",
-   "ouvert": "fr/tts/8bd0af221f25.m4a",
    "où": "fr/tts/ed8ff3a2f484.m4a",
    "par": "fr/tts/654b07c9444f.m4a",
-   "partout": "fr/tts/15843c79b762.m4a",
+   "parce": "fr/tts/88c52bb15e09.m4a",
    "pas": "fr/tts/14392fbcfcc5.m4a",
    "plus": "fr/tts/2519710e399d.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
    "qu'ils": "fr/tts/378f479e42b3.m4a",
    "quand": "fr/tts/f035fe99212f.m4a",
    "que": "fr/tts/2af00b49fabd.m4a",
    "quelqu'un": "fr/tts/c2dcd67e09fe.m4a",
    "quoi": "fr/tts/a24183a65d72.m4a",
-   "regrettait": "fr/tts/753b2bcbb1e3.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
    "rosa": "fr/tts/8150c148e23d.m4a",
    "réponse": "fr/tts/fb545cd6183c.m4a",
-   "résultat": "fr/tts/f113f017cd3b.m4a",
    "résultats": "fr/tts/2d62412e7eef.m4a",
+   "sera": "fr/tts/abde6276bcd7.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
    "si": "fr/tts/c438cb8bdf01.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "su": "fr/tts/0775fcc0265e.m4a",
    "thomas": "fr/tts/d119ecd707cd.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
    "tous": "fr/tts/c6010c2ea9b0.m4a",
    "tu": "fr/tts/0eab062fadc8.m4a",
    "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
    "va": "fr/tts/e869473c73e3.m4a",
    "vais": "fr/tts/43b14e02b2f8.m4a",
-   "valent": "fr/tts/cbeb095a2eb9.m4a",
-   "voisins": "fr/tts/f26236180574.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
    "vous": "fr/tts/13b4208ddc8a.m4a",
-   "vérité": "fr/tts/db345dbf4fb4.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
    "était": "fr/tts/557ef2a82082.m4a"
   }
  }

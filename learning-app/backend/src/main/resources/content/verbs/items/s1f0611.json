@@ -423,10 +423,10 @@
    "fr": "Ils partirent à l'aube malgré la tempête."
   },
   "IMPF": {
-   "pl": "My wyjeżdżaliśmy na wakacje co roku.",
-   "en": "We were leaving for holidays every year.",
-   "es": "Nos marchábamos de vacaciones cada año.",
-   "fr": "Nous partions en vacances chaque année."
+   "pl": "Właśnie wyjeżdżaliśmy na wakacje, gdy zadzwonił telefon.",
+   "en": "We were leaving for our holidays when the phone rang.",
+   "es": "Nos marchábamos de vacaciones cuando sonó el teléfono.",
+   "fr": "Nous partions en vacances quand le téléphone a sonné."
   },
   "PAST": {
    "pl": "Ty wyjechałeś do Włoch w zeszłym roku.",
@@ -584,6 +584,13 @@
    ]
   },
   "fr": {
+   "IMPF": [
+    {
+     "fr": "Elle l'a informé que le train pour Lublin partait du quai numéro trois.",
+     "pl": "Poinformowała go, że pociąg do Lublina odjeżdża z peronu numer trzy.",
+     "es": "Le informó que el tren a Lublin salía del andén número tres."
+    }
+   ],
    "PAST": [
     {
      "pl": "On już wyjechał z biura.",
@@ -615,19 +622,19 @@
      "fr": "Je pars tout de suite."
     },
     {
+     "fr": "Puis il paie et il part.",
+     "pl": "Potem płaci i wychodzi.",
+     "es": "Luego paga y se va."
+    },
+    {
      "fr": "Tom part en voyage avec sa voiture.",
      "pl": "Tom wyjeżdża w podróż swoim samochodem.",
      "es": "Tom sale de viaje con su coche."
     },
     {
-     "fr": "Léa et son frère Tom partent en vacances dans le sud.",
-     "pl": "Léa i jej brat Tom wyjeżdżają na wakacje na południe.",
-     "es": "Léa y su hermano Tom van de vacaciones al Sur."
-    },
-    {
-     "fr": "Cette année, Camille part à l'étranger pour trois mois.",
-     "pl": "W tym roku Camille wyjeżdża za granicę na trzy miesiące.",
-     "es": "Este año, Camille sale al extranjero durante tres meses."
+     "fr": "Le train part à huit heures et quart.",
+     "pl": "Pociąg odjeżdża kwadrans po ósmej.",
+     "es": "El tren sale a las ocho y cuarto."
     }
    ]
   }
@@ -635,9 +642,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -645,33 +652,33 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bag": {
-    "pl": "torba",
-    "es": "bolsa",
+    "pl": "torba, torebka",
+    "es": "bolsa, bolso",
     "fr": "sac"
    },
    "bruno": {
@@ -692,7 +699,7 @@
    "cash": {
     "pl": "gotówka",
     "es": "efectivo",
-    "fr": "en liquide"
+    "fr": "espèces"
    },
    "city": {
     "pl": "miasto",
@@ -700,7 +707,7 @@
     "fr": "ville"
    },
    "cold": {
-    "pl": "zimny",
+    "pl": "zimny, zimno",
     "es": "frío",
     "fr": "froid"
    },
@@ -710,19 +717,19 @@
     "fr": "confortable"
    },
    "condition": {
-    "pl": "stan",
-    "es": "estado",
-    "fr": "état"
+    "pl": "stan, kondycja",
+    "es": "estado, condición",
+    "fr": "état, condition"
    },
    "cottage": {
-    "pl": "domek",
-    "es": "cabaña",
+    "pl": "chatka, domek",
+    "es": "casa de campo, cabaña",
     "fr": "maison de campagne"
    },
    "dawn": {
-    "pl": "świt",
-    "es": "amanecer",
-    "fr": "aube"
+    "pl": "świt, brzask",
+    "es": "amanecer, alba",
+    "fr": "aube, aurore"
    },
    "day": {
     "pl": "dzień",
@@ -730,19 +737,19 @@
     "fr": "jour"
    },
    "despite": {
-    "pl": "mimo",
-    "es": "a pesar de",
+    "pl": "mimo, pomimo",
+    "es": "a pesar de, pese a",
     "fr": "malgré"
    },
    "devote": {
-    "pl": "poświęcić",
-    "es": "dedicar",
-    "fr": "consacrer"
+    "pl": "poświęcić, dedykować",
+    "es": "dedicar, consagrar",
+    "fr": "dédier, consacrer"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "diego": {
     "pl": "Diego (imię)",
@@ -750,12 +757,12 @@
     "fr": "Diego (prénom)"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
    },
@@ -770,18 +777,18 @@
     "fr": "chaque"
    },
    "find": {
-    "pl": "znaleźć",
+    "pl": "znajdować, znaleźć",
     "es": "encontrar",
     "fr": "trouver"
    },
    "flat": {
-    "pl": "mieszkanie",
-    "es": "piso",
-    "fr": "appartement"
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "friday": {
@@ -790,14 +797,14 @@
     "fr": "vendredi"
    },
    "give": {
-    "pl": "dać",
+    "pl": "dawać, dać",
     "es": "dar",
     "fr": "donner"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandmother": {
     "pl": "babcia",
@@ -805,19 +812,19 @@
     "fr": "grand-mère"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -826,38 +833,38 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "himself": {
-    "pl": "siebie",
-    "es": "se (a sí mismo)",
+    "pl": "sam, sobą",
+    "es": "él mismo, sí mismo",
     "fr": "lui-même"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "holiday": {
-    "pl": "wakacje",
-    "es": "vacaciones",
-    "fr": "vacances"
+    "pl": "wakacje, urlop, święto",
+    "es": "vacaciones, fiesta",
+    "fr": "vacances, fête"
    },
    "holidays": {
-    "pl": "wakacje",
-    "es": "las vacaciones",
+    "pl": "wakacje, urlop",
+    "es": "vacaciones",
     "fr": "vacances"
    },
    "honestly": {
     "pl": "szczerze",
-    "es": "sinceramente",
-    "fr": "honnêtement"
+    "es": "sinceramente, honestamente",
+    "fr": "honnêtement, sincèrement"
    },
    "i": {
     "pl": "ja",
@@ -865,69 +872,74 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "intend": {
-    "pl": "zamierzał",
-    "es": "pensaba (intend – tener la intención de)",
-    "fr": "comptait (intend to – avoir l'intention de)"
+    "pl": "zamierzać",
+    "es": "tener la intención de, pretender",
+    "fr": "avoir l'intention de, compter"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "italy": {
-    "pl": "Włochy",
-    "es": "Italia",
-    "fr": "Italie"
+    "pl": "Włochy (kraj)",
+    "es": "Italia (país)",
+    "fr": "Italie (pays)"
+   },
+   "krakow": {
+    "pl": "Kraków (miasto)",
+    "es": "Cracovia (ciudad)",
+    "fr": "Cracovie (ville)"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "leave": {
-    "pl": "zostawić",
-    "es": "dejar",
-    "fr": "quitter"
+    "pl": "wyjeżdżać",
+    "es": "marcharse",
+    "fr": "partir"
    },
    "leaves": {
-    "pl": "liście",
-    "es": "hojas",
-    "fr": "feuilles"
+    "pl": "wyjeżdżać",
+    "es": "marcharse",
+    "fr": "partir"
    },
    "leaving": {
-    "pl": "wyjazdem",
+    "pl": "wyjeżdżać",
     "es": "marcharse",
     "fr": "partir"
    },
    "left": {
-    "pl": "zostawił",
-    "es": "dejó",
-    "fr": "a quitté"
+    "pl": "wyjeżdżać",
+    "es": "marcharse",
+    "fr": "partir"
    },
    "long": {
-    "pl": "długi",
-    "es": "largo",
-    "fr": "long"
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
    },
    "may": {
-    "pl": "maj",
-    "es": "mayo",
-    "fr": "mai"
+    "pl": "może (prawdopodobieństwo)",
+    "es": "puede que, quizás",
+    "fr": "peut-être, il se peut que"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "money": {
     "pl": "pieniądze",
@@ -935,7 +947,7 @@
     "fr": "argent"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
@@ -945,14 +957,14 @@
     "fr": "montagnes"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "nacho": {
     "pl": "Nacho (imię)",
@@ -985,27 +997,32 @@
     "fr": "souvent"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "only": {
-    "pl": "tylko",
-    "es": "solo",
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
     "fr": "seulement"
    },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
+   },
    "oven": {
-    "pl": "piec",
+    "pl": "piekarnik",
     "es": "horno",
-    "fr": "le four"
+    "fr": "four"
    },
    "owner": {
     "pl": "właściciel",
-    "es": "dueño",
+    "es": "dueño, propietario",
     "fr": "propriétaire"
    },
    "past": {
-    "pl": "przeszłość",
+    "pl": "przeszłość, miniony",
     "es": "pasado",
     "fr": "passé"
    },
@@ -1014,10 +1031,15 @@
     "es": "pastel",
     "fr": "pâtisserie"
    },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
    "place": {
-    "pl": "miejsce",
-    "es": "lugar",
-    "fr": "endroit"
+    "pl": "miejsce, dom",
+    "es": "lugar, casa",
+    "fr": "endroit, chez"
    },
    "pool": {
     "pl": "basen",
@@ -1026,33 +1048,38 @@
    },
    "previous": {
     "pl": "poprzedni",
-    "es": "anterior",
+    "es": "anterior, previo",
     "fr": "précédent"
    },
    "quarter": {
-    "pl": "kwadrans",
-    "es": "trimestre",
-    "fr": "trimestre"
+    "pl": "dzielnica, ćwiartka",
+    "es": "barrio, cuarto",
+    "fr": "quartier, quart"
    },
    "quickly": {
-    "pl": "szybko",
-    "es": "rápidamente",
-    "fr": "vite"
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
    },
    "ran": {
-    "pl": "pobiegł",
-    "es": "corrió",
-    "fr": "a couru"
+    "pl": "biegać, pobiec",
+    "es": "correr",
+    "fr": "courir"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "red": {
-    "pl": "czerwony",
-    "es": "rojo",
+    "pl": "czerwony, czerwona",
+    "es": "rojo, roja",
     "fr": "rouge"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "sad": {
     "pl": "smutny",
@@ -1070,59 +1097,59 @@
     "fr": "petit"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "storm": {
     "pl": "burza",
     "es": "tormenta",
-    "fr": "tempête"
+    "fr": "orage"
    },
    "terrible": {
-    "pl": "okropne",
-    "es": "terrible",
-    "fr": "terrible"
+    "pl": "okropny, straszny",
+    "es": "terrible, horrible",
+    "fr": "terrible, affreux"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "told": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -1130,7 +1157,7 @@
     "fr": "demain"
    },
    "too": {
-    "pl": "zbyt",
+    "pl": "za, zbyt",
     "es": "demasiado",
     "fr": "trop"
    },
@@ -1150,14 +1177,14 @@
     "fr": "université"
    },
    "up": {
-    "pl": "wychowana (brought up)",
-    "es": "por (las escaleras, hacia arriba)",
-    "fr": "élevée (brought up)"
+    "pl": "w górę, do góry",
+    "es": "arriba",
+    "fr": "en haut"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -1165,9 +1192,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -1180,9 +1207,9 @@
     "fr": "pourquoi"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "wind": {
     "pl": "wiatr",
@@ -1195,14 +1222,14 @@
     "fr": "hiver"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "wondered": {
-    "pl": "zastanowił się",
-    "es": "se preguntó",
-    "fr": "se demanda"
+    "pl": "zastanawiać się, dziwić się",
+    "es": "preguntarse, maravillarse",
+    "fr": "se demander"
    },
    "workplace": {
     "pl": "miejscu pracy",
@@ -1210,50 +1237,50 @@
     "fr": "lieu de travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "writing": {
-    "pl": "pisał",
-    "es": "escribía",
-    "fr": "écrivait"
+    "pl": "pisać, napisać",
+    "es": "escribir",
+    "fr": "écrire"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "absoluto": {
-    "pl": "absolutnego",
+    "pl": "absolutny, wcale",
     "fr": "absolu"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "alba": {
-    "pl": "świt",
-    "fr": "aube (al alba – à l'aube)"
+    "pl": "świt, brzask",
+    "fr": "aube"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ave": {
     "pl": "ptak",
@@ -1261,7 +1288,7 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "cada": {
     "pl": "każdy",
@@ -1272,15 +1299,19 @@
     "fr": "ville"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "cracovia": {
+    "pl": "Kraków (miasto)",
+    "fr": "Cracovie (ville)"
+   },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "dinero": {
@@ -1288,8 +1319,8 @@
     "fr": "argent"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
@@ -1300,217 +1331,269 @@
     "fr": "émotion"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "estábamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "italia": {
-    "pl": "Italia (kraj)",
-    "fr": "l'Italie (pays)"
+    "pl": "Włochy (kraj)",
+    "fr": "Italie (pays)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "madre": {
     "pl": "matka",
     "fr": "mère"
    },
    "marchaba": {
-    "pl": "oddalała się (marcharse – odlatywać/oddalać się)",
-    "fr": "s'en allait (marcharse – s'envoler, s'en aller)"
+    "pl": "wyjeżdżać",
+    "fr": "partir"
    },
    "marchado": {
-    "pl": "marcharse – odszedł",
-    "fr": "marcharse – parti"
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marchan": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marchando": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marcharais": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
    },
    "marcharon": {
-    "pl": "se marcharon – odjechali",
-    "fr": "se marcharon – ils sont partis"
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marcharte": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marcharé": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marcharíamos": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marchaste": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marche": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
+   },
+   "marchábamos": {
+    "pl": "wyjeżdżać",
+    "fr": "partir"
    },
    "mayo": {
     "pl": "maj",
     "fr": "mai"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "oficina": {
     "pl": "biuro",
     "fr": "bureau"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pesar": {
-    "pl": "a pesar de – mimo",
-    "fr": "a pesar de – malgré"
+    "pl": "mimo (a pesar de)",
+    "fr": "malgré (à pesar de)"
    },
    "porque": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "fr": "parce que"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
    "susurraba": {
-    "pl": "szeptała (susurrar)",
-    "fr": "elle chuchotait (susurrar)"
+    "pl": "szeptać",
+    "fr": "chuchoter"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
    },
    "temprano": {
     "pl": "wcześnie",
     "fr": "tôt"
    },
    "tenido": {
-    "pl": "przeszedł (miał)",
-    "fr": "eu"
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
    },
    "tormenta": {
     "pl": "burza",
     "fr": "orage"
    },
    "tristes": {
-    "pl": "smutnych",
+    "pl": "smutni, smutne",
     "fr": "tristes"
    },
    "vacaciones": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "fr": "vacances"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "viernes": {
     "pl": "piątek",
     "fr": "vendredi"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
-   },
-   "année": {
-    "pl": "rok",
-    "es": "año"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "arrivés": {
-    "pl": "przyjechali",
-    "es": "llegaron"
+    "pl": "przybyć, przyjechać",
+    "es": "llegar"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "bottes": {
-    "pl": "buty",
+    "pl": "buty, botki",
     "es": "botas"
    },
    "bureau": {
-    "pl": "biuro",
-    "es": "oficina"
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
    },
    "c'est": {
-    "pl": "to jest",
-    "es": "es / esto es"
-   },
-   "camille": {
-    "pl": "Camille (imię)",
-    "es": "Camille (nombre)"
+    "pl": "to jest, to",
+    "es": "es, esto es"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chaque": {
     "pl": "każdy",
     "es": "cada"
    },
    "cracovie": {
-    "pl": "Kraków (miasto, nazwa francuska)",
-    "es": "Cracovia (ciudad)"
+    "pl": "Kraków",
+    "es": "Cracovia"
    },
    "cuir": {
     "pl": "skóra",
     "es": "cuero"
    },
-   "dans": {
-    "pl": "w",
-    "es": "en"
-   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1518,20 +1601,20 @@
     "es": "mañana"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "dommage": {
-    "pl": "szkoda",
-    "es": "lástima"
+    "pl": "szkoda, przykrość",
+    "es": "lástima, pena"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "duré": {
-    "pl": "trwała",
-    "es": "duró"
+    "pl": "trwać",
+    "es": "durar"
    },
    "déjà": {
     "pl": "już",
@@ -1542,24 +1625,24 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "eu": {
-    "pl": "miała (avoir)",
-    "es": "tuvo (avoir)"
-   },
-   "frère": {
-    "pl": "brat",
-    "es": "hermano"
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
    },
    "gérant": {
     "pl": "zarządca",
@@ -1569,6 +1652,10 @@
     "pl": "godziny",
     "es": "horas"
    },
+   "huit": {
+    "pl": "osiem",
+    "es": "ocho"
+   },
    "il": {
     "pl": "on",
     "es": "él"
@@ -1577,20 +1664,28 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "informé": {
+    "pl": "informować, powiadamiać",
+    "es": "informar"
+   },
    "italie": {
-    "pl": "Włochy",
-    "es": "Italia"
+    "pl": "Włochy (kraj)",
+    "es": "Italia (país)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
+   "l'a": {
+    "pl": "mieć (on/ona) + go/ją",
+    "es": "haber (él/ella) + lo/la"
+   },
    "l'ancien": {
-    "pl": "dawne",
+    "pl": "dawny, stary",
     "es": "el antiguo"
    },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
    "l'argent": {
@@ -1599,26 +1694,22 @@
    },
    "l'aube": {
     "pl": "świt",
-    "es": "el amanecer"
-   },
-   "l'étranger": {
-    "pl": "l'étranger – zagranica",
-    "es": "l'étranger – el extranjero"
+    "es": "el alba, el amanecer"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
-   "léa": {
-    "pl": "Léa (imię)",
-    "es": "Léa (nombre)"
+   "lublin": {
+    "pl": "Lublin (miasto)",
+    "es": "Lublin (ciudad)"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "mai": {
@@ -1626,127 +1717,167 @@
     "es": "mayo"
    },
    "malgré": {
-    "pl": "mimo",
-    "es": "a pesar de"
+    "pl": "mimo, pomimo",
+    "es": "a pesar de, a pesar de que"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
-   "mois": {
-    "pl": "miesiąc",
-    "es": "mes"
-   },
    "mère": {
-    "pl": "matka",
+    "pl": "matka, mama",
     "es": "madre"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
+   "numéro": {
+    "pl": "numer",
+    "es": "número"
+   },
+   "paie": {
+    "pl": "płacić",
+    "es": "pagar"
+   },
+   "pars": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
    "part": {
-    "pl": "odjeżdża (partir)",
-    "es": "sale (de viaje)"
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "partait": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "parte": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
    },
    "partent": {
-    "pl": "wyruszają",
-    "es": "salen, parten"
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
    },
    "parti": {
-    "pl": "odszedł",
-    "es": "marchado (se fue)"
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "partions": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
    },
    "partir": {
-    "pl": "wyjechać",
-    "es": "irse"
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "partirai": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "partirent": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
+   },
+   "partirions": {
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
    },
    "partis": {
-    "pl": "pojechali (partir – wyjechać)",
-    "es": "se fueron (partir – irse)"
+    "pl": "wyjeżdżać",
+    "es": "marcharse"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "portant": {
-    "pl": "mając na sobie (porter – nosić)",
-    "es": "llevando puestos (porter – llevar)"
+    "pl": "nieść, nosić (imiesłów)",
+    "es": "llevar, portar (gerundio)"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "puis": {
+    "pl": "potem, następnie",
+    "es": "luego, después"
+   },
+   "quai": {
+    "pl": "peron, nabrzeże",
+    "es": "andén, muelle"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
+   "quart": {
+    "pl": "kwadrans",
+    "es": "cuarto"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "serait": {
-    "pl": "byłaby",
-    "es": "sería (condicional)"
+    "pl": "być (on, tryb warunkowy)",
+    "es": "ser/estar (él, condicional)"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "six": {
     "pl": "sześć",
     "es": "seis"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
-   "son": {
-    "pl": "jego",
-    "es": "su"
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
    },
    "soyez": {
-    "pl": "bądźcie, bądź (être)",
-    "es": "sean, sé (être)"
-   },
-   "sud": {
-    "pl": "południe",
-    "es": "sur"
+    "pl": "być (wy, tryb łączący)",
+    "es": "ser/estar (ustedes, subjuntivo)"
    },
    "suite": {
-    "pl": "tout de suite – natychmiast",
-    "es": "tout de suite – enseguida"
+    "pl": "ciąg, dalszy ciąg",
+    "es": "continuación, serie"
    },
    "tempête": {
-    "pl": "burza",
-    "es": "tormenta"
+    "pl": "sztorm, burza",
+    "es": "la tormenta, tempestad"
    },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tristes": {
-    "pl": "smutne",
+    "pl": "smutni, smutne",
     "es": "tristes"
    },
    "trois": {
@@ -1757,49 +1888,65 @@
     "pl": "ty",
     "es": "tú"
    },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "vacances": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "es": "vacaciones"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "vendredi": {
     "pl": "piątek",
     "es": "viernes"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vieilles": {
-    "pl": "stare",
-    "es": "viejas"
+    "pl": "stare, wiekie",
+    "es": "viejas, antiguas"
    },
    "ville": {
     "pl": "miasto",
     "es": "ciudad"
    },
    "vite": {
-    "pl": "szybko",
-    "es": "rápido"
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
    },
    "voiture": {
     "pl": "samochód",
-    "es": "coche"
+    "es": "coche, carro"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "voyage": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "es": "viaje"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étiez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
    }
   }
  },
@@ -1820,6 +1967,19 @@
    "am leaving": "en/tts/8b51a3515b07.m4a",
    "are leaving": "en/tts/5fba67fe5f83.m4a",
    "is leaving": "en/tts/c0296b9f4fe0.m4a",
+   "You had already left when we arrived.": "en/tts/966a6cd1ae5c.m4a",
+   "They left at dawn despite the storm.": "en/tts/2f78492a97b3.m4a",
+   "We were leaving for our holidays when the phone rang.": "en/tts/b8aa5dd6141e.m4a",
+   "You left for Italy last year.": "en/tts/995fad5a9b34.m4a",
+   "He has already left the office.": "en/tts/9a88a2c1af81.m4a",
+   "They leave every Friday.": "en/tts/05c071188884.m4a",
+   "I am leaving right now.": "en/tts/345050b88e77.m4a",
+   "You are going to leave early tomorrow.": "en/tts/5143bb18abf4.m4a",
+   "I will leave for Krakow in May.": "en/tts/31d1abb1289d.m4a",
+   "We would leave this city.": "en/tts/0971a7fafaf7.m4a",
+   "He would have left earlier if he had had money.": "en/tts/d6b82db021b0.m4a",
+   "Mum wants me to leave with her on holiday.": "en/tts/28af4d6179ec.m4a",
+   "We were sad that you left so quickly.": "en/tts/240fbc849b01.m4a",
    "Honestly, he wondered why he had left his comfortable flat.": "en/tts/ec9c5055f944.m4a",
    "Obviously, the previous owner had left the place in a terrible condition.": "en/tts/875a4a64e575.m4a",
    "Nacho told him that he had left his workplace to devote himself to writing.": "en/tts/12d48b8483af.m4a",
@@ -1837,29 +1997,16 @@
    "diego": "en/tts/32094e644ce3.m4a",
    "give": "en/tts/9eb0765039fb.m4a",
    "intend": "en/tts/46d3dec079a6.m4a",
+   "krakow": "en/tts/ce5b2f27e89c.m4a",
    "nacho": "en/tts/de0c69b6e3e3.m4a",
    "obviously": "en/tts/1b4ce8158f4a.m4a",
    "oven": "en/tts/55f1d93c9c88.m4a",
    "previous": "en/tts/1cc2e98678ce.m4a",
    "quarter": "en/tts/1a3c02083843.m4a",
-   "sad": "en/tts/982ff8bf4190.m4a",
    "skin": "en/tts/ade68a7758ce.m4a",
    "terrible": "en/tts/2cd2b7bb68fd.m4a",
    "wondered": "en/tts/5d8c979d45cf.m4a",
    "workplace": "en/tts/db43803ff192.m4a",
-   "You had already left when we arrived.": "en/tts/966a6cd1ae5c.m4a",
-   "They left at dawn despite the storm.": "en/tts/2f78492a97b3.m4a",
-   "We were leaving for holidays every year.": "en/tts/443d04d81341.m4a",
-   "You left for Italy last year.": "en/tts/995fad5a9b34.m4a",
-   "He has already left the office.": "en/tts/9a88a2c1af81.m4a",
-   "They leave every Friday.": "en/tts/05c071188884.m4a",
-   "I am leaving right now.": "en/tts/345050b88e77.m4a",
-   "You are going to leave early tomorrow.": "en/tts/5143bb18abf4.m4a",
-   "I will leave for Krakow in May.": "en/tts/31d1abb1289d.m4a",
-   "We would leave this city.": "en/tts/0971a7fafaf7.m4a",
-   "He would have left earlier if he had had money.": "en/tts/d6b82db021b0.m4a",
-   "Mum wants me to leave with her on holiday.": "en/tts/28af4d6179ec.m4a",
-   "We were sad that you left so quickly.": "en/tts/240fbc849b01.m4a",
    "left": "en/tts/18ce1b4e0b62.m4a",
    "leave": "en/tts/c14268c89f12.m4a",
    "leaves": "en/tts/83103287e731.m4a",
@@ -1923,15 +2070,19 @@
    "often": "en/tts/161662829025.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "only": "en/tts/fd3894a174c6.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
    "owner": "en/tts/84ee018674fa.m4a",
    "past": "en/tts/d8db39e1b4f5.m4a",
    "pastry": "en/tts/9cc877473f79.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
    "place": "en/tts/eefe96116838.m4a",
    "pool": "en/tts/5deeba4c0e92.m4a",
    "quickly": "en/tts/ee61681974ed.m4a",
    "ran": "en/tts/f46638c55efb.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
    "red": "en/tts/f50e322555f4.m4a",
    "right": "en/tts/e4f9d1fa45d5.m4a",
+   "sad": "en/tts/982ff8bf4190.m4a",
    "small": "en/tts/4f1624312440.m4a",
    "so": "en/tts/eea444251607.m4a",
    "soon": "en/tts/635aee2e4e0e.m4a",
@@ -2036,20 +2187,9 @@
    "nos marcháramos": "es/tts/67602fe3c0b6.m4a",
    "os marcharais": "es/tts/4323ceb5bed3.m4a",
    "se marcharan": "es/tts/2d135a6aa6b6.m4a",
-   "Susurraba con emoción porque el ave no se marchaba en absoluto.": "es/tts/02ef1b095c93.m4a",
-   "absoluto": "es/tts/330a1d9b63ef.m4a",
-   "alba": "es/tts/837cf352b8f6.m4a",
-   "ave": "es/tts/19384adb66c4.m4a",
-   "emoción": "es/tts/1e58190acf87.m4a",
-   "marchaba": "es/tts/7f8c76d73902.m4a",
-   "marchado": "es/tts/b12d9c2bbf06.m4a",
-   "marcharon": "es/tts/b565833e0e9c.m4a",
-   "pesar": "es/tts/c6fa1bb9f472.m4a",
-   "susurraba": "es/tts/f7f59aaef114.m4a",
-   "tristes": "es/tts/7d82141df77e.m4a",
    "Ya os habíais marchado cuando llegamos.": "es/tts/1e70c3ec29cc.m4a",
    "Se marcharon al alba a pesar de la tormenta.": "es/tts/bb641dc168ac.m4a",
-   "Nos marchábamos de vacaciones cada año.": "es/tts/7b0892a9b42d.m4a",
+   "Nos marchábamos de vacaciones cuando sonó el teléfono.": "es/tts/65ec8b2e5821.m4a",
    "Te marchaste a Italia el año pasado.": "es/tts/6a7532512107.m4a",
    "Ya se ha marchado de la oficina.": "es/tts/e2b367912af6.m4a",
    "Se marchan cada viernes.": "es/tts/753ec6cca335.m4a",
@@ -2060,6 +2200,25 @@
    "Se habría marchado antes si hubiera tenido dinero.": "es/tts/b1618f8b9a8b.m4a",
    "Mi madre quiere que me marche con ella de vacaciones.": "es/tts/84bcb26ac201.m4a",
    "Estábamos tristes de que os marcharais tan pronto.": "es/tts/8298768d9697.m4a",
+   "Susurraba con emoción porque el ave no se marchaba en absoluto.": "es/tts/02ef1b095c93.m4a",
+   "absoluto": "es/tts/330a1d9b63ef.m4a",
+   "alba": "es/tts/837cf352b8f6.m4a",
+   "ave": "es/tts/19384adb66c4.m4a",
+   "emoción": "es/tts/1e58190acf87.m4a",
+   "marchaba": "es/tts/7f8c76d73902.m4a",
+   "marchado": "es/tts/b12d9c2bbf06.m4a",
+   "marchan": "es/tts/50c25c76bac1.m4a",
+   "marchando": "es/tts/0dafc9242ac0.m4a",
+   "marcharais": "es/tts/649fce84f9e4.m4a",
+   "marcharon": "es/tts/b565833e0e9c.m4a",
+   "marcharte": "es/tts/db8b6568db18.m4a",
+   "marcharé": "es/tts/c4ef4f8ad5b9.m4a",
+   "marcharíamos": "es/tts/69ff377e4f8a.m4a",
+   "marchaste": "es/tts/7b4c9893cbd7.m4a",
+   "marche": "es/tts/e481771df63f.m4a",
+   "marchábamos": "es/tts/554178f29dd7.m4a",
+   "pesar": "es/tts/c6fa1bb9f472.m4a",
+   "susurraba": "es/tts/f7f59aaef114.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
@@ -2068,6 +2227,7 @@
    "cada": "es/tts/55cee790fbfc.m4a",
    "ciudad": "es/tts/dd93c4bf5b18.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "cracovia": "es/tts/dafbccdcdbe7.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "dinero": "es/tts/3d39d128368b.m4a",
@@ -2076,11 +2236,14 @@
    "en": "es/tts/d1aea7899263.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
    "estoy": "es/tts/48b839d1eada.m4a",
+   "estábamos": "es/tts/ada0db133c74.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
    "hubiera": "es/tts/470086c455b2.m4a",
    "italia": "es/tts/5b966e13f7c9.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
    "madre": "es/tts/2284a07610bf.m4a",
    "mayo": "es/tts/06fb431814c6.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
@@ -2090,6 +2253,7 @@
    "no": "es/tts/69d6c411f209.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
    "oficina": "es/tts/b3bdbdd3f546.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
    "porque": "es/tts/06cb5908915f.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
@@ -2097,30 +2261,31 @@
    "quiere": "es/tts/ab1a31ff09b5.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "si": "es/tts/daede5ff506e.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
    "tan": "es/tts/f506768dafb9.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
    "temprano": "es/tts/d8471c306fb8.m4a",
    "tenido": "es/tts/942777aa4856.m4a",
    "tormenta": "es/tts/70242275992d.m4a",
+   "tristes": "es/tts/7d82141df77e.m4a",
    "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "viernes": "es/tts/0cadb673190b.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
-   "partir": "fr/tts/3f5891d08743.m4a",
    "étais parti(e)": "fr/tts/398ef89168f0.m4a",
    "était parti(e)": "fr/tts/e88b2c45a917.m4a",
    "étions parti(e)s": "fr/tts/3608f5e8a8e5.m4a",
    "étiez parti(e)(s)": "fr/tts/61b8f6e60e69.m4a",
    "étaient parti(e)s": "fr/tts/56bf3655fd62.m4a",
    "partis": "fr/tts/9524d20cdd16.m4a",
-   "partit": "fr/tts/993ecd2ce36e.m4a",
    "partîmes": "fr/tts/3f7b2c8d14ee.m4a",
    "partîtes": "fr/tts/d6775b7b7916.m4a",
    "partirent": "fr/tts/b575ab8c7b49.m4a",
    "partais": "fr/tts/d6c714aad00d.m4a",
    "partait": "fr/tts/f6ba035c0d8a.m4a",
-   "partions": "fr/tts/4fe14e8b9f48.m4a",
    "partiez": "fr/tts/3ce9060cde7b.m4a",
    "partaient": "fr/tts/22b5364d9af4.m4a",
    "suis parti(e)": "fr/tts/0895a7cb9955.m4a",
@@ -2169,57 +2334,118 @@
    "soyons parti(e)s": "fr/tts/8b05870480da.m4a",
    "soyez parti(e)(s)": "fr/tts/b2102df6acc9.m4a",
    "soient parti(e)s": "fr/tts/b32d5090cc1d.m4a",
+   "Vous étiez déjà partis quand nous sommes arrivés.": "fr/tts/cb0c3a70a060.m4a",
+   "Ils partirent à l'aube malgré la tempête.": "fr/tts/52aa5aeb368f.m4a",
+   "Nous partions en vacances quand le téléphone a sonné.": "fr/tts/e1f85a0bfc90.m4a",
+   "Tu es parti en Italie l'année dernière.": "fr/tts/472b686ef6ee.m4a",
+   "Il est déjà parti du bureau.": "fr/tts/4a7753e5e635.m4a",
+   "Ils partent chaque vendredi.": "fr/tts/fe93116c67c5.m4a",
+   "Je pars tout de suite.": "fr/tts/a37794b815db.m4a",
+   "Tu vas partir tôt demain matin.": "fr/tts/a6ebe679ea4c.m4a",
+   "Je partirai à Cracovie en mai.": "fr/tts/9021b75a878f.m4a",
+   "Nous partirions de cette ville.": "fr/tts/891ec50367f4.m4a",
+   "Il serait parti plus tôt s'il avait eu de l'argent.": "fr/tts/2bac1b89f641.m4a",
+   "Ma mère veut que je parte avec elle en vacances.": "fr/tts/06ede5cccd04.m4a",
+   "Nous étions tristes que vous soyez partis si vite.": "fr/tts/4697f83c5318.m4a",
+   "Elle l'a informé que le train pour Lublin partait du quai numéro trois.": "fr/tts/a1306303fdc1.m4a",
    "C'est dommage, l'ancien gérant est déjà parti en voyage.": "fr/tts/fa10910cc4ec.m4a",
    "Nous sommes partis en train et le voyage a duré six heures.": "fr/tts/afb56d157f63.m4a",
    "Il est parti tôt le matin, portant ses plus vieilles bottes en cuir.": "fr/tts/bd7ada3f5658.m4a",
+   "Puis il paie et il part.": "fr/tts/c8a4dbf14d15.m4a",
    "Tom part en voyage avec sa voiture.": "fr/tts/efcbd7a25878.m4a",
-   "Léa et son frère Tom partent en vacances dans le sud.": "fr/tts/d42bf26aa700.m4a",
-   "Cette année, Camille part à l'étranger pour trois mois.": "fr/tts/5e5bd84de2ee.m4a",
+   "Le train part à huit heures et quart.": "fr/tts/5051ee13889c.m4a",
+   "cuir": "fr/tts/56637ab69c72.m4a",
+   "duré": "fr/tts/9eb8dd313b60.m4a",
+   "gérant": "fr/tts/c74b4054e695.m4a",
+   "informé": "fr/tts/b8a3166d3055.m4a",
+   "l'ancien": "fr/tts/c88d9032ca32.m4a",
+   "lublin": "fr/tts/14dcbf095543.m4a",
+   "malgré": "fr/tts/d3d8221ba0de.m4a",
+   "paie": "fr/tts/00ddba2f7a89.m4a",
+   "portant": "fr/tts/eabc157ae44e.m4a",
+   "quai": "fr/tts/6137c6ac0c93.m4a",
+   "quart": "fr/tts/feffd3a22b20.m4a",
+   "tempête": "fr/tts/a7b87b34aa23.m4a",
+   "vieilles": "fr/tts/4ca90193b4ca.m4a",
+   "partir": "fr/tts/3f5891d08743.m4a",
+   "partit": "fr/tts/993ecd2ce36e.m4a",
+   "partions": "fr/tts/4fe14e8b9f48.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
-   "année": "fr/tts/d9848ba74696.m4a",
+   "arrivés": "fr/tts/7614eb6a6dca.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
    "bottes": "fr/tts/7690ba8bc5f9.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
    "c'est": "fr/tts/4e62205f1b98.m4a",
-   "camille": "fr/tts/ab13e9d7fa61.m4a",
    "cette": "fr/tts/686ff2091db2.m4a",
-   "cuir": "fr/tts/56637ab69c72.m4a",
-   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "cracovie": "fr/tts/24776e1d3216.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
    "dommage": "fr/tts/f22de013b677.m4a",
-   "duré": "fr/tts/9eb8dd313b60.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
    "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
    "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
    "est": "fr/tts/b6b58ebc7413.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "frère": "fr/tts/abd756066a09.m4a",
-   "gérant": "fr/tts/c74b4054e695.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
    "heures": "fr/tts/af442728c366.m4a",
+   "huit": "fr/tts/d1a720c38560.m4a",
    "il": "fr/tts/263db663dbef.m4a",
-   "l'ancien": "fr/tts/c88d9032ca32.m4a",
-   "l'étranger": "fr/tts/603e50fad4ff.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "italie": "fr/tts/36cfcb928e0c.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "l'aube": "fr/tts/a865d2354523.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "léa": "fr/tts/a38c00afa5a7.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mai": "fr/tts/49258049310e.m4a",
    "matin": "fr/tts/318824213110.m4a",
-   "mois": "fr/tts/0c869b3d7a67.m4a",
+   "mère": "fr/tts/b6b3ba11a945.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
+   "numéro": "fr/tts/62bac60c9743.m4a",
    "parti": "fr/tts/f06d19dc7a7e.m4a",
    "plus": "fr/tts/2519710e399d.m4a",
-   "portant": "fr/tts/eabc157ae44e.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
+   "serait": "fr/tts/378f6d42610b.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "six": "fr/tts/71e5af9861a8.m4a",
    "sommes": "fr/tts/496d84c943ac.m4a",
-   "son": "fr/tts/463e51b6e257.m4a",
-   "sud": "fr/tts/589d434025a2.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "soyez": "fr/tts/7d708ad4a3a6.m4a",
+   "suite": "fr/tts/2d33b7180149.m4a",
    "tom": "fr/tts/3e62ae997c14.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "train": "fr/tts/aa01248b7301.m4a",
+   "tristes": "fr/tts/6b6de90e2f53.m4a",
    "trois": "fr/tts/0234f78b6ea9.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
    "tôt": "fr/tts/96cacfbdcee1.m4a",
    "vacances": "fr/tts/19a0e1c46bcb.m4a",
-   "vieilles": "fr/tts/4ca90193b4ca.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
    "voiture": "fr/tts/bef3c9fce343.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "voyage": "fr/tts/ce949e8c8bff.m4a",
-   "à": "fr/tts/699ce4d45287.m4a"
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étiez": "fr/tts/2bd088490269.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a"
   }
  }
 }

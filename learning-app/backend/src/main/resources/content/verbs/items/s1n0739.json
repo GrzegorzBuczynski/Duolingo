@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Przeszła na emeryturę, zanim przeniosła się na wieś.",
+   "en": "She had retired before she moved to the countryside.",
+   "es": "Se había jubilado antes de mudarse al campo.",
+   "fr": "Elle avait pris sa retraite avant de déménager à la campagne."
+  },
+  "LIT": {
+   "pl": "Pewnej wiosny przeszedłem na emeryturę nad morzem.",
+   "en": "One spring I retired by the sea.",
+   "es": "Una primavera me jubilé junto al mar.",
+   "fr": "Un printemps, je pris ma retraite au bord de la mer."
+  },
+  "IMPF": {
+   "pl": "Mój ojciec wciąż pracował, kiedy koledzy już przechodzili na emeryturę.",
+   "en": "My father was still working when his friends were already retiring.",
+   "es": "Mi padre todavía trabajaba cuando sus amigos ya se jubilaban.",
+   "fr": "Mon père travaillait encore quand ses amis prenaient déjà leur retraite."
+  },
+  "PAST": {
+   "pl": "W zeszłym roku przeszedłem na emeryturę.",
+   "en": "I retired last year.",
+   "es": "El año pasado me jubilé.",
+   "fr": "L'année dernière, j'ai pris ma retraite."
+  },
+  "PERF": {
+   "pl": "Czy już przeszedłeś na emeryturę?",
+   "en": "Have you retired yet?",
+   "es": "¿Ya te has jubilado?",
+   "fr": "Est-ce que tu as déjà pris ta retraite ?"
+  },
+  "PRES": {
+   "pl": "On przechodzi na emeryturę w tym roku.",
+   "en": "He retires this year.",
+   "es": "Se jubila este año.",
+   "fr": "Il prend sa retraite cette année."
+  },
+  "CONT": {
+   "pl": "Właśnie przechodzimy na emeryturę.",
+   "en": "We are retiring right now.",
+   "es": "Nos estamos jubilando ahora mismo.",
+   "fr": "Nous prenons notre retraite en ce moment."
+  },
+  "NEAR": {
+   "pl": "Czy wkrótce przejdziecie na emeryturę?",
+   "en": "Are you going to retire soon?",
+   "es": "¿Vais a jubilaros pronto?",
+   "fr": "Vous allez prendre votre retraite bientôt ?"
+  },
+  "FUT": {
+   "pl": "Przejdą na emeryturę za dwa lata.",
+   "en": "They will retire in two years.",
+   "es": "Se jubilarán dentro de dos años.",
+   "fr": "Ils prendront leur retraite dans deux ans."
+  },
+  "COND": {
+   "pl": "Przeszedłbyś na emeryturę, gdybyś miał pieniądze.",
+   "en": "You would retire if you had money.",
+   "es": "Te jubilarías si tuvieras dinero.",
+   "fr": "Tu prendrais ta retraite si tu avais de l'argent."
+  },
+  "COND2": {
+   "pl": "Przeszedłbym wtedy na emeryturę, gdybym był zdrowy.",
+   "en": "I would have retired if I had been healthy.",
+   "es": "Me habría jubilado si hubiera estado sano.",
+   "fr": "J'aurais pris ma retraite si j'avais été en bonne santé."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyśmy przeszli na emeryturę razem.",
+   "en": "I want us to retire together.",
+   "es": "Quiero que nos jubilemos juntos.",
+   "fr": "Je veux que nous prenions notre retraite ensemble."
+  },
+  "SUBJ2": {
+   "pl": "Nie wierzyłem, że przeszedł na emeryturę tak wcześnie.",
+   "en": "I did not believe he had retired so early.",
+   "es": "No creía que se jubilara tan pronto.",
+   "fr": "Je ne croyais pas qu'il ait pris sa retraite si tôt."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Pewnej wiosny przeszedłem na emeryturę nad morzem.",
+     "en": "One spring I retired by the sea.",
+     "es": "Una primavera me jubilé junto al mar.",
+     "fr": "Un printemps, je pris ma retraite au bord de la mer."
+    }
+   ],
    "NEAR": [
     {
      "en": "His manager is going to retire next month.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Pewnej wiosny przeszedłem na emeryturę nad morzem.",
+     "en": "One spring I retired by the sea.",
+     "es": "Una primavera me jubilé junto al mar.",
+     "fr": "Un printemps, je pris ma retraite au bord de la mer."
+    }
+   ],
    "NEAR": [
     {
      "es": "Su gerente va a jubilarse el mes que viene.",
@@ -430,90 +525,924 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy już przeszedłeś na emeryturę?",
+     "en": "Have you retired yet?",
+     "es": "¿Ya te has jubilado?",
+     "fr": "Est-ce que tu as déjà pris ta retraite ?"
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie przechodzimy na emeryturę.",
+     "en": "We are retiring right now.",
+     "es": "Nos estamos jubilando ahora mismo.",
+     "fr": "Nous prenons notre retraite en ce moment."
+    }
+   ],
+   "NEAR": [
+    {
+     "fr": "Son gérant va prendre sa retraite le mois prochain.",
+     "pl": "Jego kierownik przejdzie na emeryturę w przyszłym miesiącu.",
+     "es": "Su gerente va a jubilarse el mes que viene."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believe": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
+   },
+   "countryside": {
+    "pl": "wieś, tereny wiejskie",
+    "es": "campo",
+    "fr": "campagne"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "early": {
+    "pl": "wcześnie, rano",
+    "es": "temprano",
+    "fr": "tôt"
+   },
+   "father": {
+    "pl": "ojciec",
+    "es": "padre",
+    "fr": "père"
+   },
+   "friends": {
+    "pl": "przyjaciele, znajomi",
+    "es": "amigos",
+    "fr": "amis"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "healthy": {
+    "pl": "zdrowy",
+    "es": "sano, saludable",
+    "fr": "sain, en bonne santé"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "manager": {
-    "pl": "kierownik",
-    "es": "gerente",
-    "fr": "gérant"
+    "pl": "kierownik, menedżer",
+    "es": "gerente, director",
+    "fr": "directeur, gérant"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
    },
    "month": {
     "pl": "miesiąc",
     "es": "mes",
     "fr": "mois"
    },
+   "moved": {
+    "pl": "przeprowadzać się, ruszać",
+    "es": "mudarse, moverse",
+    "fr": "déménager, se déplacer"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "one": {
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "retire": {
     "pl": "przechodzić na emeryturę",
     "es": "jubilarse",
     "fr": "prendre sa retraite"
    },
+   "retired": {
+    "pl": "przechodzić na emeryturę",
+    "es": "jubilarse",
+    "fr": "prendre sa retraite"
+   },
+   "retires": {
+    "pl": "przechodzić na emeryturę",
+    "es": "jubilarse",
+    "fr": "prendre sa retraite"
+   },
+   "retiring": {
+    "pl": "przechodzić na emeryturę",
+    "es": "jubilarse",
+    "fr": "prendre sa retraite"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "sea": {
+    "pl": "morze",
+    "es": "mar",
+    "fr": "mer"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "spring": {
+    "pl": "wiosna, źródło",
+    "es": "primavera, manantial",
+    "fr": "printemps, source"
+   },
+   "still": {
+    "pl": "jeszcze, nadal",
+    "es": "todavía, aún",
+    "fr": "encore, toujours"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "together": {
+    "pl": "razem",
+    "es": "juntos",
+    "fr": "ensemble"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "working": {
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "années"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "amigos": {
+    "pl": "przyjaciele, znajomi",
+    "fr": "amis"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "años": {
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
+   },
+   "campo": {
+    "pl": "pole, wieś",
+    "fr": "champ, campagne"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dentro": {
+    "pl": "w środku, za (czas)",
+    "fr": "dedans, dans (temps)"
+   },
+   "dinero": {
+    "pl": "pieniądze",
+    "fr": "argent"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "estado": {
+    "pl": "być (imiesłów), stan",
+    "fr": "être (participe), état"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "gerente": {
-    "pl": "kierownik",
-    "fr": "gérant"
+    "pl": "kierownik, menedżer",
+    "fr": "gérant, directeur"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "jubila": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilaban": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilado": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilando": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilara": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilaros": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
    },
    "jubilarse": {
-    "pl": "jubilarse – przejść na emeryturę",
-    "fr": "jubilarse – prendre sa retraite"
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilarán": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilarías": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilemos": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "jubilé": {
+    "pl": "przechodzić na emeryturę",
+    "fr": "prendre sa retraite"
+   },
+   "junto": {
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
+   },
+   "juntos": {
+    "pl": "razem",
+    "fr": "ensemble"
+   },
+   "mar": {
+    "pl": "morze",
+    "fr": "mer"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "mudarse": {
+    "pl": "przeprowadzać się, przenieść się",
+    "fr": "déménager"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "padre": {
+    "pl": "ojciec",
+    "fr": "père"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "primavera": {
+    "pl": "wiosna",
+    "fr": "printemps"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "sano": {
+    "pl": "zdrowy",
+    "fr": "sain, en bonne santé"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "sus": {
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "todavía": {
+    "pl": "jeszcze, nadal",
+    "fr": "encore, toujours"
+   },
+   "trabajaba": {
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "tuvieras": {
+    "pl": "mieć (tryb łączący, ty)",
+    "fr": "avoir (subjonctif, tu)"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
    },
    "viene": {
-    "pl": "przychodzi (venir)",
-    "fr": "vient (venir)"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
-  "fr": {}
+  "fr": {
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "amis": {
+    "pl": "przyjaciele",
+    "es": "amigos"
+   },
+   "année": {
+    "pl": "rok",
+    "es": "año"
+   },
+   "ans": {
+    "pl": "lata, lat",
+    "es": "años"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "avais": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "bonne": {
+    "pl": "dobry, dobra",
+    "es": "bueno, buena"
+   },
+   "bord": {
+    "pl": "brzeg, krawędź",
+    "es": "borde, orilla"
+   },
+   "campagne": {
+    "pl": "wieś, kampania",
+    "es": "campo, campaña"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "croyais": {
+    "pl": "wierzyć, myśleć",
+    "es": "creer"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "déménager": {
+    "pl": "przeprowadzać się",
+    "es": "mudarse"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "ensemble": {
+    "pl": "razem",
+    "es": "juntos"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "gérant": {
+    "pl": "zarządca",
+    "es": "gerente, encargado"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'aurais": {
+    "pl": "mieć (ja, tryb warunkowy)",
+    "es": "haber (yo, condicional)"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "l'argent": {
+    "pl": "pieniądze",
+    "es": "el dinero"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "mer": {
+    "pl": "morze",
+    "es": "mar"
+   },
+   "mois": {
+    "pl": "miesiąc",
+    "es": "mes"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "prenaient": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prend": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prendrais": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prendre": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prendront": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prenions": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prenons": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "printemps": {
+    "pl": "wiosna",
+    "es": "primavera"
+   },
+   "pris": {
+    "pl": "przechodzić na emeryturę (prendre sa retraite)",
+    "es": "jubilarse (prendre sa retraite)"
+   },
+   "prochain": {
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente"
+   },
+   "père": {
+    "pl": "ojciec, tata",
+    "es": "padre"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "retraite": {
+    "pl": "emerytura",
+    "es": "jubilación, retiro"
+   },
+   "sa": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "santé": {
+    "pl": "zdrowie",
+    "es": "salud"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "travaillait": {
+    "pl": "pracować",
+    "es": "trabajar"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "votre": {
+    "pl": "twój, wasz",
+    "es": "vuestro, su"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -535,14 +1464,78 @@
    "am retiring": "en/tts/baf6ffc95d10.m4a",
    "are retiring": "en/tts/a314f083f980.m4a",
    "is retiring": "en/tts/305c6b40d94d.m4a",
+   "She had retired before she moved to the countryside.": "en/tts/8d10493b791c.m4a",
+   "One spring I retired by the sea.": "en/tts/a1c3f675d130.m4a",
+   "My father was still working when his friends were already retiring.": "en/tts/95b2ab46a8a9.m4a",
+   "I retired last year.": "en/tts/8ab722f0cb4d.m4a",
+   "Have you retired yet?": "en/tts/629fc25a2504.m4a",
+   "He retires this year.": "en/tts/477331cdab7a.m4a",
+   "We are retiring right now.": "en/tts/ca89bb1df38c.m4a",
+   "Are you going to retire soon?": "en/tts/a3a39af3c375.m4a",
+   "They will retire in two years.": "en/tts/87fc5a5e05bd.m4a",
+   "You would retire if you had money.": "en/tts/ee087ecea4ec.m4a",
+   "I would have retired if I had been healthy.": "en/tts/4a942a910a48.m4a",
+   "I want us to retire together.": "en/tts/0c366bde682d.m4a",
+   "I did not believe he had retired so early.": "en/tts/1fe3bafff8b7.m4a",
    "His manager is going to retire next month.": "en/tts/e61c4896211a.m4a",
+   "retiring": "en/tts/f9bf28de5125.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "countryside": "en/tts/9a59235ee58e.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "early": "en/tts/553d6140d8bf.m4a",
+   "father": "en/tts/0f76ccf92f5c.m4a",
+   "friends": "en/tts/791455aa44a3.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "healthy": "en/tts/06c7ef7eac58.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
    "manager": "en/tts/99d103a6c00f.m4a",
+   "money": "en/tts/903cf8866804.m4a",
    "month": "en/tts/9ed7d9091ba2.m4a",
+   "moved": "en/tts/b4f5ca4374c1.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "next": "en/tts/7327c7e20728.m4a",
-   "to": "en/tts/85a9e6f3d8dc.m4a"
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "sea": "en/tts/b7aaca07d95c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "spring": "en/tts/8583452f037b.m4a",
+   "still": "en/tts/79e8db6a9689.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "together": "en/tts/fd63558b96ff.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "working": "en/tts/41b5816865c6.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "years": "en/tts/4f65caf24e23.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "me había jubilado": "es/tts/d21141626767.m4a",
@@ -616,16 +1609,85 @@
    "nos jubiláramos": "es/tts/ad3bd5b5d4c1.m4a",
    "os jubilarais": "es/tts/bc592918a392.m4a",
    "se jubilaran": "es/tts/535f4640f2a7.m4a",
+   "Se había jubilado antes de mudarse al campo.": "es/tts/9938df3306e1.m4a",
+   "Una primavera me jubilé junto al mar.": "es/tts/ef74a674e47b.m4a",
+   "Mi padre todavía trabajaba cuando sus amigos ya se jubilaban.": "es/tts/7e18206f5f86.m4a",
+   "El año pasado me jubilé.": "es/tts/b32ed57f6d85.m4a",
+   "¿Ya te has jubilado?": "es/tts/c7b59dea8be4.m4a",
+   "Se jubila este año.": "es/tts/2ab88a052521.m4a",
+   "Nos estamos jubilando ahora mismo.": "es/tts/f6baed87f3d4.m4a",
+   "¿Vais a jubilaros pronto?": "es/tts/ba100d1932d3.m4a",
+   "Se jubilarán dentro de dos años.": "es/tts/279f34c0e264.m4a",
+   "Te jubilarías si tuvieras dinero.": "es/tts/4feaaf6bcbcb.m4a",
+   "Me habría jubilado si hubiera estado sano.": "es/tts/8b6defefef32.m4a",
+   "Quiero que nos jubilemos juntos.": "es/tts/3be183d8aff6.m4a",
+   "No creía que se jubilara tan pronto.": "es/tts/8411f600e669.m4a",
+   "jubila": "es/tts/8ef3f86e8211.m4a",
+   "jubilaban": "es/tts/4f94ffdd1ecb.m4a",
+   "jubilado": "es/tts/8311209fce55.m4a",
+   "jubilando": "es/tts/370bf22d73d2.m4a",
+   "jubilara": "es/tts/715d63ee6c30.m4a",
+   "jubilaros": "es/tts/f90e7a177b48.m4a",
+   "jubilarán": "es/tts/d8d02e787052.m4a",
+   "jubilarías": "es/tts/63c64fe10a65.m4a",
+   "jubilemos": "es/tts/d3770895e23a.m4a",
+   "jubilé": "es/tts/d6fa8cee6c1a.m4a",
    "jubilarse": "es/tts/9e141afd5de3.m4a",
    "Su gerente va a jubilarse el mes que viene.": "es/tts/db2db93da2a6.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "amigos": "es/tts/e0f09ad5d0dc.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "años": "es/tts/9195655a0e38.m4a",
+   "campo": "es/tts/516ef2bbeaae.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dentro": "es/tts/aa317fbbbf59.m4a",
+   "dinero": "es/tts/3d39d128368b.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "estado": "es/tts/55cdd2da05b9.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
    "gerente": "es/tts/d60d6d29982d.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "junto": "es/tts/91895991dffa.m4a",
+   "juntos": "es/tts/88f1d815ecb4.m4a",
+   "mar": "es/tts/e05bf5ac56f0.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mes": "es/tts/1a17ebc4a349.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "mudarse": "es/tts/3147d69f6fd7.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "padre": "es/tts/1228651231d0.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "primavera": "es/tts/a7eb6f4c7a37.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "sano": "es/tts/3c223d638df8.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "todavía": "es/tts/97a2cf79a2a2.m4a",
+   "trabajaba": "es/tts/f7b5f75594ac.m4a",
+   "tuvieras": "es/tts/672715df8e77.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
-   "viene": "es/tts/3b9751dc0cfc.m4a"
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "viene": "es/tts/3b9751dc0cfc.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "prendre sa retraite": "fr/tts/df81d6eddad4.m4a",
@@ -697,7 +1759,101 @@
    "ait pris sa retraite": "fr/tts/3b383337d6f2.m4a",
    "ayons pris notre retraite": "fr/tts/3104d661c737.m4a",
    "ayez pris votre retraite": "fr/tts/d17a411411b3.m4a",
-   "aient pris leur retraite": "fr/tts/9d04a81d6890.m4a"
+   "aient pris leur retraite": "fr/tts/9d04a81d6890.m4a",
+   "Elle avait pris sa retraite avant de déménager à la campagne.": "fr/tts/5b50ed91d9b0.m4a",
+   "Un printemps, je pris ma retraite au bord de la mer.": "fr/tts/98e516887a35.m4a",
+   "Mon père travaillait encore quand ses amis prenaient déjà leur retraite.": "fr/tts/7c074b93fff5.m4a",
+   "L'année dernière, j'ai pris ma retraite.": "fr/tts/283a1cad4061.m4a",
+   "Est-ce que tu as déjà pris ta retraite ?": "fr/tts/637e70beb94f.m4a",
+   "Il prend sa retraite cette année.": "fr/tts/059618cb14ca.m4a",
+   "Nous prenons notre retraite en ce moment.": "fr/tts/609ba624e3ad.m4a",
+   "Vous allez prendre votre retraite bientôt ?": "fr/tts/bc08a1186dcf.m4a",
+   "Ils prendront leur retraite dans deux ans.": "fr/tts/a30046c113f7.m4a",
+   "Tu prendrais ta retraite si tu avais de l'argent.": "fr/tts/fb7371d06c3b.m4a",
+   "J'aurais pris ma retraite si j'avais été en bonne santé.": "fr/tts/7830d29ef309.m4a",
+   "Je veux que nous prenions notre retraite ensemble.": "fr/tts/390a958ffe41.m4a",
+   "Je ne croyais pas qu'il ait pris sa retraite si tôt.": "fr/tts/8d7b87a8192b.m4a",
+   "Son gérant va prendre sa retraite le mois prochain.": "fr/tts/25f66535f302.m4a",
+   "retraite": "fr/tts/77db0955e8ca.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "année": "fr/tts/d9848ba74696.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "bonne": "fr/tts/caaab6ab7b1d.m4a",
+   "bord": "fr/tts/59795f9ac89d.m4a",
+   "campagne": "fr/tts/c0eea5e5f442.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "croyais": "fr/tts/975b38231819.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "déménager": "fr/tts/6069760e9158.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "ensemble": "fr/tts/910f3681683f.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "gérant": "fr/tts/c74b4054e695.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'aurais": "fr/tts/8eecf43c5975.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mer": "fr/tts/78507549d7b4.m4a",
+   "mois": "fr/tts/0c869b3d7a67.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "prenaient": "fr/tts/ca1e2c39c9e8.m4a",
+   "prend": "fr/tts/3c00cfdf8ce5.m4a",
+   "prendrais": "fr/tts/b03bf0d5a14a.m4a",
+   "prendre": "fr/tts/2088271eddf8.m4a",
+   "prendront": "fr/tts/8ea11ac2690c.m4a",
+   "prenions": "fr/tts/9aa709d8e584.m4a",
+   "prenons": "fr/tts/71149210fdfa.m4a",
+   "printemps": "fr/tts/72fbf4997072.m4a",
+   "pris": "fr/tts/8b9ac0ce826a.m4a",
+   "prochain": "fr/tts/780408a313a4.m4a",
+   "père": "fr/tts/52e0ba7aef8b.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "santé": "fr/tts/af7c8235a78f.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "travaillait": "fr/tts/88ad07d70277.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "votre": "fr/tts/c3b4fd9440f6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

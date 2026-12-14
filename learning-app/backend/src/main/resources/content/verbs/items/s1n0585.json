@@ -409,16 +409,874 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Wy już wcześniej sprzeciwiliście się temu planowi.",
+   "en": "You had opposed that plan before.",
+   "es": "Ya os habíais opuesto a ese plan antes.",
+   "fr": "Vous vous étiez déjà opposés à ce plan avant."
+  },
+  "LIT": {
+   "pl": "I wtedy ona sprzeciwiła się zasadom.",
+   "en": "Then she opposed the rules.",
+   "es": "Entonces se opuso a las reglas.",
+   "fr": "Alors elle s'opposa aux règles."
+  },
+  "IMPF": {
+   "pl": "On zawsze sprzeciwiał się rodzicom.",
+   "en": "He was always opposing his parents.",
+   "es": "Siempre se oponía a sus padres.",
+   "fr": "Il s'opposait toujours à ses parents."
+  },
+  "PAST": {
+   "pl": "W zeszłym tygodniu sprzeciwiliśmy się tej decyzji.",
+   "en": "Last week we opposed that decision.",
+   "es": "La semana pasada nos opusimos a esa decisión.",
+   "fr": "La semaine dernière, nous nous sommes opposés à cette décision."
+  },
+  "PERF": {
+   "pl": "Czy kiedykolwiek sprzeciwiłaś się szefowi?",
+   "en": "Have you ever opposed your boss?",
+   "es": "¿Te has opuesto alguna vez a tu jefe?",
+   "fr": "Est-ce que tu t'es déjà opposée à ton patron?"
+  },
+  "PRES": {
+   "pl": "Oni zawsze sprzeciwiają się nowym pomysłom.",
+   "en": "They always oppose new ideas.",
+   "es": "Siempre se oponen a las ideas nuevas.",
+   "fr": "Ils s'opposent toujours aux nouvelles idées."
+  },
+  "CONT": {
+   "pl": "Ty właśnie sprzeciwiasz się każdemu pomysłowi.",
+   "en": "You are opposing every idea right now.",
+   "es": "Ahora mismo te estás oponiendo a cada idea.",
+   "fr": "Tu es en train de t'opposer à chaque idée."
+  },
+  "NEAR": {
+   "pl": "Zamierzam sprzeciwić się tej decyzji.",
+   "en": "I am going to oppose that decision.",
+   "es": "Voy a oponerme a esa decisión.",
+   "fr": "Je vais m'opposer à cette décision."
+  },
+  "FUT": {
+   "pl": "Oni sprzeciwią się nowym zasadom.",
+   "en": "They will oppose the new rules.",
+   "es": "Se opondrán a las nuevas reglas.",
+   "fr": "Ils s'opposeront aux nouvelles règles."
+  },
+  "COND": {
+   "pl": "My sprzeciwilibyśmy się takim cenom.",
+   "en": "We would oppose such prices.",
+   "es": "Nos opondríamos a esos precios.",
+   "fr": "Nous nous opposerions à ces prix."
+  },
+  "COND2": {
+   "pl": "Ty sprzeciwiłbyś mu, ale się bałeś.",
+   "en": "You would have opposed him, but you were afraid.",
+   "es": "Te habrías opuesto a él, pero tenías miedo.",
+   "fr": "Tu te serais opposé à lui, mais tu avais peur."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyś sprzeciwił się szefowi w tej sprawie.",
+   "en": "I want you to oppose the boss on this.",
+   "es": "Quiero que te opongas al jefe en esto.",
+   "fr": "Je veux que tu t'opposes au patron là-dessus."
+  },
+  "SUBJ2": {
+   "pl": "Zdziwiło mnie, że on sprzeciwił się tej decyzji.",
+   "en": "I was surprised that he opposed that decision.",
+   "es": "Me sorprendió que se opusiera a esa decisión.",
+   "fr": "Cela m'a surpris qu'il se soit opposé à cette décision."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "I wtedy ona sprzeciwiła się zasadom.",
+     "en": "Then she opposed the rules.",
+     "es": "Entonces se opuso a las reglas.",
+     "fr": "Alors elle s'opposa aux règles."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "I wtedy ona sprzeciwiła się zasadom.",
+     "en": "Then she opposed the rules.",
+     "es": "Entonces se opuso a las reglas.",
+     "fr": "Alors elle s'opposa aux règles."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Czy kiedykolwiek sprzeciwiłaś się szefowi?",
+     "en": "Have you ever opposed your boss?",
+     "es": "¿Te has opuesto alguna vez a tu jefe?",
+     "fr": "Est-ce que tu t'es déjà opposée à ton patron?"
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "afraid": {
+    "pl": "przestraszony, bać się",
+    "es": "asustado, tener miedo",
+    "fr": "effrayé, avoir peur"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "boss": {
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "decision": {
+    "pl": "decyzja",
+    "es": "decisión",
+    "fr": "décision"
+   },
+   "ever": {
+    "pl": "kiedykolwiek, w ogóle",
+    "es": "alguna vez, nunca",
+    "fr": "déjà, jamais"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "him": {
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "es": "idea",
+    "fr": "idée"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "es": "ideas",
+    "fr": "idées"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "oppose": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse",
+    "fr": "s'opposer"
+   },
+   "opposed": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse",
+    "fr": "s'opposer"
+   },
+   "opposing": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse",
+    "fr": "s'opposer"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres",
+    "fr": "parents"
+   },
+   "plan": {
+    "pl": "plan",
+    "es": "plan",
+    "fr": "plan"
+   },
+   "prices": {
+    "pl": "ceny",
+    "es": "precios",
+    "fr": "prix"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "rules": {
+    "pl": "zasady, reguły",
+    "es": "reglas, normas",
+    "fr": "règles"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "such": {
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "week": {
+    "pl": "tydzień",
+    "es": "semana",
+    "fr": "semaine"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alguna": {
+    "pl": "jakaś, jakakolwiek",
+    "fr": "quelque, aucune"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "decisión": {
+    "pl": "decyzja",
+    "fr": "décision"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "esos": {
+    "pl": "te (męskoosobowe)",
+    "fr": "ces, ceux-là"
+   },
+   "esto": {
+    "pl": "to",
+    "fr": "ceci, cela"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíais": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "idea": {
+    "pl": "pomysł, idea",
+    "fr": "idée"
+   },
+   "ideas": {
+    "pl": "pomysły, idee",
+    "fr": "idées"
+   },
+   "jefe": {
+    "pl": "szef, kierownik",
+    "fr": "chef, patron"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "miedo": {
+    "pl": "strach, lęk",
+    "fr": "peur"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
+   },
+   "opondrán": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opondríamos": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "oponen": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "oponerme": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opongas": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "oponiendo": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "oponía": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opuesto": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opusiera": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opusimos": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "opuso": {
+    "pl": "sprzeciwiać się",
+    "fr": "s'opposer"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "padres": {
+    "pl": "rodzice",
+    "fr": "parents"
+   },
+   "pasada": {
+    "pl": "miniona, ostatnia",
+    "fr": "dernière, passée"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "plan": {
+    "pl": "plan",
+    "fr": "plan, projet"
+   },
+   "precios": {
+    "pl": "ceny",
+    "fr": "prix"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "reglas": {
+    "pl": "zasady, reguły",
+    "fr": "règles"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sorprendió": {
+    "pl": "zaskakiwać, zaskoczyć",
+    "fr": "surprendre"
+   },
+   "sus": {
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "tenías": {
+    "pl": "mieć (ty)",
+    "fr": "avoir (tu)"
+   },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
+   "vez": {
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
+   }
+  },
+  "fr": {
+   "alors": {
+    "pl": "wtedy, wówczas",
+    "es": "entonces"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avais": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "estos, estas"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "décision": {
+    "pl": "decyzja",
+    "es": "decisión"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "est-ce": {
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
+   },
+   "idée": {
+    "pl": "pomysł, idea",
+    "es": "idea"
+   },
+   "idées": {
+    "pl": "pomysły, idee",
+    "es": "ideas"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "lui": {
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "là-dessus": {
+    "pl": "w tej sprawie, o tym",
+    "es": "en eso, al respecto"
+   },
+   "m'a": {
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "m'opposer": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelles": {
+    "pl": "wiadomości, nowości",
+    "es": "noticias"
+   },
+   "opposerions": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "opposé": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "opposée": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "opposés": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres"
+   },
+   "patron": {
+    "pl": "szef, właściciel",
+    "es": "jefe, patrón"
+   },
+   "peur": {
+    "pl": "strach, lęk",
+    "es": "miedo"
+   },
+   "plan": {
+    "pl": "plan, mapa",
+    "es": "plan, plano"
+   },
+   "prix": {
+    "pl": "cena, nagroda",
+    "es": "precio, premio"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "règles": {
+    "pl": "zasady, reguły",
+    "es": "reglas, normas"
+   },
+   "s'opposa": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "s'opposait": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "s'opposent": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "s'opposeront": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "es": "se"
+   },
+   "semaine": {
+    "pl": "tydzień",
+    "es": "semana"
+   },
+   "serais": {
+    "pl": "być (ja, tryb warunkowy)",
+    "es": "ser/estar (yo, condicional)"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
+   },
+   "soit": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "surpris": {
+    "pl": "zaskoczony",
+    "es": "sorprendido"
+   },
+   "t'es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "t'opposer": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "t'opposes": {
+    "pl": "sprzeciwiać się",
+    "es": "oponerse"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "ton": {
+    "pl": "twój",
+    "es": "tu"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étiez": {
+    "pl": "być",
+    "es": "ser, estar"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -439,7 +1297,67 @@
    "were opposing": "en/tts/9002abb0ac1d.m4a",
    "am opposing": "en/tts/84f4fdd0b6d6.m4a",
    "are opposing": "en/tts/807790c41955.m4a",
-   "is opposing": "en/tts/fa053965ca2e.m4a"
+   "is opposing": "en/tts/fa053965ca2e.m4a",
+   "You had opposed that plan before.": "en/tts/6177a771e272.m4a",
+   "Then she opposed the rules.": "en/tts/b8ae8aab2109.m4a",
+   "He was always opposing his parents.": "en/tts/e064ef2d378f.m4a",
+   "Last week we opposed that decision.": "en/tts/1e52d6eae881.m4a",
+   "Have you ever opposed your boss?": "en/tts/3ec403b46488.m4a",
+   "They always oppose new ideas.": "en/tts/a34c17d99a69.m4a",
+   "You are opposing every idea right now.": "en/tts/444eea3a2bdf.m4a",
+   "I am going to oppose that decision.": "en/tts/f83d15d0d0fa.m4a",
+   "They will oppose the new rules.": "en/tts/8fda0b370a89.m4a",
+   "We would oppose such prices.": "en/tts/6fc38a5a7a10.m4a",
+   "You would have opposed him, but you were afraid.": "en/tts/d2dc89222462.m4a",
+   "I want you to oppose the boss on this.": "en/tts/0dac5108360e.m4a",
+   "I was surprised that he opposed that decision.": "en/tts/6f820fd033c6.m4a",
+   "opposing": "en/tts/d9eca9895d45.m4a",
+   "afraid": "en/tts/10660054080d.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "decision": "en/tts/d30f5db10840.m4a",
+   "ever": "en/tts/68074ecfc292.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "idea": "en/tts/470b2aee4234.m4a",
+   "ideas": "en/tts/9efe161800ed.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "parents": "en/tts/d9e7afe0e289.m4a",
+   "plan": "en/tts/3a3aebb9afef.m4a",
+   "prices": "en/tts/a80c669293ce.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "rules": "en/tts/db6b959352f1.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "such": "en/tts/de1878e4d921.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "week": "en/tts/0fa1db67b9b1.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
   },
   "es": {
    "oponerse": "es/tts/cd2a1820b9c1.m4a",
@@ -514,7 +1432,79 @@
    "se opusiera": "es/tts/9e83516ad254.m4a",
    "nos opusiéramos": "es/tts/18a298599469.m4a",
    "os opusierais": "es/tts/0e43abb04890.m4a",
-   "se opusieran": "es/tts/74845f5ce46e.m4a"
+   "se opusieran": "es/tts/74845f5ce46e.m4a",
+   "Ya os habíais opuesto a ese plan antes.": "es/tts/d941a27e4304.m4a",
+   "Entonces se opuso a las reglas.": "es/tts/8d0cda7f2992.m4a",
+   "Siempre se oponía a sus padres.": "es/tts/cfadaf5bc332.m4a",
+   "La semana pasada nos opusimos a esa decisión.": "es/tts/f95d8af1b978.m4a",
+   "¿Te has opuesto alguna vez a tu jefe?": "es/tts/166cbd5a6bcd.m4a",
+   "Siempre se oponen a las ideas nuevas.": "es/tts/681f5f1055b6.m4a",
+   "Ahora mismo te estás oponiendo a cada idea.": "es/tts/efe7e862093b.m4a",
+   "Voy a oponerme a esa decisión.": "es/tts/360f5c955885.m4a",
+   "Se opondrán a las nuevas reglas.": "es/tts/8e926291fc18.m4a",
+   "Nos opondríamos a esos precios.": "es/tts/7f0f15d17abb.m4a",
+   "Te habrías opuesto a él, pero tenías miedo.": "es/tts/975b8a02473c.m4a",
+   "Quiero que te opongas al jefe en esto.": "es/tts/bb26d3f855a6.m4a",
+   "Me sorprendió que se opusiera a esa decisión.": "es/tts/cd8af81b7915.m4a",
+   "opondrán": "es/tts/712e65fc44e8.m4a",
+   "opondríamos": "es/tts/7c85e4931dd4.m4a",
+   "oponen": "es/tts/431e34ae3396.m4a",
+   "oponerme": "es/tts/1029429547ab.m4a",
+   "opongas": "es/tts/fb2f21061ff0.m4a",
+   "oponiendo": "es/tts/74d0fd6ce426.m4a",
+   "oponía": "es/tts/dfbbd4924e40.m4a",
+   "opuesto": "es/tts/fb7675f85efb.m4a",
+   "opusiera": "es/tts/01a35c9e2793.m4a",
+   "opusimos": "es/tts/9bd58564d30d.m4a",
+   "opuso": "es/tts/ff80d11a48ed.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "alguna": "es/tts/6a5c147d94ba.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "decisión": "es/tts/c7e97de38a08.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "esos": "es/tts/23819977446b.m4a",
+   "esto": "es/tts/e6b6dfd3d6c5.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habíais": "es/tts/baaf04df8c45.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "idea": "es/tts/081770b41fba.m4a",
+   "ideas": "es/tts/9f5d8ff8adc9.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "miedo": "es/tts/6e4a21e47583.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "padres": "es/tts/c74c3eba439a.m4a",
+   "pasada": "es/tts/51dd1acbd8de.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "plan": "es/tts/c40200b936c3.m4a",
+   "precios": "es/tts/7aaa2c011107.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "reglas": "es/tts/7a31cc9a7af7.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sorprendió": "es/tts/ac9d526b7542.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "tenías": "es/tts/bd06b0a76fef.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "s'opposer": "fr/tts/10b5b4e62dba.m4a",
@@ -583,7 +1573,82 @@
    "se soit opposé(e)": "fr/tts/e83490e2b94e.m4a",
    "nous soyons opposé(e)s": "fr/tts/19b0a3d0bab8.m4a",
    "vous soyez opposé(e)(s)": "fr/tts/2f5d622f959a.m4a",
-   "se soient opposé(e)s": "fr/tts/1a92dff91038.m4a"
+   "se soient opposé(e)s": "fr/tts/1a92dff91038.m4a",
+   "Vous vous étiez déjà opposés à ce plan avant.": "fr/tts/acad32e6558e.m4a",
+   "Alors elle s'opposa aux règles.": "fr/tts/12f6b401fa3b.m4a",
+   "Il s'opposait toujours à ses parents.": "fr/tts/61ad347e88e0.m4a",
+   "La semaine dernière, nous nous sommes opposés à cette décision.": "fr/tts/f01ec8a1174f.m4a",
+   "Est-ce que tu t'es déjà opposée à ton patron?": "fr/tts/793e0f0d3861.m4a",
+   "Ils s'opposent toujours aux nouvelles idées.": "fr/tts/85ec51b50835.m4a",
+   "Tu es en train de t'opposer à chaque idée.": "fr/tts/5adf4ccbddf7.m4a",
+   "Je vais m'opposer à cette décision.": "fr/tts/806cd95417e2.m4a",
+   "Ils s'opposeront aux nouvelles règles.": "fr/tts/9c86f2c0734a.m4a",
+   "Nous nous opposerions à ces prix.": "fr/tts/8786498c0050.m4a",
+   "Tu te serais opposé à lui, mais tu avais peur.": "fr/tts/93fcf5932697.m4a",
+   "Je veux que tu t'opposes au patron là-dessus.": "fr/tts/96669b5c4616.m4a",
+   "Cela m'a surpris qu'il se soit opposé à cette décision.": "fr/tts/5ff898e0e5c9.m4a",
+   "là-dessus": "fr/tts/da2838644b3a.m4a",
+   "m'opposer": "fr/tts/7f964cdf9c3a.m4a",
+   "opposerions": "fr/tts/319a41934c90.m4a",
+   "opposé": "fr/tts/c39a78a75adc.m4a",
+   "opposée": "fr/tts/e3a6b2e5066c.m4a",
+   "opposés": "fr/tts/4b33fe9ccfe6.m4a",
+   "t'opposer": "fr/tts/4732240f396d.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "décision": "fr/tts/985033aee07d.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "idée": "fr/tts/788aa332bbf6.m4a",
+   "idées": "fr/tts/e1f51ce0aadc.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvelles": "fr/tts/f40227ad9028.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "patron": "fr/tts/62d93773c2a2.m4a",
+   "peur": "fr/tts/43f012c4372a.m4a",
+   "plan": "fr/tts/ed49c4f34f7c.m4a",
+   "prix": "fr/tts/b1546336f359.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "règles": "fr/tts/db1b6e162991.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "semaine": "fr/tts/2844c2241eaf.m4a",
+   "serais": "fr/tts/91d3d233b5e7.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "soit": "fr/tts/4b722c5606f0.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
+   "t'es": "fr/tts/e206f18d595e.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étiez": "fr/tts/2bd088490269.m4a"
   }
  }
 }

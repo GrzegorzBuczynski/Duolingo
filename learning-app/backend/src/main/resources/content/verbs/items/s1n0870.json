@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Weszliśmy do sali, zanim zaczął się film.",
+   "en": "We had entered the room before the film started.",
+   "es": "Habíamos entrado en la sala antes de que empezara la película.",
+   "fr": "Nous étions entrés dans la salle avant le début du film."
+  },
+  "LIT": {
+   "pl": "Wtedy weszła do ciemnego zamku.",
+   "en": "Then she entered the dark castle.",
+   "es": "Entonces entró en el castillo oscuro.",
+   "fr": "Alors elle entra dans le château sombre."
+  },
+  "IMPF": {
+   "pl": "Kiedy zadzwoniłeś, wchodziłem do łazienki.",
+   "en": "When you called, I was entering the bathroom.",
+   "es": "Cuando llamaste, entraba en el baño.",
+   "fr": "Quand tu as appelé, j'entrais dans la salle de bains."
+  },
+  "PAST": {
+   "pl": "Wczoraj weszła do tego sklepu.",
+   "en": "She entered that shop yesterday.",
+   "es": "Ayer entró en esa tienda.",
+   "fr": "Hier, elle est entrée dans ce magasin."
+  },
+  "PERF": {
+   "pl": "Już wszedłem do domu.",
+   "en": "I have already entered the house.",
+   "es": "Ya he entrado en la casa.",
+   "fr": "Je suis déjà entré dans la maison."
+  },
+  "PRES": {
+   "pl": "Zawsze wchodzisz bez pukania.",
+   "en": "You always enter without knocking.",
+   "es": "Siempre entras sin llamar.",
+   "fr": "Tu entres toujours sans frapper."
+  },
+  "CONT": {
+   "pl": "My właśnie wchodzimy do muzeum.",
+   "en": "We are entering the museum now.",
+   "es": "Estamos entrando en el museo ahora.",
+   "fr": "Nous sommes en train d'entrer dans le musée."
+  },
+  "NEAR": {
+   "pl": "Wy zaraz wejdziecie do tego budynku.",
+   "en": "You are going to enter that building soon.",
+   "es": "Vosotros vais a entrar en ese edificio pronto.",
+   "fr": "Vous allez entrer dans ce bâtiment bientôt."
+  },
+  "FUT": {
+   "pl": "Oni wejdą do biura o dziewiątej.",
+   "en": "They will enter the office at nine.",
+   "es": "Entrarán en la oficina a las nueve.",
+   "fr": "Ils entreront dans le bureau à neuf heures."
+  },
+  "COND": {
+   "pl": "Wszedłbym, ale drzwi są zamknięte.",
+   "en": "I would enter, but the door is closed.",
+   "es": "Entraría, pero la puerta está cerrada.",
+   "fr": "J'entrerais, mais la porte est fermée."
+  },
+  "COND2": {
+   "pl": "Wszedłbyś, gdybyś miał klucz.",
+   "en": "You would have entered if you had had a key.",
+   "es": "Habrías entrado si hubieras tenido llave.",
+   "fr": "Tu serais entré si tu avais eu une clé."
+  },
+  "SUBJ": {
+   "pl": "Ważne, żebyście weszli wcześniej.",
+   "en": "It is important that you enter earlier.",
+   "es": "Es importante que entréis antes.",
+   "fr": "Il est important que vous entriez avant."
+  },
+  "SUBJ2": {
+   "pl": "Nie wierzyłem, że wy weszliście do jaskini.",
+   "en": "I did not believe that you had entered the cave.",
+   "es": "No creía que entrarais en la cueva.",
+   "fr": "Je ne croyais pas que vous soyez entrés dans la grotte."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Wtedy weszła do ciemnego zamku.",
+     "en": "Then she entered the dark castle.",
+     "es": "Entonces entró en el castillo oscuro.",
+     "fr": "Alors elle entra dans le château sombre."
+    },
     {
      "en": "She entered the calm water and swam directly towards the horizon.",
      "pl": "Weszła do spokojnej wody i popłynęła bezpośrednio ku horyzontowi.",
@@ -430,12 +515,6 @@
      "pl": "Wchodziła do niego wielka wrona, brała jedzenie i pustoszyła wszystko wokół.",
      "es": "Una gran corneja entraba allí, cogía la comida y devastaba todo alrededor.",
      "fr": "Une grosse corneille y entrait, prenait la nourriture et dévastait tout autour."
-    },
-    {
-     "en": "The heat from outside entered the house and did not let anybody sleep.",
-     "pl": "Gorąco z zewnątrz dostawało się do domu i nie dawało nikomu spać.",
-     "es": "El calor del exterior entraba en la casa y no dejaba dormir a nadie.",
-     "fr": "La chaleur de l'extérieur entrait dans la maison et ne laissait personne dormir."
     }
    ],
    "PRES": [
@@ -453,89 +532,182 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Wtedy weszła do ciemnego zamku.",
+     "en": "Then she entered the dark castle.",
+     "es": "Entonces entró en el castillo oscuro.",
+     "fr": "Alors elle entra dans le château sombre."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Już wszedłem do domu.",
+     "en": "I have already entered the house.",
+     "es": "Ya he entrado en la casa.",
+     "fr": "Je suis déjà entré dans la maison."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
-   "anybody": {
-    "pl": "kogokolwiek",
-    "es": "a nadie",
-    "fr": "personne"
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "around": {
-    "pl": "wokół",
-    "es": "alrededor",
-    "fr": "autour de"
+    "pl": "wokół, po",
+    "es": "por, alrededor de",
+    "fr": "autour de, dans"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "bathroom": {
+    "pl": "łazienka",
+    "es": "baño",
+    "fr": "salle de bain"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believe": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
+   },
+   "building": {
+    "pl": "budynek, gmach",
+    "es": "edificio",
+    "fr": "bâtiment, immeuble"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
    },
    "café": {
     "pl": "kawiarnia",
-    "es": "café",
+    "es": "cafetería",
     "fr": "café"
+   },
+   "called": {
+    "pl": "wołać, dzwonić, nazywać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "calm": {
     "pl": "spokojny",
-    "es": "tranquilo",
-    "fr": "calme"
+    "es": "tranquilo, calmado",
+    "fr": "calme, tranquille"
+   },
+   "castle": {
+    "pl": "zamek",
+    "es": "castillo",
+    "fr": "château"
+   },
+   "cave": {
+    "pl": "jaskinia, grota",
+    "es": "cueva",
+    "fr": "grotte"
+   },
+   "closed": {
+    "pl": "zamknięty",
+    "es": "cerrado",
+    "fr": "fermé"
    },
    "crow": {
     "pl": "wrona",
     "es": "corneja",
     "fr": "corneille"
    },
+   "dark": {
+    "pl": "ciemny, ciemna",
+    "es": "oscuro, oscura",
+    "fr": "sombre, foncé"
+   },
    "devastated": {
-    "pl": "zdewastowany",
-    "es": "devastado",
-    "fr": "dévasté"
+    "pl": "devastować, pustoszyć, niszczyć",
+    "es": "devastar, arrasar",
+    "fr": "dévaster, ravager"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "directly": {
     "pl": "bezpośrednio",
     "es": "directamente",
     "fr": "directement"
    },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
+   "earlier": {
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
+   },
    "enter": {
-    "pl": "wejść do",
+    "pl": "wchodzić",
     "es": "entrar",
-    "fr": "entrer dans"
+    "fr": "entrer"
    },
    "entered": {
-    "pl": "wszedł",
-    "es": "entró",
-    "fr": "est entrée dans"
+    "pl": "wchodzić",
+    "es": "entrar",
+    "fr": "entrer"
+   },
+   "entering": {
+    "pl": "wchodzić",
+    "es": "entrar",
+    "fr": "entrer"
    },
    "enters": {
-    "pl": "wchodzi",
-    "es": "entra",
-    "fr": "il entre"
+    "pl": "wchodzić",
+    "es": "entrar",
+    "fr": "entrer"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "everything": {
@@ -543,25 +715,35 @@
     "es": "todo",
     "fr": "tout"
    },
+   "film": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
+   },
    "food": {
-    "pl": "jedzenie",
+    "pl": "jedzenie, pożywienie",
     "es": "comida",
     "fr": "nourriture"
    },
-   "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
-   },
-   "heat": {
-    "pl": "upał",
-    "es": "calor",
-    "fr": "chaleur"
    },
    "horizon": {
     "pl": "horyzont",
@@ -573,25 +755,60 @@
     "es": "casa",
     "fr": "maison"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
-   "let": {
-    "pl": "pozwoliła",
-    "es": "dejar",
-    "fr": "laisser"
+   "key": {
+    "pl": "klucz",
+    "es": "llave",
+    "fr": "clé"
+   },
+   "knocking": {
+    "pl": "pukać, zapukać",
+    "es": "llamar, golpear",
+    "fr": "frapper, toquer"
    },
    "midday": {
     "pl": "południe",
     "es": "mediodía",
     "fr": "midi"
+   },
+   "museum": {
+    "pl": "muzeum",
+    "es": "museo",
+    "fr": "musée"
+   },
+   "nine": {
+    "pl": "dziewięć",
+    "es": "nueve",
+    "fr": "neuf"
    },
    "noisily": {
     "pl": "hałaśliwie",
@@ -603,15 +820,20 @@
     "es": "no",
     "fr": "ne... pas"
    },
-   "outside": {
-    "pl": "na zewnątrz",
-    "es": "afuera",
-    "fr": "dehors"
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "office": {
+    "pl": "biuro",
+    "es": "oficina",
+    "fr": "bureau"
    },
    "people": {
-    "pl": "ludzie",
-    "es": "la gente",
-    "fr": "gens"
+    "pl": "ludzie, osoby",
+    "es": "gente, personas",
+    "fr": "gens, personnes"
    },
    "pretty": {
     "pl": "ładny",
@@ -623,79 +845,683 @@
     "es": "pub",
     "fr": "un pub"
    },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
-   "sleep": {
-    "pl": "spać",
-    "es": "dormir",
-    "fr": "dormir"
+   "shop": {
+    "pl": "sklep",
+    "es": "tienda",
+    "fr": "boutique, magasin"
    },
    "small": {
     "pl": "mały",
     "es": "pequeño",
     "fr": "petit"
    },
+   "soon": {
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
    "swam": {
-    "pl": "popłynęła",
-    "es": "nadó",
-    "fr": "a nagé"
+    "pl": "pływać, popływać",
+    "es": "nadar",
+    "fr": "nager"
    },
    "talking": {
-    "pl": "rozmawiając",
-    "es": "hablando",
-    "fr": "parlant"
+    "pl": "rozmawiać, mówić",
+    "es": "hablar",
+    "fr": "parler"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "thomas": {
     "pl": "Thomas (imię)",
     "es": "Thomas (nombre)",
     "fr": "Thomas (prénom)"
    },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
    "took": {
-    "pl": "wziął",
-    "es": "tomó",
-    "fr": "a pris"
+    "pl": "brać, wziąć",
+    "es": "tomar, coger",
+    "fr": "prendre"
    },
    "towards": {
-    "pl": "w stronę",
+    "pl": "w stronę, ku",
     "es": "hacia",
     "fr": "vers"
    },
    "village": {
-    "pl": "wioska",
-    "es": "pueblo",
+    "pl": "wieś, miejscowość",
+    "es": "pueblo, aldea",
     "fr": "village"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "water": {
     "pl": "woda",
     "es": "agua",
     "fr": "eau"
    },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "where": {
     "pl": "gdzie",
-    "es": "donde",
+    "es": "dónde",
     "fr": "où"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "baño": {
+    "pl": "kąpiel, łazienka",
+    "fr": "bain, salle de bain"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "castillo": {
+    "pl": "zamek",
+    "fr": "château"
+   },
+   "cerrada": {
+    "pl": "zamknięta",
+    "fr": "fermée"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "cueva": {
+    "pl": "jaskinia",
+    "fr": "grotte"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "edificio": {
+    "pl": "budynek, gmach",
+    "fr": "bâtiment, immeuble"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezara": {
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "entraba": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entrado": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entrando": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entrar": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entrarais": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entrarán": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entraría": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entras": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entréis": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "entró": {
+    "pl": "wchodzić",
+    "fr": "entrer"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llamar": {
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
+   },
+   "llamaste": {
+    "pl": "wołać, dzwonić",
+    "fr": "appeler, téléphoner"
+   },
+   "llave": {
+    "pl": "klucz",
+    "fr": "clé"
+   },
+   "museo": {
+    "pl": "muzeum",
+    "fr": "musée"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nueve": {
+    "pl": "dziewięć",
+    "fr": "neuf"
+   },
+   "oficina": {
+    "pl": "biuro",
+    "fr": "bureau"
+   },
+   "oscuro": {
+    "pl": "ciemny",
+    "fr": "sombre, foncé"
+   },
+   "película": {
+    "pl": "film",
+    "fr": "film"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pronto": {
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "sala": {
+    "pl": "sala, pokój",
+    "fr": "salle, salon"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
+   },
+   "tienda": {
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   }
+  },
+  "fr": {
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "alors": {
+    "pl": "wtedy, wówczas",
+    "es": "entonces"
+   },
+   "appelé": {
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "avais": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bains": {
+    "pl": "kąpiel",
+    "es": "baño"
+   },
+   "bientôt": {
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
+   },
+   "bureau": {
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
+   },
+   "bâtiment": {
+    "pl": "budynek",
+    "es": "edificio"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "château": {
+    "pl": "zamek",
+    "es": "castillo"
+   },
+   "clé": {
+    "pl": "klucz",
+    "es": "llave, clave"
+   },
+   "croyais": {
+    "pl": "wierzyć, myśleć",
+    "es": "creer"
+   },
+   "d'entrer": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio, comienzo"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "entra": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entrer": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entreront": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entres": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entriez": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entré": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entrée": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "entrés": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
+   "fermée": {
+    "pl": "zamknięta",
+    "es": "cerrada"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "frapper": {
+    "pl": "pukać, bić",
+    "es": "llamar, golpear"
+   },
+   "grotte": {
+    "pl": "jaskinia",
+    "es": "cueva"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "j'entrais": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "j'entrerais": {
+    "pl": "wchodzić",
+    "es": "entrar"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "musée": {
+    "pl": "muzeum",
+    "es": "museo"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "neuf": {
+    "pl": "dziewięć; nowy",
+    "es": "nueve; nuevo"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "porte": {
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "salle": {
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "serais": {
+    "pl": "być (ja, tryb warunkowy)",
+    "es": "ser/estar (yo, condicional)"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sombre": {
+    "pl": "ciemny, posępny",
+    "es": "oscuro, sombrío"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "soyez": {
+    "pl": "być (wy, tryb łączący)",
+    "es": "ser/estar (ustedes, subjuntivo)"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -703,7 +1529,6 @@
    "had entered": "en/tts/48e9d498ece5.m4a",
    "have entered": "en/tts/401676e8d86d.m4a",
    "has entered": "en/tts/556189d3e929.m4a",
-   "enter": "en/tts/84dc680c2f31.m4a",
    "am going to enter": "en/tts/6cab05c34a20.m4a",
    "are going to enter": "en/tts/4a277c1ddb2a.m4a",
    "is going to enter": "en/tts/547171cf4937.m4a",
@@ -715,60 +1540,125 @@
    "am entering": "en/tts/63f8c034d099.m4a",
    "are entering": "en/tts/1223f187e54e.m4a",
    "is entering": "en/tts/647f81745fd5.m4a",
+   "We had entered the room before the film started.": "en/tts/0edac0afcbeb.m4a",
+   "Then she entered the dark castle.": "en/tts/90fb5cee024c.m4a",
+   "When you called, I was entering the bathroom.": "en/tts/3188dfad1f5b.m4a",
+   "She entered that shop yesterday.": "en/tts/63a7f86c2b8b.m4a",
+   "I have already entered the house.": "en/tts/f61907e77548.m4a",
+   "You always enter without knocking.": "en/tts/17242837692f.m4a",
+   "We are entering the museum now.": "en/tts/03f5b50c125f.m4a",
+   "You are going to enter that building soon.": "en/tts/6080bbb05ecd.m4a",
+   "They will enter the office at nine.": "en/tts/59e9e024941b.m4a",
+   "I would enter, but the door is closed.": "en/tts/9de02ac1356f.m4a",
+   "You would have entered if you had had a key.": "en/tts/88ae9d46198d.m4a",
+   "It is important that you enter earlier.": "en/tts/8f32e7bbf94c.m4a",
+   "I did not believe that you had entered the cave.": "en/tts/0095464b36bc.m4a",
    "She entered the calm water and swam directly towards the horizon.": "en/tts/3691689faf87.m4a",
    "A big crow entered it, took the food and devastated everything around.": "en/tts/578fff675292.m4a",
-   "The heat from outside entered the house and did not let anybody sleep.": "en/tts/0a045cf6ee82.m4a",
    "Thomas enters a small café.": "en/tts/ed139a72c554.m4a",
    "At midday, they enter a small and pretty village.": "en/tts/71064a9de9a5.m4a",
    "crow": "en/tts/7520730ec462.m4a",
    "devastated": "en/tts/7ffa5a0beb84.m4a",
    "directly": "en/tts/6a862dac8366.m4a",
-   "heat": "en/tts/32d7e84a516f.m4a",
-   "horizon": "en/tts/131a74003244.m4a",
    "midday": "en/tts/0d663770d7e2.m4a",
    "entered": "en/tts/42deb0ff0041.m4a",
+   "enter": "en/tts/84dc680c2f31.m4a",
    "enters": "en/tts/825e18ff28a4.m4a",
    "In the evening, he entered a pub where people were talking noisily.": "en/tts/b490702c3bd2.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
-   "anybody": "en/tts/16b475954d88.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "around": "en/tts/f7e61ff6b9d6.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "bathroom": "en/tts/146a946ca92c.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "building": "en/tts/b9fdeead0635.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
    "café": "en/tts/79f450e54966.m4a",
+   "called": "en/tts/e1137837b3e2.m4a",
    "calm": "en/tts/7d827cb2dceb.m4a",
+   "castle": "en/tts/4d0c63878619.m4a",
+   "cave": "en/tts/fbe28bc38bd3.m4a",
+   "closed": "en/tts/9d0ce6d38dcf.m4a",
+   "dark": "en/tts/3351b7f40a49.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "entering": "en/tts/b1f45dc812d3.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "everything": "en/tts/55db578ae716.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
    "food": "en/tts/8382fa6d7743.m4a",
-   "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "horizon": "en/tts/131a74003244.m4a",
    "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
-   "let": "en/tts/ff63da72534c.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "knocking": "en/tts/74a0f6baf650.m4a",
+   "museum": "en/tts/15b34020b9de.m4a",
+   "nine": "en/tts/e979925a008c.m4a",
    "noisily": "en/tts/80abd679370b.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
-   "outside": "en/tts/e16153706e7d.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "office": "en/tts/9d27b28e7807.m4a",
    "people": "en/tts/4da335980063.m4a",
    "pretty": "en/tts/0ca3563c6b41.m4a",
    "pub": "en/tts/77b538608071.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
-   "sleep": "en/tts/912ffa493884.m4a",
+   "shop": "en/tts/b2d853748d65.m4a",
    "small": "en/tts/4f1624312440.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
    "swam": "en/tts/146d6f592ef3.m4a",
    "talking": "en/tts/7120372a701b.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "thomas": "en/tts/15e90b3fb410.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
    "took": "en/tts/9e6aa5d43b20.m4a",
    "towards": "en/tts/33c0afd083e2.m4a",
    "village": "en/tts/4ec88fa658e7.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "water": "en/tts/7508ef12b723.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
    "were": "en/tts/73035781558e.m4a",
-   "where": "en/tts/1a134c4da651.m4a"
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "where": "en/tts/1a134c4da651.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
+   "Habíamos entrado en la sala antes de que empezara la película.": "es/tts/171559ceaacb.m4a",
+   "Entonces entró en el castillo oscuro.": "es/tts/63d612a7655c.m4a",
+   "Cuando llamaste, entraba en el baño.": "es/tts/2115ea657bb7.m4a",
+   "Ayer entró en esa tienda.": "es/tts/93cb6fd143c1.m4a",
+   "Ya he entrado en la casa.": "es/tts/9325925e5c5f.m4a",
+   "Siempre entras sin llamar.": "es/tts/de4dde4d606a.m4a",
+   "Estamos entrando en el museo ahora.": "es/tts/05882bfc9423.m4a",
+   "Vosotros vais a entrar en ese edificio pronto.": "es/tts/c2bc0ce94b21.m4a",
+   "Entrarán en la oficina a las nueve.": "es/tts/9f9b9cc43091.m4a",
+   "Entraría, pero la puerta está cerrada.": "es/tts/a1b01364f7f0.m4a",
+   "Habrías entrado si hubieras tenido llave.": "es/tts/aa10763a2996.m4a",
+   "Es importante que entréis antes.": "es/tts/007d15c37f55.m4a",
+   "No creía que entrarais en la cueva.": "es/tts/5c5edd7016e6.m4a",
    "entrar": "es/tts/1287aa022779.m4a",
    "había entrado": "es/tts/8c56677717b4.m4a",
    "habías entrado": "es/tts/b5c23e52bf7b.m4a",
@@ -834,9 +1724,78 @@
    "entraras": "es/tts/6d58702e3d55.m4a",
    "entráramos": "es/tts/82349d310f94.m4a",
    "entrarais": "es/tts/0dba8225301a.m4a",
-   "entraran": "es/tts/2d3b0ea6d3a2.m4a"
+   "entraran": "es/tts/2d3b0ea6d3a2.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "baño": "es/tts/f5c2e7a8dc7f.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "castillo": "es/tts/6610151a5410.m4a",
+   "cerrada": "es/tts/f391e231f654.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "cueva": "es/tts/715a57e8ecf7.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "edificio": "es/tts/738d2e7a5ad3.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "empezara": "es/tts/e3b230fed9a9.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "entrado": "es/tts/1bb7e50972f3.m4a",
+   "entrando": "es/tts/c17d071dcd01.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llamar": "es/tts/d8a5acd10d69.m4a",
+   "llamaste": "es/tts/4bac7250e49a.m4a",
+   "llave": "es/tts/5837dfb7de55.m4a",
+   "museo": "es/tts/38613cab527e.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nueve": "es/tts/a8ee591777c4.m4a",
+   "oficina": "es/tts/b3bdbdd3f546.m4a",
+   "oscuro": "es/tts/3fc71f54c1ef.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "sala": "es/tts/742e51fcb92a.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "tienda": "es/tts/a19b1f5ebaec.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
+   "Nous étions entrés dans la salle avant le début du film.": "fr/tts/638df0a6300d.m4a",
+   "Alors elle entra dans le château sombre.": "fr/tts/4a4461291aa6.m4a",
+   "Quand tu as appelé, j'entrais dans la salle de bains.": "fr/tts/f61c3dfa152c.m4a",
+   "Hier, elle est entrée dans ce magasin.": "fr/tts/97903b66ffe4.m4a",
+   "Je suis déjà entré dans la maison.": "fr/tts/028cedc4f372.m4a",
+   "Tu entres toujours sans frapper.": "fr/tts/651ddcaff0b7.m4a",
+   "Nous sommes en train d'entrer dans le musée.": "fr/tts/43b55163a456.m4a",
+   "Vous allez entrer dans ce bâtiment bientôt.": "fr/tts/808468c445fe.m4a",
+   "Ils entreront dans le bureau à neuf heures.": "fr/tts/e7da2fd76ea1.m4a",
+   "J'entrerais, mais la porte est fermée.": "fr/tts/28e35bc5670c.m4a",
+   "Tu serais entré si tu avais eu une clé.": "fr/tts/c607fb031206.m4a",
+   "Il est important que vous entriez avant.": "fr/tts/011103322779.m4a",
+   "Je ne croyais pas que vous soyez entrés dans la grotte.": "fr/tts/d7ea0369a37e.m4a",
+   "bains": "fr/tts/17e711340ae4.m4a",
+   "j'entrais": "fr/tts/920113e792af.m4a",
+   "j'entrerais": "fr/tts/8de37fde2c6a.m4a",
    "entrer": "fr/tts/6b0ee53737cc.m4a",
    "étais entré(e)": "fr/tts/a9cab58667df.m4a",
    "était entré(e)": "fr/tts/d960668985c9.m4a",
@@ -897,7 +1856,71 @@
    "soit entré(e)": "fr/tts/1d4a24423512.m4a",
    "soyons entré(e)s": "fr/tts/1cbe343e807c.m4a",
    "soyez entré(e)(s)": "fr/tts/d7ebf53b61b1.m4a",
-   "soient entré(e)s": "fr/tts/7bc727a4f3c2.m4a"
+   "soient entré(e)s": "fr/tts/7bc727a4f3c2.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "appelé": "fr/tts/346d4631be26.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "bâtiment": "fr/tts/f8dbde728d42.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
+   "clé": "fr/tts/3a23e600ad80.m4a",
+   "croyais": "fr/tts/975b38231819.m4a",
+   "d'entrer": "fr/tts/af081ac9f9da.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "entré": "fr/tts/967a029b95c2.m4a",
+   "entrée": "fr/tts/4e4ea8ce9cb7.m4a",
+   "entrés": "fr/tts/6d9ab3e66d93.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "fermée": "fr/tts/f9a6db4c5619.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "frapper": "fr/tts/0fa032cda889.m4a",
+   "grotte": "fr/tts/a3c44d3a0888.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "musée": "fr/tts/6fdac873f914.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "neuf": "fr/tts/597b28a8a542.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "serais": "fr/tts/91d3d233b5e7.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sombre": "fr/tts/f0a8e90843f3.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "soyez": "fr/tts/7d708ad4a3a6.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a"
   }
  }
 }

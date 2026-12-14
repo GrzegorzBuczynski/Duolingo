@@ -422,6 +422,12 @@
    "es": "Pinté el viejo puente todo el día.",
    "fr": "Je peignis le vieux pont toute la journée."
   },
+  "IMPF": {
+   "pl": "Kiedy wszedł, malowaliśmy kuchnię.",
+   "en": "When he came in, we were painting the kitchen.",
+   "es": "Cuando entró, pintábamos la cocina.",
+   "fr": "Quand il est entré, nous peignions la cuisine."
+  },
   "PAST": {
    "pl": "Wczoraj pomalował ścianę.",
    "en": "He painted the wall yesterday.",
@@ -465,7 +471,7 @@
    "fr": "Nous peindrions la maison en blanc."
   },
   "COND2": {
-   "pl": "Pomalowaliby ławkę.",
+   "pl": "Wczoraj pomalowaliby ławkę.",
    "en": "They would have painted the bench.",
    "es": "Habrían pintado el banco.",
    "fr": "Ils auraient peint le banc."
@@ -475,6 +481,12 @@
    "en": "I want you to paint the fence.",
    "es": "Quiero que pintéis la valla.",
    "fr": "Je veux que vous peigniez la clôture."
+  },
+  "SUBJ2": {
+   "pl": "Wątpiłem, czy on namalował ten obraz.",
+   "en": "I doubted that he had painted that picture.",
+   "es": "Dudaba que pintara ese cuadro.",
+   "fr": "Je doutais qu'il ait peint ce tableau."
   }
  },
  "more": {
@@ -534,14 +546,14 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -554,29 +566,34 @@
     "fr": "Anita (prénom)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "beautiful": {
-    "pl": "piękny",
-    "es": "bonito",
-    "fr": "beau"
+    "pl": "piękny, ładny",
+    "es": "hermoso, bonito",
+    "fr": "beau, magnifique"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bench": {
     "pl": "ławka",
-    "es": "banco",
+    "es": "banco, escaño",
     "fr": "banc"
    },
    "bridge": {
-    "pl": "moście",
+    "pl": "most",
     "es": "puente",
     "fr": "pont"
+   },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "day": {
     "pl": "dzień",
@@ -588,15 +605,20 @@
     "es": "puerta",
     "fr": "porte"
    },
+   "doubted": {
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
+   },
    "every": {
     "pl": "każdy",
     "es": "cada",
     "fr": "chaque"
    },
    "fence": {
-    "pl": "płot",
-    "es": "valla",
-    "fr": "clôture"
+    "pl": "płot, ogrodzenie",
+    "es": "valla, cerca",
+    "fr": "clôture, barrière"
    },
    "flower": {
     "pl": "kwiat",
@@ -604,34 +626,34 @@
     "fr": "fleur"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandma": {
     "pl": "babcia",
     "es": "abuela",
-    "fr": "grand-mère"
+    "fr": "mamie, grand-mère"
    },
    "grandpa": {
     "pl": "dziadek",
     "es": "abuelo",
-    "fr": "grand-père"
+    "fr": "papi, grand-père"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -648,55 +670,70 @@
     "es": "yo",
     "fr": "je"
    },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "paint": {
-    "pl": "farba",
-    "es": "pintura",
-    "fr": "peinture"
+    "pl": "malować",
+    "es": "pintar",
+    "fr": "peindre"
    },
    "painted": {
-    "pl": "namalowany (painted with – namalowany z)",
-    "es": "pintado (painted with – pintado con)",
-    "fr": "peint (painted with – peint avec)"
+    "pl": "malować",
+    "es": "pintar",
+    "fr": "peindre"
    },
    "painting": {
-    "pl": "obraz",
-    "es": "cuadro",
-    "fr": "tableau"
+    "pl": "malować",
+    "es": "pintar",
+    "fr": "peindre"
    },
    "paints": {
-    "pl": "maluje",
-    "es": "pinta",
-    "fr": "peint"
+    "pl": "malować",
+    "es": "pintar",
+    "fr": "peindre"
    },
    "picture": {
-    "pl": "obrazek",
-    "es": "cuadro",
-    "fr": "image"
+    "pl": "obraz, zdjęcie",
+    "es": "cuadro, foto",
+    "fr": "image, photo"
+   },
+   "pictures": {
+    "pl": "obrazy, obrazki",
+    "es": "cuadros, imágenes",
+    "fr": "images, tableaux"
    },
    "rain": {
     "pl": "deszcz",
@@ -704,9 +741,9 @@
     "fr": "pluie"
    },
    "room": {
-    "pl": "pokój",
-    "es": "habitación",
-    "fr": "chambre"
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
    },
    "she": {
     "pl": "ona",
@@ -714,39 +751,44 @@
     "fr": "elle"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "wall": {
-    "pl": "mur",
-    "es": "pared",
+    "pl": "ściana, mur",
+    "es": "pared, muro",
     "fr": "mur"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -758,20 +800,30 @@
     "es": "semana",
     "fr": "semaine"
    },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
    "white": {
     "pl": "biały",
     "es": "blanco",
     "fr": "blanc"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -779,15 +831,15 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abuela": {
     "pl": "babcia",
@@ -802,16 +854,16 @@
     "fr": "Anita (prénom)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "banco": {
-    "pl": "bank",
-    "fr": "banque"
+    "pl": "ławka, bank",
+    "fr": "banc, banque"
    },
    "blanco": {
     "pl": "biały",
@@ -825,6 +877,10 @@
     "pl": "dom",
     "fr": "maison"
    },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
    "cuadro": {
     "pl": "obraz",
     "fr": "tableau"
@@ -833,29 +889,49 @@
     "pl": "obrazy",
     "fr": "tableaux"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
+   },
+   "dudaba": {
+    "pl": "wątpić",
+    "fr": "douter"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "empezara": {
-    "pl": "empezar – zaczął się (tryb łączący)",
-    "fr": "empezar – commence (subjonctif)"
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
+   },
+   "entró": {
+    "pl": "wchodzić, wejść",
+    "fr": "entrer"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "flor": {
     "pl": "kwiat",
@@ -866,24 +942,24 @@
     "fr": "chambre"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "imagen": {
-    "pl": "obraz",
+    "pl": "obraz, wizerunek, zdjęcie",
     "fr": "image"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "llover": {
     "pl": "padać (o deszczu)",
@@ -894,15 +970,15 @@
     "fr": "mère"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "nuestra": {
     "pl": "nasza",
-    "fr": "notre (féminin)"
+    "fr": "notre"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pared": {
@@ -910,20 +986,56 @@
     "fr": "mur"
    },
    "pinta": {
-    "pl": "maluje",
-    "fr": "peint"
+    "pl": "malować",
+    "fr": "peindre"
    },
    "pintado": {
-    "pl": "namalowany",
-    "fr": "peint"
+    "pl": "malować",
+    "fr": "peindre"
    },
    "pintando": {
-    "pl": "malując (gerundium)",
-    "fr": "peignant (gérondif)"
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintar": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintara": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintará": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintaríamos": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pinto": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintábamos": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pinté": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintéis": {
+    "pl": "malować",
+    "fr": "peindre"
+   },
+   "pintó": {
+    "pl": "malować",
+    "fr": "peindre"
    },
    "preciosa": {
-    "pl": "cenna",
-    "fr": "précieuse"
+    "pl": "piękny, przepiękny",
+    "fr": "magnifique, superbe"
    },
    "puente": {
     "pl": "most",
@@ -934,98 +1046,122 @@
     "fr": "porte"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "semana": {
     "pl": "tydzień",
     "fr": "semaine"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "valla": {
-    "pl": "płot",
-    "fr": "clôture"
+    "pl": "płot, ogrodzenie",
+    "fr": "clôture, barrière"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "viejo": {
-    "pl": "stary",
-    "fr": "vieux"
+    "pl": "stary, wiekowy",
+    "fr": "vieux, vieil"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "auraient": {
-    "pl": "tryb warunkowy (avoir)",
-    "es": "condicional (avoir)"
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "banc": {
     "pl": "ławka",
-    "es": "banco (asiento)"
+    "es": "banco, asiento"
    },
    "blanc": {
     "pl": "biały",
     "es": "blanco"
    },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
    "chambre": {
-    "pl": "pokój",
-    "es": "habitación"
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
    },
    "chaque": {
     "pl": "każdy",
     "es": "cada"
    },
    "clôture": {
-    "pl": "płot",
-    "es": "valla"
+    "pl": "płot, ogrodzenie",
+    "es": "valla, cerca"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
    },
    "d'anita": {
     "pl": "Anity (d' + Anita)",
     "es": "de Anita (d' + Anita)"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
    },
    "déjà": {
     "pl": "już",
@@ -1036,8 +1172,20 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "entré": {
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "fleur": {
     "pl": "kwiat",
@@ -1064,7 +1212,7 @@
     "es": "ellos"
    },
    "image": {
-    "pl": "obrazek",
+    "pl": "obraz, wizerunek",
     "es": "imagen"
    },
    "je": {
@@ -1072,35 +1220,39 @@
     "es": "yo"
    },
    "jolie": {
-    "pl": "ładna",
-    "es": "bonita"
+    "pl": "ładna, piękna",
+    "es": "bonita, linda"
    },
    "journée": {
-    "pl": "dzień",
-    "es": "día (entero)"
+    "pl": "dzień, doba",
+    "es": "día, jornada"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "maison": {
-    "pl": "dom",
+    "pl": "dom, domostwo",
     "es": "casa"
    },
+   "mette": {
+    "pl": "zaczynać (się), wkładać",
+    "es": "empezar (se), poner"
+   },
    "mur": {
-    "pl": "ściana",
-    "es": "pared"
+    "pl": "mur, ściana",
+    "es": "muro, pared"
    },
    "mère": {
-    "pl": "matka",
+    "pl": "matka, mama",
     "es": "madre"
    },
    "notre": {
@@ -1111,16 +1263,40 @@
     "pl": "my",
     "es": "nosotros"
    },
+   "peigniez": {
+    "pl": "malować",
+    "es": "pintar"
+   },
+   "peignions": {
+    "pl": "malować",
+    "es": "pintar"
+   },
+   "peignis": {
+    "pl": "malować",
+    "es": "pintar"
+   },
+   "peindra": {
+    "pl": "malować",
+    "es": "pintar"
+   },
    "peindre": {
     "pl": "malować",
     "es": "pintar"
    },
+   "peindrions": {
+    "pl": "malować",
+    "es": "pintar"
+   },
+   "peins": {
+    "pl": "malować",
+    "es": "pintar"
+   },
    "peint": {
-    "pl": "maluje",
-    "es": "pinta"
+    "pl": "malować",
+    "es": "pintar"
    },
    "pleuvoir": {
-    "pl": "padać (deszcz)",
+    "pl": "padać (o deszczu)",
     "es": "llover"
    },
    "pont": {
@@ -1128,27 +1304,31 @@
     "es": "puente"
    },
    "porte": {
-    "pl": "drzwi",
-    "es": "puerta"
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'il": {
     "pl": "że on",
     "es": "que él"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
    "semaine": {
@@ -1156,44 +1336,52 @@
     "es": "semana"
    },
    "tableau": {
-    "pl": "obraz",
-    "es": "cuadro"
+    "pl": "obraz, tablica",
+    "es": "cuadro, pizarra"
    },
    "tableaux": {
-    "pl": "obrazy",
+    "pl": "obrazy, tablice",
     "es": "cuadros"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vieux": {
     "pl": "stary",
-    "es": "viejo"
+    "es": "viejo, antiguo"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1217,16 +1405,9 @@
    "am painting": "en/tts/6f75c3554fc9.m4a",
    "are painting": "en/tts/e9165a62d138.m4a",
    "is painting": "en/tts/5d6aaf6b2a2f.m4a",
-   "Then grandpa paints a picture of Anita.": "en/tts/fc64a2232b78.m4a",
-   "anita": "en/tts/155606b272c9.m4a",
-   "bench": "en/tts/7b63fee3f3c1.m4a",
-   "bridge": "en/tts/88368e7c60b0.m4a",
-   "fence": "en/tts/ea6d34641436.m4a",
-   "flower": "en/tts/59b0925768ea.m4a",
-   "grandpa": "en/tts/218138866416.m4a",
-   "painting": "en/tts/0d5031df8b3e.m4a",
    "They had painted the fence before the rain started.": "en/tts/3f35e2f245dc.m4a",
    "I painted the old bridge all day.": "en/tts/707470ae0357.m4a",
+   "When he came in, we were painting the kitchen.": "en/tts/e5bc3214e0bf.m4a",
    "He painted the wall yesterday.": "en/tts/e8b221a7dabd.m4a",
    "We have painted our room already.": "en/tts/891f697b30e6.m4a",
    "I paint pictures for my mum every week.": "en/tts/57ca6c6cf56f.m4a",
@@ -1236,14 +1417,26 @@
    "We would paint the house white.": "en/tts/fe9007e212e3.m4a",
    "They would have painted the bench.": "en/tts/48f766cef332.m4a",
    "I want you to paint the fence.": "en/tts/d92b363f0cbb.m4a",
+   "I doubted that he had painted that picture.": "en/tts/db8f7eb687ec.m4a",
+   "Then grandpa paints a picture of Anita.": "en/tts/fc64a2232b78.m4a",
+   "anita": "en/tts/155606b272c9.m4a",
+   "beautiful": "en/tts/7e9267944595.m4a",
+   "bench": "en/tts/7b63fee3f3c1.m4a",
+   "bridge": "en/tts/88368e7c60b0.m4a",
+   "fence": "en/tts/ea6d34641436.m4a",
+   "flower": "en/tts/59b0925768ea.m4a",
+   "grandpa": "en/tts/218138866416.m4a",
+   "painting": "en/tts/0d5031df8b3e.m4a",
+   "pictures": "en/tts/e87e98fa029a.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
-   "beautiful": "en/tts/7e9267944595.m4a",
    "before": "en/tts/66a411ca9632.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
    "day": "en/tts/372506c15c6a.m4a",
    "door": "en/tts/a825a0202b3f.m4a",
+   "doubted": "en/tts/037f337be684.m4a",
    "every": "en/tts/211066daa8aa.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
@@ -1253,6 +1446,8 @@
    "he": "en/tts/3d4e90077c2c.m4a",
    "house": "en/tts/34d318df1a63.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "kitchen": "en/tts/a0708424217b.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "of": "en/tts/9429daefc494.m4a",
@@ -1263,6 +1458,7 @@
    "room": "en/tts/57acf859bfd5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "started": "en/tts/b97c192dbdc5.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
@@ -1271,6 +1467,8 @@
    "want": "en/tts/cddae722e7f2.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "week": "en/tts/0fa1db67b9b1.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "white": "en/tts/eda4f30bf5d4.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "would": "en/tts/006058baabf0.m4a",
@@ -1344,20 +1542,9 @@
    "pintáramos": "es/tts/2cb5a0e9b3ba.m4a",
    "pintarais": "es/tts/dcdff5f01f26.m4a",
    "pintaran": "es/tts/b352b1fe843d.m4a",
-   "Entonces el abuelo pinta una imagen de Anita.": "es/tts/6fa7f2a51cdd.m4a",
-   "abuelo": "es/tts/a21cec211fb7.m4a",
-   "anita": "es/tts/ee98a7834bdd.m4a",
-   "cuadros": "es/tts/c5cbe3f4d196.m4a",
-   "flor": "es/tts/06ee5ab634b8.m4a",
-   "habitación": "es/tts/841652aa93db.m4a",
-   "imagen": "es/tts/21209b2016dd.m4a",
-   "pared": "es/tts/41a502b10a0f.m4a",
-   "pintado": "es/tts/f1a7efa2b2af.m4a",
-   "pintando": "es/tts/9d336e78b350.m4a",
-   "preciosa": "es/tts/546b6534fd6a.m4a",
-   "puente": "es/tts/19fb42a649eb.m4a",
    "Habían pintado la valla antes de que empezara a llover.": "es/tts/6b641b0e9a69.m4a",
    "Pinté el viejo puente todo el día.": "es/tts/98b77d23131a.m4a",
+   "Cuando entró, pintábamos la cocina.": "es/tts/0ff0e1d9a13b.m4a",
    "Él pintó la pared ayer.": "es/tts/1e3e7ed48b7f.m4a",
    "Ya hemos pintado nuestra habitación.": "es/tts/09f596de8795.m4a",
    "Pinto cuadros para mi madre cada semana.": "es/tts/08021a88aaf4.m4a",
@@ -1367,6 +1554,18 @@
    "Pintaríamos la casa de blanco.": "es/tts/d753a3d6c514.m4a",
    "Habrían pintado el banco.": "es/tts/569032f1c427.m4a",
    "Quiero que pintéis la valla.": "es/tts/c30ff7a827ec.m4a",
+   "Dudaba que pintara ese cuadro.": "es/tts/6026e353eaa5.m4a",
+   "Entonces el abuelo pinta una imagen de Anita.": "es/tts/6fa7f2a51cdd.m4a",
+   "abuelo": "es/tts/a21cec211fb7.m4a",
+   "anita": "es/tts/ee98a7834bdd.m4a",
+   "cuadros": "es/tts/c5cbe3f4d196.m4a",
+   "flor": "es/tts/06ee5ab634b8.m4a",
+   "habitación": "es/tts/841652aa93db.m4a",
+   "imagen": "es/tts/21209b2016dd.m4a",
+   "pintado": "es/tts/f1a7efa2b2af.m4a",
+   "pintando": "es/tts/9d336e78b350.m4a",
+   "preciosa": "es/tts/546b6534fd6a.m4a",
+   "puente": "es/tts/19fb42a649eb.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
@@ -1375,13 +1574,19 @@
    "blanco": "es/tts/5ae53ef77fda.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
    "cuadro": "es/tts/64a32b611d8e.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "dudaba": "es/tts/38c3a1e9befa.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "empezara": "es/tts/e3b230fed9a9.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
+   "entró": "es/tts/896fb7c9badb.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1391,13 +1596,16 @@
    "mi": "es/tts/b1c80c73b76c.m4a",
    "nuestra": "es/tts/54fbaac6e960.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "pared": "es/tts/41a502b10a0f.m4a",
    "puerta": "es/tts/6508f7a07973.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "semana": "es/tts/bcb5e8bcb75d.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "valla": "es/tts/2f5d3ceb7dd4.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "viejo": "es/tts/6ac5f54420dc.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "él": "es/tts/895aee5e4705.m4a"
@@ -1466,13 +1674,85 @@
    "ayons peint": "fr/tts/e944c82fdec0.m4a",
    "ayez peint": "fr/tts/74c1772d6760.m4a",
    "aient peint": "fr/tts/ff39b492aba1.m4a",
+   "Ils avaient peint la clôture avant qu'il se mette à pleuvoir.": "fr/tts/ba9117afe200.m4a",
+   "Je peignis le vieux pont toute la journée.": "fr/tts/3e31fb19cc08.m4a",
+   "Quand il est entré, nous peignions la cuisine.": "fr/tts/69e8a86ab91f.m4a",
+   "Il a peint le mur hier.": "fr/tts/1b1529c8de92.m4a",
+   "Nous avons déjà peint notre chambre.": "fr/tts/8373d534a17f.m4a",
+   "Je peins des tableaux pour ma mère chaque semaine.": "fr/tts/fec2f44edd45.m4a",
+   "Tu es en train de peindre une jolie fleur.": "fr/tts/34a6f4cee52c.m4a",
+   "Tu vas peindre la porte.": "fr/tts/4066693af0ed.m4a",
+   "Elle peindra un tableau pour sa grand-mère.": "fr/tts/c629b0cf23e5.m4a",
+   "Nous peindrions la maison en blanc.": "fr/tts/b2e6b99fa2ad.m4a",
+   "Ils auraient peint le banc.": "fr/tts/519e89bcfb97.m4a",
+   "Je veux que vous peigniez la clôture.": "fr/tts/7ed9b1bbddc9.m4a",
+   "Je doutais qu'il ait peint ce tableau.": "fr/tts/a5fe94ffc73b.m4a",
    "Alors le grand-père peint une image d'Anita.": "fr/tts/26601fa210c8.m4a",
-   "alors": "fr/tts/04ea69526227.m4a",
+   "banc": "fr/tts/63bf832939ec.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "clôture": "fr/tts/325d667b9ac8.m4a",
    "d'anita": "fr/tts/9cc8e50b8810.m4a",
+   "fleur": "fr/tts/22c3dc6f1551.m4a",
    "grand-père": "fr/tts/bc95264b7740.m4a",
    "image": "fr/tts/6b5485a98755.m4a",
+   "jolie": "fr/tts/fec16343ee85.m4a",
+   "mette": "fr/tts/20f940eaedb8.m4a",
+   "pont": "fr/tts/c8564e1ed5f0.m4a",
+   "tableaux": "fr/tts/6362bc391ca9.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "blanc": "fr/tts/bbe5a6c53a3e.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "entré": "fr/tts/967a029b95c2.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "une": "fr/tts/8fe6e8b41b72.m4a"
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "mur": "fr/tts/4abcf30548e1.m4a",
+   "mère": "fr/tts/b6b3ba11a945.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "semaine": "fr/tts/2844c2241eaf.m4a",
+   "tableau": "fr/tts/68f2f77c0e7d.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

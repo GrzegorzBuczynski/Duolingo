@@ -425,7 +425,7 @@
   "IMPF": {
    "pl": "Wczoraj w południe braliście prysznic.",
    "en": "Yesterday at noon you were taking a shower.",
-   "es": "Ayer a esta hora os duchabais.",
+   "es": "Ayer al mediodía os duchabais.",
    "fr": "Hier à midi, vous vous douchiez."
   },
   "PAST": {
@@ -446,9 +446,15 @@
    "es": "Me ducho todas las noches.",
    "fr": "Je me douche tous les soirs."
   },
+  "CONT": {
+   "pl": "Właśnie biorę prysznic.",
+   "en": "I am taking a shower right now.",
+   "es": "Me estoy duchando ahora mismo.",
+   "fr": "Je suis en train de me doucher."
+  },
   "NEAR": {
    "pl": "Po treningu zamierzam wziąć prysznic.",
-   "en": "I am going to take a shower after the training.",
+   "en": "I am going to take a shower after the workout.",
    "es": "Voy a ducharme después del entrenamiento.",
    "fr": "Je vais me doucher après l'entraînement."
   },
@@ -475,6 +481,12 @@
    "en": "I want them to take a shower before going out.",
    "es": "Quiero que se duchen antes de salir.",
    "fr": "Je veux qu'ils se douchent avant de sortir."
+  },
+  "SUBJ2": {
+   "pl": "Denerwowało mnie, że nie wziąłeś pryszcza przed przyjściem.",
+   "en": "It annoyed me that you did not take a shower before coming.",
+   "es": "Me molestó que no te ducharas antes de venir.",
+   "fr": "Cela m'agaçait que tu ne te sois pas douché avant de venir."
   }
  },
  "more": {
@@ -526,12 +538,12 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
@@ -541,24 +553,29 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "annoyed": {
+    "pl": "denerwować, irytować",
+    "es": "molestar, fastidiar",
+    "fr": "agacer, énerver"
+   },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "but": {
     "pl": "ale",
@@ -566,13 +583,23 @@
     "fr": "mais"
    },
    "cold": {
-    "pl": "zimny",
+    "pl": "zimny, zimno",
     "es": "frío",
     "fr": "froid"
    },
+   "coming": {
+    "pl": "przychodzenie, przyjście",
+    "es": "venir, llegada",
+    "fr": "venir, arrivée"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "every": {
@@ -581,19 +608,19 @@
     "fr": "chaque"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -606,34 +633,59 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "noon": {
     "pl": "południe",
-    "es": "el mediodía",
+    "es": "mediodía",
     "fr": "midi"
    },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "out": {
-    "pl": "na zewnątrz",
-    "es": "fuera, hacia fuera",
-    "fr": "dehors"
+    "pl": "na zewnątrz, wyszedłszy",
+    "es": "fuera, afuera",
+    "fr": "dehors, sortie"
    },
    "quick": {
-    "pl": "szybkim",
+    "pl": "szybki, krótki",
     "es": "rápido",
     "fr": "rapide"
    },
    "ran": {
-    "pl": "pobiegł",
-    "es": "corrió",
-    "fr": "a couru"
+    "pl": "biegać, pobiec",
+    "es": "correr",
+    "fr": "courir"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -643,72 +695,72 @@
    "shower": {
     "pl": "prysznic",
     "es": "ducha",
-    "fr": "la douche"
+    "fr": "douche"
    },
    "take": {
-    "pl": "zabierają",
-    "es": "se llevan",
-    "fr": "prendre"
+    "pl": "brać prysznic (to take a shower)",
+    "es": "ducharse (to take a shower)",
+    "fr": "se doucher (to take a shower)"
    },
    "taken": {
-    "pl": "wzięte",
-    "es": "sacado / tomado",
-    "fr": "pris"
+    "pl": "brać prysznic (to take a shower)",
+    "es": "ducharse (to take a shower)",
+    "fr": "se doucher (to take a shower)"
    },
    "taking": {
-    "pl": "dostarczał (had been taking)",
-    "es": "tomando",
-    "fr": "apportait / portait (had been taking)"
+    "pl": "brać prysznic (to take a shower)",
+    "es": "ducharse (to take a shower)",
+    "fr": "se doucher (to take a shower)"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
    "tonight": {
-    "pl": "dziś wieczorem",
+    "pl": "dziś wieczorem, dziś nocą",
     "es": "esta noche",
     "fr": "ce soir"
    },
    "took": {
-    "pl": "wziął",
-    "es": "tomó",
-    "fr": "a pris"
-   },
-   "training": {
-    "pl": "trening",
-    "es": "entrenamiento",
-    "fr": "entraînement"
+    "pl": "brać prysznic (to take a shower)",
+    "es": "ducharse (to take a shower)",
+    "fr": "se doucher (to take a shower)"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "water": {
     "pl": "woda",
@@ -721,29 +773,34 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "iść, pójść",
+    "es": "ir",
+    "fr": "aller"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
+   "workout": {
+    "pl": "trening, ćwiczenia",
+    "es": "entrenamiento",
+    "fr": "entraînement"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -751,27 +808,31 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "agua": {
     "pl": "woda",
     "fr": "eau"
    },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "ayer": {
     "pl": "wczoraj",
@@ -782,72 +843,136 @@
     "fr": "maison"
    },
    "corrió": {
-    "pl": "pobiegł",
-    "fr": "courut"
+    "pl": "biegać, pobiec",
+    "fr": "courir"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "ducha": {
-    "pl": "ducharse – brać prysznic",
-    "fr": "ducharse – se doucher, prendre une douche"
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "duchabais": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "duchado": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "duchando": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "ducharas": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "ducharme": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "ducharás": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "ducharíamos": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "duchen": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "ducho": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
+   },
+   "duchó": {
+    "pl": "brać prysznic",
+    "fr": "se doucher"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "entrenamiento": {
-    "pl": "trening",
+    "pl": "trening, szkolenie",
     "fr": "entraînement"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "fría": {
-    "pl": "zimna",
-    "fr": "froide"
+    "pl": "zimna, zimny",
+    "fr": "froid, froide"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
-   },
-   "hora": {
-    "pl": "godzina",
-    "fr": "heure"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
+   },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mediodía": {
+    "pl": "południe",
+    "fr": "midi"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "molestó": {
+    "pl": "przeszkadzać, irytować",
+    "fr": "déranger, agacer"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
    },
    "noche": {
     "pl": "noc",
@@ -855,47 +980,55 @@
    },
    "noches": {
     "pl": "noce",
-    "fr": "nuits"
+    "fr": "nuits, soirs"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "rápido": {
-    "pl": "szybko",
-    "fr": "vite"
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
    },
    "salir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "fr": "sortir"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "tenido": {
-    "pl": "przeszedł (miał)",
-    "fr": "eu"
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
    },
    "tiempo": {
     "pl": "czas",
@@ -906,58 +1039,102 @@
     "fr": "toutes"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "venir": {
+    "pl": "przychodzić, przyjść",
+    "fr": "venir"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "vuelve": {
-    "pl": "wraca",
-    "fr": "revient"
+    "pl": "wracać, wrócić",
+    "fr": "revenir, retourner"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cela": {
+    "pl": "to",
+    "es": "eso"
    },
    "courut": {
-    "pl": "pobiegł",
-    "es": "corrió"
+    "pl": "biec, pobiec",
+    "es": "correr"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "doucha": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
    "douche": {
-    "pl": "se doucher – brać prysznic",
-    "es": "se doucher – ducharse"
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "douchent": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "doucher": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "doucheras": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "doucherions": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "douchiez": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "douché": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
+   },
+   "douchés": {
+    "pl": "brać prysznic",
+    "es": "ducharse"
    },
    "déjà": {
     "pl": "już",
@@ -967,24 +1144,28 @@
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "eu": {
-    "pl": "miała (avoir)",
-    "es": "tuvo (avoir)"
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
    },
    "froide": {
-    "pl": "zimna",
+    "pl": "zimna, chłodna",
     "es": "fría"
    },
    "hier": {
@@ -1012,31 +1193,43 @@
     "es": "el entrenamiento"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "m'agaçait": {
+    "pl": "irytować mnie",
+    "es": "molestarme, irritarme"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "midi": {
     "pl": "południe",
     "es": "mediodía"
    },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "qu'ils": {
@@ -1044,63 +1237,79 @@
     "es": "que ellos"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rentre": {
-    "pl": "wraca",
-    "es": "vuelve (a casa)"
+    "pl": "wracać, wrócić (do domu)",
+    "es": "volver, regresar"
    },
    "s'est": {
-    "pl": "się (czasownik zwrotny)",
-    "es": "se (verbo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "s'étaient": {
-    "pl": "się (posiłkowy czasu zwrotnego)",
-    "es": "se (auxiliar del tiempo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
+   "seriez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "soirs": {
     "pl": "wieczory",
-    "es": "noches"
+    "es": "noches, tardes"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sortir": {
-    "pl": "wyjść",
+    "pl": "wychodzić, wyjść",
     "es": "salir"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "tard": {
     "pl": "późno",
     "es": "tarde"
    },
    "te": {
-    "pl": "się",
+    "pl": "cię, tobie",
     "es": "te"
    },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -1108,20 +1317,28 @@
     "es": "tú"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "venir": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vite": {
-    "pl": "szybko",
-    "es": "rápido"
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1145,22 +1362,26 @@
    "am taking a shower": "en/tts/3bfdae93cfce.m4a",
    "are taking a shower": "en/tts/2d7004a1b0e1.m4a",
    "is taking a shower": "en/tts/e91591663602.m4a",
-   "after": "en/tts/fbb2706dcb83.m4a",
-   "cold": "en/tts/efe63506f034.m4a",
-   "quick": "en/tts/6dfacd4209ad.m4a",
-   "tonight": "en/tts/593585b94ce2.m4a",
-   "training": "en/tts/6d7c65793a4b.m4a",
    "They had taken a shower before they went out.": "en/tts/b0339d783881.m4a",
    "She took a quick shower and ran to work.": "en/tts/5c0ebc5d33ba.m4a",
    "Yesterday at noon you were taking a shower.": "en/tts/eb097b4e5d77.m4a",
    "Yesterday he took a shower before work.": "en/tts/5d3dec171a45.m4a",
    "Today we have already taken a shower.": "en/tts/dfd28b86eaf1.m4a",
    "I take a shower every evening.": "en/tts/5730188234a7.m4a",
-   "I am going to take a shower after the training.": "en/tts/e1439981862e.m4a",
+   "I am taking a shower right now.": "en/tts/fff38bcd693d.m4a",
+   "I am going to take a shower after the workout.": "en/tts/20fb97717567.m4a",
    "Will you take a shower tonight?": "en/tts/0f97980064df.m4a",
    "We would take a shower, but the water is cold.": "en/tts/fc3a8ca36beb.m4a",
    "You would have taken a shower if you had had time.": "en/tts/eed45bbb7c79.m4a",
    "I want them to take a shower before going out.": "en/tts/b3a8814ac01f.m4a",
+   "It annoyed me that you did not take a shower before coming.": "en/tts/cf0545d7e97e.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "annoyed": "en/tts/69bd85929808.m4a",
+   "cold": "en/tts/efe63506f034.m4a",
+   "coming": "en/tts/545d0e6da9ed.m4a",
+   "quick": "en/tts/6dfacd4209ad.m4a",
+   "tonight": "en/tts/593585b94ce2.m4a",
+   "workout": "en/tts/0874f7da7291.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "am": "en/tts/0404d55093fd.m4a",
@@ -1168,6 +1389,7 @@
    "at": "en/tts/0c7e22ac0c77.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "every": "en/tts/211066daa8aa.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
@@ -1177,14 +1399,20 @@
    "i": "en/tts/ce71bba21ec8.m4a",
    "if": "en/tts/86b4d5c5df21.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
    "noon": "en/tts/b1c89ad6b5b9.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "out": "en/tts/ea5e94e05b01.m4a",
    "ran": "en/tts/f46638c55efb.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "shower": "en/tts/dc673fd3c62a.m4a",
    "take": "en/tts/8ec78aba3bb6.m4a",
    "taken": "en/tts/8d99395c412d.m4a",
    "taking": "en/tts/9140f074ba18.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "them": "en/tts/fbc00526c170.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
@@ -1276,24 +1504,39 @@
    "nos ducháramos": "es/tts/1437cd9d8a4b.m4a",
    "os ducharais": "es/tts/e875cb31760a.m4a",
    "se ducharan": "es/tts/fa15917937c4.m4a",
-   "Más tarde vuelve a casa y se ducha.": "es/tts/4e6148ace980.m4a",
-   "entrenamiento": "es/tts/a7798bd0278a.m4a",
-   "fría": "es/tts/2ab5b02eba57.m4a",
-   "noches": "es/tts/46d32b76b4f9.m4a",
-   "todas": "es/tts/cfe57650a8ba.m4a",
    "Se habían duchado antes de salir.": "es/tts/27f8e7c23526.m4a",
    "Se duchó rápido y corrió al trabajo.": "es/tts/23bae9dd08ff.m4a",
-   "Ayer a esta hora os duchabais.": "es/tts/02bdede10449.m4a",
+   "Ayer al mediodía os duchabais.": "es/tts/9168601a65e8.m4a",
    "Ayer se duchó antes del trabajo.": "es/tts/839666ac7319.m4a",
    "Hoy ya nos hemos duchado.": "es/tts/ed1616c47c94.m4a",
    "Me ducho todas las noches.": "es/tts/9be196803286.m4a",
+   "Me estoy duchando ahora mismo.": "es/tts/225ab0fa2226.m4a",
    "Voy a ducharme después del entrenamiento.": "es/tts/d79f97350d88.m4a",
    "¿Te ducharás esta noche?": "es/tts/8ac2380d1ee4.m4a",
    "Nos ducharíamos, pero el agua está fría.": "es/tts/e515de0cb74e.m4a",
    "Os habríais duchado si hubierais tenido tiempo.": "es/tts/4d46a071198c.m4a",
    "Quiero que se duchen antes de salir.": "es/tts/be277a05fb04.m4a",
+   "Me molestó que no te ducharas antes de venir.": "es/tts/6df9c7462fb4.m4a",
+   "Más tarde vuelve a casa y se ducha.": "es/tts/4e6148ace980.m4a",
+   "duchabais": "es/tts/0645b7b425ae.m4a",
+   "duchado": "es/tts/4d1fd1513c2d.m4a",
+   "duchando": "es/tts/3df10090dd14.m4a",
+   "ducharas": "es/tts/f1715f032138.m4a",
+   "ducharme": "es/tts/04802eae4ad1.m4a",
+   "ducharás": "es/tts/cd521cf47fbc.m4a",
+   "ducharíamos": "es/tts/90d0228936e2.m4a",
+   "duchen": "es/tts/05146269a820.m4a",
+   "ducho": "es/tts/07f423503984.m4a",
+   "duchó": "es/tts/3820cb284dda.m4a",
+   "entrenamiento": "es/tts/a7798bd0278a.m4a",
+   "fría": "es/tts/2ab5b02eba57.m4a",
+   "molestó": "es/tts/6e111e0060df.m4a",
+   "noches": "es/tts/46d32b76b4f9.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "venir": "es/tts/80686013f900.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
@@ -1305,18 +1548,25 @@
    "ducha": "es/tts/15844fa9dc17.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
-   "hora": "es/tts/abbfabd03d2f.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "mediodía": "es/tts/7e9b3706ead8.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
    "más": "es/tts/b570fad831cb.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "rápido": "es/tts/ec79abfa4f44.m4a",
    "salir": "es/tts/e2c6bc5356b8.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
@@ -1399,14 +1649,89 @@
    "nous soyons douché(e)s": "fr/tts/462c55f2ca8f.m4a",
    "vous soyez douché(e)(s)": "fr/tts/7989d05d1989.m4a",
    "se soient douché(e)s": "fr/tts/591d2e0ec77b.m4a",
+   "Ils s'étaient douchés avant de sortir.": "fr/tts/1ff9b620f650.m4a",
+   "Elle se doucha vite et courut au travail.": "fr/tts/b8a289fe3b53.m4a",
+   "Hier à midi, vous vous douchiez.": "fr/tts/6d34cc0b7360.m4a",
+   "Hier, il s'est douché avant le travail.": "fr/tts/0c24852a7a4e.m4a",
+   "Nous nous sommes déjà douchés aujourd'hui.": "fr/tts/6aea76b32d5a.m4a",
+   "Je me douche tous les soirs.": "fr/tts/3543a0a78272.m4a",
+   "Je suis en train de me doucher.": "fr/tts/b58dacfc6dbc.m4a",
+   "Je vais me doucher après l'entraînement.": "fr/tts/d9f3d8cfa28f.m4a",
+   "Est-ce que tu te doucheras ce soir ?": "fr/tts/3db6392edf32.m4a",
+   "Nous nous doucherions, mais l'eau est froide.": "fr/tts/361a7fb64113.m4a",
+   "Vous vous seriez douchés si vous aviez eu le temps.": "fr/tts/29aa5f58dfe6.m4a",
+   "Je veux qu'ils se douchent avant de sortir.": "fr/tts/17a4ad510998.m4a",
+   "Cela m'agaçait que tu ne te sois pas douché avant de venir.": "fr/tts/2e2fb7aa9249.m4a",
    "Plus tard, elle rentre et se douche.": "fr/tts/ee5f69ba23a7.m4a",
-   "douche": "fr/tts/a7ac859a4425.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
-   "et": "fr/tts/19e1998255b8.m4a",
-   "plus": "fr/tts/2519710e399d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "doucha": "fr/tts/86f454d5b762.m4a",
+   "douchent": "fr/tts/da2f89ef169d.m4a",
+   "doucher": "fr/tts/416dfbb54a2a.m4a",
+   "doucheras": "fr/tts/ba6d1780b716.m4a",
+   "doucherions": "fr/tts/0a2cfce7a359.m4a",
+   "douchiez": "fr/tts/6ed00c18c5ed.m4a",
+   "douché": "fr/tts/313f6be7a292.m4a",
+   "douchés": "fr/tts/185a99cf2db1.m4a",
+   "froide": "fr/tts/930a7935ce6a.m4a",
+   "l'entraînement": "fr/tts/e27d2d571c1a.m4a",
+   "m'agaçait": "fr/tts/df4f06c9139e.m4a",
    "rentre": "fr/tts/c2a182b37de3.m4a",
+   "soirs": "fr/tts/463161e88f3a.m4a",
+   "venir": "fr/tts/d533842458ad.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "courut": "fr/tts/fc0141da282f.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "douche": "fr/tts/a7ac859a4425.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "midi": "fr/tts/54279df694b7.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
-   "tard": "fr/tts/ed9a89830c10.m4a"
+   "seriez": "fr/tts/452390de61a9.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sortir": "fr/tts/9d7df3f28c1e.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

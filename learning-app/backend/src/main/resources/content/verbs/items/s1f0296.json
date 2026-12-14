@@ -447,7 +447,7 @@
    "fr": "J'adresse la lettre à ma grand-mère."
   },
   "CONT": {
-   "pl": "Właśnie teraz adresujesz kopertę?",
+   "pl": "Czy teraz adresujesz kopertę?",
    "en": "Are you addressing the envelope right now?",
    "es": "¿Estás poniendo la dirección en el sobre ahora?",
    "fr": "Tu es en train d'adresser l'enveloppe ?"
@@ -471,7 +471,7 @@
    "fr": "Nous adresserions le colis, mais nous n'avons pas de timbres."
   },
   "COND2": {
-   "pl": "Zaalresowalibyście kartkę, gdybyście wiedzieli.",
+   "pl": "Zaadresowalibyście kartkę, gdybyście wiedzieli.",
    "en": "You would have addressed the card if you had known.",
    "es": "Habríais puesto la dirección en la tarjeta si lo supierais.",
    "fr": "Vous auriez adressé la carte si vous l'aviez su."
@@ -526,55 +526,67 @@
      "es": "Hoy hemos puesto la dirección en todas las invitaciones.",
      "fr": "Nous avons adressé toutes les invitations aujourd'hui."
     }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle adresse une question au monsieur.",
+     "pl": "Zadaje pytanie panu.",
+     "es": "Ella hace una pregunta al señor."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "address": {
-    "pl": "adres",
-    "es": "dirección",
-    "fr": "adresse"
+    "pl": "adresować",
+    "es": "poner la dirección",
+    "fr": "adresser"
    },
    "addressed": {
-    "pl": "zwrócił się do",
-    "es": "se dirigió a",
-    "fr": "s'adressa à"
+    "pl": "adresować",
+    "es": "poner la dirección",
+    "fr": "adresser"
    },
    "addresses": {
-    "pl": "adresuje (zadaje)",
-    "es": "dirige (hace)",
-    "fr": "adresse (pose)"
+    "pl": "adresować",
+    "es": "poner la dirección",
+    "fr": "adresser"
+   },
+   "addressing": {
+    "pl": "adresować",
+    "es": "poner la dirección",
+    "fr": "adresser"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "but": {
     "pl": "ale",
@@ -582,19 +594,19 @@
     "fr": "mais"
    },
    "called": {
-    "pl": "zwany",
-    "es": "llamó",
-    "fr": "a appelé"
+    "pl": "wołać, dzwonić, nazywać",
+    "es": "llamar",
+    "fr": "appeler"
    },
    "card": {
-    "pl": "kartka",
-    "es": "tarjeta",
-    "fr": "carte"
+    "pl": "kartka, karta",
+    "es": "tarjeta, carta",
+    "fr": "carte, carton"
    },
    "dark": {
-    "pl": "ciemne",
-    "es": "oscura",
-    "fr": "sombre"
+    "pl": "ciemny, ciemna",
+    "es": "oscuro, oscura",
+    "fr": "sombre, foncé"
    },
    "day": {
     "pl": "dzień",
@@ -602,7 +614,7 @@
     "fr": "jour"
    },
    "dinner": {
-    "pl": "kolacja",
+    "pl": "obiad, kolacja",
     "es": "cena",
     "fr": "dîner"
    },
@@ -611,10 +623,15 @@
     "es": "sobre",
     "fr": "enveloppe"
    },
+   "envelopes": {
+    "pl": "koperty",
+    "es": "sobres",
+    "fr": "enveloppes"
+   },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandmother": {
     "pl": "babcia",
@@ -622,14 +639,14 @@
     "fr": "grand-mère"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -642,12 +659,12 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
@@ -656,15 +673,20 @@
     "es": "invitación",
     "fr": "invitation"
    },
+   "invitations": {
+    "pl": "zaproszenia",
+    "es": "invitaciones",
+    "fr": "invitations"
+   },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "letter": {
     "pl": "list",
@@ -677,28 +699,28 @@
     "fr": "lettres"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "no": {
-    "pl": "żaden",
-    "es": "ningún",
-    "fr": "aucune"
+    "pl": "nie, żaden",
+    "es": "no, ningún",
+    "fr": "non, aucun"
    },
    "noon": {
     "pl": "południe",
-    "es": "el mediodía",
+    "es": "mediodía",
     "fr": "midi"
    },
    "now": {
@@ -707,9 +729,9 @@
     "fr": "maintenant"
    },
    "parcel": {
-    "pl": "paczkę",
+    "pl": "paczka",
     "es": "paquete",
-    "fr": "colis"
+    "fr": "colis, paquet"
    },
    "postman": {
     "pl": "listonosz",
@@ -722,42 +744,47 @@
     "fr": "question"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "stamps": {
+    "pl": "znaczki",
+    "es": "sellos",
+    "fr": "timbres"
+   },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -767,14 +794,14 @@
     "fr": "demain"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -782,9 +809,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -792,9 +819,9 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "winter": {
     "pl": "zima",
@@ -802,9 +829,9 @@
     "fr": "hiver"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -812,256 +839,356 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abuela": {
     "pl": "babcia",
     "fr": "grand-mère"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquel": {
     "pl": "tamten",
-    "fr": "cet"
+    "fr": "ce, cet (là-bas)"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
    },
    "cartas": {
     "pl": "listy",
     "fr": "lettres"
    },
    "cartero": {
-    "pl": "el cartero – listonosz",
-    "fr": "el cartero – le facteur"
+    "pl": "listonosz",
+    "fr": "facteur"
    },
    "cenar": {
-    "pl": "zjeść kolację",
-    "fr": "dîner"
+    "pl": "jeść kolację, koladować",
+    "fr": "dîner, souper"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "dirección": {
-    "pl": "adres",
-    "fr": "direction"
+    "pl": "adres, kierunek",
+    "fr": "adresse, direction"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "invierno": {
     "pl": "zima",
     "fr": "hiver"
    },
+   "invitaciones": {
+    "pl": "zaproszenia",
+    "fr": "invitations"
+   },
    "invitación": {
     "pl": "zaproszenie",
     "fr": "invitation"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llamé": {
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mediodía": {
     "pl": "południe",
     "fr": "midi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "necesario": {
-    "pl": "konieczne",
+    "pl": "potrzebny, konieczny",
     "fr": "nécessaire"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "oscuro": {
     "pl": "ciemny",
-    "fr": "sombre"
+    "fr": "sombre, foncé"
    },
    "paquete": {
-    "pl": "paczka",
+    "pl": "paczka, pakiet",
     "fr": "paquet"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
+   "pondrá": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
+   "pondríamos": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
    "poner": {
-    "pl": "postawić",
-    "fr": "mettre/poser"
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
+   "pongan": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
+   "pongo": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
+   "poniendo": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
+   },
+   "poníais": {
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "puesto": {
-    "pl": "stanowisko",
-    "fr": "poste"
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
    },
    "puse": {
-    "pl": "wstawiłem",
-    "fr": "j'ai mis"
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
    },
    "pusiera": {
-    "pl": "włączył (nagranie) – tryb łączący",
-    "fr": "passe, mette – subjonctif"
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
    },
    "puso": {
-    "pl": "położyła",
-    "fr": "a posé"
+    "pl": "adresować (poner la dirección)",
+    "fr": "adresser (poner la dirección)"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "sellos": {
+    "pl": "znaczki, pieczęcie",
+    "fr": "timbres, sceaux"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
+   },
+   "sobres": {
+    "pl": "koperty",
+    "fr": "enveloppes"
+   },
+   "supierais": {
+    "pl": "wiedzieć (wy, tryb łączący)",
+    "fr": "savoir (vous, subjonctif)"
    },
    "tarjeta": {
-    "pl": "karta",
+    "pl": "kartka, karta",
     "fr": "carte"
    },
    "tenemos": {
-    "pl": "(tener que + bezokolicznik – musieć; tenemos que – musimy)",
-    "fr": "(tener que + infinitif – devoir ; tenemos que – nous devons)"
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "todas": {
     "pl": "wszystkie",
     "fr": "toutes"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "adresse": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adressent": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adresser": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adressera": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adresserions": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adressiez": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "adressé": {
+    "pl": "adresować",
+    "es": "poner la dirección"
    },
    "appelé": {
-    "pl": "wezwała",
-    "es": "llamado"
+    "pl": "wołać, dzwonić",
+    "es": "llamar"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "carte": {
-    "pl": "mapa",
-    "es": "mapa"
+    "pl": "mapa, karta, pocztówka",
+    "es": "mapa, tarjeta"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "colis": {
-    "pl": "paczka",
-    "es": "paquete"
+    "pl": "paczki",
+    "es": "paquetes"
+   },
+   "d'adresser": {
+    "pl": "adresować",
+    "es": "poner la dirección"
    },
    "d'hiver": {
     "pl": "zimowy",
     "es": "de invierno"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1069,20 +1196,28 @@
     "es": "mañana"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "dîner": {
-    "pl": "kolacja",
-    "es": "cena"
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "enveloppes": {
+    "pl": "koperty",
+    "es": "sobres"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "facteur": {
     "pl": "listonosz",
@@ -1090,7 +1225,7 @@
    },
    "fallait": {
     "pl": "trzeba było",
-    "es": "había que"
+    "es": "haber que (pasado)"
    },
    "grand-mère": {
     "pl": "babcia",
@@ -1108,9 +1243,25 @@
     "pl": "oni",
     "es": "ellos"
    },
+   "invitations": {
+    "pl": "zaproszenia",
+    "es": "invitaciones"
+   },
+   "j'adressai": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
+   "j'adresse": {
+    "pl": "adresować",
+    "es": "poner la dirección"
+   },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'aie": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "je": {
     "pl": "ja",
@@ -1121,56 +1272,72 @@
     "es": "día"
    },
    "l'arrivée": {
-    "pl": "pojawienia się (arrivée – przybycie)",
-    "es": "la llegada (jusqu'à l'arrivée de – hasta que llegó)"
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
+   "l'aviez": {
+    "pl": "mieć (to, wy)",
+    "es": "haber (lo, ustedes)"
+   },
+   "l'enveloppe": {
+    "pl": "koperta",
+    "es": "el sobre"
    },
    "l'invitation": {
     "pl": "zaproszenie",
-    "es": "la invitación"
+    "es": "invitación"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lettre": {
-    "pl": "list",
-    "es": "carta"
+    "pl": "list, litera",
+    "es": "carta, letra"
    },
    "lettres": {
     "pl": "listy",
     "es": "cartas"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "midi": {
     "pl": "południe",
     "es": "mediodía"
    },
+   "monsieur": {
+    "pl": "pan, mężczyzna",
+    "es": "señor, caballero"
+   },
+   "n'avons": {
+    "pl": "mieć (my, przeczenie)",
+    "es": "tener (nosotros, negación)"
+   },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "qu'ils": {
     "pl": "że oni",
@@ -1181,40 +1348,60 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
+   "question": {
+    "pl": "pytanie, kwestia",
+    "es": "pregunta, cuestión"
+   },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "sombre": {
-    "pl": "ciemnym",
-    "es": "oscuro"
+    "pl": "ciemny, posępny",
+    "es": "oscuro, sombrío"
    },
    "su": {
-    "pl": "wiedział (savoir, imiesłów)",
-    "es": "sabido (savoir, participio)"
+    "pl": "wiedzieć, znać",
+    "es": "saber"
+   },
+   "timbres": {
+    "pl": "znaczki (pocztowe)",
+    "es": "sellos"
    },
    "toutes": {
     "pl": "wszystkie",
     "es": "todas"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1238,15 +1425,6 @@
    "am addressing": "en/tts/50ce25b501a1.m4a",
    "are addressing": "en/tts/c09483f94587.m4a",
    "is addressing": "en/tts/86b8930f5dc7.m4a",
-   "She addresses a question to the man.": "en/tts/eb62e78e1820.m4a",
-   "card": "en/tts/722756c4a489.m4a",
-   "dark": "en/tts/3351b7f40a49.m4a",
-   "envelope": "en/tts/b3afc5e16de1.m4a",
-   "invitation": "en/tts/c5b11f3cf656.m4a",
-   "letters": "en/tts/7af1c303e007.m4a",
-   "parcel": "en/tts/82da6bf6ddef.m4a",
-   "postman": "en/tts/02f4eede35f7.m4a",
-   "winter": "en/tts/52e491bf55b2.m4a",
    "They had addressed the letters before the postman arrived.": "en/tts/7c0c16d545fe.m4a",
    "I addressed the letter that dark winter day.": "en/tts/9bbd8ec202b8.m4a",
    "You were addressing the card when I called.": "en/tts/3d2c0d7e3762.m4a",
@@ -1260,6 +1438,19 @@
    "You would have addressed the card if you had known.": "en/tts/83c48c7be87e.m4a",
    "I want them to address the envelopes.": "en/tts/49c6299a314d.m4a",
    "It was important that I had addressed the letter before noon.": "en/tts/2fcb998b71ee.m4a",
+   "She addresses a question to the man.": "en/tts/eb62e78e1820.m4a",
+   "addressing": "en/tts/e3a23f401255.m4a",
+   "card": "en/tts/722756c4a489.m4a",
+   "dark": "en/tts/3351b7f40a49.m4a",
+   "envelope": "en/tts/b3afc5e16de1.m4a",
+   "envelopes": "en/tts/64877250da4e.m4a",
+   "invitation": "en/tts/c5b11f3cf656.m4a",
+   "invitations": "en/tts/f0661056cb2c.m4a",
+   "letters": "en/tts/7af1c303e007.m4a",
+   "parcel": "en/tts/82da6bf6ddef.m4a",
+   "postman": "en/tts/02f4eede35f7.m4a",
+   "stamps": "en/tts/9cf671c2d8a2.m4a",
+   "winter": "en/tts/52e491bf55b2.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
@@ -1375,19 +1566,6 @@
    "pusiéramos la dirección": "es/tts/4dd6263de5c8.m4a",
    "pusierais la dirección": "es/tts/a1f48e96b3c7.m4a",
    "pusieran la dirección": "es/tts/619f1c3c9289.m4a",
-   "cartas": "es/tts/8afb428ed1bf.m4a",
-   "cartero": "es/tts/6a2603a9594d.m4a",
-   "cenar": "es/tts/4468d7cceb40.m4a",
-   "dirección": "es/tts/5a084ca264ed.m4a",
-   "invierno": "es/tts/1bc3a6f7a917.m4a",
-   "invitación": "es/tts/71df15a2da0a.m4a",
-   "oscuro": "es/tts/3fc71f54c1ef.m4a",
-   "paquete": "es/tts/de61192c64e2.m4a",
-   "poner": "es/tts/efe470075e5c.m4a",
-   "puesto": "es/tts/2906fec3b473.m4a",
-   "puse": "es/tts/e8876e3a388e.m4a",
-   "pusiera": "es/tts/f73ae56f76a7.m4a",
-   "puso": "es/tts/34d1648df53b.m4a",
    "Habían puesto la dirección en las cartas antes de que llegara el cartero.": "es/tts/a30c22398722.m4a",
    "Puse la dirección de la carta aquel oscuro día de invierno.": "es/tts/eeda5abe368e.m4a",
    "Poníais la dirección de la tarjeta cuando llamé.": "es/tts/f4197d57871d.m4a",
@@ -1401,6 +1579,28 @@
    "Habríais puesto la dirección en la tarjeta si lo supierais.": "es/tts/6cfb9c59f06e.m4a",
    "Quiero que pongan la dirección en los sobres.": "es/tts/a801d90c4df8.m4a",
    "Era necesario que pusiera la dirección en la carta antes del mediodía.": "es/tts/f3d226cab296.m4a",
+   "cartas": "es/tts/8afb428ed1bf.m4a",
+   "cartero": "es/tts/6a2603a9594d.m4a",
+   "cenar": "es/tts/4468d7cceb40.m4a",
+   "dirección": "es/tts/5a084ca264ed.m4a",
+   "invierno": "es/tts/1bc3a6f7a917.m4a",
+   "invitaciones": "es/tts/812418b05531.m4a",
+   "invitación": "es/tts/71df15a2da0a.m4a",
+   "oscuro": "es/tts/3fc71f54c1ef.m4a",
+   "paquete": "es/tts/de61192c64e2.m4a",
+   "pondrá": "es/tts/c890f6869165.m4a",
+   "pondríamos": "es/tts/306b196d47de.m4a",
+   "poner": "es/tts/efe470075e5c.m4a",
+   "pongan": "es/tts/999cacfff2f9.m4a",
+   "pongo": "es/tts/691ba24b83b2.m4a",
+   "poniendo": "es/tts/591f5cd2c39d.m4a",
+   "poníais": "es/tts/a59b53084fcc.m4a",
+   "puesto": "es/tts/2906fec3b473.m4a",
+   "puse": "es/tts/e8876e3a388e.m4a",
+   "pusiera": "es/tts/f73ae56f76a7.m4a",
+   "puso": "es/tts/34d1648df53b.m4a",
+   "sellos": "es/tts/4a95a3e31174.m4a",
+   "sobres": "es/tts/4f4ae034d0de.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abuela": "es/tts/3405ba84b9d9.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
@@ -1416,11 +1616,14 @@
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "llamé": "es/tts/94c1087d6ef9.m4a",
    "llegara": "es/tts/d6913bac1057.m4a",
    "lo": "es/tts/a03885567316.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
@@ -1432,11 +1635,14 @@
    "pero": "es/tts/393ccf040658.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "supierais": "es/tts/db0cee6dd24f.m4a",
    "tarjeta": "es/tts/01a0b4feec3a.m4a",
    "tenemos": "es/tts/672256be54a0.m4a",
-   "todas": "es/tts/cfe57650a8ba.m4a"
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "vas": "es/tts/498e48484fe6.m4a"
   },
   "fr": {
    "adresser": "fr/tts/7877227f7e2b.m4a",
@@ -1500,7 +1706,90 @@
    "ait adressé": "fr/tts/899701eedb61.m4a",
    "ayons adressé": "fr/tts/cdcfeca85396.m4a",
    "ayez adressé": "fr/tts/5560b971c17e.m4a",
-   "aient adressé": "fr/tts/fac0ad344c87.m4a"
+   "aient adressé": "fr/tts/fac0ad344c87.m4a",
+   "Ils avaient adressé les lettres avant l'arrivée du facteur.": "fr/tts/9ae9cd553da8.m4a",
+   "J'adressai la lettre ce sombre jour d'hiver.": "fr/tts/1e2696a902f6.m4a",
+   "Vous adressiez la carte quand j'ai appelé.": "fr/tts/997a6f0cb699.m4a",
+   "Il a adressé le colis hier matin.": "fr/tts/6e3476c492ce.m4a",
+   "Nous avons adressé toutes les invitations aujourd'hui.": "fr/tts/b8cdd0ece7ff.m4a",
+   "J'adresse la lettre à ma grand-mère.": "fr/tts/b5d0ad9ea29c.m4a",
+   "Tu es en train d'adresser l'enveloppe ?": "fr/tts/10f779459af1.m4a",
+   "Tu vas adresser la carte après le dîner.": "fr/tts/43c403e7a218.m4a",
+   "Elle adressera l'invitation demain matin.": "fr/tts/083d6c4a8e09.m4a",
+   "Nous adresserions le colis, mais nous n'avons pas de timbres.": "fr/tts/2b70aaadb11b.m4a",
+   "Vous auriez adressé la carte si vous l'aviez su.": "fr/tts/667519237138.m4a",
+   "Je veux qu'ils adressent les enveloppes.": "fr/tts/4a54f4aee007.m4a",
+   "Il fallait que j'aie adressé la lettre avant midi.": "fr/tts/75f2df0b89ee.m4a",
+   "Elle adresse une question au monsieur.": "fr/tts/867459d67bc3.m4a",
+   "adressé": "fr/tts/ca39995c7a7a.m4a",
+   "colis": "fr/tts/5568713c4716.m4a",
+   "d'adresser": "fr/tts/856cb07999eb.m4a",
+   "d'hiver": "fr/tts/670a6672b9d9.m4a",
+   "enveloppes": "fr/tts/266c52f8af58.m4a",
+   "facteur": "fr/tts/0ebdbfc7d193.m4a",
+   "fallait": "fr/tts/f57f99b44d30.m4a",
+   "invitations": "fr/tts/0828984f5284.m4a",
+   "j'adressai": "fr/tts/1b3c979565e3.m4a",
+   "j'adresse": "fr/tts/fd2c3c54875c.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "l'aviez": "fr/tts/12a2995343ae.m4a",
+   "l'enveloppe": "fr/tts/c3dc6cf55018.m4a",
+   "l'invitation": "fr/tts/21f9e24a21c2.m4a",
+   "lettres": "fr/tts/baa289370fef.m4a",
+   "monsieur": "fr/tts/66bbe1f4b051.m4a",
+   "question": "fr/tts/02236035110a.m4a",
+   "sombre": "fr/tts/f0a8e90843f3.m4a",
+   "timbres": "fr/tts/da1f873043f7.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "appelé": "fr/tts/346d4631be26.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "carte": "fr/tts/f301611b8c9b.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'aie": "fr/tts/e545d12facac.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "midi": "fr/tts/54279df694b7.m4a",
+   "n'avons": "fr/tts/d8bc04b4ee8b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "toutes": "fr/tts/6a7993c1e090.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

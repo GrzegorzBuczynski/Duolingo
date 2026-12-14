@@ -386,6 +386,12 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "My znaliśmy tych sąsiadów dużo wcześniej.",
+   "en": "We had known those neighbours long before.",
+   "es": "Habíamos conocido a esos vecinos mucho antes.",
+   "fr": "Nous avions connu ces voisins bien avant."
+  },
   "LIT": {
    "pl": "Tego dnia król poznał strach.",
    "en": "That day, the king knew fear.",
@@ -397,6 +403,12 @@
    "en": "I knew all my neighbours when I was little.",
    "es": "Cuando era pequeño, conocía a todos mis vecinos.",
    "fr": "Quand j'étais petit, je connaissais tous mes voisins."
+  },
+  "PAST": {
+   "pl": "Ty znałeś moją babcię w Krakowie.",
+   "en": "You knew my grandmother in Kraków.",
+   "es": "Conociste a mi abuela en Cracovia.",
+   "fr": "Tu as connu ma grand-mère à Cracovie."
   },
   "PERF": {
    "pl": "Nigdy nie znałem nikogo tak miłego.",
@@ -436,12 +448,12 @@
   },
   "SUBJ": {
    "pl": "Chcemy, żebyście poznali naszą kuzynkę.",
-   "en": "We want you to know our cousin.",
+   "en": "We want you to meet our cousin.",
    "es": "Queremos que conozcáis a nuestra prima.",
    "fr": "Nous voulons que vous connaissiez notre cousine."
   },
   "SUBJ2": {
-   "pl": "Przykro mi, że nie poznałeś mojego dziadka.",
+   "pl": "Przykro mi, że nigdy nie poznałeś mojego dziadka.",
    "en": "I am sorry that you never knew my grandfather.",
    "es": "Siento que no conocieras a mi abuelo.",
    "fr": "Je suis désolé que tu n'aies pas connu mon grand-père."
@@ -538,9 +550,24 @@
      "es": "Ella conoció a otra generación de artistas en esta galería.",
      "pl": "Poznała inne pokolenie artystów w tej galerii.",
      "fr": "Elle a connu une autre génération d'artistes dans cette galerie."
+    },
+    {
+     "es": "En el tren conoció a Marta, una maestra de un pueblo pequeño.",
+     "pl": "W pociągu poznał Martę, nauczycielkę z małego miasteczka.",
+     "fr": "Dans le train, il a rencontré Marta, une institutrice d'une petite ville."
+    },
+    {
+     "es": "Thomas conoció a sus compañeros durante la pausa de las diez.",
+     "pl": "Thomas poznał swoich współpracowników w trakcie przerwy o dziesiątej.",
+     "fr": "Thomas a rencontré ses collègues pendant la pause de dix heures."
     }
    ],
    "PRES": [
+    {
+     "es": "Allí conoce a Bruno y le da la mano.",
+     "pl": "Tam poznaje Brunona i podaje mu rękę.",
+     "fr": "Là il rencontre Bruno et lui serre la main."
+    },
     {
      "es": "Fatou conoce bien a Félix desde la escuela.",
      "pl": "Fatou dobrze zna Félix jeszcze ze szkoły.",
@@ -581,49 +608,49 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "also": {
-    "pl": "także",
+    "pl": "także, również",
     "es": "también",
     "fr": "aussi"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "another": {
-    "pl": "inny",
+    "pl": "inny, jeszcze jeden",
     "es": "otro",
-    "fr": "une autre"
+    "fr": "un autre"
    },
    "anyone": {
-    "pl": "ktokolwiek",
-    "es": "a nadie",
-    "fr": "quiconque"
+    "pl": "ktokolwiek, ktokolwiek",
+    "es": "alguien, nadie",
+    "fr": "quelqu'un, personne"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "artists": {
     "pl": "artyści",
@@ -636,14 +663,19 @@
     "fr": "astronaute"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "be": {
     "pl": "być",
-    "es": "ser",
+    "es": "ser, estar",
     "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "ben": {
     "pl": "Ben (imię)",
@@ -651,9 +683,9 @@
     "fr": "Ben (prénom)"
    },
    "broken": {
-    "pl": "zepsuty",
-    "es": "roto",
-    "fr": "cassé"
+    "pl": "łamać, zepsuć",
+    "es": "romper, partir",
+    "fr": "casser, briser"
    },
    "carol": {
     "pl": "kolędę",
@@ -661,9 +693,9 @@
     "fr": "cantique"
    },
    "cousin": {
-    "pl": "kuzynka",
-    "es": "prima",
-    "fr": "cousine"
+    "pl": "kuzyn, kuzynka",
+    "es": "primo, prima",
+    "fr": "cousin, cousine"
    },
    "day": {
     "pl": "dzień",
@@ -671,39 +703,39 @@
     "fr": "jour"
    },
    "director": {
-    "pl": "dyrektor",
+    "pl": "dyrektor, reżyser",
     "es": "director",
-    "fr": "directeur"
+    "fr": "directeur, réalisateur"
    },
    "district": {
-    "pl": "dzielnica",
-    "es": "barrio",
-    "fr": "quartier"
+    "pl": "dzielnica, okręg",
+    "es": "distrito, barrio",
+    "fr": "quartier, district"
    },
    "do": {
-    "pl": "zrobić",
-    "es": "hacer",
-    "fr": "faire"
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "down": {
-    "pl": "w dół",
+    "pl": "w dół, na dół",
     "es": "abajo",
     "fr": "en bas"
    },
    "each": {
-    "pl": "każdy",
-    "es": "cada",
-    "fr": "chaque"
+    "pl": "każdy, każdy z",
+    "es": "cada, cada uno",
+    "fr": "chaque, chacun"
    },
    "everybody": {
-    "pl": "wszyscy",
+    "pl": "wszyscy, każdy",
     "es": "todos",
     "fr": "tout le monde"
    },
    "everyone": {
-    "pl": "wszyscy",
-    "es": "todos",
-    "fr": "tout le monde"
+    "pl": "wszyscy, każdy",
+    "es": "todos, cada uno",
+    "fr": "tout le monde, chacun"
    },
    "everything": {
     "pl": "wszystko",
@@ -711,9 +743,9 @@
     "fr": "tout"
    },
    "explained": {
-    "pl": "wyjaśnił",
-    "es": "explicó",
-    "fr": "a expliqué"
+    "pl": "wyjaśniać, tłumaczyć",
+    "es": "explicar",
+    "fr": "expliquer"
    },
    "family": {
     "pl": "rodzina",
@@ -726,14 +758,14 @@
     "fr": "Fatou (prénom)"
    },
    "fear": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "es": "miedo",
     "fr": "peur"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "félix": {
     "pl": "Félix (imię)",
@@ -746,19 +778,24 @@
     "fr": "galerie"
    },
    "generation": {
-    "pl": "pokolenie",
+    "pl": "pokolenie, generacja",
     "es": "generación",
     "fr": "génération"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandfather": {
     "pl": "dziadek",
     "es": "abuelo",
     "fr": "grand-père"
+   },
+   "grandmother": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "grand-mère"
    },
    "grandson": {
     "pl": "wnuk",
@@ -766,14 +803,14 @@
     "fr": "petit-fils"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -782,18 +819,18 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "here": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "es": "aquí",
     "fr": "ici"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -801,24 +838,24 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "kind": {
-    "pl": "miły",
-    "es": "amable",
-    "fr": "gentil"
+    "pl": "miły, uprzejmy",
+    "es": "amable, bueno",
+    "fr": "gentil, aimable"
    },
    "king": {
     "pl": "król",
@@ -826,54 +863,69 @@
     "fr": "roi"
    },
    "knew": {
-    "pl": "wiedział",
-    "es": "sabía",
-    "fr": "savait"
+    "pl": "znać",
+    "es": "conocer",
+    "fr": "connaître"
    },
    "know": {
-    "pl": "zna",
-    "es": "saber",
-    "fr": "savoir"
+    "pl": "znać",
+    "es": "conocer",
+    "fr": "connaître"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "znać",
+    "es": "conocer",
+    "fr": "connaître"
    },
    "knows": {
-    "pl": "wie",
-    "es": "sabe",
-    "fr": "sait"
+    "pl": "znać",
+    "es": "conocer",
+    "fr": "connaître"
+   },
+   "kraków": {
+    "pl": "Kraków (miasto)",
+    "es": "Cracovia (ciudad)",
+    "fr": "Cracovie (ville)"
    },
    "little": {
-    "pl": "mały",
-    "es": "pequeño",
-    "fr": "petit"
+    "pl": "mały, trochę",
+    "es": "pequeño, poco",
+    "fr": "petit, peu"
    },
    "lived": {
-    "pl": "mieszkał",
-    "es": "vivía",
-    "fr": "vivait"
+    "pl": "mieszkać, żyć",
+    "es": "vivir",
+    "fr": "habiter, vivre"
    },
    "london": {
     "pl": "Londyn (miasto)",
     "es": "Londres (ciudad)",
     "fr": "Londres (ville)"
    },
+   "long": {
+    "pl": "długi, długo",
+    "es": "largo, mucho tiempo",
+    "fr": "long, longtemps"
+   },
    "making": {
-    "pl": "kręci (film)",
-    "es": "está rodando (una película)",
-    "fr": "tourne (un film)"
+    "pl": "robić, czynić",
+    "es": "hacer",
+    "fr": "faire"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
+   "meet": {
+    "pl": "poznać, spotkać",
+    "es": "conocer, encontrarse",
+    "fr": "rencontrer, faire connaissance"
+   },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "neighbours": {
     "pl": "sąsiedzi",
@@ -882,7 +934,7 @@
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "new": {
@@ -896,14 +948,14 @@
     "fr": "ne... pas"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "orderly": {
     "pl": "uporządkowany",
@@ -911,14 +963,14 @@
     "fr": "bien ordonné"
    },
    "other": {
-    "pl": "inne",
-    "es": "otros",
-    "fr": "autres"
+    "pl": "inny, drugi",
+    "es": "otro",
+    "fr": "autre"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "parents": {
     "pl": "rodzice",
@@ -931,14 +983,14 @@
     "fr": "productrice"
    },
    "real": {
-    "pl": "prawdziwy",
-    "es": "verdadero",
-    "fr": "vrai"
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "verdadero, real",
+    "fr": "vrai, réel"
    },
    "said": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "school": {
     "pl": "szkoła",
@@ -946,9 +998,9 @@
     "fr": "école"
    },
    "settled": {
-    "pl": "rozlokowali się",
-    "es": "se instalaron",
-    "fr": "se sont installés"
+    "pl": "osiedlić się, zadomowić się",
+    "es": "instalarse, establecerse",
+    "fr": "s'installer"
    },
    "she": {
     "pl": "ona",
@@ -956,49 +1008,54 @@
     "fr": "elle"
    },
    "smiled": {
-    "pl": "uśmiechnął się",
-    "es": "sonrió",
-    "fr": "a souri"
+    "pl": "uśmiechać się, uśmiechnąć się",
+    "es": "sonreír",
+    "fr": "sourire"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "sorry": {
-    "pl": "przepraszam",
-    "es": "lo siento",
-    "fr": "désolée"
+    "pl": "przykro mi, przepraszam",
+    "es": "lo siento, arrepentido",
+    "fr": "désolé, navré"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "those": {
+    "pl": "te",
+    "es": "esos, esas",
+    "fr": "ces"
    },
    "thriller": {
     "pl": "thriller",
@@ -1006,9 +1063,9 @@
     "fr": "thriller"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "train": {
     "pl": "pociąg",
@@ -1016,24 +1073,24 @@
     "fr": "train"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "visited": {
-    "pl": "odwiedził",
-    "es": "visitó",
-    "fr": "visitait"
+    "pl": "odwiedzać, odwiedzić",
+    "es": "visitar",
+    "fr": "visiter, rendre visite"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1052,70 +1109,78 @@
    },
    "where": {
     "pl": "gdzie",
-    "es": "donde",
+    "es": "dónde",
     "fr": "où"
    },
    "who": {
-    "pl": "który",
-    "es": "que",
+    "pl": "kto",
+    "es": "quién",
     "fr": "qui"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
    },
    "abuelo": {
     "pl": "dziadek",
     "fr": "grand-père"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "allí": {
     "pl": "tam",
-    "fr": "là"
+    "fr": "là, là-bas"
    },
    "amable": {
-    "pl": "miły",
-    "fr": "gentil"
+    "pl": "uprzejmy, miły",
+    "fr": "gentil, aimable"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "antiguos": {
-    "pl": "stare",
-    "fr": "anciens"
+    "pl": "stare, dawne, starożytne",
+    "fr": "anciens, vieux"
    },
    "aquel": {
     "pl": "tamten",
-    "fr": "cet"
+    "fr": "ce, cet (là-bas)"
    },
    "aquellos": {
-    "pl": "tamte",
-    "fr": "ces"
+    "pl": "tamte, owo",
+    "fr": "ces, ceux-là"
    },
    "aquí": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "fr": "ici"
    },
    "artistas": {
@@ -1123,7 +1188,7 @@
     "fr": "artistes"
    },
    "barrio": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, osiedle",
     "fr": "quartier"
    },
    "ben": {
@@ -1134,93 +1199,145 @@
     "pl": "dobrze",
     "fr": "bien"
    },
+   "bruno": {
+    "pl": "Bruno (imię)",
+    "fr": "Bruno (prénom)"
+   },
    "coches": {
     "pl": "samochody",
     "fr": "voitures"
    },
    "colegio": {
     "pl": "szkoła",
-    "fr": "école"
+    "fr": "école, collège"
    },
    "como": {
-    "pl": "jak",
+    "pl": "jak, jako",
     "fr": "comme"
    },
+   "compañeros": {
+    "pl": "koleżankę i kolegów, towarzyszy",
+    "fr": "camarades, collègues"
+   },
    "conoce": {
-    "pl": "zna",
-    "fr": "connaît"
+    "pl": "znać",
+    "fr": "connaître"
    },
    "conocer": {
-    "pl": "poznać",
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conocerá": {
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conocerías": {
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conoces": {
+    "pl": "znać",
     "fr": "connaître"
    },
    "conocido": {
-    "pl": "znany",
-    "fr": "connu"
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conocieras": {
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conociste": {
+    "pl": "znać",
+    "fr": "connaître"
    },
    "conoció": {
-    "pl": "poznał",
-    "fr": "rencontra"
+    "pl": "znać",
+    "fr": "connaître"
    },
    "conocía": {
-    "pl": "znał",
-    "fr": "connaissait"
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "conozcáis": {
+    "pl": "znać",
+    "fr": "connaître"
+   },
+   "cracovia": {
+    "pl": "Kraków (miasto)",
+    "fr": "Cracovie (ville)"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "da": {
+    "pl": "dawać (on/ona)",
+    "fr": "donner (il donne)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "desde": {
-    "pl": "od",
+    "pl": "od, od czasu",
     "fr": "depuis"
+   },
+   "diez": {
+    "pl": "dziesięć",
+    "fr": "dix"
    },
    "difícil": {
     "pl": "trudny",
     "fr": "difficile"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "escuela": {
     "pl": "szkoła",
     "fr": "école"
    },
    "ese": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
+   },
+   "esos": {
+    "pl": "te (męskoosobowe)",
+    "fr": "ces, ceux-là"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "explicó": {
-    "pl": "wyjaśnił",
-    "fr": "expliqua"
+    "pl": "wyjaśniać, tłumaczyć",
+    "fr": "expliquer"
    },
    "familia": {
     "pl": "rodzina",
@@ -1243,44 +1360,72 @@
     "fr": "génération"
    },
    "habrías": {
-    "pl": "byś (habrías entendido – zrozumiałabyś)",
-    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
    },
    "he": {
-    "pl": "(haber – czasownik posiłkowy; he leído – przeczytałam)",
-    "fr": "(haber – auxiliaire ; he leído – j'ai lu)"
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "hubieras": {
-    "pl": "gdybyś (hubieras visto – gdybyś widziała)",
-    "fr": "si tu avais (hubieras visto – si tu avais vu)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "le": {
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
+   "maestra": {
+    "pl": "nauczycielka",
+    "fr": "maîtresse (institutrice)"
+   },
+   "mano": {
+    "pl": "ręka, dłoń",
+    "fr": "main"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "fr": "Marta (prénom)"
+   },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "miedo": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "fr": "peur"
    },
    "mis": {
-    "pl": "moi",
+    "pl": "moje, moi (zaimek dzierż.)",
     "fr": "mes"
+   },
+   "mucho": {
+    "pl": "dużo, wiele",
+    "fr": "beaucoup"
    },
    "nadie": {
     "pl": "nikt",
@@ -1288,42 +1433,46 @@
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nuestra": {
     "pl": "nasza",
-    "fr": "notre (féminin)"
+    "fr": "notre"
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "nunca": {
     "pl": "nigdy",
     "fr": "jamais"
    },
    "otra": {
-    "pl": "inna",
+    "pl": "inna, druga",
     "fr": "autre"
    },
    "padres": {
     "pl": "rodzice",
     "fr": "parents"
    },
+   "pausa": {
+    "pl": "pauza, przerwa",
+    "fr": "pause"
+   },
    "pequeño": {
     "pl": "mały",
     "fr": "petit"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "prima": {
     "pl": "kuzynka",
     "fr": "cousine"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "profundo": {
@@ -1331,15 +1480,23 @@
     "fr": "profond"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
+   },
+   "pueblo": {
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "queremos": {
+    "pl": "chcieć (my)",
+    "fr": "vouloir (nous)"
    },
    "respeto": {
-    "pl": "szacunek",
+    "pl": "szacunek, poszanowanie",
     "fr": "respect"
    },
    "rey": {
@@ -1347,162 +1504,234 @@
     "fr": "roi"
    },
    "sería": {
-    "pl": "byłaby",
-    "fr": "serait"
+    "pl": "być (tryb warunkowy)",
+    "fr": "être (conditionnel)"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siento": {
-    "pl": "czuję (sentirse – czuć się)",
-    "fr": "je me sens (sentirse – se sentir)"
+    "pl": "czuć, żałować",
+    "fr": "sentir, regretter"
    },
    "sintió": {
-    "pl": "poczuł",
-    "fr": "a ressenti"
+    "pl": "czuć, odczuwać",
+    "fr": "sentir"
    },
    "sonrió": {
-    "pl": "uśmiechnął się",
-    "fr": "a souri"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "supuso": {
-    "pl": "uznał / założył",
-    "fr": "supposa / pensa"
+    "pl": "zakładać, przypuszczać",
+    "fr": "supposer"
+   },
+   "sus": {
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "thomas": {
+    "pl": "Thomas (imię)",
+    "fr": "Thomas (prénom)"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
+   "tren": {
+    "pl": "pociąg",
+    "fr": "train"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vecinos": {
     "pl": "sąsiedzi",
     "fr": "voisins"
    },
    "venido": {
-    "pl": "przyszedł (imiesłów od venir)",
-    "fr": "venu (participe passé de venir)"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
+   },
+   "vivieras": {
+    "pl": "mieszkać, żyć",
+    "fr": "habiter, vivre"
    },
    "vivir": {
-    "pl": "żyć",
-    "fr": "vivre"
+    "pl": "mieszkać, żyć",
+    "fr": "habiter, vivre"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "anciennes": {
-    "pl": "staromodne",
+    "pl": "dawne, stare",
     "es": "antiguas"
    },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aurais": {
-    "pl": "miałbyś",
-    "es": "habría / tendrías"
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
    },
    "autre": {
-    "pl": "inny",
+    "pl": "inny, inne",
     "es": "otro"
    },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avions": {
+    "pl": "mieć (my, czas przeszły)",
+    "es": "tener (nosotros, pasado)"
+   },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "ces": {
     "pl": "te",
-    "es": "esos"
+    "es": "estos, estas"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "collège": {
+    "pl": "gimnazjum, szkoła średnia",
+    "es": "instituto"
+   },
+   "connais": {
+    "pl": "znać",
+    "es": "conocer"
+   },
+   "connaissais": {
+    "pl": "znać",
+    "es": "conocer"
    },
    "connaissait": {
-    "pl": "znał",
-    "es": "conocía"
+    "pl": "znać",
+    "es": "conocer"
+   },
+   "connaissiez": {
+    "pl": "znać",
+    "es": "conocer"
    },
    "connaît": {
-    "pl": "zna",
-    "es": "conoce"
+    "pl": "znać",
+    "es": "conocer"
+   },
+   "connaîtra": {
+    "pl": "znać",
+    "es": "conocer"
+   },
+   "connaîtrais": {
+    "pl": "znać",
+    "es": "conocer"
    },
    "connaître": {
-    "pl": "poznać",
+    "pl": "znać",
     "es": "conocer"
    },
    "connu": {
-    "pl": "znany",
-    "es": "conocido"
+    "pl": "znać",
+    "es": "conocer"
+   },
+   "connut": {
+    "pl": "znać",
+    "es": "conocer"
    },
    "cousine": {
     "pl": "kuzynka",
     "es": "prima"
+   },
+   "cracovie": {
+    "pl": "Kraków",
+    "es": "Cracovia"
    },
    "d'artistes": {
     "pl": "artystów (de + artistes)",
     "es": "de artistas (de + artistes)"
    },
    "d'aussi": {
-    "pl": "d'aussi – tak samo (d'aussi observateur – równie spostrzegawczy)",
-    "es": "d'aussi – tan (d'aussi observateur – igual de observador)"
+    "pl": "tak, aż tak",
+    "es": "tan, tan... como"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "depuis": {
-    "pl": "od",
+    "pl": "od, od czasu, przez",
     "es": "desde"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
+   },
+   "désolé": {
+    "pl": "przykro mi, przepraszam",
+    "es": "lo siento, apenado"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "fatou": {
     "pl": "Fatou (imię)",
@@ -1517,8 +1746,12 @@
     "es": "galería"
    },
    "gentil": {
-    "pl": "miły",
-    "es": "amable"
+    "pl": "miły, uprzejmy",
+    "es": "amable, simpático"
+   },
+   "grand-mère": {
+    "pl": "babcia",
+    "es": "abuela"
    },
    "grand-père": {
     "pl": "dziadek",
@@ -1528,48 +1761,56 @@
     "pl": "pokolenie",
     "es": "generación"
    },
+   "habitais": {
+    "pl": "mieszkać (czas przeszły)",
+    "es": "vivir (imperfecto)"
+   },
    "ici": {
     "pl": "tutaj",
     "es": "aquí"
    },
    "j'étais": {
-    "pl": "byłem",
-    "es": "estaba (yo)"
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "jour-là": {
-    "pl": "tamten dzień",
-    "es": "ese día"
+    "pl": "tamten dzień, tego dnia",
+    "es": "aquel día"
    },
    "l'homme": {
     "pl": "mężczyzna",
-    "es": "el hombre"
+    "es": "hombre"
    },
    "l'école": {
     "pl": "szkoła",
     "es": "la escuela"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
    },
    "mon": {
@@ -1577,12 +1818,16 @@
     "es": "mi"
    },
    "monde": {
-    "pl": "świat",
-    "es": "mundo"
+    "pl": "świat, ludzie",
+    "es": "mundo, gente"
    },
    "n'ai": {
-    "pl": "nie (je n'ai pas cru – nie uwierzyłem)",
-    "es": "no (je n'ai pas cru – no creí)"
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "n'aies": {
+    "pl": "mieć (przeczenie)",
+    "es": "haber (negación)"
    },
    "notre": {
     "pl": "nasz",
@@ -1601,19 +1846,19 @@
     "es": "padres"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "petit": {
-    "pl": "mały",
+    "pl": "mały, niewielki",
     "es": "pequeño"
    },
    "peur": {
-    "pl": "strach",
+    "pl": "strach, lęk",
     "es": "miedo"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "qu'il": {
@@ -1625,7 +1870,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "quelqu'un": {
@@ -1637,36 +1882,40 @@
     "es": "rey"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "venu": {
-    "pl": "przyszedł",
-    "es": "venido, vino"
+    "pl": "przyjść, przyjechać (imiesłów)",
+    "es": "venir, venido (participio)"
    },
    "voisins": {
     "pl": "sąsiedzi",
@@ -1674,16 +1923,40 @@
    },
    "voitures": {
     "pl": "samochody",
-    "es": "coches"
+    "es": "coches, autos"
+   },
+   "voulons": {
+    "pl": "chcieć (my)",
+    "es": "querer (nosotros)"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étais": {
+    "pl": "być",
+    "es": "ser, estar"
    }
   }
  },
  "audio": {
   "en": {
+   "We had known those neighbours long before.": "en/tts/73737d9c8fec.m4a",
+   "That day, the king knew fear.": "en/tts/411546a89e4c.m4a",
+   "I knew all my neighbours when I was little.": "en/tts/65c6bcf73652.m4a",
+   "You knew my grandmother in Kraków.": "en/tts/9c6eed64744f.m4a",
+   "I have never known anyone so kind.": "en/tts/aa79c02ba286.m4a",
+   "Do you know the new teacher?": "en/tts/9ce5f5e04353.m4a",
+   "You are going to know everyone at school soon.": "en/tts/766f547a9738.m4a",
+   "Soon the whole school will know her.": "en/tts/53f2dbf938bb.m4a",
+   "You would know my parents if you lived here.": "en/tts/8e1520211737.m4a",
+   "If you had visited us, you would have known my grandfather.": "en/tts/ba80e44e6a4b.m4a",
+   "We want you to meet our cousin.": "en/tts/032983d4f7df.m4a",
+   "I am sorry that you never knew my grandfather.": "en/tts/15fe98fd3b80.m4a",
    "She knew another generation of artists in this gallery.": "en/tts/443cfb7febce.m4a",
    "He had settled in an orderly district where everybody knew each other.": "en/tts/7840d024f89a.m4a",
    "When Ben explained everything, the man smiled and said he knew his family.": "en/tts/3c1a4fb0aac5.m4a",
@@ -1703,21 +1976,12 @@
    "grandson": "en/tts/12ff9f2a5822.m4a",
    "kind": "en/tts/c191ec77ce82.m4a",
    "making": "en/tts/f0e0477bd30b.m4a",
+   "meet": "en/tts/7aaf5c0ebfc9.m4a",
    "orderly": "en/tts/b496dc8719ad.m4a",
    "producer": "en/tts/af3fa2cd21e8.m4a",
    "settled": "en/tts/cecb1383dc26.m4a",
    "thriller": "en/tts/400553de33e8.m4a",
    "visited": "en/tts/7a7bf797250d.m4a",
-   "That day, the king knew fear.": "en/tts/411546a89e4c.m4a",
-   "I knew all my neighbours when I was little.": "en/tts/65c6bcf73652.m4a",
-   "I have never known anyone so kind.": "en/tts/aa79c02ba286.m4a",
-   "Do you know the new teacher?": "en/tts/9ce5f5e04353.m4a",
-   "You are going to know everyone at school soon.": "en/tts/766f547a9738.m4a",
-   "Soon the whole school will know her.": "en/tts/53f2dbf938bb.m4a",
-   "You would know my parents if you lived here.": "en/tts/8e1520211737.m4a",
-   "If you had visited us, you would have known my grandfather.": "en/tts/ba80e44e6a4b.m4a",
-   "We want you to know our cousin.": "en/tts/99785da7f4ca.m4a",
-   "I am sorry that you never knew my grandfather.": "en/tts/15fe98fd3b80.m4a",
    "to know (someone)": "en/tts/cbcb2c0ade68.m4a",
    "had known": "en/tts/9935528cee98.m4a",
    "knew": "en/tts/2490c17c58d2.m4a",
@@ -1741,6 +2005,7 @@
    "are": "en/tts/3abca4d16fdd.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "be": "en/tts/85ebfa493dc2.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "ben": "en/tts/0dc937928585.m4a",
    "broken": "en/tts/3d6b56d5f976.m4a",
    "cousin": "en/tts/d001c1ca0f96.m4a",
@@ -1758,6 +2023,7 @@
    "from": "en/tts/7495922c08ea.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "grandfather": "en/tts/cd439d10337a.m4a",
+   "grandmother": "en/tts/88f74dfe38c0.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -1770,9 +2036,11 @@
    "is": "en/tts/0a936df9e4ce.m4a",
    "king": "en/tts/bcd10cd93ca0.m4a",
    "known": "en/tts/db0c2321afdb.m4a",
+   "kraków": "en/tts/5995845fb71d.m4a",
    "little": "en/tts/915caf88ae14.m4a",
    "lived": "en/tts/c1df3b319d41.m4a",
    "london": "en/tts/ebe6a3ed4819.m4a",
+   "long": "en/tts/8a02dc5627fa.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
    "neighbours": "en/tts/bcf5bd9dc2c6.m4a",
@@ -1797,6 +2065,7 @@
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
+   "those": "en/tts/ee5ec15a7f27.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "train": "en/tts/2b8eedfeb212.m4a",
    "us": "en/tts/fcfcd1e631e6.m4a",
@@ -1874,29 +2143,10 @@
    "conociéramos": "es/tts/09f8797d0750.m4a",
    "conocierais": "es/tts/145c25670862.m4a",
    "conocieran": "es/tts/92af5338bbae.m4a",
-   "El hombre me dijo que él conocía bien aquellos coches antiguos.": "es/tts/c051101b931b.m4a",
-   "Sintió un profundo respeto por aquel hombre que lo conocía tan bien.": "es/tts/8e3de03b083f.m4a",
-   "Como no conocía a nadie en el barrio, supuso que vivir allí sería difícil.": "es/tts/63aaa134bf6f.m4a",
-   "Cuando Ben explicó todo, el hombre sonrió y dijo que conocía a su familia.": "es/tts/13e52e798038.m4a",
-   "Ella conoció a otra generación de artistas en esta galería.": "es/tts/fe443b64f08c.m4a",
-   "Fatou conoce bien a Félix desde la escuela.": "es/tts/3d67373d4fce.m4a",
-   "antiguos": "es/tts/7bafc898761d.m4a",
-   "aquellos": "es/tts/d42ea2bf3821.m4a",
-   "artistas": "es/tts/e66c489383d3.m4a",
-   "conocido": "es/tts/e2514a413c6a.m4a",
-   "explicó": "es/tts/800d4fa2d79b.m4a",
-   "félix": "es/tts/50f354b57e15.m4a",
-   "galería": "es/tts/c05bc97ec9d5.m4a",
-   "generación": "es/tts/27ab6da38bc3.m4a",
-   "habrías": "es/tts/d0a57c5929d9.m4a",
-   "hubieras": "es/tts/2df19b520633.m4a",
-   "prima": "es/tts/d20d9e35f65e.m4a",
-   "profundo": "es/tts/4d753dc74253.m4a",
-   "respeto": "es/tts/ec0ec1932ff6.m4a",
-   "sintió": "es/tts/67097d662ec9.m4a",
-   "supuso": "es/tts/827eb6efb326.m4a",
+   "Habíamos conocido a esos vecinos mucho antes.": "es/tts/e82658606634.m4a",
    "Ese día, el rey conoció el miedo.": "es/tts/bdd2bf2a4983.m4a",
    "Cuando era pequeño, conocía a todos mis vecinos.": "es/tts/02a11576a29d.m4a",
+   "Conociste a mi abuela en Cracovia.": "es/tts/8c7896fd71e1.m4a",
    "Nunca he conocido a nadie tan amable.": "es/tts/44a3f9690eec.m4a",
    "¿Conoces al profesor nuevo?": "es/tts/e55cbe07faea.m4a",
    "Pronto vas a conocer a todos en el colegio.": "es/tts/84dcb2255fcb.m4a",
@@ -1905,24 +2155,57 @@
    "Si hubieras venido, habrías conocido a mi abuelo.": "es/tts/d82fc5b34474.m4a",
    "Queremos que conozcáis a nuestra prima.": "es/tts/82270cbd9e8e.m4a",
    "Siento que no conocieras a mi abuelo.": "es/tts/0ff6db588be9.m4a",
+   "El hombre me dijo que él conocía bien aquellos coches antiguos.": "es/tts/c051101b931b.m4a",
+   "Sintió un profundo respeto por aquel hombre que lo conocía tan bien.": "es/tts/8e3de03b083f.m4a",
+   "Como no conocía a nadie en el barrio, supuso que vivir allí sería difícil.": "es/tts/63aaa134bf6f.m4a",
+   "Cuando Ben explicó todo, el hombre sonrió y dijo que conocía a su familia.": "es/tts/13e52e798038.m4a",
+   "Ella conoció a otra generación de artistas en esta galería.": "es/tts/fe443b64f08c.m4a",
+   "En el tren conoció a Marta, una maestra de un pueblo pequeño.": "es/tts/17a865d9ba47.m4a",
+   "Thomas conoció a sus compañeros durante la pausa de las diez.": "es/tts/3eeba30ea283.m4a",
+   "Allí conoce a Bruno y le da la mano.": "es/tts/e3660de0e814.m4a",
+   "Fatou conoce bien a Félix desde la escuela.": "es/tts/3d67373d4fce.m4a",
+   "amable": "es/tts/e25e35155916.m4a",
+   "antiguos": "es/tts/7bafc898761d.m4a",
+   "aquellos": "es/tts/d42ea2bf3821.m4a",
+   "artistas": "es/tts/e66c489383d3.m4a",
+   "conocido": "es/tts/e2514a413c6a.m4a",
+   "félix": "es/tts/50f354b57e15.m4a",
+   "galería": "es/tts/c05bc97ec9d5.m4a",
+   "generación": "es/tts/27ab6da38bc3.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "maestra": "es/tts/e48786cbce32.m4a",
+   "pausa": "es/tts/5d1c8dbc2afe.m4a",
+   "prima": "es/tts/d20d9e35f65e.m4a",
+   "profundo": "es/tts/4d753dc74253.m4a",
+   "respeto": "es/tts/ec0ec1932ff6.m4a",
+   "siento": "es/tts/770ce5132803.m4a",
+   "sintió": "es/tts/67097d662ec9.m4a",
+   "supuso": "es/tts/827eb6efb326.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
    "abuelo": "es/tts/a21cec211fb7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "allí": "es/tts/26322c630c66.m4a",
-   "amable": "es/tts/e25e35155916.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "aquel": "es/tts/df509937b101.m4a",
    "aquí": "es/tts/c279256f977c.m4a",
    "barrio": "es/tts/49eb379e2ff7.m4a",
    "ben": "es/tts/3319290ee014.m4a",
    "bien": "es/tts/92a28fb4ebb8.m4a",
+   "bruno": "es/tts/4b406e776c0d.m4a",
    "coches": "es/tts/0aaeb21d9ed1.m4a",
    "colegio": "es/tts/c2798ad9ff6e.m4a",
    "como": "es/tts/04fdf11d8ce6.m4a",
+   "compañeros": "es/tts/ba60cddd9b4d.m4a",
+   "cracovia": "es/tts/dafbccdcdbe7.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
+   "da": "es/tts/bba2dbd5f8f8.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "desde": "es/tts/67d6c65e2731.m4a",
+   "diez": "es/tts/b064e5f29091.m4a",
    "difícil": "es/tts/0e2ecc1bd00d.m4a",
    "dijo": "es/tts/86b37d4b2623.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
@@ -1930,17 +2213,26 @@
    "era": "es/tts/d3a7d7a38c82.m4a",
    "escuela": "es/tts/a07350b343cf.m4a",
    "ese": "es/tts/aac2b96bd803.m4a",
+   "esos": "es/tts/23819977446b.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "explicó": "es/tts/800d4fa2d79b.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
    "fatou": "es/tts/84fec22bf0cb.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
    "he": "es/tts/4eb26b3fee78.m4a",
    "hombre": "es/tts/d2b561747d3b.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
    "lo": "es/tts/a03885567316.m4a",
+   "mano": "es/tts/d6a3dec55a60.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
    "mi": "es/tts/b1c80c73b76c.m4a",
    "miedo": "es/tts/6e4a21e47583.m4a",
    "mis": "es/tts/041ac78571b8.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
    "nadie": "es/tts/13b44cc03efd.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "nuestra": "es/tts/54fbaac6e960.m4a",
@@ -1952,20 +2244,27 @@
    "por": "es/tts/532bb7f9ed99.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
+   "pueblo": "es/tts/e5cab4a8a7e6.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "queremos": "es/tts/c54187616572.m4a",
    "rey": "es/tts/0c368588bc23.m4a",
    "sería": "es/tts/e8d282f89fe0.m4a",
    "si": "es/tts/daede5ff506e.m4a",
-   "siento": "es/tts/770ce5132803.m4a",
    "sonrió": "es/tts/e06c0c55b5ba.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
    "tan": "es/tts/f506768dafb9.m4a",
+   "thomas": "es/tts/0f9ffac68542.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
+   "tren": "es/tts/983bd14cae4d.m4a",
    "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
    "vecinos": "es/tts/b915bf60c3f5.m4a",
    "venido": "es/tts/422ec6af6ac0.m4a",
+   "vivieras": "es/tts/9207d493c8ac.m4a",
    "vivir": "es/tts/e93c7e010ba4.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "él": "es/tts/895aee5e4705.m4a"
@@ -2034,31 +2333,98 @@
    "ayons connu": "fr/tts/6124daaa6013.m4a",
    "ayez connu": "fr/tts/b7cc4ef352f3.m4a",
    "aient connu": "fr/tts/47895275113f.m4a",
+   "Nous avions connu ces voisins bien avant.": "fr/tts/4162c199c21c.m4a",
+   "Ce jour-là, le roi connut la peur.": "fr/tts/b944eaa32d17.m4a",
+   "Quand j'étais petit, je connaissais tous mes voisins.": "fr/tts/3544181a4508.m4a",
+   "Tu as connu ma grand-mère à Cracovie.": "fr/tts/94ffc43ba220.m4a",
+   "Je n'ai jamais connu quelqu'un d'aussi gentil.": "fr/tts/5b0fc4bb6725.m4a",
+   "Est-ce que tu connais le nouveau professeur ?": "fr/tts/6bd84ebeca13.m4a",
+   "Tu vas bientôt connaître tout le monde au collège.": "fr/tts/2a22c8140da6.m4a",
+   "Bientôt toute l'école la connaîtra.": "fr/tts/d65e9dc5e51c.m4a",
+   "Tu connaîtrais mes parents si tu habitais ici.": "fr/tts/c99f16519567.m4a",
+   "Si tu étais venu, tu aurais connu mon grand-père.": "fr/tts/2e9430ff7584.m4a",
+   "Nous voulons que vous connaissiez notre cousine.": "fr/tts/b11383340799.m4a",
+   "Je suis désolé que tu n'aies pas connu mon grand-père.": "fr/tts/b53b7b282db4.m4a",
    "L'homme m'a dit qu'il connaissait bien ces anciennes voitures.": "fr/tts/82bafb2d8ae5.m4a",
    "Elle a connu une autre génération d'artistes dans cette galerie.": "fr/tts/051acbd64112.m4a",
    "Fatou connaît bien Félix depuis l'école.": "fr/tts/17b4ab054120.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "anciennes": "fr/tts/14ba75629c9f.m4a",
+   "collège": "fr/tts/ff8474e93df7.m4a",
+   "connu": "fr/tts/9b917bf9822a.m4a",
+   "cracovie": "fr/tts/24776e1d3216.m4a",
+   "d'artistes": "fr/tts/1cef49c7cce0.m4a",
+   "d'aussi": "fr/tts/c8e53bf0a037.m4a",
+   "désolé": "fr/tts/136a3b38b665.m4a",
+   "fatou": "fr/tts/364167b81d8c.m4a",
+   "félix": "fr/tts/7be20586471d.m4a",
+   "galerie": "fr/tts/ca5a024722f0.m4a",
+   "gentil": "fr/tts/37edb380a64a.m4a",
+   "génération": "fr/tts/c16a12416832.m4a",
+   "jour-là": "fr/tts/1f652f3996d9.m4a",
+   "n'aies": "fr/tts/cd509d70329f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
    "autre": "fr/tts/0ae0c8215f24.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avions": "fr/tts/0fee30e274d7.m4a",
    "bien": "fr/tts/76516328387a.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
    "ces": "fr/tts/2554e70964dd.m4a",
    "cette": "fr/tts/686ff2091db2.m4a",
-   "connu": "fr/tts/9b917bf9822a.m4a",
-   "d'artistes": "fr/tts/1cef49c7cce0.m4a",
+   "cousine": "fr/tts/25460ab89542.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
    "depuis": "fr/tts/ce9276f35d3d.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
-   "fatou": "fr/tts/364167b81d8c.m4a",
-   "félix": "fr/tts/7be20586471d.m4a",
-   "galerie": "fr/tts/ca5a024722f0.m4a",
-   "génération": "fr/tts/c16a12416832.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "grand-mère": "fr/tts/c6281365b6aa.m4a",
+   "grand-père": "fr/tts/bc95264b7740.m4a",
+   "habitais": "fr/tts/b76174871ec8.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "l'homme": "fr/tts/d372767bfbaf.m4a",
    "l'école": "fr/tts/4af104fe575d.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
    "m'a": "fr/tts/de0127bd55a3.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "monde": "fr/tts/845d6c30a6d7.m4a",
+   "n'ai": "fr/tts/d8c64d456d12.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "peur": "fr/tts/43f012c4372a.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
    "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "quelqu'un": "fr/tts/c2dcd67e09fe.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "voitures": "fr/tts/6ff81ae84104.m4a"
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "venu": "fr/tts/729f2d84a0bb.m4a",
+   "voisins": "fr/tts/f26236180574.m4a",
+   "voitures": "fr/tts/6ff81ae84104.m4a",
+   "voulons": "fr/tts/0159e005ed1c.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étais": "fr/tts/13de887eb46c.m4a"
   }
  }
 }

@@ -18,7 +18,12 @@ node tools/verbs.js stories lokalnie    # to samo bez zleceń: opowieściom bez 
 node tools/verbs.js build && node tools/tts.js verbs && node tools/verbs.js check
 ```
 
-`--rownolegle N` ustala liczbę zleceń naraz. Przerwane polecenie można uruchomić ponownie: zapis następuje po każdej fali.
+`verbs.js spelling` zbiera słowa nieznane programowi (UniMorph, odmiana, treść kursów), `delegate` ocenia je dwa razy, a zdania z nieistniejącymi
+słowami są usuwane; po nim `examples` i `review` (robią tylko braki). Zlecenia czasowników idą z temperaturą 0,3: przy 1,0 model wtrącał obce
+znaki i nieistniejące polskie formy (test 2026-12-14; `top_p` i dostawcy fp8 nie pomagały).
+
+`--rownolegle N` ustala liczbę zleceń naraz, `--myslenie minimal|low|medium|high` poziom rozumowania (domyślnie `low`;
+zdania z obcymi znakami albo sklejonymi słowami program odrzuca i zleca ponownie). Przerwane polecenie można uruchomić ponownie: zapis następuje po każdej fali.
 
 ## Pliki
 

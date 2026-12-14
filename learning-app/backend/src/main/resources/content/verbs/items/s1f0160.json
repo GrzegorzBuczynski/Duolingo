@@ -422,6 +422,12 @@
    "es": "Aquella noche se acostó temprano.",
    "fr": "Cette nuit-là, il se coucha tôt."
   },
+  "IMPF": {
+   "pl": "Kładliśmy się spać, kiedy zadzwonił telefon.",
+   "en": "We were going to bed when the phone rang.",
+   "es": "Nos acostábamos cuando sonó el teléfono.",
+   "fr": "Nous nous couchions quand le téléphone a sonné."
+  },
   "PAST": {
    "pl": "Wczoraj położył się spać późno.",
    "en": "He went to bed late yesterday.",
@@ -441,7 +447,7 @@
    "fr": "Je me couche d'habitude à neuf heures."
   },
   "CONT": {
-   "pl": "Kładziesz się właśnie spać?",
+   "pl": "Czy właśnie kładziesz się spać?",
    "en": "Are you going to bed now?",
    "es": "¿Te estás acostando ahora?",
    "fr": "Tu te couches maintenant ?"
@@ -460,7 +466,7 @@
   },
   "COND": {
    "pl": "Położyłbym się spać, ale muszę pracować.",
-   "en": "I would go to bed, but I must work.",
+   "en": "I would go to bed, but I have to work.",
    "es": "Me acostaría, pero tengo que trabajar.",
    "fr": "Je me coucherais, mais je dois travailler."
   },
@@ -518,11 +524,16 @@
      "en": "We have gone to bed early today.",
      "es": "Hoy nos hemos acostado pronto.",
      "fr": "Aujourd'hui, nous nous sommes couchés tôt."
+    },
+    {
+     "fr": "Il s'est couché à l'avant et a fait six arrêts jusqu'au parc.",
+     "pl": "Położył się z przodu i przejechał sześć przystanków do parku.",
+     "es": "Se echó cerca de la parte delantera y viajó seis paradas hasta el aparcamiento."
     }
    ],
    "PRES": [
     {
-     "pl": "Kładziesz się właśnie spać?",
+     "pl": "Czy właśnie kładziesz się spać?",
      "en": "Are you going to bed now?",
      "es": "¿Te estás acostando ahora?",
      "fr": "Tu te couches maintenant ?"
@@ -538,14 +549,14 @@
  "glossary": {
   "en": {
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bed": {
     "pl": "łóżko",
@@ -553,9 +564,9 @@
     "fr": "lit"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "but": {
     "pl": "ale",
@@ -563,17 +574,17 @@
     "fr": "mais"
    },
    "could": {
-    "pl": "mógł",
-    "es": "podía",
-    "fr": "pouvait"
+    "pl": "móc, potrafić",
+    "es": "poder",
+    "fr": "pouvoir"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
    },
@@ -583,29 +594,29 @@
     "fr": "onze"
    },
    "go": {
-    "pl": "iść",
-    "es": "ir",
-    "fr": "aller"
+    "pl": "kłaść się spać (to go to bed)",
+    "es": "acostarse (to go to bed)",
+    "fr": "se coucher (to go to bed)"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "kłaść się spać (to go to bed)",
+    "es": "acostarse (to go to bed)",
+    "fr": "se coucher (to go to bed)"
    },
    "gone": {
-    "pl": "wyjechać (go)",
-    "es": "irse (go)",
-    "fr": "partir (go)"
+    "pl": "kłaść się spać (to go to bed)",
+    "es": "acostarse (to go to bed)",
+    "fr": "se coucher (to go to bed)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -619,23 +630,18 @@
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "late": {
-    "pl": "późno",
+    "pl": "późno, spóźniony",
     "es": "tarde",
-    "fr": "tard"
+    "fr": "tard, en retard"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
-   },
-   "must": {
-    "pl": "musieć",
-    "es": "debe",
-    "fr": "doit"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "night": {
     "pl": "noc",
@@ -657,43 +663,58 @@
     "es": "ahora",
     "fr": "maintenant"
    },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
+   },
    "returned": {
-    "pl": "wrócił",
-    "es": "volvió",
-    "fr": "est retourné"
+    "pl": "wracać, wrócić, zwracać",
+    "es": "volver, regresar, devolver",
+    "fr": "revenir, retourner, rendre"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "surprised": {
-    "pl": "zaskoczony",
-    "es": "sorprendió",
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
     "fr": "surpris"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -704,13 +725,13 @@
    },
    "usually": {
     "pl": "zwykle",
-    "es": "normalmente",
+    "es": "normalmente, usualmente",
     "fr": "d'habitude"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -718,24 +739,34 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "kłaść się spać (to go to bed)",
+    "es": "acostarse (to go to bed)",
+    "fr": "se coucher (to go to bed)"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -743,102 +774,154 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "acostado": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostando": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostara": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostarnos": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostarás": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostaría": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostábamos": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostéis": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acostó": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
    },
    "acuestan": {
-    "pl": "kładą się spać",
-    "fr": "se couchent (acostarse – se coucher)"
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
+   },
+   "acuesto": {
+    "pl": "kłaść się spać",
+    "fr": "se coucher"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "amigos": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "fr": "amis"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquella": {
     "pl": "tamta",
-    "fr": "cette"
+    "fr": "celle-là, cette"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "debajo": {
-    "pl": "pod spodem",
-    "fr": "sous (debajo de)"
+    "pl": "pod, pod spodem",
+    "fr": "sous, en dessous"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "estrella": {
     "pl": "gwiazda",
     "fr": "étoile"
    },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "noche": {
     "pl": "noc",
     "fr": "nuit"
    },
    "normalmente": {
-    "pl": "zwykle",
-    "fr": "habituellement"
+    "pl": "normalnie, zwykle",
+    "fr": "normalement, d'habitude"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "nueve": {
@@ -849,127 +932,191 @@
     "pl": "jedenaście",
     "fr": "onze"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "pudieron": {
-    "pl": "mogły",
-    "fr": "purent (pouvoir)"
+    "pl": "móc, umieć (oni, czas przeszły)",
+    "fr": "pouvoir (ils, passé)"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
    },
    "sorprendió": {
-    "pl": "zaskoczyło",
-    "fr": "surprit"
+    "pl": "zaskakiwać, zaskoczyć",
+    "fr": "surprendre"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
    },
    "temprano": {
     "pl": "wcześnie",
     "fr": "tôt"
    },
    "tengo": {
-    "pl": "mam",
-    "fr": "j'ai"
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "trabajar": {
     "pl": "pracować",
     "fr": "travailler"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "volviéramos": {
+    "pl": "wracać, wrócić (my)",
+    "fr": "revenir, retourner"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "amis": {
     "pl": "przyjaciele",
     "es": "amigos"
    },
+   "arrêts": {
+    "pl": "przystanki",
+    "es": "paradas"
+   },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "belle": {
-    "pl": "piękna",
+    "pl": "piękna, ładna",
     "es": "bonita, hermosa"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "cela": {
     "pl": "to",
     "es": "eso"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "coucha": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
    },
    "couche": {
-    "pl": "warstwa",
-    "es": "capa"
+    "pl": "kłaść się spać",
+    "es": "acostarse"
    },
    "couchent": {
-    "pl": "kładą się spać",
-    "es": "se acuestan (acostarse)"
+    "pl": "kłaść się spać",
+    "es": "acostarse"
    },
    "coucher": {
-    "pl": "zachód (słońca)",
-    "es": "se coucher – acostarse"
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "coucherais": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "coucheras": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "couches": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "couchiez": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "couchions": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
    },
    "couché": {
-    "pl": "położył się (couché – położony)",
-    "es": "se echó (couché – tumbado)"
+    "pl": "kłaść się spać",
+    "es": "acostarse"
+   },
+   "couchés": {
+    "pl": "kłaść się spać",
+    "es": "acostarse"
    },
    "d'habitude": {
-    "pl": "zwykle",
-    "es": "normalmente"
+    "pl": "zwykle, zazwyczaj",
+    "es": "normalmente, por costumbre"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
    "dois": {
-    "pl": "devoir – musieć; dois – muszę",
-    "es": "devoir – deber / tener que; dois – debo"
+    "pl": "musieć",
+    "es": "tener que, deber"
    },
    "ensuite": {
     "pl": "potem",
     "es": "después"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fait": {
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "heures": {
     "pl": "godziny",
@@ -991,97 +1138,129 @@
     "pl": "ja",
     "es": "yo"
    },
+   "jusqu'au": {
+    "pl": "do, aż do",
+    "es": "hasta"
+   },
+   "l'avant": {
+    "pl": "l'avant – przód (à l'avant – z przodu)",
+    "es": "l'avant – la parte delantera (à l'avant – delante)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
    },
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "n'ont": {
-    "pl": "nie mają (avoir z ne... pas)",
-    "es": "no tienen (avoir con ne... pas)"
+    "pl": "nie mieć (oni)",
+    "es": "no haber (ellos)"
    },
    "neuf": {
-    "pl": "nowiutki",
-    "es": "nuevo"
+    "pl": "dziewięć; nowy",
+    "es": "nueve; nuevo"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "nuit-là": {
-    "pl": "tamtej nocy",
-    "es": "aquella noche"
+    "pl": "tej nocy",
+    "es": "esa noche"
    },
    "onze": {
     "pl": "jedenaście",
     "es": "once"
    },
+   "parc": {
+    "pl": "park",
+    "es": "parque"
+   },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pu": {
-    "pl": "mogła (pouvoir)",
-    "es": "podido (pouvoir)"
+    "pl": "móc, umieć",
+    "es": "poder"
    },
    "qu'il": {
     "pl": "że on",
     "es": "que él"
    },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
+   "rentrions": {
+    "pl": "wracać (do domu)",
+    "es": "volver (a casa)"
+   },
    "s'est": {
-    "pl": "się (czasownik zwrotny)",
-    "es": "se (verbo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "s'étaient": {
-    "pl": "się (posiłkowy czasu zwrotnego)",
-    "es": "se (auxiliar del tiempo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
    "seraient": {
-    "pl": "byłyby (tryb warunkowy)",
-    "es": "serían (condicional)"
+    "pl": "być (tryb warunkowy)",
+    "es": "ser (condicional)"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "six": {
+    "pl": "sześć",
+    "es": "seis"
    },
    "soit": {
-    "pl": "jest (tryb łączący)",
-    "es": "sea (subjuntivo)"
+    "pl": "być",
+    "es": "ser, estar"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
    },
    "sous": {
     "pl": "pod",
-    "es": "bajo"
+    "es": "bajo, debajo de"
    },
    "surpris": {
     "pl": "zaskoczony",
@@ -1092,7 +1271,7 @@
     "es": "tarde"
    },
    "te": {
-    "pl": "się",
+    "pl": "cię, tobie",
     "es": "te"
    },
    "travailler": {
@@ -1103,21 +1282,29 @@
     "pl": "ty",
     "es": "tú"
    },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "étoile": {
     "pl": "gwiazda",
@@ -1145,24 +1332,22 @@
    "am going to bed": "en/tts/6b4c40246831.m4a",
    "are going to bed": "en/tts/fae38c48bc44.m4a",
    "is going to bed": "en/tts/6230698f200c.m4a",
-   "could": "en/tts/0e4b363dd567.m4a",
-   "eleven": "en/tts/f607b9a13474.m4a",
-   "must": "en/tts/b565f4ff2355.m4a",
-   "nine": "en/tts/e979925a008c.m4a",
-   "surprised": "en/tts/9b1cb3ae32d3.m4a",
-   "usually": "en/tts/287cd9076a56.m4a",
    "They had gone to bed before we returned.": "en/tts/7463ee95ae57.m4a",
    "That night he went to bed early.": "en/tts/e9d7314c04e8.m4a",
+   "We were going to bed when the phone rang.": "en/tts/7531d0402a7b.m4a",
    "He went to bed late yesterday.": "en/tts/9416e5b6b1e4.m4a",
    "We have gone to bed early today.": "en/tts/25f3232bb676.m4a",
    "I usually go to bed at nine.": "en/tts/c69a568d806f.m4a",
    "Are you going to bed now?": "en/tts/b3b98398f699.m4a",
    "We are going to go to bed soon.": "en/tts/62502c751970.m4a",
    "Tomorrow you will go to bed at eleven.": "en/tts/daae04ea55f1.m4a",
-   "I would go to bed, but I must work.": "en/tts/51c9b92f742f.m4a",
+   "I would go to bed, but I have to work.": "en/tts/57ca7b3775ff.m4a",
    "They would have gone to bed earlier, but they could not.": "en/tts/b2fa198e90ce.m4a",
    "I want you to go to bed.": "en/tts/5c84e4bd0f01.m4a",
    "It surprised me that he went to bed so late.": "en/tts/eaf57ed7c570.m4a",
+   "could": "en/tts/0e4b363dd567.m4a",
+   "eleven": "en/tts/f607b9a13474.m4a",
+   "usually": "en/tts/287cd9076a56.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "bed": "en/tts/b5acf6f79eb5.m4a",
@@ -1181,12 +1366,17 @@
    "late": "en/tts/7f00b3d6f817.m4a",
    "me": "en/tts/f9a2c584cc2b.m4a",
    "night": "en/tts/fe961551436c.m4a",
+   "nine": "en/tts/e979925a008c.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
    "returned": "en/tts/7182c1159330.m4a",
    "so": "en/tts/eea444251607.m4a",
    "soon": "en/tts/635aee2e4e0e.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "today": "en/tts/395d37117a81.m4a",
@@ -1194,6 +1384,8 @@
    "want": "en/tts/cddae722e7f2.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "went": "en/tts/02e0d661c971.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "work": "en/tts/de00769dea24.m4a",
    "would": "en/tts/006058baabf0.m4a",
@@ -1201,7 +1393,6 @@
    "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
-   "acostarse": "es/tts/115986958426.m4a",
    "me había acostado": "es/tts/5e96dc6a61de.m4a",
    "te habías acostado": "es/tts/9ddb0f23cf8d.m4a",
    "se había acostado": "es/tts/f20a49982555.m4a",
@@ -1273,19 +1464,9 @@
    "nos acostáramos": "es/tts/d9de6f24681e.m4a",
    "os acostarais": "es/tts/59afacb84015.m4a",
    "se acostaran": "es/tts/60ff60410dd0.m4a",
-   "Después, los amigos se acuestan debajo de una estrella.": "es/tts/88e31ec4666b.m4a",
-   "acuestan": "es/tts/9353d0e7f740.m4a",
-   "amigos": "es/tts/e0f09ad5d0dc.m4a",
-   "debajo": "es/tts/39810868bb8d.m4a",
-   "estrella": "es/tts/e8c86837d79a.m4a",
-   "normalmente": "es/tts/1603c57ee4cf.m4a",
-   "nueve": "es/tts/a8ee591777c4.m4a",
-   "once": "es/tts/618f3e6ffeee.m4a",
-   "pudieron": "es/tts/29a953767fff.m4a",
-   "sorprendió": "es/tts/ac9d526b7542.m4a",
-   "trabajar": "es/tts/fca732ed8794.m4a",
    "Se habían acostado antes de que volviéramos.": "es/tts/0c0cdbe32db1.m4a",
    "Aquella noche se acostó temprano.": "es/tts/10b4dbb50192.m4a",
+   "Nos acostábamos cuando sonó el teléfono.": "es/tts/5c5655970af7.m4a",
    "Ayer se acostó tarde.": "es/tts/84c2fad3ef07.m4a",
    "Hoy nos hemos acostado pronto.": "es/tts/4d5fbb92e799.m4a",
    "Normalmente me acuesto a las nueve.": "es/tts/7b81ee2387db.m4a",
@@ -1296,13 +1477,37 @@
    "Se habrían acostado antes, pero no pudieron.": "es/tts/5dd0baae03b9.m4a",
    "Quiero que os acostéis.": "es/tts/b1dfe6cb0b26.m4a",
    "Me sorprendió que se acostara tan tarde.": "es/tts/175967670261.m4a",
+   "Después, los amigos se acuestan debajo de una estrella.": "es/tts/88e31ec4666b.m4a",
+   "acostado": "es/tts/8d7b148a4c1e.m4a",
+   "acostando": "es/tts/bc6464bff576.m4a",
+   "acostara": "es/tts/9d145d77f1d0.m4a",
+   "acostarnos": "es/tts/5311d968e878.m4a",
+   "acostarás": "es/tts/2663f114bffe.m4a",
+   "acostaría": "es/tts/c35f3ee0507f.m4a",
+   "acostábamos": "es/tts/90f11b3294af.m4a",
+   "acostéis": "es/tts/715462ad739a.m4a",
+   "acostó": "es/tts/e5819c91cb99.m4a",
+   "acuestan": "es/tts/9353d0e7f740.m4a",
+   "acuesto": "es/tts/1b64b3f8f798.m4a",
+   "amigos": "es/tts/e0f09ad5d0dc.m4a",
+   "debajo": "es/tts/39810868bb8d.m4a",
+   "estrella": "es/tts/e8c86837d79a.m4a",
+   "normalmente": "es/tts/1603c57ee4cf.m4a",
+   "once": "es/tts/618f3e6ffeee.m4a",
+   "pudieron": "es/tts/29a953767fff.m4a",
+   "trabajar": "es/tts/fca732ed8794.m4a",
+   "volviéramos": "es/tts/64a1417759b3.m4a",
+   "acostarse": "es/tts/115986958426.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "aquella": "es/tts/823ee6cc0682.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habrían": "es/tts/64e2c75d44fd.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1314,13 +1519,19 @@
    "no": "es/tts/69d6c411f209.m4a",
    "noche": "es/tts/29746ff1c792.m4a",
    "nos": "es/tts/8122a3b51e04.m4a",
+   "nueve": "es/tts/a8ee591777c4.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "sorprendió": "es/tts/ac9d526b7542.m4a",
    "tan": "es/tts/f506768dafb9.m4a",
    "tarde": "es/tts/3ddc5aadb322.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
    "temprano": "es/tts/d8471c306fb8.m4a",
    "tengo": "es/tts/e15376cdda37.m4a",
    "una": "es/tts/1d958126de4a.m4a",
@@ -1394,16 +1605,96 @@
    "nous soyons couché(e)s": "fr/tts/ec6b26750c82.m4a",
    "vous soyez couché(e)(s)": "fr/tts/18e6832f2451.m4a",
    "se soient couché(e)s": "fr/tts/5fc013ea45ec.m4a",
+   "Ils s'étaient couchés avant que nous rentrions.": "fr/tts/ded7e957b99a.m4a",
+   "Cette nuit-là, il se coucha tôt.": "fr/tts/80c66b02653a.m4a",
+   "Nous nous couchions quand le téléphone a sonné.": "fr/tts/1dff7610eec6.m4a",
+   "Hier, il s'est couché tard.": "fr/tts/15d170cef17f.m4a",
+   "Aujourd'hui, nous nous sommes couchés tôt.": "fr/tts/e9751bfe1194.m4a",
+   "Je me couche d'habitude à neuf heures.": "fr/tts/b1d49fdcb0a9.m4a",
+   "Tu te couches maintenant ?": "fr/tts/799dc81c5402.m4a",
+   "Nous allons nous coucher bientôt.": "fr/tts/d43570402de0.m4a",
+   "Demain, tu te coucheras à onze heures.": "fr/tts/5029f5edc2c6.m4a",
+   "Je me coucherais, mais je dois travailler.": "fr/tts/961b4d430cbf.m4a",
+   "Ils se seraient couchés plus tôt, mais ils n'ont pas pu.": "fr/tts/ffac205d6fd1.m4a",
+   "Je veux que vous vous couchiez.": "fr/tts/c6c79fa24471.m4a",
+   "Cela m'a surpris qu'il se soit couché si tard.": "fr/tts/7b29d2536751.m4a",
+   "Il s'est couché à l'avant et a fait six arrêts jusqu'au parc.": "fr/tts/c62a0460f88f.m4a",
    "Ensuite, les amis se couchent sous une belle étoile.": "fr/tts/9fb3e535f1f4.m4a",
    "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "arrêts": "fr/tts/e070ce59d348.m4a",
    "belle": "fr/tts/05c2cb5e5495.m4a",
+   "coucha": "fr/tts/c30212e5637f.m4a",
+   "couche": "fr/tts/73ff6f9195ae.m4a",
    "couchent": "fr/tts/b5749d1732a2.m4a",
+   "coucherais": "fr/tts/8d9a70a0d087.m4a",
+   "coucheras": "fr/tts/1ed356ddf125.m4a",
+   "couches": "fr/tts/9edae83ae298.m4a",
+   "couchiez": "fr/tts/ef1a72036723.m4a",
+   "couchions": "fr/tts/a5888f39aa99.m4a",
+   "couché": "fr/tts/9d8fdb9742d9.m4a",
+   "couchés": "fr/tts/ee2f016634a9.m4a",
+   "d'habitude": "fr/tts/17ec0daaaf60.m4a",
+   "dois": "fr/tts/30e2f049d1e6.m4a",
+   "l'avant": "fr/tts/41590924faa6.m4a",
+   "n'ont": "fr/tts/2c5c7b2026f5.m4a",
+   "nuit-là": "fr/tts/851c1eaa49d7.m4a",
+   "onze": "fr/tts/e16941bea3a9.m4a",
+   "pu": "fr/tts/c8a8d165d121.m4a",
+   "rentrions": "fr/tts/6532df48d4ab.m4a",
+   "six": "fr/tts/71e5af9861a8.m4a",
+   "soit": "fr/tts/4b722c5606f0.m4a",
+   "travailler": "fr/tts/c875fa3f3ce6.m4a",
+   "étoile": "fr/tts/79736b4a9dfb.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "cela": "fr/tts/699a7bb82f5d.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "coucher": "fr/tts/e69ca8cb2906.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "ensuite": "fr/tts/43b23dfa9b2c.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jusqu'au": "fr/tts/7903fe1eb057.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "neuf": "fr/tts/597b28a8a542.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "parc": "fr/tts/db33d04a94ed.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
+   "seraient": "fr/tts/bd4e17491646.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
    "sous": "fr/tts/3bb717fa58e9.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "étoile": "fr/tts/79736b4a9dfb.m4a"
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

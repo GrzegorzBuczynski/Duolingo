@@ -422,6 +422,12 @@
    "es": "Abrió la puerta y leyó la carta.",
    "fr": "Il ouvrit la porte et lut la lettre."
   },
+  "IMPF": {
+   "pl": "Wczoraj wieczorem czytałam książkę.",
+   "en": "Yesterday evening I was reading a book.",
+   "es": "Ayer por la tarde leía un libro.",
+   "fr": "Hier soir, je lisais un livre."
+  },
   "PAST": {
    "pl": "Wczoraj przeczytałem list.",
    "en": "I read a letter yesterday.",
@@ -465,10 +471,10 @@
    "fr": "Liriez-vous ces livres ?"
   },
   "COND2": {
-   "pl": "Ona przeczytałaby ten list.",
-   "en": "She would have read the letter.",
-   "es": "Ella habría leído la carta.",
-   "fr": "Elle aurait lu la lettre."
+   "pl": "Ona przeczytałaby ten list, gdyby go znalazła.",
+   "en": "She would have read the letter if she had found it.",
+   "es": "Ella habría leído la carta si la hubiera encontrado.",
+   "fr": "Elle aurait lu la lettre si elle l'avait trouvée."
   },
   "SUBJ": {
    "pl": "Chcę, żebyś przeczytał ten tekst.",
@@ -671,9 +677,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "actor": {
     "pl": "aktor",
@@ -691,18 +697,18 @@
     "fr": "déjà"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "bench": {
     "pl": "ławka",
-    "es": "banco",
+    "es": "banco, escaño",
     "fr": "banc"
    },
    "book": {
@@ -716,12 +722,12 @@
     "fr": "livres"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "customer": {
-    "pl": "klient",
+    "pl": "klient, klientka",
     "es": "cliente",
     "fr": "client"
    },
@@ -736,44 +742,49 @@
     "fr": "porte"
    },
    "doubted": {
-    "pl": "wątpił",
-    "es": "había dudado",
-    "fr": "doutait"
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "evenings": {
     "pl": "wieczory",
-    "es": "noches",
-    "fr": "soirées"
+    "es": "tardes, noches",
+    "fr": "soirs"
    },
    "everything": {
     "pl": "wszystko",
     "es": "todo",
     "fr": "tout"
    },
+   "found": {
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
    "go": {
-    "pl": "iść",
+    "pl": "iść, chodzić, jechać",
     "es": "ir",
     "fr": "aller"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -785,20 +796,30 @@
     "es": "yo",
     "fr": "je"
    },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "interesting": {
-    "pl": "ciekawy",
+    "pl": "interesujący",
     "es": "interesante",
     "fr": "intéressant"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "letter": {
     "pl": "list",
@@ -811,9 +832,9 @@
     "fr": "message"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "new": {
     "pl": "nowy",
@@ -822,11 +843,11 @@
    },
    "newspaper": {
     "pl": "gazeta",
-    "es": "periódico",
+    "es": "periódico, diario",
     "fr": "journal"
    },
    "novel": {
-    "pl": "powieść",
+    "pl": "powieść, nowela",
     "es": "novela",
     "fr": "roman"
    },
@@ -836,14 +857,14 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "opened": {
-    "pl": "otworzył",
-    "es": "abrió",
-    "fr": "a ouvert"
+    "pl": "otwierać, otworzyć",
+    "es": "abrir",
+    "fr": "ouvrir"
    },
    "pablo": {
     "pl": "Pablo (imię)",
@@ -851,19 +872,19 @@
     "fr": "Pablo (prénom)"
    },
    "read": {
-    "pl": "przeczytała",
-    "es": "leyó",
-    "fr": "a lu"
+    "pl": "czytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "reading": {
-    "pl": "czytanie",
-    "es": "leyendo",
-    "fr": "la lecture"
+    "pl": "czytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "reads": {
-    "pl": "czyta",
-    "es": "lee",
-    "fr": "lit"
+    "pl": "czytać",
+    "es": "leer",
+    "fr": "lire"
    },
    "she": {
     "pl": "ona",
@@ -871,9 +892,9 @@
     "fr": "elle"
    },
    "such": {
-    "pl": "taki",
-    "es": "tal",
-    "fr": "un tel"
+    "pl": "taki, takie",
+    "es": "tal, semejante",
+    "fr": "tel, un tel"
    },
    "text": {
     "pl": "tekst",
@@ -881,24 +902,24 @@
     "fr": "texte"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "thomas": {
     "pl": "Thomas (imię)",
@@ -906,9 +927,9 @@
     "fr": "Thomas (prénom)"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -926,9 +947,14 @@
     "fr": "très"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -946,14 +972,14 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -961,37 +987,37 @@
     "fr": "hier"
    },
    "yet": {
-    "pl": "jednak",
-    "es": "sin embargo",
-    "fr": "pourtant"
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "abrió": {
-    "pl": "otworzył",
-    "fr": "a ouvert"
+    "pl": "otwierać, otworzyć",
+    "fr": "ouvrir"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "antiguo": {
-    "pl": "stary",
-    "fr": "ancien"
+    "pl": "stary, dawny, starożytny",
+    "fr": "ancien, vieux"
    },
    "astronautas": {
     "pl": "astronauci",
@@ -1003,11 +1029,11 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "bajo": {
-    "pl": "pod",
-    "fr": "sous"
+    "pl": "pod, nisko",
+    "fr": "sous, bas"
    },
    "bien": {
     "pl": "dobrze",
@@ -1018,128 +1044,152 @@
     "fr": "billet"
    },
    "carta": {
-    "pl": "list",
-    "fr": "lettre"
+    "pl": "list, karta",
+    "fr": "lettre, carte"
    },
    "castillo": {
     "pl": "zamek",
     "fr": "château"
    },
    "cliente": {
-    "pl": "klient",
-    "fr": "client"
+    "pl": "klient, klientka",
+    "fr": "client, cliente"
    },
    "compró": {
-    "pl": "kupił",
-    "fr": "a acheté"
+    "pl": "kupować, kupić",
+    "fr": "acheter"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "dudaba": {
-    "pl": "wahała się",
-    "fr": "hésitait"
+    "pl": "wątpić",
+    "fr": "douter"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encontrado": {
+    "pl": "znajdować, znaleźć",
+    "fr": "trouver"
    },
    "esos": {
-    "pl": "te",
-    "fr": "ces"
+    "pl": "te (męskoosobowe)",
+    "fr": "ces, ceux-là"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "has": {
-    "pl": "czas. pomocniczy (2 os. l.poj.)",
-    "fr": "auxiliaire (2ᵉ personne du singulier)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "he": {
-    "pl": "(haber – czasownik posiłkowy; he leído – przeczytałam)",
-    "fr": "(haber – auxiliaire ; he leído – j'ai lu)"
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
    },
    "hijos": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "dzieci, synowie",
+    "fr": "enfants, fils"
    },
    "historia": {
-    "pl": "historia",
+    "pl": "historia, opowieść",
     "fr": "histoire"
    },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
    "interesante": {
-    "pl": "ciekawy",
+    "pl": "ciekawy, interesujący",
     "fr": "intéressant"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "leas": {
+    "pl": "czytać",
+    "fr": "lire"
    },
    "lee": {
-    "pl": "czyta",
-    "fr": "lit"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leer": {
     "pl": "czytać",
     "fr": "lire"
    },
    "leerá": {
-    "pl": "przeczyta",
-    "fr": "lira"
+    "pl": "czytać",
+    "fr": "lire"
+   },
+   "leeré": {
+    "pl": "czytać",
+    "fr": "lire"
+   },
+   "leeríais": {
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leo": {
-    "pl": "Leo (imię)",
-    "fr": "Leo (prénom)"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leyendo": {
-    "pl": "czytając",
-    "fr": "en lisant"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leyeran": {
-    "pl": "leer – czytać; leyeran – czytały (subj.)",
-    "fr": "leer – lire; leyeran – lisent (subj.)"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leyó": {
-    "pl": "przeczytała",
-    "fr": "lut"
+    "pl": "czytać",
+    "fr": "lire"
+   },
+   "leí": {
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leía": {
-    "pl": "czytał",
-    "fr": "lisait"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "leído": {
-    "pl": "przeczytał (imiesłów)",
-    "fr": "lu (participe passé)"
+    "pl": "czytać",
+    "fr": "lire"
    },
    "libro": {
     "pl": "książka",
@@ -1149,37 +1199,41 @@
     "pl": "książki",
     "fr": "livres"
    },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
+   },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "línea": {
-    "pl": "linia",
-    "fr": "ligne"
+    "pl": "linia, online",
+    "fr": "ligne, en ligne"
    },
    "mar": {
     "pl": "morze",
     "fr": "mer"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mensaje": {
-    "pl": "wiadomość",
+    "pl": "wiadomość, komunikat",
     "fr": "message"
    },
    "mientras": {
-    "pl": "podczas gdy",
-    "fr": "pendant que"
+    "pl": "podczas gdy, kiedy",
+    "fr": "pendant que, tandis que"
    },
    "muy": {
     "pl": "bardzo",
     "fr": "très"
    },
    "nadaban": {
-    "pl": "pływały",
-    "fr": "ils nageaient"
+    "pl": "pływać, popływać",
+    "fr": "nager"
    },
    "noche": {
     "pl": "noc",
@@ -1187,7 +1241,7 @@
    },
    "noches": {
     "pl": "noce",
-    "fr": "nuits"
+    "fr": "nuits, soirs"
    },
    "novela": {
     "pl": "powieść",
@@ -1195,7 +1249,7 @@
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "ordenador": {
     "pl": "komputer",
@@ -1218,16 +1272,16 @@
     "fr": "parasol"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "periódico": {
     "pl": "gazeta",
     "fr": "journal"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "primeros": {
     "pl": "pierwsze",
@@ -1238,32 +1292,40 @@
     "fr": "porte"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "rusia": {
     "pl": "Rosja (kraj)",
     "fr": "Russie (pays)"
    },
    "saldrá": {
-    "pl": "pójdzie (wyjdzie)",
-    "fr": "se passera (sortira)"
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
    },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "texto": {
     "pl": "tekst",
@@ -1278,102 +1340,106 @@
     "fr": "Théo (prénom)"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tren": {
     "pl": "pociąg",
     "fr": "train"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "acheté": {
-    "pl": "kupił",
-    "es": "comprado"
+    "pl": "kupować, kupić",
+    "es": "comprar"
    },
    "aient": {
-    "pl": "mieli (tryb łączący)",
-    "es": "hubieran (subjuntivo, auxiliar avoir)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "article": {
     "pl": "artykuł",
     "es": "artículo"
    },
    "as": {
-    "pl": "masz (avoir)",
-    "es": "tienes (avoir)"
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "billet": {
     "pl": "bilet",
     "es": "billete"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "ces": {
     "pl": "te",
-    "es": "esos"
+    "es": "estos, estas"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
+   },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "déjà": {
     "pl": "już",
@@ -1384,7 +1450,7 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "et": {
@@ -1404,52 +1470,72 @@
     "es": "ellos"
    },
    "intéressant": {
-    "pl": "ciekawy",
+    "pl": "ciekawy, interesujący",
     "es": "interesante"
    },
    "j'ai": {
-    "pl": "mam",
-    "es": "tengo"
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "journal": {
-    "pl": "gazeta",
-    "es": "periódico"
+    "pl": "gazeta, dziennik",
+    "es": "periódico, diario"
+   },
+   "l'avait": {
+    "pl": "mieć (ona, przecz.)",
+    "es": "tener (ella, pret.)"
    },
    "l'écran": {
     "pl": "ekran",
     "es": "la pantalla"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lettre": {
-    "pl": "list",
-    "es": "carta"
+    "pl": "list, litera",
+    "es": "carta, letra"
    },
    "ligne": {
-    "pl": "linia",
+    "pl": "linia, linia (online)",
     "es": "línea"
+   },
+   "lirai": {
+    "pl": "czytać",
+    "es": "leer"
    },
    "lire": {
     "pl": "czytać",
     "es": "leer"
    },
+   "liriez-vous": {
+    "pl": "czytać (wy)",
+    "es": "leer (ustedes)"
+   },
    "lis": {
-    "pl": "lilie",
-    "es": "lirios"
+    "pl": "czytać",
+    "es": "leer"
+   },
+   "lisais": {
+    "pl": "czytać",
+    "es": "leer"
+   },
+   "lises": {
+    "pl": "czytać",
+    "es": "leer"
    },
    "lit": {
-    "pl": "łóżko",
-    "es": "cama"
+    "pl": "czytać",
+    "es": "leer"
    },
    "livre": {
     "pl": "książka",
@@ -1460,15 +1546,15 @@
     "es": "libros"
    },
    "lu": {
-    "pl": "przeczytała",
-    "es": "leyó"
+    "pl": "czytać",
+    "es": "leer"
    },
    "lut": {
-    "pl": "przeczytał",
-    "es": "leyó"
+    "pl": "czytać",
+    "es": "leer"
    },
    "manuscrit": {
-    "pl": "rękopis",
+    "pl": "rękopis, manuskrypt",
     "es": "manuscrito"
    },
    "message": {
@@ -1476,12 +1562,12 @@
     "es": "mensaje"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "nom": {
-    "pl": "imię",
-    "es": "nombre"
+    "pl": "nazwisko, imię, nazwa",
+    "es": "nombre, apellido"
    },
    "nous": {
     "pl": "my",
@@ -1493,11 +1579,11 @@
    },
    "ordinateur": {
     "pl": "komputer",
-    "es": "ordenador"
+    "es": "ordenador, computadora"
    },
    "ouvrit": {
-    "pl": "otworzył",
-    "es": "abrió"
+    "pl": "otwierać, otworzyć",
+    "es": "abrir"
    },
    "pablo": {
     "pl": "Pablo (imię)",
@@ -1508,16 +1594,16 @@
     "es": "página"
    },
    "porte": {
-    "pl": "drzwi",
-    "es": "puerta"
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
    },
    "première": {
     "pl": "pierwsza",
     "es": "primera"
    },
    "propre": {
-    "pl": "własny",
-    "es": "propio"
+    "pl": "czysty, własny",
+    "es": "limpio, propio"
    },
    "qu'ils": {
     "pl": "że oni",
@@ -1528,31 +1614,35 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sourit": {
-    "pl": "uśmiecha się",
-    "es": "sonríe"
+    "pl": "uśmiechać się",
+    "es": "sonreír"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
     "es": "tu"
    },
    "texte": {
@@ -1560,12 +1650,16 @@
     "es": "texto"
    },
    "thomas": {
-    "pl": "Thomas (imię)",
-    "es": "Thomas (nombre)"
+    "pl": "Tomasz (imię)",
+    "es": "Tomás (nombre)"
    },
    "théo": {
     "pl": "Théo (imię)",
     "es": "Théo (nombre)"
+   },
+   "trouvée": {
+    "pl": "znaleźć, znaleziona",
+    "es": "encontrar, encontrada"
    },
    "très": {
     "pl": "bardzo",
@@ -1576,12 +1670,16 @@
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    }
   }
  },
@@ -1589,7 +1687,6 @@
   "en": {
    "to read": "en/tts/ad25c5a4ea2c.m4a",
    "had read": "en/tts/ed78a933c16d.m4a",
-   "read": "en/tts/841c4f4eb6e7.m4a",
    "have read": "en/tts/9a01974f93bc.m4a",
    "has read": "en/tts/d77ce36abf5f.m4a",
    "reads": "en/tts/c643d2cb587d.m4a",
@@ -1604,6 +1701,19 @@
    "am reading": "en/tts/e9eecce64f9f.m4a",
    "are reading": "en/tts/bbf8393de289.m4a",
    "is reading": "en/tts/011d12fad709.m4a",
+   "When I came, they had already read the message.": "en/tts/91c13993a29b.m4a",
+   "He opened the door and read the letter.": "en/tts/b6e1e5acffe9.m4a",
+   "Yesterday evening I was reading a book.": "en/tts/bc5d4a00a1e6.m4a",
+   "I read a letter yesterday.": "en/tts/a6a7e1296647.m4a",
+   "Have you read this book yet?": "en/tts/2289a09bbb18.m4a",
+   "I read a book in the evenings.": "en/tts/1d1246d887d8.m4a",
+   "He is reading the newspaper now.": "en/tts/422e34539f4d.m4a",
+   "We are going to read a new text tomorrow.": "en/tts/52f3f8fcfae1.m4a",
+   "I will read your letter in the evening.": "en/tts/ad0c885bafe9.m4a",
+   "Would you read such books?": "en/tts/4f31b73e6640.m4a",
+   "She would have read the letter if she had found it.": "en/tts/55edfc134afc.m4a",
+   "I want you to read this text.": "en/tts/1409b51fc739.m4a",
+   "I doubted that they had read the book.": "en/tts/e78045b2db12.m4a",
    "I have read a very interesting book.": "en/tts/dbf5095cfb0e.m4a",
    "Pablo reads the newspaper.": "en/tts/e247a92e4484.m4a",
    "Thomas reads the newspaper.": "en/tts/2ceb87966a50.m4a",
@@ -1618,18 +1728,7 @@
    "newspaper": "en/tts/35d3449ca707.m4a",
    "novel": "en/tts/84e1a78f0a90.m4a",
    "reading": "en/tts/bb10378c4a58.m4a",
-   "When I came, they had already read the message.": "en/tts/91c13993a29b.m4a",
-   "He opened the door and read the letter.": "en/tts/b6e1e5acffe9.m4a",
-   "I read a letter yesterday.": "en/tts/a6a7e1296647.m4a",
-   "Have you read this book yet?": "en/tts/2289a09bbb18.m4a",
-   "I read a book in the evenings.": "en/tts/1d1246d887d8.m4a",
-   "He is reading the newspaper now.": "en/tts/422e34539f4d.m4a",
-   "We are going to read a new text tomorrow.": "en/tts/52f3f8fcfae1.m4a",
-   "I will read your letter in the evening.": "en/tts/ad0c885bafe9.m4a",
-   "Would you read such books?": "en/tts/4f31b73e6640.m4a",
-   "She would have read the letter.": "en/tts/c994ed5961fa.m4a",
-   "I want you to read this text.": "en/tts/1409b51fc739.m4a",
-   "I doubted that they had read the book.": "en/tts/e78045b2db12.m4a",
+   "read": "en/tts/841c4f4eb6e7.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "actor": "en/tts/edd36ea5de25.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
@@ -1644,14 +1743,17 @@
    "doubted": "en/tts/037f337be684.m4a",
    "evening": "en/tts/b5d418d08fdf.m4a",
    "everything": "en/tts/55db578ae716.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
    "go": "en/tts/95054be6031f.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "letter": "en/tts/dbe4307beeeb.m4a",
    "message": "en/tts/ee5c2d58ea05.m4a",
    "my": "en/tts/16ac312bf4e7.m4a",
@@ -1673,6 +1775,7 @@
    "train": "en/tts/2b8eedfeb212.m4a",
    "very": "en/tts/19f24c2c896c.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
    "well": "en/tts/7e7859a97c5c.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
@@ -1697,7 +1800,6 @@
    "leían": "es/tts/a99957a5d02c.m4a",
    "leí": "es/tts/c7b38deb5ebc.m4a",
    "leíste": "es/tts/f9569d8c9211.m4a",
-   "leyó": "es/tts/38a77e5236f8.m4a",
    "leímos": "es/tts/f4d6956e0ffb.m4a",
    "leísteis": "es/tts/301bde12a340.m4a",
    "leyeron": "es/tts/fefac13d7da4.m4a",
@@ -1750,6 +1852,19 @@
    "leyéramos": "es/tts/c0331733569e.m4a",
    "leyerais": "es/tts/1202bf6c2119.m4a",
    "leyeran": "es/tts/69b1146c0a01.m4a",
+   "Cuando llegué, ya habían leído el mensaje.": "es/tts/f4e8f5e0f387.m4a",
+   "Abrió la puerta y leyó la carta.": "es/tts/c234186aecc6.m4a",
+   "Ayer por la tarde leía un libro.": "es/tts/1ec7fb1821ae.m4a",
+   "Ayer leí una carta.": "es/tts/1bcd4fc1ce2a.m4a",
+   "¿Ya has leído este libro?": "es/tts/0d533eef5192.m4a",
+   "Leo un libro por las noches.": "es/tts/d0ee4ee66c76.m4a",
+   "Él está leyendo el periódico ahora.": "es/tts/e06c02a876d3.m4a",
+   "Mañana vamos a leer un texto nuevo.": "es/tts/e436278b74b3.m4a",
+   "Leeré tu carta por la tarde.": "es/tts/4f6bcaa60ec0.m4a",
+   "¿Leeríais esos libros?": "es/tts/a51422dd3f01.m4a",
+   "Ella habría leído la carta si la hubiera encontrado.": "es/tts/97c3e2656a41.m4a",
+   "Quiero que leas este texto.": "es/tts/fe1dc6970737.m4a",
+   "Dudaba que leyeran el libro.": "es/tts/9b22ade168eb.m4a",
    "Sus hijos nadaban en el mar mientras su padre leía bajo un parasol.": "es/tts/9849456b2df3.m4a",
    "Théo leyó el texto en la pantalla de su ordenador.": "es/tts/dc97d4a3f41a.m4a",
    "Leyó en línea sobre su antiguo castillo y compró un billete.": "es/tts/474d08886c51.m4a",
@@ -1775,18 +1890,7 @@
    "rusia": "es/tts/16580e6d84d9.m4a",
    "saldrá": "es/tts/dd7b7c5dd64f.m4a",
    "théo": "es/tts/51fa66cbc8c1.m4a",
-   "Cuando llegué, ya habían leído el mensaje.": "es/tts/f4e8f5e0f387.m4a",
-   "Abrió la puerta y leyó la carta.": "es/tts/c234186aecc6.m4a",
-   "Ayer leí una carta.": "es/tts/1bcd4fc1ce2a.m4a",
-   "¿Ya has leído este libro?": "es/tts/0d533eef5192.m4a",
-   "Leo un libro por las noches.": "es/tts/d0ee4ee66c76.m4a",
-   "Él está leyendo el periódico ahora.": "es/tts/e06c02a876d3.m4a",
-   "Mañana vamos a leer un texto nuevo.": "es/tts/e436278b74b3.m4a",
-   "Leeré tu carta por la tarde.": "es/tts/4f6bcaa60ec0.m4a",
-   "¿Leeríais esos libros?": "es/tts/a51422dd3f01.m4a",
-   "Ella habría leído la carta.": "es/tts/f4538a4295bf.m4a",
-   "Quiero que leas este texto.": "es/tts/fe1dc6970737.m4a",
-   "Dudaba que leyeran el libro.": "es/tts/9b22ade168eb.m4a",
+   "leyó": "es/tts/38a77e5236f8.m4a",
    "leo": "es/tts/95f513003952.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "abrió": "es/tts/f226c4daaafc.m4a",
@@ -1807,6 +1911,7 @@
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "encontrado": "es/tts/d8633b5fe689.m4a",
    "esos": "es/tts/23819977446b.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
@@ -1815,9 +1920,11 @@
    "has": "es/tts/8fc1f232b0a9.m4a",
    "he": "es/tts/4eb26b3fee78.m4a",
    "historia": "es/tts/1daa2e48207e.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "libro": "es/tts/816259e9929e.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mar": "es/tts/e05bf5ac56f0.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
@@ -1835,6 +1942,8 @@
    "por": "es/tts/532bb7f9ed99.m4a",
    "puerta": "es/tts/6508f7a07973.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
@@ -1874,8 +1983,6 @@
    "avons lu": "fr/tts/9b97cf09dbd5.m4a",
    "avez lu": "fr/tts/fbfc8e1e7693.m4a",
    "ont lu": "fr/tts/ab3144c09265.m4a",
-   "lis": "fr/tts/1d7efe18e299.m4a",
-   "lit": "fr/tts/9db21471c48a.m4a",
    "lisons": "fr/tts/b97c97ec38ce.m4a",
    "lisez": "fr/tts/f7e4b3cfe729.m4a",
    "lisent": "fr/tts/c898921e5779.m4a",
@@ -1915,6 +2022,19 @@
    "ayons lu": "fr/tts/10ce3f51ce64.m4a",
    "ayez lu": "fr/tts/0b5615ce2638.m4a",
    "aient lu": "fr/tts/a0cd9363267f.m4a",
+   "Quand je suis arrivé, ils avaient déjà lu le message.": "fr/tts/1fe9169c927a.m4a",
+   "Il ouvrit la porte et lut la lettre.": "fr/tts/159d17ed0a9e.m4a",
+   "Hier soir, je lisais un livre.": "fr/tts/8ba9d53569ab.m4a",
+   "Hier, j'ai lu une lettre.": "fr/tts/cdac2d4e258d.m4a",
+   "Tu as déjà lu ce livre ?": "fr/tts/87b378694754.m4a",
+   "Je lis un livre le soir.": "fr/tts/455d9233b8f4.m4a",
+   "Il lit le journal en ce moment.": "fr/tts/56f423f8f3aa.m4a",
+   "Demain, nous allons lire un nouveau texte.": "fr/tts/e34aec0f110d.m4a",
+   "Je lirai ta lettre ce soir.": "fr/tts/70c59d5b7115.m4a",
+   "Liriez-vous ces livres ?": "fr/tts/6fc97f55e2b7.m4a",
+   "Elle aurait lu la lettre si elle l'avait trouvée.": "fr/tts/85117af3058e.m4a",
+   "Je veux que tu lises ce texte.": "fr/tts/072facad845c.m4a",
+   "Je doutais qu'ils aient lu le livre.": "fr/tts/51c1a5a52e50.m4a",
    "Sur la première page du manuscrit, il lut son propre nom et sourit…": "fr/tts/b76e7dbab75b.m4a",
    "J'ai lu un livre très intéressant.": "fr/tts/da68dc72a077.m4a",
    "Théo a lu le texte sur l'écran de son ordinateur.": "fr/tts/2b224df39ab3.m4a",
@@ -1922,41 +2042,77 @@
    "Pablo lit le journal.": "fr/tts/c5efb8d87edc.m4a",
    "Thomas lit le journal.": "fr/tts/d82e4f72ce08.m4a",
    "Le soir, elle lit un livre.": "fr/tts/68b4ed4ff030.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
    "acheté": "fr/tts/b55308423f6e.m4a",
    "article": "fr/tts/557c34995ab9.m4a",
+   "intéressant": "fr/tts/abaa34fe0ad9.m4a",
+   "journal": "fr/tts/de6facba3b20.m4a",
+   "ligne": "fr/tts/3b8d7fc7e641.m4a",
+   "liriez-vous": "fr/tts/d20276b4f4f2.m4a",
+   "livres": "fr/tts/d6c47e88f033.m4a",
+   "manuscrit": "fr/tts/c741a9078a1e.m4a",
+   "ordinateur": "fr/tts/ac08e49a2e2b.m4a",
+   "page": "fr/tts/7fed421b119f.m4a",
+   "propre": "fr/tts/dff597d1d988.m4a",
+   "théo": "fr/tts/b1d216629633.m4a",
+   "trouvée": "fr/tts/e94b6e3bba94.m4a",
+   "lis": "fr/tts/1d7efe18e299.m4a",
+   "lit": "fr/tts/9db21471c48a.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
    "billet": "fr/tts/8d95fcc3cddb.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
    "en": "fr/tts/dfb18faab84a.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
-   "intéressant": "fr/tts/abaa34fe0ad9.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
    "j'ai": "fr/tts/fc5f2797b148.m4a",
-   "journal": "fr/tts/de6facba3b20.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'avait": "fr/tts/7c292abf9203.m4a",
    "l'écran": "fr/tts/a3dc60146f0a.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "ligne": "fr/tts/3b8d7fc7e641.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
    "livre": "fr/tts/64ad6482b82a.m4a",
    "lu": "fr/tts/30bd5499fc2b.m4a",
-   "manuscrit": "fr/tts/c741a9078a1e.m4a",
+   "message": "fr/tts/e37dc2977c5f.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
    "nom": "fr/tts/1c7f2dce7aac.m4a",
-   "ordinateur": "fr/tts/ac08e49a2e2b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "ouvrit": "fr/tts/13576d930e47.m4a",
    "pablo": "fr/tts/09fc20317791.m4a",
-   "page": "fr/tts/7fed421b119f.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
    "première": "fr/tts/d1313c8080cd.m4a",
-   "propre": "fr/tts/dff597d1d988.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
    "sourit": "fr/tts/592f61403594.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
    "texte": "fr/tts/8f0d964312c3.m4a",
    "thomas": "fr/tts/d119ecd707cd.m4a",
-   "théo": "fr/tts/b1d216629633.m4a",
    "très": "fr/tts/4adcbd03ebae.m4a",
-   "un": "fr/tts/2d524cbc5554.m4a"
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a"
   }
  }
 }

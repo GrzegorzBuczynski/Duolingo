@@ -472,7 +472,7 @@
   },
   "COND2": {
    "pl": "Chętnie zaśpiewalibyśmy na końcowym koncercie.",
-   "en": "We would have sung in the final concert.",
+   "en": "We would have sung at the final concert.",
    "es": "Habríamos cantado en el concierto final.",
    "fr": "Nous aurions chanté au concert final."
   },
@@ -485,7 +485,7 @@
   "SUBJ2": {
    "pl": "Ucieszyło mnie, że zaśpiewał tak ładnie.",
    "en": "I was glad that he sang so beautifully.",
-   "es": "Me alegró de que cantara tan bonito.",
+   "es": "Me alegró de que cantara tan bien.",
    "fr": "J'étais content qu'il ait si bien chanté."
   }
  },
@@ -627,11 +627,6 @@
      "fr": "Tu chantes sous la douche en ce moment."
     },
     {
-     "fr": "Pendant la soirée, Léa chante avec lui.",
-     "pl": "Podczas wieczoru Léa śpiewa z nim.",
-     "es": "Durante la velada, Léa canta con él."
-    },
-    {
      "fr": "Un musicien joue de la guitare et chante.",
      "pl": "Muzyk gra na gitarze i śpiewa.",
      "es": "Un músico toca la guitarra y canta."
@@ -640,6 +635,11 @@
      "fr": "Le soleil brille et les oiseaux chantent.",
      "pl": "Świeci słońce i śpiewają ptaki.",
      "es": "El sol brilla y los pájaros cantan."
+    },
+    {
+     "fr": "Son groupe chante demain dans un concours.",
+     "pl": "Jej zespół wystąpi jutro na konkursie.",
+     "es": "Su grupo canta mañana en un concurso."
     }
    ]
   }
@@ -647,9 +647,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -657,33 +657,38 @@
     "fr": "déjà"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "angels": {
+    "pl": "aniołowie",
+    "es": "ángeles",
+    "fr": "anges"
+   },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "beautifully": {
     "pl": "pięknie",
-    "es": "hermosamente",
+    "es": "bellamente, hermosamente",
     "fr": "magnifiquement"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "birds": {
     "pl": "ptaki",
-    "es": "pájaros",
+    "es": "pájaros, aves",
     "fr": "oiseaux"
    },
    "choir": {
@@ -691,10 +696,15 @@
     "es": "coro",
     "fr": "chœur"
    },
+   "chorus": {
+    "pl": "refren; chór",
+    "es": "estribillo; coro",
+    "fr": "refrain; chœur"
+   },
    "competition": {
-    "pl": "konkurs",
-    "es": "competición",
-    "fr": "compétition"
+    "pl": "konkurs, zawody",
+    "es": "concurso, competición",
+    "fr": "concours, compétition"
    },
    "concert": {
     "pl": "koncert",
@@ -702,14 +712,14 @@
     "fr": "concert"
    },
    "contest": {
-    "pl": "konkurs",
-    "es": "el concurso",
-    "fr": "concours"
+    "pl": "konkurs, zawody",
+    "es": "concurso, competición",
+    "fr": "concours, compétition"
    },
    "cooks": {
-    "pl": "gotuje",
-    "es": "cocina",
-    "fr": "prépare (cuisine)"
+    "pl": "kucharze",
+    "es": "cocineros",
+    "fr": "cuisiniers"
    },
    "day": {
     "pl": "dzień",
@@ -717,13 +727,13 @@
     "fr": "jour"
    },
    "during": {
-    "pl": "podczas",
+    "pl": "podczas, w trakcie",
     "es": "durante",
     "fr": "pendant"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "every": {
@@ -732,34 +742,34 @@
     "fr": "chaque"
    },
    "favourite": {
-    "pl": "ulubiony",
-    "es": "favorito",
-    "fr": "préféré"
+    "pl": "ulubiony, ulubiona",
+    "es": "favorito, favorita",
+    "fr": "préféré, préféré(e)"
    },
    "final": {
-    "pl": "końcowy",
+    "pl": "finałowy, ostatni; finał",
     "es": "final",
     "fr": "final"
    },
    "fish": {
-    "pl": "ryba",
-    "es": "pescado",
+    "pl": "ryba, ryby",
+    "es": "pez, pescado",
     "fr": "poisson"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "group": {
     "pl": "grupa",
@@ -767,19 +777,19 @@
     "fr": "groupe"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "happy": {
-    "pl": "szczęśliwa",
+    "pl": "szczęśliwy",
     "es": "feliz",
     "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -788,18 +798,18 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -807,24 +817,24 @@
     "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "laughed": {
-    "pl": "roześmiała się",
-    "es": "se rió",
-    "fr": "a ri"
+    "pl": "śmiać się, roześmiać się",
+    "es": "reírse",
+    "fr": "rire"
    },
    "léa": {
     "pl": "Léa (imię)",
@@ -833,7 +843,7 @@
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "nobody": {
@@ -847,29 +857,29 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "only": {
-    "pl": "tylko",
-    "es": "solo",
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
     "fr": "seulement"
    },
    "over": {
-    "pl": "nad",
-    "es": "sobre",
-    "fr": "sur"
+    "pl": "ponad, powyżej",
+    "es": "más de, por encima de",
+    "fr": "plus de, au-dessus de"
    },
    "quiet": {
-    "pl": "cichy",
-    "es": "tranquilo",
-    "fr": "calme"
+    "pl": "cichy, spokojny",
+    "es": "tranquilo, silencioso",
+    "fr": "calme, silencieux"
    },
    "quietly": {
     "pl": "cicho",
-    "es": "tranquilamente",
-    "fr": "tranquillement"
+    "es": "en silencio, calladamente",
+    "fr": "silencieusement, doucement"
    },
    "radio": {
     "pl": "radio",
@@ -882,9 +892,9 @@
     "fr": "un rouge-gorge"
    },
    "sang": {
-    "pl": "zaśpiewał",
-    "es": "cantó",
-    "fr": "a chanté"
+    "pl": "śpiewać",
+    "es": "cantar",
+    "fr": "chanter"
    },
    "she": {
     "pl": "ona",
@@ -892,14 +902,14 @@
     "fr": "elle"
    },
    "shining": {
-    "pl": "świecące",
-    "es": "brillando",
-    "fr": "brillant"
+    "pl": "świecić, błyszczeć",
+    "es": "brillar",
+    "fr": "briller"
    },
    "shower": {
     "pl": "prysznic",
     "es": "ducha",
-    "fr": "la douche"
+    "fr": "douche"
    },
    "sing": {
     "pl": "śpiewać",
@@ -907,19 +917,19 @@
     "fr": "chanter"
    },
    "singing": {
-    "pl": "śpiewał",
-    "es": "cantando",
+    "pl": "śpiewać",
+    "es": "cantar",
     "fr": "chanter"
    },
    "sings": {
-    "pl": "śpiewa",
-    "es": "canta",
-    "fr": "chante"
+    "pl": "śpiewać",
+    "es": "cantar",
+    "fr": "chanter"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "song": {
     "pl": "piosenka",
@@ -927,14 +937,14 @@
     "fr": "chanson"
    },
    "songs": {
-    "pl": "piosenki",
+    "pl": "piosenki, pieśni",
     "es": "canciones",
     "fr": "chansons"
    },
    "stage": {
-    "pl": "scena",
-    "es": "escenario",
-    "fr": "scène"
+    "pl": "scena, estrada; etap",
+    "es": "escenario; etapa",
+    "fr": "scène; étape"
    },
    "sun": {
     "pl": "słońce",
@@ -946,40 +956,45 @@
     "es": "domingo",
     "fr": "dimanche"
    },
+   "sung": {
+    "pl": "śpiewać",
+    "es": "cantar",
+    "fr": "chanter"
+   },
    "ten": {
     "pl": "dziesięć",
     "es": "diez",
     "fr": "dix"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "times": {
-    "pl": "razy",
+    "pl": "razy, czasy",
     "es": "veces",
     "fr": "fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -987,17 +1002,17 @@
     "fr": "demain"
    },
    "tonight": {
-    "pl": "dziś wieczorem",
+    "pl": "dziś wieczorem, dziś nocą",
     "es": "esta noche",
     "fr": "ce soir"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
    "trip": {
-    "pl": "podróż",
+    "pl": "podróż, wycieczka",
     "es": "viaje",
     "fr": "voyage"
    },
@@ -1007,7 +1022,7 @@
     "fr": "mardi"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
@@ -1017,14 +1032,14 @@
     "fr": "voix"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1032,14 +1047,14 @@
     "fr": "nous"
    },
    "wedding": {
-    "pl": "wesele",
+    "pl": "ślub, wesele",
     "es": "boda",
     "fr": "mariage"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -1047,9 +1062,9 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "window": {
     "pl": "okno",
@@ -1057,74 +1072,74 @@
     "fr": "fenêtre"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "alegres": {
-    "pl": "wesołych",
-    "fr": "joyeux"
+    "pl": "radosne, wesołe",
+    "fr": "joyeuses, gais"
    },
    "alegró": {
-    "pl": "ucieszyła się",
-    "fr": "s'est réjouie"
+    "pl": "cieszyć, ucieszyć",
+    "fr": "réjouir, se réjouir"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
    },
    "boda": {
-    "pl": "wesele",
+    "pl": "ślub, wesele",
     "fr": "mariage"
    },
-   "bonito": {
-    "pl": "ładny",
-    "fr": "beau"
-   },
    "brilla": {
-    "pl": "świeci",
-    "fr": "brille"
+    "pl": "świecić, błyszczeć",
+    "fr": "briller"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
    "canciones": {
-    "pl": "piosenki",
+    "pl": "piosenki, pieśni",
     "fr": "chansons"
    },
    "canción": {
@@ -1132,43 +1147,63 @@
     "fr": "chanson"
    },
    "canta": {
-    "pl": "śpiewa",
-    "fr": "chante"
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "cantaban": {
-    "pl": "śpiewali",
-    "fr": "ils chantaient"
+    "pl": "śpiewać",
+    "fr": "chanter"
+   },
+   "cantado": {
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "cantan": {
-    "pl": "śpiewają",
-    "fr": "chantent"
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "cantando": {
-    "pl": "cantar – śpiewać (gerund)",
-    "fr": "cantar – chanter (gérondif)"
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "cantar": {
     "pl": "śpiewać",
     "fr": "chanter"
    },
+   "cantara": {
+    "pl": "śpiewać",
+    "fr": "chanter"
+   },
    "cantaron": {
-    "pl": "zaśpiewały (cantar)",
-    "fr": "ont chanté (cantar)"
+    "pl": "śpiewać",
+    "fr": "chanter"
+   },
+   "cantaré": {
+    "pl": "śpiewać",
+    "fr": "chanter"
+   },
+   "cantarías": {
+    "pl": "śpiewać",
+    "fr": "chanter"
+   },
+   "cantes": {
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "canto": {
-    "pl": "śpiew",
-    "fr": "chant"
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "cantó": {
-    "pl": "zaśpiewał",
-    "fr": "a chanté"
+    "pl": "śpiewać",
+    "fr": "chanter"
    },
    "ciudad": {
     "pl": "miasto",
     "fr": "ville"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "concierto": {
@@ -1184,11 +1219,11 @@
     "fr": "chœur"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "detrás": {
-    "pl": "za",
+    "pl": "za, z tyłu",
     "fr": "derrière"
    },
    "diez": {
@@ -1200,55 +1235,63 @@
     "fr": "dimanche"
    },
    "ducha": {
-    "pl": "ducharse – brać prysznic",
-    "fr": "ducharse – se doucher, prendre une douche"
+    "pl": "prysznic",
+    "fr": "douche"
    },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "emma": {
     "pl": "Emma (imię)",
     "fr": "Emma (prénom)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "escenario": {
-    "pl": "scena",
+    "pl": "scena, estrada",
     "fr": "scène"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
+   },
+   "estribillo": {
+    "pl": "refren",
+    "fr": "refrain"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "familia": {
     "pl": "rodzina",
     "fr": "famille"
    },
    "favorita": {
-    "pl": "ulubiona",
-    "fr": "préférée"
+    "pl": "ulubiona, ulubiony",
+    "fr": "favorite, favori"
    },
    "final": {
-    "pl": "koniec",
-    "fr": "fin"
+    "pl": "finał, końcowy",
+    "fr": "final, dernier"
    },
    "gris": {
     "pl": "szary",
     "fr": "gris"
    },
    "grupo": {
-    "pl": "grupa",
+    "pl": "grupa, zespół",
     "fr": "groupe"
    },
    "guitarra": {
@@ -1256,28 +1299,28 @@
     "fr": "guitare"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "juntos": {
     "pl": "razem",
     "fr": "ensemble"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "léa": {
     "pl": "Léa (imię)",
@@ -1288,12 +1331,12 @@
     "fr": "mardi"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "músico": {
     "pl": "muzyk",
@@ -1304,7 +1347,7 @@
     "fr": "nuit"
    },
    "nosotros": {
-    "pl": "my / nami",
+    "pl": "my, nas",
     "fr": "nous"
    },
    "nunca": {
@@ -1312,87 +1355,95 @@
     "fr": "jamais"
    },
    "oía": {
-    "pl": "słychać było",
-    "fr": "entendait"
+    "pl": "słyszeć, słuchać",
+    "fr": "entendre, écouter"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "petirrojo": {
     "pl": "rudzik",
     "fr": "rouge-gorge"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "pájaros": {
     "pl": "ptaki",
     "fr": "oiseaux"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "sobre": {
-    "pl": "o",
-    "fr": "sur"
+    "pl": "o, na, nad",
+    "fr": "sur, au sujet de"
    },
    "sol": {
     "pl": "słońce",
     "fr": "soleil"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tan": {
-    "pl": "tak",
-    "fr": "si, tellement"
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
    },
    "toca": {
-    "pl": "gra (na instrumencie)",
-    "fr": "joue (d'un instrument)"
+    "pl": "grać, dotykać",
+    "fr": "jouer, toucher"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "tranquila": {
-    "pl": "spokojna",
-    "fr": "calme"
+    "pl": "spokojna, cicha",
+    "fr": "tranquille, calme"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
    },
    "valla": {
-    "pl": "płot",
-    "fr": "clôture"
+    "pl": "płot, ogrodzenie",
+    "fr": "clôture, barrière"
    },
    "veces": {
-    "pl": "razy",
+    "pl": "razy, razy (l.mn. od vez)",
     "fr": "fois"
    },
    "velada": {
-    "pl": "wieczór (cały)",
+    "pl": "wieczór, wieczorne spotkanie",
     "fr": "soirée"
    },
    "ventana": {
@@ -1400,7 +1451,7 @@
     "fr": "fenêtre"
    },
    "viaje": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "fr": "voyage"
    },
    "vieja": {
@@ -1412,106 +1463,126 @@
     "fr": "cantique de Noël"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "ángeles": {
+    "pl": "aniołowie",
+    "fr": "anges"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "anges": {
-    "pl": "aniołów (être aux anges – być rozradowanym)",
-    "es": "ángeles (être aux anges – estar en el séptimo cielo)"
+    "pl": "aniołowie",
+    "es": "ángeles"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "au-dessus": {
-    "pl": "nad",
-    "es": "encima de"
+    "pl": "nad, powyżej",
+    "es": "encima de, por encima"
    },
    "aurions": {
-    "pl": "aurions invité – zaprosilibyśmy",
-    "es": "habríamos (aurions invité – habríamos invitado)"
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
-   "avec": {
-    "pl": "z",
-    "es": "con"
-   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "bien": {
-    "pl": "dobrze",
+    "pl": "dobrze, dobrze jest",
     "es": "bien"
    },
    "brille": {
-    "pl": "świeci",
-    "es": "brilla"
+    "pl": "świecić, błyszczeć",
+    "es": "brillar"
    },
    "calme": {
-    "pl": "spokojny",
-    "es": "tranquilo"
+    "pl": "spokojny, cichy",
+    "es": "tranquilo, tranquila"
    },
    "cantique": {
     "pl": "pieśń religijna (nie kolęda)",
     "es": "villancico/cántico religioso"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chanson": {
-    "pl": "piosenka",
+    "pl": "piosenka, pieśń",
     "es": "canción"
    },
    "chansons": {
-    "pl": "piosenki",
+    "pl": "piosenki, pieśni",
     "es": "canciones"
    },
    "chantaient": {
-    "pl": "śpiewali",
-    "es": "cantaban"
+    "pl": "śpiewać",
+    "es": "cantar"
    },
    "chante": {
-    "pl": "śpiewa",
-    "es": "canta"
+    "pl": "śpiewać",
+    "es": "cantar"
    },
    "chantent": {
-    "pl": "śpiewają",
-    "es": "cantan"
+    "pl": "śpiewać",
+    "es": "cantar"
    },
    "chanter": {
     "pl": "śpiewać",
     "es": "cantar"
    },
+   "chanterai": {
+    "pl": "śpiewać",
+    "es": "cantar"
+   },
+   "chanterais-tu": {
+    "pl": "śpiewać (ty, tryb warunkowy)",
+    "es": "cantar (tú, condicional)"
+   },
+   "chantes": {
+    "pl": "śpiewać",
+    "es": "cantar"
+   },
+   "chantèrent": {
+    "pl": "śpiewać",
+    "es": "cantar"
+   },
    "chanté": {
-    "pl": "zaśpiewał (chanter)",
-    "es": "cantaron"
+    "pl": "śpiewać",
+    "es": "cantar"
    },
    "chorale": {
     "pl": "chór",
@@ -1530,11 +1601,11 @@
     "es": "contento"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1542,12 +1613,12 @@
     "es": "mañana"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
    },
    "dimanche": {
     "pl": "niedziela",
@@ -1558,12 +1629,12 @@
     "es": "diez"
    },
    "douche": {
-    "pl": "se doucher – brać prysznic",
-    "es": "se doucher – ducharse"
+    "pl": "brać prysznic, prysznic",
+    "es": "ducharse, ducha"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "déjà": {
     "pl": "już",
@@ -1574,7 +1645,7 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "ensemble": {
@@ -1594,12 +1665,16 @@
     "es": "ventana"
    },
    "final": {
-    "pl": "końcowy",
-    "es": "final"
+    "pl": "finałowy, ostatni",
+    "es": "final, último"
    },
    "fois": {
-    "pl": "raz",
+    "pl": "raz, czas",
     "es": "vez"
+   },
+   "groupe": {
+    "pl": "grupa, zespół",
+    "es": "grupo"
    },
    "guitare": {
     "pl": "gitara",
@@ -1614,55 +1689,55 @@
     "es": "ellos"
    },
    "j'étais": {
-    "pl": "byłem",
-    "es": "estaba (yo)"
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "joue": {
-    "pl": "gra",
-    "es": "juega"
+    "pl": "grać",
+    "es": "tocar, jugar"
    },
    "jour": {
     "pl": "dzień",
     "es": "día"
    },
+   "joyeuses": {
+    "pl": "radosne, wesołe",
+    "es": "alegres, felices"
+   },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
-   "lui": {
-    "pl": "mu",
-    "es": "le"
-   },
-   "léa": {
-    "pl": "Léa (imię)",
-    "es": "Léa (nombre)"
+   "mardis": {
+    "pl": "wtorki",
+    "es": "martes"
    },
    "mariage": {
-    "pl": "ślub",
-    "es": "boda"
+    "pl": "ślub, małżeństwo",
+    "es": "boda, matrimonio"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "musicien": {
@@ -1670,8 +1745,8 @@
     "es": "músico"
    },
    "n'avait": {
-    "pl": "nie miał",
-    "es": "no había"
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "nous": {
     "pl": "my",
@@ -1682,12 +1757,12 @@
     "es": "pájaros"
    },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "préférée": {
     "pl": "ulubiona",
@@ -1698,80 +1773,88 @@
     "es": "que él"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
+   },
+   "refrain": {
+    "pl": "refren",
+    "es": "estribillo"
    },
    "rouge-gorge": {
     "pl": "rudzik",
     "es": "petirrojo"
    },
    "scène": {
-    "pl": "scena",
+    "pl": "scena, scena (teatralna)",
     "es": "escenario"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
-   },
-   "soirée": {
-    "pl": "wieczór",
-    "es": "velada, noche"
+    "es": "tarde, noche"
    },
    "soleil": {
     "pl": "słońce",
     "es": "sol"
    },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
    "sous": {
     "pl": "pod",
-    "es": "bajo"
+    "es": "bajo, debajo de"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
     "es": "tu"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "ville": {
     "pl": "miasto",
     "es": "ciudad"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "voyage": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "es": "viaje"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1794,27 +1877,6 @@
    "am singing": "en/tts/7c22f3f453f9.m4a",
    "are singing": "en/tts/a2ab9306a7e2.m4a",
    "is singing": "en/tts/ca79aeac4c46.m4a",
-   "We sang for her.": "en/tts/4f823e1ffad1.m4a",
-   "On the wedding day a robin sang at the window.": "en/tts/6fc061013146.m4a",
-   "So he sang quietly, and nobody laughed at his voice.": "en/tts/5636aa826066.m4a",
-   "Her group sings in a contest tomorrow.": "en/tts/5b9a692d5b04.m4a",
-   "During the evening, Léa sings with him.": "en/tts/4f6a8eb9ec82.m4a",
-   "The radio only sings when she cooks fish.": "en/tts/1b428c36f203.m4a",
-   "The sun is shining and the birds are singing.": "en/tts/9231f3fbd234.m4a",
-   "beautifully": "en/tts/4b183ccae7e8.m4a",
-   "choir": "en/tts/8ad3438f5149.m4a",
-   "competition": "en/tts/e6061bd34e25.m4a",
-   "cooks": "en/tts/c7b8afb7f04d.m4a",
-   "final": "en/tts/c0588964bd0a.m4a",
-   "fish": "en/tts/d69c93893a65.m4a",
-   "laughed": "en/tts/fb34185c2643.m4a",
-   "over": "en/tts/d0b3bea6e3bd.m4a",
-   "robin": "en/tts/4369f21edec7.m4a",
-   "shining": "en/tts/ee3c9ba869d1.m4a",
-   "singing": "en/tts/e3c997f5276a.m4a",
-   "sun": "en/tts/8e0c0e5672d5.m4a",
-   "sunday": "en/tts/2a77db85b3d6.m4a",
-   "tuesday": "en/tts/5913d2aa09aa.m4a",
    "She had never sung on a stage before.": "en/tts/e91ab170a958.m4a",
    "The angels sang over the quiet town.": "en/tts/45850b5eba71.m4a",
    "They were singing happy songs during the trip.": "en/tts/e54406826c45.m4a",
@@ -1825,9 +1887,35 @@
    "You are going to sing a song tonight.": "en/tts/8cbf48f53c9a.m4a",
    "I will sing your favourite song tomorrow.": "en/tts/aa46f8cae160.m4a",
    "Would you sing for us on Sunday?": "en/tts/5c9ac63fd721.m4a",
-   "We would have sung in the final concert.": "en/tts/5b0e38582ea4.m4a",
+   "We would have sung at the final concert.": "en/tts/181337abf53f.m4a",
    "I want you to sing the chorus.": "en/tts/c89c985e42af.m4a",
    "I was glad that he sang so beautifully.": "en/tts/4fa206e179aa.m4a",
+   "We sang for her.": "en/tts/4f823e1ffad1.m4a",
+   "On the wedding day a robin sang at the window.": "en/tts/6fc061013146.m4a",
+   "So he sang quietly, and nobody laughed at his voice.": "en/tts/5636aa826066.m4a",
+   "Her group sings in a contest tomorrow.": "en/tts/5b9a692d5b04.m4a",
+   "During the evening, Léa sings with him.": "en/tts/4f6a8eb9ec82.m4a",
+   "The radio only sings when she cooks fish.": "en/tts/1b428c36f203.m4a",
+   "The sun is shining and the birds are singing.": "en/tts/9231f3fbd234.m4a",
+   "angels": "en/tts/2aa1ec2a5aa9.m4a",
+   "beautifully": "en/tts/4b183ccae7e8.m4a",
+   "choir": "en/tts/8ad3438f5149.m4a",
+   "chorus": "en/tts/e5c98a73f6e2.m4a",
+   "competition": "en/tts/e6061bd34e25.m4a",
+   "cooks": "en/tts/c7b8afb7f04d.m4a",
+   "final": "en/tts/c0588964bd0a.m4a",
+   "fish": "en/tts/d69c93893a65.m4a",
+   "group": "en/tts/269254f74057.m4a",
+   "laughed": "en/tts/fb34185c2643.m4a",
+   "over": "en/tts/d0b3bea6e3bd.m4a",
+   "robin": "en/tts/4369f21edec7.m4a",
+   "shining": "en/tts/ee3c9ba869d1.m4a",
+   "singing": "en/tts/e3c997f5276a.m4a",
+   "sun": "en/tts/8e0c0e5672d5.m4a",
+   "sunday": "en/tts/2a77db85b3d6.m4a",
+   "sung": "en/tts/858021cdc015.m4a",
+   "times": "en/tts/00f966994e36.m4a",
+   "tuesday": "en/tts/5913d2aa09aa.m4a",
    "sings": "en/tts/20b8338ec2f4.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
@@ -1846,7 +1934,6 @@
    "for": "en/tts/e9c9dd282d09.m4a",
    "glad": "en/tts/d7882e32f52e.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
-   "group": "en/tts/269254f74057.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
@@ -1878,7 +1965,6 @@
    "the": "en/tts/7b71b96a4758.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
-   "times": "en/tts/00f966994e36.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "tonight": "en/tts/593585b94ce2.m4a",
@@ -1911,7 +1997,6 @@
    "cantabas": "es/tts/4e7919d06a45.m4a",
    "cantábamos": "es/tts/8fc4b5e2c9c0.m4a",
    "cantabais": "es/tts/94a8e8686c8b.m4a",
-   "cantaban": "es/tts/516558a8a593.m4a",
    "canté": "es/tts/8ba0e7609b8c.m4a",
    "cantaste": "es/tts/a51dd8eb9f57.m4a",
    "cantó": "es/tts/20ffe93845e0.m4a",
@@ -1966,25 +2051,6 @@
    "cantáramos": "es/tts/53b1fff32e33.m4a",
    "cantarais": "es/tts/0ad0274ea98b.m4a",
    "cantaran": "es/tts/ff9c46c35591.m4a",
-   "Cada mañana Emma oía pájaros que cantaban detrás de la vieja valla gris.": "es/tts/6089ba05dfcd.m4a",
-   "El día de la boda un petirrojo cantó en la ventana.": "es/tts/4936ef32c80b.m4a",
-   "Por la noche toda la familia cantó un villancico juntos.": "es/tts/5f6be8d459cd.m4a",
-   "El sol brilla y los pájaros cantan.": "es/tts/887a7bc2cfaa.m4a",
-   "Durante la velada, Léa canta con él.": "es/tts/fe08d2dae16f.m4a",
-   "Su grupo canta mañana en un concurso.": "es/tts/b9dfc1ee8116.m4a",
-   "alegres": "es/tts/e652e310c205.m4a",
-   "brilla": "es/tts/edae63aceec5.m4a",
-   "cantando": "es/tts/db38fcabcac8.m4a",
-   "domingo": "es/tts/3154ad6f2005.m4a",
-   "emma": "es/tts/dd02c5a12910.m4a",
-   "gris": "es/tts/7c100e8bb8ff.m4a",
-   "grupo": "es/tts/09a8ed7436dc.m4a",
-   "juntos": "es/tts/88f1d815ecb4.m4a",
-   "martes": "es/tts/c742ea236679.m4a",
-   "petirrojo": "es/tts/4c4a19580d6a.m4a",
-   "pájaros": "es/tts/b6d10f5b2ba6.m4a",
-   "velada": "es/tts/3941e6a93b7d.m4a",
-   "villancico": "es/tts/55f20517a042.m4a",
    "Nunca había cantado en un escenario antes.": "es/tts/f22bdbe89422.m4a",
    "Los ángeles cantaron sobre la ciudad tranquila.": "es/tts/9597b040d453.m4a",
    "Cantaban canciones alegres durante el viaje.": "es/tts/ae6562f8cd93.m4a",
@@ -1997,16 +2063,36 @@
    "¿Cantarías para nosotros el domingo?": "es/tts/504b343fb85e.m4a",
    "Habríamos cantado en el concierto final.": "es/tts/4a7c654ceca8.m4a",
    "Quiero que cantes el estribillo.": "es/tts/5dee493713d9.m4a",
-   "Me alegró de que cantara tan bonito.": "es/tts/5c4d420f1154.m4a",
+   "Me alegró de que cantara tan bien.": "es/tts/ce5feb243883.m4a",
+   "El día de la boda un petirrojo cantó en la ventana.": "es/tts/4936ef32c80b.m4a",
+   "Por la noche toda la familia cantó un villancico juntos.": "es/tts/5f6be8d459cd.m4a",
+   "El sol brilla y los pájaros cantan.": "es/tts/887a7bc2cfaa.m4a",
+   "Durante la velada, Léa canta con él.": "es/tts/fe08d2dae16f.m4a",
+   "Su grupo canta mañana en un concurso.": "es/tts/b9dfc1ee8116.m4a",
+   "alegres": "es/tts/e652e310c205.m4a",
+   "brilla": "es/tts/edae63aceec5.m4a",
+   "cantado": "es/tts/30ec07fa7041.m4a",
+   "cantando": "es/tts/db38fcabcac8.m4a",
+   "domingo": "es/tts/3154ad6f2005.m4a",
+   "estribillo": "es/tts/bb5042152d85.m4a",
+   "grupo": "es/tts/09a8ed7436dc.m4a",
+   "juntos": "es/tts/88f1d815ecb4.m4a",
+   "martes": "es/tts/c742ea236679.m4a",
+   "petirrojo": "es/tts/4c4a19580d6a.m4a",
+   "velada": "es/tts/3941e6a93b7d.m4a",
+   "villancico": "es/tts/55f20517a042.m4a",
+   "ángeles": "es/tts/b6fe9578f386.m4a",
+   "cantaban": "es/tts/516558a8a593.m4a",
    "canta": "es/tts/02970b0a32b6.m4a",
+   "Cada mañana Emma oía pájaros que cantaban detrás de la vieja valla gris.": "es/tts/6089ba05dfcd.m4a",
    "Un músico toca la guitarra y canta.": "es/tts/3acb651c2a9e.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "alegró": "es/tts/1ecfe511ee45.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "año": "es/tts/ad359cef494b.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
    "boda": "es/tts/a93d85080156.m4a",
-   "bonito": "es/tts/4a1948f46321.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "canciones": "es/tts/4c67ee29710d.m4a",
    "canción": "es/tts/596f09c0e82e.m4a",
@@ -2022,12 +2108,15 @@
    "durante": "es/tts/6b99a8aa204c.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "emma": "es/tts/dd02c5a12910.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "escenario": "es/tts/01baa63993e3.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
    "favorita": "es/tts/b98dcdb12f5a.m4a",
    "final": "es/tts/ceb9fcfaa8c1.m4a",
+   "gris": "es/tts/7c100e8bb8ff.m4a",
    "guitarra": "es/tts/58b56be6f071.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
    "había": "es/tts/4c0b601de720.m4a",
@@ -2045,7 +2134,9 @@
    "para": "es/tts/95891f770908.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
+   "pájaros": "es/tts/b6d10f5b2ba6.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "sobre": "es/tts/4d60dcb3adf7.m4a",
    "sol": "es/tts/e94776c34dea.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -2057,6 +2148,7 @@
    "tu": "es/tts/f54343f232f5.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
    "valla": "es/tts/2f5d3ceb7dd4.m4a",
    "veces": "es/tts/b085983711c0.m4a",
    "ventana": "es/tts/b45eec53a8db.m4a",
@@ -2129,45 +2221,111 @@
    "ayons chanté": "fr/tts/6362b12dd8ab.m4a",
    "ayez chanté": "fr/tts/3dcfd22f1907.m4a",
    "aient chanté": "fr/tts/1ea71f9ba284.m4a",
+   "Elle n'avait jamais chanté sur scène avant.": "fr/tts/39081fc55187.m4a",
+   "Les anges chantèrent au-dessus de la ville calme.": "fr/tts/9bc10b52dc03.m4a",
+   "Ils chantaient des chansons joyeuses pendant le voyage.": "fr/tts/84d9e798d500.m4a",
+   "Il a chanté dans un concours l'année dernière.": "fr/tts/3b73dbc0cdb3.m4a",
+   "Nous avons déjà chanté cette chanson dix fois.": "fr/tts/a5fd4c9927f7.m4a",
+   "Je chante dans la chorale tous les mardis.": "fr/tts/91b40a686016.m4a",
+   "Tu chantes sous la douche en ce moment.": "fr/tts/697e45956fcc.m4a",
+   "Ce soir, vous allez chanter une chanson.": "fr/tts/b383aab9f88e.m4a",
+   "Demain, je chanterai ta chanson préférée.": "fr/tts/4eb447bedad2.m4a",
+   "Chanterais-tu pour nous dimanche ?": "fr/tts/4c5c7766327d.m4a",
+   "Nous aurions chanté au concert final.": "fr/tts/00cc4155b5d5.m4a",
+   "Je veux que tu chantes le refrain.": "fr/tts/cf920b7bb494.m4a",
+   "J'étais content qu'il ait si bien chanté.": "fr/tts/78c0a2394402.m4a",
    "Nous avons chanté pour elle.": "fr/tts/89f4e5bd7dac.m4a",
    "Le soir, toute la famille a chanté un cantique ensemble.": "fr/tts/7da2b4bf7c00.m4a",
    "Le jour du mariage, un rouge-gorge a chanté à la fenêtre.": "fr/tts/68fa0d9d148c.m4a",
-   "Pendant la soirée, Léa chante avec lui.": "fr/tts/2943753fac8d.m4a",
    "Un musicien joue de la guitare et chante.": "fr/tts/7a6f2c94a2f6.m4a",
    "Le soleil brille et les oiseaux chantent.": "fr/tts/2ab0991f26c9.m4a",
-   "a": "fr/tts/4cc0fd477577.m4a",
-   "avec": "fr/tts/515061469b8c.m4a",
-   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "Son groupe chante demain dans un concours.": "fr/tts/56fa13aa4d5a.m4a",
+   "anges": "fr/tts/c4208a80f8a5.m4a",
+   "au-dessus": "fr/tts/9cbf10b2e043.m4a",
    "brille": "fr/tts/da4c93538e26.m4a",
    "cantique": "fr/tts/0e87260f2785.m4a",
+   "chanterais-tu": "fr/tts/361928bbc0e9.m4a",
    "chanté": "fr/tts/aa9f9fdc4773.m4a",
+   "chorale": "fr/tts/5d05ede63e00.m4a",
+   "dimanche": "fr/tts/f7b2f87bf3c6.m4a",
+   "final": "fr/tts/fd6891cc4319.m4a",
+   "groupe": "fr/tts/fe78bc808e24.m4a",
+   "joyeuses": "fr/tts/4209b6653725.m4a",
+   "mardis": "fr/tts/f76139de9bf1.m4a",
+   "musicien": "fr/tts/d03ec48c8786.m4a",
+   "oiseaux": "fr/tts/9b2f9fd26e73.m4a",
+   "refrain": "fr/tts/c517da1fc440.m4a",
+   "rouge-gorge": "fr/tts/7ce753898bed.m4a",
+   "soleil": "fr/tts/4d9f75e716da.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "calme": "fr/tts/ca3a97944907.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chanson": "fr/tts/3770df3e2a2f.m4a",
+   "chansons": "fr/tts/df100510e722.m4a",
+   "concert": "fr/tts/1ab6eac62a43.m4a",
+   "concours": "fr/tts/5de7496ad0f3.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "dix": "fr/tts/f221a94211df.m4a",
+   "douche": "fr/tts/a7ac859a4425.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "ensemble": "fr/tts/910f3681683f.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "famille": "fr/tts/d495189c5407.m4a",
    "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
    "guitare": "fr/tts/e996309c411f.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "joue": "fr/tts/4f364d0f8911.m4a",
    "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
-   "lui": "fr/tts/6bb29891ff5f.m4a",
-   "léa": "fr/tts/a38c00afa5a7.m4a",
    "mariage": "fr/tts/9a7cca3e0265.m4a",
-   "musicien": "fr/tts/d03ec48c8786.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
    "nous": "fr/tts/2e832d708c5e.m4a",
-   "oiseaux": "fr/tts/9b2f9fd26e73.m4a",
    "pendant": "fr/tts/e43af3a82ae7.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
-   "rouge-gorge": "fr/tts/7ce753898bed.m4a",
+   "préférée": "fr/tts/06c1dd8538e8.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "scène": "fr/tts/d9669a4a8f2f.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
    "soir": "fr/tts/ea80b5478186.m4a",
-   "soirée": "fr/tts/b82571e1ce81.m4a",
-   "soleil": "fr/tts/4d9f75e716da.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sous": "fr/tts/3bb717fa58e9.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
    "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

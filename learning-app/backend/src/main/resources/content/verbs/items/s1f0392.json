@@ -409,20 +409,953 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni mieli już przymierzone dziesięć koszul przed zamknięciem.",
+   "en": "They had tried on ten shirts before closing time.",
+   "es": "Se habían probado diez camisas antes de la hora de cierre.",
+   "fr": "Ils avaient essayé dix chemises avant la fermeture."
+  },
+  "LIT": {
+   "pl": "Potem przymierzyłem czerwony płaszcz.",
+   "en": "Then I tried on the red coat.",
+   "es": "Entonces me probé el abrigo rojo.",
+   "fr": "Puis j'essayai le manteau rouge."
+  },
+  "IMPF": {
+   "pl": "Całe rano przymierzałyście sukienki.",
+   "en": "You were trying on dresses all morning.",
+   "es": "Os probabais vestidos toda la mañana.",
+   "fr": "Vous essayiez des robes toute la matinée."
+  },
+  "PAST": {
+   "pl": "Wczoraj przymierzałem tę kurtkę w sklepie.",
+   "en": "I tried on this jacket at the shop yesterday.",
+   "es": "Ayer me probé esta chaqueta en la tienda.",
+   "fr": "Hier, j'ai essayé cette veste au magasin."
+  },
+  "PERF": {
+   "pl": "Nigdy nie przymierzałem kapelusza.",
+   "en": "I have never tried on a hat.",
+   "es": "Nunca me he probado un sombrero.",
+   "fr": "Je n'ai jamais essayé de chapeau."
+  },
+  "PRES": {
+   "pl": "Zawsze przymierzamy buty przed kupnem.",
+   "en": "We always try on shoes before buying them.",
+   "es": "Siempre nos probamos los zapatos antes de comprarlos.",
+   "fr": "Nous essayons toujours les chaussures avant de les acheter."
+  },
+  "CONT": {
+   "pl": "On właśnie przymierza kurtkę.",
+   "en": "He is trying on a jacket right now.",
+   "es": "Se está probando una chaqueta ahora mismo.",
+   "fr": "Il essaie une veste en ce moment."
+  },
+  "NEAR": {
+   "pl": "Czy zamierzasz przymierzyć tę sukienkę?",
+   "en": "Are you going to try on this dress?",
+   "es": "¿Vas a probarte este vestido?",
+   "fr": "Tu vas essayer cette robe ?"
+  },
+  "FUT": {
+   "pl": "Jutro przymierzę ten płaszcz w sklepie.",
+   "en": "Tomorrow I will try on this coat in the shop.",
+   "es": "Mañana me probaré este abrigo en la tienda.",
+   "fr": "Demain j'essayerai ce manteau au magasin."
+  },
+  "COND": {
+   "pl": "Czy przymierzalibyście te buty na wesele?",
+   "en": "Would you try on these shoes for the wedding?",
+   "es": "¿Os probaríais estos zapatos para la boda?",
+   "fr": "Essayeriez-vous ces chaussures pour le mariage ?"
+  },
+  "COND2": {
+   "pl": "Przymierzylibyście buty, gdyby sklep był otwarty.",
+   "en": "You would have tried on the shoes if the shop had been open.",
+   "es": "Os habríais probado los zapatos si la tienda hubiera estado abierta.",
+   "fr": "Vous auriez essayé les chaussures si la boutique avait été ouverte."
+  },
+  "SUBJ": {
+   "pl": "Sprzedawca chce, żeby oni przymierzyli koszule.",
+   "en": "The shop assistant wants them to try on the shirts.",
+   "es": "El dependiente quiere que se prueben las camisas.",
+   "fr": "Le vendeur veut qu'ils essayent les chemises."
+  },
+  "SUBJ2": {
+   "pl": "Chciałem, żeby przymierzyła sukienkę przed zakupem.",
+   "en": "I wanted her to try the dress on before buying it.",
+   "es": "Quería que se probara el vestido antes de comprarlo.",
+   "fr": "Je voulais qu'elle ait essayé la robe avant de l'acheter."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Potem przymierzyłem czerwony płaszcz.",
+     "en": "Then I tried on the red coat.",
+     "es": "Entonces me probé el abrigo rojo.",
+     "fr": "Puis j'essayai le manteau rouge."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Potem przymierzyłem czerwony płaszcz.",
+     "en": "Then I tried on the red coat.",
+     "es": "Entonces me probé el abrigo rojo.",
+     "fr": "Puis j'essayai le manteau rouge."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Nigdy nie przymierzałem kapelusza.",
+     "en": "I have never tried on a hat.",
+     "es": "Nunca me he probado un sombrero.",
+     "fr": "Je n'ai jamais essayé de chapeau."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "assistant": {
+    "pl": "asystent, sprzedawca",
+    "es": "asistente, dependiente",
+    "fr": "assistant, vendeur"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "buying": {
+    "pl": "kupować, kupno",
+    "es": "comprar",
+    "fr": "acheter"
+   },
+   "closing": {
+    "pl": "zamykać, zamykanie",
+    "es": "cerrar, cerrando",
+    "fr": "fermer, en train de fermer"
+   },
+   "coat": {
+    "pl": "płaszcz, kurtka",
+    "es": "abrigo",
+    "fr": "manteau"
+   },
+   "dress": {
+    "pl": "sukienka, suknia",
+    "es": "vestido",
+    "fr": "robe"
+   },
+   "dresses": {
+    "pl": "sukienki, suknie",
+    "es": "vestidos",
+    "fr": "robes"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hat": {
+    "pl": "kapelusz",
+    "es": "sombrero",
+    "fr": "chapeau"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "jacket": {
+    "pl": "kurtka",
+    "es": "chaqueta",
+    "fr": "veste"
+   },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "open": {
+    "pl": "otwarty, otwierać",
+    "es": "abierto, abrir",
+    "fr": "ouvert, ouvrir"
+   },
+   "red": {
+    "pl": "czerwony, czerwona",
+    "es": "rojo, roja",
+    "fr": "rouge"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "shirts": {
+    "pl": "koszule",
+    "es": "camisas",
+    "fr": "chemises"
+   },
+   "shoes": {
+    "pl": "buty",
+    "es": "zapatos",
+    "fr": "chaussures"
+   },
+   "shop": {
+    "pl": "sklep",
+    "es": "tienda",
+    "fr": "boutique, magasin"
+   },
+   "ten": {
+    "pl": "dziesięć",
+    "es": "diez",
+    "fr": "dix"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "these": {
+    "pl": "te",
+    "es": "estos, estas",
+    "fr": "ces"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "tried": {
+    "pl": "przymierzać",
+    "es": "probarse",
+    "fr": "essayer"
+   },
+   "try": {
+    "pl": "przymierzać",
+    "es": "probarse",
+    "fr": "essayer"
+   },
+   "trying": {
+    "pl": "przymierzać",
+    "es": "probarse",
+    "fr": "essayer"
+   },
+   "wanted": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "wants": {
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "wedding": {
+    "pl": "ślub, wesele",
+    "es": "boda",
+    "fr": "mariage"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abierta": {
+    "pl": "otwarta",
+    "fr": "ouverte"
+   },
+   "abrigo": {
+    "pl": "płaszcz, płaszczyk",
+    "fr": "manteau"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "boda": {
+    "pl": "ślub, wesele",
+    "fr": "mariage"
+   },
+   "camisas": {
+    "pl": "koszule",
+    "fr": "chemises"
+   },
+   "chaqueta": {
+    "pl": "kurtka, marynarka",
+    "fr": "veste"
+   },
+   "cierre": {
+    "pl": "zamknięcie, zamknięcie sklepu",
+    "fr": "fermeture"
+   },
+   "comprarlo": {
+    "pl": "kupić to, kupować to",
+    "fr": "l'acheter"
+   },
+   "comprarlos": {
+    "pl": "kupować je",
+    "fr": "les acheter"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dependiente": {
+    "pl": "sprzedawca, ekspedient",
+    "fr": "vendeur"
+   },
+   "diez": {
+    "pl": "dziesięć",
+    "fr": "dix"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors, à l'époque"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estado": {
+    "pl": "być (imiesłów), stan",
+    "fr": "être (participe), état"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estos": {
+    "pl": "te (męskoosobowe)",
+    "fr": "ceux-ci, ces"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "he": {
+    "pl": "mieć (ja, czas. posiłkowy)",
+    "fr": "avoir (je, auxiliaire)"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "para": {
+    "pl": "dla, aby, na",
+    "fr": "pour"
+   },
+   "probabais": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probado": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probamos": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probando": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probara": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probarte": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probaré": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probaríais": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "probé": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "prueben": {
+    "pl": "przymierzać",
+    "fr": "essayer"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quería": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "quiere": {
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
+   },
+   "rojo": {
+    "pl": "czerwony",
+    "fr": "rouge"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sombrero": {
+    "pl": "kapelusz",
+    "fr": "chapeau"
+   },
+   "tienda": {
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "un": {
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vestido": {
+    "pl": "sukienka",
+    "fr": "robe"
+   },
+   "vestidos": {
+    "pl": "sukienki, ubrania",
+    "fr": "robes"
+   },
+   "zapatos": {
+    "pl": "buty",
+    "fr": "chaussures"
+   }
+  },
+  "fr": {
+   "acheter": {
+    "pl": "kupować, kupić",
+    "es": "comprar"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "boutique": {
+    "pl": "sklep, butik",
+    "es": "tienda, boutique"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "estos, estas"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chapeau": {
+    "pl": "kapelusz, czapka",
+    "es": "sombrero"
+   },
+   "chaussures": {
+    "pl": "buty",
+    "es": "zapatos"
+   },
+   "chemises": {
+    "pl": "koszule",
+    "es": "camisas"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "dix": {
+    "pl": "dziesięć",
+    "es": "diez"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "essaie": {
+    "pl": "przymierzać, próbować",
+    "es": "probar, intentar"
+   },
+   "essayent": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "essayer": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "essayeriez-vous": {
+    "pl": "przymierzać (wy)",
+    "es": "probar (vosotros)"
+   },
+   "essayiez": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "essayons": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "essayé": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "fermeture": {
+    "pl": "zamknięcie",
+    "es": "cierre"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "j'essayai": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "j'essayerai": {
+    "pl": "przymierzać",
+    "es": "probarse"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'acheter": {
+    "pl": "kupować (to/go)",
+    "es": "comprarlo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
+   "manteau": {
+    "pl": "płaszcz, płaszczyk",
+    "es": "abrigo"
+   },
+   "mariage": {
+    "pl": "ślub, małżeństwo",
+    "es": "boda, matrimonio"
+   },
+   "matinée": {
+    "pl": "przedpołudnie",
+    "es": "la mañana"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "n'ai": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "ouverte": {
+    "pl": "otwarta",
+    "es": "abierta"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "puis": {
+    "pl": "potem, następnie",
+    "es": "luego, después"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "robe": {
+    "pl": "sukienka, suknia",
+    "es": "vestido"
+   },
+   "robes": {
+    "pl": "sukienki",
+    "es": "vestidos"
+   },
+   "rouge": {
+    "pl": "czerwony, czerwone",
+    "es": "rojo, roja"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "toute": {
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "vendeur": {
+    "pl": "sprzedawca",
+    "es": "vendedor"
+   },
+   "veste": {
+    "pl": "kurtka, marynarka",
+    "es": "chaqueta"
+   },
+   "veut": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "voulais": {
+    "pl": "chcieć, chcieć (chciać czegoś)",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
    "to try on": "en/tts/3b61e757ef90.m4a",
+   "They had tried on ten shirts before closing time.": "en/tts/2f57e9bbf52b.m4a",
+   "Then I tried on the red coat.": "en/tts/528838a164bd.m4a",
+   "You were trying on dresses all morning.": "en/tts/6465befacc9e.m4a",
+   "I tried on this jacket at the shop yesterday.": "en/tts/b30b0a8a2c6d.m4a",
+   "I have never tried on a hat.": "en/tts/39be99462907.m4a",
+   "We always try on shoes before buying them.": "en/tts/9729c8226c63.m4a",
+   "He is trying on a jacket right now.": "en/tts/5f24c34687d8.m4a",
+   "Are you going to try on this dress?": "en/tts/76c6789fe288.m4a",
+   "Tomorrow I will try on this coat in the shop.": "en/tts/400bc2dd58d8.m4a",
+   "Would you try on these shoes for the wedding?": "en/tts/13d376e19276.m4a",
+   "You would have tried on the shoes if the shop had been open.": "en/tts/6e7c4e96e9d8.m4a",
+   "The shop assistant wants them to try on the shirts.": "en/tts/5e002f91f183.m4a",
+   "I wanted her to try the dress on before buying it.": "en/tts/db0ca8d3f14a.m4a",
+   "shirts": "en/tts/7b39a5eeec28.m4a",
    "had tried": "en/tts/474f799747e4.m4a",
    "tried": "en/tts/a1c38de08bea.m4a",
    "have tried": "en/tts/34664e73a78f.m4a",
@@ -439,7 +1372,62 @@
    "were trying": "en/tts/0d7530b20f01.m4a",
    "am trying": "en/tts/28b178e23162.m4a",
    "are trying": "en/tts/5674c99ea229.m4a",
-   "is trying": "en/tts/9e2fed03a523.m4a"
+   "is trying": "en/tts/9e2fed03a523.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "assistant": "en/tts/9d317b8dbe01.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "buying": "en/tts/2ff2606df11c.m4a",
+   "closing": "en/tts/0df06116ad8f.m4a",
+   "coat": "en/tts/ceeb027c14af.m4a",
+   "dress": "en/tts/3a29ce97f2c9.m4a",
+   "dresses": "en/tts/2aa906b2da26.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "hat": "en/tts/3da39524e9e1.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "jacket": "en/tts/ebe95068f9b2.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "open": "en/tts/cc78eaebb3e3.m4a",
+   "red": "en/tts/f50e322555f4.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "shoes": "en/tts/08f63fc6be6f.m4a",
+   "shop": "en/tts/b2d853748d65.m4a",
+   "ten": "en/tts/9855f42b1ca2.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "these": "en/tts/c6a65a347b3b.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "trying": "en/tts/eeb9e75c0db0.m4a",
+   "wanted": "en/tts/cbc1b9475b24.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "wedding": "en/tts/3fdb0db83505.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "probarse": "es/tts/37ee5b44df9f.m4a",
@@ -513,9 +1501,104 @@
    "se probara": "es/tts/bf90aaa43c50.m4a",
    "nos probáramos": "es/tts/df7fd95ee383.m4a",
    "os probarais": "es/tts/c618059bb036.m4a",
-   "se probaran": "es/tts/5b85d9c8bcd1.m4a"
+   "se probaran": "es/tts/5b85d9c8bcd1.m4a",
+   "Se habían probado diez camisas antes de la hora de cierre.": "es/tts/c627d1a7fe60.m4a",
+   "Entonces me probé el abrigo rojo.": "es/tts/9d005120fdd9.m4a",
+   "Os probabais vestidos toda la mañana.": "es/tts/1cc7e149aada.m4a",
+   "Ayer me probé esta chaqueta en la tienda.": "es/tts/033d098d2c57.m4a",
+   "Nunca me he probado un sombrero.": "es/tts/c846f63d2f23.m4a",
+   "Siempre nos probamos los zapatos antes de comprarlos.": "es/tts/2715375bc200.m4a",
+   "Se está probando una chaqueta ahora mismo.": "es/tts/55519f2c6fab.m4a",
+   "¿Vas a probarte este vestido?": "es/tts/76172e873ca3.m4a",
+   "Mañana me probaré este abrigo en la tienda.": "es/tts/92d8b5869405.m4a",
+   "¿Os probaríais estos zapatos para la boda?": "es/tts/a30b392a44dd.m4a",
+   "Os habríais probado los zapatos si la tienda hubiera estado abierta.": "es/tts/55a642842b67.m4a",
+   "El dependiente quiere que se prueben las camisas.": "es/tts/7f53f9e49723.m4a",
+   "Quería que se probara el vestido antes de comprarlo.": "es/tts/9a049ab675df.m4a",
+   "camisas": "es/tts/f457a63a0682.m4a",
+   "comprarlos": "es/tts/4547546d344b.m4a",
+   "probabais": "es/tts/d94db197e348.m4a",
+   "probado": "es/tts/dca50f350f68.m4a",
+   "probamos": "es/tts/bd048b80bfcd.m4a",
+   "probando": "es/tts/55f8c407d91b.m4a",
+   "probara": "es/tts/432bd90d6732.m4a",
+   "probarte": "es/tts/3b44b7a04db7.m4a",
+   "probaré": "es/tts/b3343b1964df.m4a",
+   "probaríais": "es/tts/b8bfab13a820.m4a",
+   "probé": "es/tts/d810d642fc48.m4a",
+   "prueben": "es/tts/d772058d88ba.m4a",
+   "vestidos": "es/tts/d3b4db0deb77.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abierta": "es/tts/2516af5990ea.m4a",
+   "abrigo": "es/tts/f8b3b3f3a96e.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "boda": "es/tts/a93d85080156.m4a",
+   "chaqueta": "es/tts/557b4f49faa8.m4a",
+   "cierre": "es/tts/ea1c886820c1.m4a",
+   "comprarlo": "es/tts/e9379aa2ab53.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dependiente": "es/tts/8af2db116ad6.m4a",
+   "diez": "es/tts/b064e5f29091.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estado": "es/tts/55cdd2da05b9.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estos": "es/tts/35581b9e818d.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
+   "hora": "es/tts/abbfabd03d2f.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quería": "es/tts/419192c4f40e.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "rojo": "es/tts/2789f4a814e6.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sombrero": "es/tts/da4b82c1af2d.m4a",
+   "tienda": "es/tts/a19b1f5ebaec.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "vestido": "es/tts/dccf3770b99c.m4a",
+   "zapatos": "es/tts/9978168ec182.m4a"
   },
   "fr": {
+   "Ils avaient essayé dix chemises avant la fermeture.": "fr/tts/79535d242190.m4a",
+   "Puis j'essayai le manteau rouge.": "fr/tts/dbf910c638bf.m4a",
+   "Vous essayiez des robes toute la matinée.": "fr/tts/0ece8934696b.m4a",
+   "Hier, j'ai essayé cette veste au magasin.": "fr/tts/96a9d6eff698.m4a",
+   "Je n'ai jamais essayé de chapeau.": "fr/tts/4de7688b6875.m4a",
+   "Nous essayons toujours les chaussures avant de les acheter.": "fr/tts/c2d171fc0398.m4a",
+   "Il essaie une veste en ce moment.": "fr/tts/024d276cdb64.m4a",
+   "Tu vas essayer cette robe ?": "fr/tts/526e4ee47a6a.m4a",
+   "Demain j'essayerai ce manteau au magasin.": "fr/tts/9d5dc308a0e8.m4a",
+   "Essayeriez-vous ces chaussures pour le mariage ?": "fr/tts/71f516e3f419.m4a",
+   "Vous auriez essayé les chaussures si la boutique avait été ouverte.": "fr/tts/f68ec4309a4a.m4a",
+   "Le vendeur veut qu'ils essayent les chemises.": "fr/tts/d908c6c0404a.m4a",
+   "Je voulais qu'elle ait essayé la robe avant de l'acheter.": "fr/tts/707a0e5663b1.m4a",
+   "chemises": "fr/tts/d5210cbe5e7b.m4a",
+   "essayeriez-vous": "fr/tts/87632d1dc4a2.m4a",
+   "j'essayai": "fr/tts/682035e2c151.m4a",
+   "j'essayerai": "fr/tts/6cc0043fc6e2.m4a",
+   "robes": "fr/tts/487b1ad618ee.m4a",
    "essayer": "fr/tts/8363b6c6422b.m4a",
    "avais essayé": "fr/tts/1febf8c1df6b.m4a",
    "avait essayé": "fr/tts/7c472218d56e.m4a",
@@ -577,7 +1660,64 @@
    "ait essayé": "fr/tts/ce60062a0c33.m4a",
    "ayons essayé": "fr/tts/d27763e2c9a4.m4a",
    "ayez essayé": "fr/tts/d0f58d620697.m4a",
-   "aient essayé": "fr/tts/e0af9644cded.m4a"
+   "aient essayé": "fr/tts/e0af9644cded.m4a",
+   "acheter": "fr/tts/2e940bf205ae.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "boutique": "fr/tts/adf0907fa048.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chapeau": "fr/tts/e5e1c312f9d0.m4a",
+   "chaussures": "fr/tts/e795208c4354.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "dix": "fr/tts/f221a94211df.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "essaie": "fr/tts/23fc2ed6e0ee.m4a",
+   "essayé": "fr/tts/35fe30fcf86f.m4a",
+   "fermeture": "fr/tts/6aacc4d6e54b.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'acheter": "fr/tts/38304e1dd79f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "manteau": "fr/tts/e25865e780ed.m4a",
+   "mariage": "fr/tts/9a7cca3e0265.m4a",
+   "matinée": "fr/tts/27f3d3beeaad.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "n'ai": "fr/tts/d8c64d456d12.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "ouverte": "fr/tts/b8948ff90086.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "robe": "fr/tts/24f6c1fe16da.m4a",
+   "rouge": "fr/tts/b1ff82ea43f8.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "vendeur": "fr/tts/ec083dc1e8ff.m4a",
+   "veste": "fr/tts/bbe8f4cc4d33.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "voulais": "fr/tts/6ab88bb8e177.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

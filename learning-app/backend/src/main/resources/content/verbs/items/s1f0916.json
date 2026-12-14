@@ -409,11 +409,105 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Podkreślili definicje, zanim przyszedł nauczyciel.",
+   "en": "They had underlined the definitions before the teacher arrived.",
+   "es": "Habían subrayado las definiciones antes de que llegara el profesor.",
+   "fr": "Ils avaient souligné les définitions avant l'arrivée du professeur."
+  },
+  "LIT": {
+   "pl": "Podkreśliłem to zdanie i zamknąłem książkę.",
+   "en": "I underlined that sentence and closed the book.",
+   "es": "Subrayé esa frase y cerré el libro.",
+   "fr": "Je soulignai cette phrase et fermai le livre."
+  },
+  "IMPF": {
+   "pl": "Czytaliście i podkreślaliście cytaty.",
+   "en": "You were reading and underlining the quotations.",
+   "es": "Leíais y subrayabais las citas.",
+   "fr": "Vous lisiez et souligniez les citations."
+  },
+  "PAST": {
+   "pl": "Wczoraj podkreślił cały rozdział.",
+   "en": "He underlined the whole chapter yesterday.",
+   "es": "Ayer subrayó todo el capítulo.",
+   "fr": "Hier il a souligné tout le chapitre."
+  },
+  "PERF": {
+   "pl": "Dzisiaj podkreśliliśmy najważniejsze zdania.",
+   "en": "We have underlined the most important sentences today.",
+   "es": "Hoy hemos subrayado las frases más importantes.",
+   "fr": "Nous avons souligné les phrases les plus importantes aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Podkreślam ważne słowa ołówkiem.",
+   "en": "I underline the important words with a pencil.",
+   "es": "Subrayo las palabras importantes con lápiz.",
+   "fr": "Je souligne les mots importants au crayon."
+  },
+  "CONT": {
+   "pl": "Właśnie podkreślasz błędy w tekście.",
+   "en": "You are underlining the mistakes in the text.",
+   "es": "Estás subrayando los errores del texto.",
+   "fr": "Tu soulignes les erreurs du texte en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zaraz będziesz podkreślać nowe słowa w lekcji.",
+   "en": "You are going to underline the new words in the lesson.",
+   "es": "Vas a subrayar las palabras nuevas de la lección.",
+   "fr": "Tu vas souligner les nouveaux mots de la leçon."
+  },
+  "FUT": {
+   "pl": "Jutro podkreśli swoje ulubione fragmenty.",
+   "en": "He will underline his favourite passages tomorrow.",
+   "es": "Subrayará sus fragmentos favoritos mañana.",
+   "fr": "Il soulignera ses passages préférés demain."
+  },
+  "COND": {
+   "pl": "Podkreślibyśmy ten fragment dla ciebie.",
+   "en": "We would underline that passage for you.",
+   "es": "Subrayaríamos ese fragmento por ti.",
+   "fr": "Nous soulignerions ce passage pour toi."
+  },
+  "COND2": {
+   "pl": "Podkreślilibyście więcej, gdybyście mieli czas.",
+   "en": "You would have underlined more if you had had time.",
+   "es": "Habríais subrayado más si hubierais tenido tiempo.",
+   "fr": "Vous auriez souligné davantage si vous aviez eu le temps."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby podkreślili tylko przysłówki.",
+   "en": "I want them to underline only the adverbs.",
+   "es": "Quiero que subrayen solo los adverbios.",
+   "fr": "Je veux qu'ils soulignent seulement les adverbes."
+  },
+  "SUBJ2": {
+   "pl": "Było ważne, żebym podkreślił błędy.",
+   "en": "It was important that I underline the mistakes.",
+   "es": "Era importante que subrayara los errores.",
+   "fr": "C'était important que j'aie souligné les erreurs."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Podkreśliłem to zdanie i zamknąłem książkę.",
+     "en": "I underlined that sentence and closed the book.",
+     "es": "Subrayé esa frase y cerré el libro.",
+     "fr": "Je soulignai cette phrase et fermai le livre."
+    }
+   ]
+  },
   "es": {
    "PAST": [
+    {
+     "pl": "Podkreśliłem to zdanie i zamknąłem książkę.",
+     "en": "I underlined that sentence and closed the book.",
+     "es": "Subrayé esa frase y cerré el libro.",
+     "fr": "Je soulignai cette phrase et fermai le livre."
+    },
     {
      "es": "Oscar subrayó que este logro era el fruto de un hermoso trabajo en equipo.",
      "pl": "Oscar podkreślił, że ten sukces był owocem pięknej pracy zespołowej.",
@@ -421,69 +515,923 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj podkreśliliśmy najważniejsze zdania.",
+     "en": "We have underlined the most important sentences today.",
+     "es": "Hoy hemos subrayado las frases más importantes.",
+     "fr": "Nous avons souligné les phrases les plus importantes aujourd'hui."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie podkreślasz błędy w tekście.",
+     "en": "You are underlining the mistakes in the text.",
+     "es": "Estás subrayando los errores del texto.",
+     "fr": "Tu soulignes les erreurs du texte en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "adverbs": {
+    "pl": "przysłówki",
+    "es": "adverbios",
+    "fr": "adverbes"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "chapter": {
+    "pl": "rozdział",
+    "es": "capítulo",
+    "fr": "chapitre"
+   },
+   "closed": {
+    "pl": "zamknięty",
+    "es": "cerrado",
+    "fr": "fermé"
+   },
+   "definitions": {
+    "pl": "definicje",
+    "es": "definiciones",
+    "fr": "définitions"
+   },
+   "favourite": {
+    "pl": "ulubiony, ulubiona",
+    "es": "favorito, favorita",
+    "fr": "préféré, préféré(e)"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "lesson": {
+    "pl": "lekcja",
+    "es": "lección, clase",
+    "fr": "leçon, cours"
+   },
+   "mistakes": {
+    "pl": "błędy, pomyłki",
+    "es": "errores",
+    "fr": "erreurs, fautes"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "most": {
+    "pl": "najbardziej, najwięcej",
+    "es": "el más, la mayoría",
+    "fr": "le plus, la plupart"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "only": {
+    "pl": "tylko, jedynie",
+    "es": "solo, solamente",
+    "fr": "seulement"
+   },
+   "passage": {
+    "pl": "fragment, przejście",
+    "es": "fragmento, pasaje",
+    "fr": "passage, extrait"
+   },
+   "passages": {
+    "pl": "fragmenty, przejścia",
+    "es": "fragmentos, pasajes",
+    "fr": "passages, extraits"
+   },
+   "pencil": {
+    "pl": "ołówek",
+    "es": "lápiz",
+    "fr": "crayon"
+   },
+   "quotations": {
+    "pl": "cytaty",
+    "es": "citas",
+    "fr": "citations"
+   },
+   "reading": {
+    "pl": "czytać, przeczytać",
+    "es": "leer",
+    "fr": "lire"
+   },
+   "sentence": {
+    "pl": "zdanie",
+    "es": "frase, oración",
+    "fr": "phrase"
+   },
+   "sentences": {
+    "pl": "zdania",
+    "es": "frases, oraciones",
+    "fr": "phrases"
+   },
+   "teacher": {
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
+   },
+   "text": {
+    "pl": "tekst",
+    "es": "texto",
+    "fr": "texte"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "underline": {
+    "pl": "podkreślać",
+    "es": "subrayar",
+    "fr": "souligner"
+   },
+   "underlined": {
+    "pl": "podkreślać",
+    "es": "subrayar",
+    "fr": "souligner"
+   },
+   "underlining": {
+    "pl": "podkreślać",
+    "es": "subrayar",
+    "fr": "souligner"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "whole": {
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "words": {
+    "pl": "słowa",
+    "es": "palabras",
+    "fr": "mots"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "adverbios": {
+    "pl": "przysłówki",
+    "fr": "adverbes"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "capítulo": {
+    "pl": "rozdział, rozdział książki",
+    "fr": "chapitre"
+   },
+   "cerré": {
+    "pl": "zamknąć, zamykać",
+    "fr": "fermer"
+   },
+   "citas": {
+    "pl": "cytaty",
+    "fr": "citations"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "definiciones": {
+    "pl": "definicje",
+    "fr": "définitions"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "equipo": {
-    "pl": "zespół",
+    "pl": "zespół, drużyna",
     "fr": "équipe"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "errores": {
+    "pl": "błędy, pomyłki",
+    "fr": "erreurs"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "ese": {
+    "pl": "ten (tamten)",
+    "fr": "ce (là)"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "favoritos": {
+    "pl": "ulubione",
+    "fr": "favoris"
+   },
+   "fragmento": {
+    "pl": "fragment, urywek",
+    "fr": "fragment, passage"
+   },
+   "fragmentos": {
+    "pl": "fragmenty, urywki",
+    "fr": "fragments, passages"
+   },
+   "frase": {
+    "pl": "zdanie, fraza",
+    "fr": "phrase"
+   },
+   "frases": {
+    "pl": "zdania, frazy",
+    "fr": "phrases"
    },
    "fruto": {
     "pl": "owoc (przenośnie)",
     "fr": "fruit (au sens figuré)"
    },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
    "hermoso": {
     "pl": "piękny",
     "fr": "beau"
    },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
+   },
+   "importante": {
+    "pl": "ważny, istotny",
+    "fr": "important"
+   },
+   "importantes": {
+    "pl": "ważne, istotne",
+    "fr": "importantes"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "lección": {
+    "pl": "lekcja",
+    "fr": "leçon"
+   },
+   "leíais": {
+    "pl": "czytać",
+    "fr": "lire"
+   },
+   "libro": {
+    "pl": "książka",
+    "fr": "livre"
+   },
+   "llegara": {
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
+   },
    "logro": {
-    "pl": "osiągnięcie",
-    "fr": "réussite, accomplissement"
+    "pl": "osiągać, uzyskiwać",
+    "fr": "atteindre, obtenir"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "lápiz": {
+    "pl": "ołówek",
+    "fr": "crayon"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
    },
    "oscar": {
     "pl": "Oscar (imię)",
     "fr": "Oscar (prénom)"
    },
+   "palabras": {
+    "pl": "słowa",
+    "fr": "mots, paroles"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "profesor": {
+    "pl": "nauczyciel, profesor",
+    "fr": "professeur"
+   },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "solo": {
+    "pl": "tylko",
+    "fr": "seulement"
+   },
+   "subrayabais": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayado": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayando": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayar": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayara": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayará": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayaríamos": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayen": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayo": {
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "subrayé": {
+    "pl": "podkreślać",
+    "fr": "souligner"
    },
    "subrayó": {
-    "pl": "podkreślił",
-    "fr": "a souligné (de subrayar)"
+    "pl": "podkreślać",
+    "fr": "souligner"
+   },
+   "sus": {
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
+   },
+   "tenido": {
+    "pl": "mieć, posiadać",
+    "fr": "avoir"
+   },
+   "texto": {
+    "pl": "tekst",
+    "fr": "texte"
+   },
+   "ti": {
+    "pl": "ciebie, tobie",
+    "fr": "toi, te"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "adverbes": {
+    "pl": "przysłówki",
+    "es": "adverbios"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "aviez": {
+    "pl": "mieć (wy mieliście)",
+    "es": "tener (vosotros teníais)"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chapitre": {
+    "pl": "rozdział",
+    "es": "capítulo"
+   },
+   "citations": {
+    "pl": "cytaty",
+    "es": "citas"
+   },
+   "crayon": {
+    "pl": "ołówek",
+    "es": "lápiz"
+   },
+   "davantage": {
+    "pl": "więcej, bardziej",
+    "es": "más, aún más"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "définitions": {
+    "pl": "definicje",
+    "es": "definiciones"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "erreurs": {
+    "pl": "błędy, pomyłki",
+    "es": "errores"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "eu": {
+    "pl": "mieć (imiesłów)",
+    "es": "haber (participio: habido)"
+   },
+   "fermai": {
+    "pl": "zamykać, zamknąć",
+    "es": "cerrar"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "important": {
+    "pl": "ważny, istotny",
+    "es": "importante"
+   },
+   "importantes": {
+    "pl": "ważne",
+    "es": "importantes"
+   },
+   "importants": {
+    "pl": "ważne, istotne",
+    "es": "importantes"
+   },
+   "j'aie": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "leçon": {
+    "pl": "lekcja, nauka",
+    "es": "lección"
+   },
+   "lisiez": {
+    "pl": "czytać",
+    "es": "leer"
+   },
+   "livre": {
+    "pl": "książka",
+    "es": "libro"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mots": {
+    "pl": "słowa",
+    "es": "palabras"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveaux": {
+    "pl": "nowe",
+    "es": "nuevos"
+   },
+   "passage": {
+    "pl": "przejście",
+    "es": "paso, paso de peatones"
+   },
+   "passages": {
+    "pl": "fragmenty, przejścia",
+    "es": "pasajes, fragmentos"
+   },
+   "phrase": {
+    "pl": "zdanie, fraza",
+    "es": "frase"
+   },
+   "phrases": {
+    "pl": "zdania, frazy",
+    "es": "frases"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "professeur": {
+    "pl": "nauczyciel, profesor",
+    "es": "profesor"
+   },
+   "préférés": {
+    "pl": "ulubione, preferowane",
+    "es": "favoritos, preferidos"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "ses": {
+    "pl": "swoje, jego, jej",
+    "es": "sus"
+   },
+   "seulement": {
+    "pl": "tylko",
+    "es": "solo, solamente"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soulignai": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "souligne": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "soulignent": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "souligner": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "soulignera": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "soulignerions": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "soulignes": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "souligniez": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "souligné": {
+    "pl": "podkreślać",
+    "es": "subrayar"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "texte": {
+    "pl": "tekst",
+    "es": "texto"
+   },
+   "toi": {
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -504,7 +1452,77 @@
    "were underlining": "en/tts/698919c82b3a.m4a",
    "am underlining": "en/tts/ee116528b0bc.m4a",
    "are underlining": "en/tts/e09823748aae.m4a",
-   "is underlining": "en/tts/b2c6eac80852.m4a"
+   "is underlining": "en/tts/b2c6eac80852.m4a",
+   "They had underlined the definitions before the teacher arrived.": "en/tts/bcae9b6d1587.m4a",
+   "I underlined that sentence and closed the book.": "en/tts/c305dd0efb6b.m4a",
+   "You were reading and underlining the quotations.": "en/tts/bc2819092ac3.m4a",
+   "He underlined the whole chapter yesterday.": "en/tts/0e0c1a8ef118.m4a",
+   "We have underlined the most important sentences today.": "en/tts/9f00582c37a7.m4a",
+   "I underline the important words with a pencil.": "en/tts/d35dd229fc8e.m4a",
+   "You are underlining the mistakes in the text.": "en/tts/a3bbabb7f074.m4a",
+   "You are going to underline the new words in the lesson.": "en/tts/d8c5d8284d8c.m4a",
+   "He will underline his favourite passages tomorrow.": "en/tts/f2022c732508.m4a",
+   "We would underline that passage for you.": "en/tts/95b23aae73c4.m4a",
+   "You would have underlined more if you had had time.": "en/tts/1d98dd318782.m4a",
+   "I want them to underline only the adverbs.": "en/tts/ee3a70314d8c.m4a",
+   "It was important that I underline the mistakes.": "en/tts/77754c800065.m4a",
+   "adverbs": "en/tts/bce4b304a2dd.m4a",
+   "definitions": "en/tts/7c0f5c11f257.m4a",
+   "passage": "en/tts/31ba84df06ef.m4a",
+   "passages": "en/tts/9e6b3018b1ab.m4a",
+   "pencil": "en/tts/2295d2ee5ab6.m4a",
+   "quotations": "en/tts/466ae59cb6f0.m4a",
+   "sentences": "en/tts/cdd7d07565a5.m4a",
+   "underlining": "en/tts/be84b89202d8.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "book": "en/tts/a63977104f80.m4a",
+   "chapter": "en/tts/25b3119b480d.m4a",
+   "closed": "en/tts/9d0ce6d38dcf.m4a",
+   "favourite": "en/tts/9ef7ef512f1d.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
+   "mistakes": "en/tts/490616d40a4b.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "most": "en/tts/72256237a3bf.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "only": "en/tts/fd3894a174c6.m4a",
+   "reading": "en/tts/bb10378c4a58.m4a",
+   "sentence": "en/tts/782daf3ba087.m4a",
+   "teacher": "en/tts/182b8706bd7d.m4a",
+   "text": "en/tts/9e688c3dc6f1.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "words": "en/tts/88f9ff56cf2b.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "subrayar": "es/tts/e1442fc0af62.m4a",
@@ -573,20 +1591,86 @@
    "subrayáramos": "es/tts/b5732656625c.m4a",
    "subrayarais": "es/tts/d0f03ac174aa.m4a",
    "subrayaran": "es/tts/71d2daf4a384.m4a",
+   "Habían subrayado las definiciones antes de que llegara el profesor.": "es/tts/6ea2cadaa19b.m4a",
+   "Subrayé esa frase y cerré el libro.": "es/tts/3557d6bb7415.m4a",
+   "Leíais y subrayabais las citas.": "es/tts/72452701f1b9.m4a",
+   "Ayer subrayó todo el capítulo.": "es/tts/9a06158cf6a0.m4a",
+   "Hoy hemos subrayado las frases más importantes.": "es/tts/0c7c788a03a3.m4a",
+   "Subrayo las palabras importantes con lápiz.": "es/tts/3c1a122414b8.m4a",
+   "Estás subrayando los errores del texto.": "es/tts/e74756bf9d85.m4a",
+   "Vas a subrayar las palabras nuevas de la lección.": "es/tts/e88aee5e0dfb.m4a",
+   "Subrayará sus fragmentos favoritos mañana.": "es/tts/64411fc08e27.m4a",
+   "Subrayaríamos ese fragmento por ti.": "es/tts/f2fd1cce5316.m4a",
+   "Habríais subrayado más si hubierais tenido tiempo.": "es/tts/cb4d781389db.m4a",
+   "Quiero que subrayen solo los adverbios.": "es/tts/ba5385cba47e.m4a",
+   "Era importante que subrayara los errores.": "es/tts/65bff6de48dd.m4a",
    "Oscar subrayó que este logro era el fruto de un hermoso trabajo en equipo.": "es/tts/3bf9a6c72e05.m4a",
+   "adverbios": "es/tts/e921796d40ed.m4a",
+   "cerré": "es/tts/52c30160b2e9.m4a",
+   "citas": "es/tts/f1c1dfc4356f.m4a",
+   "definiciones": "es/tts/fca1de063090.m4a",
+   "favoritos": "es/tts/150a67d012c8.m4a",
+   "fragmento": "es/tts/c02feb7adecc.m4a",
+   "fragmentos": "es/tts/77cf4e5e24bb.m4a",
    "fruto": "es/tts/b95b3b6899fe.m4a",
-   "hermoso": "es/tts/1cb3481685c2.m4a",
+   "importantes": "es/tts/eaeda0471f46.m4a",
    "logro": "es/tts/e096c861bd83.m4a",
+   "lápiz": "es/tts/24d07a7f5407.m4a",
+   "subrayado": "es/tts/8a0a41430882.m4a",
+   "subrayando": "es/tts/4af348b16e82.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "capítulo": "es/tts/7ca3df1e5413.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "equipo": "es/tts/fee7813a7f34.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
+   "errores": "es/tts/b0ebedd98b51.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "frase": "es/tts/83181fb37f90.m4a",
+   "frases": "es/tts/8122536d7629.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hermoso": "es/tts/1cb3481685c2.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "lección": "es/tts/e3a298b8e7a9.m4a",
+   "leíais": "es/tts/00ded1e867fa.m4a",
+   "libro": "es/tts/816259e9929e.m4a",
+   "llegara": "es/tts/d6913bac1057.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
    "oscar": "es/tts/eed2459d4dae.m4a",
+   "palabras": "es/tts/b6ed934f1968.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "profesor": "es/tts/178dab42ed40.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "solo": "es/tts/d84d121b6ffc.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "texto": "es/tts/ed26635b054e.m4a",
+   "ti": "es/tts/2b0f2112f2fb.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
-   "un": "es/tts/fc4940493590.m4a"
+   "un": "es/tts/fc4940493590.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "souligner": "fr/tts/f39b42f0f5a8.m4a",
@@ -650,7 +1734,86 @@
    "ait souligné": "fr/tts/342a92813587.m4a",
    "ayons souligné": "fr/tts/297b6e0a3eb6.m4a",
    "ayez souligné": "fr/tts/7ed389942013.m4a",
-   "aient souligné": "fr/tts/b034979f4b0c.m4a"
+   "aient souligné": "fr/tts/b034979f4b0c.m4a",
+   "Ils avaient souligné les définitions avant l'arrivée du professeur.": "fr/tts/3e572e485864.m4a",
+   "Je soulignai cette phrase et fermai le livre.": "fr/tts/de8ca3d5d5ff.m4a",
+   "Vous lisiez et souligniez les citations.": "fr/tts/238f6d0bcbb5.m4a",
+   "Hier il a souligné tout le chapitre.": "fr/tts/ab70ee9f96d1.m4a",
+   "Nous avons souligné les phrases les plus importantes aujourd'hui.": "fr/tts/35fdabd62d25.m4a",
+   "Je souligne les mots importants au crayon.": "fr/tts/d0c5dd3139df.m4a",
+   "Tu soulignes les erreurs du texte en ce moment.": "fr/tts/59e5802260b2.m4a",
+   "Tu vas souligner les nouveaux mots de la leçon.": "fr/tts/76e26967bb66.m4a",
+   "Il soulignera ses passages préférés demain.": "fr/tts/804a54cdffcf.m4a",
+   "Nous soulignerions ce passage pour toi.": "fr/tts/04d10c73cb12.m4a",
+   "Vous auriez souligné davantage si vous aviez eu le temps.": "fr/tts/d79d551f4b49.m4a",
+   "Je veux qu'ils soulignent seulement les adverbes.": "fr/tts/f5e21318aefa.m4a",
+   "C'était important que j'aie souligné les erreurs.": "fr/tts/6ec1cd1ee75a.m4a",
+   "adverbes": "fr/tts/50103320e3d2.m4a",
+   "citations": "fr/tts/b02a172321b9.m4a",
+   "crayon": "fr/tts/5b2e9482b5ca.m4a",
+   "définitions": "fr/tts/89975837adb4.m4a",
+   "fermai": "fr/tts/864a053c3d6e.m4a",
+   "importantes": "fr/tts/325c6de25020.m4a",
+   "importants": "fr/tts/027212ba6370.m4a",
+   "passage": "fr/tts/2cf9de8b765b.m4a",
+   "passages": "fr/tts/77d605d898d0.m4a",
+   "phrases": "fr/tts/2a53c3337238.m4a",
+   "préférés": "fr/tts/555607041f92.m4a",
+   "souligné": "fr/tts/899028590604.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "aviez": "fr/tts/7570a7e6f86f.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chapitre": "fr/tts/e2ae088078eb.m4a",
+   "davantage": "fr/tts/775f75fa9a79.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "erreurs": "fr/tts/44c73b48c16e.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "eu": "fr/tts/c4863a2d0687.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'aie": "fr/tts/e545d12facac.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "leçon": "fr/tts/b5c340f821e2.m4a",
+   "lisiez": "fr/tts/118b3eeff416.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mots": "fr/tts/c34dbe5fcc85.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveaux": "fr/tts/4aaa64297fe1.m4a",
+   "phrase": "fr/tts/a674b6815373.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "seulement": "fr/tts/8af3fd119428.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "texte": "fr/tts/8f0d964312c3.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

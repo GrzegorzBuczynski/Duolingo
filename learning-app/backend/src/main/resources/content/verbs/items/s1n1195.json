@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni dołączyli do grupy, zanim zaczęła się lekcja.",
+   "en": "They had joined the group before the lesson started.",
+   "es": "Se habían unido al grupo antes de empezar la clase.",
+   "fr": "Ils avaient rejoint le groupe avant le début du cours."
+  },
+  "LIT": {
+   "pl": "Tego dnia dziewczynka dołączyła do grupy.",
+   "en": "That day, the girl joined the group.",
+   "es": "Aquel día, la niña se unió al grupo.",
+   "fr": "Ce jour-là, la petite fille rejoignit le groupe."
+  },
+  "IMPF": {
+   "pl": "Kiedy przyszedłem, dołączaliście do grupy.",
+   "en": "When I arrived, you were joining the group.",
+   "es": "Cuando llegué, os uníais al grupo.",
+   "fr": "Quand je suis arrivé, vous rejoigniez le groupe."
+  },
+  "PAST": {
+   "pl": "Wczoraj dołączył do klubu.",
+   "en": "He joined the club yesterday.",
+   "es": "Ayer se unió al club.",
+   "fr": "Hier, il a rejoint le club."
+  },
+  "PERF": {
+   "pl": "Dzisiaj dołączyliśmy do grupy.",
+   "en": "We have joined the group today.",
+   "es": "Hoy nos hemos unido al grupo.",
+   "fr": "Aujourd'hui, nous avons rejoint le groupe."
+  },
+  "PRES": {
+   "pl": "Zawsze dołączam do grupy.",
+   "en": "I always join the group.",
+   "es": "Siempre me uno al grupo.",
+   "fr": "Je rejoins toujours le groupe."
+  },
+  "CONT": {
+   "pl": "Dołączasz teraz do naszej grupy.",
+   "en": "You are joining our group now.",
+   "es": "Ahora te estás uniendo a nuestro grupo.",
+   "fr": "Tu rejoins notre groupe en ce moment."
+  },
+  "NEAR": {
+   "pl": "Mam zamiar dołączyć do grupy.",
+   "en": "I am going to join the group.",
+   "es": "Voy a unirme al grupo.",
+   "fr": "Je vais rejoindre le groupe."
+  },
+  "FUT": {
+   "pl": "Jutro dołączysz do naszej grupy.",
+   "en": "You will join our group tomorrow.",
+   "es": "Mañana te unirás a nuestro grupo.",
+   "fr": "Demain, tu rejoindras notre groupe."
+  },
+  "COND": {
+   "pl": "Chętnie dołączylibyśmy do grupy.",
+   "en": "We would gladly join the group.",
+   "es": "Nos uniríamos encantados al grupo.",
+   "fr": "Nous rejoindrions le groupe avec plaisir."
+  },
+  "COND2": {
+   "pl": "Dołączylibyście do grupy, gdybyście wiedzieli.",
+   "en": "You would have joined the group if you had known.",
+   "es": "Os habríais unido al grupo si lo hubierais sabido.",
+   "fr": "Vous auriez rejoint le groupe si vous l'aviez su."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby dołączyli do grupy.",
+   "en": "I want them to join the group.",
+   "es": "Quiero que se unan al grupo.",
+   "fr": "Je veux qu'ils rejoignent le groupe."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że dołączyliście do grupy.",
+   "en": "I was glad that you joined the group.",
+   "es": "Me alegré de que os unierais al grupo.",
+   "fr": "J'étais content que vous ayez rejoint le groupe."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Tego dnia dziewczynka dołączyła do grupy.",
+     "en": "That day, the girl joined the group.",
+     "es": "Aquel día, la niña se unió al grupo.",
+     "fr": "Ce jour-là, la petite fille rejoignit le groupe."
+    },
     {
      "en": "The next day, they joined a guided tour around the dam.",
      "pl": "Następnego dnia wzięli udział w zwiedzaniu tamy z przewodnikiem.",
@@ -436,6 +521,12 @@
   "es": {
    "PAST": [
     {
+     "pl": "Tego dnia dziewczynka dołączyła do grupy.",
+     "en": "That day, the girl joined the group.",
+     "es": "Aquel día, la niña se unió al grupo.",
+     "fr": "Ce jour-là, la petite fille rejoignit le groupe."
+    },
+    {
      "es": "Se unió a su exploración porque quería hacer una contribución real.",
      "pl": "Dołączył do ich wyprawy badawczej, ponieważ chciał wnieść prawdziwy wkład.",
      "fr": "Il a rejoint leur exploration parce qu'il voulait apporter une vraie contribution."
@@ -449,24 +540,71 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj dołączyliśmy do grupy.",
+     "en": "We have joined the group today.",
+     "es": "Hoy nos hemos unido al grupo.",
+     "fr": "Aujourd'hui, nous avons rejoint le groupe."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Dołączasz teraz do naszej grupy.",
+     "en": "You are joining our group now.",
+     "es": "Ahora te estás uniendo a nuestro grupo.",
+     "fr": "Tu rejoins notre groupe en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "around": {
-    "pl": "wokół",
-    "es": "alrededor",
-    "fr": "autour de"
+    "pl": "wokół, po",
+    "es": "por, alrededor de",
+    "fr": "autour de, dans"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "club": {
+    "pl": "klub",
+    "es": "club",
+    "fr": "club"
    },
    "contribution": {
     "pl": "wkład",
@@ -474,7 +612,7 @@
     "fr": "contribution"
    },
    "dam": {
-    "pl": "tama",
+    "pl": "zapora",
     "es": "presa",
     "fr": "barrage"
    },
@@ -484,14 +622,34 @@
     "fr": "jour"
    },
    "duty": {
-    "pl": "obowiązek",
-    "es": "deber",
-    "fr": "devoir"
+    "pl": "cło, obowiązek",
+    "es": "arancel, impuesto",
+    "fr": "droit (de douane), taxe"
    },
    "exploration": {
     "pl": "wyprawa badawcza",
     "es": "exploración",
     "fr": "exploration"
+   },
+   "girl": {
+    "pl": "dziewczynka, dziewczyna",
+    "es": "niña, chica",
+    "fr": "fille"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "gladly": {
+    "pl": "chętnie",
+    "es": "con gusto",
+    "fr": "volontiers"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "group": {
     "pl": "grupa",
@@ -504,9 +662,14 @@
     "fr": "guidée (to guide)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -514,17 +677,47 @@
     "fr": "il"
    },
    "help": {
-    "pl": "pomóc",
-    "es": "ayudar",
-    "fr": "aider"
+    "pl": "pomoc, pomagać",
+    "es": "ayuda, ayudar",
+    "fr": "aide, aider"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "join": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse",
+    "fr": "rejoindre"
    },
    "joined": {
-    "pl": "wzięli udział",
-    "es": "hicieron (se unieron a)",
-    "fr": "ont fait"
+    "pl": "dołączać (do grupy)",
+    "es": "unirse",
+    "fr": "rejoindre"
+   },
+   "joining": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse",
+    "fr": "rejoindre"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "lesson": {
+    "pl": "lekcja",
+    "es": "lección, clase",
+    "fr": "leçon, cours"
    },
    "make": {
-    "pl": "uczynić",
+    "pl": "robić, zrobić",
     "es": "hacer",
     "fr": "faire"
    },
@@ -539,17 +732,27 @@
     "fr": "moral (moraux)"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "our": {
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "real": {
-    "pl": "prawdziwy",
-    "es": "verdadero",
-    "fr": "vrai"
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "verdadero, real",
+    "fr": "vrai, réel"
    },
    "secret": {
-    "pl": "sekret",
+    "pl": "tajemnica, sekret",
     "es": "secreto",
     "fr": "secret"
    },
@@ -559,141 +762,584 @@
     "fr": "elle"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "strong": {
-    "pl": "silny",
+    "pl": "silny, mocny",
     "es": "fuerte",
-    "fr": "fort"
+    "fr": "fort, puissant"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
    },
    "tour": {
-    "pl": "zwiedzanie",
-    "es": "visita, recorrido",
-    "fr": "visite"
+    "pl": "wycieczka, tura",
+    "es": "tour, excursión, gira",
+    "fr": "excursion, tour"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wanted": {
-    "pl": "chciał",
-    "es": "quería",
-    "fr": "voulait"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
    },
    "algún": {
-    "pl": "jakiś",
-    "fr": "quelque"
+    "pl": "jakiś, pewien",
+    "fr": "quelque, un"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "ce, cet (là-bas)"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "clase": {
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
+   },
+   "club": {
+    "pl": "klub",
+    "fr": "club"
    },
    "contribución": {
     "pl": "wkład",
     "fr": "contribution"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
    "decidió": {
-    "pl": "postanowił",
-    "fr": "a décidé"
+    "pl": "decydować, zdecydować",
+    "fr": "décider"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
+   },
+   "empezar": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "encantados": {
+    "pl": "zachwyceni, radzi",
+    "fr": "ravis, enchantés"
    },
    "entrenaba": {
     "pl": "trenował",
     "fr": "il s'entraînait"
    },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
    "exploración": {
-    "pl": "eksploracja, wyprawa badawcza",
-    "fr": "exploration"
+    "pl": "badanie, zbadanie",
+    "fr": "examen"
+   },
+   "grupo": {
+    "pl": "grupa, zespół",
+    "fr": "groupe"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hacer": {
-    "pl": "zrobić",
+    "pl": "robić, zrobić",
     "fr": "faire"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubierais": {
+    "pl": "być (tryb łączący)",
+    "fr": "être (subjonctif)"
    },
    "junior": {
     "pl": "juniorów",
     "fr": "junior"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "liga": {
     "pl": "liga",
-    "fr": "championnat, ligue"
+    "fr": "ligue"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
+   },
+   "niña": {
+    "pl": "dziewczynka",
+    "fr": "petite fille, fillette"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nuestro": {
+    "pl": "nasz",
+    "fr": "notre"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
    },
    "paul": {
     "pl": "Paul (imię)",
     "fr": "Paul (prénom)"
    },
    "porque": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "fr": "parce que"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quería": {
-    "pl": "chciał",
-    "fr": "voulait"
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "real": {
-    "pl": "prawdziwy",
-    "fr": "réel"
+    "pl": "prawdziwy, rzeczywisty",
+    "fr": "réel, vrai"
+   },
+   "sabido": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "unan": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "unido": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "uniendo": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "unierais": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "unirme": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "unirás": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
    },
    "uniría": {
-    "pl": "dołączyłby (unirse a)",
-    "fr": "il rejoindrait (unirse)"
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "uniríamos": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
    },
    "unió": {
-    "pl": "dołączył (unirse – dołączyć)",
-    "fr": "a rejoint (unirse – rejoindre)"
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "uno": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "uníais": {
+    "pl": "dołączać (do grupy)",
+    "fr": "rejoindre"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ayez": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "club": {
+    "pl": "klub",
+    "es": "club"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "cours": {
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio, comienzo"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "fille": {
+    "pl": "córka, dziewczyna, dziewczynka",
+    "es": "hija, niña"
+   },
+   "groupe": {
+    "pl": "grupa, zespół",
+    "es": "grupo"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour-là": {
+    "pl": "tamten dzień, tego dnia",
+    "es": "aquel día"
+   },
+   "l'aviez": {
+    "pl": "mieć (to, wy)",
+    "es": "haber (lo, ustedes)"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "plaisir": {
+    "pl": "przyjemność",
+    "es": "gusto, placer"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rejoignent": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoigniez": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoignit": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoindras": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoindre": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoindrions": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoins": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "rejoint": {
+    "pl": "dołączać (do grupy)",
+    "es": "unirse"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "su": {
+    "pl": "wiedzieć, znać",
+    "es": "saber"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -715,37 +1361,82 @@
    "am joining": "en/tts/531136e12809.m4a",
    "are joining": "en/tts/54fb192688cb.m4a",
    "is joining": "en/tts/4c3ed215f92e.m4a",
+   "They had joined the group before the lesson started.": "en/tts/b8478e7743f9.m4a",
+   "That day, the girl joined the group.": "en/tts/83d94056501a.m4a",
+   "When I arrived, you were joining the group.": "en/tts/cd31f926c665.m4a",
+   "He joined the club yesterday.": "en/tts/973ca8d508d8.m4a",
+   "We have joined the group today.": "en/tts/332dd0a5db6d.m4a",
+   "I always join the group.": "en/tts/61e642ac744e.m4a",
+   "You are joining our group now.": "en/tts/e01893ffdb68.m4a",
+   "I am going to join the group.": "en/tts/9bdac3e516a1.m4a",
+   "You will join our group tomorrow.": "en/tts/7eeab0cac242.m4a",
+   "We would gladly join the group.": "en/tts/46931854dfd9.m4a",
+   "You would have joined the group if you had known.": "en/tts/96e0e2c7279a.m4a",
+   "I want them to join the group.": "en/tts/3d7a34a73ef1.m4a",
+   "I was glad that you joined the group.": "en/tts/f217931e48f4.m4a",
    "The next day, they joined a guided tour around the dam.": "en/tts/9b33a1ff728f.m4a",
    "Marta had a strong moral duty to help, so she joined a secret group.": "en/tts/d1ab72602a11.m4a",
    "He joined their exploration because he wanted to make a real contribution.": "en/tts/b0293cc57f35.m4a",
+   "club": "en/tts/0962c3c337f5.m4a",
    "contribution": "en/tts/8c5af70508ba.m4a",
    "duty": "en/tts/0e5e90b873e3.m4a",
    "exploration": "en/tts/d89c9a83a39d.m4a",
    "guided": "en/tts/bb02e7b3ec33.m4a",
+   "joining": "en/tts/8619db8710fc.m4a",
    "moral": "en/tts/d9cbf8b663ae.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "around": "en/tts/f7e61ff6b9d6.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "because": "en/tts/436652023fd7.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "dam": "en/tts/aa7806189b04.m4a",
    "day": "en/tts/372506c15c6a.m4a",
+   "girl": "en/tts/5c7cd88f538a.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "gladly": "en/tts/f887dee9d2bd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "group": "en/tts/269254f74057.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "help": "en/tts/da69a79f188d.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
    "make": "en/tts/41388178f726.m4a",
    "marta": "en/tts/c1907d838487.m4a",
    "next": "en/tts/7327c7e20728.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
    "real": "en/tts/337c68d836dc.m4a",
    "secret": "en/tts/09535f7f743b.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "so": "en/tts/eea444251607.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
    "strong": "en/tts/ab26a9af718d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "their": "en/tts/b1acbd76f218.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
    "they": "en/tts/0dd1d155a4b7.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "tour": "en/tts/56bb4a9d8708.m4a",
-   "wanted": "en/tts/cbc1b9475b24.m4a"
+   "want": "en/tts/cddae722e7f2.m4a",
+   "wanted": "en/tts/cbc1b9475b24.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "unirse": "es/tts/d8dfa4340598.m4a",
@@ -820,6 +1511,19 @@
    "nos uniéramos": "es/tts/bae5444e2b33.m4a",
    "os unierais": "es/tts/c30fef86110f.m4a",
    "se unieran": "es/tts/540d7bde119a.m4a",
+   "Se habían unido al grupo antes de empezar la clase.": "es/tts/d2394a4ec7d2.m4a",
+   "Aquel día, la niña se unió al grupo.": "es/tts/acf482cc3bb1.m4a",
+   "Cuando llegué, os uníais al grupo.": "es/tts/25e5aa7fcd6c.m4a",
+   "Ayer se unió al club.": "es/tts/0d9d849ff89c.m4a",
+   "Hoy nos hemos unido al grupo.": "es/tts/9dc3daf7e690.m4a",
+   "Siempre me uno al grupo.": "es/tts/cc4b031332c7.m4a",
+   "Ahora te estás uniendo a nuestro grupo.": "es/tts/8e95befdd1ed.m4a",
+   "Voy a unirme al grupo.": "es/tts/c4dbc474a83d.m4a",
+   "Mañana te unirás a nuestro grupo.": "es/tts/0ba599b5f1b1.m4a",
+   "Nos uniríamos encantados al grupo.": "es/tts/db9d9d4f7688.m4a",
+   "Os habríais unido al grupo si lo hubierais sabido.": "es/tts/57743b9231ad.m4a",
+   "Quiero que se unan al grupo.": "es/tts/8290f6779557.m4a",
+   "Me alegré de que os unierais al grupo.": "es/tts/c1476680574e.m4a",
    "Se unió a su exploración porque quería hacer una contribución real.": "es/tts/e39a7f3e3441.m4a",
    "Paul decidió que si entrenaba mucho, algún día se uniría a la liga junior.": "es/tts/f0747866c95b.m4a",
    "contribución": "es/tts/a4e74ff56cc4.m4a",
@@ -827,24 +1531,65 @@
    "exploración": "es/tts/b8a4203315a6.m4a",
    "junior": "es/tts/cbd314b13e62.m4a",
    "liga": "es/tts/e02e019401ad.m4a",
+   "unan": "es/tts/0eaeb05a7d79.m4a",
+   "unido": "es/tts/5d9baee3f2c7.m4a",
+   "uniendo": "es/tts/5d164ff2209e.m4a",
+   "unierais": "es/tts/3f83aac1c86f.m4a",
+   "unirme": "es/tts/1ba67455ba70.m4a",
+   "unirás": "es/tts/5febcfab1105.m4a",
    "uniría": "es/tts/a1da4d0dd1d7.m4a",
+   "uniríamos": "es/tts/6d6bface9033.m4a",
    "unió": "es/tts/d8c352f84bc7.m4a",
+   "uníais": "es/tts/656d37f97bf6.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
    "algún": "es/tts/6b467134f13e.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "clase": "es/tts/d399c32c62d7.m4a",
+   "club": "es/tts/645d03a0e7ff.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "decidió": "es/tts/49db09298a59.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
+   "empezar": "es/tts/098788027245.m4a",
+   "encantados": "es/tts/a31ef84f98c4.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "grupo": "es/tts/09a8ed7436dc.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
    "hacer": "es/tts/1cdab88fd962.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubierais": "es/tts/801bcfb5e57d.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mucho": "es/tts/196202287aeb.m4a",
+   "niña": "es/tts/0f7e273570f3.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nuestro": "es/tts/f8ab463e8df5.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "paul": "es/tts/0f08cce32483.m4a",
    "porque": "es/tts/06cb5908915f.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quería": "es/tts/419192c4f40e.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "real": "es/tts/56ea65372304.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
-   "una": "es/tts/1d958126de4a.m4a"
+   "te": "es/tts/c1cfda726d63.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "uno": "es/tts/7978d20fe5f1.m4a",
+   "voy": "es/tts/b07aea63923c.m4a"
   },
   "fr": {
    "rejoindre": "fr/tts/7805c19cc9da.m4a",
@@ -909,7 +1654,64 @@
    "ait rejoint": "fr/tts/2d1faf095ce4.m4a",
    "ayons rejoint": "fr/tts/ad6d11de1d9d.m4a",
    "ayez rejoint": "fr/tts/772976f52d9b.m4a",
-   "aient rejoint": "fr/tts/2dc8c15cdd1e.m4a"
+   "aient rejoint": "fr/tts/2dc8c15cdd1e.m4a",
+   "Ils avaient rejoint le groupe avant le début du cours.": "fr/tts/e2341dfb4a77.m4a",
+   "Ce jour-là, la petite fille rejoignit le groupe.": "fr/tts/1a8c8cd4f621.m4a",
+   "Quand je suis arrivé, vous rejoigniez le groupe.": "fr/tts/119860e28c5a.m4a",
+   "Hier, il a rejoint le club.": "fr/tts/72eb887a3219.m4a",
+   "Aujourd'hui, nous avons rejoint le groupe.": "fr/tts/1707d80e469d.m4a",
+   "Je rejoins toujours le groupe.": "fr/tts/eb5143e56a2c.m4a",
+   "Tu rejoins notre groupe en ce moment.": "fr/tts/0f9df2960528.m4a",
+   "Je vais rejoindre le groupe.": "fr/tts/628a14de6ef4.m4a",
+   "Demain, tu rejoindras notre groupe.": "fr/tts/30a6044e011a.m4a",
+   "Nous rejoindrions le groupe avec plaisir.": "fr/tts/32e563eb2df8.m4a",
+   "Vous auriez rejoint le groupe si vous l'aviez su.": "fr/tts/f9d26637effb.m4a",
+   "Je veux qu'ils rejoignent le groupe.": "fr/tts/dc4965ecf3bb.m4a",
+   "J'étais content que vous ayez rejoint le groupe.": "fr/tts/143968248137.m4a",
+   "club": "fr/tts/44092c744e1a.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ayez": "fr/tts/81fe1b3485d5.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "fille": "fr/tts/904c0dd590bb.m4a",
+   "groupe": "fr/tts/fe78bc808e24.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour-là": "fr/tts/1f652f3996d9.m4a",
+   "l'aviez": "fr/tts/12a2995343ae.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "plaisir": "fr/tts/82456ae2b97f.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

@@ -446,6 +446,12 @@
    "es": "Estás de pie en la parada cada mañana.",
    "fr": "Tu es debout à l'arrêt chaque matin."
   },
+  "CONT": {
+   "pl": "On stoi teraz w kolejce przed sklepem.",
+   "en": "He is standing in the queue now.",
+   "es": "Él está estando de pie en la cola.",
+   "fr": "Il est debout dans la file devant le magasin en ce moment."
+  },
   "NEAR": {
    "pl": "Będę stać z przodu.",
    "en": "I am going to stand at the front.",
@@ -564,85 +570,98 @@
      "es": "¿Habéis estado de pie durante todo el concierto?",
      "fr": "Vous avez été debout pendant tout le concert ?"
     }
+   ],
+   "PRES": [
+    {
+     "pl": "On stoi teraz w kolejce przed sklepem.",
+     "en": "He is standing in the queue now.",
+     "es": "Él está estando de pie en la cola.",
+     "fr": "Il est debout dans la file devant le magasin en ce moment."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "above": {
-    "pl": "nad",
-    "es": "sobre",
+    "pl": "nad, powyżej",
+    "es": "encima de, sobre",
     "fr": "au-dessus de"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "anthem": {
+    "pl": "hymn",
+    "es": "himno",
+    "fr": "hymne"
+   },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "bag": {
-    "pl": "torba",
-    "es": "bolsa",
+    "pl": "torba, torebka",
+    "es": "bolsa, bolso",
     "fr": "sac"
    },
    "been": {
-    "pl": "był",
-    "es": "sido",
-    "fr": "été"
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bench": {
     "pl": "ławka",
-    "es": "banco",
+    "es": "banco, escaño",
     "fr": "banc"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "black": {
-    "pl": "czarny",
-    "es": "negro",
-    "fr": "noir"
+    "pl": "czarny, czarna",
+    "es": "negro, negra",
+    "fr": "noir, noire"
    },
    "bus": {
     "pl": "autobus",
@@ -650,12 +669,12 @@
     "fr": "bus"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "ceremony": {
-    "pl": "ceremonia",
+    "pl": "ceremonia, uroczystość",
     "es": "ceremonia",
     "fr": "cérémonie"
    },
@@ -680,14 +699,14 @@
     "fr": "jour"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "disappeared": {
-    "pl": "zniknął",
-    "es": "desapareció",
-    "fr": "a disparu"
+    "pl": "znikać, zniknąć",
+    "es": "desaparecer",
+    "fr": "disparaître"
    },
    "door": {
     "pl": "drzwi",
@@ -695,18 +714,18 @@
     "fr": "porte"
    },
    "during": {
-    "pl": "podczas",
+    "pl": "podczas, w trakcie",
     "es": "durante",
     "fr": "pendant"
    },
    "eating": {
-    "pl": "jedząca",
-    "es": "que comía",
-    "fr": "mangeant"
+    "pl": "jeść, zjeść",
+    "es": "comer",
+    "fr": "manger"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "every": {
@@ -715,19 +734,19 @@
     "fr": "chaque"
    },
    "everybody": {
-    "pl": "wszyscy",
+    "pl": "wszyscy, każdy",
     "es": "todos",
     "fr": "tout le monde"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "front": {
-    "pl": "przed (in front of)",
-    "es": "principal",
-    "fr": "devant (in front of)"
+    "pl": "przód, przed",
+    "es": "frente, delante de",
+    "fr": "devant, face"
    },
    "garden": {
     "pl": "ogród",
@@ -735,29 +754,29 @@
     "fr": "jardin"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "green": {
-    "pl": "zielony",
+    "pl": "zielony, zielona",
     "es": "verde",
-    "fr": "vert"
+    "fr": "vert, verte"
    },
    "guard": {
-    "pl": "dozorca",
-    "es": "guardia",
-    "fr": "gardien"
+    "pl": "strażnik, straż",
+    "es": "guardia, vigilante",
+    "fr": "gardien, garde"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -765,14 +784,14 @@
     "fr": "il"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "hour": {
     "pl": "godzina",
@@ -785,9 +804,9 @@
     "fr": "heures"
    },
    "hurt": {
-    "pl": "boleć",
-    "es": "doler",
-    "fr": "faire mal"
+    "pl": "boleć, ranić",
+    "es": "doler, herir",
+    "fr": "faire mal, blesser"
    },
    "i": {
     "pl": "ja",
@@ -795,7 +814,7 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
@@ -805,29 +824,29 @@
     "fr": "malade"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "into": {
-    "pl": "do",
-    "es": "en",
+    "pl": "w, do (wewnątrz)",
+    "es": "en, dentro de",
     "fr": "dans"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "left-hand": {
     "pl": "lewy (lewej strony)",
@@ -840,79 +859,84 @@
     "fr": "jambe"
    },
    "looked": {
-    "pl": "wyglądał",
-    "es": "parecía",
-    "fr": "ressemblait"
+    "pl": "patrzeć, spojrzeć",
+    "es": "mirar",
+    "fr": "regarder"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
    "middle": {
     "pl": "środek",
-    "es": "centro",
+    "es": "medio, centro",
     "fr": "milieu"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
    "no": {
-    "pl": "żaden",
-    "es": "ningún",
-    "fr": "aucune"
+    "pl": "nie, żaden",
+    "es": "no, ningún",
+    "fr": "non, aucun"
    },
    "not": {
     "pl": "nie",
     "es": "no",
     "fr": "ne... pas"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "picnic": {
     "pl": "piknik",
-    "es": "picnic",
+    "es": "picnic, excursión",
     "fr": "pique-nique"
    },
    "queue": {
     "pl": "kolejka",
-    "es": "cola",
-    "fr": "rangée (la file d'attente)"
+    "es": "cola, fila",
+    "fr": "file, queue"
    },
    "quietly": {
     "pl": "cicho",
-    "es": "tranquilamente",
-    "fr": "tranquillement"
+    "es": "en silencio, calladamente",
+    "fr": "silencieusement, doucement"
    },
    "rock": {
-    "pl": "skała",
-    "es": "roca",
-    "fr": "rocher"
+    "pl": "skała, kamień",
+    "es": "roca, piedra",
+    "fr": "rocher, roche"
    },
    "seats": {
-    "pl": "sadza",
-    "es": "sienta",
-    "fr": "assoit (fait s'asseoir)"
+    "pl": "miejsca, siedzenia",
+    "es": "asientos",
+    "fr": "places, sièges"
    },
    "she": {
     "pl": "ona",
@@ -920,49 +944,49 @@
     "fr": "elle"
    },
    "side": {
-    "pl": "strona",
-    "es": "lado",
+    "pl": "strona, bok",
+    "es": "lado, costado",
     "fr": "côté"
    },
    "smiles": {
-    "pl": "uśmiecha się",
-    "es": "sonríe",
-    "fr": "sourit"
+    "pl": "uśmiechać się",
+    "es": "sonreír",
+    "fr": "sourire"
    },
    "stand": {
     "pl": "stać",
-    "es": "estar de pie / quedarse",
-    "fr": "rester (debout)"
+    "es": "estar de pie",
+    "fr": "être debout"
    },
    "standing": {
-    "pl": "stojący",
-    "es": "de pie",
-    "fr": "debout"
+    "pl": "stać",
+    "es": "estar de pie",
+    "fr": "être debout"
    },
    "stands": {
-    "pl": "stoi",
-    "es": "está de pie",
-    "fr": "tribunes"
+    "pl": "stać",
+    "es": "estar de pie",
+    "fr": "être debout"
    },
    "still": {
-    "pl": "wciąż",
-    "es": "todavía",
-    "fr": "encore"
+    "pl": "jeszcze, nadal",
+    "es": "todavía, aún",
+    "fr": "encore, toujours"
    },
    "stood": {
-    "pl": "stał",
-    "es": "estaba de pie",
-    "fr": "se tenait"
+    "pl": "stać",
+    "es": "estar de pie",
+    "fr": "être debout"
    },
    "stop": {
-    "pl": "przystanek",
-    "es": "parada",
-    "fr": "arrêt"
+    "pl": "zatrzymać się, przestać",
+    "es": "parar, detenerse",
+    "fr": "s'arrêter"
    },
    "storm": {
     "pl": "burza",
     "es": "tormenta",
-    "fr": "tempête"
+    "fr": "orage"
    },
    "sunflowers": {
     "pl": "słoneczniki",
@@ -970,29 +994,29 @@
     "fr": "tournesols"
    },
    "tall": {
-    "pl": "wysoka",
-    "es": "alto",
-    "fr": "grands"
+    "pl": "wysoki, wysoka",
+    "es": "alto, alta",
+    "fr": "grand, haute"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "there": {
     "pl": "tam",
-    "es": "allí",
-    "fr": "là"
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "three": {
     "pl": "trzy",
@@ -1005,9 +1029,9 @@
     "fr": "gorge"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tom": {
     "pl": "Tom (imię)",
@@ -1021,23 +1045,23 @@
    },
    "umbrella": {
     "pl": "parasol",
-    "es": "parasol",
-    "fr": "parasol"
+    "es": "paraguas",
+    "fr": "parapluie"
    },
    "up": {
-    "pl": "wychowana (brought up)",
-    "es": "por (las escaleras, hacia arriba)",
-    "fr": "élevée (brought up)"
+    "pl": "w górę, do góry",
+    "es": "arriba",
+    "fr": "en haut"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "water": {
     "pl": "woda",
@@ -1045,9 +1069,9 @@
     "fr": "eau"
    },
    "way": {
-    "pl": "sposób",
-    "es": "manera",
-    "fr": "manière"
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
    },
    "we": {
     "pl": "my",
@@ -1055,19 +1079,19 @@
     "fr": "nous"
    },
    "while": {
-    "pl": "podczas gdy",
+    "pl": "podczas gdy, kiedy",
     "es": "mientras",
     "fr": "pendant que"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "window": {
     "pl": "okno",
@@ -1075,7 +1099,7 @@
     "fr": "fenêtre"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
@@ -1085,124 +1109,164 @@
     "fr": "forêts"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ante": {
     "pl": "przed",
     "fr": "devant"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "asientos": {
+    "pl": "siedzenia, miejsca",
+    "fr": "sièges, places"
    },
    "cada": {
     "pl": "każdy",
     "fr": "chaque"
    },
    "camino": {
-    "pl": "droga",
-    "fr": "chemin"
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
    },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
    },
    "ceremonia": {
-    "pl": "ceremonia",
+    "pl": "ceremonia, uroczystość",
     "fr": "cérémonie"
    },
    "cola": {
-    "pl": "kolejka",
-    "fr": "cola (boisson)"
+    "pl": "kolejka; ogon",
+    "fr": "queue"
    },
    "concierto": {
     "pl": "koncert",
     "fr": "concert"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "delante": {
-    "pl": "przed (delante de)",
-    "fr": "devant (delante de)"
+    "pl": "przed, naprzeciw",
+    "fr": "devant"
+   },
+   "doliera": {
+    "pl": "boleć",
+    "fr": "faire mal, avoir mal"
    },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "enferma": {
     "pl": "chora",
     "fr": "malade"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "estado": {
-    "pl": "stan",
-    "fr": "état"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "estando": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "estar": {
-    "pl": "być",
-    "fr": "être"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "estaréis": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "estaría": {
-    "pl": "byłaby (tryb warunkowy)",
-    "fr": "serait (conditionnel)"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "estuvieran": {
-    "pl": "były (tryb łączący)",
-    "fr": "fussent (subjonctif imparfait)"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "estuvimos": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "estuvo": {
-    "pl": "był",
-    "fr": "il fut (passé simple de « estar »)"
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "está": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "estás": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
+   },
+   "estés": {
+    "pl": "stać (estar de pie)",
+    "fr": "être debout (estar de pie)"
    },
    "guardia": {
-    "pl": "strażnik",
-    "fr": "gardien"
+    "pl": "strażnik, straż",
+    "fr": "gardien, garde"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habéis": {
+    "pl": "mieć (wy, czas. posiłkowy)",
+    "fr": "avoir (vous, auxiliaire)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hay": {
-    "pl": "jest, znajduje się",
-    "fr": "il y a"
+    "pl": "być, istnieć (jest)",
+    "fr": "il y a (jest, znajduje się)"
+   },
+   "himno": {
+    "pl": "hymn",
+    "fr": "hymne"
    },
    "hora": {
     "pl": "godzina",
@@ -1213,44 +1277,44 @@
     "fr": "heures"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "junto": {
-    "pl": "obok (junto a)",
-    "fr": "à côté (junto a)"
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "parada": {
-    "pl": "przystanek",
-    "fr": "arrêt"
+    "pl": "przystanek, postój",
+    "fr": "arrêt, arrêt de bus"
    },
    "pie": {
-    "pl": "stopa",
-    "fr": "le pied"
+    "pl": "stopa, noga",
+    "fr": "pied"
    },
    "pierna": {
     "pl": "noga",
@@ -1261,24 +1325,28 @@
     "fr": "porte"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "tarde": {
-    "pl": "popołudnie",
-    "fr": "après-midi"
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "tren": {
     "pl": "pociąg",
@@ -1289,50 +1357,58 @@
     "fr": "trois"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "ventana": {
     "pl": "okno",
     "fr": "fenêtre"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aient": {
-    "pl": "mieli (tryb łączący)",
-    "es": "hubieran (subjuntivo, auxiliar avoir)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
    },
    "arrive": {
-    "pl": "przychodzi",
-    "es": "llega"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avez": {
-    "pl": "macie",
-    "es": "han"
+    "pl": "mieć (wy)",
+    "es": "tener (vosotros)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "chaque": {
     "pl": "każdy",
@@ -1343,44 +1419,60 @@
     "es": "concierto"
    },
    "cérémonie": {
-    "pl": "ceremonia",
+    "pl": "ceremonia, uroczystość",
     "es": "ceremonia"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "debout": {
-    "pl": "stały (rester debout)",
-    "es": "de pie (rester debout)"
+    "pl": "na stojąco, stojący",
+    "es": "de pie"
    },
    "devant": {
     "pl": "przed",
-    "es": "delante de"
+    "es": "delante de, ante"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
+   },
+   "est": {
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
+   },
    "faisait": {
-    "pl": "robiła",
-    "es": "hacía"
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "fenêtre": {
     "pl": "okno",
     "es": "ventana"
    },
+   "file": {
+    "pl": "kolejka, rząd",
+    "es": "fila, cola"
+   },
    "fut": {
-    "pl": "została",
-    "es": "fue"
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    },
    "garde": {
-    "pl": "trzyma",
-    "es": "guarda"
+    "pl": "strażnik, straż",
+    "es": "guardia"
    },
    "heure": {
     "pl": "godzina",
@@ -1399,7 +1491,7 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "jambe": {
@@ -1411,27 +1503,35 @@
     "es": "yo"
    },
    "journée": {
-    "pl": "dzień",
-    "es": "día (entero)"
+    "pl": "dzień, doba",
+    "es": "día, jornada"
    },
    "l'arrêt": {
     "pl": "przystanek",
     "es": "la parada"
    },
+   "l'hymne": {
+    "pl": "hymn",
+    "es": "el himno"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "ma": {
-    "pl": "moja",
+    "pl": "mój, moja",
     "es": "mi"
    },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
    "mal": {
-    "pl": "źle",
+    "pl": "zło, krzywda",
     "es": "mal"
    },
    "malade": {
@@ -1439,47 +1539,51 @@
     "es": "enfermo"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
    },
    "n'avait": {
-    "pl": "nie miał",
-    "es": "no había"
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "n'y": {
-    "pl": "nie (część przecząca)",
-    "es": "no (negación con y)"
+    "pl": "nie (tam)",
+    "es": "no (allí)"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
    "places": {
-    "pl": "miejsca",
-    "es": "plazas"
+    "pl": "miejsca, miejsca siedzące",
+    "es": "asientos, plazas"
    },
    "porte": {
-    "pl": "drzwi",
-    "es": "puerta"
+    "pl": "drzwi, port",
+    "es": "puerta, portal"
    },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
    },
    "qu'ils": {
@@ -1487,36 +1591,48 @@
     "es": "que ellos"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "queue": {
-    "pl": "kolejka",
-    "es": "la cola"
+    "pl": "kolejka, ogon",
+    "es": "cola, fila"
+   },
+   "serais": {
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
+   },
+   "serez": {
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soirée": {
-    "pl": "wieczór",
-    "es": "velada, noche"
+    "pl": "wieczór, wieczorne spotkanie",
+    "es": "noche, velada"
+   },
+   "sois": {
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "trajet": {
-    "pl": "przejazd",
-    "es": "trayecto"
+    "pl": "trasa, podróż",
+    "es": "trayecto, viaje"
    },
    "trois": {
     "pl": "trzy",
@@ -1527,32 +1643,36 @@
     "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    },
    "été": {
-    "pl": "lato",
-    "es": "sido (participio de être)"
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    },
    "être": {
-    "pl": "być",
-    "es": "ser"
+    "pl": "stać (être debout)",
+    "es": "estar de pie (être debout)"
    }
   }
  },
@@ -1575,6 +1695,19 @@
    "am standing": "en/tts/24dd9926e9fc.m4a",
    "are standing": "en/tts/2350b0df04f7.m4a",
    "is standing": "en/tts/4bb34047a513.m4a",
+   "They had stood for three hours before the train came.": "en/tts/9ad2afc811a4.m4a",
+   "The guard stood at the door all day.": "en/tts/4f85bf41be4d.m4a",
+   "She was standing at the window all evening.": "en/tts/aa51413519f4.m4a",
+   "We stood in the queue for an hour.": "en/tts/a1018630581f.m4a",
+   "Have you stood for the whole concert?": "en/tts/df4277e68b6b.m4a",
+   "You stand at the bus stop every morning.": "en/tts/227fe4dca793.m4a",
+   "He is standing in the queue now.": "en/tts/0c6a2d8b4352.m4a",
+   "I am going to stand at the front.": "en/tts/fda140378f22.m4a",
+   "You will stand all the way, there are no seats.": "en/tts/65a85bb44bb9.m4a",
+   "I would stand if my leg did not hurt.": "en/tts/8afc3109e3ce.m4a",
+   "She would have stood for the whole anthem if she had not been ill.": "en/tts/05b0e9e920fd.m4a",
+   "I want you to stand near the door.": "en/tts/a184e44c03ca.m4a",
+   "It was important that they stood during the ceremony.": "en/tts/d578b05eea16.m4a",
    "After the storm the sunflowers still stood tall and green.": "en/tts/8befdc3dfe7f.m4a",
    "It stood quietly and looked at him before it disappeared into the woods.": "en/tts/b0603e59383a.m4a",
    "A man stands in the queue with the bag.": "en/tts/55ea4ae768a3.m4a",
@@ -1582,23 +1715,12 @@
    "An umbrella stands in the middle of the bench.": "en/tts/b5288f4e7fb5.m4a",
    "On the left-hand side, a big black rock stands above the water.": "en/tts/0845d1109bad.m4a",
    "The cow is standing in the garden.": "en/tts/b5e0db6ed332.m4a",
+   "anthem": "en/tts/63fc400b00bc.m4a",
    "middle": "en/tts/16ee5b4419ba.m4a",
    "queue": "en/tts/6865c04689c4.m4a",
    "standing": "en/tts/085a9c769cdb.m4a",
    "sunflowers": "en/tts/592b7ddd2a91.m4a",
    "woods": "en/tts/97bda0cfe094.m4a",
-   "They had stood for three hours before the train came.": "en/tts/9ad2afc811a4.m4a",
-   "The guard stood at the door all day.": "en/tts/4f85bf41be4d.m4a",
-   "She was standing at the window all evening.": "en/tts/aa51413519f4.m4a",
-   "We stood in the queue for an hour.": "en/tts/a1018630581f.m4a",
-   "Have you stood for the whole concert?": "en/tts/df4277e68b6b.m4a",
-   "You stand at the bus stop every morning.": "en/tts/227fe4dca793.m4a",
-   "I am going to stand at the front.": "en/tts/fda140378f22.m4a",
-   "You will stand all the way, there are no seats.": "en/tts/65a85bb44bb9.m4a",
-   "I would stand if my leg did not hurt.": "en/tts/8afc3109e3ce.m4a",
-   "She would have stood for the whole anthem if she had not been ill.": "en/tts/05b0e9e920fd.m4a",
-   "I want you to stand near the door.": "en/tts/a184e44c03ca.m4a",
-   "It was important that they stood during the ceremony.": "en/tts/d578b05eea16.m4a",
    "stood": "en/tts/579a77b02b03.m4a",
    "While everybody was eating, he stood up and cleared his throat.": "en/tts/7dfe25442939.m4a",
    "a": "en/tts/714d685ab288.m4a",
@@ -1662,6 +1784,7 @@
    "near": "en/tts/668b06ab275c.m4a",
    "no": "en/tts/38526582a235.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "on": "en/tts/58b9801000b3.m4a",
    "picnic": "en/tts/2b54b17f43f1.m4a",
@@ -1767,22 +1890,27 @@
    "estuviéramos de pie": "es/tts/b8a6c90ff978.m4a",
    "estuvierais de pie": "es/tts/bd64430e88ec.m4a",
    "estuvieran de pie": "es/tts/22913ac98e43.m4a",
-   "ante": "es/tts/edee8f1d16d2.m4a",
-   "cola": "es/tts/5eb1175fcda5.m4a",
-   "enferma": "es/tts/e2b9b39fbc72.m4a",
-   "pierna": "es/tts/9bacf96365ed.m4a",
    "Habían estado de pie tres horas antes de que llegara el tren.": "es/tts/71472df131cf.m4a",
    "El guardia estuvo de pie ante la puerta todo el día.": "es/tts/fd7614056998.m4a",
    "Estaba de pie junto a la ventana toda la tarde.": "es/tts/3c68612be9c8.m4a",
    "Estuvimos de pie en la cola una hora.": "es/tts/fea461688fd2.m4a",
    "¿Habéis estado de pie durante todo el concierto?": "es/tts/21c44820229f.m4a",
    "Estás de pie en la parada cada mañana.": "es/tts/b1501d10954f.m4a",
+   "Él está estando de pie en la cola.": "es/tts/6bb7b1351d67.m4a",
    "Voy a estar de pie delante.": "es/tts/c6d21974a1f2.m4a",
    "Estaréis de pie todo el camino, no hay asientos.": "es/tts/a6e96d87db4b.m4a",
    "Estaría de pie si no me doliera la pierna.": "es/tts/0f9b6d6f9ba1.m4a",
    "Habría estado de pie durante todo el himno si no hubiera estado enferma.": "es/tts/8823985c2eb0.m4a",
    "Quiero que estés de pie cerca de la puerta.": "es/tts/fd7ec8c92a51.m4a",
    "Era importante que estuvieran de pie durante la ceremonia.": "es/tts/5fc2dccdca56.m4a",
+   "ante": "es/tts/edee8f1d16d2.m4a",
+   "asientos": "es/tts/d0d7bd898f62.m4a",
+   "cola": "es/tts/5eb1175fcda5.m4a",
+   "doliera": "es/tts/57905545a97a.m4a",
+   "enferma": "es/tts/e2b9b39fbc72.m4a",
+   "estando": "es/tts/89212a75a593.m4a",
+   "himno": "es/tts/bcb1f8ae0022.m4a",
+   "pierna": "es/tts/9bacf96365ed.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
@@ -1800,11 +1928,17 @@
    "estaba": "es/tts/bbdb152ff5f7.m4a",
    "estado": "es/tts/55cdd2da05b9.m4a",
    "estar": "es/tts/66f94d2d3661.m4a",
+   "estaréis": "es/tts/a0cb2cfbaefd.m4a",
    "estaría": "es/tts/b68d8c17148b.m4a",
    "estuvieran": "es/tts/b636239cd13c.m4a",
+   "estuvimos": "es/tts/693a33ecd089.m4a",
    "estuvo": "es/tts/b0355be95d2b.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "estés": "es/tts/ec611059932e.m4a",
    "guardia": "es/tts/c850437b1d4a.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habéis": "es/tts/602576a01096.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hay": "es/tts/303b47a69e6e.m4a",
    "hora": "es/tts/abbfabd03d2f.m4a",
@@ -1821,6 +1955,7 @@
    "pie": "es/tts/858a41f0a54c.m4a",
    "puerta": "es/tts/6508f7a07973.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "tarde": "es/tts/3ddc5aadb322.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
@@ -1829,7 +1964,8 @@
    "tres": "es/tts/94a27c449a44.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "ventana": "es/tts/b45eec53a8db.m4a",
-   "voy": "es/tts/b07aea63923c.m4a"
+   "voy": "es/tts/b07aea63923c.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "être debout": "fr/tts/0eaef5889bd5.m4a",
@@ -1898,7 +2034,95 @@
    "ait été debout": "fr/tts/33d3ca0475d5.m4a",
    "ayons été debout": "fr/tts/79a5deb49f34.m4a",
    "ayez été debout": "fr/tts/ee0e45fe091f.m4a",
-   "aient été debout": "fr/tts/efe4ee97fe6c.m4a"
+   "aient été debout": "fr/tts/efe4ee97fe6c.m4a",
+   "Ils avaient été debout trois heures avant que le train arrive.": "fr/tts/4b962ac8d55a.m4a",
+   "Le garde fut debout devant la porte toute la journée.": "fr/tts/a740f1f62661.m4a",
+   "Elle était debout près de la fenêtre toute la soirée.": "fr/tts/145492f025d7.m4a",
+   "Nous avons été debout dans la queue une heure.": "fr/tts/6c65b13f2b38.m4a",
+   "Vous avez été debout pendant tout le concert ?": "fr/tts/54657b3f803f.m4a",
+   "Tu es debout à l'arrêt chaque matin.": "fr/tts/3dab66b6dcb7.m4a",
+   "Il est debout dans la file devant le magasin en ce moment.": "fr/tts/00f593bc1385.m4a",
+   "Je vais être debout devant.": "fr/tts/7315d3c0519e.m4a",
+   "Vous serez debout tout le trajet, il n'y a pas de places.": "fr/tts/aae67dd011ec.m4a",
+   "Je serais debout si ma jambe ne me faisait pas mal.": "fr/tts/5f2e79467f4b.m4a",
+   "Elle aurait été debout pendant tout l'hymne si elle n'avait pas été malade.": "fr/tts/ed1d10d70459.m4a",
+   "Je veux que tu sois debout près de la porte.": "fr/tts/97f2fe3a8a66.m4a",
+   "Il était important qu'ils aient été debout pendant la cérémonie.": "fr/tts/e5ecd1616d94.m4a",
+   "debout": "fr/tts/611cad0fb226.m4a",
+   "file": "fr/tts/8680b578a697.m4a",
+   "garde": "fr/tts/b1a92c2a090c.m4a",
+   "jambe": "fr/tts/dca20bfd6b28.m4a",
+   "l'hymne": "fr/tts/59e0aed05f3a.m4a",
+   "places": "fr/tts/4441f04eacbb.m4a",
+   "trajet": "fr/tts/a91e1e60ffd6.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avez": "fr/tts/6253460477ff.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "concert": "fr/tts/1ab6eac62a43.m4a",
+   "cérémonie": "fr/tts/4821e6c0be23.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "devant": "fr/tts/211d2f2a4dc7.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "faisait": "fr/tts/9561f7a83233.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "fut": "fr/tts/351e3897584e.m4a",
+   "heure": "fr/tts/9a1bae111ca1.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
+   "l'arrêt": "fr/tts/38fdf9db5a13.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "mal": "fr/tts/d97c5c4f1832.m4a",
+   "malade": "fr/tts/c1561c8c221c.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "n'y": "fr/tts/d81eaef85241.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "queue": "fr/tts/2f2163393916.m4a",
+   "serais": "fr/tts/91d3d233b5e7.m4a",
+   "serez": "fr/tts/204cfe3a9bc1.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a",
+   "être": "fr/tts/feff0604ed12.m4a"
   }
  }
 }

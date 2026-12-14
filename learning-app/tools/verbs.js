@@ -8,12 +8,13 @@
  *   node tools/verbs.js polish     - polska odmiana: kazde pojecie zlecane dwa razy, zapis tylko zgodnych odpowiedzi
  *   node tools/verbs.js examples [poziom] - zdania z przykladami dla kazdego czasu, sprawdzone z tabela form
  *   node tools/verbs.js review [poziom] - korekta jezykowa zdan (kazdy czasownik raz, spis w korekta.json)
+ *   node tools/verbs.js spelling - usuwa zdania z nieistniejacymi slowami (pisownia.json); potem examples i review
  *   node tools/verbs.js glossary - tlumaczenia slow ze zdan przykladowych (dymki)
  *   node tools/verbs.js stories  - ktore slowa opowiesci sa czasownikami (pole verb w slowniczkach opowiesci)
  *                                  (stories lokalnie - bez zlecania, program dobiera po formie i tlumaczeniu z dymka)
  *   node tools/verbs.js build      - content/verbs: lista, czasy, plik na czasownik
  *   node tools/verbs.js check      - komplet odmian, dymkow i nagran (nagrania: node tools/tts.js verbs)
- *   (--rownolegle N - ile zlecen naraz, domyslnie 8)
+ *   (--rownolegle N - ile zlecen naraz, domyslnie 8; --myslenie minimal|low|medium|high - domyslnie low)
  * Przerwane polecenie mozna uruchomic ponownie: zapisane wyniki zostaja, zlecane sa tylko braki.
  */
 const fs = require('fs')
@@ -24,12 +25,13 @@ const M = require('./verbs/morph')
 const { conjugate } = require('./verbs/formyczasow')
 const { build, check } = require('./verbs/zbuduj')
 const { annotate, applyToStories, formIndex, guess, loadStories, lookup, storyGlossary } = require('./verbs/opowiesci')
+const { checkSpelling } = require('./verbs/pisownia')
 const { reviewExamples, writeExamples, writeGlossary } = require('./verbs/przyklady')
 
 const DIR = path.join(__dirname, 'verbs')
 const UNIMORPH = path.join(ROOT, 'data', 'zrodla', 'unimorph')
 const ROUNDS = 4 // ile razy zlecac pojecie, zanim dwie odpowiedzi beda zgodne
-const { send, options, summary } = createSender({ workDir: 'tmp/zlecenia/czasowniki', prompts: path.join(DIR, 'polecenia'), reasoning: 'high' })
+const { send, options, summary } = createSender({ workDir: 'tmp/zlecenia/czasowniki', prompts: path.join(DIR, 'polecenia'), reasoning: 'low', temperature: 0.3 }) // poziom wg wlasciciela; przy temperaturze 1 model wtraca obce znaki i nieistniejace formy
 
 const file = (name) => path.join(DIR, `${name}.json`)
 const load = (name) => (fs.existsSync(file(name)) ? JSON.parse(fs.readFileSync(file(name), 'utf8')) : {})
@@ -253,6 +255,20 @@ function cmdReview(level) {
   reviewExamples(conjugated(level), examples, checked, send, () => { save('przyklady', examples); save('korekta', checked) })
 }
 
+/** Zdania z nieistniejacymi slowami sa usuwane; potem uruchomic examples i review (uzupelnia i sprawdza tylko braki). */
+function cmdSpelling() {
+  const examples = load('przyklady')
+  const judged = load('pisownia')
+  const checked = load('korekta')
+  const removed = checkSpelling(conjugated(), examples, judged, send)
+  removed.forEach(({ id }) => delete checked[id])
+  save('pisownia', judged)
+  save('korekta', checked)
+  save('przyklady', examples)
+  removed.forEach(({ id, slot, bad }) => console.log(`  ${id} ${slot} ${bad.join('; ')}`))
+  console.log(`usunietych zdan z bledna pisownia: ${removed.length}`)
+}
+
 function cmdGlossary() {
   const glossary = load('slowniczek')
   writeGlossary(load('przyklady'), glossary, send, () => save('slowniczek', glossary))
@@ -285,15 +301,17 @@ function main() {
   const args = process.argv.slice(2)
   const p = args.indexOf('--rownolegle')
   if (p >= 0) options.parallel = Number(args.splice(p, 2)[1]) || options.parallel
-  const commands = { forms: cmdForms, polish: cmdPolish, examples: cmdExamples, review: cmdReview, glossary: cmdGlossary, stories: cmdStories, build: cmdBuild, check: cmdCheck }
+  const r = args.indexOf('--myslenie')
+  if (r >= 0) options.reasoning = args.splice(r, 2)[1] || options.reasoning
+  const commands = { forms: cmdForms, polish: cmdPolish, examples: cmdExamples, review: cmdReview, spelling: cmdSpelling, glossary: cmdGlossary, stories: cmdStories, build: cmdBuild, check: cmdCheck }
   const started = Date.now()
   if (!commands[args[0]]) {
-    console.log(`Uzycie: node tools/verbs.js ${Object.keys(commands).join(' | ')} [--rownolegle N]`)
+    console.log(`Uzycie: node tools/verbs.js ${Object.keys(commands).join(' | ')} [--rownolegle N] [--myslenie minimal|low|medium|high]`)
     process.exitCode = 1
     return
   }
   commands[args[0]](...args.slice(1))
-  if (['forms', 'polish', 'examples', 'review', 'glossary', 'stories'].includes(args[0])) console.log(`${summary()}, czas ${Math.round((Date.now() - started) / 60000)} min`)
+  if (['forms', 'polish', 'examples', 'review', 'spelling', 'glossary', 'stories'].includes(args[0])) console.log(`${summary()}, czas ${Math.round((Date.now() - started) / 60000)} min`)
 }
 
 if (require.main === module) main()

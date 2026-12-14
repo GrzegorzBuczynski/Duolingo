@@ -409,7 +409,86 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Nie osiedliliśmy się jeszcze we wsi, kiedy zaczęła się burza.",
+   "en": "We had not yet settled in the village when the storm started.",
+   "es": "Aún no nos habíamos instalado en el pueblo cuando empezó la tormenta.",
+   "fr": "Nous ne nous étions pas encore installés au village quand l'orage a commencé."
+  },
+  "LIT": {
+   "pl": "Rycerz osiedlił się nad rzeką i zbudował dom.",
+   "en": "The knight settled by the river and built a house.",
+   "es": "El caballero se instaló junto al río y construyó una casa.",
+   "fr": "Le chevalier s'installa près du fleuve et construisit une maison."
+  },
+  "IMPF": {
+   "pl": "Kiedy się osiedlałem w nowym mieszkaniu, sąsiedzi bardzo mi pomagali.",
+   "en": "When I was settling into my new flat, my neighbours helped me a lot.",
+   "es": "Cuando me instalaba en mi nuevo piso, mis vecinos me ayudaban mucho.",
+   "fr": "Quand je m'installais dans mon nouvel appartement, mes voisins m'aidaient beaucoup."
+  },
+  "PAST": {
+   "pl": "Oni osiedlili się w Madrycie w zeszłym roku.",
+   "en": "They settled in Madrid last year.",
+   "es": "Se instalaron en Madrid el año pasado.",
+   "fr": "Ils se sont installés à Madrid l'année dernière."
+  },
+  "PERF": {
+   "pl": "W tym roku osiedliłeś się już w trzecim mieście.",
+   "en": "This year you have already settled in your third city.",
+   "es": "Este año ya te has instalado en tu tercera ciudad.",
+   "fr": "Cette année tu t'es déjà installé dans ta troisième ville."
+  },
+  "PRES": {
+   "pl": "Ona osiedla się w nowych miastach co dwa lata.",
+   "en": "She settles in new cities every two years.",
+   "es": "Se instala en ciudades nuevas cada dos años.",
+   "fr": "Elle s'installe dans de nouvelles villes tous les deux ans."
+  },
+  "CONT": {
+   "pl": "Właśnie osiedlamy się w tym domu.",
+   "en": "We are settling into this house now.",
+   "es": "Nos estamos instalando en esta casa ahora.",
+   "fr": "Nous sommes en train de nous installer dans cette maison."
+  },
+  "NEAR": {
+   "pl": "Chcemy się osiedlić w tej wiosce po ślubie.",
+   "en": "We are going to settle in this village after the wedding.",
+   "es": "Vamos a instalarnos en este pueblo después de la boda.",
+   "fr": "Nous allons nous installer dans ce village après le mariage."
+  },
+  "FUT": {
+   "pl": "Ja osiedlę się w Gdańsku, kiedy skończę studia.",
+   "en": "I will settle in Gdańsk when I finish my studies.",
+   "es": "Me instalaré en Gdansk cuando termine los estudios.",
+   "fr": "Je m'installerai à Gdańsk quand je finirai mes études."
+  },
+  "COND": {
+   "pl": "Chętnie osiedliłabym się nad morzem.",
+   "en": "I would gladly settle by the sea.",
+   "es": "Me instalaría con gusto junto al mar.",
+   "fr": "Je m'installerais volontiers au bord de la mer."
+  },
+  "COND2": {
+   "pl": "On osiedliłby się w Londynie, gdyby znalazł tam pracę.",
+   "en": "He would have settled in London if he had found a job there.",
+   "es": "Se habría instalado en Londres si hubiera encontrado trabajo allí.",
+   "fr": "Il se serait installé à Londres s'il y avait trouvé un emploi."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyście osiedlili się blisko nas.",
+   "en": "I want you to settle near us.",
+   "es": "Quiero que os instaléis cerca de nosotros.",
+   "fr": "Je veux que vous vous installiez près de nous."
+  },
+  "SUBJ2": {
+   "pl": "Liczyliśmy, że osiedlą się przed piątkiem.",
+   "en": "We hoped that they had settled before Friday.",
+   "es": "Contábamos con que se instalaran antes del viernes.",
+   "fr": "Nous espérions qu'ils se soient installés avant vendredi."
+  }
+ },
  "more": {
   "en": {
    "PQP": [
@@ -425,10 +504,24 @@
      "es": "La abuela se había instalado hace poco en un barrio tranquilo cerca del mar.",
      "fr": "La grand-mère s'était installée récemment dans un quartier calme près de la mer."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "Rycerz osiedlił się nad rzeką i zbudował dom.",
+     "en": "The knight settled by the river and built a house.",
+     "es": "El caballero se instaló junto al río y construyó una casa.",
+     "fr": "Le chevalier s'installa près du fleuve et construisit une maison."
+    }
    ]
   },
   "es": {
    "PAST": [
+    {
+     "pl": "Rycerz osiedlił się nad rzeką i zbudował dom.",
+     "en": "The knight settled by the river and built a house.",
+     "es": "El caballero se instaló junto al río y construyó una casa.",
+     "fr": "Le chevalier s'installa près du fleuve et construisit une maison."
+    },
     {
      "es": "Tomaron el tren y se instalaron en un vagón cómodo.",
      "pl": "Pojechali pociągiem i rozlokowali się w wygodnym wagonie.",
@@ -438,6 +531,12 @@
   },
   "fr": {
    "PAST": [
+    {
+     "pl": "W tym roku osiedliłeś się już w trzecim mieście.",
+     "en": "This year you have already settled in your third city.",
+     "es": "Este año ya te has instalado en tu tercera ciudad.",
+     "fr": "Cette année tu t'es déjà installé dans ta troisième ville."
+    },
     {
      "fr": "Ils ont pris le train et se sont installés dans un wagon confortable.",
      "pl": "Pojechali pociągiem i rozlokowali się w wygodnym wagonie.",
@@ -449,29 +548,114 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "built": {
+    "pl": "budować, zbudować",
+    "es": "construir",
+    "fr": "construire"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
+   },
+   "cities": {
+    "pl": "miasta",
+    "es": "ciudades",
+    "fr": "villes"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
    },
    "district": {
-    "pl": "dzielnica",
-    "es": "barrio",
-    "fr": "quartier"
+    "pl": "dzielnica, okręg",
+    "es": "distrito, barrio",
+    "fr": "quartier, district"
    },
    "each": {
+    "pl": "każdy, każdy z",
+    "es": "cada, cada uno",
+    "fr": "chaque, chacun"
+   },
+   "every": {
     "pl": "każdy",
     "es": "cada",
     "fr": "chaque"
    },
    "everybody": {
-    "pl": "wszyscy",
+    "pl": "wszyscy, każdy",
     "es": "todos",
     "fr": "tout le monde"
+   },
+   "finish": {
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar",
+    "fr": "finir, terminer"
+   },
+   "flat": {
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
+   "found": {
+    "pl": "znaleźć, znaleźć (czas przeszły)",
+    "es": "encontrar",
+    "fr": "trouver"
+   },
+   "friday": {
+    "pl": "piątek",
+    "es": "viernes",
+    "fr": "vendredi"
+   },
+   "gdańsk": {
+    "pl": "Gdańsk (miasto)",
+    "es": "Gdansk (ciudad)",
+    "fr": "Gdańsk (ville)"
+   },
+   "gladly": {
+    "pl": "chętnie",
+    "es": "con gusto",
+    "fr": "volontiers"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "grandmother": {
     "pl": "babcia",
@@ -479,34 +663,129 @@
     "fr": "grand-mère"
    },
    "had": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "helped": {
+    "pl": "pomagać, pomóc",
+    "es": "ayudar",
+    "fr": "aider"
+   },
+   "hoped": {
+    "pl": "mieć nadzieję, liczyć na",
+    "es": "esperar",
+    "fr": "espérer"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "into": {
+    "pl": "w, do (wewnątrz)",
+    "es": "en, dentro de",
     "fr": "dans"
    },
+   "job": {
+    "pl": "praca, zajęcie",
+    "es": "trabajo",
+    "fr": "travail"
+   },
    "knew": {
-    "pl": "wiedzieć, umieć",
-    "es": "saber",
-    "fr": "savoir"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "london": {
+    "pl": "Londyn (miasto)",
+    "es": "Londres (ciudad)",
+    "fr": "Londres (ville)"
+   },
+   "lot": {
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)",
+    "fr": "Madrid (ville)"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
    "neighbourhood": {
-    "pl": "dzielnica",
-    "es": "barrio",
-    "fr": "quartier"
+    "pl": "sąsiedztwo, dzielnica",
+    "es": "barrio, vecindario",
+    "fr": "quartier, voisinage"
+   },
+   "neighbours": {
+    "pl": "sąsiedzi",
+    "es": "vecinos",
+    "fr": "voisins"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "orderly": {
     "pl": "uporządkowany",
@@ -514,141 +793,1404 @@
     "fr": "bien ordonné"
    },
    "other": {
-    "pl": "inne",
-    "es": "otros",
-    "fr": "autres"
+    "pl": "inny, drugi",
+    "es": "otro",
+    "fr": "autre"
    },
    "quiet": {
-    "pl": "cichy",
-    "es": "tranquilo",
-    "fr": "calme"
+    "pl": "cichy, spokojny",
+    "es": "tranquilo, silencioso",
+    "fr": "calme, silencieux"
    },
    "recently": {
-    "pl": "niedawno",
-    "es": "recientemente",
-    "fr": "récemment"
+    "pl": "ostatnio, niedawno",
+    "es": "recientemente, últimamente",
+    "fr": "récemment, dernièrement"
+   },
+   "river": {
+    "pl": "rzeka",
+    "es": "río",
+    "fr": "rivière, fleuve"
    },
    "sea": {
     "pl": "morze",
     "es": "mar",
     "fr": "mer"
    },
+   "settle": {
+    "pl": "osiedlać się",
+    "es": "instalarse",
+    "fr": "s'installer"
+   },
    "settled": {
     "pl": "osiedlać się",
     "es": "instalarse",
     "fr": "s'installer"
    },
+   "settles": {
+    "pl": "osiedlać się",
+    "es": "instalarse",
+    "fr": "s'installer"
+   },
+   "settling": {
+    "pl": "osiedlać się",
+    "es": "instalarse",
+    "fr": "s'installer"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "started": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
+   },
+   "storm": {
+    "pl": "burza",
+    "es": "tormenta",
+    "fr": "orage"
+   },
+   "studies": {
+    "pl": "studia, nauka",
+    "es": "estudios",
+    "fr": "études"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí, allí (ahí)",
+    "fr": "là, là-bas"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "third": {
+    "pl": "trzeci",
+    "es": "tercero, tercera",
+    "fr": "troisième"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "us": {
+    "pl": "nam, nas",
+    "es": "nos",
+    "fr": "nous"
+   },
+   "village": {
+    "pl": "wieś, miejscowość",
+    "es": "pueblo, aldea",
+    "fr": "village"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "wedding": {
+    "pl": "ślub, wesele",
+    "es": "boda",
+    "fr": "mariage"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
    },
    "where": {
     "pl": "gdzie",
-    "es": "donde",
+    "es": "dónde",
     "fr": "où"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "year": {
+    "pl": "rok",
+    "es": "año",
+    "fr": "an, année"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "années"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   },
+   "your": {
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "al": {
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là, là-bas"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayudaban": {
+    "pl": "pomagać, pomóc",
+    "fr": "aider"
+   },
+   "año": {
+    "pl": "rok",
+    "fr": "an, année"
+   },
+   "años": {
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
+   },
+   "aún": {
+    "pl": "jeszcze, wciąż",
+    "fr": "encore, toujours"
+   },
+   "boda": {
+    "pl": "ślub, wesele",
+    "fr": "mariage"
+   },
+   "caballero": {
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerca": {
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "ciudades": {
+    "pl": "miasta",
+    "fr": "villes"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "construyó": {
+    "pl": "budować (on)",
+    "fr": "construire (passé, il)"
+   },
+   "contábamos": {
+    "pl": "liczyć, liczyć na, opowiadać",
+    "fr": "compter, raconter"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "cómodo": {
     "pl": "wygodny",
     "fr": "confortable"
    },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezó": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "encontrado": {
+    "pl": "znajdować, znaleźć",
+    "fr": "trouver"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estudios": {
+    "pl": "nauka, studia",
+    "fr": "études"
+   },
+   "gdansk": {
+    "pl": "Gdańsk (miasto)",
+    "fr": "Gdańsk (ville)"
+   },
+   "gusto": {
+    "pl": "przyjemność, gust",
+    "fr": "plaisir, goût"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habíamos": {
+    "pl": "mieć (czas. posiłkowy, my)",
+    "fr": "avoir (nous)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "instala": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalaba": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalado": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalando": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalaran": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalarnos": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
    },
    "instalaron": {
     "pl": "osiedlać się",
     "fr": "s'installer"
    },
+   "instalaré": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instalaría": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instaléis": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "instaló": {
+    "pl": "osiedlać się",
+    "fr": "s'installer"
+   },
+   "junto": {
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "londres": {
+    "pl": "Londyn (miasto)",
+    "fr": "Londres (ville)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "fr": "Madrid (ville)"
+   },
+   "mar": {
+    "pl": "morze",
+    "fr": "mer"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "mucho": {
+    "pl": "dużo, wiele",
+    "fr": "beaucoup"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nosotros": {
+    "pl": "my, nas",
+    "fr": "nous"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "piso": {
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
+   },
+   "pueblo": {
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "río": {
+    "pl": "rzeka",
+    "fr": "rivière, fleuve"
+   },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "tercera": {
+    "pl": "trzecia",
+    "fr": "troisième"
+   },
+   "termine": {
+    "pl": "kończyć, kończyć się",
+    "fr": "finir, terminer"
    },
    "tomaron": {
-    "pl": "brać",
+    "pl": "wziąć, wsiąść do",
     "fr": "prendre"
+   },
+   "tormenta": {
+    "pl": "burza",
+    "fr": "orage"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tren": {
     "pl": "pociąg",
     "fr": "train"
    },
+   "tu": {
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
+   },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "vagón": {
     "pl": "wagon",
     "fr": "wagon"
    },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vecinos": {
+    "pl": "sąsiedzi",
+    "fr": "voisins"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "année": {
+    "pl": "rok",
+    "es": "año"
+   },
+   "ans": {
+    "pl": "lata, lat",
+    "es": "años"
+   },
+   "appartement": {
+    "pl": "mieszkanie, apartament",
+    "es": "apartamento, piso"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "beaucoup": {
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
+   },
+   "bord": {
+    "pl": "brzeg, krawędź",
+    "es": "borde, orilla"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
+   },
+   "commencé": {
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
+   },
    "confortable": {
     "pl": "wygodny",
     "es": "cómodo"
    },
+   "construisit": {
+    "pl": "budować, zbudować",
+    "es": "construir"
+   },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernière": {
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "emploi": {
+    "pl": "praca, zatrudnienie",
+    "es": "empleo, trabajo"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "encore": {
+    "pl": "jeszcze, znowu",
+    "es": "todavía"
+   },
+   "espérions": {
+    "pl": "mieć nadzieję, spodziewać się",
+    "es": "esperar"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
+   "finirai": {
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar"
+   },
+   "fleuve": {
+    "pl": "rzeka",
+    "es": "río"
+   },
+   "gdańsk": {
+    "pl": "Gdańsk (miasto)",
+    "es": "Gdansk (ciudad)"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
    "ils": {
     "pl": "oni",
     "es": "ellos"
+   },
+   "installer": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "installiez": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "installé": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
    },
    "installés": {
     "pl": "osiedlać się",
     "es": "instalarse"
    },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'année": {
+    "pl": "rok, rok kalendarzowy",
+    "es": "el año"
+   },
+   "l'orage": {
+    "pl": "burza",
+    "es": "la tormenta"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "londres": {
+    "pl": "Londyn (miasto)",
+    "es": "Londres (ciudad)"
+   },
+   "m'aidaient": {
+    "pl": "pomagać mi",
+    "es": "ayudarme"
+   },
+   "m'installais": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "m'installerai": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "m'installerais": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "madrid": {
+    "pl": "Madryt (miasto)",
+    "es": "Madrid (ciudad)"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "mariage": {
+    "pl": "ślub, małżeństwo",
+    "es": "boda, matrimonio"
+   },
+   "mer": {
+    "pl": "morze",
+    "es": "mar"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvel": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "nouvelles": {
+    "pl": "wiadomości, nowości",
+    "es": "noticias"
    },
    "ont": {
-    "pl": "mieć",
-    "es": "tener"
+    "pl": "mieć (oni)",
+    "es": "haber (ellos)"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "pris": {
-    "pl": "brać",
-    "es": "tomar"
+    "pl": "brać, wziąć",
+    "es": "tomar, coger"
+   },
+   "près": {
+    "pl": "blisko, niedaleko",
+    "es": "cerca"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "s'installa": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
+   },
+   "s'installe": {
+    "pl": "osiedlać się",
+    "es": "instalarse"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
-   "sont": {
+   "serait": {
+    "pl": "być (on, tryb warunkowy)",
+    "es": "ser/estar (él, condicional)"
+   },
+   "soient": {
     "pl": "być",
-    "es": "ser"
+    "es": "ser, estar"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "sont": {
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
+   },
+   "t'es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "troisième": {
+    "pl": "trzeci, trzecia",
+    "es": "tercero, tercera"
+   },
+   "trouvé": {
+    "pl": "znaleźć",
+    "es": "encontrar"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vendredi": {
+    "pl": "piątek",
+    "es": "viernes"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo, aldea"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "villes": {
+    "pl": "miasta",
+    "es": "ciudades"
+   },
+   "voisins": {
+    "pl": "sąsiedzi",
+    "es": "vecinos"
+   },
+   "volontiers": {
+    "pl": "chętnie",
+    "es": "gustosamente, con gusto"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "wagon": {
     "pl": "wagon",
     "es": "vagón"
+   },
+   "y": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étions": {
+    "pl": "być (my)",
+    "es": "ser/estar (nosotros)"
+   },
+   "études": {
+    "pl": "studia, nauka",
+    "es": "estudios"
    }
   }
  },
  "audio": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "to settle": "en/tts/93b9974fa875.m4a",
+   "had settled": "en/tts/f8c52019e6ba.m4a",
+   "have settled": "en/tts/25c81d8ff922.m4a",
+   "has settled": "en/tts/39bac830d913.m4a",
+   "settle": "en/tts/33801b3d8895.m4a",
+   "settles": "en/tts/f73be0677430.m4a",
+   "am going to settle": "en/tts/6956d05eb680.m4a",
+   "are going to settle": "en/tts/722ad531ea77.m4a",
+   "is going to settle": "en/tts/8fb141661c62.m4a",
+   "will settle": "en/tts/eeac4652eb4b.m4a",
+   "would settle": "en/tts/4514a613dfc3.m4a",
+   "would have settled": "en/tts/b185c6a5dd5c.m4a",
+   "was settling": "en/tts/73795bd5f61f.m4a",
+   "were settling": "en/tts/7e6c19a24b34.m4a",
+   "am settling": "en/tts/e4af888d153a.m4a",
+   "are settling": "en/tts/f6d57e730f36.m4a",
+   "is settling": "en/tts/f71d795cef64.m4a",
+   "We had not yet settled in the village when the storm started.": "en/tts/d403f7f8486e.m4a",
+   "The knight settled by the river and built a house.": "en/tts/c9c6ba37d6dc.m4a",
+   "When I was settling into my new flat, my neighbours helped me a lot.": "en/tts/b691d48cd09e.m4a",
+   "They settled in Madrid last year.": "en/tts/11dc99679b15.m4a",
+   "This year you have already settled in your third city.": "en/tts/ef1f16312972.m4a",
+   "She settles in new cities every two years.": "en/tts/8b11d29eb36d.m4a",
+   "We are settling into this house now.": "en/tts/74ae93b026b3.m4a",
+   "We are going to settle in this village after the wedding.": "en/tts/cac1a369b476.m4a",
+   "I will settle in Gdańsk when I finish my studies.": "en/tts/7f4f61e41e58.m4a",
+   "I would gladly settle by the sea.": "en/tts/b6552fdad172.m4a",
+   "He would have settled in London if he had found a job there.": "en/tts/d0fee08ef785.m4a",
+   "I want you to settle near us.": "en/tts/aaa4db168a76.m4a",
+   "We hoped that they had settled before Friday.": "en/tts/34d6a55a3509.m4a",
+   "The grandmother had settled recently in a quiet neighbourhood near the sea.": "en/tts/50607154e0be.m4a",
+   "settling": "en/tts/b4f36ff9684a.m4a",
+   "settled": "en/tts/cecb1383dc26.m4a",
+   "He had settled in an orderly district where everybody knew each other.": "en/tts/7840d024f89a.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "built": "en/tts/12ba2ab07e41.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "cities": "en/tts/8cb43ae61943.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "district": "en/tts/104a6d4dc129.m4a",
+   "each": "en/tts/f3aeab8aecc3.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "everybody": "en/tts/6d5bdb327b16.m4a",
+   "finish": "en/tts/52dd4534bd37.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
+   "friday": "en/tts/ee194f0becb0.m4a",
+   "gdańsk": "en/tts/cbf0a37eddcb.m4a",
+   "gladly": "en/tts/f887dee9d2bd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "grandmother": "en/tts/88f74dfe38c0.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "helped": "en/tts/8429a427899f.m4a",
+   "hoped": "en/tts/599be9b9f7a5.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "into": "en/tts/cf3135c4d4c8.m4a",
+   "job": "en/tts/6a6d123677f0.m4a",
+   "knew": "en/tts/2490c17c58d2.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "london": "en/tts/ebe6a3ed4819.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "madrid": "en/tts/5dc6ab605d46.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "neighbourhood": "en/tts/280d529b1ad7.m4a",
+   "neighbours": "en/tts/bcf5bd9dc2c6.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "orderly": "en/tts/b496dc8719ad.m4a",
+   "other": "en/tts/d0cb9e3894fe.m4a",
+   "quiet": "en/tts/690e97c8f410.m4a",
+   "recently": "en/tts/425f50c01c12.m4a",
+   "river": "en/tts/5117da40b0de.m4a",
+   "sea": "en/tts/b7aaca07d95c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "storm": "en/tts/1a27ab3d40fe.m4a",
+   "studies": "en/tts/29c571fad318.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "third": "en/tts/a88d06eb2296.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "us": "en/tts/fcfcd1e631e6.m4a",
+   "village": "en/tts/4ec88fa658e7.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "wedding": "en/tts/3fdb0db83505.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "where": "en/tts/1a134c4da651.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "year": "en/tts/afbf88820a50.m4a",
+   "years": "en/tts/4f65caf24e23.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a",
+   "your": "en/tts/44b77115ff9c.m4a"
+  },
+  "es": {
+   "instalarse": "es/tts/6f7caa722c39.m4a",
+   "me había instalado": "es/tts/ff114fe6705f.m4a",
+   "te habías instalado": "es/tts/3ad37b3268e4.m4a",
+   "se había instalado": "es/tts/c430b2791341.m4a",
+   "nos habíamos instalado": "es/tts/636537b97f38.m4a",
+   "os habíais instalado": "es/tts/c67d402fd185.m4a",
+   "se habían instalado": "es/tts/3250adaf3488.m4a",
+   "me instalaba": "es/tts/860272da80f1.m4a",
+   "te instalabas": "es/tts/b0c6d9801223.m4a",
+   "se instalaba": "es/tts/d1a863669c5f.m4a",
+   "nos instalábamos": "es/tts/0e15ca6e22f7.m4a",
+   "os instalabais": "es/tts/39a3b60632e4.m4a",
+   "se instalaban": "es/tts/8bc37d2134bd.m4a",
+   "me instalé": "es/tts/b05d619469ec.m4a",
+   "te instalaste": "es/tts/789c39889c56.m4a",
+   "se instaló": "es/tts/fa6f0d9aa37b.m4a",
+   "nos instalamos": "es/tts/cf104a385e23.m4a",
+   "os instalasteis": "es/tts/cadbb43dd496.m4a",
+   "se instalaron": "es/tts/c0ab9693ac12.m4a",
+   "me he instalado": "es/tts/b933675a11cb.m4a",
+   "te has instalado": "es/tts/6ae132d3e0f3.m4a",
+   "se ha instalado": "es/tts/f7a37b89ff6d.m4a",
+   "nos hemos instalado": "es/tts/65b0651e2b51.m4a",
+   "os habéis instalado": "es/tts/eb3f4990fe21.m4a",
+   "se han instalado": "es/tts/aab7d31b8371.m4a",
+   "me instalo": "es/tts/d177fca7e742.m4a",
+   "te instalas": "es/tts/21a5725061cb.m4a",
+   "se instala": "es/tts/04e8ade967e6.m4a",
+   "os instaláis": "es/tts/511b276942ac.m4a",
+   "se instalan": "es/tts/341eaa445be7.m4a",
+   "me estoy instalando": "es/tts/0af54a3789f4.m4a",
+   "te estás instalando": "es/tts/cbcf75afb016.m4a",
+   "se está instalando": "es/tts/6dcbbb03e1fc.m4a",
+   "nos estamos instalando": "es/tts/6b2b9ba4a02b.m4a",
+   "os estáis instalando": "es/tts/ef0f181fa286.m4a",
+   "se están instalando": "es/tts/0bcee4092603.m4a",
+   "voy a instalarme": "es/tts/94c3a12acdb5.m4a",
+   "vas a instalarte": "es/tts/bd2f2485d884.m4a",
+   "va a instalarse": "es/tts/9a792b512486.m4a",
+   "vamos a instalarnos": "es/tts/03c4e3e04a57.m4a",
+   "vais a instalaros": "es/tts/430bc39a86a1.m4a",
+   "van a instalarse": "es/tts/5aff671bb22d.m4a",
+   "me instalaré": "es/tts/1cbe25555fbd.m4a",
+   "te instalarás": "es/tts/92979b9f4967.m4a",
+   "se instalará": "es/tts/ca82bf66015e.m4a",
+   "nos instalaremos": "es/tts/1a8305cb7552.m4a",
+   "os instalaréis": "es/tts/fa21721d6ed3.m4a",
+   "se instalarán": "es/tts/3747177d350e.m4a",
+   "me instalaría": "es/tts/d87fecbfdea3.m4a",
+   "te instalarías": "es/tts/b79ea5fcd8ad.m4a",
+   "se instalaría": "es/tts/df9cd5ca3bf6.m4a",
+   "nos instalaríamos": "es/tts/49aa4f359f63.m4a",
+   "os instalaríais": "es/tts/39936b2e0a01.m4a",
+   "se instalarían": "es/tts/e3c97222bc6f.m4a",
+   "me habría instalado": "es/tts/1d614f9d3a26.m4a",
+   "te habrías instalado": "es/tts/741619b15acc.m4a",
+   "se habría instalado": "es/tts/9f348fccff58.m4a",
+   "nos habríamos instalado": "es/tts/19b2d64f84e2.m4a",
+   "os habríais instalado": "es/tts/fbce3e1336e8.m4a",
+   "se habrían instalado": "es/tts/0d62f6135b89.m4a",
+   "me instale": "es/tts/52c736870048.m4a",
+   "te instales": "es/tts/1471d9cf5c7c.m4a",
+   "se instale": "es/tts/c4baded20b2a.m4a",
+   "nos instalemos": "es/tts/0815f6175f20.m4a",
+   "os instaléis": "es/tts/0fc9502be578.m4a",
+   "se instalen": "es/tts/de15d64af802.m4a",
+   "me instalara": "es/tts/95d3ae13b73a.m4a",
+   "te instalaras": "es/tts/40e20335542c.m4a",
+   "se instalara": "es/tts/ec4b7ed91f17.m4a",
+   "nos instaláramos": "es/tts/ca4b31dc648a.m4a",
+   "os instalarais": "es/tts/7ce044622096.m4a",
+   "se instalaran": "es/tts/de421878ff04.m4a",
+   "Aún no nos habíamos instalado en el pueblo cuando empezó la tormenta.": "es/tts/85af1eaeacde.m4a",
+   "El caballero se instaló junto al río y construyó una casa.": "es/tts/c13766b5f656.m4a",
+   "Cuando me instalaba en mi nuevo piso, mis vecinos me ayudaban mucho.": "es/tts/6d4817c67d77.m4a",
+   "Se instalaron en Madrid el año pasado.": "es/tts/541c5f7624e7.m4a",
+   "Este año ya te has instalado en tu tercera ciudad.": "es/tts/b742b7129c39.m4a",
+   "Se instala en ciudades nuevas cada dos años.": "es/tts/f00e2a31d420.m4a",
+   "Nos estamos instalando en esta casa ahora.": "es/tts/a7349b5a2eac.m4a",
+   "Vamos a instalarnos en este pueblo después de la boda.": "es/tts/f081646d736f.m4a",
+   "Me instalaré en Gdansk cuando termine los estudios.": "es/tts/5d460fb32071.m4a",
+   "Me instalaría con gusto junto al mar.": "es/tts/28daece2e7d4.m4a",
+   "Se habría instalado en Londres si hubiera encontrado trabajo allí.": "es/tts/7f1505b71c52.m4a",
+   "Quiero que os instaléis cerca de nosotros.": "es/tts/ff511fc1e9fa.m4a",
+   "Contábamos con que se instalaran antes del viernes.": "es/tts/a36c2888b068.m4a",
+   "Tomaron el tren y se instalaron en un vagón cómodo.": "es/tts/3126fadefd82.m4a",
+   "aún": "es/tts/550c38440c2e.m4a",
+   "instala": "es/tts/9de3cd495d76.m4a",
+   "instalaba": "es/tts/6ec2a3782ca6.m4a",
+   "instalado": "es/tts/b84c13458fd8.m4a",
+   "instalando": "es/tts/56becc0d35e4.m4a",
+   "instalaran": "es/tts/705ebbd91106.m4a",
+   "instalarnos": "es/tts/5409d64647c1.m4a",
+   "instalaron": "es/tts/360225d2d6c1.m4a",
+   "instalaré": "es/tts/f0d7c7872c8b.m4a",
+   "instalaría": "es/tts/870e823f5941.m4a",
+   "instaléis": "es/tts/41bbdd6f54c8.m4a",
+   "vagón": "es/tts/691f828ab3fb.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "allí": "es/tts/26322c630c66.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayudaban": "es/tts/e03405c72450.m4a",
+   "año": "es/tts/ad359cef494b.m4a",
+   "años": "es/tts/9195655a0e38.m4a",
+   "boda": "es/tts/a93d85080156.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "ciudades": "es/tts/d2138f8e7a4f.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "construyó": "es/tts/45c0b45b87c9.m4a",
+   "contábamos": "es/tts/ae11ccd3e36f.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "cómodo": "es/tts/c2ca2a2e0c2c.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "empezó": "es/tts/d764d9335d3f.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encontrado": "es/tts/d8633b5fe689.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estudios": "es/tts/1db95e5642b6.m4a",
+   "gdansk": "es/tts/1e24d3d60106.m4a",
+   "gusto": "es/tts/b9eb3eacb7e5.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habíamos": "es/tts/49c7b255e79c.m4a",
+   "has": "es/tts/8fc1f232b0a9.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "instaló": "es/tts/0308a00ccb94.m4a",
+   "junto": "es/tts/91895991dffa.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "londres": "es/tts/5cd2443a52bc.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "madrid": "es/tts/af3ac37c5a4e.m4a",
+   "mar": "es/tts/e05bf5ac56f0.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nosotros": "es/tts/a1c4c65aa981.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "piso": "es/tts/8bab2703d23a.m4a",
+   "pueblo": "es/tts/e5cab4a8a7e6.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "río": "es/tts/e845820e8aa3.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "tercera": "es/tts/acf6e7c39768.m4a",
+   "termine": "es/tts/d40d2b928eb0.m4a",
+   "tomaron": "es/tts/0c15fb914c55.m4a",
+   "tormenta": "es/tts/70242275992d.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tren": "es/tts/983bd14cae4d.m4a",
+   "tu": "es/tts/f54343f232f5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "vecinos": "es/tts/b915bf60c3f5.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
+  },
+  "fr": {
+   "s'installer": "fr/tts/7664fa247a0e.m4a",
+   "m'étais installé(e)": "fr/tts/6e34f991b469.m4a",
+   "t'étais installé(e)": "fr/tts/2dead64a4e1c.m4a",
+   "s'était installé(e)": "fr/tts/f434f2993b09.m4a",
+   "nous étions installé(e)s": "fr/tts/85975dbb6337.m4a",
+   "vous étiez installé(e)(s)": "fr/tts/62f27c20147f.m4a",
+   "s'étaient installé(e)s": "fr/tts/823463355efa.m4a",
+   "m'installai": "fr/tts/e83dab9142fc.m4a",
+   "t'installas": "fr/tts/c672adf4abce.m4a",
+   "nous installâmes": "fr/tts/763259ae770e.m4a",
+   "vous installâtes": "fr/tts/6f7c7278d7be.m4a",
+   "s'installèrent": "fr/tts/88a6020355de.m4a",
+   "m'installais": "fr/tts/3a5050ff174b.m4a",
+   "t'installais": "fr/tts/0e3dc19b9fd7.m4a",
+   "s'installait": "fr/tts/bf62de5408dd.m4a",
+   "nous installions": "fr/tts/165cf0a1c48a.m4a",
+   "vous installiez": "fr/tts/92a5bf1638b5.m4a",
+   "s'installaient": "fr/tts/16398be54aa5.m4a",
+   "me suis installé(e)": "fr/tts/1a23193b4cad.m4a",
+   "t'es installé(e)": "fr/tts/cda2b93132db.m4a",
+   "s'est installé(e)": "fr/tts/3a9a9b131aef.m4a",
+   "nous sommes installé(e)s": "fr/tts/1e5648132c5c.m4a",
+   "vous êtes installé(e)(s)": "fr/tts/899774c58053.m4a",
+   "se sont installé(e)s": "fr/tts/60aa3fbc4b4b.m4a",
+   "m'installe": "fr/tts/ec7bf9bc3aaf.m4a",
+   "t'installes": "fr/tts/534667fa1ef4.m4a",
+   "s'installe": "fr/tts/9ee05ed2c56c.m4a",
+   "nous installons": "fr/tts/5121b1a78bb7.m4a",
+   "vous installez": "fr/tts/9d9304b92495.m4a",
+   "s'installent": "fr/tts/619a522d9cc4.m4a",
+   "suis en train de m'installer": "fr/tts/41a01d9ca20b.m4a",
+   "es en train de t'installer": "fr/tts/9cde1ac9380b.m4a",
+   "est en train de s'installer": "fr/tts/716bc1c741c7.m4a",
+   "sommes en train de nous installer": "fr/tts/84bc42937ab4.m4a",
+   "êtes en train de vous installer": "fr/tts/ee9dbd381c3c.m4a",
+   "sont en train de s'installer": "fr/tts/bdc4fa8e4c2a.m4a",
+   "vais m'installer": "fr/tts/feb183bf3bc1.m4a",
+   "vas t'installer": "fr/tts/628a614993bc.m4a",
+   "va s'installer": "fr/tts/947713d02170.m4a",
+   "allons nous installer": "fr/tts/50f3355dedb2.m4a",
+   "allez vous installer": "fr/tts/82f5d4d0b23e.m4a",
+   "vont s'installer": "fr/tts/7b94678b92ee.m4a",
+   "m'installerai": "fr/tts/9526e313a38b.m4a",
+   "t'installeras": "fr/tts/11832471e8ca.m4a",
+   "s'installera": "fr/tts/2ba8776bbcba.m4a",
+   "nous installerons": "fr/tts/cfe514ee9cd5.m4a",
+   "vous installerez": "fr/tts/38e9f49e0d45.m4a",
+   "s'installeront": "fr/tts/75ecf00ff662.m4a",
+   "m'installerais": "fr/tts/f553d53bb7f8.m4a",
+   "t'installerais": "fr/tts/d0a167244d3b.m4a",
+   "s'installerait": "fr/tts/ea2403542faa.m4a",
+   "nous installerions": "fr/tts/bee6f9721e67.m4a",
+   "vous installeriez": "fr/tts/b8ee65fc7faf.m4a",
+   "s'installeraient": "fr/tts/289eebec3489.m4a",
+   "me serais installé(e)": "fr/tts/281c9e88e9aa.m4a",
+   "te serais installé(e)": "fr/tts/5cdf37b22323.m4a",
+   "se serait installé(e)": "fr/tts/0889cfe58588.m4a",
+   "nous serions installé(e)s": "fr/tts/195769592474.m4a",
+   "vous seriez installé(e)(s)": "fr/tts/dc25cceb8799.m4a",
+   "se seraient installé(e)s": "fr/tts/0350fc9f1c8c.m4a",
+   "me sois installé(e)": "fr/tts/0d51aa2a9a68.m4a",
+   "te sois installé(e)": "fr/tts/3aec1dbb5298.m4a",
+   "se soit installé(e)": "fr/tts/8f84ecb05e2d.m4a",
+   "nous soyons installé(e)s": "fr/tts/948874b4dcde.m4a",
+   "vous soyez installé(e)(s)": "fr/tts/a90b519013ce.m4a",
+   "se soient installé(e)s": "fr/tts/3320e33a4908.m4a",
+   "Nous ne nous étions pas encore installés au village quand l'orage a commencé.": "fr/tts/52434611655e.m4a",
+   "Le chevalier s'installa près du fleuve et construisit une maison.": "fr/tts/8fa8ed90e8d1.m4a",
+   "Quand je m'installais dans mon nouvel appartement, mes voisins m'aidaient beaucoup.": "fr/tts/339e0de14e8d.m4a",
+   "Ils se sont installés à Madrid l'année dernière.": "fr/tts/423e2e34c6c9.m4a",
+   "Cette année tu t'es déjà installé dans ta troisième ville.": "fr/tts/0676438d8f31.m4a",
+   "Elle s'installe dans de nouvelles villes tous les deux ans.": "fr/tts/82b54c49d568.m4a",
+   "Nous sommes en train de nous installer dans cette maison.": "fr/tts/7f9e1ce7dd09.m4a",
+   "Nous allons nous installer dans ce village après le mariage.": "fr/tts/860105c29832.m4a",
+   "Je m'installerai à Gdańsk quand je finirai mes études.": "fr/tts/7cd6b6dbcca4.m4a",
+   "Je m'installerais volontiers au bord de la mer.": "fr/tts/b3a005c4c3c1.m4a",
+   "Il se serait installé à Londres s'il y avait trouvé un emploi.": "fr/tts/d81c3fb031ec.m4a",
+   "Je veux que vous vous installiez près de nous.": "fr/tts/64b1c0aa3512.m4a",
+   "Nous espérions qu'ils se soient installés avant vendredi.": "fr/tts/12c3293f2688.m4a",
+   "Ils ont pris le train et se sont installés dans un wagon confortable.": "fr/tts/1a913ee15cdd.m4a",
+   "installer": "fr/tts/3076e353ebfd.m4a",
+   "installiez": "fr/tts/490bd2b7b236.m4a",
+   "installé": "fr/tts/76e456f36c1f.m4a",
+   "installés": "fr/tts/113cc90be040.m4a",
+   "m'aidaient": "fr/tts/94893aa40349.m4a",
+   "wagon": "fr/tts/8e4b03f5a6b1.m4a",
+   "s'installa": "fr/tts/43980caf9664.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "année": "fr/tts/d9848ba74696.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "appartement": "fr/tts/b846b1d1bcba.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bord": "fr/tts/59795f9ac89d.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "confortable": "fr/tts/79222c450b9c.m4a",
+   "construisit": "fr/tts/f633905fe810.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "emploi": "fr/tts/2ff7dbc4cafd.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "encore": "fr/tts/95bc46381772.m4a",
+   "espérions": "fr/tts/d656331d431e.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "finirai": "fr/tts/8d8d0157655b.m4a",
+   "fleuve": "fr/tts/e07f7a04129e.m4a",
+   "gdańsk": "fr/tts/3d1f737e0517.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'orage": "fr/tts/8fad5a2ec303.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "londres": "fr/tts/50cf071abf57.m4a",
+   "madrid": "fr/tts/b9af5f2bd59c.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "mariage": "fr/tts/9a7cca3e0265.m4a",
+   "mer": "fr/tts/78507549d7b4.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvel": "fr/tts/37f90ccc2a61.m4a",
+   "nouvelles": "fr/tts/f40227ad9028.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pris": "fr/tts/8b9ac0ce826a.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "serait": "fr/tts/378f6d42610b.m4a",
+   "soient": "fr/tts/824b9f244e88.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sont": "fr/tts/e93474af4de4.m4a",
+   "t'es": "fr/tts/e206f18d595e.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "troisième": "fr/tts/524c696054c9.m4a",
+   "trouvé": "fr/tts/9154151a44b1.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "villes": "fr/tts/b03204dab797.m4a",
+   "voisins": "fr/tts/f26236180574.m4a",
+   "volontiers": "fr/tts/30a940dc123a.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "y": "fr/tts/fba3fe4f5941.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étions": "fr/tts/55b47d0fc312.m4a",
+   "études": "fr/tts/e6d1534e59f4.m4a"
+  }
  }
 }

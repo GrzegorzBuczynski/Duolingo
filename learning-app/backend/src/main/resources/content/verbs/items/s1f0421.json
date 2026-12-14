@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy przyszedłem, moi przyjaciele przywitali się już wcześniej.",
+   "en": "When I arrived, my friends had already greeted each other.",
+   "es": "Cuando llegué, mis amigos ya se habían saludado.",
+   "fr": "Quand je suis arrivé, mes amis s'étaient déjà salués."
+  },
+  "LIT": {
+   "pl": "Obaj rycerze przywitali się i odjechali.",
+   "en": "The two knights greeted each other and rode away.",
+   "es": "Los dos caballeros se saludaron y se marcharon.",
+   "fr": "Les deux chevaliers se saluèrent et s'en allèrent."
+  },
+  "IMPF": {
+   "pl": "Witaliście się co rano przy bramie.",
+   "en": "You were greeting each other at the gate every morning.",
+   "es": "Os saludabais cada mañana en la puerta.",
+   "fr": "Vous vous saluiez chaque matin au portail."
+  },
+  "PAST": {
+   "pl": "Wczoraj przywitaliśmy się w szkole.",
+   "en": "Yesterday we greeted each other at school.",
+   "es": "Ayer nos saludamos en el colegio.",
+   "fr": "Hier nous nous sommes salués au collège."
+  },
+  "PERF": {
+   "pl": "Czy już się powitaliście?",
+   "en": "Have you greeted each other yet?",
+   "es": "¿Ya os habéis saludado?",
+   "fr": "Vous êtes-vous déjà salués ?"
+  },
+  "PRES": {
+   "pl": "Zawsze się witamy uśmiechem.",
+   "en": "We always greet each other with a smile.",
+   "es": "Siempre nos saludamos con una sonrisa.",
+   "fr": "Nous nous saluons toujours avec un sourire."
+  },
+  "CONT": {
+   "pl": "Właśnie witają się na korytarzu.",
+   "en": "They are greeting each other in the corridor now.",
+   "es": "Ahora mismo se están saludando en el pasillo.",
+   "fr": "Ils sont en train de se saluer dans le couloir."
+  },
+  "NEAR": {
+   "pl": "Zaraz powitacie się na dworcu.",
+   "en": "You are going to greet each other at the station.",
+   "es": "Vais a saludaros en la estación.",
+   "fr": "Vous allez vous saluer à la gare."
+  },
+  "FUT": {
+   "pl": "Jutro powitają się jak starzy przyjaciele.",
+   "en": "Tomorrow they will greet each other like old friends.",
+   "es": "Mañana se saludarán como viejos amigos.",
+   "fr": "Demain ils se salueront comme de vieux amis."
+  },
+  "COND": {
+   "pl": "Witalibyśmy się jak starzy przyjaciele.",
+   "en": "We would greet each other like old friends.",
+   "es": "Nos saludaríamos como viejos amigos.",
+   "fr": "Nous nous saluerions comme de vieux amis."
+  },
+  "COND2": {
+   "pl": "Powitalibyście się, ale byliście nieśmiali.",
+   "en": "You would have greeted each other, but you were shy.",
+   "es": "Os habríais saludado, pero erais tímidos.",
+   "fr": "Vous vous seriez salués, mais vous étiez timides."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyście się grzecznie powitali.",
+   "en": "I want you to greet each other politely.",
+   "es": "Quiero que os saludéis con educación.",
+   "fr": "Je veux que vous vous saluiez poliment."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że przywitałaś się z Pedro.",
+   "en": "I was glad that you and Pedro greeted each other.",
+   "es": "Me alegré de que te saludaras con Pedro.",
+   "fr": "J'étais content que tu te sois salué avec Pedro."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Obaj rycerze przywitali się i odjechali.",
+     "en": "The two knights greeted each other and rode away.",
+     "es": "Los dos caballeros se saludaron y se marcharon.",
+     "fr": "Les deux chevaliers se saluèrent et s'en allèrent."
+    },
     {
      "en": "When entering, Marcos and his friend greeted each other with a smile.",
      "pl": "Wchodząc, Marcos i jego przyjaciel przywitali się z uśmiechem.",
@@ -424,124 +509,853 @@
   "es": {
    "PAST": [
     {
+     "pl": "Obaj rycerze przywitali się i odjechali.",
+     "en": "The two knights greeted each other and rode away.",
+     "es": "Los dos caballeros se saludaron y se marcharon.",
+     "fr": "Les deux chevaliers se saluèrent et s'en allèrent."
+    },
+    {
      "es": "Al entrar, Marcos y su amigo se saludaron con una sonrisa.",
      "pl": "Wchodząc, Marcos i jego przyjaciel przywitali się z uśmiechem.",
      "fr": "En entrant, Marcos et son ami se sont salués avec un sourire."
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "fr": "En entrant, Marcos et son ami se sont salués avec un sourire.",
+     "pl": "Wchodząc, Marcos i jego przyjaciel przywitali się z uśmiechem.",
+     "es": "Al entrar, Marcos y su amigo se saludaron con una sonrisa."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "away": {
+    "pl": "nieobecny, daleko",
+    "es": "ausente, lejos",
+    "fr": "absent, loin"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "corridor": {
+    "pl": "korytarz",
+    "es": "pasillo",
+    "fr": "couloir"
+   },
    "each": {
+    "pl": "każdy, każdy z",
+    "es": "cada, cada uno",
+    "fr": "chaque, chacun"
+   },
+   "entering": {
+    "pl": "wchodzący, wchodzić",
+    "es": "entrando, entrar",
+    "fr": "entrant, entrer"
+   },
+   "every": {
     "pl": "każdy",
     "es": "cada",
     "fr": "chaque"
    },
-   "entering": {
-    "pl": "wchodząc",
-    "es": "al entrar",
-    "fr": "en entrant (entrer)"
-   },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
+   },
+   "friends": {
+    "pl": "przyjaciele, znajomi",
+    "es": "amigos",
+    "fr": "amis"
+   },
+   "gate": {
+    "pl": "brama, furtka",
+    "es": "puerta, portón",
+    "fr": "portail, portillon"
+   },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "greet": {
+    "pl": "witać się (to greet each other)",
+    "es": "saludarse (to greet each other)",
+    "fr": "se saluer (to greet each other)"
    },
    "greeted": {
-    "pl": "powitał",
-    "es": "saludaba",
-    "fr": "saluait"
+    "pl": "witać się (to greet each other)",
+    "es": "saludarse (to greet each other)",
+    "fr": "se saluer (to greet each other)"
+   },
+   "greeting": {
+    "pl": "witać się (to greet each other)",
+    "es": "saludarse (to greet each other)",
+    "fr": "se saluer (to greet each other)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "knights": {
+    "pl": "rycerze",
+    "es": "caballeros",
+    "fr": "chevaliers"
+   },
+   "like": {
+    "pl": "lubić, tak, jak",
+    "es": "gustar, como",
+    "fr": "aimer, comme"
    },
    "marcos": {
     "pl": "Marcos (imię)",
     "es": "Marcos (nombre)",
     "fr": "Marcos (prénom)"
    },
+   "morning": {
+    "pl": "rano, poranek",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
    "other": {
-    "pl": "inne",
-    "es": "otros",
-    "fr": "autres"
+    "pl": "inny, drugi",
+    "es": "otro",
+    "fr": "autre"
+   },
+   "pedro": {
+    "pl": "Pedro (imię)",
+    "es": "Pedro (nombre)",
+    "fr": "Pedro (prénom)"
+   },
+   "politely": {
+    "pl": "uprzejmie, grzecznie",
+    "es": "cortésmente, educadamente",
+    "fr": "poliment, gentiment"
+   },
+   "rode": {
+    "pl": "jechać, jeździć (konno)",
+    "es": "montar, cabalgar",
+    "fr": "chevaucher, monter"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "shy": {
+    "pl": "nieśmiały, skryty",
+    "es": "tímido, vergonzoso",
+    "fr": "timide"
    },
    "smile": {
-    "pl": "uśmiech",
-    "es": "sonrisa",
+    "pl": "uśmiech, uśmiechać się",
+    "es": "sonrisa, sonreír",
     "fr": "sourire"
+   },
+   "station": {
+    "pl": "dworzec, stacja",
+    "es": "estación",
+    "fr": "gare, station"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
     "es": "cuando",
     "fr": "quand"
    },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "yet": {
+    "pl": "jeszcze, już",
+    "es": "todavía, ya",
+    "fr": "encore, déjà"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
    },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
    },
+   "amigos": {
+    "pl": "przyjaciele, znajomi",
+    "fr": "amis"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "caballeros": {
+    "pl": "rycerze, dżentelmeni",
+    "fr": "chevaliers, messieurs"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "colegio": {
+    "pl": "szkoła",
+    "fr": "école, collège"
+   },
+   "como": {
+    "pl": "jak, jako",
+    "fr": "comme"
+   },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "educación": {
+    "pl": "wychowanie, edukacja",
+    "fr": "éducation, politesse"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
    "entrar": {
-    "pl": "wejść",
+    "pl": "wchodzić, wejść",
     "fr": "entrer"
    },
+   "erais": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "estación": {
+    "pl": "stacja, dworzec",
+    "fr": "gare, station"
+   },
+   "están": {
+    "pl": "być (oni/one)",
+    "fr": "être (ils/elles)"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habéis": {
+    "pl": "mieć (wy, czas. posiłkowy)",
+    "fr": "avoir (vous, auxiliaire)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegué": {
+    "pl": "przybywać, przybyć, docierać",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "marcharon": {
+    "pl": "odchodzić, wyruszać",
+    "fr": "partir"
+   },
    "marcos": {
-    "pl": "Marcos (imię)",
-    "fr": "Marcos (prénom)"
+    "pl": "ramy, oprawy",
+    "fr": "cadres"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
+   "pasillo": {
+    "pl": "przejście (w samolocie), korytarz",
+    "fr": "couloir, allée"
+   },
+   "pedro": {
+    "pl": "Pedro (imię)",
+    "fr": "Pedro (prénom)"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "saludabais": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludado": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludamos": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludando": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludaras": {
+    "pl": "witać się",
+    "fr": "se saluer"
    },
    "saludaron": {
-    "pl": "przywitali się (saludarse)",
-    "fr": "ils se sont salués (saludarse)"
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludaros": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludarán": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludaríamos": {
+    "pl": "witać się",
+    "fr": "se saluer"
+   },
+   "saludéis": {
+    "pl": "witać się",
+    "fr": "se saluer"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
    },
    "sonrisa": {
     "pl": "uśmiech",
     "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "tímidos": {
+    "pl": "nieśmiali, skromni",
+    "fr": "timides"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
+   },
+   "viejos": {
+    "pl": "stare, stare (rzeczy)",
+    "fr": "vieux, usés"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
-  "fr": {}
+  "fr": {
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "allèrent": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
+   "ami": {
+    "pl": "przyjaciel, kolega",
+    "es": "amigo"
+   },
+   "amis": {
+    "pl": "przyjaciele",
+    "es": "amigos"
+   },
+   "arrivé": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "chevaliers": {
+    "pl": "rycerze",
+    "es": "caballeros"
+   },
+   "collège": {
+    "pl": "gimnazjum, szkoła średnia",
+    "es": "instituto"
+   },
+   "comme": {
+    "pl": "jak, jako",
+    "es": "como"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
+   "couloir": {
+    "pl": "korytarz, przejście",
+    "es": "pasillo"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "deux": {
+    "pl": "dwa, dwie",
+    "es": "dos"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "entrant": {
+    "pl": "wjeżdżając, wchodząc",
+    "es": "entrando"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "gare": {
+    "pl": "parkować, zaparkować",
+    "es": "aparcar"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "marcos": {
+    "pl": "Marcos (imię)",
+    "es": "Marcos (nombre)"
+   },
+   "matin": {
+    "pl": "ranek, poranek",
+    "es": "mañana"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pedro": {
+    "pl": "Pedro (imię)",
+    "es": "Pedro (nombre)"
+   },
+   "poliment": {
+    "pl": "uprzejmie",
+    "es": "educadamente, con cortesía"
+   },
+   "portail": {
+    "pl": "brama",
+    "es": "portón, portal"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "s'en": {
+    "pl": "się, stamtąd (zaimek)",
+    "es": "se, de allí (pronombre)"
+   },
+   "s'étaient": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
+   },
+   "saluer": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "saluerions": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "salueront": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "saluiez": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "saluons": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "saluèrent": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "salué": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "salués": {
+    "pl": "witać się",
+    "es": "saludarse"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "es": "se"
+   },
+   "seriez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "son": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "sont": {
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
+   },
+   "sourire": {
+    "pl": "uśmiech",
+    "es": "sonrisa"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "timides": {
+    "pl": "nieśmiali, płochliwi",
+    "es": "tímidos, apocados"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "étiez": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "êtes-vous": {
+    "pl": "być (czy jesteście)",
+    "es": "ser/estar (¿sois/estáis?)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -563,19 +1377,78 @@
    "am greeting each other": "en/tts/75125628c3ca.m4a",
    "are greeting each other": "en/tts/f36fcd5a2c9f.m4a",
    "is greeting each other": "en/tts/42612e85ba82.m4a",
+   "When I arrived, my friends had already greeted each other.": "en/tts/f96b73f5ebf7.m4a",
+   "The two knights greeted each other and rode away.": "en/tts/658f29ea18e7.m4a",
+   "You were greeting each other at the gate every morning.": "en/tts/d7bc833fe84d.m4a",
+   "Yesterday we greeted each other at school.": "en/tts/c15edcee3ab5.m4a",
+   "Have you greeted each other yet?": "en/tts/a48ffbc0ac15.m4a",
+   "We always greet each other with a smile.": "en/tts/2713125eac6b.m4a",
+   "They are greeting each other in the corridor now.": "en/tts/63e1e9d02cd3.m4a",
+   "You are going to greet each other at the station.": "en/tts/b38a5d90eb1d.m4a",
+   "Tomorrow they will greet each other like old friends.": "en/tts/fe665c63509c.m4a",
+   "We would greet each other like old friends.": "en/tts/ba4c52cd0c93.m4a",
+   "You would have greeted each other, but you were shy.": "en/tts/6d4af16a1e02.m4a",
+   "I want you to greet each other politely.": "en/tts/c408ad8f5eb7.m4a",
+   "I was glad that you and Pedro greeted each other.": "en/tts/efb138ef0e4c.m4a",
    "When entering, Marcos and his friend greeted each other with a smile.": "en/tts/7363575db2e4.m4a",
    "entering": "en/tts/b1f45dc812d3.m4a",
    "marcos": "en/tts/3fb76e4de7d9.m4a",
+   "pedro": "en/tts/2360c0c57e9e.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "away": "en/tts/6b3d297c51e7.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "corridor": "en/tts/82311e15165e.m4a",
    "each": "en/tts/f3aeab8aecc3.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
    "friend": "en/tts/9f910d787bd4.m4a",
+   "friends": "en/tts/791455aa44a3.m4a",
+   "gate": "en/tts/45ead371678c.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "greet": "en/tts/e64d80e7fb3c.m4a",
    "greeted": "en/tts/7a156d1f672a.m4a",
+   "greeting": "en/tts/d7b5ca4c024f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "knights": "en/tts/299e583919b1.m4a",
+   "like": "en/tts/5d1abfa968c9.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
    "other": "en/tts/d0cb9e3894fe.m4a",
+   "politely": "en/tts/70d1620566be.m4a",
+   "rode": "en/tts/a77d44a258b4.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
+   "shy": "en/tts/78fc80909a53.m4a",
    "smile": "en/tts/08ce840a104a.m4a",
+   "station": "en/tts/7184c4cd65c6.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
-   "with": "en/tts/d8fb5a994a11.m4a"
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "yet": "en/tts/577067a7a594.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "saludarse": "es/tts/5ea210393a90.m4a",
@@ -650,18 +1523,83 @@
    "nos saludáramos": "es/tts/4241c54f2527.m4a",
    "os saludarais": "es/tts/26a44124d9d0.m4a",
    "se saludaran": "es/tts/ee7a1c6d91fd.m4a",
+   "Cuando llegué, mis amigos ya se habían saludado.": "es/tts/1d9845930875.m4a",
+   "Los dos caballeros se saludaron y se marcharon.": "es/tts/63a2ecbacdd8.m4a",
+   "Os saludabais cada mañana en la puerta.": "es/tts/a2cb2f2d5f52.m4a",
+   "Ayer nos saludamos en el colegio.": "es/tts/1260829ccfa5.m4a",
+   "¿Ya os habéis saludado?": "es/tts/994fc25317b8.m4a",
+   "Siempre nos saludamos con una sonrisa.": "es/tts/61c112021a5b.m4a",
+   "Ahora mismo se están saludando en el pasillo.": "es/tts/6569c328525a.m4a",
+   "Vais a saludaros en la estación.": "es/tts/67366fbafc07.m4a",
+   "Mañana se saludarán como viejos amigos.": "es/tts/f79da3d34626.m4a",
+   "Nos saludaríamos como viejos amigos.": "es/tts/92abcac2df78.m4a",
+   "Os habríais saludado, pero erais tímidos.": "es/tts/faafa44053c9.m4a",
+   "Quiero que os saludéis con educación.": "es/tts/eb8ed083f6b1.m4a",
+   "Me alegré de que te saludaras con Pedro.": "es/tts/4fdbef4b7272.m4a",
    "Al entrar, Marcos y su amigo se saludaron con una sonrisa.": "es/tts/9ce9479c017c.m4a",
+   "pedro": "es/tts/2068bbeb2823.m4a",
+   "saludaros": "es/tts/815174e1ad22.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
    "amigo": "es/tts/b9b30cb37992.m4a",
+   "amigos": "es/tts/e0f09ad5d0dc.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "caballeros": "es/tts/1128390ac8dc.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "colegio": "es/tts/c2798ad9ff6e.m4a",
+   "como": "es/tts/04fdf11d8ce6.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "educación": "es/tts/fd132606f8b3.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
    "entrar": "es/tts/1287aa022779.m4a",
+   "erais": "es/tts/430b2df68eb9.m4a",
+   "estación": "es/tts/c9623af15779.m4a",
+   "están": "es/tts/52fc73446979.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habéis": "es/tts/602576a01096.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llegué": "es/tts/cc9d54161565.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "marcharon": "es/tts/b565833e0e9c.m4a",
    "marcos": "es/tts/2d1961aae25c.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "pasillo": "es/tts/8937cadcfd5e.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "saludabais": "es/tts/c40cfe8c7e06.m4a",
+   "saludado": "es/tts/eaad635fa863.m4a",
+   "saludamos": "es/tts/80aeb81a378e.m4a",
+   "saludando": "es/tts/88fd1bf8bf4c.m4a",
+   "saludaras": "es/tts/6a585a6866ef.m4a",
    "saludaron": "es/tts/73ea633ad6f7.m4a",
+   "saludarán": "es/tts/2ce30514e093.m4a",
+   "saludaríamos": "es/tts/1618190fdbe6.m4a",
+   "saludéis": "es/tts/68248dad5da0.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
    "sonrisa": "es/tts/113df3dd9832.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "tímidos": "es/tts/02ec7dfd8c38.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "vais": "es/tts/45afd6dcf7d6.m4a",
+   "viejos": "es/tts/3302e32924c7.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "se saluer": "fr/tts/3cb8112da97b.m4a",
@@ -730,7 +1668,90 @@
    "se soit salué(e)": "fr/tts/9257da6dcc59.m4a",
    "nous soyons salué(e)s": "fr/tts/7eab58093354.m4a",
    "vous soyez salué(e)(s)": "fr/tts/efcbd9dfc3ad.m4a",
-   "se soient salué(e)s": "fr/tts/dd6042324761.m4a"
+   "se soient salué(e)s": "fr/tts/dd6042324761.m4a",
+   "Quand je suis arrivé, mes amis s'étaient déjà salués.": "fr/tts/481fbe0929ec.m4a",
+   "Les deux chevaliers se saluèrent et s'en allèrent.": "fr/tts/6df47d167bc9.m4a",
+   "Vous vous saluiez chaque matin au portail.": "fr/tts/8a718dd93ef1.m4a",
+   "Hier nous nous sommes salués au collège.": "fr/tts/395f46dcfa40.m4a",
+   "Vous êtes-vous déjà salués ?": "fr/tts/6b027ce3e8f2.m4a",
+   "Nous nous saluons toujours avec un sourire.": "fr/tts/c03d7eb5ab49.m4a",
+   "Ils sont en train de se saluer dans le couloir.": "fr/tts/9ace77bfc754.m4a",
+   "Vous allez vous saluer à la gare.": "fr/tts/16f59d1aedbe.m4a",
+   "Demain ils se salueront comme de vieux amis.": "fr/tts/ef715a7ee9ef.m4a",
+   "Nous nous saluerions comme de vieux amis.": "fr/tts/a9dfe2710064.m4a",
+   "Vous vous seriez salués, mais vous étiez timides.": "fr/tts/8fd0595a6168.m4a",
+   "Je veux que vous vous saluiez poliment.": "fr/tts/d0903c43317b.m4a",
+   "J'étais content que tu te sois salué avec Pedro.": "fr/tts/dbdcda1e7211.m4a",
+   "En entrant, Marcos et son ami se sont salués avec un sourire.": "fr/tts/17ad3dc2bf4d.m4a",
+   "entrant": "fr/tts/4784be047bdd.m4a",
+   "pedro": "fr/tts/2d6108f2c9d9.m4a",
+   "salués": "fr/tts/0c7e8685fcb8.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "allèrent": "fr/tts/6fddd2dcbd60.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "chevaliers": "fr/tts/8ce5f6770f73.m4a",
+   "collège": "fr/tts/ff8474e93df7.m4a",
+   "comme": "fr/tts/cacc9047598f.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "couloir": "fr/tts/848f95d5051d.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "marcos": "fr/tts/49abac4080b0.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "poliment": "fr/tts/c4819a4640c0.m4a",
+   "portail": "fr/tts/22d1ebf4aee1.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'en": "fr/tts/1bcee8ff9744.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
+   "saluer": "fr/tts/38e67f201822.m4a",
+   "saluerions": "fr/tts/494e7e1903e6.m4a",
+   "salueront": "fr/tts/6d1072bd0a23.m4a",
+   "saluiez": "fr/tts/9e53ace388cd.m4a",
+   "saluons": "fr/tts/62d37c0adca6.m4a",
+   "saluèrent": "fr/tts/9e90a6f55e2c.m4a",
+   "salué": "fr/tts/b3bbd469c113.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "seriez": "fr/tts/452390de61a9.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sont": "fr/tts/e93474af4de4.m4a",
+   "sourire": "fr/tts/92c20d5fea95.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "timides": "fr/tts/5fe965127c29.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étiez": "fr/tts/2bd088490269.m4a",
+   "êtes-vous": "fr/tts/7e32d87cc1af.m4a"
   }
  }
 }

@@ -411,16 +411,16 @@
  },
  "examples": {
   "PQP": {
-   "pl": "Niepotrzebnie się spieszyłem, sklep był zamknięty.",
-   "en": "I had hurried for nothing, the shop was closed.",
-   "es": "Me había dado prisa para nada, la tienda estaba cerrada.",
-   "fr": "Je m'étais dépêché pour rien, le magasin était fermé."
+   "pl": "Niepotrzebnie się spieszyłem, bo sklep był zamknięty.",
+   "en": "I had hurried for nothing because the shop was closed.",
+   "es": "Me había dado prisa para nada porque la tienda estaba cerrada.",
+   "fr": "Je m'étais dépêché pour rien car le magasin était fermé."
   },
   "LIT": {
    "pl": "Rycerz pospieszył do zamku.",
    "en": "The knight hurried to the castle.",
-   "es": "El caballero se dio prisa hacia el castillo.",
-   "fr": "Le chevalier se dépêcha vers le château."
+   "es": "El caballero se dio prisa para llegar al castillo.",
+   "fr": "Le chevalier se dépêcha d'aller au château."
   },
   "IMPF": {
    "pl": "Spieszyli się na pociąg, gdy zaczęło padać.",
@@ -495,8 +495,8 @@
     {
      "pl": "Rycerz pospieszył do zamku.",
      "en": "The knight hurried to the castle.",
-     "es": "El caballero se dio prisa hacia el castillo.",
-     "fr": "Le chevalier se dépêcha vers le château."
+     "es": "El caballero se dio prisa para llegar al castillo.",
+     "fr": "Le chevalier se dépêcha d'aller au château."
     }
    ],
    "PRES": [
@@ -519,8 +519,8 @@
     {
      "pl": "Rycerz pospieszył do zamku.",
      "en": "The knight hurried to the castle.",
-     "es": "El caballero se dio prisa hacia el castillo.",
-     "fr": "Le chevalier se dépêcha vers le château."
+     "es": "El caballero se dio prisa para llegar al castillo.",
+     "fr": "Le chevalier se dépêcha d'aller au château."
     },
     {
      "es": "Los chicos se dieron prisa y cubrieron las plantas con macetas viejas.",
@@ -568,9 +568,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "always": {
     "pl": "zawsze",
@@ -578,17 +578,17 @@
     "fr": "toujours"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
    },
@@ -603,19 +603,19 @@
     "fr": "château"
    },
    "catch": {
-    "pl": "złapać",
-    "es": "coger, atrapar",
-    "fr": "attraper"
+    "pl": "łapać, złapać, zdążyć",
+    "es": "coger, atrapar, capturar",
+    "fr": "attraper, capturer"
    },
    "clock": {
-    "pl": "zegar",
+    "pl": "zegar, budzik",
     "es": "reloj",
-    "fr": "l'horloge"
+    "fr": "horloge, réveil"
    },
    "closed": {
     "pl": "zamknięty",
-    "es": "cerró",
-    "fr": "a fermé"
+    "es": "cerrado",
+    "fr": "fermé"
    },
    "film": {
     "pl": "film",
@@ -623,39 +623,39 @@
     "fr": "film"
    },
    "finish": {
-    "pl": "skończyć",
-    "es": "terminar",
-    "fr": "finir"
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar",
+    "fr": "finir, terminer"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -664,33 +664,38 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "hungry": {
     "pl": "głodny",
-    "es": "hambriento",
-    "fr": "affamé"
+    "es": "hambriento, con hambre",
+    "fr": "affamé, avoir faim"
    },
    "hurried": {
-    "pl": "pospieszył",
-    "es": "se apresuró",
-    "fr": "se hâta, rentra vite"
+    "pl": "spieszyć się",
+    "es": "darse prisa",
+    "fr": "se dépêcher"
    },
    "hurries": {
-    "pl": "spieszy się",
-    "es": "se da prisa",
-    "fr": "se dépêche (se dépêcher)"
+    "pl": "spieszyć się",
+    "es": "darse prisa",
+    "fr": "se dépêcher"
    },
    "hurry": {
-    "pl": "pośpiechu",
-    "es": "prisa (sin prisa)",
-    "fr": "se hâter"
+    "pl": "spieszyć się",
+    "es": "darse prisa",
+    "fr": "se dépêcher"
+   },
+   "hurrying": {
+    "pl": "spieszyć się",
+    "es": "darse prisa",
+    "fr": "se dépêcher"
    },
    "i": {
     "pl": "ja",
@@ -698,47 +703,52 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "lesson": {
     "pl": "lekcja",
-    "es": "lección",
-    "fr": "leçon"
+    "es": "lección, clase",
+    "fr": "leçon, cours"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "morning": {
-    "pl": "rano",
+    "pl": "rano, poranek",
     "es": "mañana",
     "fr": "matin"
    },
@@ -758,7 +768,7 @@
     "fr": "pluie"
    },
    "see": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "es": "ver",
     "fr": "voir"
    },
@@ -770,40 +780,40 @@
    "shop": {
     "pl": "sklep",
     "es": "tienda",
-    "fr": "magasin"
+    "fr": "boutique, magasin"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -813,9 +823,9 @@
     "fr": "train"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -823,9 +833,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -833,46 +843,50 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
    },
    "autobús": {
     "pl": "autobus",
-    "fr": "bus"
+    "fr": "bus, autobus"
    },
    "caballero": {
-    "pl": "dżentelmen",
-    "fr": "gentleman"
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
    },
    "casa": {
     "pl": "dom",
@@ -887,167 +901,203 @@
     "fr": "fermée"
    },
    "chicos": {
-    "pl": "chłopcy",
-    "fr": "garçons"
+    "pl": "chłopcy, dzieci",
+    "fr": "garçons, enfants"
    },
    "coger": {
-    "pl": "złapać",
-    "fr": "attraper"
+    "pl": "łapać, brać",
+    "fr": "attraper, prendre"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cubrieron": {
     "pl": "przykryli",
     "fr": "ont couvert"
    },
    "da": {
-    "pl": "daje",
-    "fr": "donne"
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "daban": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
    },
    "dado": {
-    "pl": "podano (po habían)",
-    "fr": "donnée (après habían)"
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
    },
    "dando": {
-    "pl": "dając",
-    "fr": "en donnant"
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "darnos": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "darás": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "daríais": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "dieras": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
    "dieron": {
-    "pl": "nadali (dać)",
-    "fr": "ont donné (dar)"
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
    },
    "dio": {
-    "pl": "dał",
-    "fr": "a donné"
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "diste": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "doy": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
+   },
+   "dé": {
+    "pl": "spieszyć się (darse prisa)",
+    "fr": "se dépêcher (darse prisa)"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "empezara": {
-    "pl": "empezar – zaczął się (tryb łączący)",
-    "fr": "empezar – commence (subjonctif)"
+    "pl": "zaczynać, zaczynać się",
+    "fr": "commencer"
    },
    "empezó": {
-    "pl": "zaczęła",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estaba": {
-    "pl": "była",
-    "fr": "était"
+    "pl": "być",
+    "fr": "être"
    },
    "estamos": {
-    "pl": "jesteśmy (estar)",
-    "fr": "nous sommes (estar)"
+    "pl": "być (my)",
+    "fr": "être (nous)"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habrían": {
-    "pl": "by się (habrían reencontrado)",
-    "fr": "ne se seraient (habrían reencontrado)"
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
-   },
-   "hacia": {
-    "pl": "w kierunku",
-    "fr": "vers"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hambre": {
-    "pl": "głód",
+    "pl": "głód, głód (odczuwać)",
     "fr": "faim"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubieran": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "ir": {
-    "pl": "iść",
+    "pl": "iść, jechać",
     "fr": "aller"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "lección": {
-    "pl": "lekcję",
+    "pl": "lekcja",
     "fr": "leçon"
+   },
+   "llegar": {
+    "pl": "przyjeżdżać, przychodzić",
+    "fr": "arriver"
    },
    "llover": {
     "pl": "padać (o deszczu)",
     "fr": "pleuvoir"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "macetas": {
     "pl": "doniczki",
     "fr": "pots de fleurs"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mucha": {
-    "pl": "dużo",
-    "fr": "beaucoup de"
+    "pl": "dużo, wiele",
+    "fr": "beaucoup (mucho)"
    },
    "nada": {
     "pl": "nic",
     "fr": "rien"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "película": {
@@ -1059,35 +1109,35 @@
     "fr": "plantes"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "porque": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "fr": "parce que"
    },
    "prisa": {
     "pl": "pośpiech",
-    "fr": "hâte"
+    "fr": "hâte, dépêche"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "reloj": {
-    "pl": "zegarek",
-    "fr": "montre"
+    "pl": "zegar, zegarek",
+    "fr": "horloge, montre"
    },
    "sabido": {
-    "pl": "wiedział (haber sabido)",
-    "fr": "su (participe passé)"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siempre": {
@@ -1095,137 +1145,181 @@
     "fr": "toujours"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "terminar": {
-    "pl": "skończyć",
-    "fr": "terminer"
+    "pl": "kończyć, kończyć się",
+    "fr": "finir, terminer"
    },
    "tienda": {
-    "pl": "sklep",
-    "fr": "magasin"
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
    },
    "tiene": {
-    "pl": "ma",
-    "fr": "a"
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tren": {
     "pl": "pociąg",
     "fr": "train"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "veas": {
+    "pl": "widzieć, zobaczyć",
+    "fr": "voir"
    },
    "viejas": {
     "pl": "stare",
     "fr": "vieilles"
    },
    "volver": {
-    "pl": "wrócić",
-    "fr": "revenir"
+    "pl": "wracać, wrócić",
+    "fr": "revenir, rentrer"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "aller": {
-    "pl": "pójść",
+    "pl": "iść, jechać",
     "es": "ir"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "attraper": {
-    "pl": "złapać",
-    "es": "coger / atrapar"
+    "pl": "łapać, złapać",
+    "es": "atrapar, coger"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avaient": {
-    "pl": "mieli (avoir)",
-    "es": "habían (auxiliar)"
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
    },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
    },
    "bus": {
     "pl": "autobus",
-    "es": "autobús"
+    "es": "autobús, bus"
+   },
+   "car": {
+    "pl": "ponieważ, bo",
+    "es": "porque, pues"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
    },
    "château": {
     "pl": "zamek",
     "es": "castillo"
    },
    "commencé": {
-    "pl": "zaczął",
-    "es": "empezado"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
    },
    "commençait": {
-    "pl": "zaczynała się",
-    "es": "empezaba"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
    },
    "content": {
     "pl": "zadowolony",
     "es": "contento"
    },
+   "d'aller": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
+   "dépêcha": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêchaient": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
    "dépêche": {
-    "pl": "se dépêcher – spieszyć się",
-    "es": "se dépêcher – darse prisa"
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêcher": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêcheras": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêcheriez": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêchons": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
+   },
+   "dépêché": {
+    "pl": "spieszyć się",
+    "es": "darse prisa"
    },
    "dépêchés": {
-    "pl": "se dépêcher – pośpieszyli się",
-    "es": "se dépêcher – darse prisa"
+    "pl": "spieszyć się",
+    "es": "darse prisa"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "fermé": {
-    "pl": "zamknęła się (fermer)",
+    "pl": "zamknięty",
     "es": "cerrado"
    },
    "film": {
@@ -1233,8 +1327,8 @@
     "es": "película"
    },
    "finir": {
-    "pl": "kończyć",
-    "es": "terminar"
+    "pl": "kończyć, skończyć",
+    "es": "terminar, acabar"
    },
    "il": {
     "pl": "on",
@@ -1245,7 +1339,7 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "je": {
@@ -1257,12 +1351,16 @@
     "es": "el reloj"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "leçon": {
-    "pl": "lekcja",
+    "pl": "lekcja, nauka",
     "es": "lección"
+   },
+   "m'étais": {
+    "pl": "mieć (ja, czas zapr.)",
+    "es": "haber (yo)"
    },
    "magasin": {
     "pl": "sklep",
@@ -1273,24 +1371,24 @@
     "es": "ahora"
    },
    "matin": {
-    "pl": "ranek",
+    "pl": "ranek, poranek",
     "es": "mañana"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "pleuvoir": {
-    "pl": "padać (deszcz)",
+    "pl": "padać (o deszczu)",
     "es": "llover"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "prendre": {
     "pl": "brać, wziąć",
@@ -1305,84 +1403,92 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rentrer": {
-    "pl": "wracać",
-    "es": "volver"
+    "pl": "wracać, wrócić (do domu)",
+    "es": "volver, regresar (a casa)"
    },
    "rien": {
     "pl": "nic",
     "es": "nada"
    },
    "s'est": {
-    "pl": "się (czasownik zwrotny)",
-    "es": "se (verbo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "s'ils": {
-    "pl": "gdyby oni",
-    "es": "si ellos (hubieran)"
+    "pl": "jeśli oni",
+    "es": "si ellos"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
    "seraient": {
-    "pl": "byłyby (tryb warunkowy)",
-    "es": "serían (condicional)"
+    "pl": "być (tryb warunkowy)",
+    "es": "ser (condicional)"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
    },
    "su": {
-    "pl": "wiedział (savoir, imiesłów)",
-    "es": "sabido (savoir, participio)"
+    "pl": "wiedzieć, znać",
+    "es": "saber"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "t'es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "te": {
-    "pl": "się",
+    "pl": "cię, tobie",
     "es": "te"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
-   "vers": {
-    "pl": "w stronę",
-    "es": "hacia"
+   "verras": {
+    "pl": "widzieć, zobaczyć (ty zobaczysz)",
+    "es": "ver (tú verás)"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -1406,30 +1512,7 @@
    "am hurrying": "en/tts/8c01e79449a8.m4a",
    "are hurrying": "en/tts/60e5b6946cb2.m4a",
    "is hurrying": "en/tts/2410f8a18a6a.m4a",
-   "She hurries to finish her lesson.": "en/tts/184043172c1a.m4a",
-   "She hurries, because she is hungry.": "en/tts/e6c8907fa8a7.m4a",
-   "always": "en/tts/9aa7fcfda39c.m4a",
-   "am": "en/tts/0404d55093fd.m4a",
-   "because": "en/tts/436652023fd7.m4a",
-   "bus": "en/tts/e8b8ca702ac7.m4a",
-   "castle": "en/tts/4d0c63878619.m4a",
-   "catch": "en/tts/bfdd86647d13.m4a",
-   "clock": "en/tts/90b7afcfc06c.m4a",
-   "closed": "en/tts/9d0ce6d38dcf.m4a",
-   "film": "en/tts/03ae1164025b.m4a",
-   "has": "en/tts/16d721f3adc9.m4a",
-   "hungry": "en/tts/e2b330d70e38.m4a",
-   "important": "en/tts/afeece58ebc5.m4a",
-   "known": "en/tts/db0c2321afdb.m4a",
-   "lesson": "en/tts/67026d91d9c9.m4a",
-   "lot": "en/tts/11f1060eabb1.m4a",
-   "nothing": "en/tts/3e19b761cdc5.m4a",
-   "now": "en/tts/ea12061777e4.m4a",
-   "see": "en/tts/511f13099776.m4a",
-   "shop": "en/tts/b2d853748d65.m4a",
-   "this": "en/tts/840f6c8390fb.m4a",
-   "train": "en/tts/2b8eedfeb212.m4a",
-   "I had hurried for nothing, the shop was closed.": "en/tts/4dc9af6e077d.m4a",
+   "I had hurried for nothing because the shop was closed.": "en/tts/6bc6af2b893d.m4a",
    "The knight hurried to the castle.": "en/tts/34b308747b49.m4a",
    "They were hurrying to the train when it started to rain.": "en/tts/c583296d709d.m4a",
    "You hurried to work this morning.": "en/tts/ed769e77cc55.m4a",
@@ -1442,8 +1525,32 @@
    "They would have hurried if they had known.": "en/tts/2beb54147a17.m4a",
    "It is important for her to hurry.": "en/tts/fa918421f327.m4a",
    "I am glad that you hurried.": "en/tts/206c9ace9b7e.m4a",
+   "She hurries to finish her lesson.": "en/tts/184043172c1a.m4a",
+   "She hurries, because she is hungry.": "en/tts/e6c8907fa8a7.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "because": "en/tts/436652023fd7.m4a",
+   "bus": "en/tts/e8b8ca702ac7.m4a",
+   "castle": "en/tts/4d0c63878619.m4a",
+   "catch": "en/tts/bfdd86647d13.m4a",
+   "clock": "en/tts/90b7afcfc06c.m4a",
+   "closed": "en/tts/9d0ce6d38dcf.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "hungry": "en/tts/e2b330d70e38.m4a",
+   "hurrying": "en/tts/cd5bebd0e116.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "nothing": "en/tts/3e19b761cdc5.m4a",
+   "see": "en/tts/511f13099776.m4a",
+   "shop": "en/tts/b2d853748d65.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "train": "en/tts/2b8eedfeb212.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "film": "en/tts/03ae1164025b.m4a",
    "finish": "en/tts/52dd4534bd37.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
    "glad": "en/tts/d7882e32f52e.m4a",
@@ -1459,6 +1566,7 @@
    "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "morning": "en/tts/6d2622c7d919.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "rain": "en/tts/6cb7c4849a8c.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "started": "en/tts/b97c192dbdc5.m4a",
@@ -1550,55 +1658,8 @@
    "nos diéramos prisa": "es/tts/52fef21d9238.m4a",
    "os dierais prisa": "es/tts/95145ad1e7a8.m4a",
    "se dieran prisa": "es/tts/97f0cd481429.m4a",
-   "Los chicos se dieron prisa y cubrieron las plantas con macetas viejas.": "es/tts/e91746c1b6af.m4a",
-   "Ella se da prisa, porque tiene hambre.": "es/tts/14aa4ad09a60.m4a",
-   "Ella se da prisa por terminar su lección.": "es/tts/0d73e1fca430.m4a",
-   "ahora": "es/tts/b1cba20279d7.m4a",
-   "al": "es/tts/44aa61196e17.m4a",
-   "autobús": "es/tts/2cc916966cb0.m4a",
-   "caballero": "es/tts/63511a48e79a.m4a",
-   "castillo": "es/tts/6610151a5410.m4a",
-   "cerrada": "es/tts/f391e231f654.m4a",
-   "chicos": "es/tts/e31fafb5ad65.m4a",
-   "coger": "es/tts/2a89922bbd04.m4a",
-   "cubrieron": "es/tts/7c5fe4d656ec.m4a",
-   "da": "es/tts/bba2dbd5f8f8.m4a",
-   "dado": "es/tts/8f4c46b82f0e.m4a",
-   "dando": "es/tts/697f5207812f.m4a",
-   "dieron": "es/tts/4eb1828853d0.m4a",
-   "dio": "es/tts/5de266bca4c1.m4a",
-   "esta": "es/tts/86b4318dd689.m4a",
-   "estamos": "es/tts/8750ae59889c.m4a",
-   "ha": "es/tts/3a5e58840db0.m4a",
-   "habrían": "es/tts/64e2c75d44fd.m4a",
-   "hacia": "es/tts/6e717dfba5a6.m4a",
-   "hambre": "es/tts/abdd33135f8d.m4a",
-   "hubieran": "es/tts/c4ef2aadb0d8.m4a",
-   "importante": "es/tts/7b2dc8fd0ee4.m4a",
-   "ir": "es/tts/c6c51a90db0e.m4a",
-   "lección": "es/tts/e3a298b8e7a9.m4a",
-   "lo": "es/tts/a03885567316.m4a",
-   "los": "es/tts/6ade7ad581fc.m4a",
-   "macetas": "es/tts/c2b48924c9c7.m4a",
-   "mucha": "es/tts/57f924b2b662.m4a",
-   "nada": "es/tts/07acdd2a923e.m4a",
-   "nos": "es/tts/8122a3b51e04.m4a",
-   "para": "es/tts/95891f770908.m4a",
-   "película": "es/tts/7f6ccb1c2fce.m4a",
-   "plantas": "es/tts/a2b89055680c.m4a",
-   "prisa": "es/tts/92794fc459c2.m4a",
-   "reloj": "es/tts/54a7c92c1bb5.m4a",
-   "sabido": "es/tts/61141ad1a188.m4a",
-   "se": "es/tts/fafa7ecb9d06.m4a",
-   "siempre": "es/tts/aa77f334b779.m4a",
-   "te": "es/tts/c1cfda726d63.m4a",
-   "tienda": "es/tts/a19b1f5ebaec.m4a",
-   "tiene": "es/tts/82bccfd74f2c.m4a",
-   "tren": "es/tts/983bd14cae4d.m4a",
-   "viejas": "es/tts/5905ecd71535.m4a",
-   "volver": "es/tts/8000912ce045.m4a",
-   "Me había dado prisa para nada, la tienda estaba cerrada.": "es/tts/1e22468b818f.m4a",
-   "El caballero se dio prisa hacia el castillo.": "es/tts/7b9e2b30b42f.m4a",
+   "Me había dado prisa para nada porque la tienda estaba cerrada.": "es/tts/72557d25607e.m4a",
+   "El caballero se dio prisa para llegar al castillo.": "es/tts/bab1efe49049.m4a",
    "Se daban prisa para coger el tren cuando empezó a llover.": "es/tts/4b232b9a4f03.m4a",
    "Te diste prisa para ir al trabajo esta mañana.": "es/tts/17d5c284f5fd.m4a",
    "Él se ha dado mucha prisa hoy.": "es/tts/af252e608305.m4a",
@@ -1610,7 +1671,65 @@
    "Se habrían dado prisa si lo hubieran sabido.": "es/tts/cc63c9a32757.m4a",
    "Es importante que se dé prisa.": "es/tts/19ec47663aed.m4a",
    "Me alegré de que te dieras prisa.": "es/tts/4bbe50eef59d.m4a",
+   "Los chicos se dieron prisa y cubrieron las plantas con macetas viejas.": "es/tts/e91746c1b6af.m4a",
+   "Ella se da prisa, porque tiene hambre.": "es/tts/14aa4ad09a60.m4a",
+   "Ella se da prisa por terminar su lección.": "es/tts/0d73e1fca430.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "autobús": "es/tts/2cc916966cb0.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "castillo": "es/tts/6610151a5410.m4a",
+   "cerrada": "es/tts/f391e231f654.m4a",
+   "chicos": "es/tts/e31fafb5ad65.m4a",
+   "coger": "es/tts/2a89922bbd04.m4a",
+   "cubrieron": "es/tts/7c5fe4d656ec.m4a",
+   "da": "es/tts/bba2dbd5f8f8.m4a",
+   "daban": "es/tts/3b6035ecadd3.m4a",
+   "dado": "es/tts/8f4c46b82f0e.m4a",
+   "dando": "es/tts/697f5207812f.m4a",
+   "darnos": "es/tts/173a8a01a7fc.m4a",
+   "darás": "es/tts/06432bdb8c13.m4a",
+   "daríais": "es/tts/28e630617ad5.m4a",
+   "dieras": "es/tts/151046996ef8.m4a",
+   "dieron": "es/tts/4eb1828853d0.m4a",
+   "dio": "es/tts/5de266bca4c1.m4a",
+   "diste": "es/tts/4a091900a848.m4a",
+   "doy": "es/tts/60e47e0b4a3e.m4a",
+   "dé": "es/tts/31991be89b75.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "hambre": "es/tts/abdd33135f8d.m4a",
+   "hubieran": "es/tts/c4ef2aadb0d8.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "ir": "es/tts/c6c51a90db0e.m4a",
+   "lección": "es/tts/e3a298b8e7a9.m4a",
+   "llegar": "es/tts/7228df891668.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "macetas": "es/tts/c2b48924c9c7.m4a",
+   "mucha": "es/tts/57f924b2b662.m4a",
+   "nada": "es/tts/07acdd2a923e.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "plantas": "es/tts/a2b89055680c.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "prisa": "es/tts/92794fc459c2.m4a",
+   "reloj": "es/tts/54a7c92c1bb5.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "tienda": "es/tts/a19b1f5ebaec.m4a",
+   "tiene": "es/tts/82bccfd74f2c.m4a",
+   "tren": "es/tts/983bd14cae4d.m4a",
+   "veas": "es/tts/31be4208a612.m4a",
+   "viejas": "es/tts/5905ecd71535.m4a",
+   "volver": "es/tts/8000912ce045.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
    "casa": "es/tts/36882712a721.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
@@ -1628,8 +1747,8 @@
    "llover": "es/tts/c1a8c0e1edf6.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
+   "película": "es/tts/7f6ccb1c2fce.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
-   "porque": "es/tts/06cb5908915f.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
@@ -1707,14 +1826,93 @@
    "nous soyons dépêché(e)s": "fr/tts/c2eb419a079f.m4a",
    "vous soyez dépêché(e)(s)": "fr/tts/f3c1c9c0ca83.m4a",
    "se soient dépêché(e)s": "fr/tts/0640ef577ddd.m4a",
+   "Je m'étais dépêché pour rien car le magasin était fermé.": "fr/tts/6cc32916da34.m4a",
+   "Le chevalier se dépêcha d'aller au château.": "fr/tts/0519e0af646b.m4a",
+   "Ils se dépêchaient pour prendre le train quand il a commencé à pleuvoir.": "fr/tts/4744c3e0108e.m4a",
+   "Tu t'es dépêché pour aller au travail ce matin.": "fr/tts/dfbc5039efd3.m4a",
+   "Il s'est beaucoup dépêché aujourd'hui.": "fr/tts/409448646058.m4a",
+   "Je me dépêche toujours le matin.": "fr/tts/2aa49cbc1b7a.m4a",
+   "Nous nous dépêchons pour attraper le bus.": "fr/tts/012a82307703.m4a",
+   "Nous allons nous dépêcher de rentrer.": "fr/tts/1806228567f4.m4a",
+   "Tu te dépêcheras quand tu verras l'horloge.": "fr/tts/d71068e5b7dc.m4a",
+   "Est-ce que vous vous dépêcheriez si le film commençait maintenant ?": "fr/tts/68db28b477ff.m4a",
+   "Ils se seraient dépêchés s'ils avaient su.": "fr/tts/8c69cf82841a.m4a",
+   "Il est important qu'elle se dépêche.": "fr/tts/ced0a1e43d86.m4a",
+   "Je suis content que tu te sois dépêché.": "fr/tts/538b82367576.m4a",
    "Elle se dépêche de finir sa leçon.": "fr/tts/1e5e63141e3b.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
+   "aller": "fr/tts/68bf78341818.m4a",
+   "attraper": "fr/tts/e7d457c231ed.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "car": "fr/tts/f54f191431f7.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
+   "d'aller": "fr/tts/dd4d0b2624e2.m4a",
+   "dépêcha": "fr/tts/3890681b6b4b.m4a",
+   "dépêchaient": "fr/tts/9ecbfb673500.m4a",
    "dépêche": "fr/tts/e43656234765.m4a",
-   "elle": "fr/tts/5509106d53a7.m4a",
-   "finir": "fr/tts/75067bae49cb.m4a",
+   "dépêcher": "fr/tts/b2928fe3d7e4.m4a",
+   "dépêcheras": "fr/tts/2173eb6e590c.m4a",
+   "dépêcheriez": "fr/tts/5fda1c42952e.m4a",
+   "dépêchons": "fr/tts/a0457e4a713c.m4a",
+   "dépêché": "fr/tts/630b315d46f5.m4a",
+   "dépêchés": "fr/tts/900792622cec.m4a",
+   "fermé": "fr/tts/93c9062067d9.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "l'horloge": "fr/tts/cd60897d226c.m4a",
    "leçon": "fr/tts/b5c340f821e2.m4a",
+   "m'étais": "fr/tts/9d26564a1a11.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
+   "prendre": "fr/tts/2088271eddf8.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "rentrer": "fr/tts/fec71f302ada.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "s'ils": "fr/tts/76b3f2a73071.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "seraient": "fr/tts/bd4e17491646.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "t'es": "fr/tts/e206f18d595e.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "verras": "fr/tts/f08199966a3f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "commençait": "fr/tts/55e2cd35bb4e.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "finir": "fr/tts/75067bae49cb.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
-   "se": "fr/tts/a8e570fbc8b1.m4a"
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

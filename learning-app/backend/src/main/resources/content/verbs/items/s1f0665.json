@@ -479,8 +479,14 @@
   "SUBJ": {
    "pl": "Mama chce, żebyś zabił komara w sypialni.",
    "en": "Mum wants you to kill the mosquito in the bedroom.",
-   "es": "Mamá quiere que mates al mosquito del dormitorio.",
-   "fr": "Maman veut que tu tues le moustique de la chambre."
+   "es": "Mamá quiere que mates al mosquito en el dormitorio.",
+   "fr": "Maman veut que tu tues le moustique dans la chambre."
+  },
+  "SUBJ2": {
+   "pl": "Wątpili, czy złodziej zabił strażnika.",
+   "en": "They doubted that the thief had killed the guard.",
+   "es": "Dudaban que el ladrón matara al guardia.",
+   "fr": "Ils doutaient que le voleur ait tué le gardien."
   }
  },
  "more": {
@@ -526,9 +532,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -541,39 +547,39 @@
     "fr": "toujours"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "bedroom": {
-    "pl": "sypialni",
-    "es": "dormitorio",
-    "fr": "chambre"
+    "pl": "sypialnia",
+    "es": "dormitorio, habitación",
+    "fr": "chambre à coucher, chambre"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "blow": {
-    "pl": "uderzenie",
+    "pl": "cios, uderzenie",
     "es": "golpe",
     "fr": "coup"
    },
    "by": {
-    "pl": "przez",
-    "es": "por",
-    "fr": "par"
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "cards": {
-    "pl": "karty (do gry)",
-    "es": "cartas (de juego)",
-    "fr": "cartes (à jouer)"
+    "pl": "karty",
+    "es": "cartas, naipes",
+    "fr": "cartes"
    },
    "cellar": {
     "pl": "piwnica",
@@ -585,8 +591,13 @@
     "es": "perro",
     "fr": "chien"
    },
+   "doubted": {
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
+   },
    "dragon": {
-    "pl": "smoka / smok",
+    "pl": "smok",
     "es": "dragón",
     "fr": "dragon"
    },
@@ -596,9 +607,9 @@
     "fr": "goutte"
    },
    "flies": {
-    "pl": "lata (puszcza latawiec)",
-    "es": "vuela (la cometa)",
-    "fr": "faire voler (un cerf-volant)"
+    "pl": "muchy",
+    "es": "moscas",
+    "fr": "mouches"
    },
    "fox": {
     "pl": "lis",
@@ -606,24 +617,29 @@
     "fr": "renard"
    },
    "game": {
-    "pl": "mecz",
-    "es": "partido",
-    "fr": "match"
+    "pl": "gra, zabawa",
+    "es": "juego, partido",
+    "fr": "jeu, match"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "guard": {
+    "pl": "strażnik, straż",
+    "es": "guardia, vigilante",
+    "fr": "gardien, garde"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "i": {
     "pl": "ja",
@@ -631,14 +647,24 @@
     "fr": "je"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "kill": {
+    "pl": "zabijać",
+    "es": "matar",
+    "fr": "tuer"
+   },
+   "killed": {
+    "pl": "zabijać",
+    "es": "matar",
+    "fr": "tuer"
    },
    "killing": {
-    "pl": "zabójstwo",
-    "es": "asesinato",
-    "fr": "meurtre"
+    "pl": "zabijać",
+    "es": "matar",
+    "fr": "tuer"
    },
    "king": {
     "pl": "król",
@@ -650,15 +676,25 @@
     "es": "cocina",
     "fr": "cuisine"
    },
+   "knight": {
+    "pl": "rycerz",
+    "es": "caballero",
+    "fr": "chevalier"
+   },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
+   },
+   "monsters": {
+    "pl": "potwory",
+    "es": "monstruos",
+    "fr": "monstres"
    },
    "mosquito": {
     "pl": "komar",
@@ -666,27 +702,27 @@
     "fr": "moustique"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "playing": {
-    "pl": "grę",
-    "es": "tocar",
-    "fr": "façon de jouer"
+    "pl": "grać, bawić się",
+    "es": "jugar",
+    "fr": "jouer"
    },
    "poison": {
-    "pl": "trucizna",
+    "pl": "trucizna, jad",
     "es": "veneno",
     "fr": "poison"
    },
@@ -697,58 +733,68 @@
    },
    "rat": {
     "pl": "szczur",
-    "es": "la rata",
+    "es": "rata",
     "fr": "rat"
    },
    "sheep": {
-    "pl": "owca",
-    "es": "oveja",
-    "fr": "mouton"
+    "pl": "owce",
+    "es": "ovejas",
+    "fr": "moutons"
    },
    "spider": {
     "pl": "pająk",
     "es": "araña",
     "fr": "araignée"
    },
+   "sword": {
+    "pl": "miecz",
+    "es": "espada",
+    "fr": "épée"
+   },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "thief": {
+    "pl": "złodziej",
+    "es": "ladrón",
+    "fr": "voleur"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wasp": {
     "pl": "osa",
@@ -761,9 +807,9 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -776,12 +822,12 @@
     "fr": "pourquoi"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
@@ -796,29 +842,29 @@
     "fr": "loup"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "araña": {
     "pl": "pająk",
@@ -830,11 +876,11 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "caballero": {
-    "pl": "dżentelmen",
-    "fr": "gentleman"
+    "pl": "rycerz, dżentelmen",
+    "fr": "chevalier, gentilhomme"
    },
    "cartas": {
     "pl": "listy",
@@ -845,55 +891,63 @@
     "fr": "cuisine"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "conejo": {
     "pl": "królik",
-    "fr": "le lapin"
+    "fr": "lapin"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
-   "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
-   },
    "dormitorio": {
-    "pl": "sypialni",
-    "fr": "chambre"
+    "pl": "sypialnia",
+    "fr": "chambre à coucher"
    },
    "dragón": {
     "pl": "smok",
     "fr": "dragon"
    },
+   "dudaban": {
+    "pl": "wątpić, mieć wątpliwości",
+    "fr": "douter"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entró": {
-    "pl": "wszedł",
-    "fr": "entra"
+    "pl": "wchodzić, wejść",
+    "fr": "entrer"
    },
    "esa": {
-    "pl": "ta",
-    "fr": "cette"
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "espada": {
+    "pl": "miecz",
+    "fr": "épée"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "golpe": {
-    "pl": "uderzenie",
+    "pl": "cios, uderzenie",
     "fr": "coup"
    },
    "gota": {
@@ -901,36 +955,48 @@
     "fr": "goutte"
    },
    "grande": {
-    "pl": "duży",
-    "fr": "grand"
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
+   },
+   "guardia": {
+    "pl": "strażnik, straż",
+    "fr": "gardien, garde"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "juego": {
-    "pl": "gra",
+    "pl": "gra, zabawa",
     "fr": "jeu"
    },
+   "jugando": {
+    "pl": "grać, bawić się (gerund)",
+    "fr": "jouer (gérondif)"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "ladrón": {
+    "pl": "złodziej",
+    "fr": "voleur"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "lobo": {
     "pl": "wilk",
@@ -940,41 +1006,89 @@
     "pl": "mama",
     "fr": "maman"
    },
+   "mataban": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "matado": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "matando": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "matar": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "matara": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "mataréis": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "mataría": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "mates": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "mato": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "mató": {
+    "pl": "zabijać",
+    "fr": "tuer"
+   },
+   "monstruos": {
+    "pl": "potwory",
+    "fr": "monstres"
+   },
+   "moscas": {
+    "pl": "muchy",
+    "fr": "mouches"
+   },
    "mosquito": {
     "pl": "komar",
     "fr": "moustique"
    },
    "oveja": {
     "pl": "owca",
-    "fr": "mouton"
+    "fr": "mouton, brebis"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "perro": {
     "pl": "pies",
     "fr": "chien"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "rata": {
     "pl": "szczur",
@@ -998,31 +1112,31 @@
    },
    "sótano": {
     "pl": "piwnica",
-    "fr": "cave"
+    "fr": "sous-sol, cave"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "van": {
-    "pl": "jadą, wyjeżdżają (ir)",
-    "fr": "vont (aller)"
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
    },
    "veneno": {
-    "pl": "trucizna",
-    "fr": "poison"
+    "pl": "trucizna, jad",
+    "fr": "poison, venin"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "zorro": {
     "pl": "lis",
@@ -1031,55 +1145,63 @@
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "araignée": {
     "pl": "pająk",
     "es": "araña"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "aux": {
-    "pl": "do (à + les)",
-    "es": "a los (à + les)"
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "cartes": {
-    "pl": "mapy",
-    "es": "mapas"
+    "pl": "karty",
+    "es": "cartas"
    },
    "cave": {
     "pl": "piwnica",
     "es": "sótano"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chambre": {
-    "pl": "pokój",
-    "es": "habitación"
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
+   },
+   "chevalier": {
+    "pl": "rycerz",
+    "es": "caballero"
    },
    "chien": {
     "pl": "pies",
     "es": "perro"
    },
    "coup": {
-    "pl": "uderzenie",
+    "pl": "cios, uderzenie, raz",
     "es": "golpe"
    },
    "cuisine": {
@@ -1087,24 +1209,28 @@
     "es": "cocina"
    },
    "d'un": {
-    "pl": "jakiegoś (de + un)",
-    "es": "de un (de + un)"
+    "pl": "jednego, z jednego",
+    "es": "de un"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "des": {
-    "pl": "rodzajnik nieokreślony l.mn.",
-    "es": "artículo indefinido plural"
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "doutaient": {
+    "pl": "wątpić",
+    "es": "dudar"
    },
    "dragon": {
     "pl": "smok",
@@ -1115,31 +1241,35 @@
     "es": "ya"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "entré": {
-    "pl": "wszedł",
-    "es": "entró"
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "gardien": {
+    "pl": "strażnik, dozorca",
+    "es": "guardián, vigilante"
    },
    "goutte": {
     "pl": "kropla",
     "es": "gota"
    },
    "gros": {
-    "pl": "duży",
-    "es": "gordo"
+    "pl": "duży, gruby",
+    "es": "grande, gordo"
    },
    "guêpe": {
     "pl": "osa",
     "es": "avispa"
    },
    "homme": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre"
    },
    "ils": {
@@ -1147,67 +1277,83 @@
     "es": "ellos"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "jeu": {
-    "pl": "gra",
+    "pl": "gra, zabawa",
     "es": "juego"
    },
+   "jouant": {
+    "pl": "grać, bawić się (forma -ant)",
+    "es": "jugando"
+   },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
+   "l'épée": {
+    "pl": "miecz",
+    "es": "la espada"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "lapin": {
     "pl": "królik",
     "es": "conejo"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "loup": {
     "pl": "wilk",
     "es": "lobo"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
+   },
+   "monstres": {
+    "pl": "potwory",
+    "es": "monstruos"
+   },
+   "mouches": {
+    "pl": "muchy",
+    "es": "moscas"
    },
    "moustique": {
     "pl": "komar",
     "es": "mosquito"
    },
    "mouton": {
-    "pl": "owca",
-    "es": "oveja"
+    "pl": "owca, baran",
+    "es": "oveja, carnero"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "poison": {
-    "pl": "trucizna",
+    "pl": "trucizna, jad",
     "es": "veneno"
    },
    "pourquoi": {
-    "pl": "dlaczego",
+    "pl": "dlaczego, po co",
     "es": "por qué"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "quand": {
@@ -1215,7 +1361,7 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rat": {
@@ -1223,8 +1369,8 @@
     "es": "rata"
    },
    "renard": {
-    "pl": "Renard (nazwisko)",
-    "es": "Renard (apellido)"
+    "pl": "lis",
+    "es": "zorro"
    },
    "roi": {
     "pl": "król",
@@ -1235,40 +1381,80 @@
     "es": "sin"
    },
    "seul": {
-    "pl": "sam",
+    "pl": "sam, samotny",
     "es": "solo"
    },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
+   "tua": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tuaient": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
    "tue": {
-    "pl": "ucichła (se taire – ucichnąć)",
-    "es": "calló (se taire – callarse)"
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tuer": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tuerait": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tuerez": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tues": {
+    "pl": "zabijać",
+    "es": "matar"
+   },
+   "tues-tu": {
+    "pl": "zabijać (ty)",
+    "es": "matar (tú)"
+   },
+   "tué": {
+    "pl": "zabijać",
+    "es": "matar"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "voleur": {
+    "pl": "złodziej",
+    "es": "ladrón"
+   },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    }
   }
  },
@@ -1292,22 +1478,6 @@
    "am killing": "en/tts/6246daec54f5.m4a",
    "are killing": "en/tts/7dadea377120.m4a",
    "is killing": "en/tts/070e0c7cd00e.m4a",
-   "bedroom": "en/tts/16aff6686970.m4a",
-   "cards": "en/tts/eee021899391.m4a",
-   "cellar": "en/tts/e417f2648cf9.m4a",
-   "dragon": "en/tts/999958351162.m4a",
-   "drop": "en/tts/877c273510e1.m4a",
-   "flies": "en/tts/47c8c8cdfedb.m4a",
-   "fox": "en/tts/121f968a1e39.m4a",
-   "killing": "en/tts/2b9e595f938c.m4a",
-   "mosquito": "en/tts/b30781cc7dc5.m4a",
-   "poison": "en/tts/69508eb337e8.m4a",
-   "rabbit": "en/tts/ebfe9dfac634.m4a",
-   "rat": "en/tts/041cc4a21198.m4a",
-   "sheep": "en/tts/3e61f0ed24c0.m4a",
-   "spider": "en/tts/d465928f2cde.m4a",
-   "wasp": "en/tts/6bbf377bed36.m4a",
-   "wolf": "en/tts/aae3c53769d2.m4a",
    "When the teacher came in, I had already killed the wasp.": "en/tts/badd8248450b.m4a",
    "The knight killed the dragon with one blow.": "en/tts/1a908abcb4a2.m4a",
    "They were killing time by playing cards.": "en/tts/cb8cf906545a.m4a",
@@ -1320,6 +1490,25 @@
    "One drop of this poison would kill a man.": "en/tts/1977e7703d5f.m4a",
    "Without the dog, the wolf would have killed the sheep.": "en/tts/cd83b1b883be.m4a",
    "Mum wants you to kill the mosquito in the bedroom.": "en/tts/f3cb72ac5401.m4a",
+   "They doubted that the thief had killed the guard.": "en/tts/1c4ad68afe8e.m4a",
+   "bedroom": "en/tts/16aff6686970.m4a",
+   "cards": "en/tts/eee021899391.m4a",
+   "cellar": "en/tts/e417f2648cf9.m4a",
+   "dragon": "en/tts/999958351162.m4a",
+   "drop": "en/tts/877c273510e1.m4a",
+   "flies": "en/tts/47c8c8cdfedb.m4a",
+   "fox": "en/tts/121f968a1e39.m4a",
+   "killing": "en/tts/2b9e595f938c.m4a",
+   "monsters": "en/tts/a87b3d31f6fb.m4a",
+   "mosquito": "en/tts/b30781cc7dc5.m4a",
+   "poison": "en/tts/69508eb337e8.m4a",
+   "rabbit": "en/tts/ebfe9dfac634.m4a",
+   "rat": "en/tts/041cc4a21198.m4a",
+   "sheep": "en/tts/3e61f0ed24c0.m4a",
+   "spider": "en/tts/d465928f2cde.m4a",
+   "thief": "en/tts/2a4111f63e0b.m4a",
+   "wasp": "en/tts/6bbf377bed36.m4a",
+   "wolf": "en/tts/aae3c53769d2.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "always": "en/tts/9aa7fcfda39c.m4a",
@@ -1329,20 +1518,24 @@
    "by": "en/tts/7d28336a5eff.m4a",
    "came": "en/tts/5a6ecdef4498.m4a",
    "dog": "en/tts/41b7899376f4.m4a",
+   "doubted": "en/tts/037f337be684.m4a",
    "game": "en/tts/f7b3cba58902.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
+   "guard": "en/tts/d17868faec8b.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
    "have": "en/tts/d34534463957.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
    "king": "en/tts/bcd10cd93ca0.m4a",
    "kitchen": "en/tts/a0708424217b.m4a",
+   "knight": "en/tts/5cf124a353b8.m4a",
    "last": "en/tts/e6f0e70b1eb3.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "of": "en/tts/9429daefc494.m4a",
    "one": "en/tts/773035adf4fd.m4a",
    "playing": "en/tts/c7022c34263f.m4a",
+   "sword": "en/tts/63ad7f3abbbb.m4a",
    "teacher": "en/tts/182b8706bd7d.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
@@ -1429,20 +1622,6 @@
    "matáramos": "es/tts/14935fd28e67.m4a",
    "matarais": "es/tts/c423f491fb7a.m4a",
    "mataran": "es/tts/d87c9f8aa940.m4a",
-   "araña": "es/tts/a9fb61623cb6.m4a",
-   "avispa": "es/tts/eb1546f33c64.m4a",
-   "conejo": "es/tts/977f52f8c4e2.m4a",
-   "dormitorio": "es/tts/5943becc0bc7.m4a",
-   "dragón": "es/tts/572a4fe6b34d.m4a",
-   "golpe": "es/tts/5457f085a596.m4a",
-   "gota": "es/tts/873850824abb.m4a",
-   "lobo": "es/tts/d637c76df35e.m4a",
-   "mosquito": "es/tts/0fa8e3dd19f1.m4a",
-   "oveja": "es/tts/f6cbc2e29136.m4a",
-   "rata": "es/tts/f2bddd978030.m4a",
-   "sótano": "es/tts/e61c8c497a47.m4a",
-   "veneno": "es/tts/b2755fb36007.m4a",
-   "zorro": "es/tts/50c178f4b716.m4a",
    "Cuando entró el profesor, ya había matado la avispa.": "es/tts/95286911d2f4.m4a",
    "El caballero mató al dragón de un solo golpe.": "es/tts/1a1ec4c64ce4.m4a",
    "Mataban el tiempo jugando a las cartas.": "es/tts/104d50eb5a1a.m4a",
@@ -1454,7 +1633,27 @@
    "En el juego, mataréis monstruos con la espada.": "es/tts/60f5fc45c71c.m4a",
    "Una gota de este veneno mataría a un hombre.": "es/tts/da058a9e30ef.m4a",
    "Sin el perro, el lobo habría matado a la oveja.": "es/tts/5110a2585e5a.m4a",
-   "Mamá quiere que mates al mosquito del dormitorio.": "es/tts/d8cd287cb00c.m4a",
+   "Mamá quiere que mates al mosquito en el dormitorio.": "es/tts/65f5b4b52588.m4a",
+   "Dudaban que el ladrón matara al guardia.": "es/tts/474c689ec79e.m4a",
+   "araña": "es/tts/a9fb61623cb6.m4a",
+   "avispa": "es/tts/eb1546f33c64.m4a",
+   "conejo": "es/tts/977f52f8c4e2.m4a",
+   "dormitorio": "es/tts/5943becc0bc7.m4a",
+   "dragón": "es/tts/572a4fe6b34d.m4a",
+   "dudaban": "es/tts/9ab712508f40.m4a",
+   "golpe": "es/tts/5457f085a596.m4a",
+   "gota": "es/tts/873850824abb.m4a",
+   "jugando": "es/tts/cd83d9db903e.m4a",
+   "lobo": "es/tts/d637c76df35e.m4a",
+   "matado": "es/tts/c36aaa33082b.m4a",
+   "matando": "es/tts/6d3704b03f4d.m4a",
+   "monstruos": "es/tts/aa02b78c1f25.m4a",
+   "moscas": "es/tts/d1c2a2ac674c.m4a",
+   "mosquito": "es/tts/0fa8e3dd19f1.m4a",
+   "rata": "es/tts/f2bddd978030.m4a",
+   "sótano": "es/tts/e61c8c497a47.m4a",
+   "veneno": "es/tts/b2755fb36007.m4a",
+   "zorro": "es/tts/50c178f4b716.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "año": "es/tts/ad359cef494b.m4a",
@@ -1464,21 +1663,25 @@
    "con": "es/tts/8b696e4cdcf8.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
-   "del": "es/tts/d57a7983d7a4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "entró": "es/tts/896fb7c9badb.m4a",
    "esa": "es/tts/5337f9227419.m4a",
+   "espada": "es/tts/928b57104885.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "guardia": "es/tts/c850437b1d4a.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
    "había": "es/tts/4c0b601de720.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
    "hombre": "es/tts/d2b561747d3b.m4a",
    "juego": "es/tts/6cba0c5102e2.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "ladrón": "es/tts/5e1aa2150064.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "mamá": "es/tts/6869434ed2d4.m4a",
+   "oveja": "es/tts/f6cbc2e29136.m4a",
    "pasado": "es/tts/a64853ce2d06.m4a",
    "perro": "es/tts/87ad436e72aa.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
@@ -1558,7 +1761,91 @@
    "ait tué": "fr/tts/17e2bc383c57.m4a",
    "ayons tué": "fr/tts/3315c5ca3cea.m4a",
    "ayez tué": "fr/tts/626b17adb0cc.m4a",
-   "aient tué": "fr/tts/6f6443a0dc49.m4a"
+   "aient tué": "fr/tts/6f6443a0dc49.m4a",
+   "Quand le professeur est entré, j'avais déjà tué la guêpe.": "fr/tts/1b3978364b81.m4a",
+   "Le chevalier tua le dragon d'un seul coup.": "fr/tts/55f4aa3a62f2.m4a",
+   "Ils tuaient le temps en jouant aux cartes.": "fr/tts/f155718b1e34.m4a",
+   "L'année dernière, un renard a tué un lapin.": "fr/tts/a09e7cfc2410.m4a",
+   "Nous avons tué un gros rat dans la cave.": "fr/tts/03fab114aafb.m4a",
+   "Je tue toujours les mouches dans la cuisine.": "fr/tts/f9f1384e3623.m4a",
+   "Pourquoi tues-tu cette araignée ?": "fr/tts/ac9001650d6e.m4a",
+   "Ils vont tuer le roi.": "fr/tts/36943909da31.m4a",
+   "Dans le jeu, vous tuerez des monstres avec l'épée.": "fr/tts/ea657006f01c.m4a",
+   "Une goutte de ce poison tuerait un homme.": "fr/tts/211ccb15608b.m4a",
+   "Sans le chien, le loup aurait tué le mouton.": "fr/tts/f8f72b628faf.m4a",
+   "Maman veut que tu tues le moustique dans la chambre.": "fr/tts/37bb6d857fea.m4a",
+   "Ils doutaient que le voleur ait tué le gardien.": "fr/tts/e146655717a4.m4a",
+   "araignée": "fr/tts/ad67f5645668.m4a",
+   "cave": "fr/tts/5f29957d2f27.m4a",
+   "coup": "fr/tts/f0ba49dde348.m4a",
+   "doutaient": "fr/tts/089345b16ef9.m4a",
+   "dragon": "fr/tts/6cb6da3824b7.m4a",
+   "goutte": "fr/tts/7329b1c5bc6f.m4a",
+   "gros": "fr/tts/9c2c0789a0b0.m4a",
+   "guêpe": "fr/tts/c06e46599903.m4a",
+   "jouant": "fr/tts/8a6ac52dc6ee.m4a",
+   "lapin": "fr/tts/5d22eeb5c98a.m4a",
+   "loup": "fr/tts/371b5422f775.m4a",
+   "monstres": "fr/tts/4250150558be.m4a",
+   "mouches": "fr/tts/9413719a52ed.m4a",
+   "moustique": "fr/tts/b9cdc1f553b7.m4a",
+   "mouton": "fr/tts/8816d3b499e0.m4a",
+   "poison": "fr/tts/c7783c606c93.m4a",
+   "rat": "fr/tts/fac568696933.m4a",
+   "renard": "fr/tts/c778c378a902.m4a",
+   "tues-tu": "fr/tts/832c6c35c826.m4a",
+   "tué": "fr/tts/6c344f45167b.m4a",
+   "voleur": "fr/tts/e5fb5ac6540c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "cartes": "fr/tts/64d9c1424c3d.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "chevalier": "fr/tts/9e4782cabf05.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "d'un": "fr/tts/b1802abc2106.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "entré": "fr/tts/967a029b95c2.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "gardien": "fr/tts/d41f0c827659.m4a",
+   "homme": "fr/tts/d0a2c22879c6.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jeu": "fr/tts/b2efcefc7293.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'épée": "fr/tts/5fda6b03e0e5.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "roi": "fr/tts/3d07d1392569.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "seul": "fr/tts/22be92c54102.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

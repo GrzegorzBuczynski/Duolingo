@@ -409,16 +409,931 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni zareagowali, zanim przyjechała policja.",
+   "en": "They had reacted before the police arrived.",
+   "es": "Habían reaccionado antes de que llegara la policía.",
+   "fr": "Ils avaient réagi avant que la police arrive."
+  },
+  "LIT": {
+   "pl": "Tłum zareagował wściekłością.",
+   "en": "The crowd reacted with fury.",
+   "es": "La multitud reaccionó con furia.",
+   "fr": "La foule réagit avec fureur."
+  },
+  "IMPF": {
+   "pl": "Reagowaliście zbyt wolno w tym ćwiczeniu.",
+   "en": "You were reacting too slowly in the exercise.",
+   "es": "Reaccionabais demasiado lento en el ejercicio.",
+   "fr": "Vous réagissiez trop lentement dans l'exercice."
+  },
+  "PAST": {
+   "pl": "Ty zareagowałeś spokojnie podczas burzy.",
+   "en": "You reacted calmly during the storm.",
+   "es": "Reaccionaste con calma durante la tormenta.",
+   "fr": "Tu as réagi calmement pendant la tempête."
+  },
+  "PERF": {
+   "pl": "My zareagowaliśmy dziś na każdy e-mail.",
+   "en": "We have reacted to every email today.",
+   "es": "Hemos reaccionado a cada correo electrónico hoy.",
+   "fr": "Nous avons réagi à chaque e-mail aujourd'hui."
+  },
+  "PRES": {
+   "pl": "On zawsze reaguje źle na krytykę.",
+   "en": "He always reacts badly to criticism.",
+   "es": "Siempre reacciona mal a las críticas.",
+   "fr": "Il réagit toujours mal aux critiques."
+  },
+  "CONT": {
+   "pl": "Chwila, właśnie reaguję na tę wiadomość.",
+   "en": "Wait, I am reacting to this message right now.",
+   "es": "Espera, estoy reaccionando a este mensaje ahora mismo.",
+   "fr": "Attends, je réagis à ce message en ce moment."
+  },
+  "NEAR": {
+   "pl": "Następnym razem zareaguję szybko.",
+   "en": "I am going to react quickly next time.",
+   "es": "Voy a reaccionar rápido la próxima vez.",
+   "fr": "Je vais réagir vite la prochaine fois."
+  },
+  "FUT": {
+   "pl": "Ty zareagujesz lepiej po odpoczynku.",
+   "en": "You will react better after some rest.",
+   "es": "Reaccionarás mejor después de descansar.",
+   "fr": "Tu réagiras mieux après un peu de repos."
+  },
+  "COND": {
+   "pl": "My zareagowalibyśmy tak samo.",
+   "en": "We would react the same way.",
+   "es": "Reaccionaríamos igual.",
+   "fr": "Nous réagirions de la même façon."
+  },
+  "COND2": {
+   "pl": "Oni zareagowaliby szybciej przy alarmie.",
+   "en": "They would have reacted faster with an alarm.",
+   "es": "Habrían reaccionado más rápido con una alarma.",
+   "fr": "Ils auraient réagi plus vite avec une alarme."
+  },
+  "SUBJ": {
+   "pl": "Zalecam, żebyście zareagowali spokojnie.",
+   "en": "I insist that you react calmly.",
+   "es": "Insisto en que reaccionéis con calma.",
+   "fr": "J'insiste pour que vous réagissiez calmement."
+  },
+  "SUBJ2": {
+   "pl": "Żałowałem, że ona tak zareagowała.",
+   "en": "I regretted that she had reacted that way.",
+   "es": "Lamentaba que ella reaccionara así.",
+   "fr": "Je regrettais qu'elle ait réagi ainsi."
+  }
+ },
  "more": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "PAST": [
+    {
+     "pl": "Tłum zareagował wściekłością.",
+     "en": "The crowd reacted with fury.",
+     "es": "La multitud reaccionó con furia.",
+     "fr": "La foule réagit avec fureur."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "pl": "Tłum zareagował wściekłością.",
+     "en": "The crowd reacted with fury.",
+     "es": "La multitud reaccionó con furia.",
+     "fr": "La foule réagit avec fureur."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "pl": "My zareagowaliśmy dziś na każdy e-mail.",
+     "en": "We have reacted to every email today.",
+     "es": "Hemos reaccionado a cada correo electrónico hoy.",
+     "fr": "Nous avons réagi à chaque e-mail aujourd'hui."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Chwila, właśnie reaguję na tę wiadomość.",
+     "en": "Wait, I am reacting to this message right now.",
+     "es": "Espera, estoy reaccionando a este mensaje ahora mismo.",
+     "fr": "Attends, je réagis à ce message en ce moment."
+    }
+   ]
+  }
  },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
+   },
+   "alarm": {
+    "pl": "budzik, alarm",
+    "es": "despertador, alarma",
+    "fr": "réveil, alarme"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "an": {
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "badly": {
+    "pl": "źle, źle się",
+    "es": "mal",
+    "fr": "mal"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "better": {
+    "pl": "lepszy, lepiej",
+    "es": "mejor",
+    "fr": "meilleur, mieux"
+   },
+   "calmly": {
+    "pl": "spokojnie",
+    "es": "con calma, tranquilamente",
+    "fr": "calmement, tranquillement"
+   },
+   "criticism": {
+    "pl": "krytyka",
+    "es": "crítica",
+    "fr": "critique"
+   },
+   "crowd": {
+    "pl": "tłum",
+    "es": "multitud",
+    "fr": "foule"
+   },
+   "during": {
+    "pl": "podczas, w trakcie",
+    "es": "durante",
+    "fr": "pendant"
+   },
+   "email": {
+    "pl": "e-mail",
+    "es": "correo electrónico",
+    "fr": "e-mail, courriel"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "exercise": {
+    "pl": "ćwiczenie, ćwiczyć",
+    "es": "ejercicio, hacer ejercicio",
+    "fr": "exercice, faire de l'exercice"
+   },
+   "faster": {
+    "pl": "szybciej",
+    "es": "más rápido, más deprisa",
+    "fr": "plus vite"
+   },
+   "fury": {
+    "pl": "furia, wściekłość",
+    "es": "furia, rabia",
+    "fr": "fureur, rage"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "insist": {
+    "pl": "nalegać, upierać się",
+    "es": "insistir",
+    "fr": "insister"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje",
+    "fr": "message"
+   },
+   "next": {
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "police": {
+    "pl": "policja",
+    "es": "policía",
+    "fr": "police"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "react": {
+    "pl": "reagować",
+    "es": "reaccionar",
+    "fr": "réagir"
+   },
+   "reacted": {
+    "pl": "reagować",
+    "es": "reaccionar",
+    "fr": "réagir"
+   },
+   "reacting": {
+    "pl": "reagować",
+    "es": "reaccionar",
+    "fr": "réagir"
+   },
+   "reacts": {
+    "pl": "reagować",
+    "es": "reaccionar",
+    "fr": "réagir"
+   },
+   "regretted": {
+    "pl": "żałować, pożałować",
+    "es": "lamentar, arrepentirse",
+    "fr": "regretter"
+   },
+   "rest": {
+    "pl": "odpoczywać, odpocząć",
+    "es": "descansar",
+    "fr": "se reposer"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "same": {
+    "pl": "ten sam, takie samo",
+    "es": "mismo, misma",
+    "fr": "même"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente, despacio",
+    "fr": "lentement"
+   },
+   "some": {
+    "pl": "trochę, kilka",
+    "es": "algo de, algunos",
+    "fr": "du, quelques"
+   },
+   "storm": {
+    "pl": "burza",
+    "es": "tormenta",
+    "fr": "orage"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "wait": {
+    "pl": "czekać",
+    "es": "esperar",
+    "fr": "attendre"
+   },
+   "way": {
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alarma": {
+    "pl": "alarm",
+    "fr": "alarme"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "calma": {
+    "pl": "spokój, opanowanie",
+    "fr": "calme"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "correo": {
+    "pl": "poczta, e-mail",
+    "fr": "courrier, courriel"
+   },
+   "críticas": {
+    "pl": "krytyki, recenzje",
+    "fr": "critiques"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
+   "demasiado": {
+    "pl": "zbyt, za bardzo",
+    "fr": "trop"
+   },
+   "descansar": {
+    "pl": "odpoczywać",
+    "fr": "se reposer"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
+   "ejercicio": {
+    "pl": "ćwiczenie, ćwiczenia",
+    "fr": "exercice"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "electrónico": {
+    "pl": "elektroniczny",
+    "fr": "électronique"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "espera": {
+    "pl": "czekać",
+    "fr": "attendre"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estoy": {
+    "pl": "być, znajdować się",
+    "fr": "être"
+   },
+   "furia": {
+    "pl": "furia, wściekłość",
+    "fr": "fureur, rage"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "igual": {
+    "pl": "taki sam, równy",
+    "fr": "égal, pareil"
+   },
+   "insisto": {
+    "pl": "nalegać, upierać się",
+    "fr": "insister"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "lamentaba": {
+    "pl": "żałować, ubolewać",
+    "fr": "regretter, déplorer"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "lento": {
+    "pl": "wolno, powoli",
+    "fr": "lentement"
+   },
+   "llegara": {
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
+   },
+   "mal": {
+    "pl": "zło, krzywda, źle",
+    "fr": "mal, tort"
+   },
+   "mejor": {
+    "pl": "lepszy, lepiej",
+    "fr": "meilleur, mieux"
+   },
+   "mensaje": {
+    "pl": "wiadomość, komunikat",
+    "fr": "message"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "multitud": {
+    "pl": "tłum",
+    "fr": "foule"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "policía": {
+    "pl": "policja",
+    "fr": "police"
+   },
+   "próxima": {
+    "pl": "następny, najbliższy",
+    "fr": "prochain, prochaine"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "reacciona": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionabais": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionado": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionando": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionar": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionara": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionarás": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionaríamos": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionaste": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionéis": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "reaccionó": {
+    "pl": "reagować",
+    "fr": "réagir"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "tormenta": {
+    "pl": "burza",
+    "fr": "orage"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vez": {
+    "pl": "raz, czas",
+    "fr": "fois, une fois"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   }
+  },
+  "fr": {
+   "ainsi": {
+    "pl": "tak, w ten sposób",
+    "es": "así"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "alarme": {
+    "pl": "alarm",
+    "es": "alarma"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "arrive": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "as": {
+    "pl": "mieć (ty)",
+    "es": "haber (tú)"
+   },
+   "attends": {
+    "pl": "czekać",
+    "es": "esperar"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "aux": {
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "calmement": {
+    "pl": "spokojnie",
+    "es": "con calma, tranquilamente"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "critiques": {
+    "pl": "krytykować",
+    "es": "criticar"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "e-mail": {
+    "pl": "e-mail",
+    "es": "correo electrónico"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "façon": {
+    "pl": "sposób, sposób (w pewien sposób)",
+    "es": "manera, forma"
+   },
+   "fois": {
+    "pl": "raz, czas",
+    "es": "vez"
+   },
+   "foule": {
+    "pl": "tłum",
+    "es": "multitud"
+   },
+   "fureur": {
+    "pl": "furia, wściekłość",
+    "es": "furia, rabia"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'insiste": {
+    "pl": "nalegać (ja)",
+    "es": "insistir (yo)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'exercice": {
+    "pl": "ćwiczenie",
+    "es": "el ejercicio"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "lentement": {
+    "pl": "powoli, wolno",
+    "es": "lentamente, despacio"
+   },
+   "mal": {
+    "pl": "zło, krzywda",
+    "es": "mal"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje"
+   },
+   "mieux": {
+    "pl": "lepiej",
+    "es": "mejor"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "même": {
+    "pl": "to samo, ten sam",
+    "es": "mismo"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "peu": {
+    "pl": "mało, trochę",
+    "es": "poco"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "police": {
+    "pl": "policja",
+    "es": "policía"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "prochaine": {
+    "pl": "przyszła, następna",
+    "es": "próxima, siguiente"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "regrettais": {
+    "pl": "żałować (przesz.)",
+    "es": "lamentar, arrepentirse"
+   },
+   "repos": {
+    "pl": "odpoczynek",
+    "es": "el descanso"
+   },
+   "réagi": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagir": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagiras": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagirions": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagis": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagissiez": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "réagit": {
+    "pl": "reagować",
+    "es": "reaccionar"
+   },
+   "tempête": {
+    "pl": "sztorm, burza",
+    "es": "la tormenta, tempestad"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -426,7 +1341,6 @@
    "had reacted": "en/tts/7c3750f8bb62.m4a",
    "have reacted": "en/tts/72599e954f45.m4a",
    "has reacted": "en/tts/6a050afc8d97.m4a",
-   "react": "en/tts/1a2612f650ad.m4a",
    "reacts": "en/tts/ebbc17650f98.m4a",
    "am going to react": "en/tts/a44f8ed87aa8.m4a",
    "are going to react": "en/tts/ce3adb5540de.m4a",
@@ -439,7 +1353,76 @@
    "am reacting": "en/tts/de0ede6e5e31.m4a",
    "are reacting": "en/tts/bf42d142a96d.m4a",
    "is reacting": "en/tts/a952c2a37d34.m4a",
-   "reacted": "en/tts/f7cfeb280138.m4a"
+   "They had reacted before the police arrived.": "en/tts/e0d25d58b8fb.m4a",
+   "The crowd reacted with fury.": "en/tts/46e784a5be40.m4a",
+   "You were reacting too slowly in the exercise.": "en/tts/fc32592a11c9.m4a",
+   "You reacted calmly during the storm.": "en/tts/8a85de75d5fc.m4a",
+   "We have reacted to every email today.": "en/tts/c66b99f03831.m4a",
+   "He always reacts badly to criticism.": "en/tts/2e89df5c8468.m4a",
+   "Wait, I am reacting to this message right now.": "en/tts/a7a62147751f.m4a",
+   "I am going to react quickly next time.": "en/tts/2cfa589d5e80.m4a",
+   "You will react better after some rest.": "en/tts/f021225458ae.m4a",
+   "We would react the same way.": "en/tts/4be2829951bf.m4a",
+   "They would have reacted faster with an alarm.": "en/tts/7988453b1912.m4a",
+   "I insist that you react calmly.": "en/tts/f7a075848fa8.m4a",
+   "I regretted that she had reacted that way.": "en/tts/42419b3b9244.m4a",
+   "criticism": "en/tts/fd59f5a0cc27.m4a",
+   "fury": "en/tts/c4489e4228e3.m4a",
+   "reacting": "en/tts/a2eb3c86e8e0.m4a",
+   "reacted": "en/tts/f7cfeb280138.m4a",
+   "react": "en/tts/1a2612f650ad.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "alarm": "en/tts/206260e00e42.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "badly": "en/tts/cf7e64e5bc58.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "calmly": "en/tts/5a4958329808.m4a",
+   "crowd": "en/tts/e260a0de23fe.m4a",
+   "during": "en/tts/ecfecf9585f7.m4a",
+   "email": "en/tts/c7981ba52c63.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "exercise": "en/tts/3793853c1f21.m4a",
+   "faster": "en/tts/d1f6ee4165d2.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "insist": "en/tts/d5ac0de75ae0.m4a",
+   "message": "en/tts/ee5c2d58ea05.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "police": "en/tts/e03a10a75d80.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "regretted": "en/tts/44d7ad155253.m4a",
+   "rest": "en/tts/f221f21e0fd3.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "same": "en/tts/de2c3e9eb565.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "slowly": "en/tts/958c8f9a043c.m4a",
+   "some": "en/tts/42100ca8fee0.m4a",
+   "storm": "en/tts/1a27ab3d40fe.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "wait": "en/tts/48c34e2d742e.m4a",
+   "way": "en/tts/0516218f1d3d.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "reaccionar": "es/tts/ddefbac04573.m4a",
@@ -487,7 +1470,6 @@
    "reaccionaremos": "es/tts/1fc34d2498ac.m4a",
    "reaccionaréis": "es/tts/531f341d82da.m4a",
    "reaccionarán": "es/tts/7a96e10305a4.m4a",
-   "reaccionaría": "es/tts/7ae748ecba05.m4a",
    "reaccionarías": "es/tts/00bed503eb3e.m4a",
    "reaccionaríamos": "es/tts/e1bfb163c32a.m4a",
    "reaccionaríais": "es/tts/de819bfe67c7.m4a",
@@ -507,7 +1489,73 @@
    "reaccionáramos": "es/tts/a8bd062f9d03.m4a",
    "reaccionarais": "es/tts/28604721589e.m4a",
    "reaccionaran": "es/tts/13430ad3f61c.m4a",
-   "reaccionaba": "es/tts/f2bc413b3cd5.m4a"
+   "Habían reaccionado antes de que llegara la policía.": "es/tts/b8d8703cb189.m4a",
+   "La multitud reaccionó con furia.": "es/tts/20a1ac8b81be.m4a",
+   "Reaccionabais demasiado lento en el ejercicio.": "es/tts/e033807762c4.m4a",
+   "Reaccionaste con calma durante la tormenta.": "es/tts/34209c7e1078.m4a",
+   "Hemos reaccionado a cada correo electrónico hoy.": "es/tts/199b5349e7b4.m4a",
+   "Siempre reacciona mal a las críticas.": "es/tts/33bed4920dfe.m4a",
+   "Espera, estoy reaccionando a este mensaje ahora mismo.": "es/tts/e21ea787ae70.m4a",
+   "Voy a reaccionar rápido la próxima vez.": "es/tts/f8f2587e77c1.m4a",
+   "Reaccionarás mejor después de descansar.": "es/tts/ba3b864ccea0.m4a",
+   "Reaccionaríamos igual.": "es/tts/301fda9bf740.m4a",
+   "Habrían reaccionado más rápido con una alarma.": "es/tts/0b56dafe540f.m4a",
+   "Insisto en que reaccionéis con calma.": "es/tts/4de5dce69762.m4a",
+   "Lamentaba que ella reaccionara así.": "es/tts/dbb3b5a81862.m4a",
+   "críticas": "es/tts/261d9feb42fa.m4a",
+   "furia": "es/tts/6773e628ccab.m4a",
+   "lento": "es/tts/bcbdd7b85ea7.m4a",
+   "reaccionando": "es/tts/af35a6502248.m4a",
+   "reaccionaba": "es/tts/f2bc413b3cd5.m4a",
+   "reaccionaría": "es/tts/7ae748ecba05.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alarma": "es/tts/0b944c0aa935.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "calma": "es/tts/64dda8d00a62.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "correo": "es/tts/6b68fc55ea7a.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "demasiado": "es/tts/038147ca23ae.m4a",
+   "descansar": "es/tts/2babd1c8f567.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "ejercicio": "es/tts/946a27af5f00.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "electrónico": "es/tts/fbc07598658a.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "espera": "es/tts/d0fe3b1ee3a7.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estoy": "es/tts/48b839d1eada.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "igual": "es/tts/461934365ea7.m4a",
+   "insisto": "es/tts/da3b2756852d.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lamentaba": "es/tts/ea71366b223e.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llegara": "es/tts/d6913bac1057.m4a",
+   "mal": "es/tts/87bfeac5c243.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "mensaje": "es/tts/f5ab6b5c1b74.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "multitud": "es/tts/364f360b6ea5.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "policía": "es/tts/4d4b7fbec6ed.m4a",
+   "próxima": "es/tts/95daf3855552.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "reaccionado": "es/tts/9372fa58b819.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "tormenta": "es/tts/70242275992d.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "voy": "es/tts/b07aea63923c.m4a"
   },
   "fr": {
    "réagir": "fr/tts/c77be47a11e7.m4a",
@@ -557,7 +1605,6 @@
    "réagirait": "fr/tts/b8ae1b27b32d.m4a",
    "réagirions": "fr/tts/e654a0d7f59b.m4a",
    "réagiriez": "fr/tts/42c6fbce13c9.m4a",
-   "réagiraient": "fr/tts/c265cc53d7e5.m4a",
    "aurais réagi": "fr/tts/7ce040068577.m4a",
    "aurait réagi": "fr/tts/3a40abea2cd1.m4a",
    "aurions réagi": "fr/tts/b364d1ac8ced.m4a",
@@ -570,7 +1617,81 @@
    "ait réagi": "fr/tts/1c2fe78b1ffa.m4a",
    "ayons réagi": "fr/tts/244a7bf44327.m4a",
    "ayez réagi": "fr/tts/306702784968.m4a",
-   "aient réagi": "fr/tts/5a899fcf18ca.m4a"
+   "aient réagi": "fr/tts/5a899fcf18ca.m4a",
+   "Ils avaient réagi avant que la police arrive.": "fr/tts/e4548a42d8e5.m4a",
+   "La foule réagit avec fureur.": "fr/tts/2ee6c18edc7b.m4a",
+   "Vous réagissiez trop lentement dans l'exercice.": "fr/tts/14594f2ea136.m4a",
+   "Tu as réagi calmement pendant la tempête.": "fr/tts/31be7c53bbf6.m4a",
+   "Nous avons réagi à chaque e-mail aujourd'hui.": "fr/tts/5e12361036cf.m4a",
+   "Il réagit toujours mal aux critiques.": "fr/tts/9b9a60a7e7a3.m4a",
+   "Attends, je réagis à ce message en ce moment.": "fr/tts/fa15bdf528f6.m4a",
+   "Je vais réagir vite la prochaine fois.": "fr/tts/148386911e02.m4a",
+   "Tu réagiras mieux après un peu de repos.": "fr/tts/bf0817377c2f.m4a",
+   "Nous réagirions de la même façon.": "fr/tts/c7f021139dd0.m4a",
+   "Ils auraient réagi plus vite avec une alarme.": "fr/tts/98cf3e245880.m4a",
+   "J'insiste pour que vous réagissiez calmement.": "fr/tts/a99f650e7ea7.m4a",
+   "Je regrettais qu'elle ait réagi ainsi.": "fr/tts/17998a0d3e09.m4a",
+   "fureur": "fr/tts/a6823495df28.m4a",
+   "j'insiste": "fr/tts/a9be06a5d304.m4a",
+   "réagiraient": "fr/tts/c265cc53d7e5.m4a",
+   "ainsi": "fr/tts/abde77ffb3b5.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "alarme": "fr/tts/1c06ae95566c.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "as": "fr/tts/ccdaa38bcb78.m4a",
+   "attends": "fr/tts/15b6342b5ec5.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "calmement": "fr/tts/b5401006e297.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "critiques": "fr/tts/76054aafc07d.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "e-mail": "fr/tts/760360268086.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "façon": "fr/tts/e0be45430313.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "foule": "fr/tts/dd9eea38cbee.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'exercice": "fr/tts/9db84b4aa8c5.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lentement": "fr/tts/e58b8065ff53.m4a",
+   "mal": "fr/tts/d97c5c4f1832.m4a",
+   "message": "fr/tts/e37dc2977c5f.m4a",
+   "mieux": "fr/tts/d0252b877f40.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "même": "fr/tts/0acb18f9ed3c.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "peu": "fr/tts/74729f472e29.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "police": "fr/tts/914abb6dbcce.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "prochaine": "fr/tts/03cebd231455.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "regrettais": "fr/tts/b445a1b02117.m4a",
+   "repos": "fr/tts/6fe7cf285e66.m4a",
+   "réagi": "fr/tts/355a5b0f1b54.m4a",
+   "tempête": "fr/tts/a7b87b34aa23.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

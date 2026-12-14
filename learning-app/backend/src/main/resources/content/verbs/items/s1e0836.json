@@ -459,7 +459,7 @@
    "fr": "Demain, nous allons nous promener dans la forêt."
   },
   "FUT": {
-   "pl": "Oni będą spacerować po mieście jutro.",
+   "pl": "Oni jutro będą spacerować po mieście.",
    "en": "They will go for a walk in the city tomorrow.",
    "es": "Pasearán por la ciudad mañana.",
    "fr": "Ils se promèneront en ville demain."
@@ -501,6 +501,13 @@
    ]
   },
   "es": {
+   "PQP": [
+    {
+     "es": "Así que volvió al parque donde había paseado a su perro.",
+     "pl": "Wróciła więc do parku, gdzie wyprowadzała swojego psa.",
+     "fr": "Elle est donc retournée dans le parc où elle avait promené son chien."
+    }
+   ],
    "PAST": [
     {
      "pl": "Spacerował po ogrodzie w milczeniu.",
@@ -554,9 +561,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "already": {
     "pl": "już",
@@ -564,9 +571,9 @@
     "fr": "déjà"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "beach": {
     "pl": "plaża",
@@ -574,9 +581,9 @@
     "fr": "plage"
    },
    "by": {
-    "pl": "przez",
-    "es": "por",
-    "fr": "par"
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
    },
    "city": {
     "pl": "miasto",
@@ -590,12 +597,12 @@
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "forest": {
@@ -610,33 +617,33 @@
    },
    "gladly": {
     "pl": "chętnie",
-    "es": "de buen grado, con gusto",
+    "es": "con gusto",
     "fr": "volontiers"
    },
    "go": {
-    "pl": "iść",
-    "es": "ir",
-    "fr": "aller"
+    "pl": "spacerować (to go for a walk)",
+    "es": "pasear (to go for a walk)",
+    "fr": "se promener (to go for a walk)"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "spacerować (to go for a walk)",
+    "es": "pasear (to go for a walk)",
+    "fr": "se promener (to go for a walk)"
    },
    "gone": {
-    "pl": "wyjechać (go)",
-    "es": "irse (go)",
-    "fr": "partir (go)"
+    "pl": "spacerować (to go for a walk)",
+    "es": "pasear (to go for a walk)",
+    "fr": "se promener (to go for a walk)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -649,34 +656,34 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "longer": {
     "pl": "dłużej",
-    "es": "más tiempo",
+    "es": "más tiempo, más largo",
     "fr": "plus longtemps"
    },
    "nice": {
-    "pl": "ładny",
-    "es": "simpática",
-    "fr": "agréable"
+    "pl": "ładny, miły",
+    "es": "bonito, agradable",
+    "fr": "joli, gentil"
    },
    "not": {
     "pl": "nie",
@@ -695,13 +702,13 @@
    },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "park": {
     "pl": "park",
@@ -714,14 +721,14 @@
     "fr": "pluie"
    },
    "rained": {
-    "pl": "padało",
-    "es": "llovió",
-    "fr": "il a plu"
+    "pl": "padać (o deszczu)",
+    "es": "llover",
+    "fr": "pleuvoir"
    },
    "river": {
     "pl": "rzeka",
     "es": "río",
-    "fr": "rivière"
+    "fr": "rivière, fleuve"
    },
    "she": {
     "pl": "ona",
@@ -729,37 +736,37 @@
     "fr": "elle"
    },
    "silence": {
-    "pl": "cisza",
+    "pl": "cisza, milczenie",
     "es": "silencio",
     "fr": "silence"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
@@ -769,29 +776,29 @@
     "fr": "demain"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "walk": {
-    "pl": "chodzić",
-    "es": "caminar",
+    "pl": "iść pieszo, spacerować",
+    "es": "caminar, andar",
     "fr": "marcher"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -799,14 +806,14 @@
     "fr": "nous"
    },
    "went": {
-    "pl": "poszedł",
-    "es": "fue",
-    "fr": "est allé"
+    "pl": "spacerować (to go for a walk)",
+    "es": "pasear (to go for a walk)",
+    "fr": "se promener (to go for a walk)"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
@@ -814,19 +821,19 @@
     "fr": "quand"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -834,38 +841,42 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "alegró": {
-    "pl": "ucieszyła się",
-    "fr": "s'est réjouie"
+    "pl": "cieszyć, ucieszyć",
+    "fr": "réjouir, se réjouir"
    },
    "anoche": {
-    "pl": "wczoraj wieczorem",
-    "fr": "hier soir"
+    "pl": "wczoraj wieczorem, w nocy",
+    "fr": "hier soir, cette nuit"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "barrio": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, osiedle",
     "fr": "quartier"
    },
    "bosque": {
@@ -876,105 +887,121 @@
     "pl": "miasto",
     "fr": "ville"
    },
+   "contigo": {
+    "pl": "z tobą",
+    "fr": "avec toi"
+   },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
+   },
+   "donde": {
+    "pl": "gdzie",
+    "fr": "où"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "empezó": {
-    "pl": "zaczęła",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "encantado": {
-    "pl": "zachwycony",
-    "fr": "ravi"
+    "pl": "zachwycony, urzeczony",
+    "fr": "ravi, enchanté"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
    },
    "habríamos": {
-    "pl": "byśmy (czasownik posiłkowy trybu przypuszczającego)",
-    "fr": "nous aurions (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hasta": {
-    "pl": "aż do",
-    "fr": "jusqu'à"
+    "pl": "aż, do, aż do",
+    "fr": "jusqu'à, jusqu'à ce que"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "jardín": {
     "pl": "ogród",
     "fr": "jardin"
    },
    "junto": {
-    "pl": "obok (junto a)",
-    "fr": "à côté (junto a)"
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
    },
    "juntos": {
     "pl": "razem",
     "fr": "ensemble"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "llover": {
     "pl": "padać (o deszczu)",
     "fr": "pleuvoir"
    },
+   "llovido": {
+    "pl": "padać (imiesłów)",
+    "fr": "pleuvoir (participe passé)"
+   },
    "luego": {
-    "pl": "potem",
-    "fr": "puis"
+    "pl": "potem, później",
+    "fr": "ensuite, puis"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "papá": {
     "pl": "tata",
@@ -985,20 +1012,60 @@
     "fr": "parc"
    },
    "partido": {
-    "pl": "mecz",
+    "pl": "mecz, mecz (sportowy)",
     "fr": "match"
    },
+   "paseabais": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
    "paseado": {
-    "pl": "wyprowadziła (pasear – wyprowadzać)",
-    "fr": "promené (pasear – promener)"
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "paseando": {
+    "pl": "spacerować",
+    "fr": "se promener"
    },
    "pasear": {
     "pl": "spacerować",
     "fr": "se promener"
    },
+   "pasearais": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
    "pasearon": {
-    "pl": "pospacerowali",
-    "fr": "se sont promenés"
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "pasearán": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "pasearía": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "paseemos": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "paseáis": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "paseé": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "paseó": {
+    "pl": "spacerować",
+    "fr": "se promener"
+   },
+   "perro": {
+    "pl": "pies",
+    "fr": "chien"
    },
    "playa": {
     "pl": "plaża",
@@ -1009,93 +1076,105 @@
     "fr": "place"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "río": {
     "pl": "rzeka",
-    "fr": "rivière"
+    "fr": "rivière, fleuve"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "silencio": {
-    "pl": "cisza",
+    "pl": "cisza, milczenie",
     "fr": "silence"
+   },
+   "su": {
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vamos": {
-    "pl": "idziemy",
-    "fr": "allons"
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "vieja": {
     "pl": "stara",
     "fr": "vieille"
    },
+   "volvió": {
+    "pl": "wracać, powracać",
+    "fr": "revenir, rentrer"
+   },
+   "vosotros": {
+    "pl": "wy",
+    "fr": "vous"
+   },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    },
    "yo": {
     "pl": "ja",
-    "fr": "je"
+    "fr": "je, moi"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "allons": {
-    "pl": "idziemy (aller)",
-    "es": "vamos (aller)"
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "bord": {
-    "pl": "brzeg",
-    "es": "orilla"
+    "pl": "brzeg, krawędź",
+    "es": "borde, orilla"
    },
    "commencé": {
-    "pl": "zaczął",
-    "es": "empezado"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
    },
    "content": {
     "pl": "zadowolony",
     "es": "contento"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "demain": {
@@ -1103,8 +1182,8 @@
     "es": "mañana"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "déjà": {
     "pl": "już",
@@ -1115,7 +1194,7 @@
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "ensemble": {
@@ -1151,20 +1230,20 @@
     "es": "yo"
    },
    "jusqu'à": {
-    "pl": "aż do",
+    "pl": "aż do, do",
     "es": "hasta"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "longtemps": {
     "pl": "długo",
-    "es": "mucho tiempo"
+    "es": "mucho tiempo, largo"
    },
    "maintenant": {
     "pl": "teraz",
@@ -1175,12 +1254,12 @@
     "es": "partido"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "n'avait": {
-    "pl": "nie miał",
-    "es": "no había"
+    "pl": "nie mieć",
+    "es": "no tener"
    },
    "nous": {
     "pl": "my",
@@ -1195,112 +1274,140 @@
     "es": "parque"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "place": {
-    "pl": "plac",
-    "es": "plaza"
+    "pl": "miejsce, plac",
+    "es": "sitio, plaza"
    },
    "plage": {
     "pl": "plaża",
     "es": "playa"
    },
    "pleuvoir": {
-    "pl": "padać (deszcz)",
+    "pl": "padać (o deszczu)",
     "es": "llover"
    },
    "plu": {
-    "pl": "padało",
-    "es": "llovido"
+    "pl": "padać (deszcz)",
+    "es": "llover"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
+   "promena": {
+    "pl": "spacerować",
+    "es": "pasear"
+   },
    "promener": {
-    "pl": "se promener –spacerować",
-    "es": "se promener – pasearse"
+    "pl": "spacerować",
+    "es": "pasear"
+   },
+   "promenez": {
+    "pl": "spacerować",
+    "es": "pasear"
+   },
+   "promeniez": {
+    "pl": "spacerować",
+    "es": "pasear"
+   },
+   "promenions": {
+    "pl": "spacerować",
+    "es": "pasear"
    },
    "promené": {
-    "pl": "wyprowadzała (psa)",
-    "es": "paseado (al perro)"
+    "pl": "spacerować",
+    "es": "pasear"
    },
    "promenés": {
-    "pl": "pospacerowali (se promener – spacerować)",
-    "es": "pasearon (se promener – pasear)"
+    "pl": "spacerować",
+    "es": "pasear"
    },
    "promène": {
-    "pl": "se promener – spaceruje",
-    "es": "se promener – pasea"
+    "pl": "spacerować",
+    "es": "pasear"
+   },
+   "promènerais": {
+    "pl": "spacerować",
+    "es": "pasear"
+   },
+   "promèneront": {
+    "pl": "spacerować",
+    "es": "pasear"
    },
    "puis": {
-    "pl": "potem",
-    "es": "luego"
+    "pl": "potem, następnie",
+    "es": "luego, después"
    },
    "quand": {
     "pl": "kiedy",
     "es": "cuando"
    },
    "quartier": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, okręg",
     "es": "barrio"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "s'il": {
-    "pl": "jeśli on",
+    "pl": "jeśli on, jeżeli on",
     "es": "si él"
    },
    "s'étaient": {
-    "pl": "się (posiłkowy czasu zwrotnego)",
-    "es": "se (auxiliar del tiempo reflexivo)"
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
    },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
    },
+   "serions": {
+    "pl": "być (by)",
+    "es": "ser, estar (haber sido)"
+   },
    "silence": {
-    "pl": "cisza",
+    "pl": "cisza, milczenie",
     "es": "silencio"
    },
    "soir": {
     "pl": "wieczór",
-    "es": "noche, tarde"
+    "es": "tarde, noche"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sont": {
-    "pl": "są",
-    "es": "son"
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
    },
    "soyez": {
-    "pl": "bądźcie, bądź (être)",
-    "es": "sean, sé (être)"
+    "pl": "być (wy, tryb łączący)",
+    "es": "ser/estar (ustedes, subjuntivo)"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "toi": {
-    "pl": "ty (forma akcentowana)",
-    "es": "ti (forma tónica)"
+    "pl": "ty, tobie",
+    "es": "ti, a ti"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "vieille": {
     "pl": "stara",
@@ -1312,15 +1419,15 @@
    },
    "volontiers": {
     "pl": "chętnie",
-    "es": "con gusto (de buena gana)"
+    "es": "gustosamente, con gusto"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1482,9 +1589,6 @@
    "paseáramos": "es/tts/5ef1c02bf5fa.m4a",
    "pasearais": "es/tts/19c0c603402b.m4a",
    "pasearan": "es/tts/fb3c1fa98dcd.m4a",
-   "Luego pasearon juntos hasta la plaza del barrio.": "es/tts/e5e2f001ade7.m4a",
-   "Después del partido, va a pasear.": "es/tts/325b3ac5cbdd.m4a",
-   "paseado": "es/tts/0f4723cc7e84.m4a",
    "Cuando empezó a llover, ya habían paseado por el parque.": "es/tts/932422288d08.m4a",
    "Paseó por el jardín en silencio.": "es/tts/addccb0a8795.m4a",
    "Anoche paseabais junto al río.": "es/tts/aa05b81bf021.m4a",
@@ -1498,24 +1602,33 @@
    "Habríamos paseado más tiempo si no hubiera llovido.": "es/tts/26840cfac1a4.m4a",
    "Papá quiere que paseemos por el parque.": "es/tts/aa3cfa42cbb0.m4a",
    "Me alegró que pasearais por la ciudad vieja.": "es/tts/1da8e7b56559.m4a",
+   "Así que volvió al parque donde había paseado a su perro.": "es/tts/4709227ba565.m4a",
+   "Luego pasearon juntos hasta la plaza del barrio.": "es/tts/e5e2f001ade7.m4a",
+   "Después del partido, va a pasear.": "es/tts/325b3ac5cbdd.m4a",
+   "paseado": "es/tts/0f4723cc7e84.m4a",
+   "paseando": "es/tts/90af0ee951fd.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "alegró": "es/tts/1ecfe511ee45.m4a",
    "anoche": "es/tts/d3f1bd29fbf1.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "barrio": "es/tts/49eb379e2ff7.m4a",
    "bosque": "es/tts/d1678503a7ee.m4a",
    "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "contigo": "es/tts/de1cf90a08dd.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
+   "donde": "es/tts/ece62d1b7731.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "empezó": "es/tts/d764d9335d3f.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "encantado": "es/tts/d597d076c1e4.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
    "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hasta": "es/tts/2255427a9705.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1526,6 +1639,7 @@
    "juntos": "es/tts/88f1d815ecb4.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "llover": "es/tts/c1a8c0e1edf6.m4a",
+   "llovido": "es/tts/5970a8664e54.m4a",
    "luego": "es/tts/7614dcc2b91c.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "me": "es/tts/7ef51c0638c2.m4a",
@@ -1535,6 +1649,7 @@
    "papá": "es/tts/a4b831c45f53.m4a",
    "parque": "es/tts/9f0d73328077.m4a",
    "partido": "es/tts/febe2e8ab106.m4a",
+   "perro": "es/tts/87ad436e72aa.m4a",
    "playa": "es/tts/474d47ba57ff.m4a",
    "plaza": "es/tts/6c6b996d89c8.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
@@ -1543,10 +1658,13 @@
    "río": "es/tts/e845820e8aa3.m4a",
    "si": "es/tts/daede5ff506e.m4a",
    "silencio": "es/tts/7dc52b7769a7.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
    "va": "es/tts/f3f0df750441.m4a",
    "vamos": "es/tts/34b0167f92e1.m4a",
    "vieja": "es/tts/6cc74dda5e74.m4a",
+   "volvió": "es/tts/ec28e032c7d7.m4a",
+   "vosotros": "es/tts/b394bee15e08.m4a",
    "ya": "es/tts/e597311f3c35.m4a",
    "yo": "es/tts/2ab923a76cd7.m4a"
   },
@@ -1618,24 +1736,94 @@
    "nous soyons promené(e)s": "fr/tts/4bd08e155c80.m4a",
    "vous soyez promené(e)(s)": "fr/tts/0f67b0138fd7.m4a",
    "se soient promené(e)s": "fr/tts/30455d7f860a.m4a",
+   "Quand il a commencé à pleuvoir, ils s'étaient déjà promenés dans le parc.": "fr/tts/528f3db4ec89.m4a",
+   "Il se promena dans le jardin en silence.": "fr/tts/a5f0015098c2.m4a",
+   "Hier soir, vous vous promeniez au bord du fleuve.": "fr/tts/01023420d2dd.m4a",
+   "Hier, je me suis promené dans la ville.": "fr/tts/3bd62adc57f5.m4a",
+   "Aujourd'hui, nous nous sommes promenés sur la plage.": "fr/tts/cc6629ea369c.m4a",
+   "Vous vous promenez souvent dans le parc.": "fr/tts/924ea095289d.m4a",
+   "Elle se promène dans le jardin maintenant.": "fr/tts/791f0d03bfb2.m4a",
+   "Demain, nous allons nous promener dans la forêt.": "fr/tts/1fffe0cda5cb.m4a",
+   "Ils se promèneront en ville demain.": "fr/tts/bdb6cb2b0c46.m4a",
+   "Je me promènerais volontiers avec toi.": "fr/tts/338ad30a680e.m4a",
+   "Nous nous serions promenés plus longtemps s'il n'avait pas plu.": "fr/tts/af2e24dcc880.m4a",
+   "Papa veut que nous nous promenions dans le parc.": "fr/tts/c425a78a8294.m4a",
+   "Je suis content que vous vous soyez promenés dans la vieille ville.": "fr/tts/4794b01f65ad.m4a",
    "Puis ils se sont promenés ensemble jusqu'à la place du quartier.": "fr/tts/46a9975b30bd.m4a",
    "Après le match, il se promène.": "fr/tts/1d9b448af979.m4a",
+   "promena": "fr/tts/f9cd03c8f389.m4a",
+   "promener": "fr/tts/655cd4448cbd.m4a",
+   "promenez": "fr/tts/941211928389.m4a",
+   "promeniez": "fr/tts/a44197679a0d.m4a",
+   "promenions": "fr/tts/86ac82b1eb27.m4a",
+   "promené": "fr/tts/bdbd3c91540f.m4a",
+   "promenés": "fr/tts/d0e33a3da52f.m4a",
+   "promène": "fr/tts/365e2555515e.m4a",
+   "promènerais": "fr/tts/e15f3563ef0f.m4a",
+   "promèneront": "fr/tts/48e1e8c775f0.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
    "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "bord": "fr/tts/59795f9ac89d.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "ensemble": "fr/tts/910f3681683f.m4a",
+   "fleuve": "fr/tts/e07f7a04129e.m4a",
+   "forêt": "fr/tts/ade50ac5c2b3.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
    "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "jusqu'à": "fr/tts/b58d3fc21187.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "longtemps": "fr/tts/442c34a0fa67.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
    "match": "fr/tts/92886adfd17b.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "papa": "fr/tts/251773efd48b.m4a",
+   "parc": "fr/tts/db33d04a94ed.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "place": "fr/tts/385e4a51c2b3.m4a",
-   "promenés": "fr/tts/d0e33a3da52f.m4a",
-   "promène": "fr/tts/365e2555515e.m4a",
+   "plage": "fr/tts/c2ef9d8a888e.m4a",
+   "pleuvoir": "fr/tts/903d8b321e58.m4a",
+   "plu": "fr/tts/fc88931e23c1.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
    "quartier": "fr/tts/0231eea66780.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "s'étaient": "fr/tts/80940a8d2903.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
-   "sont": "fr/tts/e93474af4de4.m4a"
+   "serions": "fr/tts/ab2d068aff58.m4a",
+   "silence": "fr/tts/3c7e19f516ba.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sont": "fr/tts/e93474af4de4.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "soyez": "fr/tts/7d708ad4a3a6.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "toi": "fr/tts/aee4998566ae.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "vieille": "fr/tts/62787bdfc103.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "volontiers": "fr/tts/30a940dc123a.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

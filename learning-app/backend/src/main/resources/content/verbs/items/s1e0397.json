@@ -410,6 +410,12 @@
   }
  },
  "examples": {
+  "PQP": {
+   "pl": "On przedstawił jej swoje siostry przed kolacją.",
+   "en": "He had introduced his sisters before dinner.",
+   "es": "Él había presentado a sus hermanas antes de la cena.",
+   "fr": "Il avait présenté ses sœurs avant le dîner."
+  },
   "LIT": {
    "pl": "Następnego dnia książę przedstawił swoją żonę całej wsi.",
    "en": "The next day, the prince introduced his wife to the whole village.",
@@ -435,7 +441,7 @@
    "fr": "Il ne m'a jamais présenté à sa femme."
   },
   "PRES": {
-   "pl": "Często przedstawiam moich znajomych Ani.",
+   "pl": "Często przedstawiam Ani moich znajomych.",
    "en": "I often introduce my friends to Anna.",
    "es": "A menudo presento a mis amigos a Ana.",
    "fr": "Je présente souvent mes amis à Anna."
@@ -465,7 +471,7 @@
    "fr": "Tu me présenterais à ta sœur ?"
   },
   "COND2": {
-   "pl": "Przedstawiłbym cię, ale wcześniej wyszedłeś.",
+   "pl": "Przedstawiłbym cię, ale wyszedłeś za wcześnie.",
    "en": "I would have introduced you, but you left early.",
    "es": "Te habría presentado, pero te fuiste pronto.",
    "fr": "Je t'aurais présenté, mais tu es parti tôt."
@@ -519,6 +525,11 @@
      "es": "Entonces presentó sus disculpas y pidió el perdón de su hijo.",
      "pl": "Wtedy przeprosił i poprosił syna o przebaczenie.",
      "fr": "Il a alors présenté ses excuses et demandé le pardon de son fils."
+    },
+    {
+     "es": "La presentó en la academia y explicó cada paso con toda claridad.",
+     "pl": "Zaprezentował ją w akademii i wyjaśnił każdy krok zupełnie jasno.",
+     "fr": "Il l'a présentée à l'académie et a expliqué chaque étape très clairement."
     }
    ],
    "PRES": [
@@ -595,9 +606,9 @@
  "glossary": {
   "en": {
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "anna": {
     "pl": "Anna (imię)",
@@ -605,19 +616,24 @@
     "fr": "Anna (prénom)"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "boss": {
-    "pl": "szef",
-    "es": "jefe",
-    "fr": "chef"
+    "pl": "szef, szefowa",
+    "es": "jefe, jefa",
+    "fr": "patron, patronne"
    },
    "boyfriend": {
-    "pl": "chłopak (partner)",
+    "pl": "chłopak, partner",
     "es": "novio",
-    "fr": "petit ami"
+    "fr": "copain, petit ami"
    },
    "brother": {
     "pl": "brat",
@@ -634,30 +650,35 @@
     "es": "día",
     "fr": "jour"
    },
+   "dinner": {
+    "pl": "obiad, kolacja",
+    "es": "cena",
+    "fr": "dîner"
+   },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
    },
    "friend": {
-    "pl": "przyjaciel",
-    "es": "amigo",
-    "fr": "ami"
+    "pl": "przyjaciel, przyjaciółka",
+    "es": "amigo, amiga",
+    "fr": "ami, amie"
    },
    "friends": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "es": "amigos",
     "fr": "amis"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "greg": {
     "pl": "Greg (imię)",
@@ -669,15 +690,20 @@
     "es": "invitados",
     "fr": "invités"
    },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -686,62 +712,72 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
     "es": "yo",
     "fr": "je"
    },
+   "introduce": {
+    "pl": "przedstawiać",
+    "es": "presentar",
+    "fr": "présenter"
+   },
    "introduced": {
-    "pl": "wprowadzone",
-    "es": "se introdujeran (introduce – introducir)",
-    "fr": "introduites (introduce – introduire)"
+    "pl": "przedstawiać",
+    "es": "presentar",
+    "fr": "présenter"
    },
    "introduces": {
-    "pl": "przedstawia",
-    "es": "presenta",
-    "fr": "présente"
+    "pl": "przedstawiać",
+    "es": "presentar",
+    "fr": "présenter"
+   },
+   "introducing": {
+    "pl": "przedstawiać",
+    "es": "presentar",
+    "fr": "présenter"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "left": {
-    "pl": "zostawił",
-    "es": "dejó",
-    "fr": "a quitté"
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "never": {
     "pl": "nigdy",
-    "es": "nunca",
+    "es": "nunca, jamás",
     "fr": "jamais"
    },
    "next": {
-    "pl": "następny",
-    "es": "siguiente",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "es": "próximo, siguiente",
+    "fr": "prochain, suivant"
    },
    "noon": {
     "pl": "południe",
-    "es": "el mediodía",
+    "es": "mediodía",
     "fr": "midi"
    },
    "now": {
@@ -755,9 +791,9 @@
     "fr": "souvent"
    },
    "other": {
-    "pl": "inne",
-    "es": "otros",
-    "fr": "autres"
+    "pl": "inny, drugi",
+    "es": "otro",
+    "fr": "autre"
    },
    "parents": {
     "pl": "rodzice",
@@ -770,9 +806,9 @@
     "fr": "prince"
    },
    "right": {
-    "pl": "ma rację",
-    "es": "tener razón (be right)",
-    "fr": "avoir raison (be right)"
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
    },
    "she": {
     "pl": "ona",
@@ -784,25 +820,30 @@
     "es": "hermana",
     "fr": "sœur"
    },
+   "sisters": {
+    "pl": "siostry",
+    "es": "hermanas",
+    "fr": "sœurs"
+   },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -810,19 +851,19 @@
     "fr": "demain"
    },
    "us": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "es": "nos",
     "fr": "nous"
    },
    "village": {
-    "pl": "wioska",
-    "es": "pueblo",
+    "pl": "wieś, miejscowość",
+    "es": "pueblo, aldea",
     "fr": "village"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "we": {
     "pl": "my",
@@ -830,34 +871,34 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "wife": {
     "pl": "żona",
-    "es": "esposa",
-    "fr": "épouse"
+    "es": "esposa, mujer",
+    "fr": "épouse, femme"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "workers": {
-    "pl": "pracowników",
-    "es": "trabajadores",
-    "fr": "travailleurs"
+    "pl": "pracownicy, robotnicy",
+    "es": "trabajadores, obreros",
+    "fr": "travailleurs, ouvriers"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -865,55 +906,79 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "academia": {
+    "pl": "akademia",
+    "fr": "académie"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
+   },
+   "alegro": {
+    "pl": "cieszyć się (ja)",
+    "fr": "se réjouir (je)"
    },
    "amiga": {
-    "pl": "przyjaciółka",
-    "fr": "amie"
+    "pl": "przyjaciółka, koleżanka",
+    "fr": "amie, copine"
    },
    "amigo": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "fr": "ami"
    },
    "amigos": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "fr": "amis"
    },
    "ana": {
     "pl": "Ana (imię)",
     "fr": "Ana (prénom)"
    },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "cena": {
+    "pl": "kolacja, obiad",
+    "fr": "dîner, souper"
+   },
+   "claridad": {
+    "pl": "jasność, wyraźność",
+    "fr": "clarté, clairement"
+   },
    "cliente": {
-    "pl": "klient",
-    "fr": "client"
+    "pl": "klient, klientka",
+    "fr": "client, cliente"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "damien": {
@@ -921,48 +986,56 @@
     "fr": "Damien (prénom)"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "delante": {
-    "pl": "przed (delante de)",
-    "fr": "devant (delante de)"
+    "pl": "przed, naprzeciw",
+    "fr": "devant"
    },
    "director": {
     "pl": "dyrektor",
     "fr": "directeur"
    },
    "disculpas": {
-    "pl": "przeprosiny",
+    "pl": "przeprosiny, wymówki",
     "fr": "excuses"
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "explicó": {
+    "pl": "wyjaśniać, tłumaczyć",
+    "fr": "expliquer"
+   },
+   "fuiste": {
+    "pl": "iść, pójść (ty)",
+    "fr": "aller (tu)"
    },
    "graduación": {
     "pl": "ukończenie studiów",
@@ -977,16 +1050,24 @@
     "fr": "graphique"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hermana": {
     "pl": "siostra",
     "fr": "sœur"
+   },
+   "hermanas": {
+    "pl": "siostry",
+    "fr": "sœurs"
    },
    "hermano": {
     "pl": "brat",
@@ -997,132 +1078,172 @@
     "fr": "fils"
    },
    "invitados": {
-    "pl": "goście",
+    "pl": "goście, zaproszeni",
     "fr": "invités"
    },
    "jefa": {
     "pl": "szefowa",
-    "fr": "patronne"
+    "fr": "patronne, cheffe"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "manera": {
-    "pl": "sposób",
-    "fr": "manière"
+    "pl": "sposób, sposób bycia",
+    "fr": "manière, façon"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mediodía": {
     "pl": "południe",
     "fr": "midi"
    },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mis": {
-    "pl": "moi",
+    "pl": "moje, moi (zaimek dzierż.)",
     "fr": "mes"
    },
    "mismo": {
-    "pl": "sam",
+    "pl": "sam, ten sam",
     "fr": "même"
    },
    "muestra": {
-    "pl": "pokazuje",
-    "fr": "montre"
+    "pl": "próbka, pokazywać",
+    "fr": "échantillon, montrer"
    },
    "mujer": {
-    "pl": "kobieta",
-    "fr": "femme"
+    "pl": "kobieta, żona",
+    "fr": "femme, épouse"
    },
    "muy": {
     "pl": "bardzo",
     "fr": "très"
    },
    "nos": {
-    "pl": "nam",
+    "pl": "nam, nas",
     "fr": "nous"
    },
    "novio": {
-    "pl": "chłopak (partner)",
-    "fr": "petit ami"
+    "pl": "chłopak, narzeczony",
+    "fr": "petit ami, fiancé"
    },
    "nunca": {
     "pl": "nigdy",
     "fr": "jamais"
    },
    "otros": {
-    "pl": "inne",
-    "fr": "les autres"
+    "pl": "inne, inni",
+    "fr": "autres"
    },
    "padres": {
     "pl": "rodzice",
     "fr": "parents"
    },
+   "paso": {
+    "pl": "spędzać (ja)",
+    "fr": "passer (je)"
+   },
    "pensará": {
-    "pl": "pomyśli",
-    "fr": "pensera"
+    "pl": "myśleć",
+    "fr": "penser"
    },
    "perdón": {
-    "pl": "przepraszam",
-    "fr": "pardon"
+    "pl": "przebaczenie, wybaczyć",
+    "fr": "pardon, pardonner"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "pidió": {
-    "pl": "poprosił",
-    "fr": "a demandé"
+    "pl": "prosić, zamawiać",
+    "fr": "demander, commander"
    },
    "precisión": {
-    "pl": "precyzja",
+    "pl": "precyzja, dokładność",
     "fr": "précision"
    },
    "presenta": {
-    "pl": "prezentuje",
-    "fr": "présente"
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentado": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentando": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
    },
    "presentar": {
-    "pl": "przedstawić",
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentaras": {
+    "pl": "przedstawiać",
     "fr": "présenter"
    },
    "presentará": {
-    "pl": "zaprezentuje",
-    "fr": "présentera"
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentarás": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentarías": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presento": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentábamos": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presenté": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
+   },
+   "presentéis": {
+    "pl": "przedstawiać",
+    "fr": "présenter"
    },
    "presentó": {
-    "pl": "przedstawiła",
-    "fr": "a présenté"
+    "pl": "przedstawiać",
+    "fr": "présenter"
    },
    "profesional": {
     "pl": "profesjonalny",
     "fr": "professionnel"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "proyecto": {
     "pl": "projekt",
@@ -1133,81 +1254,93 @@
     "fr": "prince"
    },
    "pueblo": {
-    "pl": "miasteczko",
-    "fr": "village"
+    "pl": "miasteczko, wieś, lud",
+    "fr": "village, peuple"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "queremos": {
+    "pl": "chcieć (my)",
+    "fr": "vouloir (nous)"
    },
    "resumen": {
-    "pl": "streszczenie",
-    "fr": "résumé"
+    "pl": "streszczenie, podsumowanie",
+    "fr": "résumé, récapitulatif"
    },
    "siguiente": {
-    "pl": "następny",
-    "fr": "suivant"
+    "pl": "następny, kolejny",
+    "fr": "suivant, suivant(e)"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "te": {
-    "pl": "cię",
-    "fr": "te"
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "trabajadores": {
-    "pl": "pracownicy",
+    "pl": "pracownicy, robotnicy",
     "fr": "travailleurs"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "tus": {
-    "pl": "swoje",
+    "pl": "twoje",
     "fr": "tes"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "viernes": {
     "pl": "piątek",
     "fr": "vendredi"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "vuestro": {
+    "pl": "wasz, twój",
+    "fr": "votre"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "ami": {
-    "pl": "przyjaciel",
+    "pl": "przyjaciel, kolega",
     "es": "amigo"
    },
    "amis": {
@@ -1219,20 +1352,28 @@
     "es": "Anna (nombre)"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "autres": {
-    "pl": "inni",
-    "es": "otros"
+    "pl": "inni, inne",
+    "es": "otros, otras"
    },
    "aux": {
-    "pl": "do (à + les)",
-    "es": "a los (à + les)"
+    "pl": "do, w (przyimek z przedimkiem)",
+    "es": "a los, a las"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "client": {
     "pl": "klient",
@@ -1242,8 +1383,16 @@
     "pl": "zadowolony",
     "es": "contento"
    },
+   "copain": {
+    "pl": "kolega, chłopak",
+    "es": "amigo, novio"
+   },
+   "copine": {
+    "pl": "koleżanka, dziewczyna",
+    "es": "amiga, novia"
+   },
    "d'une": {
-    "pl": "o jakiejś",
+    "pl": "z jakiejś (jednej)",
     "es": "de una"
    },
    "damien": {
@@ -1251,7 +1400,7 @@
     "es": "Damien (nombre)"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1259,36 +1408,44 @@
     "es": "mañana"
    },
    "demandé": {
-    "pl": "poprosił",
-    "es": "pidió"
+    "pl": "prosić, poprosić",
+    "es": "pedir"
    },
    "devant": {
     "pl": "przed",
-    "es": "delante de"
+    "es": "delante de, ante"
    },
    "directeur": {
     "pl": "dyrektor",
     "es": "director"
+   },
+   "dîner": {
+    "pl": "obiad, kolacja",
+    "es": "cena, almuerzo"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "excuses": {
-    "pl": "przeprosiny",
-    "es": "disculpas"
+    "pl": "przebaczać, usprawiedliwiać",
+    "es": "disculpar, perdonar"
    },
    "femme": {
-    "pl": "kobieta",
-    "es": "mujer"
+    "pl": "kobieta, żona",
+    "es": "mujer, esposa"
    },
    "fils": {
     "pl": "syn",
@@ -1316,46 +1473,50 @@
    },
    "jamais": {
     "pl": "nigdy",
-    "es": "nunca"
+    "es": "nunca, jamás"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "l'échantillon": {
-    "pl": "próbkę",
+    "pl": "próbka (statystyczna)",
     "es": "la muestra"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "lendemain": {
-    "pl": "następnego dnia",
+    "pl": "następny dzień, jutro (dzień po)",
     "es": "día siguiente"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "m'a": {
-    "pl": "mnie + ma (zaimek + avoir)",
-    "es": "me + ha (pronombre + avoir)"
+    "pl": "mieć (on) mnie",
+    "es": "haber (él) me"
+   },
+   "m'aies": {
+    "pl": "mieć (ty) mnie",
+    "es": "haber (tú) me"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "manière": {
-    "pl": "sposób",
-    "es": "manera"
+    "pl": "sposób, maniera",
+    "es": "manera, modo"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "mes": {
-    "pl": "moje",
+    "pl": "moje, mój, moi",
     "es": "mis"
    },
    "midi": {
@@ -1363,7 +1524,7 @@
     "es": "mediodía"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -1371,8 +1532,8 @@
     "es": "mi"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nous": {
     "pl": "my",
@@ -1387,27 +1548,27 @@
     "es": "padres"
    },
    "parti": {
-    "pl": "odszedł",
-    "es": "marchado (se fue)"
+    "pl": "wyjechać, odejść, odjechać",
+    "es": "irse, marcharse"
    },
    "patronne": {
     "pl": "szefowa",
     "es": "jefa"
    },
    "pensera": {
-    "pl": "pomyśli",
-    "es": "pensará"
+    "pl": "myśleć",
+    "es": "pensar"
    },
    "prince": {
     "pl": "książę",
     "es": "príncipe"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "professionnelle": {
-    "pl": "zawodowe",
+    "pl": "profesjonalna, zawodowa",
     "es": "profesional"
    },
    "projet": {
@@ -1415,63 +1576,87 @@
     "es": "proyecto"
    },
    "présenta": {
-    "pl": "przedstawiła",
-    "es": "presentó"
+    "pl": "przedstawiać",
+    "es": "presentar"
    },
    "présente": {
-    "pl": "prezentuje",
-    "es": "presenta"
+    "pl": "przedstawiać",
+    "es": "presentar"
    },
    "présenter": {
-    "pl": "przedstawić",
+    "pl": "przedstawiać",
     "es": "presentar"
    },
    "présentera": {
-    "pl": "zaprezentuje",
-    "es": "presentará"
+    "pl": "przedstawiać",
+    "es": "presentar"
+   },
+   "présenterais": {
+    "pl": "przedstawiać",
+    "es": "presentar"
+   },
+   "présenteras": {
+    "pl": "przedstawiać",
+    "es": "presentar"
+   },
+   "présentiez": {
+    "pl": "przedstawiać",
+    "es": "presentar"
+   },
+   "présentions": {
+    "pl": "przedstawiać",
+    "es": "presentar"
    },
    "présenté": {
-    "pl": "przedstawiła",
-    "es": "presentó"
+    "pl": "przedstawiać",
+    "es": "presentar"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "résumé": {
-    "pl": "streszczenie",
+    "pl": "streszczenie, podsumowanie",
     "es": "resumen"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
    },
    "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
    },
    "sœur": {
     "pl": "siostra",
     "es": "hermana"
    },
+   "sœurs": {
+    "pl": "siostry",
+    "es": "hermanas"
+   },
+   "t'ai": {
+    "pl": "mieć (ja) tobie",
+    "es": "haber (yo) te"
+   },
    "t'aurais": {
-    "pl": "t'aurais – ci (te + aurais, tryb warunkowy)",
-    "es": "t'aurais – te (te + aurais, condicional)"
+    "pl": "miałbyś (ty)",
+    "es": "habrías (tú)"
    },
    "ta": {
-    "pl": "twoje",
+    "pl": "twój (rodz. żeń.)",
     "es": "tu"
    },
    "tes": {
@@ -1479,11 +1664,11 @@
     "es": "tus"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "travailleurs": {
-    "pl": "pracownicy",
+    "pl": "pracownicy, robotnicy",
     "es": "trabajadores"
    },
    "très": {
@@ -1496,11 +1681,11 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "vais": {
-    "pl": "idę",
-    "es": "voy"
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
    },
    "vendredi": {
     "pl": "piątek",
@@ -1508,15 +1693,23 @@
    },
    "village": {
     "pl": "wioska",
-    "es": "pueblo"
+    "es": "pueblo, aldea"
+   },
+   "votre": {
+    "pl": "twój, wasz",
+    "es": "vuestro, su"
+   },
+   "voulons": {
+    "pl": "chcieć (my)",
+    "es": "querer (nosotros)"
    },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1540,12 +1733,7 @@
    "am introducing": "en/tts/1abd8a3391d8.m4a",
    "are introducing": "en/tts/30b2d0982aaa.m4a",
    "is introducing": "en/tts/215b279be1c0.m4a",
-   "Greg introduces the boss to the other workers.": "en/tts/5c5b5a523036.m4a",
-   "boyfriend": "en/tts/c092dab8b314.m4a",
-   "greg": "en/tts/336557fe8343.m4a",
-   "often": "en/tts/161662829025.m4a",
-   "wife": "en/tts/01e24d792597.m4a",
-   "workers": "en/tts/4f2e788fc0b7.m4a",
+   "He had introduced his sisters before dinner.": "en/tts/c3966d7a31b8.m4a",
    "The next day, the prince introduced his wife to the whole village.": "en/tts/4708f8bcda49.m4a",
    "We were introducing the guests at noon.": "en/tts/90c57bce8142.m4a",
    "Yesterday, I introduced you to my parents.": "en/tts/c951a01e2816.m4a",
@@ -1558,19 +1746,29 @@
    "I would have introduced you, but you left early.": "en/tts/dd27af481b27.m4a",
    "We want you to introduce us to your teacher.": "en/tts/d247ccfbacf0.m4a",
    "I am glad that you introduced me to your friend.": "en/tts/8dd7429e09df.m4a",
+   "Greg introduces the boss to the other workers.": "en/tts/5c5b5a523036.m4a",
+   "boyfriend": "en/tts/c092dab8b314.m4a",
+   "greg": "en/tts/336557fe8343.m4a",
+   "introducing": "en/tts/6fd411364e7d.m4a",
+   "sisters": "en/tts/81af14b235d0.m4a",
+   "wife": "en/tts/01e24d792597.m4a",
+   "workers": "en/tts/4f2e788fc0b7.m4a",
    "am": "en/tts/0404d55093fd.m4a",
    "anna": "en/tts/103b40edc9ef.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
    "boss": "en/tts/91e41edc33a9.m4a",
    "brother": "en/tts/5f7ea644aea5.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
    "day": "en/tts/372506c15c6a.m4a",
+   "dinner": "en/tts/28ea5a5d8e1a.m4a",
    "early": "en/tts/553d6140d8bf.m4a",
    "friend": "en/tts/9f910d787bd4.m4a",
    "friends": "en/tts/791455aa44a3.m4a",
    "glad": "en/tts/d7882e32f52e.m4a",
    "going": "en/tts/bef09607bf6f.m4a",
    "guests": "en/tts/000daf4c58dd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
    "has": "en/tts/16d721f3adc9.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
@@ -1585,6 +1783,7 @@
    "next": "en/tts/7327c7e20728.m4a",
    "noon": "en/tts/b1c89ad6b5b9.m4a",
    "now": "en/tts/ea12061777e4.m4a",
+   "often": "en/tts/161662829025.m4a",
    "other": "en/tts/d0cb9e3894fe.m4a",
    "parents": "en/tts/d9e7afe0e289.m4a",
    "prince": "en/tts/417569d22067.m4a",
@@ -1675,29 +1874,7 @@
    "presentáramos": "es/tts/33352576ddbc.m4a",
    "presentarais": "es/tts/96de2a687bb2.m4a",
    "presentaran": "es/tts/f34ec6c5b2e2.m4a",
-   "El día de la graduación, presentó una gráfica con precisión.": "es/tts/53d3aa627fbc.m4a",
-   "Entonces presentó sus disculpas y pidió el perdón de su hijo.": "es/tts/16678c6cddd3.m4a",
-   "Greg presenta a la jefa a los otros trabajadores.": "es/tts/7717290d4885.m4a",
-   "El viernes presenta su proyecto delante del director.": "es/tts/23ec8adb409e.m4a",
-   "Ella presenta la muestra al cliente de una manera muy profesional.": "es/tts/8a0435572953.m4a",
-   "Mañana Damien presentará su resumen y pensará en su amigo.": "es/tts/1c739122725d.m4a",
-   "cliente": "es/tts/99859231a607.m4a",
-   "damien": "es/tts/fda934795cff.m4a",
-   "disculpas": "es/tts/00562abedf8c.m4a",
-   "graduación": "es/tts/e3331af79d63.m4a",
-   "greg": "es/tts/70eaa4ed8e42.m4a",
-   "gráfica": "es/tts/7f353d4b2444.m4a",
-   "muestra": "es/tts/83b522230915.m4a",
-   "novio": "es/tts/01bc0d4d1d52.m4a",
-   "otros": "es/tts/acb3df64e64e.m4a",
-   "pensará": "es/tts/64576c86620d.m4a",
-   "perdón": "es/tts/0b8113d79227.m4a",
-   "precisión": "es/tts/9a3982bdf678.m4a",
-   "profesional": "es/tts/d1a86a44ed6a.m4a",
-   "proyecto": "es/tts/380605b0c4e0.m4a",
-   "resumen": "es/tts/6c047caa92ed.m4a",
-   "siguiente": "es/tts/538077ba1c56.m4a",
-   "trabajadores": "es/tts/71b1205f07f1.m4a",
+   "Él había presentado a sus hermanas antes de la cena.": "es/tts/f1c0db743a0f.m4a",
    "Al día siguiente, el príncipe presentó a su mujer a todo el pueblo.": "es/tts/c02a0c734931.m4a",
    "Al mediodía presentábamos a los invitados.": "es/tts/d57fd7aa7efe.m4a",
    "Ayer te presenté a mis padres.": "es/tts/9295872935b6.m4a",
@@ -1710,6 +1887,40 @@
    "Te habría presentado, pero te fuiste pronto.": "es/tts/aabf52fa9a4d.m4a",
    "Queremos que nos presentéis a vuestro profesor.": "es/tts/c0778fb4fe49.m4a",
    "Me alegro de que me presentaras a tu amiga.": "es/tts/8f4fdac48d25.m4a",
+   "El día de la graduación, presentó una gráfica con precisión.": "es/tts/53d3aa627fbc.m4a",
+   "Entonces presentó sus disculpas y pidió el perdón de su hijo.": "es/tts/16678c6cddd3.m4a",
+   "La presentó en la academia y explicó cada paso con toda claridad.": "es/tts/e4a6275483e0.m4a",
+   "Greg presenta a la jefa a los otros trabajadores.": "es/tts/7717290d4885.m4a",
+   "El viernes presenta su proyecto delante del director.": "es/tts/23ec8adb409e.m4a",
+   "Ella presenta la muestra al cliente de una manera muy profesional.": "es/tts/8a0435572953.m4a",
+   "Mañana Damien presentará su resumen y pensará en su amigo.": "es/tts/1c739122725d.m4a",
+   "academia": "es/tts/24042773cc05.m4a",
+   "alegro": "es/tts/b2cfd827a8fd.m4a",
+   "claridad": "es/tts/c546734a6608.m4a",
+   "cliente": "es/tts/99859231a607.m4a",
+   "damien": "es/tts/fda934795cff.m4a",
+   "director": "es/tts/2e13e189f5b5.m4a",
+   "disculpas": "es/tts/00562abedf8c.m4a",
+   "explicó": "es/tts/800d4fa2d79b.m4a",
+   "graduación": "es/tts/e3331af79d63.m4a",
+   "greg": "es/tts/70eaa4ed8e42.m4a",
+   "gráfica": "es/tts/7f353d4b2444.m4a",
+   "hermanas": "es/tts/0e50232c220d.m4a",
+   "muestra": "es/tts/83b522230915.m4a",
+   "novio": "es/tts/01bc0d4d1d52.m4a",
+   "otros": "es/tts/acb3df64e64e.m4a",
+   "paso": "es/tts/f0f2bb313d46.m4a",
+   "pensará": "es/tts/64576c86620d.m4a",
+   "perdón": "es/tts/0b8113d79227.m4a",
+   "precisión": "es/tts/9a3982bdf678.m4a",
+   "presentado": "es/tts/fd06e1d0ff69.m4a",
+   "presentando": "es/tts/f3eae032fbea.m4a",
+   "profesional": "es/tts/d1a86a44ed6a.m4a",
+   "queremos": "es/tts/c54187616572.m4a",
+   "resumen": "es/tts/6c047caa92ed.m4a",
+   "siguiente": "es/tts/538077ba1c56.m4a",
+   "trabajadores": "es/tts/71b1205f07f1.m4a",
+   "vuestro": "es/tts/755d9741584d.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
@@ -1717,20 +1928,24 @@
    "amigo": "es/tts/b9b30cb37992.m4a",
    "amigos": "es/tts/e0f09ad5d0dc.m4a",
    "ana": "es/tts/646447ea1970.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "cena": "es/tts/1d150d0cf494.m4a",
    "con": "es/tts/8b696e4cdcf8.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "delante": "es/tts/c43d94c741b1.m4a",
-   "director": "es/tts/2e13e189f5b5.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
+   "fuiste": "es/tts/3949b407350a.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
    "hermana": "es/tts/9d669adfc56b.m4a",
    "hermano": "es/tts/dfb223b9ed3d.m4a",
    "hijo": "es/tts/66ea3cf25448.m4a",
@@ -1755,12 +1970,14 @@
    "pidió": "es/tts/8fd82845b8f0.m4a",
    "profesor": "es/tts/178dab42ed40.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
+   "proyecto": "es/tts/380605b0c4e0.m4a",
    "príncipe": "es/tts/e67c2625db0b.m4a",
    "pueblo": "es/tts/e5cab4a8a7e6.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "sus": "es/tts/751d5ef79dd9.m4a",
    "te": "es/tts/c1cfda726d63.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
    "tus": "es/tts/22b9e641aa34.m4a",
@@ -1833,47 +2050,110 @@
    "ayons présenté": "fr/tts/3cfcd98799fa.m4a",
    "ayez présenté": "fr/tts/ed84303aaac5.m4a",
    "aient présenté": "fr/tts/24556659dddd.m4a",
+   "Il avait présenté ses sœurs avant le dîner.": "fr/tts/85209af1be92.m4a",
+   "Le lendemain, le prince présenta sa femme à tout le village.": "fr/tts/15a58bea4b6f.m4a",
+   "À midi, nous présentions les invités.": "fr/tts/95f41de30b09.m4a",
+   "Hier, je t'ai présenté à mes parents.": "fr/tts/64c0d9841d88.m4a",
+   "Il ne m'a jamais présenté à sa femme.": "fr/tts/9da542f95f25.m4a",
+   "Je présente souvent mes amis à Anna.": "fr/tts/4314c0cbc217.m4a",
+   "Elle présente son frère en ce moment.": "fr/tts/6e56a8302b18.m4a",
+   "Je vais présenter mon copain demain.": "fr/tts/6cac70b4f736.m4a",
+   "Tu me présenteras à tes amis ?": "fr/tts/09379218728a.m4a",
+   "Tu me présenterais à ta sœur ?": "fr/tts/f1a556680a9d.m4a",
+   "Je t'aurais présenté, mais tu es parti tôt.": "fr/tts/2c9cedfbf4cb.m4a",
+   "Nous voulons que vous nous présentiez à votre professeur.": "fr/tts/738a782fb259.m4a",
+   "Je suis content que tu m'aies présenté ta copine.": "fr/tts/474fc1a1494b.m4a",
    "Il a alors présenté ses excuses et demandé le pardon de son fils.": "fr/tts/6f437e11cb5f.m4a",
    "Greg présente sa patronne aux autres travailleurs.": "fr/tts/2ce5c890f18d.m4a",
    "Le vendredi, il présente son projet devant le directeur.": "fr/tts/e916fec7109b.m4a",
    "Elle présente l'échantillon au client d'une manière très professionnelle.": "fr/tts/10898be6f56b.m4a",
    "Demain, Damien présentera son résumé et il pensera à son ami.": "fr/tts/46a2d79779a5.m4a",
+   "autres": "fr/tts/c0096b45a536.m4a",
+   "copain": "fr/tts/0c345a18ea3b.m4a",
+   "copine": "fr/tts/725263eefb11.m4a",
+   "damien": "fr/tts/1b190230e7d3.m4a",
+   "demandé": "fr/tts/7fb36b0b98e0.m4a",
+   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "excuses": "fr/tts/04d77593baf3.m4a",
+   "greg": "fr/tts/c7191697d849.m4a",
+   "l'échantillon": "fr/tts/44bfba8916e1.m4a",
+   "m'aies": "fr/tts/f981c0a35b46.m4a",
+   "manière": "fr/tts/a59cefff7408.m4a",
+   "parti": "fr/tts/f06d19dc7a7e.m4a",
+   "patronne": "fr/tts/1969b4ddf576.m4a",
+   "pensera": "fr/tts/b0961ab834c0.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
+   "professionnelle": "fr/tts/3632693c3d77.m4a",
+   "présenté": "fr/tts/08c82d81d550.m4a",
+   "résumé": "fr/tts/c87402fed550.m4a",
+   "t'ai": "fr/tts/dd14c8620650.m4a",
+   "travailleurs": "fr/tts/752bf534e174.m4a",
+   "votre": "fr/tts/c3b4fd9440f6.m4a",
+   "voulons": "fr/tts/0159e005ed1c.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
    "alors": "fr/tts/04ea69526227.m4a",
    "ami": "fr/tts/4e3708a438f4.m4a",
+   "amis": "fr/tts/98dd3f7aa6fe.m4a",
+   "anna": "fr/tts/e094414fca42.m4a",
    "au": "fr/tts/5d133ed0ad60.m4a",
-   "autres": "fr/tts/c0096b45a536.m4a",
    "aux": "fr/tts/02a6aaa677cd.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
    "client": "fr/tts/dd7de1031838.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
    "d'une": "fr/tts/a3327224dd98.m4a",
-   "damien": "fr/tts/1b190230e7d3.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
    "demain": "fr/tts/5348753a0652.m4a",
-   "demandé": "fr/tts/7fb36b0b98e0.m4a",
    "devant": "fr/tts/211d2f2a4dc7.m4a",
-   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "dîner": "fr/tts/2560eab4688e.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
-   "excuses": "fr/tts/04d77593baf3.m4a",
+   "femme": "fr/tts/75e9061d332b.m4a",
    "fils": "fr/tts/403a2c6e8d97.m4a",
-   "greg": "fr/tts/c7191697d849.m4a",
+   "frère": "fr/tts/abd756066a09.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "il": "fr/tts/263db663dbef.m4a",
-   "l'échantillon": "fr/tts/44bfba8916e1.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
-   "manière": "fr/tts/a59cefff7408.m4a",
+   "lendemain": "fr/tts/4c9f25b1e713.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "m'a": "fr/tts/de0127bd55a3.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "midi": "fr/tts/54279df694b7.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "pardon": "fr/tts/238cc2e0cf32.m4a",
-   "patronne": "fr/tts/1969b4ddf576.m4a",
-   "pensera": "fr/tts/b0961ab834c0.m4a",
-   "professionnelle": "fr/tts/3632693c3d77.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "prince": "fr/tts/a89821099ca9.m4a",
    "projet": "fr/tts/dc8dfdd60b86.m4a",
-   "présenté": "fr/tts/08c82d81d550.m4a",
-   "résumé": "fr/tts/c87402fed550.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
    "sa": "fr/tts/fabfceb01b1c.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
-   "travailleurs": "fr/tts/752bf534e174.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "sœurs": "fr/tts/b2590359b7ba.m4a",
+   "t'aurais": "fr/tts/46c5eb66e97d.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "tes": "fr/tts/5fa5062c93ec.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
    "très": "fr/tts/4adcbd03ebae.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
    "vendredi": "fr/tts/94ad9c272949.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
    "à": "fr/tts/699ce4d45287.m4a"
   }
  }

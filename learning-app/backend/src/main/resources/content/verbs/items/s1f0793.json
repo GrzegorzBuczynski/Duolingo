@@ -409,10 +409,106 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Zgubiłem się, bo zignorowałem mapę.",
+   "en": "I had got lost because I had ignored the map.",
+   "es": "Me había perdido porque había ignorado el mapa.",
+   "fr": "Je m'étais perdu parce que j'avais ignoré la carte."
+  },
+  "LIT": {
+   "pl": "Podróżnik zgubił się w gęstym lesie.",
+   "en": "The traveller got lost in the thick forest.",
+   "es": "El viajero se perdió en el bosque espeso.",
+   "fr": "Le voyageur se perdit dans la forêt épaisse."
+  },
+  "IMPF": {
+   "pl": "Turyści gubili się w wąskich uliczkach.",
+   "en": "The tourists were getting lost in the narrow streets.",
+   "es": "Los turistas se perdían por las calles estrechas.",
+   "fr": "Les touristes se perdaient dans les rues étroites."
+  },
+  "PAST": {
+   "pl": "Gubiliśmy się wczoraj w metrze.",
+   "en": "We got lost on the underground yesterday.",
+   "es": "Ayer nos perdimos en el metro.",
+   "fr": "Hier, nous nous sommes perdus dans le métro."
+  },
+  "PERF": {
+   "pl": "Ona nigdy nie zgubiła się za granicą.",
+   "en": "She has never got lost abroad.",
+   "es": "Nunca se ha perdido en el extranjero.",
+   "fr": "Elle ne s'est jamais perdue à l'étranger."
+  },
+  "PRES": {
+   "pl": "Zawsze się gubisz w tym mieście.",
+   "en": "You always get lost in this city.",
+   "es": "Siempre te pierdes en esta ciudad.",
+   "fr": "Tu te perds toujours dans cette ville."
+  },
+  "CONT": {
+   "pl": "Obawiam się, że się właśnie gubimy.",
+   "en": "I am afraid we are getting lost.",
+   "es": "Me temo que nos estamos perdiendo.",
+   "fr": "Je crois que nous sommes en train de nous perdre."
+  },
+  "NEAR": {
+   "pl": "Ona zaraz się zgubi w tym tłumie.",
+   "en": "She is going to get lost in this crowd.",
+   "es": "Ella va a perderse en esta multitud.",
+   "fr": "Elle va se perdre dans cette foule."
+  },
+  "FUT": {
+   "pl": "Ze mną się nie zgubicie, obiecuję.",
+   "en": "You will not get lost with me, I promise.",
+   "es": "Conmigo no os perderéis, lo prometo.",
+   "fr": "Avec moi, vous ne vous perdrez pas, je vous le promets."
+  },
+  "COND": {
+   "pl": "Bez mapy zgubilibyśmy się w tym lesie.",
+   "en": "Without a map, we would get lost in this forest.",
+   "es": "Sin mapa, nos perderíamos en este bosque.",
+   "fr": "Sans carte, nous nous perdrions dans cette forêt."
+  },
+  "COND2": {
+   "pl": "Zgubiłbyś się, gdyby nie znałeś tej okolicy.",
+   "en": "You would have got lost if you had not known the area.",
+   "es": "Te habrías perdido si no hubieras conocido la zona.",
+   "fr": "Tu te serais perdu si tu n'avais pas connu le quartier."
+  },
+  "SUBJ": {
+   "pl": "Nie chcę, żebyście się zgubili w drodze powrotnej.",
+   "en": "I do not want you to get lost on the way back.",
+   "es": "No quiero que os perdáis en el camino de vuelta.",
+   "fr": "Je ne veux pas que vous vous perdiez sur le chemin du retour."
+  },
+  "SUBJ2": {
+   "pl": "Bałem się, że zgubiłeś się w wielkim mieście.",
+   "en": "I was afraid that you had got lost in the big city.",
+   "es": "Tenía miedo de que te perdieras en la ciudad grande.",
+   "fr": "J'avais peur que tu te sois perdu dans la grande ville."
+  }
+ },
  "more": {
-  "en": {},
+  "en": {
+   "PAST": [
+    {
+     "pl": "Podróżnik zgubił się w gęstym lesie.",
+     "en": "The traveller got lost in the thick forest.",
+     "es": "El viajero se perdió en el bosque espeso.",
+     "fr": "Le voyageur se perdit dans la forêt épaisse."
+    }
+   ]
+  },
   "es": {
+   "PAST": [
+    {
+     "pl": "Podróżnik zgubił się w gęstym lesie.",
+     "en": "The traveller got lost in the thick forest.",
+     "es": "El viajero se perdió en el bosque espeso.",
+     "fr": "Le voyageur se perdit dans la forêt épaisse."
+    }
+   ],
    "PERF": [
     {
      "es": "En las calles de Lyon, Oscar se ha perdido por completo.",
@@ -426,9 +522,29 @@
      "pl": "Na światłach trochę się gubi, ale idzie dalej.",
      "fr": "Au feu tricolore, elle se perd un peu, mais continue de marcher."
     }
+   ],
+   "COND2": [
+    {
+     "es": "Si se hubieran quedado en casa, se habrían perdido toda esta belleza.",
+     "pl": "Gdyby zostali w domu, przegapiliby całe to piękno.",
+     "fr": "S'ils étaient restés à la maison, ils auraient manqué toute cette beauté."
+    }
    ]
   },
   "fr": {
+   "PAST": [
+    {
+     "pl": "Ona nigdy nie zgubiła się za granicą.",
+     "en": "She has never got lost abroad.",
+     "es": "Nunca se ha perdido en el extranjero.",
+     "fr": "Elle ne s'est jamais perdue à l'étranger."
+    },
+    {
+     "fr": "Oscar s'est complètement perdu.",
+     "pl": "Na ulicach Lyonu Oscar całkowicie się zgubił.",
+     "es": "En las calles de Lyon, Oscar se ha perdido por completo."
+    }
+   ],
    "PRES": [
     {
      "fr": "Au feu tricolore, elle se perd un peu, mais continue de marcher.",
@@ -439,133 +555,930 @@
   }
  },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "abroad": {
+    "pl": "za granicą, za granicę",
+    "es": "en el extranjero",
+    "fr": "à l'étranger"
+   },
+   "afraid": {
+    "pl": "przestraszony, bać się",
+    "es": "asustado, tener miedo",
+    "fr": "effrayé, avoir peur"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "area": {
+    "pl": "obszar, okolica",
+    "es": "zona, área",
+    "fr": "région, zone"
+   },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
+   },
+   "because": {
+    "pl": "ponieważ, bo",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "big": {
+    "pl": "duży, wielki",
+    "es": "grande",
+    "fr": "grand, gros"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
+   "crowd": {
+    "pl": "tłum",
+    "es": "multitud",
+    "fr": "foule"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "forest": {
+    "pl": "las",
+    "es": "bosque",
+    "fr": "forêt"
+   },
+   "get": {
+    "pl": "gubić się (to get lost)",
+    "es": "perderse (to get lost)",
+    "fr": "se perdre (to get lost)"
+   },
+   "getting": {
+    "pl": "gubić się (to get lost)",
+    "es": "perderse (to get lost)",
+    "fr": "se perdre (to get lost)"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "got": {
+    "pl": "gubić się (to get lost)",
+    "es": "perderse (to get lost)",
+    "fr": "se perdre (to get lost)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "ignored": {
+    "pl": "ignorować, lekceważyć",
+    "es": "ignorar",
+    "fr": "ignorer"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "lost": {
+    "pl": "gubić, tracić, zgubić",
+    "es": "perder",
+    "fr": "perdre"
+   },
+   "map": {
+    "pl": "mapa",
+    "es": "mapa",
+    "fr": "carte, plan"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "narrow": {
+    "pl": "wąski, ciasny",
+    "es": "estrecho",
+    "fr": "étroit"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "promise": {
+    "pl": "obiecywać, obiecanka",
+    "es": "prometer, promesa",
+    "fr": "promettre, promesse"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "streets": {
+    "pl": "ulice",
+    "es": "calles",
+    "fr": "rues"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "thick": {
+    "pl": "gęsty, gruby",
+    "es": "grueso, denso",
+    "fr": "épais, dense"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tourists": {
+    "pl": "turyści",
+    "es": "turistas",
+    "fr": "touristes"
+   },
+   "traveller": {
+    "pl": "podróżnik, podróżniczka",
+    "es": "viajero",
+    "fr": "voyageur"
+   },
+   "underground": {
+    "pl": "metro",
+    "es": "metro",
+    "fr": "métro"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "way": {
+    "pl": "droga, sposób",
+    "es": "camino, manera",
+    "fr": "chemin, façon"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "with": {
+    "pl": "z, przy użyciu",
+    "es": "con",
+    "fr": "avec"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
+   }
+  },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "belleza": {
+    "pl": "piękno",
+    "fr": "beauté"
+   },
+   "bosque": {
+    "pl": "las",
+    "fr": "forêt"
+   },
    "calles": {
     "pl": "ulice",
     "fr": "rues"
    },
    "caminando": {
-    "pl": "idąc",
+    "pl": "chodzenie, idąc",
     "fr": "en marchant"
    },
+   "camino": {
+    "pl": "droga, ścieżka",
+    "fr": "chemin, route"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
    "completo": {
-    "pl": "pełny",
-    "fr": "complet"
+    "pl": "pełny, kompletny",
+    "fr": "complet, entier"
+   },
+   "conmigo": {
+    "pl": "ze mną",
+    "fr": "avec moi"
+   },
+   "conocido": {
+    "pl": "poznać, znać",
+    "fr": "connaître, faire connaissance"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "espeso": {
+    "pl": "gęsty, zagęszczony",
+    "fr": "épais, dense"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estamos": {
+    "pl": "być (my)",
+    "fr": "être (nous)"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estrechas": {
+    "pl": "wąskie, ciasne",
+    "fr": "étroites"
+   },
+   "extranjero": {
+    "pl": "zagranica, za granicą",
+    "fr": "étranger"
+   },
+   "grande": {
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "habrías": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hubieran": {
+    "pl": "mieć (oni, tryb przypuszczający)",
+    "fr": "avoir (ils, subjonctif)"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "ignorado": {
+    "pl": "ignorować, nie zwracać uwagi",
+    "fr": "ignorer"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lyon": {
     "pl": "Lyon (miasto)",
     "fr": "Lyon (ville)"
    },
+   "mapa": {
+    "pl": "mapa",
+    "fr": "carte"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "metro": {
+    "pl": "metro",
+    "fr": "métro"
+   },
+   "miedo": {
+    "pl": "strach, lęk",
+    "fr": "peur"
+   },
+   "multitud": {
+    "pl": "tłum",
+    "fr": "foule"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nos": {
+    "pl": "nam, nas",
+    "fr": "nous"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "os": {
+    "pl": "wam, was (zaimek)",
+    "fr": "vous (pronom)"
+   },
    "oscar": {
     "pl": "Oscar (imię)",
     "fr": "Oscar (prénom)"
    },
+   "perderse": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perderéis": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perderíamos": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
    "perdido": {
-    "pl": "zagubiony",
-    "fr": "perdu"
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdiendo": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdieras": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdimos": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdió": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdáis": {
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "perdían": {
+    "pl": "gubić się",
+    "fr": "se perdre"
    },
    "pero": {
     "pl": "ale",
     "fr": "mais"
    },
    "pierde": {
-    "pl": "se pierde – gubić się",
-    "fr": "se pierde – se perdre"
+    "pl": "gubić się",
+    "fr": "se perdre"
+   },
+   "pierdes": {
+    "pl": "gubić się",
+    "fr": "se perdre"
    },
    "poco": {
-    "pl": "trochę",
-    "fr": "un peu"
+    "pl": "mało, trochę",
+    "fr": "peu, un peu"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "porque": {
+    "pl": "ponieważ, bo",
+    "fr": "parce que"
+   },
+   "prometo": {
+    "pl": "obiecywać, przyrzekać",
+    "fr": "promettre"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quedado": {
+    "pl": "zostawać, zostać",
+    "fr": "rester"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "se": {
-    "pl": "się",
-    "fr": "se (pronom réfléchi)"
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
    },
    "semáforo": {
-    "pl": "sygnalizacja świetlna",
-    "fr": "feu tricolore"
+    "pl": "sygnalizacja świetlna, światła",
+    "fr": "feu (tricolore)"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
    },
    "sigue": {
-    "pl": "podąża",
-    "fr": "continue"
+    "pl": "nadal być, trwać się",
+    "fr": "continuer, suivre"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "temo": {
+    "pl": "obawiać się, bać się",
+    "fr": "craindre, avoir peur"
+   },
+   "tenía": {
+    "pl": "mieć (on/ona)",
+    "fr": "avoir (il/elle)"
+   },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
+   "turistas": {
+    "pl": "turyści",
+    "fr": "touristes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "viajero": {
+    "pl": "podróżnik, podróżny",
+    "fr": "voyageur"
+   },
+   "vuelta": {
+    "pl": "powrót, droga powrotna",
+    "fr": "retour"
+   },
+   "zona": {
+    "pl": "strefa, obszar, okolica",
+    "fr": "zone, région"
    }
   },
   "fr": {
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "carte": {
+    "pl": "mapa, karta, pocztówka",
+    "es": "mapa, tarjeta"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chemin": {
+    "pl": "droga, ścieżka",
+    "es": "camino"
+   },
+   "complètement": {
+    "pl": "całkowicie, zupełnie",
+    "es": "completamente"
+   },
+   "connu": {
+    "pl": "znać, poznać (imiesłów)",
+    "es": "conocido, conocer"
    },
    "continue": {
-    "pl": "potoczy się",
-    "es": "sigue"
+    "pl": "kontynuować, ciągnąć",
+    "es": "continuar, seguir"
+   },
+   "crois": {
+    "pl": "wierzyć, sądzić",
+    "es": "creer"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
    "feu": {
     "pl": "ogień",
     "es": "fuego"
    },
+   "forêt": {
+    "pl": "las",
+    "es": "bosque"
+   },
+   "foule": {
+    "pl": "tłum",
+    "es": "multitud"
+   },
+   "grande": {
+    "pl": "duża, wielka",
+    "es": "grande"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "ignoré": {
+    "pl": "ignorować, zignorować",
+    "es": "ignorar"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'étranger": {
+    "pl": "zagranica, za granicą",
+    "es": "el extranjero"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "m'étais": {
+    "pl": "mieć (ja, czas zapr.)",
+    "es": "haber (yo)"
+   },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "marcher": {
-    "pl": "iść",
-    "es": "caminar"
+    "pl": "chodzić, iść pieszo",
+    "es": "caminar, andar"
+   },
+   "moi": {
+    "pl": "ja, mnie",
+    "es": "mí, yo"
+   },
+   "métro": {
+    "pl": "metro",
+    "es": "metro"
+   },
+   "n'avais": {
+    "pl": "mieć (ja, przecz.)",
+    "es": "tener (yo, neg.)"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "oscar": {
+    "pl": "Oscar (imię)",
+    "es": "Oscar (nombre)"
+   },
+   "parce": {
+    "pl": "ponieważ (parce que)",
+    "es": "porque (parce que)"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "perd": {
-    "pl": "se perdre – gubić się",
-    "es": "se perdre – perderse"
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdaient": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdiez": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdit": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdre": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdrez": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdrions": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perds": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdu": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdue": {
+    "pl": "gubić się",
+    "es": "perderse"
+   },
+   "perdus": {
+    "pl": "gubić się",
+    "es": "perderse"
    },
    "peu": {
-    "pl": "mało",
+    "pl": "mało, trochę",
     "es": "poco"
    },
+   "peur": {
+    "pl": "strach, lęk",
+    "es": "miedo"
+   },
+   "promets": {
+    "pl": "obiecywać, przyrzekać",
+    "es": "prometer"
+   },
+   "quartier": {
+    "pl": "dzielnica, okręg",
+    "es": "barrio"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "retour": {
+    "pl": "powrót, zwrot",
+    "es": "regreso, vuelta"
+   },
+   "rues": {
+    "pl": "ulice",
+    "es": "calles"
+   },
+   "s'est": {
+    "pl": "mieć (siebie)",
+    "es": "haber (se)"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
    "se": {
-    "pl": "się",
+    "pl": "się (zaimek zwrotny)",
     "es": "se"
+   },
+   "serais": {
+    "pl": "być (ja, tryb warunkowy)",
+    "es": "ser/estar (yo, condicional)"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "sois": {
+    "pl": "być (imiesłów/tryb)",
+    "es": "ser, estar (subjuntivo)"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "sur": {
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "touristes": {
+    "pl": "turyści",
+    "es": "turistas"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
    },
    "tricolore": {
     "pl": "feu tricolore – sygnalizacja świetlna",
     "es": "feu tricolore – semáforo"
    },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "va": {
+    "pl": "iść, jechać",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "voyageur": {
+    "pl": "podróżny, podróżnik",
+    "es": "viajero"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "épaisse": {
+    "pl": "gęsty, gruby (rodz. żeński)",
+    "es": "espeso, denso (fem.)"
+   },
+   "étroites": {
+    "pl": "wąskie",
+    "es": "estrechas, angostas"
    }
   }
  },
@@ -588,7 +1501,76 @@
    "were getting lost": "en/tts/766edf0f84ca.m4a",
    "am getting lost": "en/tts/5ab9a7c4e6a0.m4a",
    "are getting lost": "en/tts/07b4558f4142.m4a",
-   "is getting lost": "en/tts/d38b4820d42c.m4a"
+   "is getting lost": "en/tts/d38b4820d42c.m4a",
+   "I had got lost because I had ignored the map.": "en/tts/fd8e1967fe8e.m4a",
+   "The traveller got lost in the thick forest.": "en/tts/fd85b9af6705.m4a",
+   "The tourists were getting lost in the narrow streets.": "en/tts/3fdc2df8653f.m4a",
+   "We got lost on the underground yesterday.": "en/tts/610f0ba5fc38.m4a",
+   "She has never got lost abroad.": "en/tts/261af293fb1a.m4a",
+   "You always get lost in this city.": "en/tts/83f76bcd2159.m4a",
+   "I am afraid we are getting lost.": "en/tts/404fa100ec8e.m4a",
+   "She is going to get lost in this crowd.": "en/tts/7ea4ceca9f4a.m4a",
+   "You will not get lost with me, I promise.": "en/tts/c96f2a51df53.m4a",
+   "Without a map, we would get lost in this forest.": "en/tts/0f05d604b871.m4a",
+   "You would have got lost if you had not known the area.": "en/tts/26dc467c5305.m4a",
+   "I do not want you to get lost on the way back.": "en/tts/8a6dad85e5b4.m4a",
+   "I was afraid that you had got lost in the big city.": "en/tts/887806ea078f.m4a",
+   "ignored": "en/tts/607267cb3412.m4a",
+   "narrow": "en/tts/4ae86138e0d1.m4a",
+   "underground": "en/tts/a5518692094c.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "abroad": "en/tts/19f20c95bbf8.m4a",
+   "afraid": "en/tts/10660054080d.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "area": "en/tts/a985336f1f80.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "because": "en/tts/436652023fd7.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "crowd": "en/tts/e260a0de23fe.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "forest": "en/tts/bb79cb9e35c7.m4a",
+   "get": "en/tts/bee89653615d.m4a",
+   "getting": "en/tts/72c72a0cdb35.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "got": "en/tts/bfab7935dcb2.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "lost": "en/tts/e5bccdfec9ee.m4a",
+   "map": "en/tts/b9400f267e6e.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "promise": "en/tts/a371a889c03f.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "streets": "en/tts/5dd4d29991f9.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "thick": "en/tts/e88ce8d364e2.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tourists": "en/tts/a960f0ff4fdc.m4a",
+   "traveller": "en/tts/8267350915cb.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "way": "en/tts/0516218f1d3d.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "me había perdido": "es/tts/17a15b1f8e12.m4a",
@@ -663,28 +1645,103 @@
    "nos perdiéramos": "es/tts/ac4c66a85161.m4a",
    "os perdierais": "es/tts/ffbb507ca1bb.m4a",
    "se perdieran": "es/tts/696f45703879.m4a",
+   "Me había perdido porque había ignorado el mapa.": "es/tts/428f902e435f.m4a",
+   "El viajero se perdió en el bosque espeso.": "es/tts/eeba3ecb636a.m4a",
+   "Los turistas se perdían por las calles estrechas.": "es/tts/308b12172f6a.m4a",
+   "Ayer nos perdimos en el metro.": "es/tts/a3e7f7c95cd3.m4a",
+   "Nunca se ha perdido en el extranjero.": "es/tts/2b29039012c6.m4a",
+   "Siempre te pierdes en esta ciudad.": "es/tts/5cbc28f5b41b.m4a",
+   "Me temo que nos estamos perdiendo.": "es/tts/d69112a76cd5.m4a",
+   "Ella va a perderse en esta multitud.": "es/tts/29cd2078273b.m4a",
+   "Conmigo no os perderéis, lo prometo.": "es/tts/5eb4042425e7.m4a",
+   "Sin mapa, nos perderíamos en este bosque.": "es/tts/7dfe5fc05c52.m4a",
+   "Te habrías perdido si no hubieras conocido la zona.": "es/tts/e36c83d87599.m4a",
+   "No quiero que os perdáis en el camino de vuelta.": "es/tts/99742ab291ec.m4a",
+   "Tenía miedo de que te perdieras en la ciudad grande.": "es/tts/b90a470b60c9.m4a",
    "En las calles de Lyon, Oscar se ha perdido por completo.": "es/tts/f32005dfad10.m4a",
    "En el semáforo se pierde un poco, pero sigue caminando.": "es/tts/e2d1db44307c.m4a",
+   "Si se hubieran quedado en casa, se habrían perdido toda esta belleza.": "es/tts/e8a6b0c61513.m4a",
+   "belleza": "es/tts/d6b8cf348c73.m4a",
+   "espeso": "es/tts/58c666823d24.m4a",
+   "estrechas": "es/tts/70cd30a09ee6.m4a",
+   "ignorado": "es/tts/3cc0688d1d7b.m4a",
    "sigue": "es/tts/98f46092f24b.m4a",
    "perderse": "es/tts/ed1f6120617b.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "bosque": "es/tts/d1678503a7ee.m4a",
    "calles": "es/tts/8483243c453a.m4a",
    "caminando": "es/tts/09f7992025f5.m4a",
+   "camino": "es/tts/8c2494a8054d.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
    "completo": "es/tts/e5e0d449f8b1.m4a",
+   "conmigo": "es/tts/5c79bfb6895a.m4a",
+   "conocido": "es/tts/e2514a413c6a.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estamos": "es/tts/8750ae59889c.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "extranjero": "es/tts/9db6fb63da53.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "habrías": "es/tts/d0a57c5929d9.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hubieran": "es/tts/c4ef2aadb0d8.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "lyon": "es/tts/114b5bc7a9ac.m4a",
+   "mapa": "es/tts/064dfd24b1af.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "metro": "es/tts/add35edbb950.m4a",
+   "miedo": "es/tts/6e4a21e47583.m4a",
+   "multitud": "es/tts/364f360b6ea5.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "os": "es/tts/5b5fab8805f7.m4a",
    "oscar": "es/tts/eed2459d4dae.m4a",
+   "perderéis": "es/tts/62985d83549a.m4a",
+   "perderíamos": "es/tts/6436bccbc700.m4a",
    "perdido": "es/tts/b8788168cf2c.m4a",
+   "perdiendo": "es/tts/d4cb8a9c0582.m4a",
+   "perdieras": "es/tts/7828cc836f7d.m4a",
+   "perdimos": "es/tts/0162b8d33611.m4a",
+   "perdió": "es/tts/eec8da86084c.m4a",
+   "perdáis": "es/tts/611ff9f1acdd.m4a",
+   "perdían": "es/tts/6039ad175008.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "pierde": "es/tts/3991c0cafce9.m4a",
+   "pierdes": "es/tts/b67b906a15ff.m4a",
    "poco": "es/tts/303a7e17ec88.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "prometo": "es/tts/0c1b77e092bf.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quedado": "es/tts/525483f965cd.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
    "semáforo": "es/tts/11efade64ec9.m4a",
-   "un": "es/tts/fc4940493590.m4a"
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "temo": "es/tts/fd2cb996cab1.m4a",
+   "tenía": "es/tts/169a1155898c.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "turistas": "es/tts/cda635058e93.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "viajero": "es/tts/657574263928.m4a",
+   "vuelta": "es/tts/457e3e99732d.m4a",
+   "zona": "es/tts/7965c16ac060.m4a"
   },
   "fr": {
    "se perdre": "fr/tts/486dd00e649a.m4a",
@@ -757,19 +1814,100 @@
    "nous soyons perdu(e)s": "fr/tts/148b078f9ac3.m4a",
    "vous soyez perdu(e)(s)": "fr/tts/508bffb2b6d4.m4a",
    "se soient perdu(e)s": "fr/tts/89efb5b36fd8.m4a",
+   "Je m'étais perdu parce que j'avais ignoré la carte.": "fr/tts/813c8c4cd06c.m4a",
+   "Le voyageur se perdit dans la forêt épaisse.": "fr/tts/07bffaf80604.m4a",
+   "Les touristes se perdaient dans les rues étroites.": "fr/tts/93a80991c466.m4a",
+   "Hier, nous nous sommes perdus dans le métro.": "fr/tts/87c593a865da.m4a",
+   "Elle ne s'est jamais perdue à l'étranger.": "fr/tts/ac5a3f3cb5a5.m4a",
+   "Tu te perds toujours dans cette ville.": "fr/tts/8a65de6dd929.m4a",
+   "Je crois que nous sommes en train de nous perdre.": "fr/tts/a88c217d4253.m4a",
+   "Elle va se perdre dans cette foule.": "fr/tts/42e66c237bca.m4a",
+   "Avec moi, vous ne vous perdrez pas, je vous le promets.": "fr/tts/09ec3dba3318.m4a",
+   "Sans carte, nous nous perdrions dans cette forêt.": "fr/tts/e1db7eb99fbe.m4a",
+   "Tu te serais perdu si tu n'avais pas connu le quartier.": "fr/tts/87cbaf658c69.m4a",
+   "Je ne veux pas que vous vous perdiez sur le chemin du retour.": "fr/tts/5bf71dde17f8.m4a",
+   "J'avais peur que tu te sois perdu dans la grande ville.": "fr/tts/d425fed96e20.m4a",
+   "Oscar s'est complètement perdu.": "fr/tts/b9f964977f05.m4a",
    "Au feu tricolore, elle se perd un peu, mais continue de marcher.": "fr/tts/2e3537a5fffe.m4a",
+   "ignoré": "fr/tts/001260cbe8f3.m4a",
+   "métro": "fr/tts/4ed041e12de9.m4a",
+   "tricolore": "fr/tts/9e35de1f9377.m4a",
+   "épaisse": "fr/tts/2405857d6500.m4a",
+   "étroites": "fr/tts/e84bdcc4bda4.m4a",
    "au": "fr/tts/5d133ed0ad60.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "carte": "fr/tts/f301611b8c9b.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chemin": "fr/tts/de64a427db84.m4a",
+   "complètement": "fr/tts/229ae21e80f7.m4a",
+   "connu": "fr/tts/9b917bf9822a.m4a",
    "continue": "fr/tts/05777d33e651.m4a",
+   "crois": "fr/tts/11bf14a9ead2.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
    "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
    "feu": "fr/tts/f4fff90c75ee.m4a",
+   "forêt": "fr/tts/ade50ac5c2b3.m4a",
+   "foule": "fr/tts/dd9eea38cbee.m4a",
+   "grande": "fr/tts/53e6217aea64.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'étranger": "fr/tts/603e50fad4ff.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "m'étais": "fr/tts/9d26564a1a11.m4a",
    "mais": "fr/tts/ed007a8efd2a.m4a",
    "marcher": "fr/tts/c4b0ea2ba567.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "n'avais": "fr/tts/4d441e058581.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "oscar": "fr/tts/ef54acd12b8d.m4a",
+   "parce": "fr/tts/88c52bb15e09.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
    "perd": "fr/tts/a026c18a0d96.m4a",
+   "perdaient": "fr/tts/e03829b6d598.m4a",
+   "perdiez": "fr/tts/1f3c23df4b99.m4a",
+   "perdit": "fr/tts/b256bf62a3c6.m4a",
+   "perdre": "fr/tts/d24647cd5b41.m4a",
+   "perdrez": "fr/tts/1c6f84751f3f.m4a",
+   "perdrions": "fr/tts/f7b55afa4a3e.m4a",
+   "perds": "fr/tts/222363906abd.m4a",
+   "perdu": "fr/tts/1f021fd42d79.m4a",
+   "perdue": "fr/tts/e75b0b8a3f5b.m4a",
+   "perdus": "fr/tts/4871222efd46.m4a",
    "peu": "fr/tts/74729f472e29.m4a",
+   "peur": "fr/tts/43f012c4372a.m4a",
+   "promets": "fr/tts/2c5c5168d874.m4a",
+   "quartier": "fr/tts/0231eea66780.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "retour": "fr/tts/45dd6836e205.m4a",
+   "rues": "fr/tts/b5629518970c.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
    "se": "fr/tts/a8e570fbc8b1.m4a",
-   "tricolore": "fr/tts/9e35de1f9377.m4a",
-   "un": "fr/tts/2d524cbc5554.m4a"
+   "serais": "fr/tts/91d3d233b5e7.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "sois": "fr/tts/46bbb59e4aee.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "touristes": "fr/tts/a1a54c3d53f1.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "voyageur": "fr/tts/2db5bd20dcff.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

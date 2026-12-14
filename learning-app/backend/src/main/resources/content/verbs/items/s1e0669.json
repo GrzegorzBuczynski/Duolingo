@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy policja przyszła, ktoś już ukradł skarb z muzeum.",
+   "en": "When the police arrived, somebody had already stolen the treasure from the museum.",
+   "es": "Cuando llegó la policía, alguien ya había robado el tesoro del museo.",
+   "fr": "Quand la police est arrivée, quelqu'un avait déjà volé le trésor du musée."
+  },
+  "LIT": {
+   "pl": "Tamten dzień nadszedł, gdy złodziej skradł ostatni dokument.",
+   "en": "That day came when the thief stole the last document.",
+   "es": "Llegó el día en que el ladrón robó el último documento.",
+   "fr": "Vint le jour où le voleur vola le dernier document."
+  },
+  "IMPF": {
+   "pl": "On kradł chleb z tego sklepu co wieczór.",
+   "en": "He was stealing bread from that shop every evening.",
+   "es": "Robaba pan de esa tienda todas las tardes.",
+   "fr": "Il volait du pain dans cette boutique tous les soirs."
+  },
+  "PAST": {
+   "pl": "Wczoraj ktoś ukradł mi portfel w autobusie.",
+   "en": "Yesterday somebody stole my wallet on the bus.",
+   "es": "Ayer alguien me robó la cartera en el autobús.",
+   "fr": "Hier, quelqu'un a volé mon portefeuille dans le bus."
+  },
+  "PERF": {
+   "pl": "Nigdy wcześniej nie ukradli niczego ze sklepu.",
+   "en": "They have never stolen anything from a shop before.",
+   "es": "Nunca han robado nada de una tienda.",
+   "fr": "Ils n'ont jamais rien volé dans un magasin."
+  },
+  "PRES": {
+   "pl": "W tej okolicy złodzieje często kradną rowery.",
+   "en": "In this neighbourhood thieves often steal bicycles.",
+   "es": "En este barrio los ladrones a menudo roban bicicletas.",
+   "fr": "Dans ce quartier, les voleurs volent souvent des vélos."
+  },
+  "CONT": {
+   "pl": "Złodziej właśnie kradnie torebkę tej turystce!",
+   "en": "The thief is stealing that tourist's bag right now!",
+   "es": "¡El ladrón está robando el bolso de esa turista ahora mismo!",
+   "fr": "Le voleur est en train de voler le sac de cette touriste en ce moment !"
+  },
+  "NEAR": {
+   "pl": "Zamierzasz ukraść mój rower?",
+   "en": "Are you going to steal my bike?",
+   "es": "¿Vas a robar mi bici?",
+   "fr": "Tu vas voler mon vélo ?"
+  },
+  "FUT": {
+   "pl": "Nie ukradnę ci niczego, bo nie jestem złodziejem.",
+   "en": "I will not steal from you, because I am not a thief.",
+   "es": "No te robaré, porque no soy un ladrón.",
+   "fr": "Je ne te volerai pas, parce que je ne suis pas un voleur."
+  },
+  "COND": {
+   "pl": "Nigdy nie ukradłbym niczego, nawet gdybym był głodny.",
+   "en": "I would never steal anything, even if I were hungry.",
+   "es": "Nunca robaría nada, aunque tuviera hambre.",
+   "fr": "Je ne volerais jamais rien, même si j'avais faim."
+  },
+  "COND2": {
+   "pl": "Oni ukradliby klucze, gdyby strażnik zasnął.",
+   "en": "They would have stolen the keys if the guard had fallen asleep.",
+   "es": "Habrían robado las llaves si el guardia se hubiera dormido.",
+   "fr": "Ils auraient volé les clés si le gardien s'était endormi."
+  },
+  "SUBJ": {
+   "pl": "Nie chcę, żebyś kradł słodycze ze sklepu.",
+   "en": "I do not want you to steal sweets from the shop.",
+   "es": "No quiero que robes caramelos de la tienda.",
+   "fr": "Je ne veux pas que tu voles des bonbons dans le magasin."
+  },
+  "SUBJ2": {
+   "pl": "Nie sądziłem, że ona ukradła pieniądze.",
+   "en": "I never thought she had stolen the money.",
+   "es": "No pensaba que ella robara el dinero.",
+   "fr": "Je ne pensais pas qu'elle ait volé l'argent."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Tamten dzień nadszedł, gdy złodziej skradł ostatni dokument.",
+     "en": "That day came when the thief stole the last document.",
+     "es": "Llegó el día en que el ladrón robó el último documento.",
+     "fr": "Vint le jour où le voleur vola le dernier document."
+    },
     {
      "en": "He stole the portrait to sell it to a rich collector.",
      "pl": "Ukradł portret, żeby sprzedać go bogatemu kolekcjonerowi.",
@@ -436,6 +521,12 @@
   "es": {
    "PAST": [
     {
+     "pl": "Tamten dzień nadszedł, gdy złodziej skradł ostatni dokument.",
+     "en": "That day came when the thief stole the last document.",
+     "es": "Llegó el día en que el ladrón robó el último documento.",
+     "fr": "Vint le jour où le voleur vola le dernier document."
+    },
+    {
      "es": "Robó el retrato para venderlo a un coleccionista rico.",
      "pl": "Ukradł portret, żeby sprzedać go bogatemu kolekcjonerowi.",
      "fr": "Il a volé le portrait pour le vendre à un riche collectionneur."
@@ -452,29 +543,108 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Nigdy wcześniej nie ukradli niczego ze sklepu.",
+     "en": "They have never stolen anything from a shop before.",
+     "es": "Nunca han robado nada de una tienda.",
+     "fr": "Ils n'ont jamais rien volé dans un magasin."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "an": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "anything": {
+    "pl": "cokolwiek, cokolwiek",
+    "es": "algo, nada",
+    "fr": "quelque chose, rien"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "asleep": {
+    "pl": "spać, zasnąć",
+    "es": "dormir(se), quedarse dormido",
+    "fr": "dormir, s'endormir"
+   },
+   "bag": {
+    "pl": "torba, torebka",
+    "es": "bolsa, bolso",
+    "fr": "sac"
+   },
+   "because": {
+    "pl": "ponieważ, bo",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "bicycles": {
+    "pl": "rowery",
+    "es": "bicicletas",
+    "fr": "vélos, bicyclettes"
+   },
+   "bike": {
+    "pl": "rower",
+    "es": "bici, bicicleta",
+    "fr": "vélo"
+   },
+   "bread": {
+    "pl": "chleb",
+    "es": "pan",
+    "fr": "pain"
+   },
    "buried": {
-    "pl": "zakopał",
-    "es": "había enterrado",
-    "fr": "avait enterrée"
+    "pl": "zakopywać, pochować",
+    "es": "enterrar",
+    "fr": "enterrer"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús",
+    "fr": "bus"
+   },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "cheque": {
     "pl": "czek",
@@ -486,38 +656,128 @@
     "es": "coleccionista",
     "fr": "collectionneur"
    },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento",
+    "fr": "document"
+   },
+   "even": {
+    "pl": "nawet",
+    "es": "incluso, incluso si",
+    "fr": "même"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "fallen": {
+    "pl": "upadać, spaść",
+    "es": "caer, caerse",
+    "fr": "tomber"
+   },
    "field": {
     "pl": "pole",
     "es": "campo",
     "fr": "champ"
    },
    "first": {
-    "pl": "pierwszy",
+    "pl": "pierwszy, najpierw",
     "es": "primero",
     "fr": "premier"
+   },
+   "from": {
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "greedy": {
     "pl": "chciwy",
     "es": "codicioso",
     "fr": "avide"
    },
+   "guard": {
+    "pl": "strażnik, straż",
+    "es": "guardia, vigilante",
+    "fr": "gardien, garde"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
    "he": {
     "pl": "on",
     "es": "él",
     "fr": "il"
    },
+   "hungry": {
+    "pl": "głodny",
+    "es": "hambriento, con hambre",
+    "fr": "affamé, avoir faim"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "is": {
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "keys": {
+    "pl": "klucze",
+    "es": "llaves",
+    "fr": "clés"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "man": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre",
     "fr": "homme"
    },
@@ -526,10 +786,55 @@
     "es": "dinero",
     "fr": "argent"
    },
+   "museum": {
+    "pl": "muzeum",
+    "es": "museo",
+    "fr": "musée"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "neighbourhood": {
+    "pl": "sąsiedztwo, dzielnica",
+    "es": "barrio, vecindario",
+    "fr": "quartier, voisinage"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
    "old": {
     "pl": "stary",
-    "es": "viejo",
-    "fr": "vieux"
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "police": {
+    "pl": "policja",
+    "es": "policía",
+    "fr": "police"
    },
    "portrait": {
     "pl": "portret",
@@ -537,63 +842,232 @@
     "fr": "portrait"
    },
    "racket": {
-    "pl": "rakieta (do tenisa)",
-    "es": "raqueta (de tenis)",
-    "fr": "raquette (de tennis)"
+    "pl": "rakieta",
+    "es": "raqueta",
+    "fr": "raquette"
    },
    "rich": {
     "pl": "bogaty",
     "es": "rico",
     "fr": "riche"
    },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
    "sell": {
-    "pl": "sprzedać",
+    "pl": "sprzedawać",
     "es": "vender",
     "fr": "vendre"
    },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shop": {
+    "pl": "sklep",
+    "es": "tienda",
+    "fr": "boutique, magasin"
+   },
+   "somebody": {
+    "pl": "ktoś",
+    "es": "alguien",
+    "fr": "quelqu'un"
+   },
+   "steal": {
+    "pl": "kraść",
+    "es": "robar",
+    "fr": "voler"
+   },
+   "stealing": {
+    "pl": "kraść",
+    "es": "robar",
+    "fr": "voler"
+   },
    "stole": {
-    "pl": "ukradł",
-    "es": "robó",
-    "fr": "a volé"
+    "pl": "kraść",
+    "es": "robar",
+    "fr": "voler"
+   },
+   "stolen": {
+    "pl": "kraść",
+    "es": "robar",
+    "fr": "voler"
+   },
+   "sweets": {
+    "pl": "słodycze, cukierki",
+    "es": "dulces, golosinas",
+    "fr": "bonbons, sucreries"
    },
    "tennis": {
-    "pl": "tenisowy",
-    "es": "de tenis",
-    "fr": "de tennis"
+    "pl": "tenis",
+    "es": "tenis",
+    "fr": "tennis"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "their": {
-    "pl": "ich",
-    "es": "sus",
-    "fr": "leur"
+    "pl": "ich, ich",
+    "es": "su, sus",
+    "fr": "leur, leurs"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "thief": {
+    "pl": "złodziej",
+    "es": "ladrón",
+    "fr": "voleur"
+   },
+   "thieves": {
+    "pl": "złodzieje",
+    "es": "ladrones",
+    "fr": "voleurs"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "thought": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
+   },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tourist's": {
+    "pl": "turysty (dopełniacz)",
+    "es": "del turista",
+    "fr": "du touriste"
+   },
+   "treasure": {
+    "pl": "skarb",
+    "es": "tesoro",
+    "fr": "trésor"
+   },
+   "wallet": {
+    "pl": "portfel",
+    "es": "cartera, billetera",
+    "fr": "portefeuille"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alguien": {
+    "pl": "ktoś, ktokolwiek",
+    "fr": "quelqu'un"
    },
    "antiguo": {
-    "pl": "stary",
-    "fr": "ancien"
+    "pl": "stary, dawny, starożytny",
+    "fr": "ancien, vieux"
+   },
+   "aunque": {
+    "pl": "chociaż, choć",
+    "fr": "bien que, même si"
+   },
+   "autobús": {
+    "pl": "autobus",
+    "fr": "bus, autobus"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "barrio": {
+    "pl": "dzielnica, osiedle",
+    "fr": "quartier"
+   },
+   "bici": {
+    "pl": "rower",
+    "fr": "vélo"
+   },
+   "bicicletas": {
+    "pl": "rowery",
+    "fr": "vélos, bicyclettes"
+   },
+   "bolso": {
+    "pl": "torebka",
+    "fr": "sac à main"
    },
    "campo": {
-    "pl": "boisko",
-    "fr": "terrain"
+    "pl": "pole, wieś",
+    "fr": "champ, campagne"
+   },
+   "caramelos": {
+    "pl": "cukierki, landrynki",
+    "fr": "bonbons"
+   },
+   "cartera": {
+    "pl": "portfel, torebka",
+    "fr": "portefeuille, sac à main"
    },
    "cheque": {
     "pl": "czek",
@@ -607,45 +1081,189 @@
     "pl": "kolekcjoner",
     "fr": "collectionneur"
    },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "dinero": {
     "pl": "pieniądze",
     "fr": "argent"
    },
+   "documento": {
+    "pl": "dokument",
+    "fr": "document"
+   },
+   "dormido": {
+    "pl": "spać, przespać",
+    "fr": "dormir"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour, journée"
+   },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "enterró": {
-    "pl": "zakopał",
-    "fr": "a enterré"
+    "pl": "grzebać, zakopywać, pochować",
+    "fr": "enterrer"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "está": {
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "guardia": {
+    "pl": "strażnik, straż",
+    "fr": "gardien, garde"
+   },
+   "habrían": {
+    "pl": "mieć (tryb warunkowy, oni)",
+    "fr": "avoir (conditionnel, ils)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hambre": {
+    "pl": "głód, głód (odczuwać)",
+    "fr": "faim"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "ladrones": {
+    "pl": "złodzieje",
+    "fr": "voleurs"
+   },
+   "ladrón": {
+    "pl": "złodziej",
+    "fr": "voleur"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llaves": {
+    "pl": "klucze",
+    "fr": "clés"
+   },
+   "llegó": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "menudo": {
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "museo": {
+    "pl": "muzeum",
+    "fr": "musée"
+   },
+   "nada": {
+    "pl": "nic",
+    "fr": "rien"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "pan": {
+    "pl": "chleb",
+    "fr": "pain"
+   },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
+   "pensaba": {
+    "pl": "myśleć, sądzić",
+    "fr": "penser"
+   },
+   "policía": {
+    "pl": "policja",
+    "fr": "police"
+   },
+   "porque": {
+    "pl": "ponieważ, bo",
+    "fr": "parce que"
+   },
    "primero": {
-    "pl": "najpierw",
-    "fr": "d'abord"
+    "pl": "najpierw, pierwszy",
+    "fr": "d'abord, premier"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "raqueta": {
     "pl": "rakieta",
@@ -659,36 +1277,453 @@
     "pl": "bogaty",
     "fr": "riche"
    },
+   "robaba": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robado": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "roban": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robando": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robar": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robara": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robaré": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robaría": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "robes": {
+    "pl": "kraść",
+    "fr": "voler"
+   },
    "robó": {
-    "pl": "ukradł",
-    "fr": "a volé"
+    "pl": "kraść",
+    "fr": "voler"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "soy": {
+    "pl": "być (ja)",
+    "fr": "être (je)"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tardes": {
+    "pl": "popołudnia",
+    "fr": "après-midis"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
    },
    "tenis": {
     "pl": "tenis",
     "fr": "tennis"
    },
+   "tesoro": {
+    "pl": "skarb",
+    "fr": "trésor"
+   },
+   "tienda": {
+    "pl": "namiot, sklep",
+    "fr": "tente, magasin"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "turista": {
+    "pl": "turystka, turysta",
+    "fr": "touriste"
+   },
+   "tuviera": {
+    "pl": "mieć",
+    "fr": "avoir"
+   },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
    },
    "venderlo": {
     "pl": "sprzedać go",
     "fr": "le vendre"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "último": {
+    "pl": "ostatni, ostatnia",
+    "fr": "dernier, dernière"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "llegada"
+   },
+   "auraient": {
+    "pl": "mieć (oni, tryb warunkowy)",
+    "es": "haber (ellos, condicional)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "bonbons": {
+    "pl": "cukierki, słodycze",
+    "es": "caramelos, golosinas"
+   },
+   "boutique": {
+    "pl": "sklep, butik",
+    "es": "tienda, boutique"
+   },
+   "bus": {
+    "pl": "autobus",
+    "es": "autobús, bus"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "clés": {
+    "pl": "klucze",
+    "es": "llaves"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernier": {
+    "pl": "ostatni, ubiegły",
+    "es": "último"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "document": {
+    "pl": "dokument",
+    "es": "documento"
+   },
+   "du": {
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "endormi": {
+    "pl": "zasypiać, zaśnie (imiesłów)",
+    "es": "dormirse (participio)"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "faim": {
+    "pl": "głód",
+    "es": "hambre"
+   },
+   "gardien": {
+    "pl": "strażnik, dozorca",
+    "es": "guardián, vigilante"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "l'argent": {
+    "pl": "pieniądze",
+    "es": "el dinero"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "magasin": {
+    "pl": "sklep",
+    "es": "tienda"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "musée": {
+    "pl": "muzeum",
+    "es": "museo"
+   },
+   "même": {
+    "pl": "to samo, ten sam",
+    "es": "mismo"
+   },
+   "n'ont": {
+    "pl": "nie mieć (oni)",
+    "es": "no haber (ellos)"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "où": {
+    "pl": "gdzie",
+    "es": "dónde, donde"
+   },
+   "pain": {
+    "pl": "chleb",
+    "es": "pan"
+   },
+   "parce": {
+    "pl": "ponieważ (parce que)",
+    "es": "porque (parce que)"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pensais": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer"
+   },
+   "police": {
+    "pl": "policja",
+    "es": "policía"
+   },
+   "portefeuille": {
+    "pl": "portfel",
+    "es": "la cartera, el portamonedas"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "quartier": {
+    "pl": "dzielnica, okręg",
+    "es": "barrio"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "quelqu'un": {
+    "pl": "ktoś",
+    "es": "alguien"
+   },
+   "rien": {
+    "pl": "nic",
+    "es": "nada"
+   },
+   "s'était": {
+    "pl": "się (czas zaprzeszły, mieć)",
+    "es": "se (pluscuamperfecto, haber)"
+   },
+   "sac": {
+    "pl": "torba, torebka",
+    "es": "bolso, saco"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soirs": {
+    "pl": "wieczory",
+    "es": "noches, tardes"
+   },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo, frecuentemente"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "touriste": {
+    "pl": "turystka, turysta",
+    "es": "turista"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "trésor": {
+    "pl": "skarb",
+    "es": "tesoro"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vint": {
+    "pl": "przyjść (on, czas przeszły)",
+    "es": "venir (él, pasado)"
+   },
+   "vola": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "volait": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "volent": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "voler": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "volerai": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "volerais": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "voles": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "voleur": {
+    "pl": "złodziej",
+    "es": "ladrón"
+   },
+   "voleurs": {
+    "pl": "złodzieje",
+    "es": "ladrones"
+   },
+   "volé": {
+    "pl": "kraść",
+    "es": "robar"
+   },
+   "vélo": {
+    "pl": "rower",
+    "es": "bici, bicicleta"
+   },
+   "vélos": {
+    "pl": "rowery",
+    "es": "bicicletas"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -709,34 +1744,112 @@
    "am stealing": "en/tts/05f5120ae557.m4a",
    "are stealing": "en/tts/f8eec860b46e.m4a",
    "is stealing": "en/tts/40c9e9484825.m4a",
+   "When the police arrived, somebody had already stolen the treasure from the museum.": "en/tts/9fb02e35d977.m4a",
+   "That day came when the thief stole the last document.": "en/tts/38062ef654ff.m4a",
+   "He was stealing bread from that shop every evening.": "en/tts/a58b9ae7588d.m4a",
+   "Yesterday somebody stole my wallet on the bus.": "en/tts/6c84b01b1dab.m4a",
+   "They have never stolen anything from a shop before.": "en/tts/38aaf96d20b9.m4a",
+   "In this neighbourhood thieves often steal bicycles.": "en/tts/1333f5db350c.m4a",
+   "The thief is stealing that tourist's bag right now!": "en/tts/b73c145254ff.m4a",
+   "Are you going to steal my bike?": "en/tts/e2e0e58b6517.m4a",
+   "I will not steal from you, because I am not a thief.": "en/tts/57abe6f038e4.m4a",
+   "I would never steal anything, even if I were hungry.": "en/tts/1977760992cd.m4a",
+   "They would have stolen the keys if the guard had fallen asleep.": "en/tts/b3d5ea360a6b.m4a",
+   "I do not want you to steal sweets from the shop.": "en/tts/a9246f29e459.m4a",
+   "I never thought she had stolen the money.": "en/tts/9eeb2260dddc.m4a",
    "He stole the portrait to sell it to a rich collector.": "en/tts/bf02c55ff746.m4a",
    "First he stole a tennis racket and then an old cheque.": "en/tts/035fce98e2cf.m4a",
    "A greedy man stole their money and buried it in the field.": "en/tts/51d374274b2a.m4a",
+   "bicycles": "en/tts/b5a8af556190.m4a",
    "cheque": "en/tts/4b4c1d4eaff8.m4a",
    "collector": "en/tts/3f3163c52768.m4a",
+   "fallen": "en/tts/2d2de8b5ccb4.m4a",
    "greedy": "en/tts/ee7e8b30aa64.m4a",
    "racket": "en/tts/94ce7596c25f.m4a",
+   "stealing": "en/tts/0b9e2b10638f.m4a",
+   "thieves": "en/tts/e144e3e5fdff.m4a",
+   "tourist's": "en/tts/6483c92293d7.m4a",
    "steal": "en/tts/98e79fb97d04.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "an": "en/tts/731e3bd3b105.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "anything": "en/tts/439962a36682.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "asleep": "en/tts/a9bbab046570.m4a",
+   "bag": "en/tts/88145ef067d4.m4a",
+   "because": "en/tts/436652023fd7.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "bike": "en/tts/7de39d6fa462.m4a",
+   "bread": "en/tts/79bfe22edf8a.m4a",
    "buried": "en/tts/66293c43319a.m4a",
+   "bus": "en/tts/e8b8ca702ac7.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "document": "en/tts/62d38000becf.m4a",
+   "even": "en/tts/0de0ffc54c39.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
    "field": "en/tts/6059395b0463.m4a",
    "first": "en/tts/4843d44bace4.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "guard": "en/tts/d17868faec8b.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "hungry": "en/tts/e2b330d70e38.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "keys": "en/tts/2c0539e31b63.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
    "man": "en/tts/8577e8488ee8.m4a",
    "money": "en/tts/903cf8866804.m4a",
+   "museum": "en/tts/15b34020b9de.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "neighbourhood": "en/tts/280d529b1ad7.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "often": "en/tts/161662829025.m4a",
    "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "police": "en/tts/e03a10a75d80.m4a",
    "portrait": "en/tts/baf00a0816a3.m4a",
    "rich": "en/tts/ab37120dbb78.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "sell": "en/tts/26d00c2c69ab.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "shop": "en/tts/b2d853748d65.m4a",
+   "somebody": "en/tts/10aab2f8ed1d.m4a",
+   "stolen": "en/tts/3e4d5a53f5ba.m4a",
+   "sweets": "en/tts/fa1be2b14623.m4a",
    "tennis": "en/tts/a04ab9af4ce7.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "their": "en/tts/b1acbd76f218.m4a",
    "then": "en/tts/93e76da41afb.m4a",
-   "to": "en/tts/85a9e6f3d8dc.m4a"
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "thief": "en/tts/2a4111f63e0b.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "thought": "en/tts/2362c31f75a9.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "treasure": "en/tts/57e272d1c77a.m4a",
+   "wallet": "en/tts/d90ae7cfc2c3.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "había robado": "es/tts/80bfa14dff5b.m4a",
@@ -803,38 +1916,129 @@
    "robáramos": "es/tts/5fdd173d2a6b.m4a",
    "robarais": "es/tts/2519dd8b5d1a.m4a",
    "robaran": "es/tts/b1c02178efc7.m4a",
+   "Cuando llegó la policía, alguien ya había robado el tesoro del museo.": "es/tts/06fa520b245f.m4a",
+   "Llegó el día en que el ladrón robó el último documento.": "es/tts/1a4ab4bfb2c5.m4a",
+   "Robaba pan de esa tienda todas las tardes.": "es/tts/a26289cc0abf.m4a",
+   "Ayer alguien me robó la cartera en el autobús.": "es/tts/eb589bc38ad1.m4a",
+   "Nunca han robado nada de una tienda.": "es/tts/51873c00a2e4.m4a",
+   "En este barrio los ladrones a menudo roban bicicletas.": "es/tts/e3c9bb45ffb4.m4a",
+   "¡El ladrón está robando el bolso de esa turista ahora mismo!": "es/tts/81d0b5f2cf08.m4a",
+   "¿Vas a robar mi bici?": "es/tts/ebbf103e0635.m4a",
+   "No te robaré, porque no soy un ladrón.": "es/tts/2aed85b2fb31.m4a",
+   "Nunca robaría nada, aunque tuviera hambre.": "es/tts/88a301662318.m4a",
+   "Habrían robado las llaves si el guardia se hubiera dormido.": "es/tts/c2031fd780cd.m4a",
+   "No quiero que robes caramelos de la tienda.": "es/tts/80f6c4e07bce.m4a",
+   "No pensaba que ella robara el dinero.": "es/tts/3d930002c9ad.m4a",
    "Robó el retrato para venderlo a un coleccionista rico.": "es/tts/700aa1f2c3bf.m4a",
    "Primero robó una raqueta de tenis y después un cheque antiguo.": "es/tts/ca18dbf8a5c6.m4a",
+   "bicicletas": "es/tts/48737f7ef617.m4a",
    "cheque": "es/tts/d3b5e3429fcd.m4a",
    "coleccionista": "es/tts/d039e2fac777.m4a",
+   "ladrones": "es/tts/f7385261f4ea.m4a",
    "raqueta": "es/tts/f72ea96c0bee.m4a",
+   "robado": "es/tts/6f66c87581a8.m4a",
+   "turista": "es/tts/d480407217ae.m4a",
    "venderlo": "es/tts/57351a155767.m4a",
    "robar": "es/tts/9768eb7fe35e.m4a",
    "robó": "es/tts/1c1cf3b523fe.m4a",
    "Un hombre codicioso robó su dinero y lo enterró en el campo.": "es/tts/1aeba54a0791.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alguien": "es/tts/84681767ed98.m4a",
    "antiguo": "es/tts/5521274d7753.m4a",
+   "aunque": "es/tts/1bdfdbe47dc8.m4a",
+   "autobús": "es/tts/2cc916966cb0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "barrio": "es/tts/49eb379e2ff7.m4a",
+   "bici": "es/tts/87a324e72ffd.m4a",
+   "bolso": "es/tts/b3cf1680f24c.m4a",
    "campo": "es/tts/516ef2bbeaae.m4a",
+   "caramelos": "es/tts/36ed91f929ce.m4a",
+   "cartera": "es/tts/357f00dbea70.m4a",
    "codicioso": "es/tts/a3004e0a4cbe.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
    "después": "es/tts/4fc9047f84dd.m4a",
    "dinero": "es/tts/3d39d128368b.m4a",
+   "documento": "es/tts/759dd795ee2f.m4a",
+   "dormido": "es/tts/24b96b36c4c7.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "enterró": "es/tts/cda75042dad3.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "guardia": "es/tts/c850437b1d4a.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hambre": "es/tts/abdd33135f8d.m4a",
+   "han": "es/tts/a5669167626e.m4a",
    "hombre": "es/tts/d2b561747d3b.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "ladrón": "es/tts/5e1aa2150064.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llaves": "es/tts/dcd0dbc1382f.m4a",
+   "llegó": "es/tts/840a23d24a1e.m4a",
    "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "museo": "es/tts/38613cab527e.m4a",
+   "nada": "es/tts/07acdd2a923e.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "pan": "es/tts/1d6d3226a53b.m4a",
    "para": "es/tts/95891f770908.m4a",
+   "pensaba": "es/tts/7049c42b6894.m4a",
+   "policía": "es/tts/4d4b7fbec6ed.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
    "primero": "es/tts/2a15f7fee149.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "retrato": "es/tts/dbca0a3a3d68.m4a",
    "rico": "es/tts/b2d79e38b2a9.m4a",
+   "robando": "es/tts/3afda689e075.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "soy": "es/tts/02392d1f96fe.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
+   "tardes": "es/tts/45b45c9710de.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
    "tenis": "es/tts/ce2f32606e0d.m4a",
+   "tesoro": "es/tts/0c2d053e2faf.m4a",
+   "tienda": "es/tts/a19b1f5ebaec.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "tuviera": "es/tts/56596e86fc44.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "vas": "es/tts/498e48484fe6.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "último": "es/tts/c435a1b36640.m4a"
   },
   "fr": {
+   "Quand la police est arrivée, quelqu'un avait déjà volé le trésor du musée.": "fr/tts/902910756f9a.m4a",
+   "Vint le jour où le voleur vola le dernier document.": "fr/tts/2247b6cf3d7c.m4a",
+   "Il volait du pain dans cette boutique tous les soirs.": "fr/tts/bd3104f88c07.m4a",
+   "Hier, quelqu'un a volé mon portefeuille dans le bus.": "fr/tts/bf2ad46393f1.m4a",
+   "Ils n'ont jamais rien volé dans un magasin.": "fr/tts/4c1fdcff504a.m4a",
+   "Dans ce quartier, les voleurs volent souvent des vélos.": "fr/tts/b2997a3a838b.m4a",
+   "Le voleur est en train de voler le sac de cette touriste en ce moment !": "fr/tts/bb89a1dfbae9.m4a",
+   "Tu vas voler mon vélo ?": "fr/tts/723765aca208.m4a",
+   "Je ne te volerai pas, parce que je ne suis pas un voleur.": "fr/tts/be6f1221877c.m4a",
+   "Je ne volerais jamais rien, même si j'avais faim.": "fr/tts/0545dc59f2ef.m4a",
+   "Ils auraient volé les clés si le gardien s'était endormi.": "fr/tts/2e6084ca1f25.m4a",
+   "Je ne veux pas que tu voles des bonbons dans le magasin.": "fr/tts/30fc007ab91c.m4a",
+   "Je ne pensais pas qu'elle ait volé l'argent.": "fr/tts/4ca79bdb2505.m4a",
+   "endormi": "fr/tts/3b19d191bcae.m4a",
+   "touriste": "fr/tts/f0290dfbdf74.m4a",
+   "vélos": "fr/tts/3b3a35bd8549.m4a",
    "voler": "fr/tts/be805252b142.m4a",
    "avais volé": "fr/tts/61cb851686ca.m4a",
    "avait volé": "fr/tts/c8d0dccc4b2a.m4a",
@@ -896,7 +2100,79 @@
    "ait volé": "fr/tts/5cc6cd488ca5.m4a",
    "ayons volé": "fr/tts/5eb94ff2a479.m4a",
    "ayez volé": "fr/tts/c47a1d39b4f5.m4a",
-   "aient volé": "fr/tts/3eb6a7388278.m4a"
+   "aient volé": "fr/tts/3eb6a7388278.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "auraient": "fr/tts/48d69c931fe0.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "bonbons": "fr/tts/7c1b67f8865b.m4a",
+   "boutique": "fr/tts/adf0907fa048.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "clés": "fr/tts/5c92543b360f.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "document": "fr/tts/8d3e8a87fac0.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "faim": "fr/tts/e99acdaa99f5.m4a",
+   "gardien": "fr/tts/d41f0c827659.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "magasin": "fr/tts/7b0e4943e698.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "musée": "fr/tts/6fdac873f914.m4a",
+   "même": "fr/tts/0acb18f9ed3c.m4a",
+   "n'ont": "fr/tts/2c5c7b2026f5.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "où": "fr/tts/ed8ff3a2f484.m4a",
+   "pain": "fr/tts/60c2b3efc62d.m4a",
+   "parce": "fr/tts/88c52bb15e09.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pensais": "fr/tts/aa3d8bfd2518.m4a",
+   "police": "fr/tts/914abb6dbcce.m4a",
+   "portefeuille": "fr/tts/d56f49fe33cc.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "quartier": "fr/tts/0231eea66780.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "quelqu'un": "fr/tts/c2dcd67e09fe.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "s'était": "fr/tts/fca6fa312aea.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soirs": "fr/tts/463161e88f3a.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "trésor": "fr/tts/9459a443ad62.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vint": "fr/tts/9cc86b3956d7.m4a",
+   "voleur": "fr/tts/e5fb5ac6540c.m4a",
+   "voleurs": "fr/tts/584d0630c78a.m4a",
+   "volé": "fr/tts/d4947c0735c7.m4a",
+   "vélo": "fr/tts/fc0b6d907a21.m4a"
   }
  }
 }

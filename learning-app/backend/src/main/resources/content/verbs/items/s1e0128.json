@@ -417,10 +417,16 @@
    "fr": "Il avait dépensé l'argent avant mon arrivée."
   },
   "LIT": {
-   "pl": "Wydalem wszystkie pieniądze i zostałem bez niczego.",
+   "pl": "Wydałem wszystkie pieniądze i zostałem bez niczego.",
    "en": "I spent all my money and was left with nothing.",
    "es": "Gasté todo mi dinero y me quedé sin nada.",
    "fr": "Je dépensai tout mon argent et me retrouvai sans rien."
+  },
+  "IMPF": {
+   "pl": "Wydawałem wtedy za dużo pieniędzy.",
+   "en": "I was spending too much money back then.",
+   "es": "Gastaba demasiado dinero en aquella época.",
+   "fr": "Je dépensais trop d'argent à l'époque."
   },
   "PAST": {
    "pl": "Ona wydała wczoraj całą pensję.",
@@ -459,7 +465,7 @@
    "fr": "Nous dépenserons toutes nos économies pour les vacances."
   },
   "COND": {
-   "pl": "Czy wydali byście tyle pieniędzy?",
+   "pl": "Czy wy byście wydali tyle pieniędzy?",
    "en": "Would you spend so much money?",
    "es": "¿Gastaríais tanto dinero?",
    "fr": "Dépenseriez-vous autant d'argent ?"
@@ -475,13 +481,19 @@
    "en": "Mum wants me not to spend so much.",
    "es": "Mamá quiere que no gaste tanto.",
    "fr": "Maman veut que je ne dépense pas tant."
+  },
+  "SUBJ2": {
+   "pl": "Zaskoczyło mnie, że ona wydała tyle pieniędzy.",
+   "en": "I was surprised that she had spent so much money.",
+   "es": "Me sorprendió que gastara tanto dinero.",
+   "fr": "J'étais surpris qu'elle ait dépensé tant d'argent."
   }
  },
  "more": {
   "en": {
    "PAST": [
     {
-     "pl": "Wydalem wszystkie pieniądze i zostałem bez niczego.",
+     "pl": "Wydałem wszystkie pieniądze i zostałem bez niczego.",
      "en": "I spent all my money and was left with nothing.",
      "es": "Gasté todo mi dinero y me quedé sin nada.",
      "fr": "Je dépensai tout mon argent et me retrouvai sans rien."
@@ -511,7 +523,7 @@
   "es": {
    "PAST": [
     {
-     "pl": "Wydalem wszystkie pieniądze i zostałem bez niczego.",
+     "pl": "Wydałem wszystkie pieniądze i zostałem bez niczego.",
      "en": "I spent all my money and was left with nothing.",
      "es": "Gasté todo mi dinero y me quedé sin nada.",
      "fr": "Je dépensai tout mon argent et me retrouvai sans rien."
@@ -567,9 +579,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "account": {
     "pl": "konto",
@@ -577,34 +589,39 @@
     "fr": "compte"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
    },
    "bank": {
-    "pl": "bank",
-    "es": "banco",
-    "fr": "banque"
+    "pl": "bank, brzeg",
+    "es": "banco, orilla",
+    "fr": "banque, rive"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "ben": {
     "pl": "Ben (imię)",
@@ -622,9 +639,9 @@
     "fr": "mais"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
    },
    "every": {
     "pl": "każdy",
@@ -632,29 +649,29 @@
     "fr": "chaque"
    },
    "food": {
-    "pl": "jedzenie",
+    "pl": "jedzenie, pożywienie",
     "es": "comida",
     "fr": "nourriture"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -663,18 +680,18 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "holiday": {
-    "pl": "wakacje",
-    "es": "vacaciones",
-    "fr": "vacances"
+    "pl": "wakacje, urlop, święto",
+    "es": "vacaciones, fiesta",
+    "fr": "vacances, fête"
    },
    "i": {
     "pl": "ja",
@@ -682,29 +699,29 @@
     "fr": "je"
    },
    "is": {
-    "pl": "jest",
-    "es": "es",
-    "fr": "est"
+    "pl": "być (on/ona)",
+    "es": "ser, estar (él/ella)",
+    "fr": "être (il/elle)"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "left": {
-    "pl": "zostawił",
-    "es": "dejó",
-    "fr": "a quitté"
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
    },
    "lot": {
-    "pl": "dużo (a lot of)",
-    "es": "mucho (a lot)",
-    "fr": "beaucoup (a lot of)"
+    "pl": "dużo, mnóstwo",
+    "es": "mucho, montón",
+    "fr": "beaucoup, lot"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "money": {
     "pl": "pieniądze",
@@ -717,12 +734,12 @@
     "fr": "mois"
    },
    "much": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "es": "mucho",
-    "fr": "beaucoup"
+    "fr": "beaucoup, tant"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
    },
@@ -732,12 +749,12 @@
     "fr": "musique"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "nearly": {
-    "pl": "prawie",
+    "pl": "prawie, niemal",
     "es": "casi",
     "fr": "presque"
    },
@@ -762,14 +779,14 @@
     "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "penny": {
     "pl": "pens",
@@ -782,8 +799,8 @@
     "fr": "téléphone"
    },
    "salary": {
-    "pl": "pensja",
-    "es": "sueldo",
+    "pl": "pensja, wynagrodzenie",
+    "es": "sueldo, salario",
     "fr": "salaire"
    },
    "savings": {
@@ -792,9 +809,9 @@
     "fr": "économies"
    },
    "says": {
-    "pl": "mówi",
-    "es": "dice",
-    "fr": "dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "she": {
     "pl": "ona",
@@ -807,59 +824,74 @@
     "fr": "sœur"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "spend": {
-    "pl": "spędzić",
-    "es": "pasar (tiempo)",
-    "fr": "passer"
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar",
+    "fr": "dépenser"
+   },
+   "spending": {
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar",
+    "fr": "dépenser"
    },
    "spends": {
-    "pl": "spędza",
-    "es": "gasta",
-    "fr": "passe"
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar",
+    "fr": "dépenser"
    },
    "spent": {
-    "pl": "spędził",
-    "es": "pasó",
-    "fr": "passait"
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar",
+    "fr": "dépenser"
+   },
+   "surprised": {
+    "pl": "zaskoczony, zdziwiony",
+    "es": "sorprendido",
+    "fr": "surpris"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "then": {
+    "pl": "wtedy",
+    "es": "entonces",
+    "fr": "alors"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "too": {
-    "pl": "zbyt",
+    "pl": "za, zbyt",
     "es": "demasiado",
     "fr": "trop"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "wasted": {
     "pl": "zmarnowany",
@@ -872,29 +904,29 @@
     "fr": "nous"
    },
    "what": {
-    "pl": "co",
-    "es": "lo que",
-    "fr": "ce que"
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -902,40 +934,44 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "your": {
-    "pl": "twoje",
-    "es": "tu",
-    "fr": "tes"
+    "pl": "twój, wasz",
+    "es": "tu, vuestro",
+    "fr": "ton, votre"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "ahorros": {
     "pl": "oszczędności",
     "fr": "économies"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquella": {
+    "pl": "tamta",
+    "fr": "celle-là, cette"
    },
    "ayer": {
     "pl": "wczoraj",
     "fr": "hier"
    },
    "banco": {
-    "pl": "bank",
-    "fr": "banque"
+    "pl": "ławka, bank",
+    "fr": "banc, banque"
    },
    "ben": {
     "pl": "Ben (imię)",
@@ -946,95 +982,135 @@
     "fr": "chaque"
    },
    "casi": {
-    "pl": "prawie",
+    "pl": "prawie, niemal",
     "fr": "presque"
    },
    "comida": {
-    "pl": "jedzenie",
-    "fr": "nourriture"
+    "pl": "jedzenie, posiłek",
+    "fr": "nourriture, repas"
    },
    "cuenta": {
-    "pl": "opowiada (contar)",
-    "fr": "raconte (contar)"
+    "pl": "rachunek, konto, liczyć",
+    "fr": "compte"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "demasiado": {
-    "pl": "zbyt",
+    "pl": "zbyt, za bardzo",
     "fr": "trop"
    },
    "dice": {
-    "pl": "mówi",
-    "fr": "dit"
+    "pl": "mówić, powiedzieć",
+    "fr": "dire"
    },
    "dinero": {
     "pl": "pieniądze",
     "fr": "argent"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ella": {
     "pl": "ona",
     "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "gasta": {
-    "pl": "wydaje",
-    "fr": "dépense"
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastaba": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastado": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastando": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
    },
    "gastar": {
-    "pl": "wydać (pieniądze)",
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastara": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastaremos": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastaríais": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gaste": {
+    "pl": "wydawać (pieniądze)",
     "fr": "dépenser"
    },
    "gasto": {
-    "pl": "wydatek",
-    "fr": "dépense"
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gasté": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
+   },
+   "gastó": {
+    "pl": "wydawać (pieniądze)",
+    "fr": "dépenser"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hermana": {
     "pl": "siostra",
     "fr": "sœur"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "libro": {
     "pl": "książka",
     "fr": "livre"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "malgastado": {
@@ -1046,19 +1122,19 @@
     "fr": "maman"
    },
    "me": {
-    "pl": "mnie",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
    "mi": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "fr": "mon, ma"
    },
    "mucho": {
-    "pl": "dużo",
+    "pl": "dużo, wiele",
     "fr": "beaucoup"
    },
    "música": {
@@ -1071,15 +1147,15 @@
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nuestros": {
-    "pl": "naszych",
+    "pl": "nasze",
     "fr": "nos"
    },
    "nuevo": {
     "pl": "nowy",
-    "fr": "nouveau"
+    "fr": "nouveau, nouvelle"
    },
    "penique": {
     "pl": "pens",
@@ -1090,153 +1166,193 @@
     "fr": "mais"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quedé": {
+    "pl": "zostawać, zostać",
+    "fr": "rester"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "sin": {
     "pl": "bez",
     "fr": "sans"
    },
+   "sorprendió": {
+    "pl": "zaskakiwać, zaskoczyć",
+    "fr": "surprendre"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sueldo": {
-    "pl": "pensja",
+    "pl": "pensja, płaca",
     "fr": "salaire"
    },
    "tanto": {
-    "pl": "tak bardzo",
-    "fr": "tant, tellement"
+    "pl": "tyle, tak bardzo",
+    "fr": "tant, autant"
    },
    "teléfono": {
     "pl": "telefon",
     "fr": "téléphone"
    },
    "tenía": {
-    "pl": "miał",
-    "fr": "avait"
+    "pl": "mieć (on/ona)",
+    "fr": "avoir (il/elle)"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "vacaciones": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "fr": "vacances"
    },
+   "vas": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
+   },
+   "época": {
+    "pl": "epoka, okres",
+    "fr": "époque"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "argent": {
-    "pl": "pieniądze",
-    "es": "dinero"
+    "pl": "pieniądze, srebro",
+    "es": "dinero, plata"
    },
    "arrivée": {
-    "pl": "przybycie",
+    "pl": "przybycie, przyjazd",
     "es": "llegada"
    },
    "aurait": {
-    "pl": "by (tryb warunkowy)",
-    "es": "habría (condicional)"
+    "pl": "mieć",
+    "es": "tener"
    },
    "autant": {
-    "pl": "tyle, tak wielką",
-    "es": "tanto, tanta"
+    "pl": "tyle, tak bardzo",
+    "es": "tanto"
    },
    "avait": {
-    "pl": "miał",
-    "es": "tenía"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "banque": {
     "pl": "bank",
     "es": "banco"
    },
    "beaucoup": {
-    "pl": "dużo",
-    "es": "mucho"
+    "pl": "dużo, wiele",
+    "es": "mucho, muchos"
    },
    "ben": {
     "pl": "Ben (imię)",
     "es": "Ben (nombre)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cet": {
     "pl": "ten",
     "es": "este"
    },
    "compte": {
-    "pl": "konto",
-    "es": "cuenta"
+    "pl": "liczyć, rachunek",
+    "es": "contar, cuenta"
    },
    "d'argent": {
-    "pl": "pieniędzy",
-    "es": "dinero"
+    "pl": "pieniędzy, srebra",
+    "es": "de dinero"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
-   "dépense": {
-    "pl": "wydaje",
-    "es": "gasta"
-   },
-   "dépenser": {
-    "pl": "wydać (pieniądze)",
+   "dépensai": {
+    "pl": "wydawać (pieniądze)",
     "es": "gastar"
    },
+   "dépensais": {
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar"
+   },
+   "dépense": {
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar"
+   },
+   "dépenser": {
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar"
+   },
+   "dépenseriez-vous": {
+    "pl": "wydawać (wy, warunk.)",
+    "es": "gastar (ustedes, condicional)"
+   },
+   "dépenserons": {
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar"
+   },
+   "dépenses-tu": {
+    "pl": "wydawać (ty)",
+    "es": "gastar (tú)"
+   },
    "dépensé": {
-    "pl": "dépenser – wydane",
-    "es": "dépenser – gastado"
+    "pl": "wydawać (pieniądze)",
+    "es": "gastar"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
    "et": {
@@ -1251,6 +1367,10 @@
     "pl": "on",
     "es": "él"
    },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
+   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -1260,43 +1380,47 @@
     "es": "el dinero"
    },
    "l'avait": {
-    "pl": "ją (zaimek + avoir)",
-    "es": "la había (l' = la)"
+    "pl": "mieć (ona, przecz.)",
+    "es": "tener (ella, pret.)"
+   },
+   "l'époque": {
+    "pl": "epoka, okres",
+    "es": "la época"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "livre": {
     "pl": "książka",
     "es": "libro"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
    "me": {
-    "pl": "mi / mnie",
-    "es": "me"
+    "pl": "mnie, mi, się",
+    "es": "me, a mí"
    },
    "mois-ci": {
-    "pl": "ce mois-ci – w tym miesiącu",
-    "es": "ce mois-ci – este mes"
+    "pl": "w tym miesiącu",
+    "es": "este mes"
    },
    "moment": {
-    "pl": "moment",
+    "pl": "moment, chwila",
     "es": "momento"
    },
    "mon": {
@@ -1304,16 +1428,16 @@
     "es": "mi"
    },
    "ne": {
-    "pl": "nie (część przeczenia)",
-    "es": "no (parte de la negación)"
+    "pl": "nie (przeczenie)",
+    "es": "no"
    },
    "nos": {
     "pl": "nasze",
-    "es": "nuestros"
+    "es": "nuestros, nuestras"
    },
    "nourriture": {
-    "pl": "jedzenie",
-    "es": "comida"
+    "pl": "jedzenie, pożywienie",
+    "es": "comida, alimento"
    },
    "nous": {
     "pl": "my",
@@ -1324,64 +1448,76 @@
     "es": "nuevo"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "presque": {
-    "pl": "prawie",
+    "pl": "prawie, niemal",
     "es": "casi"
    },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "quoi": {
     "pl": "co",
     "es": "qué"
    },
+   "retrouvai": {
+    "pl": "znaleźć się, odnaleźć",
+    "es": "encontrarse, encontrar"
+   },
    "rien": {
     "pl": "nic",
     "es": "nada"
    },
    "salaire": {
-    "pl": "pensja",
-    "es": "sueldo"
+    "pl": "pensja, wynagrodzenie",
+    "es": "salario, sueldo"
    },
    "sans": {
     "pl": "bez",
     "es": "sin"
    },
    "son": {
-    "pl": "jego",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "surpris": {
+    "pl": "zaskoczony",
+    "es": "sorprendido"
    },
    "tant": {
     "pl": "tyle",
     "es": "tanto"
    },
    "ton": {
-    "pl": "ton",
-    "es": "tono"
+    "pl": "twój",
+    "es": "tu"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toutes": {
     "pl": "wszystkie",
     "es": "todas"
    },
    "trop": {
-    "pl": "zbyt",
-    "es": "demasiado"
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
    },
    "tu": {
     "pl": "ty",
@@ -1392,16 +1528,24 @@
     "es": "teléfono"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "vacances": {
-    "pl": "wakacje",
+    "pl": "wakacje, urlop",
     "es": "vacaciones"
    },
+   "vas": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "économies": {
     "pl": "oszczędności",
@@ -1429,29 +1573,9 @@
    "am spending": "en/tts/ace88d6fd4e5.m4a",
    "are spending": "en/tts/d0e825a7b11a.m4a",
    "is spending": "en/tts/0131a477e0d4.m4a",
-   "Ben spends all his money on the book.": "en/tts/1a24e7f48ddf.m4a",
-   "He spends nearly all the money from his bank account.": "en/tts/bce3fc77f739.m4a",
-   "His sister says that every penny he spends on music is wasted.": "en/tts/86d0266caa21.m4a",
-   "account": "en/tts/d6bd6f46a172.m4a",
-   "bank": "en/tts/908103e724e2.m4a",
-   "food": "en/tts/8382fa6d7743.m4a",
-   "holiday": "en/tts/533424c279e6.m4a",
-   "month": "en/tts/9ed7d9091ba2.m4a",
-   "much": "en/tts/1525392035fc.m4a",
-   "my": "en/tts/16ac312bf4e7.m4a",
-   "nearly": "en/tts/110ae15fca3f.m4a",
-   "new": "en/tts/e46a6c60c331.m4a",
-   "our": "en/tts/df715eab84b7.m4a",
-   "penny": "en/tts/67b1e83b930c.m4a",
-   "salary": "en/tts/657c576cff67.m4a",
-   "savings": "en/tts/b88f5e4c98ad.m4a",
-   "sister": "en/tts/86c533782a5b.m4a",
-   "wants": "en/tts/6ee534c7a1c1.m4a",
-   "wasted": "en/tts/d701e97fe3aa.m4a",
-   "what": "en/tts/545169d0dca4.m4a",
-   "whole": "en/tts/e79270787e40.m4a",
    "He had spent the money before I arrived.": "en/tts/3eb712ecd246.m4a",
    "I spent all my money and was left with nothing.": "en/tts/0141207a3211.m4a",
+   "I was spending too much money back then.": "en/tts/db84f49fa7bf.m4a",
    "She spent her whole salary yesterday.": "en/tts/ff7383f480bb.m4a",
    "We have spent too much this month.": "en/tts/9846ac976a37.m4a",
    "I spend a lot on food.": "en/tts/a7e837ac4307.m4a",
@@ -1461,11 +1585,33 @@
    "Would you spend so much money?": "en/tts/bf08249def04.m4a",
    "She would have spent the money, but she did not have it.": "en/tts/d819d4995ab9.m4a",
    "Mum wants me not to spend so much.": "en/tts/1793e9e65e96.m4a",
+   "I was surprised that she had spent so much money.": "en/tts/0bf69dfe4d63.m4a",
+   "Ben spends all his money on the book.": "en/tts/1a24e7f48ddf.m4a",
+   "He spends nearly all the money from his bank account.": "en/tts/bce3fc77f739.m4a",
+   "His sister says that every penny he spends on music is wasted.": "en/tts/86d0266caa21.m4a",
+   "account": "en/tts/d6bd6f46a172.m4a",
+   "bank": "en/tts/908103e724e2.m4a",
+   "food": "en/tts/8382fa6d7743.m4a",
+   "holiday": "en/tts/533424c279e6.m4a",
+   "month": "en/tts/9ed7d9091ba2.m4a",
+   "much": "en/tts/1525392035fc.m4a",
+   "nearly": "en/tts/110ae15fca3f.m4a",
+   "our": "en/tts/df715eab84b7.m4a",
+   "penny": "en/tts/67b1e83b930c.m4a",
+   "salary": "en/tts/657c576cff67.m4a",
+   "savings": "en/tts/b88f5e4c98ad.m4a",
+   "sister": "en/tts/86c533782a5b.m4a",
+   "spending": "en/tts/ac9499249cbd.m4a",
+   "wants": "en/tts/6ee534c7a1c1.m4a",
+   "wasted": "en/tts/d701e97fe3aa.m4a",
+   "what": "en/tts/545169d0dca4.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
+   "back": "en/tts/b869194563ef.m4a",
    "before": "en/tts/66a411ca9632.m4a",
    "ben": "en/tts/0dc937928585.m4a",
    "book": "en/tts/a63977104f80.m4a",
@@ -1488,6 +1634,8 @@
    "money": "en/tts/903cf8866804.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
    "music": "en/tts/6b00f4ef444f.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "nothing": "en/tts/3e19b761cdc5.m4a",
    "now": "en/tts/ea12061777e4.m4a",
@@ -1496,8 +1644,10 @@
    "says": "en/tts/ddb969a81980.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "so": "en/tts/eea444251607.m4a",
+   "surprised": "en/tts/9b1cb3ae32d3.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
    "too": "en/tts/edec7455b6a1.m4a",
@@ -1577,26 +1727,9 @@
    "gastáramos": "es/tts/3a7fa8c45bc7.m4a",
    "gastarais": "es/tts/cc75b12670b8.m4a",
    "gastaran": "es/tts/12f28b05447e.m4a",
-   "Ben gasta todo su dinero en el libro.": "es/tts/38b794c1af3c.m4a",
-   "Gasta casi todo el dinero de su cuenta en el banco.": "es/tts/708f57c8d524.m4a",
-   "Su hermana dice que cada penique que gasta en música está malgastado.": "es/tts/937f976c0093.m4a",
-   "ahorros": "es/tts/3009664d9585.m4a",
-   "banco": "es/tts/0af31e3df308.m4a",
-   "casi": "es/tts/35094e62ed92.m4a",
-   "este": "es/tts/e6b2173e11d1.m4a",
-   "hermana": "es/tts/9d669adfc56b.m4a",
-   "llegara": "es/tts/d6913bac1057.m4a",
-   "malgastado": "es/tts/07ec305ad23d.m4a",
-   "mamá": "es/tts/6869434ed2d4.m4a",
-   "nuestros": "es/tts/735d0233b364.m4a",
-   "penique": "es/tts/6db645cc733c.m4a",
-   "quiere": "es/tts/ab1a31ff09b5.m4a",
-   "qué": "es/tts/3f5a2d416d00.m4a",
-   "sueldo": "es/tts/42cc0dea820a.m4a",
-   "tanto": "es/tts/15f7e6d0a294.m4a",
-   "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
    "Él había gastado el dinero antes de que llegara.": "es/tts/c287d4c6bc8d.m4a",
    "Gasté todo mi dinero y me quedé sin nada.": "es/tts/8a8b19d18939.m4a",
+   "Gastaba demasiado dinero en aquella época.": "es/tts/ecf2692f712b.m4a",
    "Ayer gastó todo el sueldo.": "es/tts/d2f0ed73ba3a.m4a",
    "Este mes hemos gastado demasiado.": "es/tts/ae572a47648e.m4a",
    "Gasto mucho en comida.": "es/tts/86df3e5a6bb3.m4a",
@@ -1606,9 +1739,34 @@
    "¿Gastaríais tanto dinero?": "es/tts/6276da0594d6.m4a",
    "Ella habría gastado el dinero, pero no lo tenía.": "es/tts/cc54b0144771.m4a",
    "Mamá quiere que no gaste tanto.": "es/tts/c0ab263a9e98.m4a",
+   "Me sorprendió que gastara tanto dinero.": "es/tts/06fdd1d17d92.m4a",
+   "Ben gasta todo su dinero en el libro.": "es/tts/38b794c1af3c.m4a",
+   "Gasta casi todo el dinero de su cuenta en el banco.": "es/tts/708f57c8d524.m4a",
+   "Su hermana dice que cada penique que gasta en música está malgastado.": "es/tts/937f976c0093.m4a",
+   "ahorros": "es/tts/3009664d9585.m4a",
+   "banco": "es/tts/0af31e3df308.m4a",
+   "casi": "es/tts/35094e62ed92.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "gastado": "es/tts/6c07b18e0bc3.m4a",
+   "gastando": "es/tts/4af8481a08e6.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
+   "llegara": "es/tts/d6913bac1057.m4a",
+   "malgastado": "es/tts/07ec305ad23d.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
+   "nuestros": "es/tts/735d0233b364.m4a",
+   "penique": "es/tts/6db645cc733c.m4a",
+   "quedé": "es/tts/32a83b32b8ff.m4a",
+   "quiere": "es/tts/ab1a31ff09b5.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "sueldo": "es/tts/42cc0dea820a.m4a",
+   "tanto": "es/tts/15f7e6d0a294.m4a",
+   "vacaciones": "es/tts/4c0e29d0b1ed.m4a",
+   "vas": "es/tts/498e48484fe6.m4a",
+   "época": "es/tts/a4066ec649c6.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquella": "es/tts/823ee6cc0682.m4a",
    "ayer": "es/tts/4e9768bc6861.m4a",
    "ben": "es/tts/3319290ee014.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
@@ -1622,6 +1780,7 @@
    "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
    "había": "es/tts/4c0b601de720.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
@@ -1639,6 +1798,7 @@
    "pero": "es/tts/393ccf040658.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "sin": "es/tts/a07bb65be366.m4a",
+   "sorprendió": "es/tts/ac9d526b7542.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "teléfono": "es/tts/802f752ef421.m4a",
    "tenía": "es/tts/169a1155898c.m4a",
@@ -1712,22 +1872,92 @@
    "ayons dépensé": "fr/tts/75e07d747896.m4a",
    "ayez dépensé": "fr/tts/ec185e36cf24.m4a",
    "aient dépensé": "fr/tts/0eec002d031b.m4a",
+   "Il avait dépensé l'argent avant mon arrivée.": "fr/tts/7edc164942b0.m4a",
+   "Je dépensai tout mon argent et me retrouvai sans rien.": "fr/tts/430ac6ef9c9e.m4a",
+   "Je dépensais trop d'argent à l'époque.": "fr/tts/50ecaf7f2b65.m4a",
+   "Elle a dépensé tout son salaire hier.": "fr/tts/42e3eae5ff13.m4a",
+   "Nous avons dépensé trop d'argent ce mois-ci.": "fr/tts/99791e95bc2b.m4a",
+   "Je dépense beaucoup pour la nourriture.": "fr/tts/b35ca875a179.m4a",
+   "Sur quoi dépenses-tu ton argent en ce moment ?": "fr/tts/702ce973104d.m4a",
+   "Tu vas dépenser cet argent pour un nouveau téléphone ?": "fr/tts/cac21eeca27b.m4a",
+   "Nous dépenserons toutes nos économies pour les vacances.": "fr/tts/222705c08d58.m4a",
+   "Dépenseriez-vous autant d'argent ?": "fr/tts/681995755b45.m4a",
+   "Elle aurait dépensé l'argent, mais elle ne l'avait pas.": "fr/tts/284756ba6769.m4a",
+   "Maman veut que je ne dépense pas tant.": "fr/tts/71bfc6269933.m4a",
+   "J'étais surpris qu'elle ait dépensé tant d'argent.": "fr/tts/7f6755065c73.m4a",
    "Ben dépense tout son argent pour le livre.": "fr/tts/0095c2ba53d6.m4a",
    "Il dépense presque tout l'argent de son compte en banque.": "fr/tts/e99c6f9d0d5a.m4a",
    "argent": "fr/tts/8f3a86fed6a0.m4a",
+   "autant": "fr/tts/e9f405c7dc48.m4a",
    "banque": "fr/tts/06c9ac642361.m4a",
-   "ben": "fr/tts/7e1fbf3058ee.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
    "compte": "fr/tts/4f2dbd887190.m4a",
-   "de": "fr/tts/e4b46a921632.m4a",
-   "en": "fr/tts/dfb18faab84a.m4a",
-   "il": "fr/tts/263db663dbef.m4a",
-   "l'argent": "fr/tts/09bbbd6a017c.m4a",
-   "le": "fr/tts/3fe828f0ef39.m4a",
-   "livre": "fr/tts/64ad6482b82a.m4a",
-   "pour": "fr/tts/665ff7b5234e.m4a",
+   "dépenseriez-vous": "fr/tts/45cd7e7a17fb.m4a",
+   "dépenses-tu": "fr/tts/41d1092febe4.m4a",
+   "dépensé": "fr/tts/b0be0cf50f17.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "l'avait": "fr/tts/7c292abf9203.m4a",
+   "l'époque": "fr/tts/3072755ed6bc.m4a",
+   "mois-ci": "fr/tts/dd0818f84228.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "nourriture": "fr/tts/3e20bc9e8470.m4a",
    "presque": "fr/tts/b5c1e21a3fed.m4a",
+   "quoi": "fr/tts/a24183a65d72.m4a",
+   "retrouvai": "fr/tts/a891eda02ad2.m4a",
+   "salaire": "fr/tts/2a2b14e6c463.m4a",
+   "tant": "fr/tts/890e1955ea81.m4a",
+   "toutes": "fr/tts/6a7993c1e090.m4a",
+   "vacances": "fr/tts/19a0e1c46bcb.m4a",
+   "vas": "fr/tts/74e782463c7c.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "économies": "fr/tts/c213826fc7d4.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "ben": "fr/tts/7e1fbf3058ee.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "d'argent": "fr/tts/fa8e9d08121e.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'argent": "fr/tts/09bbbd6a017c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "me": "fr/tts/3f10de0e9ce7.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
    "son": "fr/tts/463e51b6e257.m4a",
-   "tout": "fr/tts/68c2804255a5.m4a"
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "surpris": "fr/tts/b45cb053d7e5.m4a",
+   "ton": "fr/tts/91b64e624361.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

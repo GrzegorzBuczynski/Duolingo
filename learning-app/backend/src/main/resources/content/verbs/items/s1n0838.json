@@ -411,7 +411,7 @@
  },
  "examples": {
   "PQP": {
-   "pl": "Ty wspiąłeś się na szczyt, zanim my zaczęliśmy.",
+   "pl": "Ty już wspiąłeś się na szczyt, kiedy my zaczęliśmy.",
    "en": "You had already climbed the peak when we started.",
    "es": "Tú ya habías escalado la cima cuando empezamos.",
    "fr": "Tu avais déjà grimpé au sommet quand nous avons commencé."
@@ -441,7 +441,7 @@
    "fr": "Il a déjà grimpé cette montagne avant."
   },
   "PRES": {
-   "pl": "Wspinacz się na tę górę co roku?",
+   "pl": "Wspinasz się na tę górę co roku?",
    "en": "Do you climb this mountain every year?",
    "es": "¿Escalas esta montaña todos los años?",
    "fr": "Tu grimpes cette montagne tous les ans ?"
@@ -457,6 +457,12 @@
    "en": "They are going to climb the tower tomorrow.",
    "es": "Van a escalar la torre mañana.",
    "fr": "Ils vont grimper cette tour demain."
+  },
+  "FUT": {
+   "pl": "Jutro wejdziemy na tę górę.",
+   "en": "We will climb that mountain tomorrow.",
+   "es": "Escalaremos esa montaña mañana.",
+   "fr": "Nous grimperons cette montagne demain."
   },
   "COND": {
    "pl": "Oni wspięliby się na najwyższą wieżę.",
@@ -477,7 +483,7 @@
    "fr": "Maman veut que je grimpe samedi."
   },
   "SUBJ2": {
-   "pl": "Wątpiłem, żeby on wspiął się na ten urwisko.",
+   "pl": "Wątpiłem, żeby on wspiął się na to urwisko.",
    "en": "I doubted that he climbed that cliff.",
    "es": "Dudaba que escalara aquel acantilado.",
    "fr": "Je doutais qu'il ait grimpé cette falaise."
@@ -581,19 +587,19 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "after": {
-    "pl": "po",
+    "pl": "po, po tym jak",
     "es": "después de",
     "fr": "après"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -601,24 +607,24 @@
     "fr": "déjà"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bruno": {
     "pl": "Bruno (imię)",
@@ -636,49 +642,49 @@
     "fr": "chaise"
    },
    "cliff": {
-    "pl": "klif",
+    "pl": "klif, urwisko",
     "es": "acantilado",
     "fr": "falaise"
    },
    "climb": {
-    "pl": "wspiąć się",
-    "es": "subir",
-    "fr": "monter"
+    "pl": "wspinać się",
+    "es": "escalar",
+    "fr": "grimper"
    },
    "climbed": {
-    "pl": "wspięła się",
-    "es": "subió",
-    "fr": "est montée"
+    "pl": "wspinać się",
+    "es": "escalar",
+    "fr": "grimper"
    },
    "climbing": {
-    "pl": "wchodził po",
-    "es": "subiendo (subía)",
-    "fr": "gravir (le fait de)"
+    "pl": "wspinać się",
+    "es": "escalar",
+    "fr": "grimper"
    },
    "climbs": {
-    "pl": "wspina się",
-    "es": "escala",
-    "fr": "grimpe"
+    "pl": "wspinać się",
+    "es": "escalar",
+    "fr": "grimper"
    },
    "confidence": {
-    "pl": "pewność siebie",
+    "pl": "pewność siebie, zaufanie",
     "es": "confianza",
-    "fr": "la confiance"
+    "fr": "confiance"
    },
    "confidently": {
     "pl": "pewnie, z pewnością siebie",
-    "es": "con confianza",
-    "fr": "avec assurance"
+    "es": "con confianza, con seguridad",
+    "fr": "avec assurance, confiant"
    },
    "dark": {
-    "pl": "ciemne",
-    "es": "oscura",
-    "fr": "sombre"
+    "pl": "ciemny, ciemna",
+    "es": "oscuro, oscura",
+    "fr": "sombre, foncé"
    },
    "dawn": {
-    "pl": "świt",
-    "es": "amanecer",
-    "fr": "aube"
+    "pl": "świt, brzask",
+    "es": "amanecer, alba",
+    "fr": "aube, aurore"
    },
    "day": {
     "pl": "dzień",
@@ -686,19 +692,19 @@
     "fr": "jour"
    },
    "do": {
-    "pl": "zrobić",
-    "es": "hacer",
-    "fr": "faire"
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "doubted": {
-    "pl": "wątpił",
-    "es": "había dudado",
-    "fr": "doutait"
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
    },
    "dropped": {
-    "pl": "upuściła",
-    "es": "dejó caer",
-    "fr": "laissa tomber"
+    "pl": "spadać, upuścić",
+    "es": "caer, bajar, dejar caer",
+    "fr": "tomber, baisser, lâcher"
    },
    "emma": {
     "pl": "Emma (imię)",
@@ -721,14 +727,14 @@
     "fr": "le plus loin"
    },
    "get": {
-    "pl": "dostają",
-    "es": "reciben",
-    "fr": "get hurt – se blesser"
+    "pl": "wstawać, dostawać",
+    "es": "levantarse, conseguir",
+    "fr": "se lever, obtenir"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "greg": {
     "pl": "Greg (imię)",
@@ -736,19 +742,19 @@
     "fr": "Greg (prénom)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -758,7 +764,7 @@
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
    },
    "i": {
     "pl": "ja",
@@ -767,18 +773,18 @@
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "metres": {
     "pl": "metry",
@@ -786,9 +792,9 @@
     "fr": "mètres"
    },
    "mother": {
-    "pl": "mama",
-    "es": "madre",
-    "fr": "mère"
+    "pl": "matka, mama",
+    "es": "madre, mamá",
+    "fr": "mère, maman"
    },
    "mountain": {
     "pl": "góra",
@@ -796,9 +802,9 @@
     "fr": "montagne"
    },
    "my": {
-    "pl": "mój",
+    "pl": "mój, moja",
     "es": "mi",
-    "fr": "mon, ma, mes"
+    "fr": "mon, ma"
    },
    "nicolás": {
     "pl": "Nicolás (imię)",
@@ -811,7 +817,7 @@
     "fr": "maintenant"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
@@ -821,39 +827,39 @@
     "fr": "souvent"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "peacefully": {
-    "pl": "spokojnie",
-    "es": "tranquilamente",
-    "fr": "paisiblement"
+    "pl": "spokojnie, pokojowo",
+    "es": "tranquilamente, en paz",
+    "fr": "paisiblement, tranquillement"
    },
    "peak": {
     "pl": "szczyt",
-    "es": "cima",
-    "fr": "sommet"
+    "es": "cima, pico",
+    "fr": "sommet, pic"
    },
    "point": {
-    "pl": "punkt",
-    "es": "punto",
-    "fr": "le point"
+    "pl": "punkt, kwestia",
+    "es": "punto, cuestión",
+    "fr": "point, question"
    },
    "really": {
-    "pl": "naprawdę",
-    "es": "realmente",
+    "pl": "naprawdę, naprawdę ładny",
+    "es": "realmente, de verdad",
     "fr": "vraiment"
    },
    "road": {
-    "pl": "droga",
-    "es": "carretera",
-    "fr": "route"
+    "pl": "droga, szosa",
+    "es": "carretera, camino",
+    "fr": "route, chemin"
    },
    "rock": {
-    "pl": "skała",
-    "es": "roca",
-    "fr": "rocher"
+    "pl": "skała, kamień",
+    "es": "roca, piedra",
+    "fr": "rocher, roche"
    },
    "saturday": {
     "pl": "sobota",
@@ -861,34 +867,34 @@
     "fr": "samedi"
    },
    "see": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "es": "ver",
     "fr": "voir"
    },
    "slightly": {
-    "pl": "lekko",
-    "es": "ligeramente",
-    "fr": "légèrement"
+    "pl": "nieco, lekko",
+    "es": "ligeramente, un poco",
+    "fr": "légèrement, un peu"
    },
    "slope": {
-    "pl": "zbocze",
-    "es": "pendiente",
-    "fr": "une pente"
+    "pl": "zbocze, stok, pochyłość",
+    "es": "pendiente, cuesta, ladera",
+    "fr": "pente, côte"
    },
    "so": {
-    "pl": "więc",
-    "es": "así que",
-    "fr": "alors"
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "started": {
-    "pl": "zaczęła",
-    "es": "empezó",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar",
+    "fr": "commencer"
    },
    "steep": {
     "pl": "stromy",
-    "es": "empinado",
-    "fr": "raide"
+    "es": "empinado, escarpado",
+    "fr": "escarpé, raide"
    },
    "strength": {
     "pl": "siła",
@@ -896,39 +902,39 @@
     "fr": "force"
    },
    "tallest": {
-    "pl": "najwyższej",
+    "pl": "najwyższy",
     "es": "el más alto",
     "fr": "le plus haut"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "tiring": {
-    "pl": "męczący",
-    "es": "cansado (cansante)",
-    "fr": "fatigant"
+    "pl": "męczący, wyczerpujący",
+    "es": "cansado, agotador",
+    "fr": "fatigant, épuisant"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -936,9 +942,9 @@
     "fr": "demain"
    },
    "top": {
-    "pl": "szczyt",
-    "es": "cima",
-    "fr": "sommet"
+    "pl": "szczyt, góra",
+    "es": "cima, parte superior",
+    "fr": "sommet, haut"
    },
    "tower": {
     "pl": "wieża",
@@ -946,24 +952,24 @@
     "fr": "tour"
    },
    "walk": {
-    "pl": "chodzić",
-    "es": "caminar",
+    "pl": "iść pieszo, spacerować",
+    "es": "caminar, andar",
     "fr": "marcher"
    },
    "wanted": {
-    "pl": "chciał",
-    "es": "quería",
-    "fr": "voulait"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "wants": {
-    "pl": "chce",
-    "es": "quiere",
-    "fr": "veut"
+    "pl": "chcieć",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -976,14 +982,19 @@
     "fr": "week-end"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "when": {
     "pl": "kiedy",
     "es": "cuando",
     "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "wind": {
     "pl": "wiatr",
@@ -991,7 +1002,7 @@
     "fr": "vent"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
@@ -1001,113 +1012,161 @@
     "fr": "sans"
    },
    "work": {
-    "pl": "praca",
-    "es": "trabajo",
-    "fr": "travail"
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "acantilado": {
-    "pl": "klif",
+    "pl": "klif, urwisko",
     "fr": "falaise"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "alta": {
     "pl": "wysoka",
-    "fr": "haute"
+    "fr": "haute, élevée"
    },
    "amanecer": {
-    "pl": "świt",
-    "fr": "aube"
+    "pl": "świt, wschód słońca",
+    "fr": "aube, lever du soleil"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquel": {
     "pl": "tamten",
-    "fr": "cet"
+    "fr": "ce, cet (là-bas)"
    },
    "años": {
-    "pl": "lata",
-    "fr": "ans"
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
    },
    "cima": {
-    "pl": "szczyt",
-    "fr": "sommet"
+    "pl": "szczyt, wierzchołek",
+    "fr": "sommet, pic"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "después": {
-    "pl": "potem",
-    "fr": "après"
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "dudaba": {
-    "pl": "wahała się",
-    "fr": "hésitait"
+    "pl": "wątpić",
+    "fr": "douter"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "empezamos": {
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
    },
    "empezó": {
-    "pl": "zaczęła",
-    "fr": "a commencé"
+    "pl": "zaczynać, zacząć",
+    "fr": "commencer"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
    },
    "escala": {
-    "pl": "wspina się",
-    "fr": "grimpe, escalade"
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalado": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalando": {
+    "pl": "wspinać się",
+    "fr": "grimper"
    },
    "escalar": {
     "pl": "wspinać się",
-    "fr": "escalader"
+    "fr": "grimper"
+   },
+   "escalara": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalaremos": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalarían": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalas": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalasteis": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escale": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalábamos": {
+    "pl": "wspinać się",
+    "fr": "grimper"
+   },
+   "escalé": {
+    "pl": "wspinać się",
+    "fr": "grimper"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "este": {
-    "pl": "ten",
-    "fr": "ce"
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "fin": {
-    "pl": "koniec",
+    "pl": "koniec, cel",
     "fr": "fin"
    },
    "greg": {
@@ -1115,56 +1174,64 @@
     "fr": "Greg (nombre)"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habrías": {
-    "pl": "byś (habrías entendido – zrozumiałabyś)",
-    "fr": "tu aurais (habrías entendido – tu aurais compris)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habías": {
+    "pl": "mieć (ty, czas. posiłkowy)",
+    "fr": "avoir (tu, temps composé)"
    },
    "hasta": {
-    "pl": "aż do",
-    "fr": "jusqu'à"
+    "pl": "aż, do, aż do",
+    "fr": "jusqu'à, jusqu'à ce que"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mamá": {
     "pl": "mama",
     "fr": "maman"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "menudo": {
-    "pl": "a menudo – często",
-    "fr": "a menudo – souvent"
+    "pl": "często (a menudo)",
+    "fr": "souvent (a menudo)"
    },
    "montaña": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "fr": "montagne"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "oscurecer": {
+    "pl": "ciemnieć, ściemniać się",
+    "fr": "s'assombrir, faire nuit"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
    },
    "quiere": {
-    "pl": "chce",
-    "fr": "veut"
+    "pl": "chcieć (on/ona)",
+    "fr": "vouloir (il/elle)"
    },
    "roca": {
     "pl": "skała",
@@ -1183,94 +1250,102 @@
     "fr": "samedi"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "torre": {
     "pl": "wieża",
     "fr": "tour"
    },
    "trabajo": {
-    "pl": "praca",
-    "fr": "travail"
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
+   },
+   "tú": {
+    "pl": "ty",
+    "fr": "tu"
    },
    "van": {
-    "pl": "jadą, wyjeżdżają (ir)",
-    "fr": "vont (aller)"
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
    },
    "viento": {
     "pl": "wiatr",
     "fr": "vent"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
    },
    "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
    },
    "ans": {
-    "pl": "lata",
+    "pl": "lata, lat",
     "es": "años"
    },
    "après": {
-    "pl": "po",
-    "es": "después de"
+    "pl": "po, potem",
+    "es": "después, luego"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aurais": {
-    "pl": "miałbyś",
-    "es": "habría / tendrías"
+    "pl": "mieć (tryb warunkowy)",
+    "es": "haber/tener (condicional)"
    },
    "avais": {
-    "pl": "miałeś",
-    "es": "tenías / habías"
+    "pl": "mieć",
+    "es": "tener"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avez": {
-    "pl": "macie",
-    "es": "han"
+    "pl": "mieć (wy)",
+    "es": "tener (vosotros)"
    },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "ce": {
-    "pl": "ten",
-    "es": "este"
+    "pl": "ten, to",
+    "es": "este, esto"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chaise": {
     "pl": "krzesło",
     "es": "silla"
    },
    "commencé": {
-    "pl": "zaczął",
-    "es": "empezado"
+    "pl": "zaczynać, zacząć",
+    "es": "empezar, comenzar"
    },
    "demain": {
     "pl": "jutro",
     "es": "mañana"
    },
    "dernier": {
-    "pl": "zeszły",
+    "pl": "ostatni, ubiegły",
     "es": "último"
+   },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
    },
    "déjà": {
     "pl": "już",
@@ -1281,20 +1356,48 @@
     "es": "Emma (nombre)"
    },
    "faire": {
-    "pl": "zrobić",
+    "pl": "robić, zrobić",
     "es": "hacer"
    },
    "falaise": {
-    "pl": "klif",
+    "pl": "klif, urwisko",
     "es": "acantilado"
    },
    "greg": {
     "pl": "Greg (imię)",
     "es": "Greg (nombre)"
    },
+   "grimpai": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
    "grimpe": {
-    "pl": "wspina się",
-    "es": "escala, sube"
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimper": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimperaient": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimperons": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimpes": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimpions": {
+    "pl": "wspinać się",
+    "es": "escalar"
+   },
+   "grimpé": {
+    "pl": "wspinać się",
+    "es": "escalar"
    },
    "haute": {
     "pl": "wysoka",
@@ -1313,35 +1416,35 @@
     "es": "yo"
    },
    "jusqu'au": {
-    "pl": "aż do",
-    "es": "hasta el"
+    "pl": "do, aż do",
+    "es": "hasta"
    },
    "l'aube": {
     "pl": "świt",
-    "es": "el amanecer"
+    "es": "el alba, el amanecer"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
    "montagne": {
-    "pl": "góra",
+    "pl": "góra, góry",
     "es": "montaña"
    },
    "nous": {
@@ -1353,12 +1456,12 @@
     "es": "noche"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "qu'il": {
     "pl": "że on",
@@ -1369,12 +1472,12 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rocher": {
-    "pl": "skały",
-    "es": "roca"
+    "pl": "skała, głaz",
+    "es": "roca, peñasco"
    },
    "samedi": {
     "pl": "sobota",
@@ -1386,26 +1489,26 @@
    },
    "sommet": {
     "pl": "szczyt",
-    "es": "cima"
+    "es": "cima, cumbre"
    },
    "souvent": {
     "pl": "często",
-    "es": "a menudo"
+    "es": "a menudo, frecuentemente"
    },
    "sur": {
-    "pl": "na",
-    "es": "sobre"
+    "pl": "na, o",
+    "es": "sobre, en"
    },
    "tour": {
     "pl": "wieża",
     "es": "torre"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "travail": {
-    "pl": "praca",
+    "pl": "praca, robota",
     "es": "trabajo"
    },
    "tu": {
@@ -1413,32 +1516,36 @@
     "es": "tú"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "vent": {
     "pl": "wiatr",
     "es": "viento"
    },
    "veut": {
-    "pl": "chce",
-    "es": "quiere"
+    "pl": "chcieć",
+    "es": "querer"
    },
    "voir": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "es": "ver"
    },
+   "vont": {
+    "pl": "iść, pójść",
+    "es": "ir"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "week-end": {
     "pl": "weekend",
     "es": "fin de semana"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -1462,6 +1569,19 @@
    "am climbing": "en/tts/00c92ad2f051.m4a",
    "are climbing": "en/tts/f53ca90a04cf.m4a",
    "is climbing": "en/tts/097061b381c8.m4a",
+   "You had already climbed the peak when we started.": "en/tts/66b51ba4e9ea.m4a",
+   "I climbed to the top before dawn.": "en/tts/08652c979325.m4a",
+   "We were climbing when it started to get dark.": "en/tts/1d35fdfb9429.m4a",
+   "You climbed to the top last weekend.": "en/tts/439ad78537e1.m4a",
+   "He has already climbed this mountain before.": "en/tts/ed23155474db.m4a",
+   "Do you climb this mountain every year?": "en/tts/ef9d160c1860.m4a",
+   "I am climbing this rock now.": "en/tts/1a9dbc9ecafe.m4a",
+   "They are going to climb the tower tomorrow.": "en/tts/09f61fe55b05.m4a",
+   "We will climb that mountain tomorrow.": "en/tts/5e57f1de4f5b.m4a",
+   "They would climb the tallest tower.": "en/tts/86aca9c98572.m4a",
+   "You would have climbed the peak without this wind.": "en/tts/988c15db3d49.m4a",
+   "My mother wants me to climb on Saturday.": "en/tts/b3a0cad0a8f8.m4a",
+   "I doubted that he climbed that cliff.": "en/tts/69d79c29271b.m4a",
    "With all his strength, Nicolás climbed the last metres of the mountain.": "en/tts/44b358b9898a.m4a",
    "The road climbed a slope so steep that his confidence dropped slightly.": "en/tts/ed968a1f7a28.m4a",
    "Emma climbs on a chair to see it.": "en/tts/ebf87383a647.m4a",
@@ -1487,18 +1607,6 @@
    "strength": "en/tts/36604345f328.m4a",
    "tiring": "en/tts/e7f7429837a3.m4a",
    "top": "en/tts/db19d5661596.m4a",
-   "You had already climbed the peak when we started.": "en/tts/66b51ba4e9ea.m4a",
-   "I climbed to the top before dawn.": "en/tts/08652c979325.m4a",
-   "We were climbing when it started to get dark.": "en/tts/1d35fdfb9429.m4a",
-   "You climbed to the top last weekend.": "en/tts/439ad78537e1.m4a",
-   "He has already climbed this mountain before.": "en/tts/ed23155474db.m4a",
-   "Do you climb this mountain every year?": "en/tts/ef9d160c1860.m4a",
-   "I am climbing this rock now.": "en/tts/1a9dbc9ecafe.m4a",
-   "They are going to climb the tower tomorrow.": "en/tts/09f61fe55b05.m4a",
-   "They would climb the tallest tower.": "en/tts/86aca9c98572.m4a",
-   "You would have climbed the peak without this wind.": "en/tts/988c15db3d49.m4a",
-   "My mother wants me to climb on Saturday.": "en/tts/b3a0cad0a8f8.m4a",
-   "I doubted that he climbed that cliff.": "en/tts/69d79c29271b.m4a",
    "a": "en/tts/714d685ab288.m4a",
    "after": "en/tts/fbb2706dcb83.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
@@ -1558,6 +1666,7 @@
    "weekend": "en/tts/f680fa433fa7.m4a",
    "were": "en/tts/73035781558e.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
    "wind": "en/tts/ff1da2ea9218.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
    "without": "en/tts/aff139d8107a.m4a",
@@ -1633,8 +1742,6 @@
    "escaláramos": "es/tts/20f87ddd06ec.m4a",
    "escalarais": "es/tts/4f746b8022c6.m4a",
    "escalaran": "es/tts/42fb39e6a952.m4a",
-   "A menudo Greg escala la torre después del trabajo.": "es/tts/d6fd700e7541.m4a",
-   "acantilado": "es/tts/0822bf19188d.m4a",
    "Tú ya habías escalado la cima cuando empezamos.": "es/tts/c7465896d7a9.m4a",
    "Escalé hasta la cima antes del amanecer.": "es/tts/7c6306be40e4.m4a",
    "Escalábamos cuando empezó a oscurecer.": "es/tts/798f724ef926.m4a",
@@ -1643,10 +1750,17 @@
    "¿Escalas esta montaña todos los años?": "es/tts/3f5dcf31d635.m4a",
    "Estoy escalando esta roca ahora.": "es/tts/89d5e9fb06f9.m4a",
    "Van a escalar la torre mañana.": "es/tts/f8ce0047407d.m4a",
+   "Escalaremos esa montaña mañana.": "es/tts/7df472a6b3ba.m4a",
    "Escalarían la torre más alta.": "es/tts/bcf07c8a6ba7.m4a",
    "Habrías escalado la cima sin este viento.": "es/tts/595851891d87.m4a",
    "Mamá quiere que escale el sábado.": "es/tts/e84c27376626.m4a",
    "Dudaba que escalara aquel acantilado.": "es/tts/9c5d07006be2.m4a",
+   "A menudo Greg escala la torre después del trabajo.": "es/tts/d6fd700e7541.m4a",
+   "acantilado": "es/tts/0822bf19188d.m4a",
+   "escalado": "es/tts/de02e44bcbd4.m4a",
+   "escalando": "es/tts/e4e691d4d74f.m4a",
+   "oscurecer": "es/tts/cf6d5ca307f5.m4a",
+   "roca": "es/tts/d487a2aaae68.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "alta": "es/tts/ee16cfe90169.m4a",
@@ -1661,7 +1775,9 @@
    "después": "es/tts/4fc9047f84dd.m4a",
    "dudaba": "es/tts/38c3a1e9befa.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "empezamos": "es/tts/e537d9ac245b.m4a",
    "empezó": "es/tts/d764d9335d3f.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
    "esta": "es/tts/86b4318dd689.m4a",
    "este": "es/tts/e6b2173e11d1.m4a",
    "estoy": "es/tts/48b839d1eada.m4a",
@@ -1669,6 +1785,7 @@
    "greg": "es/tts/70eaa4ed8e42.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habrías": "es/tts/d0a57c5929d9.m4a",
+   "habías": "es/tts/cf2fadb59f44.m4a",
    "hasta": "es/tts/2255427a9705.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
@@ -1680,13 +1797,13 @@
    "pasado": "es/tts/a64853ce2d06.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
    "quiere": "es/tts/ab1a31ff09b5.m4a",
-   "roca": "es/tts/d487a2aaae68.m4a",
    "semana": "es/tts/bcb5e8bcb75d.m4a",
    "sin": "es/tts/a07bb65be366.m4a",
    "sábado": "es/tts/f0d08c682ebc.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
    "torre": "es/tts/f49318680c77.m4a",
    "trabajo": "es/tts/a498fc7457a3.m4a",
+   "tú": "es/tts/60d3b9430b40.m4a",
    "van": "es/tts/8d9771a5cd84.m4a",
    "viento": "es/tts/32325a87c885.m4a",
    "ya": "es/tts/e597311f3c35.m4a"
@@ -1754,21 +1871,81 @@
    "ayons grimpé": "fr/tts/4bd4aeb5dcc2.m4a",
    "ayez grimpé": "fr/tts/e68d5dd622ad.m4a",
    "aient grimpé": "fr/tts/25c7911d9d79.m4a",
+   "Tu avais déjà grimpé au sommet quand nous avons commencé.": "fr/tts/7f2f017fe8f6.m4a",
+   "Je grimpai jusqu'au sommet avant l'aube.": "fr/tts/124f888ef670.m4a",
+   "Nous grimpions quand il a commencé à faire nuit.": "fr/tts/01469218e878.m4a",
+   "Vous avez grimpé jusqu'au sommet le week-end dernier.": "fr/tts/5ac4053bc276.m4a",
+   "Il a déjà grimpé cette montagne avant.": "fr/tts/405c852714bc.m4a",
+   "Tu grimpes cette montagne tous les ans ?": "fr/tts/1038cb08ebc6.m4a",
+   "Je grimpe ce rocher maintenant.": "fr/tts/0ae8b96672e4.m4a",
+   "Ils vont grimper cette tour demain.": "fr/tts/c0e4b4a53113.m4a",
+   "Nous grimperons cette montagne demain.": "fr/tts/54891c2a9826.m4a",
+   "Ils grimperaient la tour la plus haute.": "fr/tts/5aae5a4e7011.m4a",
+   "Tu aurais grimpé au sommet sans ce vent.": "fr/tts/25b5fabe0781.m4a",
+   "Maman veut que je grimpe samedi.": "fr/tts/9ce5f68c3fb2.m4a",
+   "Je doutais qu'il ait grimpé cette falaise.": "fr/tts/d694af9f16e3.m4a",
    "Emma grimpe sur une chaise pour le voir.": "fr/tts/123272bc218e.m4a",
    "Greg grimpe souvent la tour après le travail.": "fr/tts/69b8310efd5d.m4a",
+   "falaise": "fr/tts/0c82e43132b3.m4a",
+   "grimpé": "fr/tts/ec6f3a9bc6dc.m4a",
+   "rocher": "fr/tts/818f7238e1f5.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
    "après": "fr/tts/6364ba6c9f90.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurais": "fr/tts/d5f915aec5c9.m4a",
+   "avais": "fr/tts/f39140c2ea26.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avez": "fr/tts/6253460477ff.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
    "chaise": "fr/tts/873ecd8ba5f5.m4a",
+   "commencé": "fr/tts/de041e65c615.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
    "emma": "fr/tts/8baac8715ee7.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
    "greg": "fr/tts/c7191697d849.m4a",
+   "haute": "fr/tts/7e371ce9a84f.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jusqu'au": "fr/tts/7903fe1eb057.m4a",
+   "l'aube": "fr/tts/a865d2354523.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "montagne": "fr/tts/153dba4e4322.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nuit": "fr/tts/b49670cdb4d4.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "sommet": "fr/tts/f5a450ddf808.m4a",
    "souvent": "fr/tts/c29857d648ac.m4a",
    "sur": "fr/tts/360ecc69052a.m4a",
    "tour": "fr/tts/ff511eb0eba5.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
    "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
-   "voir": "fr/tts/5d9a594a13ff.m4a"
+   "vent": "fr/tts/764816f490e8.m4a",
+   "veut": "fr/tts/07296b70fa32.m4a",
+   "voir": "fr/tts/5d9a594a13ff.m4a",
+   "vont": "fr/tts/9a8aa57c72d6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "week-end": "fr/tts/0b69b4de34a3.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

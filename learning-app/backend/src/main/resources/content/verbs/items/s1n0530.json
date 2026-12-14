@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Zupa już się gotowała, zanim przyszedłeś.",
+   "en": "The soup had boiled before you arrived.",
+   "es": "La sopa había hervido antes de que llegaras.",
+   "fr": "La soupe avait bouilli avant que tu arrives."
+  },
+  "LIT": {
+   "pl": "W kotle gwarnie wrzała woda.",
+   "en": "The water in the cauldron boiled loudly.",
+   "es": "El agua de la caldera hirvió con fuerza.",
+   "fr": "L'eau du chaudron bouillit avec force."
+  },
+  "IMPF": {
+   "pl": "Woda się gotowała, kiedy wszedłem do kuchni.",
+   "en": "The water was boiling when I entered the kitchen.",
+   "es": "El agua hervía cuando entré en la cocina.",
+   "fr": "L'eau bouillait quand je suis entré dans la cuisine."
+  },
+  "PAST": {
+   "pl": "Wczoraj zupa gotowała się przez godzinę.",
+   "en": "Yesterday the soup boiled for an hour.",
+   "es": "Ayer la sopa hirvió durante una hora.",
+   "fr": "Hier la soupe a bouilli pendant une heure."
+  },
+  "PERF": {
+   "pl": "Dzisiaj już gotowaliśmy makaron.",
+   "en": "We have already boiled the pasta today.",
+   "es": "Hoy ya hemos hervido la pasta.",
+   "fr": "Nous avons déjà fait bouillir les pâtes aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Woda szybko wrze.",
+   "en": "The water boils quickly.",
+   "es": "El agua hierve rápido.",
+   "fr": "L'eau bout rapidement."
+  },
+  "CONT": {
+   "pl": "Właśnie gotujesz zupę.",
+   "en": "You are boiling the soup right now.",
+   "es": "Estás hirviendo la sopa ahora mismo.",
+   "fr": "Tu es en train de faire bouillir la soupe."
+  },
+  "NEAR": {
+   "pl": "Zaraz zagotujemy mleko do kakao.",
+   "en": "We are going to boil milk for cocoa.",
+   "es": "Vamos a hervir leche para el cacao.",
+   "fr": "Nous allons faire bouillir du lait pour le chocolat chaud."
+  },
+  "FUT": {
+   "pl": "Makaron będzie się gotował dziesięć minut.",
+   "en": "The pasta will boil for ten minutes.",
+   "es": "La pasta hervirá durante diez minutos.",
+   "fr": "Les pâtes bouilliront pendant dix minutes."
+  },
+  "COND": {
+   "pl": "Woda szybko by się zagotowała na dużym ogniu.",
+   "en": "The water would boil quickly on a high heat.",
+   "es": "El agua herviría rápido a fuego fuerte.",
+   "fr": "L'eau bouillirait vite à feu vif."
+  },
+  "COND2": {
+   "pl": "Mleko by się zagotowało, gdybyś go pilnował.",
+   "en": "The milk would have boiled if you had watched it.",
+   "es": "La leche habría hervido si la hubieras vigilado.",
+   "fr": "Le lait aurait bouilli si tu l'avais surveillé."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby woda szybciej wrzeła.",
+   "en": "I want the water to boil faster.",
+   "es": "Quiero que el agua hierva más rápido.",
+   "fr": "Je veux que l'eau bouille plus vite."
+  },
+  "SUBJ2": {
+   "pl": "Cieszę się, że woda wreszcie się zagotowała.",
+   "en": "I am glad that the water finally boiled.",
+   "es": "Me alegro de que el agua hirviera por fin.",
+   "fr": "Je suis content que l'eau ait bouilli enfin."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "W kotle gwarnie wrzała woda.",
+     "en": "The water in the cauldron boiled loudly.",
+     "es": "El agua de la caldera hirvió con fuerza.",
+     "fr": "L'eau du chaudron bouillit avec force."
+    }
+   ],
    "PRES": [
     {
      "en": "In the kitchen, water boils for the chef's soup.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "W kotle gwarnie wrzała woda.",
+     "en": "The water in the cauldron boiled loudly.",
+     "es": "El agua de la caldera hirvió con fuerza.",
+     "fr": "L'eau du chaudron bouillit avec force."
+    }
+   ],
    "PRES": [
     {
      "es": "En la cocina, el agua hierve para la sopa del chef.",
@@ -442,51 +537,309 @@
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "an": {
+    "pl": "jakiś (przedimek nieokreślony)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "boil": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir",
+    "fr": "bouillir"
+   },
+   "boiled": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir",
+    "fr": "bouillir"
+   },
+   "boiling": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir",
+    "fr": "bouillir"
+   },
    "boils": {
-    "pl": "wrze",
-    "es": "hiere",
-    "fr": "bout"
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir",
+    "fr": "bouillir"
+   },
+   "cauldron": {
+    "pl": "kocioł, kociołek",
+    "es": "caldero",
+    "fr": "chaudron"
    },
    "chef's": {
     "pl": "szefa kuchni",
     "es": "del chef",
     "fr": "du chef"
    },
+   "cocoa": {
+    "pl": "kakao",
+    "es": "cacao, chocolate",
+    "fr": "cacao"
+   },
+   "entered": {
+    "pl": "wchodzić, wejść",
+    "es": "entrar",
+    "fr": "entrer"
+   },
+   "faster": {
+    "pl": "szybciej",
+    "es": "más rápido, más deprisa",
+    "fr": "plus vite"
+   },
+   "finally": {
+    "pl": "w końcu, nareszcie",
+    "es": "finalmente, por fin",
+    "fr": "enfin, finalement"
+   },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
+   "glad": {
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "heat": {
+    "pl": "ciepło, żar",
+    "es": "calor",
+    "fr": "chaleur"
+   },
+   "high": {
+    "pl": "wysoki, wysoko",
+    "es": "alto, elevado",
+    "fr": "haut, élevé"
+   },
+   "hour": {
+    "pl": "godzina",
+    "es": "hora",
+    "fr": "heure"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "kitchen": {
     "pl": "kuchnia",
     "es": "cocina",
     "fr": "cuisine"
    },
+   "loudly": {
+    "pl": "głośno",
+    "es": "en voz alta, ruidosamente",
+    "fr": "fort, bruyamment"
+   },
+   "milk": {
+    "pl": "mleko",
+    "es": "leche",
+    "fr": "lait"
+   },
+   "minutes": {
+    "pl": "minuty",
+    "es": "minutos",
+    "fr": "minutes"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "pasta": {
+    "pl": "makaron",
+    "es": "pasta",
+    "fr": "pâtes"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
    "soup": {
     "pl": "zupa",
     "es": "sopa",
     "fr": "soupe"
    },
+   "ten": {
+    "pl": "dziesięć",
+    "es": "diez",
+    "fr": "dix"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "watched": {
+    "pl": "oglądać, patrzeć",
+    "es": "mirar, ver",
+    "fr": "regarder, voir"
    },
    "water": {
     "pl": "woda",
     "es": "agua",
     "fr": "eau"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
    "agua": {
     "pl": "woda",
     "fr": "eau"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "alegro": {
+    "pl": "cieszyć się (ja)",
+    "fr": "se réjouir (je)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "cacao": {
+    "pl": "kakao",
+    "fr": "cacao"
+   },
+   "caldera": {
+    "pl": "kocioł, bojler",
+    "fr": "chaudière"
    },
    "chef": {
     "pl": "szef kuchni",
@@ -496,71 +849,467 @@
     "pl": "kuchnia",
     "fr": "cuisine"
    },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "de": {
+    "pl": "od, z, o",
+    "fr": "de"
+   },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "diez": {
+    "pl": "dziesięć",
+    "fr": "dix"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "entré": {
+    "pl": "wejść, wchodzić (ja)",
+    "fr": "entrer (je)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "fin": {
+    "pl": "koniec, cel",
+    "fr": "fin"
+   },
+   "fuego": {
+    "pl": "ogień, ogień (palnik)",
+    "fr": "feu"
+   },
+   "fuerte": {
+    "pl": "głośny, mocny, silny",
+    "fr": "fort, puissant"
+   },
+   "fuerza": {
+    "pl": "siła, mocno",
+    "fr": "force, fort"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hervido": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hervir": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hervirá": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "herviría": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hervía": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hierva": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
    },
    "hierve": {
-    "pl": "hervir – wrze",
-    "fr": "hervir – bouillir"
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hirviendo": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hirviera": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hirvió": {
+    "pl": "gotować (we wrzątku)",
+    "fr": "bouillir"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubieras": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "leche": {
+    "pl": "mleko",
+    "fr": "lait"
+   },
+   "llegaras": {
+    "pl": "przyjechać, przyjść (ty, czas przeszły)",
+    "fr": "arriver (tu, imparfait du subjonctif)"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
+   "minutos": {
+    "pl": "minuty",
+    "fr": "minutes"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
+   },
+   "pasta": {
+    "pl": "makaron",
+    "fr": "pâtes"
+   },
+   "por": {
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
    },
    "sopa": {
     "pl": "zupa",
     "fr": "soupe"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vamos": {
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vigilado": {
+    "pl": "pilnować, obserwować",
+    "fr": "surveiller, veiller sur"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "allons": {
+    "pl": "iść (my); (czas przyszły)",
+    "es": "ir (nosotros); (futuro)"
+   },
+   "arrives": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurait": {
+    "pl": "mieć",
+    "es": "tener"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bouillait": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bouille": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bouilli": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bouillir": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bouillirait": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bouilliront": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
    "bouillit": {
-    "pl": "wrze (bouillir)",
-    "es": "hierve (bouillir)"
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "bout": {
+    "pl": "gotować (we wrzątku)",
+    "es": "hervir"
+   },
+   "chaud": {
+    "pl": "gorący, ciepły",
+    "es": "caliente"
+   },
+   "chaudron": {
+    "pl": "kocioł, garnek",
+    "es": "caldero, olla"
    },
    "chef": {
-    "pl": "szef",
+    "pl": "szef, przywódca",
     "es": "jefe"
+   },
+   "chocolat": {
+    "pl": "czekolada",
+    "es": "chocolate"
+   },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
    },
    "cuisine": {
     "pl": "kuchnia",
     "es": "cocina"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dix": {
+    "pl": "dziesięć",
+    "es": "diez"
+   },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "enfin": {
+    "pl": "wreszcie, na koniec",
+    "es": "por fin, finalmente"
+   },
+   "entré": {
+    "pl": "wchodzić, wejść",
+    "es": "entrar"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "faire": {
+    "pl": "robić, zrobić",
+    "es": "hacer"
+   },
+   "fait": {
+    "pl": "robić, zrobić",
+    "es": "hacer"
+   },
+   "feu": {
+    "pl": "ogień",
+    "es": "fuego"
+   },
+   "force": {
+    "pl": "siła, moc",
+    "es": "fuerza"
+   },
+   "heure": {
+    "pl": "godzina",
+    "es": "hora"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'avais": {
+    "pl": "mieć (ty, czas zaprzeszły)",
+    "es": "haber (tú)"
    },
    "l'eau": {
     "pl": "woda",
     "es": "el agua"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "lait": {
+    "pl": "mleko",
+    "es": "leche"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "minutes": {
+    "pl": "minuty",
+    "es": "minutos"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "pâtes": {
+    "pl": "makaron",
+    "es": "pasta"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rapidement": {
+    "pl": "szybko",
+    "es": "rápidamente, rápido"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "soupe": {
     "pl": "zupa",
     "es": "sopa"
+   },
+   "suis": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)"
+   },
+   "surveillé": {
+    "pl": "pilnować, obserwować",
+    "es": "vigilar, observar"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vif": {
+    "pl": "żywy, silny",
+    "es": "vivo, fuerte"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    }
   }
  },
@@ -584,14 +1333,71 @@
    "am boiling": "en/tts/662a3cdeb70c.m4a",
    "are boiling": "en/tts/752208022885.m4a",
    "is boiling": "en/tts/e6141650e0d7.m4a",
+   "The soup had boiled before you arrived.": "en/tts/da831eb2c29c.m4a",
+   "The water in the cauldron boiled loudly.": "en/tts/7097972cd3d5.m4a",
+   "The water was boiling when I entered the kitchen.": "en/tts/513e64cfe439.m4a",
+   "Yesterday the soup boiled for an hour.": "en/tts/2e3803aebed3.m4a",
+   "We have already boiled the pasta today.": "en/tts/11500a94c73a.m4a",
+   "The water boils quickly.": "en/tts/e73776976e97.m4a",
+   "You are boiling the soup right now.": "en/tts/24758e6b8f36.m4a",
+   "We are going to boil milk for cocoa.": "en/tts/ddd1b6d0b617.m4a",
+   "The pasta will boil for ten minutes.": "en/tts/c23f09fcb9f8.m4a",
+   "The water would boil quickly on a high heat.": "en/tts/2841709a4e51.m4a",
+   "The milk would have boiled if you had watched it.": "en/tts/37acb63ab6f9.m4a",
+   "I want the water to boil faster.": "en/tts/6e49b1f6da65.m4a",
+   "I am glad that the water finally boiled.": "en/tts/911f9de5e310.m4a",
    "In the kitchen, water boils for the chef's soup.": "en/tts/9a1df22326a7.m4a",
+   "boiling": "en/tts/54109d2f6f58.m4a",
+   "cauldron": "en/tts/3235b4091608.m4a",
    "chef's": "en/tts/e118e27c3644.m4a",
+   "cocoa": "en/tts/84bfb642e2fa.m4a",
+   "heat": "en/tts/32d7e84a516f.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "entered": "en/tts/42deb0ff0041.m4a",
+   "faster": "en/tts/d1f6ee4165d2.m4a",
+   "finally": "en/tts/a4bb793ebe3a.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "high": "en/tts/061dc5c71177.m4a",
+   "hour": "en/tts/d2cfa2062e8b.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
    "kitchen": "en/tts/a0708424217b.m4a",
+   "loudly": "en/tts/38ac39adc635.m4a",
+   "milk": "en/tts/e79551abc090.m4a",
+   "minutes": "en/tts/46cefb632c0f.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "pasta": "en/tts/27dea802e440.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "soup": "en/tts/428bc9a60602.m4a",
+   "ten": "en/tts/9855f42b1ca2.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "water": "en/tts/7508ef12b723.m4a"
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "watched": "en/tts/fd864c760b59.m4a",
+   "water": "en/tts/7508ef12b723.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "había hervido": "es/tts/dfeab497846f.m4a",
@@ -659,20 +1465,74 @@
    "hirviéramos": "es/tts/55e7a6c8e7d5.m4a",
    "hirvierais": "es/tts/14debb24e2a6.m4a",
    "hirvieran": "es/tts/189004e6bfad.m4a",
+   "La sopa había hervido antes de que llegaras.": "es/tts/8fc42fef73df.m4a",
+   "El agua de la caldera hirvió con fuerza.": "es/tts/e7f4a24085d1.m4a",
+   "El agua hervía cuando entré en la cocina.": "es/tts/866d255df4e8.m4a",
+   "Ayer la sopa hirvió durante una hora.": "es/tts/4d4f2b94fe9e.m4a",
+   "Hoy ya hemos hervido la pasta.": "es/tts/2b2aa37f93f0.m4a",
+   "El agua hierve rápido.": "es/tts/96abb1ea41f9.m4a",
+   "Estás hirviendo la sopa ahora mismo.": "es/tts/9e5ad56ceae2.m4a",
+   "Vamos a hervir leche para el cacao.": "es/tts/399debcc51b3.m4a",
+   "La pasta hervirá durante diez minutos.": "es/tts/69f90f83a642.m4a",
+   "El agua herviría rápido a fuego fuerte.": "es/tts/016583bd070c.m4a",
+   "La leche habría hervido si la hubieras vigilado.": "es/tts/2341148fd32a.m4a",
+   "Quiero que el agua hierva más rápido.": "es/tts/79a4844f7a1f.m4a",
+   "Me alegro de que el agua hirviera por fin.": "es/tts/02ae0f1e8e70.m4a",
    "En la cocina, el agua hierve para la sopa del chef.": "es/tts/561827eb0151.m4a",
+   "cacao": "es/tts/9e5d5538384f.m4a",
+   "caldera": "es/tts/30443c17b6c8.m4a",
    "chef": "es/tts/e7922f57017b.m4a",
+   "fuego": "es/tts/6e012d9ab4d8.m4a",
+   "hervido": "es/tts/eb8bbc3f84ea.m4a",
+   "hirviendo": "es/tts/e063d9a642ca.m4a",
+   "vigilado": "es/tts/12bec0aff321.m4a",
    "hervir": "es/tts/ae206b633125.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
    "agua": "es/tts/37b1609278b2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "alegro": "es/tts/b2cfd827a8fd.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "cocina": "es/tts/05a15a3a07d4.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
+   "diez": "es/tts/b064e5f29091.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "entré": "es/tts/3d5a70e8b6c5.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "fin": "es/tts/fecc819718a7.m4a",
+   "fuerte": "es/tts/e315f2dc9f37.m4a",
+   "fuerza": "es/tts/a566317dd87d.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hora": "es/tts/abbfabd03d2f.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubieras": "es/tts/2df19b520633.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "leche": "es/tts/7ef67889cab2.m4a",
+   "llegaras": "es/tts/c8fdcdd3e1ac.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "minutos": "es/tts/43e647cc6f33.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
    "para": "es/tts/95891f770908.m4a",
-   "sopa": "es/tts/b1ee8c356f55.m4a"
+   "pasta": "es/tts/fc6708403f3f.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sopa": "es/tts/b1ee8c356f55.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
-   "bouillir": "fr/tts/bada0ee22edc.m4a",
    "avais bouilli": "fr/tts/a121cc92d073.m4a",
    "avait bouilli": "fr/tts/1a918f6faafc.m4a",
    "avions bouilli": "fr/tts/23f08913d56d.m4a",
@@ -695,7 +1555,6 @@
    "avez bouilli": "fr/tts/c56cc47d1063.m4a",
    "ont bouilli": "fr/tts/02987bf9c553.m4a",
    "bous": "fr/tts/2758413decd8.m4a",
-   "bout": "fr/tts/401751e0c5fe.m4a",
    "bouillons": "fr/tts/ac6202c32cd3.m4a",
    "bouillez": "fr/tts/88e7b403cd74.m4a",
    "bouillent": "fr/tts/0d8c2b6067b9.m4a",
@@ -735,15 +1594,81 @@
    "ayons bouilli": "fr/tts/ed0fc9ae1e07.m4a",
    "ayez bouilli": "fr/tts/94f36165ce94.m4a",
    "aient bouilli": "fr/tts/58bd49347a38.m4a",
+   "La soupe avait bouilli avant que tu arrives.": "fr/tts/3ce560e066fc.m4a",
+   "L'eau du chaudron bouillit avec force.": "fr/tts/988f1ca67c94.m4a",
+   "L'eau bouillait quand je suis entré dans la cuisine.": "fr/tts/449bc39b61fd.m4a",
+   "Hier la soupe a bouilli pendant une heure.": "fr/tts/d89fc40017d8.m4a",
+   "Nous avons déjà fait bouillir les pâtes aujourd'hui.": "fr/tts/13bd8d39af1a.m4a",
+   "L'eau bout rapidement.": "fr/tts/0f7e7e35bbd4.m4a",
+   "Tu es en train de faire bouillir la soupe.": "fr/tts/036719816f45.m4a",
+   "Nous allons faire bouillir du lait pour le chocolat chaud.": "fr/tts/657e06c6d92e.m4a",
+   "Les pâtes bouilliront pendant dix minutes.": "fr/tts/21b49a5aa390.m4a",
+   "L'eau bouillirait vite à feu vif.": "fr/tts/71e6cbbe7bfa.m4a",
+   "Le lait aurait bouilli si tu l'avais surveillé.": "fr/tts/ed9e2c1c3f1a.m4a",
+   "Je veux que l'eau bouille plus vite.": "fr/tts/bb02681d94d8.m4a",
+   "Je suis content que l'eau ait bouilli enfin.": "fr/tts/7e0452494870.m4a",
    "Dans la cuisine, l'eau bouillit pour la soupe du chef.": "fr/tts/9c69ffb7c493.m4a",
+   "bouilli": "fr/tts/89d7ed740e9f.m4a",
+   "chaudron": "fr/tts/ac02d84a1263.m4a",
+   "surveillé": "fr/tts/6c13d7ef2230.m4a",
+   "vif": "fr/tts/a1721e0c8603.m4a",
+   "bouillir": "fr/tts/bada0ee22edc.m4a",
+   "bout": "fr/tts/401751e0c5fe.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "arrives": "fr/tts/c20cc7060c0a.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "chaud": "fr/tts/60d17e0b1c6d.m4a",
    "chef": "fr/tts/84fc95e75894.m4a",
+   "chocolat": "fr/tts/75d32e4f77f8.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
    "cuisine": "fr/tts/a72666f9fca0.m4a",
    "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dix": "fr/tts/f221a94211df.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "entré": "fr/tts/967a029b95c2.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "feu": "fr/tts/f4fff90c75ee.m4a",
+   "force": "fr/tts/a3e5d83a533e.m4a",
+   "heure": "fr/tts/9a1bae111ca1.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'avais": "fr/tts/a9a30252288b.m4a",
    "l'eau": "fr/tts/b83e80c4e894.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
+   "lait": "fr/tts/9f2059050583.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "minutes": "fr/tts/3188e9655904.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "pour": "fr/tts/665ff7b5234e.m4a",
-   "soupe": "fr/tts/f38eaaa1c459.m4a"
+   "pâtes": "fr/tts/44019ef45f84.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soupe": "fr/tts/f38eaaa1c459.m4a",
+   "suis": "fr/tts/6d5a35181455.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

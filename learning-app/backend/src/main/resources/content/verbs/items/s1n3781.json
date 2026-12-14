@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Oni zajęli salę, zanim przybyli pierwsi goście.",
+   "en": "They had occupied the hall before the first guests arrived.",
+   "es": "Habían ocupado la sala antes de que llegaran los primeros invitados.",
+   "fr": "Ils avaient occupé la salle avant l'arrivée des premiers invités."
+  },
+  "LIT": {
+   "pl": "Zajmował tron przez dwadzieścia lat.",
+   "en": "He occupied the throne for twenty years.",
+   "es": "Ocupó el trono durante veinte años.",
+   "fr": "Il occupa le trône pendant vingt ans."
+  },
+  "IMPF": {
+   "pl": "Wtedy zajmowaliście stare biura przy dworcu.",
+   "en": "At that time, you were occupying the old offices near the station.",
+   "es": "En aquel tiempo ocupabais las oficinas viejas junto a la estación.",
+   "fr": "À cette époque, vous occupiez les vieux bureaux près de la gare."
+  },
+  "PAST": {
+   "pl": "On zajął mój ulubiony kącik w bibliotece wczoraj.",
+   "en": "He occupied my favourite corner in the library yesterday.",
+   "es": "Él ocupó mi rincón favorito de la biblioteca ayer.",
+   "fr": "Il a occupé mon coin préféré à la bibliothèque hier."
+  },
+  "PERF": {
+   "pl": "Zajęliśmy już wszystkie biurka w tym budynku.",
+   "en": "We have occupied all the desks in this building.",
+   "es": "Ya hemos ocupado todos los escritorios de este edificio.",
+   "fr": "Nous avons déjà occupé tous les bureaux de ce bâtiment."
+  },
+  "PRES": {
+   "pl": "Zajmuję pokój na drugim piętrze.",
+   "en": "I occupy the room on the second floor.",
+   "es": "Ocupo la habitación del segundo piso.",
+   "fr": "J'occupe la chambre au deuxième étage."
+  },
+  "CONT": {
+   "pl": "Właśnie teraz zajmujesz moje miejsce.",
+   "en": "You are occupying my seat right now.",
+   "es": "Estás ocupando mi asiento ahora mismo.",
+   "fr": "Tu occupes ma place en ce moment."
+  },
+  "NEAR": {
+   "pl": "Zamierzam zająć biurko przy oknie.",
+   "en": "I am going to occupy the desk by the window.",
+   "es": "Voy a ocupar el escritorio junto a la ventana.",
+   "fr": "Je vais occuper le bureau près de la fenêtre."
+  },
+  "FUT": {
+   "pl": "Ty zajmiesz nowy pokój od poniedziałku.",
+   "en": "You will occupy the new room from Monday.",
+   "es": "Ocuparás la habitación nueva desde el lunes.",
+   "fr": "Tu occuperas la nouvelle chambre à partir de lundi."
+  },
+  "COND": {
+   "pl": "On zająłby większe mieszkanie, gdyby zarabiał więcej.",
+   "en": "He would occupy a bigger flat if he earned more.",
+   "es": "Ocuparía un piso más grande si ganara más.",
+   "fr": "Il occuperait un appartement plus grand s'il gagnait plus."
+  },
+  "COND2": {
+   "pl": "Zajęlibyśmy ten dom, gdyby był tańszy.",
+   "en": "We would have occupied that house if it had been cheaper.",
+   "es": "Habríamos ocupado esa casa si hubiera sido más barata.",
+   "fr": "Nous aurions occupé cette maison si elle avait été moins chère."
+  },
+  "SUBJ": {
+   "pl": "Wymagam, żebyście zajęli wszystkie sale dzisiaj.",
+   "en": "I demand that you occupy all the rooms today.",
+   "es": "Exijo que ocupéis todas las salas hoy.",
+   "fr": "J'exige que vous occupiez toutes les salles aujourd'hui."
+  },
+  "SUBJ2": {
+   "pl": "Nie sądzę, żeby zajęli najlepsze miejsca.",
+   "en": "I do not think that they occupied the best seats.",
+   "es": "No creo que ocuparan los mejores asientos.",
+   "fr": "Je ne crois pas qu'ils aient occupé les meilleures places."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Zajmował tron przez dwadzieścia lat.",
+     "en": "He occupied the throne for twenty years.",
+     "es": "Ocupó el trono durante veinte años.",
+     "fr": "Il occupa le trône pendant vingt ans."
+    },
     {
      "en": "The firm occupied the first floor of a building near her house.",
      "pl": "Firma zajmowała pierwsze piętro budynku blisko jej domu.",
@@ -434,6 +519,14 @@
      "pl": "Firma zajmowała pierwsze piętro budynku blisko jej domu.",
      "fr": "La firme occupait le premier étage d'un bâtiment situé près de chez elle."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "Zajmował tron przez dwadzieścia lat.",
+     "en": "He occupied the throne for twenty years.",
+     "es": "Ocupó el trono durante veinte años.",
+     "fr": "Il occupa le trône pendant vingt ans."
+    }
    ]
   },
   "fr": {
@@ -443,75 +536,336 @@
      "pl": "Firma zajmowała pierwsze piętro budynku blisko jej domu.",
      "es": "La empresa ocupaba la primera planta de un edificio cerca de su casa."
     }
+   ],
+   "PAST": [
+    {
+     "pl": "Zajęliśmy już wszystkie biurka w tym budynku.",
+     "en": "We have occupied all the desks in this building.",
+     "es": "Ya hemos ocupado todos los escritorios de este edificio.",
+     "fr": "Nous avons déjà occupé tous les bureaux de ce bâtiment."
+    }
+   ],
+   "PRES": [
+    {
+     "pl": "Właśnie teraz zajmujesz moje miejsce.",
+     "en": "You are occupying my seat right now.",
+     "es": "Estás ocupando mi asiento ahora mismo.",
+     "fr": "Tu occupes ma place en ce moment."
+    }
    ]
   }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
+   },
+   "at": {
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "best": {
+    "pl": "najlepszy",
+    "es": "mejor",
+    "fr": "meilleur"
+   },
+   "bigger": {
+    "pl": "większy",
+    "es": "más grande",
+    "fr": "plus grand"
    },
    "building": {
-    "pl": "budynek",
+    "pl": "budynek, gmach",
     "es": "edificio",
-    "fr": "immeuble"
+    "fr": "bâtiment, immeuble"
+   },
+   "by": {
+    "pl": "przy, obok",
+    "es": "junto a, por",
+    "fr": "près de, par"
+   },
+   "cheaper": {
+    "pl": "tańszy, tańsze",
+    "es": "más barato",
+    "fr": "moins cher"
    },
    "coastal": {
     "pl": "nadmorskie",
     "es": "costero",
     "fr": "côtier (côtière)"
    },
+   "corner": {
+    "pl": "róg",
+    "es": "esquina",
+    "fr": "coin"
+   },
+   "demand": {
+    "pl": "żądać, wymagać",
+    "es": "exigir, demandar",
+    "fr": "exiger, demander"
+   },
+   "desk": {
+    "pl": "biurko, ławka",
+    "es": "escritorio, pupitre",
+    "fr": "bureau, pupitre"
+   },
+   "desks": {
+    "pl": "biurka",
+    "es": "escritorios",
+    "fr": "bureaux"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
+   },
+   "earned": {
+    "pl": "zarabiać, zarobić",
+    "es": "ganar, ganar dinero",
+    "fr": "gagner"
+   },
    "enemy": {
-    "pl": "wróg",
+    "pl": "wróg, wrogi",
     "es": "enemigo",
     "fr": "ennemi"
    },
+   "favourite": {
+    "pl": "ulubiony, ulubiona",
+    "es": "favorito, favorita",
+    "fr": "préféré, préféré(e)"
+   },
    "firm": {
-    "pl": "firma",
+    "pl": "firma, przedsiębiorstwo",
     "es": "empresa",
-    "fr": "firme"
+    "fr": "entreprise, société"
    },
    "first": {
-    "pl": "pierwszy",
+    "pl": "pierwszy, najpierw",
     "es": "primero",
     "fr": "premier"
    },
+   "flat": {
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
    "floor": {
-    "pl": "piętro",
-    "es": "piso",
-    "fr": "étage"
+    "pl": "podłoga, piętro",
+    "es": "suelo, piso",
+    "fr": "sol, étage"
+   },
+   "for": {
+    "pl": "dla, na",
+    "es": "para, por",
+    "fr": "pour"
+   },
+   "from": {
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "guests": {
+    "pl": "goście",
+    "es": "invitados",
+    "fr": "invités"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "hall": {
+    "pl": "sala, hol",
+    "es": "sala, vestíbulo",
+    "fr": "salle, hall"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "house": {
     "pl": "dom",
     "es": "casa",
     "fr": "maison"
    },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "library": {
+    "pl": "biblioteka",
+    "es": "biblioteca",
+    "fr": "bibliothèque"
+   },
    "marta": {
     "pl": "Marta (imię)",
     "es": "Marta (nombre)",
     "fr": "Marta (prénom)"
    },
+   "monday": {
+    "pl": "poniedziałek",
+    "es": "lunes",
+    "fr": "lundi"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "occupied": {
     "pl": "zajmować",
     "es": "ocupar",
     "fr": "occuper"
    },
+   "occupy": {
+    "pl": "zajmować",
+    "es": "ocupar",
+    "fr": "occuper"
+   },
+   "occupying": {
+    "pl": "zajmować",
+    "es": "ocupar",
+    "fr": "occuper"
+   },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
+   },
+   "offices": {
+    "pl": "biura",
+    "es": "oficinas",
+    "fr": "bureaux"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo, antiguo",
+    "fr": "vieux, ancien"
+   },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
+   "room": {
+    "pl": "pokój, pomieszczenie",
+    "es": "habitación, sala",
+    "fr": "chambre, pièce"
+   },
+   "rooms": {
+    "pl": "pokoje",
+    "es": "habitaciones",
+    "fr": "chambres"
+   },
+   "seat": {
+    "pl": "miejsce (do siedzenia)",
+    "es": "asiento, sitio",
+    "fr": "siège, place"
+   },
+   "seats": {
+    "pl": "miejsca, siedzenia",
+    "es": "asientos",
+    "fr": "places, sièges"
+   },
+   "second": {
+    "pl": "drugi, sekunda",
+    "es": "segundo",
+    "fr": "deuxième, seconde"
    },
    "sixteen": {
     "pl": "szesnaście",
@@ -528,131 +882,1276 @@
     "es": "soldados",
     "fr": "soldats"
    },
+   "station": {
+    "pl": "dworzec, stacja",
+    "es": "estación",
+    "fr": "gare, station"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "think": {
+    "pl": "myśleć, sądzić",
+    "es": "pensar, creer",
+    "fr": "penser, croire"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "throne": {
+    "pl": "tron",
+    "es": "trono",
+    "fr": "trône"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
    },
    "town": {
-    "pl": "miasteczko",
-    "es": "pueblo",
+    "pl": "miasto, miasteczko",
+    "es": "ciudad, pueblo",
     "fr": "ville"
    },
+   "twenty": {
+    "pl": "dwadzieścia",
+    "es": "veinte",
+    "fr": "vingt"
+   },
    "was": {
-    "pl": "być",
-    "es": "ser",
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
     "fr": "être"
    },
    "when": {
     "pl": "kiedy",
     "es": "cuando",
     "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "années"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "ce, cet (là-bas)"
+   },
+   "asiento": {
+    "pl": "miejsce (do siedzenia)",
+    "fr": "siège, place"
+   },
+   "asientos": {
+    "pl": "siedzenia, miejsca",
+    "fr": "sièges, places"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "años": {
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
+   },
+   "barata": {
+    "pl": "tania, niedroga",
+    "fr": "bon marché, pas chère"
+   },
+   "biblioteca": {
+    "pl": "biblioteka",
+    "fr": "bibliothèque"
+   },
    "casa": {
     "pl": "dom",
     "fr": "maison"
    },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
+   },
+   "creo": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "desde": {
+    "pl": "od, od czasu",
+    "fr": "depuis"
+   },
+   "durante": {
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
+   },
    "edificio": {
-    "pl": "budynek",
-    "fr": "bâtiment"
+    "pl": "budynek, gmach",
+    "fr": "bâtiment, immeuble"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "empresa": {
-    "pl": "firma",
+    "pl": "firma, przedsiębiorstwo",
     "fr": "entreprise"
    },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "esa": {
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
+   },
+   "escritorio": {
+    "pl": "biurko",
+    "fr": "bureau"
+   },
+   "escritorios": {
+    "pl": "biurka, biura",
+    "fr": "bureaux"
+   },
+   "estación": {
+    "pl": "stacja, dworzec",
+    "fr": "gare, station"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "exijo": {
+    "pl": "wymagać, żądać",
+    "fr": "exiger"
+   },
+   "favorito": {
+    "pl": "ulubiony, ulubieniec",
+    "fr": "favori, préféré"
+   },
+   "ganara": {
+    "pl": "zarabiać, wygrywać",
+    "fr": "gagner"
+   },
+   "grande": {
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
+   },
+   "habitación": {
+    "pl": "pokój",
+    "fr": "chambre"
+   },
+   "habríamos": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "invitados": {
+    "pl": "goście, zaproszeni",
+    "fr": "invités"
+   },
+   "junto": {
+    "pl": "razem, obok",
+    "fr": "ensemble, près de"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "las": {
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
+   },
+   "llegaran": {
+    "pl": "przyjeżdżać, przybywać",
+    "fr": "arriver"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "lunes": {
+    "pl": "poniedziałek",
+    "fr": "lundi"
+   },
+   "mejores": {
+    "pl": "lepsze, najlepsi",
+    "fr": "meilleurs"
+   },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nueva": {
+    "pl": "nowa, nowy",
+    "fr": "nouveau, nouvelle"
    },
    "ocupaba": {
     "pl": "zajmować",
     "fr": "occuper"
    },
+   "ocupabais": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupado": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupando": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupar": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocuparan": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocuparás": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocuparía": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupo": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupéis": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "ocupó": {
+    "pl": "zajmować",
+    "fr": "occuper"
+   },
+   "oficinas": {
+    "pl": "biura",
+    "fr": "bureaux"
+   },
+   "piso": {
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
+   },
    "planta": {
-    "pl": "piętro",
-    "fr": "étage"
+    "pl": "roślina",
+    "fr": "plante"
    },
    "primera": {
     "pl": "pierwsza",
     "fr": "première"
    },
+   "primeros": {
+    "pl": "pierwsze",
+    "fr": "premiers"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "rincón": {
+    "pl": "kącik, róg",
+    "fr": "coin, recoin"
+   },
+   "sala": {
+    "pl": "sala, pokój",
+    "fr": "salle, salon"
+   },
+   "salas": {
+    "pl": "sale, pokoje",
+    "fr": "salles"
+   },
+   "segundo": {
+    "pl": "drugi, sekunda",
+    "fr": "deuxième, seconde"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "sido": {
+    "pl": "być",
+    "fr": "être"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
+   "trono": {
+    "pl": "tron",
+    "fr": "trône"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "veinte": {
+    "pl": "dwadzieścia",
+    "fr": "vingt"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
+   "viejas": {
+    "pl": "stare",
+    "fr": "vieilles"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "aient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos hayan tenido)"
+   },
+   "ans": {
+    "pl": "lata, lat",
+    "es": "años"
+   },
+   "appartement": {
+    "pl": "mieszkanie, apartament",
+    "es": "apartamento, piso"
+   },
+   "au": {
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "aurions": {
+    "pl": "mieć (my, tryb warunkowy)",
+    "es": "haber (nosotros, condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bibliothèque": {
+    "pl": "biblioteka",
+    "es": "biblioteca"
+   },
+   "bureau": {
+    "pl": "biuro, gabinet",
+    "es": "oficina, despacho"
+   },
+   "bureaux": {
+    "pl": "biura",
+    "es": "oficinas"
+   },
    "bâtiment": {
     "pl": "budynek",
     "es": "edificio"
    },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chambre": {
+    "pl": "pokój, sypialnia",
+    "es": "habitación, cuarto"
+   },
    "chez": {
-    "pl": "u",
+    "pl": "u, w domu",
     "es": "en casa de"
    },
+   "chère": {
+    "pl": "droga, drogi",
+    "es": "cara, caro"
+   },
+   "coin": {
+    "pl": "kąt, róg",
+    "es": "esquina, rincón"
+   },
+   "crois": {
+    "pl": "wierzyć, sądzić",
+    "es": "creer"
+   },
    "d'un": {
-    "pl": "jakiegoś (de + un)",
-    "es": "de un (de + un)"
+    "pl": "jednego, z jednego",
+    "es": "de un"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "des": {
+    "pl": "jakieś, pewne (rodzajnik nieokreślony)",
+    "es": "unos, unas"
+   },
+   "deuxième": {
+    "pl": "drugi",
+    "es": "segundo"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
    "firme": {
     "pl": "firma",
     "es": "empresa"
    },
+   "gagnait": {
+    "pl": "wygrywać, zdobywać",
+    "es": "ganar"
+   },
+   "gare": {
+    "pl": "parkować, zaparkować",
+    "es": "aparcar"
+   },
+   "grand": {
+    "pl": "wielki, duży",
+    "es": "grande, gran"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "invités": {
+    "pl": "goście",
+    "es": "invitados"
+   },
+   "j'exige": {
+    "pl": "wymagać, żądać",
+    "es": "exigir, requerir"
+   },
+   "j'occupe": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "la llegada"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lundi": {
+    "pl": "poniedziałek",
+    "es": "lunes"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "maison": {
+    "pl": "dom, domostwo",
+    "es": "casa"
+   },
+   "meilleures": {
+    "pl": "lepsze",
+    "es": "mejores"
+   },
+   "moins": {
+    "pl": "mniej",
+    "es": "menos"
+   },
+   "moment": {
+    "pl": "moment, chwila",
+    "es": "momento"
+   },
+   "mon": {
+    "pl": "mój",
+    "es": "mi"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouvelle": {
+    "pl": "nowa, nowy",
+    "es": "nueva, nuevo"
+   },
+   "occupa": {
+    "pl": "zajmować",
+    "es": "ocupar"
    },
    "occupait": {
     "pl": "zajmować",
     "es": "ocupar"
    },
+   "occuper": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "occuperait": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "occuperas": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "occupes": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "occupiez": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "occupé": {
+    "pl": "zajmować",
+    "es": "ocupar"
+   },
+   "partir": {
+    "pl": "od (à partir de - od)",
+    "es": "desde (a partir de - desde)"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pendant": {
+    "pl": "podczas, przez",
+    "es": "durante"
+   },
+   "place": {
+    "pl": "miejsce, plac",
+    "es": "sitio, plaza"
+   },
+   "places": {
+    "pl": "miejsca, miejsca siedzące",
+    "es": "asientos, plazas"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
    "premier": {
     "pl": "pierwszy",
     "es": "primero"
    },
+   "premiers": {
+    "pl": "pierwsze, pierwsi",
+    "es": "primeros, primeros"
+   },
    "près": {
-    "pl": "blisko",
+    "pl": "blisko, niedaleko",
     "es": "cerca"
+   },
+   "préféré": {
+    "pl": "preferować, ulubiony",
+    "es": "preferir, favorito"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "salle": {
+    "pl": "sala, pokój",
+    "es": "sala, salón"
+   },
+   "salles": {
+    "pl": "sale, pokoje",
+    "es": "salas, salones"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "situé": {
     "pl": "położony",
     "es": "situado"
    },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "toutes": {
+    "pl": "wszystkie",
+    "es": "todas"
+   },
+   "trône": {
+    "pl": "tron",
+    "es": "trono"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo, antiguo"
+   },
+   "vingt": {
+    "pl": "dwadzieścia",
+    "es": "veinte"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "époque": {
+    "pl": "epoka, okres, czas",
+    "es": "época"
+   },
    "étage": {
     "pl": "piętro",
     "es": "piso"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
    }
   }
  },
  "audio": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "to occupy": "en/tts/6697fa8a9bce.m4a",
+   "had occupied": "en/tts/519ba12027f7.m4a",
+   "occupied": "en/tts/7b9d4fe3833f.m4a",
+   "have occupied": "en/tts/077aa72982c2.m4a",
+   "has occupied": "en/tts/461cd9b7ab33.m4a",
+   "occupy": "en/tts/9b1789932624.m4a",
+   "occupies": "en/tts/27a19ff4d530.m4a",
+   "am going to occupy": "en/tts/83a8e9b5f351.m4a",
+   "are going to occupy": "en/tts/9ffd1b127404.m4a",
+   "is going to occupy": "en/tts/971e5c6a1f53.m4a",
+   "will occupy": "en/tts/e4aa9d7189ab.m4a",
+   "would occupy": "en/tts/54fad64a1ec2.m4a",
+   "would have occupied": "en/tts/49c65db7e3bc.m4a",
+   "was occupying": "en/tts/c443b3965270.m4a",
+   "were occupying": "en/tts/ef8f0fea9862.m4a",
+   "am occupying": "en/tts/391793b34b5a.m4a",
+   "are occupying": "en/tts/efe8d1b073f4.m4a",
+   "is occupying": "en/tts/26c392c0181b.m4a",
+   "They had occupied the hall before the first guests arrived.": "en/tts/a7e28f3d4110.m4a",
+   "He occupied the throne for twenty years.": "en/tts/026fd9055825.m4a",
+   "At that time, you were occupying the old offices near the station.": "en/tts/76cbf434217f.m4a",
+   "He occupied my favourite corner in the library yesterday.": "en/tts/1799d5db1183.m4a",
+   "We have occupied all the desks in this building.": "en/tts/df548cb7c91a.m4a",
+   "I occupy the room on the second floor.": "en/tts/88367ae1d6d9.m4a",
+   "You are occupying my seat right now.": "en/tts/2ce71abce068.m4a",
+   "I am going to occupy the desk by the window.": "en/tts/220e63fb554f.m4a",
+   "You will occupy the new room from Monday.": "en/tts/21bae8c270c1.m4a",
+   "He would occupy a bigger flat if he earned more.": "en/tts/c5c003a8e97b.m4a",
+   "We would have occupied that house if it had been cheaper.": "en/tts/0c040e7a094a.m4a",
+   "I demand that you occupy all the rooms today.": "en/tts/9f6792a1c82a.m4a",
+   "I do not think that they occupied the best seats.": "en/tts/7b2e0f3a7c84.m4a",
+   "The firm occupied the first floor of a building near her house.": "en/tts/7e2cea119b45.m4a",
+   "When Marta was sixteen, enemy soldiers occupied her small coastal town.": "en/tts/36eb4ccde788.m4a",
+   "coastal": "en/tts/fd947d7e9439.m4a",
+   "occupying": "en/tts/79c0f6f883e6.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "best": "en/tts/af33c48f4312.m4a",
+   "bigger": "en/tts/c307bcd8e764.m4a",
+   "building": "en/tts/b9fdeead0635.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "cheaper": "en/tts/8f205ca6233d.m4a",
+   "corner": "en/tts/89450fdae940.m4a",
+   "demand": "en/tts/889767181941.m4a",
+   "desk": "en/tts/f177a11cefe1.m4a",
+   "desks": "en/tts/07691b3f3dfa.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
+   "earned": "en/tts/92927888de13.m4a",
+   "enemy": "en/tts/522e9a42dcc6.m4a",
+   "favourite": "en/tts/9ef7ef512f1d.m4a",
+   "firm": "en/tts/8e6f7e28bf2e.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
+   "floor": "en/tts/482924144a10.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "guests": "en/tts/000daf4c58dd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "hall": "en/tts/f31c9ea0bcb3.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "library": "en/tts/f4869b85a160.m4a",
+   "marta": "en/tts/c1907d838487.m4a",
+   "monday": "en/tts/8e9d7bf30d15.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "offices": "en/tts/82de82b27c78.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "rooms": "en/tts/94abab593030.m4a",
+   "seat": "en/tts/b40e4aa19e3a.m4a",
+   "seats": "en/tts/8b47ed0cdbcf.m4a",
+   "second": "en/tts/6ca793dbcc1c.m4a",
+   "sixteen": "en/tts/2e0b26830868.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "soldiers": "en/tts/827180011abc.m4a",
+   "station": "en/tts/7184c4cd65c6.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "think": "en/tts/b7d855abcb4e.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "throne": "en/tts/b2a8e5df69ca.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "town": "en/tts/66419330c0e6.m4a",
+   "twenty": "en/tts/82ba0a206a22.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "window": "en/tts/40a8346d19c8.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "years": "en/tts/4f65caf24e23.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
+  },
+  "es": {
+   "ocupar": "es/tts/a830a0c5f6c3.m4a",
+   "había ocupado": "es/tts/c646e4a78ce6.m4a",
+   "habías ocupado": "es/tts/148fc59984ba.m4a",
+   "habíamos ocupado": "es/tts/786653631279.m4a",
+   "habíais ocupado": "es/tts/aedc39d7148c.m4a",
+   "habían ocupado": "es/tts/d764754cf0ee.m4a",
+   "ocupaba": "es/tts/dc957c8bda80.m4a",
+   "ocupabas": "es/tts/bf90b81273bc.m4a",
+   "ocupábamos": "es/tts/307614b2bd72.m4a",
+   "ocupabais": "es/tts/213e1bb785ff.m4a",
+   "ocupaban": "es/tts/0c917fc386d1.m4a",
+   "ocupé": "es/tts/c225e5ee290d.m4a",
+   "ocupaste": "es/tts/98c2c97a3a8b.m4a",
+   "ocupó": "es/tts/be96a1541125.m4a",
+   "ocupamos": "es/tts/411cbe0417a3.m4a",
+   "ocupasteis": "es/tts/63f297ef94ca.m4a",
+   "ocuparon": "es/tts/66cf16fe9d37.m4a",
+   "he ocupado": "es/tts/c18b94327bc4.m4a",
+   "has ocupado": "es/tts/94420d765cac.m4a",
+   "ha ocupado": "es/tts/9a8076a09827.m4a",
+   "hemos ocupado": "es/tts/5b5575e26c32.m4a",
+   "habéis ocupado": "es/tts/f10371a6ccc0.m4a",
+   "han ocupado": "es/tts/868acbeed561.m4a",
+   "ocupo": "es/tts/09162e84b770.m4a",
+   "ocupas": "es/tts/cd95f0b01328.m4a",
+   "ocupa": "es/tts/02a319499dfb.m4a",
+   "ocupáis": "es/tts/44c0238c41e7.m4a",
+   "ocupan": "es/tts/83ddbd9f1322.m4a",
+   "estoy ocupando": "es/tts/131d5228aa2d.m4a",
+   "estás ocupando": "es/tts/bdf5013f345e.m4a",
+   "está ocupando": "es/tts/b66f593fa417.m4a",
+   "estamos ocupando": "es/tts/ed9d1b564592.m4a",
+   "estáis ocupando": "es/tts/f368281d7797.m4a",
+   "están ocupando": "es/tts/e11c07a93415.m4a",
+   "voy a ocupar": "es/tts/6f42bc0528d8.m4a",
+   "vas a ocupar": "es/tts/7b1c74049e98.m4a",
+   "va a ocupar": "es/tts/56820e021ae6.m4a",
+   "vamos a ocupar": "es/tts/77b41c65ac75.m4a",
+   "vais a ocupar": "es/tts/1871e1803a1f.m4a",
+   "van a ocupar": "es/tts/5d9aa487009c.m4a",
+   "ocuparé": "es/tts/8ea50895c9e6.m4a",
+   "ocuparás": "es/tts/d30930d6c8a8.m4a",
+   "ocupará": "es/tts/dbd7aae5b6bf.m4a",
+   "ocuparemos": "es/tts/729ebd79dcde.m4a",
+   "ocuparéis": "es/tts/0805befa8d6b.m4a",
+   "ocuparán": "es/tts/f082482aad9a.m4a",
+   "ocuparía": "es/tts/f23ec1060f1e.m4a",
+   "ocuparías": "es/tts/1e7557b660dc.m4a",
+   "ocuparíamos": "es/tts/8f8b816685da.m4a",
+   "ocuparíais": "es/tts/8099b398795a.m4a",
+   "ocuparían": "es/tts/61b109dbb73f.m4a",
+   "habría ocupado": "es/tts/20bd3bfa65fb.m4a",
+   "habrías ocupado": "es/tts/9023c4ae48e2.m4a",
+   "habríamos ocupado": "es/tts/54c63700805f.m4a",
+   "habríais ocupado": "es/tts/3396be3ee54f.m4a",
+   "habrían ocupado": "es/tts/c92c6284245f.m4a",
+   "ocupe": "es/tts/8cf6e2b243a7.m4a",
+   "ocupes": "es/tts/9ee45f58e3f6.m4a",
+   "ocupemos": "es/tts/efbd28c0110a.m4a",
+   "ocupéis": "es/tts/8cb661fae23e.m4a",
+   "ocupen": "es/tts/320c2aad1e28.m4a",
+   "ocupara": "es/tts/412904b2a247.m4a",
+   "ocuparas": "es/tts/02cb752b5928.m4a",
+   "ocupáramos": "es/tts/6bee3fd221aa.m4a",
+   "ocuparais": "es/tts/117252e96cb5.m4a",
+   "ocuparan": "es/tts/76d04058397b.m4a",
+   "Habían ocupado la sala antes de que llegaran los primeros invitados.": "es/tts/b7e22a1a92ea.m4a",
+   "Ocupó el trono durante veinte años.": "es/tts/1c0cbf9e6b81.m4a",
+   "En aquel tiempo ocupabais las oficinas viejas junto a la estación.": "es/tts/1d07cbbdd78c.m4a",
+   "Él ocupó mi rincón favorito de la biblioteca ayer.": "es/tts/9b88521a7edb.m4a",
+   "Ya hemos ocupado todos los escritorios de este edificio.": "es/tts/c0a33f6f744f.m4a",
+   "Ocupo la habitación del segundo piso.": "es/tts/91df09ebe943.m4a",
+   "Estás ocupando mi asiento ahora mismo.": "es/tts/e35022f11678.m4a",
+   "Voy a ocupar el escritorio junto a la ventana.": "es/tts/88b2b8774c27.m4a",
+   "Ocuparás la habitación nueva desde el lunes.": "es/tts/6b2a84431b6c.m4a",
+   "Ocuparía un piso más grande si ganara más.": "es/tts/35d0a886a358.m4a",
+   "Habríamos ocupado esa casa si hubiera sido más barata.": "es/tts/c495acb55aca.m4a",
+   "Exijo que ocupéis todas las salas hoy.": "es/tts/b8b14bf4952b.m4a",
+   "No creo que ocuparan los mejores asientos.": "es/tts/af645fee57e4.m4a",
+   "La empresa ocupaba la primera planta de un edificio cerca de su casa.": "es/tts/c4c18d5f8575.m4a",
+   "exijo": "es/tts/2097565c7deb.m4a",
+   "ocupando": "es/tts/6d5110f34353.m4a",
+   "rincón": "es/tts/e2abfbf3a28c.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "asiento": "es/tts/e695a1c9d3dc.m4a",
+   "asientos": "es/tts/d0d7bd898f62.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "años": "es/tts/9195655a0e38.m4a",
+   "barata": "es/tts/255d720ca003.m4a",
+   "biblioteca": "es/tts/8613b6e9b481.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "creo": "es/tts/1baf22d177ee.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "desde": "es/tts/67d6c65e2731.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "edificio": "es/tts/738d2e7a5ad3.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "empresa": "es/tts/8fe5a395a4c2.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "escritorio": "es/tts/89e4fde547ae.m4a",
+   "escritorios": "es/tts/29ced6823a8f.m4a",
+   "estación": "es/tts/c9623af15779.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "favorito": "es/tts/f04375441843.m4a",
+   "ganara": "es/tts/c2b1fb6e3f69.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "habitación": "es/tts/841652aa93db.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "invitados": "es/tts/5e1a16cc2562.m4a",
+   "junto": "es/tts/91895991dffa.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llegaran": "es/tts/f4a258b60994.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "lunes": "es/tts/10081070029b.m4a",
+   "mejores": "es/tts/78016923e150.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nueva": "es/tts/62c72fbb11b2.m4a",
+   "ocupado": "es/tts/e9adc6b6048e.m4a",
+   "oficinas": "es/tts/aa116df38f7b.m4a",
+   "piso": "es/tts/8bab2703d23a.m4a",
+   "planta": "es/tts/cc5e7b4e9a42.m4a",
+   "primera": "es/tts/1b77b12b4b69.m4a",
+   "primeros": "es/tts/feefb0979306.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "sala": "es/tts/742e51fcb92a.m4a",
+   "salas": "es/tts/dd8704b244aa.m4a",
+   "segundo": "es/tts/2c2956c26693.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sido": "es/tts/04597b44ec12.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "trono": "es/tts/19500e01964d.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "veinte": "es/tts/ccb58912f9c6.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a",
+   "viejas": "es/tts/5905ecd71535.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
+  },
+  "fr": {
+   "occuper": "fr/tts/2d4e1cf964e4.m4a",
+   "avais occupé": "fr/tts/cfcec72ab533.m4a",
+   "avait occupé": "fr/tts/a39b9e44cbf4.m4a",
+   "avions occupé": "fr/tts/5cabf98a0a20.m4a",
+   "aviez occupé": "fr/tts/23a56f6afaa0.m4a",
+   "avaient occupé": "fr/tts/951852dd87d7.m4a",
+   "occupai": "fr/tts/0a3d74433fe6.m4a",
+   "occupas": "fr/tts/ed264191109d.m4a",
+   "occupa": "fr/tts/8ce3da1060f4.m4a",
+   "occupâmes": "fr/tts/6863fcedf792.m4a",
+   "occupâtes": "fr/tts/4635379f9f3f.m4a",
+   "occupèrent": "fr/tts/beb54504b186.m4a",
+   "occupais": "fr/tts/33e50f8c7446.m4a",
+   "occupait": "fr/tts/6d412f735809.m4a",
+   "occupions": "fr/tts/fb1e2e1732c6.m4a",
+   "occupiez": "fr/tts/37e3497ec405.m4a",
+   "occupaient": "fr/tts/4a97c4bd16f3.m4a",
+   "ai occupé": "fr/tts/d1c9daa044dd.m4a",
+   "as occupé": "fr/tts/947327af3fe3.m4a",
+   "a occupé": "fr/tts/7d92270e7c0d.m4a",
+   "avons occupé": "fr/tts/804baccd1f3e.m4a",
+   "avez occupé": "fr/tts/b3d1d490eece.m4a",
+   "ont occupé": "fr/tts/2da18b36beec.m4a",
+   "occupe": "fr/tts/5b4db2694a96.m4a",
+   "occupes": "fr/tts/8737f5d6d6ad.m4a",
+   "occupons": "fr/tts/70df8ff267de.m4a",
+   "occupez": "fr/tts/b7a9747f7f76.m4a",
+   "occupent": "fr/tts/69780065a82c.m4a",
+   "suis en train d'occuper": "fr/tts/15db79057385.m4a",
+   "es en train d'occuper": "fr/tts/ecade3205a6d.m4a",
+   "est en train d'occuper": "fr/tts/c0a2b6b80e56.m4a",
+   "sommes en train d'occuper": "fr/tts/1a8a0dc67349.m4a",
+   "êtes en train d'occuper": "fr/tts/53d7c25d511f.m4a",
+   "sont en train d'occuper": "fr/tts/d9c5f6df01a5.m4a",
+   "vais occuper": "fr/tts/ef0faeb23445.m4a",
+   "vas occuper": "fr/tts/324bfbc121fb.m4a",
+   "va occuper": "fr/tts/7f9728bccd04.m4a",
+   "allons occuper": "fr/tts/e5c2bd7677e4.m4a",
+   "allez occuper": "fr/tts/d7a78bc5109b.m4a",
+   "vont occuper": "fr/tts/902c5a240a5a.m4a",
+   "occuperai": "fr/tts/d5e2c2b9d064.m4a",
+   "occuperas": "fr/tts/672b407810ab.m4a",
+   "occupera": "fr/tts/04c5b554f170.m4a",
+   "occuperons": "fr/tts/44afcf72d5cd.m4a",
+   "occuperez": "fr/tts/8a0cda257132.m4a",
+   "occuperont": "fr/tts/b5f022e568f1.m4a",
+   "occuperais": "fr/tts/396da81f87be.m4a",
+   "occuperait": "fr/tts/a099b5300a3c.m4a",
+   "occuperions": "fr/tts/65e920006069.m4a",
+   "occuperiez": "fr/tts/74b18181448a.m4a",
+   "occuperaient": "fr/tts/0b2333fe4358.m4a",
+   "aurais occupé": "fr/tts/fb9c767d2af9.m4a",
+   "aurait occupé": "fr/tts/bafbc53a705b.m4a",
+   "aurions occupé": "fr/tts/1c30c8df7d35.m4a",
+   "auriez occupé": "fr/tts/12509f98c91c.m4a",
+   "auraient occupé": "fr/tts/2ab75bf47899.m4a",
+   "aie occupé": "fr/tts/7bf557739120.m4a",
+   "aies occupé": "fr/tts/3e10fa83d3b2.m4a",
+   "ait occupé": "fr/tts/548dafeccea4.m4a",
+   "ayons occupé": "fr/tts/2310236f58c3.m4a",
+   "ayez occupé": "fr/tts/1328eba5d1e8.m4a",
+   "aient occupé": "fr/tts/7ce001da7422.m4a",
+   "Ils avaient occupé la salle avant l'arrivée des premiers invités.": "fr/tts/2af22dc84060.m4a",
+   "Il occupa le trône pendant vingt ans.": "fr/tts/32b5297b80c7.m4a",
+   "À cette époque, vous occupiez les vieux bureaux près de la gare.": "fr/tts/fd93f4ad131c.m4a",
+   "Il a occupé mon coin préféré à la bibliothèque hier.": "fr/tts/e7ab3ea76b6d.m4a",
+   "Nous avons déjà occupé tous les bureaux de ce bâtiment.": "fr/tts/ce5d8f228c19.m4a",
+   "J'occupe la chambre au deuxième étage.": "fr/tts/07f03a0b8d33.m4a",
+   "Tu occupes ma place en ce moment.": "fr/tts/cf65a19b44a1.m4a",
+   "Je vais occuper le bureau près de la fenêtre.": "fr/tts/16d3fc705f20.m4a",
+   "Tu occuperas la nouvelle chambre à partir de lundi.": "fr/tts/92de7fcf6f1b.m4a",
+   "Il occuperait un appartement plus grand s'il gagnait plus.": "fr/tts/5e48d212bc01.m4a",
+   "Nous aurions occupé cette maison si elle avait été moins chère.": "fr/tts/225f2dd6e6c0.m4a",
+   "J'exige que vous occupiez toutes les salles aujourd'hui.": "fr/tts/360d1012723b.m4a",
+   "Je ne crois pas qu'ils aient occupé les meilleures places.": "fr/tts/77acd707f3ea.m4a",
+   "La firme occupait le premier étage d'un bâtiment situé près de chez elle.": "fr/tts/5ac4c183f50c.m4a",
+   "firme": "fr/tts/2e36b82184b3.m4a",
+   "j'exige": "fr/tts/61ea9cc8adf5.m4a",
+   "j'occupe": "fr/tts/eecbc684a523.m4a",
+   "premiers": "fr/tts/b53c223832bd.m4a",
+   "situé": "fr/tts/9feaf91124a2.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aient": "fr/tts/aac2b3d13d83.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "appartement": "fr/tts/b846b1d1bcba.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "aurions": "fr/tts/e99d4a7bb330.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bibliothèque": "fr/tts/15e1cdea705c.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "bureaux": "fr/tts/70204e40929c.m4a",
+   "bâtiment": "fr/tts/f8dbde728d42.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chambre": "fr/tts/2acf0b034432.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "chère": "fr/tts/53156ae390fd.m4a",
+   "coin": "fr/tts/72c32170aa35.m4a",
+   "crois": "fr/tts/11bf14a9ead2.m4a",
+   "d'un": "fr/tts/b1802abc2106.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "deuxième": "fr/tts/b9b764ba88db.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "gagnait": "fr/tts/003344792f14.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "invités": "fr/tts/84d9804273a4.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'arrivée": "fr/tts/7a39bed8a8b7.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lundi": "fr/tts/3a7d0c525e2e.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "meilleures": "fr/tts/e372bdbca446.m4a",
+   "moins": "fr/tts/dee42588197b.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "mon": "fr/tts/43c8ea83ff9b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouvelle": "fr/tts/ba9c67781c17.m4a",
+   "occupé": "fr/tts/a6879fd34338.m4a",
+   "partir": "fr/tts/3f5891d08743.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "place": "fr/tts/385e4a51c2b3.m4a",
+   "places": "fr/tts/4441f04eacbb.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "premier": "fr/tts/44dfd15d3c08.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "préféré": "fr/tts/ca87ade4488e.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "salle": "fr/tts/8a5302870f91.m4a",
+   "salles": "fr/tts/328a2e9fdcf5.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "toutes": "fr/tts/6a7993c1e090.m4a",
+   "trône": "fr/tts/666bb4f1c6d7.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vingt": "fr/tts/f3b6fd7bf51e.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "époque": "fr/tts/93f212521bf2.m4a",
+   "étage": "fr/tts/7f3c1bfbbf4a.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
+  }
  }
 }

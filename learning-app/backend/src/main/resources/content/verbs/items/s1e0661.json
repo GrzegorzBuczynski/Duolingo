@@ -422,17 +422,47 @@
    "es": "Un día, el niño hizo una poción mágica.",
    "fr": "Un jour, le garçon fit une potion magique."
   },
+  "IMPF": {
+   "pl": "Robiliśmy zakupy, kiedy przyszła Marta.",
+   "en": "We were doing the shopping when Marta arrived.",
+   "es": "Hacíamos la compra cuando llegó Marta.",
+   "fr": "Nous faisions les courses quand Marta est arrivée."
+  },
+  "PAST": {
+   "pl": "Wczoraj zrobiłem lekcje.",
+   "en": "I did my homework yesterday.",
+   "es": "Ayer hice mis deberes.",
+   "fr": "Hier, j'ai fait mes devoirs."
+  },
   "PERF": {
    "pl": "Już zrobiliśmy wszystkie zadania.",
    "en": "We have already done all the exercises.",
    "es": "Ya hemos hecho todos los ejercicios.",
    "fr": "Nous avons déjà fait tous les exercices."
   },
+  "PRES": {
+   "pl": "Ona robi zakupy w soboty.",
+   "en": "She does the shopping on Saturdays.",
+   "es": "Ella hace la compra los sábados.",
+   "fr": "Elle fait les courses le samedi."
+  },
   "CONT": {
    "pl": "Co teraz robisz?",
    "en": "What are you doing now?",
    "es": "¿Qué estás haciendo ahora?",
    "fr": "Qu'est-ce que tu es en train de faire maintenant ?"
+  },
+  "NEAR": {
+   "pl": "Zamierzacie zrobić ćwiczenia po pracy?",
+   "en": "Are you going to do some exercise after work?",
+   "es": "¿Vais a hacer ejercicio después del trabajo?",
+   "fr": "Vous allez faire de l'exercice après le travail ?"
+  },
+  "FUT": {
+   "pl": "On jutro zrobi pranie.",
+   "en": "He will do the laundry tomorrow.",
+   "es": "Él hará la colada mañana.",
+   "fr": "Il fera la lessive demain."
   },
   "COND": {
    "pl": "Czy on zrobiłby to dla mnie?",
@@ -451,6 +481,12 @@
    "en": "I want him to make the coffee.",
    "es": "Quiero que haga el café.",
    "fr": "Je veux qu'il fasse le café."
+  },
+  "SUBJ2": {
+   "pl": "Cieszyłem się, że zrobiłeś tak duże postępy.",
+   "en": "I was happy that you had made so much progress.",
+   "es": "Me alegré de que hicieras tantos progresos.",
+   "fr": "J'étais content que tu aies fait tant de progrès."
   }
  },
  "more": {
@@ -463,24 +499,19 @@
      "fr": "Il faisait froid et il y avait beaucoup de monde."
     },
     {
+     "es": "Por la tarde hacía mucho calor.",
+     "pl": "Po południu było bardzo gorąco.",
+     "fr": "L'après-midi, il faisait très chaud."
+    },
+    {
      "es": "Cada mañana Felix trabajaba despacio y hacía un gran esfuerzo.",
      "pl": "Każdego ranka Felix pracował powoli i wkładał duży wysiłek.",
      "fr": "Chaque matin, Felix travaillait lentement et faisait un grand effort."
     },
     {
-     "es": "Ahora los niños juegan delante de la casa, igual que hacían sus padres.",
-     "pl": "Teraz dzieci bawią się przed domem tak samo, jak robili to kiedyś ich rodzice.",
-     "fr": "Maintenant les enfants jouent devant la maison de la même façon que leurs parents autrefois."
-    },
-    {
-     "es": "Era una cabra encantadora cuya pata estaba prisionera desde hacía horas.",
-     "pl": "To była urocza kozica, której noga była uwięziona od wielu godzin.",
-     "fr": "C'était une chèvre ravissante dont la patte était prisonnière depuis des heures."
-    },
-    {
-     "es": "Allí, una alfombra enorme y polvorienta bloqueaba el paso desde hacía años.",
-     "pl": "Tam ogromny zakurzony dywan od lat blokował przejście.",
-     "fr": "Là, un énorme tapis poussiéreux bloquait le passage depuis des années."
+     "es": "Este antiguo barbero tocaba el violín desde hacía cincuenta años.",
+     "pl": "Ten były fryzjer grał na skrzypcach od pięćdziesięciu lat.",
+     "fr": "Cet ancien barbier jouait du violon depuis cinquante ans."
     }
    ],
    "PAST": [
@@ -504,11 +535,6 @@
      "es": "Al día siguiente, hicieron una visita guiada de la presa.",
      "pl": "Następnego dnia wzięli udział w zwiedzaniu tamy z przewodnikiem.",
      "fr": "Le jour suivant, ils ont fait une visite guidée du barrage."
-    },
-    {
-     "es": "Una brisa cálida pronto hizo sentir vivo el pequeño jardín.",
-     "pl": "Ciepła bryza wkrótce sprawiła, że mały ogród ożył.",
-     "fr": "Une brise chaude a vite rendu le petit jardin vivant."
     }
    ],
    "PRES": [
@@ -531,11 +557,6 @@
      "es": "Hacemos un picnic en la hierba.",
      "pl": "Urządzamy piknik na trawie.",
      "fr": "Nous faisons un pique-nique sur l'herbe."
-    },
-    {
-     "es": "Su mamá hace hamburguesas y té.",
-     "pl": "Jej mama robi hamburgery i herbatę.",
-     "fr": "Sa maman fait des hamburgers et du thé."
     }
    ],
    "NEAR": [
@@ -589,14 +610,19 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "after": {
+    "pl": "po, po tym jak",
+    "es": "después de",
+    "fr": "après"
    },
    "all": {
-    "pl": "wszystkie",
-    "es": "todos",
-    "fr": "tous"
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
    },
    "already": {
     "pl": "już",
@@ -604,18 +630,23 @@
     "fr": "déjà"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "arrived": {
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "back": {
-    "pl": "z powrotem",
-    "es": "de vuelta",
-    "fr": "de retour"
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
    },
    "boy": {
-    "pl": "chłopiec",
-    "es": "niño",
+    "pl": "chłopiec, chłopak",
+    "es": "niño, chico",
     "fr": "garçon"
    },
    "but": {
@@ -624,9 +655,9 @@
     "fr": "mais"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
    },
    "coffee": {
     "pl": "kawa",
@@ -639,24 +670,34 @@
     "fr": "jour"
    },
    "did": {
-    "pl": "robił",
-    "es": "hacía",
-    "fr": "faisait"
+    "pl": "robić",
+    "es": "hacer",
+    "fr": "faire"
    },
    "do": {
-    "pl": "zrobić",
+    "pl": "robić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "does": {
+    "pl": "robić",
     "es": "hacer",
     "fr": "faire"
    },
    "doing": {
-    "pl": "zrobienia",
+    "pl": "robić",
     "es": "hacer",
     "fr": "faire"
    },
    "done": {
-    "pl": "zrobić",
-    "es": "hecho",
-    "fr": "fait"
+    "pl": "robić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "exercise": {
+    "pl": "ćwiczenie, ćwiczyć",
+    "es": "ejercicio, hacer ejercicio",
+    "fr": "exercice, faire de l'exercice"
    },
    "exercises": {
     "pl": "ćwiczenia",
@@ -664,19 +705,29 @@
     "fr": "exercices"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "happy": {
+    "pl": "szczęśliwy",
+    "es": "feliz",
+    "fr": "heureux"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -684,9 +735,14 @@
     "fr": "il"
    },
    "him": {
-    "pl": "mu",
-    "es": "le",
-    "fr": "lui"
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "homework": {
+    "pl": "zadanie domowe",
+    "es": "deberes, tarea",
+    "fr": "devoirs"
    },
    "i": {
     "pl": "ja",
@@ -695,33 +751,53 @@
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "laundry": {
+    "pl": "pranie",
+    "es": "lavado, ropa sucia",
+    "fr": "lessive"
    },
    "made": {
-    "pl": "sprawiła",
-    "es": "hizo",
-    "fr": "a fait"
-   },
-   "magic": {
-    "pl": "magia",
-    "es": "magia",
-    "fr": "magie / magiciens"
-   },
-   "make": {
-    "pl": "uczynić",
+    "pl": "robić, zrobić",
     "es": "hacer",
     "fr": "faire"
    },
+   "magic": {
+    "pl": "magiczny, magia",
+    "es": "mágico, magia",
+    "fr": "magique, magie"
+   },
+   "make": {
+    "pl": "robić, zrobić",
+    "es": "hacer",
+    "fr": "faire"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)",
+    "fr": "Marta (prénom)"
+   },
    "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
+   },
+   "much": {
+    "pl": "dużo, wiele",
+    "es": "mucho",
+    "fr": "beaucoup, tant"
    },
    "mum": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá",
     "fr": "maman"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "not": {
     "pl": "nie",
@@ -733,114 +809,180 @@
     "es": "ahora",
     "fr": "maintenant"
    },
+   "on": {
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
+   },
+   "potion": {
+    "pl": "mikstura, wywar",
+    "es": "poción",
+    "fr": "potion"
+   },
+   "progress": {
+    "pl": "postęp, progres",
+    "es": "progreso, avance",
+    "fr": "progrès"
+   },
+   "saturdays": {
+    "pl": "soboty",
+    "es": "sábados",
+    "fr": "samedis"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
    },
    "shopping": {
-    "pl": "zakupy",
-    "es": "compras",
-    "fr": "commerce (achats)"
+    "pl": "zakupy; robienie zakupów",
+    "es": "compras; hacer la compra",
+    "fr": "courses; faire les courses"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
+   },
+   "some": {
+    "pl": "trochę, kilka",
+    "es": "algo de, algunos",
+    "fr": "du, quelques"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
     "es": "nosotros",
     "fr": "nous"
    },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "what": {
-    "pl": "co",
-    "es": "lo que",
-    "fr": "ce que"
+    "pl": "co, jaki",
+    "es": "qué, lo que",
+    "fr": "que, quoi"
    },
    "when": {
     "pl": "kiedy",
     "es": "cuando",
     "fr": "quand"
    },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "work": {
+    "pl": "pracować, praca",
+    "es": "trabajar, trabajo",
+    "fr": "travailler, travail"
+   },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "ahora": {
-    "pl": "teraz",
-    "fr": "maintenant"
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
-   "alfombra": {
-    "pl": "dywan",
-    "fr": "tapis"
+   "alegré": {
+    "pl": "cieszyć się, ucieszyć się",
+    "fr": "se réjouir"
    },
    "alguien": {
-    "pl": "ktoś",
+    "pl": "ktoś, ktokolwiek",
     "fr": "quelqu'un"
-   },
-   "allí": {
-    "pl": "tam",
-    "fr": "là"
    },
    "alta": {
     "pl": "wysoka",
-    "fr": "haute"
+    "fr": "haute, élevée"
    },
    "ambiente": {
     "pl": "atmosfera",
     "fr": "ambiance"
    },
+   "antiguo": {
+    "pl": "stary, dawny, starożytny",
+    "fr": "ancien, vieux"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "años": {
-    "pl": "lata",
-    "fr": "ans"
+    "pl": "lata, lata życia",
+    "fr": "ans, années"
    },
-   "bloqueaba": {
-    "pl": "blokowała (bloquear)",
-    "fr": "bloquait (bloquear)"
-   },
-   "brisa": {
-    "pl": "bryza",
-    "fr": "la brise"
-   },
-   "cabra": {
-    "pl": "kozica",
-    "fr": "chèvre"
+   "barbero": {
+    "pl": "fryzjer, golibroda",
+    "fr": "barbier"
    },
    "cada": {
     "pl": "każdy",
@@ -851,64 +993,68 @@
     "fr": "café"
    },
    "calor": {
-    "pl": "upał",
+    "pl": "upał, ciepło",
     "fr": "chaleur"
    },
    "casa": {
     "pl": "dom",
     "fr": "maison"
    },
+   "cincuenta": {
+    "pl": "pięćdziesiąt",
+    "fr": "cinquante"
+   },
    "ciudad": {
     "pl": "miasto",
     "fr": "ville"
    },
+   "colada": {
+    "pl": "pranie",
+    "fr": "lessive"
+   },
    "compra": {
-    "pl": "kupuje",
-    "fr": "achète"
+    "pl": "zakupy, zakup",
+    "fr": "achats, achat"
    },
    "conducir": {
-    "pl": "prowadzić",
+    "pl": "prowadzić (samochód), jechać",
     "fr": "conduire"
    },
    "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
    },
    "cumpleaños": {
     "pl": "urodziny",
     "fr": "anniversaire"
    },
-   "cuya": {
-    "pl": "którego",
-    "fr": "dont"
-   },
-   "cálida": {
-    "pl": "ciepła",
-    "fr": "chaude"
-   },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "deberes": {
+    "pl": "zadania domowe, obowiązki",
+    "fr": "devoirs"
+   },
    "decidió": {
-    "pl": "postanowił",
-    "fr": "a décidé"
+    "pl": "decydować, zdecydować",
+    "fr": "décider"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
-   },
-   "delante": {
-    "pl": "przed (delante de)",
-    "fr": "devant (delante de)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "desde": {
-    "pl": "od",
+    "pl": "od, od czasu",
     "fr": "depuis"
    },
    "despacio": {
-    "pl": "powoli",
-    "fr": "lentement"
+    "pl": "powoli, wolno",
+    "fr": "lentement, doucement"
+   },
+   "después": {
+    "pl": "po, potem",
+    "fr": "après, ensuite"
    },
    "doble": {
     "pl": "podwójna",
@@ -916,51 +1062,51 @@
    },
    "día": {
     "pl": "dzień",
-    "fr": "jour"
+    "fr": "jour, journée"
+   },
+   "ejercicio": {
+    "pl": "ćwiczenie, ćwiczenia",
+    "fr": "exercice"
    },
    "ejercicios": {
     "pl": "ćwiczenia",
     "fr": "exercices"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
    },
    "en": {
-    "pl": "w",
-    "fr": "dans"
-   },
-   "encantadora": {
-    "pl": "urocza",
-    "fr": "ravissante"
-   },
-   "enorme": {
-    "pl": "ogromny",
-    "fr": "énorme"
-   },
-   "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "w, na",
+    "fr": "en, dans"
    },
    "esa": {
-    "pl": "ta",
-    "fr": "cette"
+    "pl": "ta (tamta)",
+    "fr": "cette (là)"
    },
    "esfuerzo": {
     "pl": "wysiłek",
     "fr": "effort"
    },
-   "estaba": {
-    "pl": "była",
-    "fr": "était"
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
    },
    "estornudar": {
-    "pl": "kichać",
+    "pl": "kichać, kichnąć",
     "fr": "éternuer"
    },
    "está": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być (czas. posiłkowy)",
+    "fr": "être (auxiliaire)"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
    },
    "examen": {
     "pl": "egzamin",
@@ -971,131 +1117,127 @@
     "fr": "Felix (prénom)"
    },
    "fiesta": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie, święto",
     "fr": "fête"
    },
    "frío": {
-    "pl": "zimny",
-    "fr": "froid"
+    "pl": "smażyć, usmażyć",
+    "fr": "frire"
    },
    "gente": {
-    "pl": "ludzie",
-    "fr": "gens"
+    "pl": "ludzie, lud",
+    "fr": "gens, monde"
    },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
    "grande": {
-    "pl": "duży",
-    "fr": "grand"
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
    },
    "guiada": {
     "pl": "prowadzona",
     "fr": "guidée"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
    },
    "había": {
-    "pl": "był (czas zaprzeszły)",
-    "fr": "avait (plus-que-parfait)"
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "hace": {
-    "pl": "robi",
-    "fr": "fait"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hacemos": {
-    "pl": "robimy, urządzamy",
-    "fr": "nous faisons"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hacer": {
-    "pl": "zrobić",
+    "pl": "robić",
     "fr": "faire"
    },
    "haciendo": {
-    "pl": "robiąc",
-    "fr": "faisant (participe de hacer, faire)"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hacía": {
-    "pl": "robił",
-    "fr": "faisait"
+    "pl": "robić",
+    "fr": "faire"
    },
-   "hacían": {
-    "pl": "robili",
-    "fr": "faisaient"
+   "hacíamos": {
+    "pl": "robić",
+    "fr": "faire"
    },
-   "hamburguesas": {
-    "pl": "hamburgery",
-    "fr": "hamburgers"
+   "haga": {
+    "pl": "robić",
+    "fr": "faire"
    },
    "haremos": {
-    "pl": "zrobimy",
-    "fr": "nous ferons"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hará": {
-    "pl": "zda (zrobi)",
-    "fr": "fera/passera (l'examen)"
+    "pl": "robić",
+    "fr": "faire"
    },
    "haría": {
-    "pl": "pojedzie (czas przyszły w przeszłości)",
-    "fr": "ferait (futur dans le passé)"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hecho": {
-    "pl": "zrobił (había hecho)",
-    "fr": "fait"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hemos": {
-    "pl": "(haber – posiłkowy; hemos jugado – zagrałyśmy)",
-    "fr": "(haber – auxiliaire ; hemos jugado – nous avons joué)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hice": {
+    "pl": "robić",
+    "fr": "faire"
+   },
+   "hicieras": {
+    "pl": "robić",
+    "fr": "faire"
    },
    "hicieron": {
-    "pl": "zrobili",
-    "fr": "ont fait"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hierba": {
-    "pl": "trawa",
+    "pl": "trawa, zioło",
     "fr": "herbe"
    },
    "hizo": {
-    "pl": "zrobił",
-    "fr": "a fait"
-   },
-   "horas": {
-    "pl": "godziny",
-    "fr": "heures"
+    "pl": "robić",
+    "fr": "faire"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
-   },
-   "igual": {
-    "pl": "tak samo",
-    "fr": "de la même façon"
    },
    "jade": {
     "pl": "jadeit",
     "fr": "jade"
-   },
-   "jardín": {
-    "pl": "ogród",
-    "fr": "jardin"
-   },
-   "juegan": {
-    "pl": "grają",
-    "fr": "jouent"
    },
    "julián": {
     "pl": "Julián (imię)",
     "fr": "Julián (nombre)"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegó": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "loca": {
@@ -1103,43 +1245,63 @@
     "fr": "folle (loco)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "mamá": {
     "pl": "mama",
     "fr": "maman"
    },
+   "marta": {
+    "pl": "Marta (imię)",
+    "fr": "Marta (prénom)"
+   },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
    },
    "medio": {
-    "pl": "przeciętny",
-    "fr": "moitié / demi"
+    "pl": "środek, sposób",
+    "fr": "moyen, milieu"
    },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
+   "mis": {
+    "pl": "moje, moi (zaimek dzierż.)",
+    "fr": "mes"
+   },
    "mucha": {
-    "pl": "dużo",
-    "fr": "beaucoup de"
+    "pl": "dużo, wiele",
+    "fr": "beaucoup (mucho)"
+   },
+   "mucho": {
+    "pl": "dużo, wiele",
+    "fr": "beaucoup"
+   },
+   "mágica": {
+    "pl": "magiczna, magiczny",
+    "fr": "magique"
    },
    "máquina": {
     "pl": "maszyna",
     "fr": "machine"
    },
    "más": {
-    "pl": "bardziej",
-    "fr": "plus"
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
    },
    "mí": {
-    "pl": "mnie",
+    "pl": "mnie, mi",
     "fr": "moi"
    },
    "nacional": {
-    "pl": "krajowy",
+    "pl": "narodowy",
     "fr": "national"
    },
    "nicolas": {
@@ -1147,16 +1309,12 @@
     "fr": "Nicolas (prénom)"
    },
    "niño": {
-    "pl": "chłopiec",
-    "fr": "garçon"
-   },
-   "niños": {
-    "pl": "dzieci",
-    "fr": "enfants"
+    "pl": "chłopiec, dziecko",
+    "fr": "garçon, enfant"
    },
    "no": {
     "pl": "nie",
-    "fr": "ne... pas"
+    "fr": "ne... pas, non"
    },
    "nublado": {
     "pl": "pochmurny",
@@ -1167,36 +1325,20 @@
     "fr": "bureau"
    },
    "otro": {
-    "pl": "inny",
-    "fr": "autre"
-   },
-   "padres": {
-    "pl": "rodzice",
-    "fr": "parents"
+    "pl": "inny, kolejny",
+    "fr": "autre, un autre"
    },
    "papeles": {
-    "pl": "papiery",
-    "fr": "papiers"
+    "pl": "papierki, dokumenty",
+    "fr": "papiers, documents"
    },
    "parecido": {
-    "pl": "podobny",
-    "fr": "semblable"
-   },
-   "paso": {
-    "pl": "krok",
-    "fr": "pas (allure)"
-   },
-   "pata": {
-    "pl": "łapa",
-    "fr": "patte"
+    "pl": "być podobnym, przypominać",
+    "fr": "ressembler"
    },
    "pensó": {
-    "pl": "pomyślał",
-    "fr": "pensa"
-   },
-   "pequeño": {
-    "pl": "mały",
-    "fr": "petit"
+    "pl": "myśleć, pomyśleć",
+    "fr": "penser"
    },
    "pero": {
     "pl": "ale",
@@ -1206,243 +1348,323 @@
     "pl": "piknik",
     "fr": "pique-nique"
    },
-   "polvo": {
-    "pl": "kurz",
-    "fr": "poussière"
+   "poción": {
+    "pl": "wywar, mikstura",
+    "fr": "potion"
    },
-   "polvorienta": {
-    "pl": "zakurzony",
-    "fr": "poussiéreux"
+   "polvo": {
+    "pl": "kurz, pył",
+    "fr": "poussière"
    },
    "política": {
     "pl": "polityka",
     "fr": "politique"
    },
    "por": {
-    "pl": "przez",
-    "fr": "par"
+    "pl": "za, przez, dla",
+    "fr": "par, pour"
    },
    "presa": {
-    "pl": "tama",
-    "fr": "barrage"
+    "pl": "zapora, zdobycz",
+    "fr": "barrage, proie"
    },
-   "prisionera": {
-    "pl": "uwięziona",
-    "fr": "prisonnière"
-   },
-   "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+   "progresos": {
+    "pl": "postępy",
+    "fr": "progrès"
    },
    "próxima": {
-    "pl": "następna",
-    "fr": "prochaine"
+    "pl": "następny, najbliższy",
+    "fr": "prochain, prochaine"
    },
    "próximo": {
-    "pl": "następny",
-    "fr": "prochain"
+    "pl": "następny, przyszły",
+    "fr": "prochain, suivant"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
    },
    "quisiera": {
-    "pl": "chciał (tryb łączący)",
-    "fr": "voulait (subjonctif)"
+    "pl": "chcieć, kochać",
+    "fr": "vouloir"
    },
    "qué": {
-    "pl": "co",
-    "fr": "ce qui"
+    "pl": "co, jaki",
+    "fr": "quoi, quel"
    },
    "respondió": {
-    "pl": "odpowiedział",
-    "fr": "répondit"
+    "pl": "odpowiadać, odpowiedzieć",
+    "fr": "répondre"
    },
    "reír": {
     "pl": "śmiać się",
     "fr": "rire"
    },
    "robar": {
-    "pl": "ukraść",
-    "fr": "voler"
+    "pl": "kraść, ukraść",
+    "fr": "voler, dérober"
    },
    "ruido": {
-    "pl": "hałas",
+    "pl": "hałas, szum",
     "fr": "bruit"
    },
    "semana": {
     "pl": "tydzień",
     "fr": "semaine"
    },
-   "sentir": {
-    "pl": "czuć",
-    "fr": "sentir"
-   },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siguiente": {
-    "pl": "następny",
-    "fr": "suivant"
+    "pl": "następny, kolejny",
+    "fr": "suivant, suivant(e)"
    },
    "sol": {
     "pl": "słońce",
     "fr": "soleil"
    },
    "sonriendo": {
-    "pl": "uśmiechając się",
-    "fr": "en souriant"
+    "pl": "uśmiechać się",
+    "fr": "sourire"
    },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
-   "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+   "sábados": {
+    "pl": "soboty",
+    "fr": "samedis"
    },
    "tanto": {
-    "pl": "tak bardzo",
-    "fr": "tant, tellement"
+    "pl": "tyle, tak bardzo",
+    "fr": "tant, autant"
+   },
+   "tantos": {
+    "pl": "tyle, tak wiele",
+    "fr": "tant, autant"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
    },
    "tiempo": {
     "pl": "czas",
     "fr": "temps"
    },
+   "tocaba": {
+    "pl": "grać, dotykać",
+    "fr": "jouer, toucher"
+   },
    "toda": {
-    "pl": "cała",
-    "fr": "toute"
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
    },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "trabajaba": {
-    "pl": "pracował",
-    "fr": "travaillait"
+    "pl": "pracować",
+    "fr": "travailler"
+   },
+   "trabajo": {
+    "pl": "praca, robota",
+    "fr": "travail, emploi"
    },
    "tu": {
-    "pl": "twoje",
-    "fr": "ton, ta"
+    "pl": "twój, twoja",
+    "fr": "ton, ta, tes"
    },
-   "té": {
-    "pl": "herbata",
-    "fr": "thé"
+   "tuve": {
+    "pl": "mieć",
+    "fr": "avoir"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
    },
    "viaje": {
-    "pl": "podróż",
+    "pl": "podróż, wyjazd",
     "fr": "voyage"
    },
    "viene": {
-    "pl": "przychodzi (venir)",
-    "fr": "vient (venir)"
+    "pl": "przychodzić, przyjeżdżać",
+    "fr": "venir"
+   },
+   "violín": {
+    "pl": "skrzypce",
+    "fr": "violon"
    },
    "visita": {
-    "pl": "odwiedza",
+    "pl": "wizyta, odwiedziny",
     "fr": "visite"
    },
-   "vivo": {
-    "pl": "żywy",
-    "fr": "vivant"
-   },
    "volvió": {
-    "pl": "wrócił",
-    "fr": "retourna"
+    "pl": "wracać, powracać",
+    "fr": "revenir, rentrer"
    },
    "voy": {
-    "pl": "idę (ir – iść)",
-    "fr": "je vais (ir – aller)"
+    "pl": "iść, chodzić",
+    "fr": "aller"
    },
    "voz": {
     "pl": "głos",
     "fr": "voix"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "ya": {
-    "pl": "już",
-    "fr": "déjà"
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il, lui"
    }
   },
   "fr": {
+   "aies": {
+    "pl": "mieć (tryb łączny)",
+    "es": "tener (subjuntivo)"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
+   },
+   "après": {
+    "pl": "po, potem",
+    "es": "después, luego"
+   },
+   "arrivée": {
+    "pl": "przybycie, przyjazd",
+    "es": "llegada"
+   },
    "avons": {
-    "pl": "mieliśmy (czasownik avoir)",
-    "es": "tenemos (avoir)"
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
    },
    "café": {
-    "pl": "kawa",
+    "pl": "kawa, kawiarnia",
     "es": "café"
    },
+   "content": {
+    "pl": "zadowolony",
+    "es": "contento"
+   },
    "courses": {
-    "pl": "wyścigi",
-    "es": "carreras"
+    "pl": "zakupy",
+    "es": "compras"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "devoirs": {
+    "pl": "zadania domowe, obowiązki",
+    "es": "deberes, tareas"
    },
    "déjà": {
     "pl": "już",
     "es": "ya"
    },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
    "en": {
-    "pl": "w",
+    "pl": "w, w trakcie (przyimek)",
     "es": "en"
    },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "exercices": {
-    "pl": "ćwiczenia",
+    "pl": "ćwiczenia, zadania",
     "es": "ejercicios"
    },
    "faire": {
-    "pl": "zrobić",
+    "pl": "robić",
+    "es": "hacer"
+   },
+   "faisions": {
+    "pl": "robić",
     "es": "hacer"
    },
    "fait": {
-    "pl": "robi",
-    "es": "hace"
+    "pl": "robić",
+    "es": "hacer"
    },
    "fasse": {
-    "pl": "faire – (subjonctif)",
-    "es": "faire – haga (subjonctif)"
+    "pl": "robić",
+    "es": "hacer"
+   },
+   "fera": {
+    "pl": "robić",
+    "es": "hacer"
    },
    "ferait": {
-    "pl": "pojedzie (tryb warunkowy)",
-    "es": "haría (condicional)"
+    "pl": "robić",
+    "es": "hacer"
    },
    "fit": {
-    "pl": "zrobiła (faire)",
-    "es": "hizo (faire)"
+    "pl": "robić",
+    "es": "hacer"
    },
    "garçon": {
-    "pl": "chłopiec",
-    "es": "chico"
+    "pl": "chłopiec, chłopak",
+    "es": "chico, muchacho"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "j'ai": {
+    "pl": "mieć (ja)",
+    "es": "tener (yo)"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "j'étais": {
+    "pl": "być (ja, przesz.)",
+    "es": "ser/estar (yo, pret.)"
    },
    "je": {
     "pl": "ja",
@@ -1452,49 +1674,85 @@
     "pl": "dzień",
     "es": "día"
    },
+   "l'aurais": {
+    "pl": "mieć (to)",
+    "es": "haber (lo)"
+   },
+   "l'exercice": {
+    "pl": "ćwiczenie",
+    "es": "el ejercicio"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lessive": {
+    "pl": "pranie",
+    "es": "la colada, el lavado"
    },
    "magique": {
-    "pl": "magiczny",
-    "es": "mágico"
+    "pl": "magiczny, magiczna",
+    "es": "mágico, mágica"
    },
    "maintenant": {
     "pl": "teraz",
     "es": "ahora"
    },
    "mais": {
-    "pl": "ale",
-    "es": "pero"
+    "pl": "ale, lecz",
+    "es": "pero, sino"
    },
    "maman": {
-    "pl": "mama",
+    "pl": "mama, mamusia",
     "es": "mamá"
    },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)"
+   },
+   "mes": {
+    "pl": "moje, mój, moi",
+    "es": "mis"
+   },
    "moi": {
-    "pl": "mnie",
-    "es": "mí"
+    "pl": "ja, mnie",
+    "es": "mí, yo"
    },
    "n'avais": {
-    "pl": "n'avais jamais – nigdy nie miałam",
-    "es": "n'avais jamais – nunca había (tenido)"
+    "pl": "mieć (ja, przecz.)",
+    "es": "tener (yo, neg.)"
    },
    "nous": {
     "pl": "my",
     "es": "nosotros"
    },
    "pas": {
-    "pl": "nie",
-    "es": "no"
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "potion": {
+    "pl": "mikstura, wywar",
+    "es": "poción"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "progrès": {
+    "pl": "postęp, postępy",
+    "es": "progreso, avances"
+   },
+   "qu'est-ce": {
+    "pl": "co (pytanie)",
+    "es": "qué (pregunta)"
    },
    "qu'il": {
     "pl": "że on",
@@ -1505,36 +1763,56 @@
     "es": "cuando"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "rentrée": {
-    "pl": "wróciła",
-    "es": "volvió (a casa)"
+    "pl": "wrócić do domu, wrócić",
+    "es": "volver, regresar"
+   },
+   "samedi": {
+    "pl": "sobota",
+    "es": "sábado"
+   },
+   "tant": {
+    "pl": "tyle",
+    "es": "tanto"
    },
    "temps": {
-    "pl": "czas",
+    "pl": "czas, pogoda",
     "es": "tiempo"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "train": {
-    "pl": "pociąg",
-    "es": "tren"
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "travail": {
+    "pl": "praca, robota",
+    "es": "trabajo"
    },
    "tu": {
     "pl": "ty",
     "es": "tú"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    }
   }
  },
@@ -1555,53 +1833,83 @@
    "am doing": "en/tts/e3ed9c6bc76a.m4a",
    "are doing": "en/tts/22c08005ef3c.m4a",
    "is doing": "en/tts/e451a2e7e7c7.m4a",
-   "doing": "en/tts/90a562b8058d.m4a",
-   "done": "en/tts/fa4bc0ae9d72.m4a",
-   "magic": "en/tts/0546f03e80a6.m4a",
-   "make": "en/tts/41388178f726.m4a",
-   "shopping": "en/tts/afebc5259546.m4a",
    "When mum came back, I had already done the shopping.": "en/tts/fb9696be2bea.m4a",
    "One day, the boy made a magic potion.": "en/tts/59b46b6ae9d3.m4a",
+   "We were doing the shopping when Marta arrived.": "en/tts/ffc62c68000a.m4a",
+   "I did my homework yesterday.": "en/tts/4cdbe82affed.m4a",
    "We have already done all the exercises.": "en/tts/69c0d0612004.m4a",
+   "She does the shopping on Saturdays.": "en/tts/71638513b785.m4a",
    "What are you doing now?": "en/tts/8958d1b11676.m4a",
+   "Are you going to do some exercise after work?": "en/tts/be566a9a0f01.m4a",
+   "He will do the laundry tomorrow.": "en/tts/c6fbce749346.m4a",
    "Would he do it for me?": "en/tts/8a17b2bc8bfd.m4a",
    "I would have done it, but I did not have time.": "en/tts/4294038e8871.m4a",
    "I want him to make the coffee.": "en/tts/99d2fe077a0a.m4a",
+   "I was happy that you had made so much progress.": "en/tts/bf25f1cd91e2.m4a",
+   "doing": "en/tts/90a562b8058d.m4a",
+   "done": "en/tts/fa4bc0ae9d72.m4a",
+   "laundry": "en/tts/c29db6ec7315.m4a",
+   "magic": "en/tts/0546f03e80a6.m4a",
+   "make": "en/tts/41388178f726.m4a",
+   "potion": "en/tts/1b0efc7e9d12.m4a",
+   "progress": "en/tts/406725b73d2f.m4a",
+   "saturdays": "en/tts/98d42c356c3d.m4a",
+   "shopping": "en/tts/afebc5259546.m4a",
    "did": "en/tts/2a9658bb90b5.m4a",
    "do": "en/tts/6843dbd751d1.m4a",
    "does": "en/tts/bfa1b07fd5ab.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
    "all": "en/tts/14a8e48d1062.m4a",
    "already": "en/tts/be336a00c5a3.m4a",
    "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
    "back": "en/tts/b869194563ef.m4a",
    "boy": "en/tts/5adb761bfb23.m4a",
    "but": "en/tts/bed05d6a91e6.m4a",
    "came": "en/tts/5a6ecdef4498.m4a",
    "coffee": "en/tts/4d8a5f9d49c7.m4a",
    "day": "en/tts/372506c15c6a.m4a",
+   "exercise": "en/tts/3793853c1f21.m4a",
    "exercises": "en/tts/1c4535ba3e40.m4a",
    "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "had": "en/tts/64ba5c14cc44.m4a",
+   "happy": "en/tts/0f415417d082.m4a",
    "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
+   "homework": "en/tts/084e38b8f176.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "made": "en/tts/8ef9f3b27dc8.m4a",
+   "marta": "en/tts/c1907d838487.m4a",
    "me": "en/tts/f9a2c584cc2b.m4a",
+   "much": "en/tts/1525392035fc.m4a",
    "mum": "en/tts/f16c9b4b355e.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
    "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
    "one": "en/tts/773035adf4fd.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "some": "en/tts/42100ca8fee0.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
    "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
    "what": "en/tts/545169d0dca4.m4a",
    "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "work": "en/tts/de00769dea24.m4a",
    "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
    "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
@@ -1667,101 +1975,102 @@
    "hiciéramos": "es/tts/5c8c4e9b3872.m4a",
    "hicierais": "es/tts/e2faba903f1a.m4a",
    "hicieran": "es/tts/77ce344a12ed.m4a",
+   "Cuando volvió mamá, ya había hecho la compra.": "es/tts/2f86542a8101.m4a",
+   "Un día, el niño hizo una poción mágica.": "es/tts/734cd2fee847.m4a",
+   "Hacíamos la compra cuando llegó Marta.": "es/tts/0edd0e3b1695.m4a",
+   "Ayer hice mis deberes.": "es/tts/5e9ee762358f.m4a",
+   "Ya hemos hecho todos los ejercicios.": "es/tts/1735cc24c5ab.m4a",
+   "Ella hace la compra los sábados.": "es/tts/fb778bb9a384.m4a",
+   "¿Qué estás haciendo ahora?": "es/tts/434cc12f952d.m4a",
+   "¿Vais a hacer ejercicio después del trabajo?": "es/tts/783ad4d0dbbe.m4a",
+   "Él hará la colada mañana.": "es/tts/832f8da43345.m4a",
+   "¿Lo haría por mí?": "es/tts/8019e8741d37.m4a",
+   "Lo habría hecho, pero no tuve tiempo.": "es/tts/6e3d25ba7f8b.m4a",
+   "Quiero que haga el café.": "es/tts/7172fbaf833d.m4a",
+   "Me alegré de que hicieras tantos progresos.": "es/tts/7acaf4401cd7.m4a",
    "Hacía frío y había mucha gente.": "es/tts/6c5256269151.m4a",
-   "Ahora los niños juegan delante de la casa, igual que hacían sus padres.": "es/tts/d3215871bc40.m4a",
-   "Era una cabra encantadora cuya pata estaba prisionera desde hacía horas.": "es/tts/d2234df249cc.m4a",
-   "Allí, una alfombra enorme y polvorienta bloqueaba el paso desde hacía años.": "es/tts/5dd4c138e77c.m4a",
+   "Por la tarde hacía mucho calor.": "es/tts/4885599a5d2a.m4a",
    "La máquina loca hizo reír a toda la oficina esa mañana.": "es/tts/0ed2e570334b.m4a",
    "El polvo de los papeles la hizo estornudar en voz alta.": "es/tts/28e4f29e695b.m4a",
    "Al día siguiente, hicieron una visita guiada de la presa.": "es/tts/b8358249558d.m4a",
-   "Una brisa cálida pronto hizo sentir vivo el pequeño jardín.": "es/tts/e42f740d7901.m4a",
    "Hoy hace sol.": "es/tts/5d77895ac826.m4a",
    "Hoy hace sol y calor.": "es/tts/0b7d18f52443.m4a",
    "Está nublado y hace frío.": "es/tts/33a69883802c.m4a",
    "Hacemos un picnic en la hierba.": "es/tts/ddecd299e214.m4a",
-   "Su mamá hace hamburguesas y té.": "es/tts/79f2ce133b07.m4a",
    "Voy a hacer una fiesta en casa.": "es/tts/cb53d0d8a72c.m4a",
    "La próxima semana haremos el doble de todo por tu cumpleaños.": "es/tts/ca7a40d53ac9.m4a",
    "El mes que viene hará su examen de conducir en una ciudad más grande.": "es/tts/5b9de9db9eb8.m4a",
    "Nicolas decidió que, el año próximo, haría otro viaje parecido.": "es/tts/c62288c466a2.m4a",
    "Sonriendo, respondió que haría del medio ambiente una política nacional.": "es/tts/66079fe62f71.m4a",
    "Julián pensó que, si alguien quisiera robar el jade, no haría tanto ruido.": "es/tts/388a2265f90c.m4a",
-   "alfombra": "es/tts/0e70ddfdad3b.m4a",
    "ambiente": "es/tts/9f4811cf1b9e.m4a",
-   "bloqueaba": "es/tts/a6fb289fe735.m4a",
-   "brisa": "es/tts/7613907efcc4.m4a",
+   "colada": "es/tts/922aa2747a6a.m4a",
    "compra": "es/tts/b4c58b8450b4.m4a",
-   "cuya": "es/tts/040c1de924af.m4a",
-   "cálida": "es/tts/e6d91c1084fb.m4a",
    "doble": "es/tts/260dc64b2737.m4a",
-   "encantadora": "es/tts/434ecf4fd582.m4a",
    "estornudar": "es/tts/16f8cf59f832.m4a",
    "guiada": "es/tts/cce7d6f2cd13.m4a",
    "haciendo": "es/tts/1d0624ba4955.m4a",
-   "hamburguesas": "es/tts/80ad391b0cf2.m4a",
    "hierba": "es/tts/d1d6e0900cfc.m4a",
-   "igual": "es/tts/461934365ea7.m4a",
    "jade": "es/tts/451b0bb26699.m4a",
-   "juegan": "es/tts/7721850e6519.m4a",
    "loca": "es/tts/ae1ea158c71b.m4a",
+   "mágica": "es/tts/6cd8a5985e89.m4a",
    "nacional": "es/tts/987add7b43ae.m4a",
    "papeles": "es/tts/96b5086c94ad.m4a",
    "parecido": "es/tts/387db253067e.m4a",
-   "pata": "es/tts/943bad138ed8.m4a",
    "picnic": "es/tts/1fcc8ee76a33.m4a",
+   "poción": "es/tts/6d887152db0d.m4a",
    "polvo": "es/tts/4a40f4e9cf1b.m4a",
-   "polvorienta": "es/tts/dba851ffe9d8.m4a",
-   "prisionera": "es/tts/8568a8e9f928.m4a",
+   "progresos": "es/tts/2b90b45bf485.m4a",
    "quisiera": "es/tts/3e9d8880a735.m4a",
    "reír": "es/tts/c0fa0a23b8b8.m4a",
    "robar": "es/tts/9768eb7fe35e.m4a",
-   "sentir": "es/tts/39665f475bfd.m4a",
-   "Cuando volvió mamá, ya había hecho la compra.": "es/tts/2f86542a8101.m4a",
-   "Un día, el niño hizo una poción mágica.": "es/tts/734cd2fee847.m4a",
-   "Ya hemos hecho todos los ejercicios.": "es/tts/1735cc24c5ab.m4a",
-   "¿Qué estás haciendo ahora?": "es/tts/434cc12f952d.m4a",
-   "¿Lo haría por mí?": "es/tts/8019e8741d37.m4a",
-   "Lo habría hecho, pero no tuve tiempo.": "es/tts/6e3d25ba7f8b.m4a",
-   "Quiero que haga el café.": "es/tts/7172fbaf833d.m4a",
+   "sábados": "es/tts/4c981c98a785.m4a",
+   "tantos": "es/tts/65a109600b8c.m4a",
    "hacer": "es/tts/1cdab88fd962.m4a",
    "hacía": "es/tts/55783b444b21.m4a",
    "hace": "es/tts/c39b7f85e49f.m4a",
    "hacen": "es/tts/5f45f3df8f9a.m4a",
    "hiciera": "es/tts/9d21c272e616.m4a",
    "Cada mañana Felix trabajaba despacio y hacía un gran esfuerzo.": "es/tts/a4ba9c50d1e0.m4a",
+   "Este antiguo barbero tocaba el violín desde hacía cincuenta años.": "es/tts/719b29da3de7.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "ahora": "es/tts/b1cba20279d7.m4a",
    "al": "es/tts/44aa61196e17.m4a",
+   "alegré": "es/tts/f465fec27147.m4a",
    "alguien": "es/tts/84681767ed98.m4a",
-   "allí": "es/tts/26322c630c66.m4a",
    "alta": "es/tts/ee16cfe90169.m4a",
+   "antiguo": "es/tts/5521274d7753.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "año": "es/tts/ad359cef494b.m4a",
    "años": "es/tts/9195655a0e38.m4a",
-   "cabra": "es/tts/d5a12c60c759.m4a",
+   "barbero": "es/tts/6eec9bf1a725.m4a",
    "cada": "es/tts/55cee790fbfc.m4a",
    "café": "es/tts/9157448a2eae.m4a",
    "calor": "es/tts/b5c5fdecfd57.m4a",
    "casa": "es/tts/36882712a721.m4a",
+   "cincuenta": "es/tts/7671e0e7cc63.m4a",
    "ciudad": "es/tts/dd93c4bf5b18.m4a",
    "conducir": "es/tts/e8878f55dfad.m4a",
    "cuando": "es/tts/0aa654616ff1.m4a",
    "cumpleaños": "es/tts/cfab0dd71ffb.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "deberes": "es/tts/f4f7816978ae.m4a",
    "decidió": "es/tts/49db09298a59.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
-   "delante": "es/tts/c43d94c741b1.m4a",
    "desde": "es/tts/67d6c65e2731.m4a",
    "despacio": "es/tts/0ea009245baf.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
    "día": "es/tts/2f0812f3a5d4.m4a",
+   "ejercicio": "es/tts/946a27af5f00.m4a",
    "ejercicios": "es/tts/4482d4848f47.m4a",
    "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
    "en": "es/tts/d1aea7899263.m4a",
-   "enorme": "es/tts/2243b9025896.m4a",
-   "era": "es/tts/d3a7d7a38c82.m4a",
    "esa": "es/tts/5337f9227419.m4a",
    "esfuerzo": "es/tts/722daf079705.m4a",
-   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
    "está": "es/tts/8a94a7a7fe06.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
    "examen": "es/tts/657b7b7fd226.m4a",
    "felix": "es/tts/78ca36d83e13.m4a",
    "fiesta": "es/tts/c6dfe416c1a4.m4a",
@@ -1773,40 +2082,39 @@
    "había": "es/tts/4c0b601de720.m4a",
    "hecho": "es/tts/a10d219b868a.m4a",
    "hemos": "es/tts/635391b202cb.m4a",
-   "horas": "es/tts/b1528543ba8d.m4a",
    "hoy": "es/tts/4e3a9082521c.m4a",
-   "jardín": "es/tts/f61d499cd4c7.m4a",
    "julián": "es/tts/d9cf9a86f442.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "llegó": "es/tts/840a23d24a1e.m4a",
    "lo": "es/tts/a03885567316.m4a",
    "los": "es/tts/6ade7ad581fc.m4a",
    "mamá": "es/tts/6869434ed2d4.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "medio": "es/tts/c5687223ef73.m4a",
    "mes": "es/tts/1a17ebc4a349.m4a",
+   "mis": "es/tts/041ac78571b8.m4a",
    "mucha": "es/tts/57f924b2b662.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
    "máquina": "es/tts/e25c97eae480.m4a",
    "más": "es/tts/b570fad831cb.m4a",
    "mí": "es/tts/625fb6325917.m4a",
    "nicolas": "es/tts/b35cdd4ae313.m4a",
    "niño": "es/tts/c83346f70e8c.m4a",
-   "niños": "es/tts/c2c331220f78.m4a",
    "no": "es/tts/69d6c411f209.m4a",
    "nublado": "es/tts/0c9f7721a87c.m4a",
    "oficina": "es/tts/b3bdbdd3f546.m4a",
    "otro": "es/tts/d06e0f9acecf.m4a",
-   "padres": "es/tts/c74c3eba439a.m4a",
-   "paso": "es/tts/f0f2bb313d46.m4a",
    "pensó": "es/tts/8eb03556d456.m4a",
-   "pequeño": "es/tts/144a29923480.m4a",
    "pero": "es/tts/393ccf040658.m4a",
    "política": "es/tts/ee13a6412c80.m4a",
    "por": "es/tts/532bb7f9ed99.m4a",
    "presa": "es/tts/7c750d1e71f6.m4a",
-   "pronto": "es/tts/81c48364692c.m4a",
    "próxima": "es/tts/95daf3855552.m4a",
    "próximo": "es/tts/6bcacabb062c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
    "qué": "es/tts/3f5a2d416d00.m4a",
    "respondió": "es/tts/d79651c236dd.m4a",
    "ruido": "es/tts/4b01874dc832.m4a",
@@ -1816,29 +2124,32 @@
    "sol": "es/tts/e94776c34dea.m4a",
    "sonriendo": "es/tts/badfb995e899.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
-   "sus": "es/tts/751d5ef79dd9.m4a",
    "tanto": "es/tts/15f7e6d0a294.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "tocaba": "es/tts/9ee9a82e0a4a.m4a",
    "toda": "es/tts/09e63915f0a7.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "todos": "es/tts/7c111d4f37f5.m4a",
    "trabajaba": "es/tts/f7b5f75594ac.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
    "tu": "es/tts/f54343f232f5.m4a",
-   "té": "es/tts/9befe755f6e5.m4a",
+   "tuve": "es/tts/368af31bd3ba.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
    "viaje": "es/tts/ba178ae9eb2f.m4a",
    "viene": "es/tts/3b9751dc0cfc.m4a",
+   "violín": "es/tts/6b51eee57b54.m4a",
    "visita": "es/tts/1520f185a63f.m4a",
-   "vivo": "es/tts/871e42f35fc7.m4a",
    "volvió": "es/tts/ec28e032c7d7.m4a",
    "voy": "es/tts/b07aea63923c.m4a",
    "voz": "es/tts/a4ab0dbd4a3e.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
-   "ya": "es/tts/e597311f3c35.m4a"
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
-   "faire": "fr/tts/7f4831386793.m4a",
    "avais fait": "fr/tts/90fbd1dc778f.m4a",
    "avait fait": "fr/tts/3118919b7dd1.m4a",
    "avions fait": "fr/tts/263f37ab0793.m4a",
@@ -1850,7 +2161,6 @@
    "fîtes": "fr/tts/450606ea8acb.m4a",
    "firent": "fr/tts/5a03750c8d41.m4a",
    "faisais": "fr/tts/de3d421340f6.m4a",
-   "faisait": "fr/tts/9561f7a83233.m4a",
    "faisions": "fr/tts/98edd0eabeac.m4a",
    "faisiez": "fr/tts/01eee9a6199d.m4a",
    "faisaient": "fr/tts/64c1fe40b70a.m4a",
@@ -1861,7 +2171,6 @@
    "avez fait": "fr/tts/fd13048f88d4.m4a",
    "ont fait": "fr/tts/2f4c70016317.m4a",
    "fais": "fr/tts/d9c3bfb4809e.m4a",
-   "fait": "fr/tts/6568ff66dd58.m4a",
    "faisons": "fr/tts/2a7460f4320a.m4a",
    "faites": "fr/tts/ae326f4209ef.m4a",
    "font": "fr/tts/0f46935afb3c.m4a",
@@ -1903,7 +2212,84 @@
    "ait fait": "fr/tts/d7b2e1334745.m4a",
    "ayons fait": "fr/tts/a1424b311402.m4a",
    "ayez fait": "fr/tts/ab4d9ca0b1f5.m4a",
-   "aient fait": "fr/tts/115059a07847.m4a"
+   "aient fait": "fr/tts/115059a07847.m4a",
+   "Quand maman est rentrée, j'avais déjà fait les courses.": "fr/tts/26c384e794cb.m4a",
+   "Un jour, le garçon fit une potion magique.": "fr/tts/a63a2c018d2b.m4a",
+   "Nous faisions les courses quand Marta est arrivée.": "fr/tts/ca58a3ed0bd7.m4a",
+   "Hier, j'ai fait mes devoirs.": "fr/tts/f416a390524f.m4a",
+   "Nous avons déjà fait tous les exercices.": "fr/tts/f34206c2a57d.m4a",
+   "Elle fait les courses le samedi.": "fr/tts/4797565efffc.m4a",
+   "Qu'est-ce que tu es en train de faire maintenant ?": "fr/tts/1cfec9ab565a.m4a",
+   "Vous allez faire de l'exercice après le travail ?": "fr/tts/a366ceacc011.m4a",
+   "Il fera la lessive demain.": "fr/tts/60ac8f935c64.m4a",
+   "Est-ce qu'il le ferait pour moi ?": "fr/tts/5f7055780cb5.m4a",
+   "Je l'aurais fait, mais je n'avais pas le temps.": "fr/tts/a38b867f314b.m4a",
+   "Je veux qu'il fasse le café.": "fr/tts/61fb01b36bca.m4a",
+   "J'étais content que tu aies fait tant de progrès.": "fr/tts/103c1d5e3a26.m4a",
+   "courses": "fr/tts/756c34d7f530.m4a",
+   "l'aurais": "fr/tts/b31406656a87.m4a",
+   "lessive": "fr/tts/566b2d91e2f6.m4a",
+   "magique": "fr/tts/9fafa1e432ca.m4a",
+   "potion": "fr/tts/aa83d5514f33.m4a",
+   "progrès": "fr/tts/1a5653d5d56d.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
+   "faisait": "fr/tts/9561f7a83233.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "aies": "fr/tts/66e77496483a.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "arrivée": "fr/tts/575b5719c7c9.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "content": "fr/tts/6e888a6e36d2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "devoirs": "fr/tts/460b8c96a109.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
+   "exercices": "fr/tts/d666f428306e.m4a",
+   "garçon": "fr/tts/ef7c13c783a3.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "j'étais": "fr/tts/82427a53e05e.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "l'exercice": "fr/tts/9db84b4aa8c5.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "mes": "fr/tts/09348577138b.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "n'avais": "fr/tts/4d441e058581.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "qu'est-ce": "fr/tts/62d6ee29d53e.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentrée": "fr/tts/34675f87b6e6.m4a",
+   "samedi": "fr/tts/8653a4c2033e.m4a",
+   "tant": "fr/tts/890e1955ea81.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a"
   }
  }
 }

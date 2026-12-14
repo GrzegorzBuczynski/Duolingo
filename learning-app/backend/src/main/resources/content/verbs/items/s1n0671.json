@@ -409,10 +409,95 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kiedy wróciliśmy, oni już się spakowali.",
+   "en": "When we came back, they had packed.",
+   "es": "Cuando volvimos, ya habían hecho la maleta.",
+   "fr": "Quand nous sommes rentrés, ils avaient fait leur valise."
+  },
+  "LIT": {
+   "pl": "Podróżny spakował się i wyszedł wcześnie.",
+   "en": "The traveller packed his bags and left early.",
+   "es": "El viajero hizo la maleta y se marchó temprano.",
+   "fr": "Le voyageur fit sa valise et partit tôt."
+  },
+  "IMPF": {
+   "pl": "Pakowałeś się, gdy zadzwonił telefon.",
+   "en": "You were packing when the phone rang.",
+   "es": "Hacías la maleta cuando sonó el teléfono.",
+   "fr": "Tu faisais ta valise quand le téléphone a sonné."
+  },
+  "PAST": {
+   "pl": "On spakował się w dziesięć minut.",
+   "en": "He packed his suitcase in ten minutes.",
+   "es": "Hizo la maleta en diez minutos.",
+   "fr": "Il a fait sa valise en dix minutes."
+  },
+  "PERF": {
+   "pl": "My już się spakowaliśmy, więc możemy wyjść.",
+   "en": "We have already packed, so we can leave.",
+   "es": "Ya hemos hecho la maleta, así que podemos salir.",
+   "fr": "Nous avons déjà fait nos valises, donc nous pouvons partir."
+  },
+  "PRES": {
+   "pl": "Zawsze pakuję się wieczorem przed wyjazdem.",
+   "en": "I always pack my suitcase the night before.",
+   "es": "Siempre hago la maleta la noche antes.",
+   "fr": "Je fais toujours ma valise la veille."
+  },
+  "CONT": {
+   "pl": "Pakujesz się teraz? Już się spóźniamy.",
+   "en": "Are you packing now? We are late.",
+   "es": "¿Estás haciendo la maleta ya? Llegamos tarde.",
+   "fr": "Tu fais ta valise là ? Nous sommes en retard."
+  },
+  "NEAR": {
+   "pl": "Zamierzam się spakować dziś wieczorem.",
+   "en": "I am going to pack my suitcase tonight.",
+   "es": "Voy a hacer la maleta esta noche.",
+   "fr": "Je vais faire ma valise ce soir."
+  },
+  "FUT": {
+   "pl": "Spakujesz się szybko, nie martw się.",
+   "en": "You will pack quickly, do not worry.",
+   "es": "Harás la maleta rápido, no te preocupes.",
+   "fr": "Tu feras ta valise vite, ne t'inquiète pas."
+  },
+  "COND": {
+   "pl": "Spakowalibyśmy mniej rzeczy.",
+   "en": "We would pack fewer things.",
+   "es": "Haríamos la maleta con menos cosas.",
+   "fr": "Nous ferions notre valise avec moins de choses."
+  },
+  "COND2": {
+   "pl": "Gdybym wiedział o wyjeździe, spakowałbym się wczoraj.",
+   "en": "If I had known about the trip, I would have packed yesterday.",
+   "es": "Si hubiera sabido lo del viaje, habría hecho la maleta ayer.",
+   "fr": "Si j'avais su pour le voyage, j'aurais fait ma valise hier."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żebyście się spakowali dziś wieczorem.",
+   "en": "I want you to pack this evening.",
+   "es": "Quiero que hagáis la maleta esta noche.",
+   "fr": "Je veux que vous fassiez votre valise ce soir."
+  },
+  "SUBJ2": {
+   "pl": "Nie wierzyłem, że on spakował się tak szybko.",
+   "en": "I did not believe he had packed so quickly.",
+   "es": "No creía que hiciera la maleta tan rápido.",
+   "fr": "Je ne croyais pas qu'il ait fait sa valise si vite."
+  }
+ },
  "more": {
   "en": {
    "PAST": [
+    {
+     "pl": "Podróżny spakował się i wyszedł wcześnie.",
+     "en": "The traveller packed his bags and left early.",
+     "es": "El viajero hizo la maleta y se marchó temprano.",
+     "fr": "Le voyageur fit sa valise et partit tôt."
+    },
     {
      "en": "He packed a small blue suitcase and arrived at the airport early.",
      "pl": "Spakował małą niebieską walizkę i dotarł na lotnisko wcześnie.",
@@ -433,15 +518,38 @@
     }
    ]
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "PAST": [
+    {
+     "pl": "Podróżny spakował się i wyszedł wcześnie.",
+     "en": "The traveller packed his bags and left early.",
+     "es": "El viajero hizo la maleta y se marchó temprano.",
+     "fr": "Le voyageur fit sa valise et partit tôt."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "pl": "Pakujesz się teraz? Już się spóźniamy.",
+     "en": "Are you packing now? We are late.",
+     "es": "¿Estás haciendo la maleta ya? Llegamos tarde.",
+     "fr": "Tu fais ta valise là ? Nous sommes en retard."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "about": {
+    "pl": "o, o tym",
+    "es": "sobre, acerca de",
+    "fr": "à propos de, sur"
    },
    "airport": {
     "pl": "lotnisko",
@@ -453,65 +561,150 @@
     "es": "Alden (nombre)",
     "fr": "Alden (nombre)"
    },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
    "and": {
-    "pl": "i",
+    "pl": "i, a",
     "es": "y",
     "fr": "et"
    },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "baby": {
-    "pl": "niemowlę, dziecko",
-    "es": "el bebé",
+    "pl": "niemowlę, bobas",
+    "es": "bebé",
     "fr": "bébé"
    },
+   "back": {
+    "pl": "z powrotem; plecy, tył",
+    "es": "de vuelta; espalda",
+    "fr": "en arrière; dos"
+   },
+   "bags": {
+    "pl": "torby, worki",
+    "es": "bolsas, maletas",
+    "fr": "sacs"
+   },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
    },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "believe": {
+    "pl": "wierzyć, uwierzyć",
+    "es": "creer",
+    "fr": "croire"
+   },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
    },
    "blue": {
     "pl": "niebieski",
     "es": "azul",
     "fr": "bleu"
    },
+   "came": {
+    "pl": "przychodzić, przyjść",
+    "es": "venir, llegar",
+    "fr": "venir, arriver"
+   },
+   "can": {
+    "pl": "móc, umieć",
+    "es": "poder, saber",
+    "fr": "pouvoir, savoir"
+   },
    "carried": {
-    "pl": "niósł",
-    "es": "llevaba",
-    "fr": "portait"
+    "pl": "nieść, nosić",
+    "es": "llevar",
+    "fr": "porter"
    },
    "could": {
-    "pl": "mógł",
-    "es": "podía",
-    "fr": "pouvait"
+    "pl": "móc, potrafić",
+    "es": "poder",
+    "fr": "pouvoir"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "do": {
+    "pl": "robić; czy (pytanie)",
+    "es": "hacer; (auxiliar)",
+    "fr": "faire; (auxiliaire)"
    },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde, noche",
+    "fr": "soir"
+   },
+   "fewer": {
+    "pl": "mniej (liczalne)",
+    "es": "menos",
+    "fr": "moins"
    },
    "giraffe": {
     "pl": "żyrafa",
     "es": "jirafa",
     "fr": "girafe"
    },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
    "goods": {
-    "pl": "towary",
-    "es": "mercancías",
-    "fr": "marchandises"
+    "pl": "towary, dobra",
+    "es": "mercancías, bienes",
+    "fr": "marchandises, biens"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -521,42 +714,122 @@
    "his": {
     "pl": "jego",
     "es": "su",
-    "fr": "son"
+    "fr": "son, sa"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "into": {
-    "pl": "do",
-    "es": "en",
+    "pl": "w, do (wewnątrz)",
+    "es": "en, dentro de",
     "fr": "dans"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "known": {
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
+   },
+   "late": {
+    "pl": "późno, spóźniony",
+    "es": "tarde",
+    "fr": "tard, en retard"
+   },
+   "leave": {
+    "pl": "wyjeżdżać, wychodzić, opuszczać",
+    "es": "salir, irse, dejar",
+    "fr": "partir, quitter"
+   },
+   "left": {
+    "pl": "zostawić, wyjechać; lewy",
+    "es": "dejar, irse; izquierdo",
+    "fr": "laisser, partir; gauche"
    },
    "max": {
     "pl": "Max (imię)",
     "es": "Max (nombre)",
     "fr": "Max (prénom)"
    },
+   "minutes": {
+    "pl": "minuty",
+    "es": "minutos",
+    "fr": "minutes"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
    "not": {
     "pl": "nie",
     "es": "no",
     "fr": "ne... pas"
    },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
+   },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
+   },
+   "pack": {
+    "pl": "pakować się",
+    "es": "hacer la maleta",
+    "fr": "faire sa valise"
    },
    "package": {
-    "pl": "paczkę",
+    "pl": "paczka, pakiet",
     "es": "paquete",
-    "fr": "paquet"
+    "fr": "paquet, colis"
    },
    "packed": {
-    "pl": "spakowała",
-    "es": "guardó (la maleta)",
-    "fr": "a préparé (sa valise)"
+    "pl": "pakować się",
+    "es": "hacer la maleta",
+    "fr": "faire sa valise"
+   },
+   "packing": {
+    "pl": "pakować się",
+    "es": "hacer la maleta",
+    "fr": "faire sa valise"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "quickly": {
+    "pl": "szybko, prędko",
+    "es": "rápidamente, rápido",
+    "fr": "rapidement, vite"
+   },
+   "rang": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar, llamar",
+    "fr": "sonner"
    },
    "she": {
     "pl": "ona",
@@ -564,7 +837,7 @@
     "fr": "elle"
    },
    "sleep": {
-    "pl": "spać",
+    "pl": "spać, przespać",
     "es": "dormir",
     "fr": "dormir"
    },
@@ -572,6 +845,11 @@
     "pl": "mały",
     "es": "pequeño",
     "fr": "petit"
+   },
+   "so": {
+    "pl": "tak, więc",
+    "es": "tan, así que",
+    "fr": "si, donc"
    },
    "stuffed": {
     "pl": "stuffed – wypchany (pluszowy)",
@@ -583,29 +861,631 @@
     "es": "maleta",
     "fr": "valise"
    },
+   "ten": {
+    "pl": "dziesięć",
+    "es": "diez",
+    "fr": "dix"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "things": {
+    "pl": "rzeczy",
+    "es": "cosas",
+    "fr": "choses"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "tonight": {
+    "pl": "dziś wieczorem, dziś nocą",
+    "es": "esta noche",
+    "fr": "ce soir"
+   },
+   "traveller": {
+    "pl": "podróżnik, podróżniczka",
+    "es": "viajero",
+    "fr": "voyageur"
+   },
+   "trip": {
+    "pl": "podróż, wycieczka",
+    "es": "viaje",
+    "fr": "voyage"
    },
    "van": {
-    "pl": "furgonetka",
+    "pl": "furgonetka, bus",
     "es": "furgoneta",
-    "fr": "camionnette"
+    "fr": "camionnette, fourgon"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "were": {
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "without": {
     "pl": "bez",
     "es": "sin",
     "fr": "sans"
+   },
+   "worry": {
+    "pl": "martwić się, niepokoić",
+    "es": "preocuparse",
+    "fr": "s'inquiéter"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "así": {
+    "pl": "tak, taki",
+    "fr": "ainsi, comme ça"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "con": {
+    "pl": "z, ze",
+    "fr": "avec"
+   },
+   "cosas": {
+    "pl": "rzeczy",
+    "fr": "choses, affaires"
+   },
+   "creía": {
+    "pl": "wierzyć, myśleć",
+    "fr": "croire, penser"
+   },
+   "cuando": {
+    "pl": "kiedy, gdy",
+    "fr": "quand, lorsque"
+   },
+   "del": {
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
+   },
+   "diez": {
+    "pl": "dziesięć",
+    "fr": "dix"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
+   "en": {
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hacer": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "haciendo": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hacías": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hago": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hagáis": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "harás": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "haríamos": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hecho": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hiciera": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hizo": {
+    "pl": "pakować się (hacer la maleta)",
+    "fr": "faire sa valise (hacer la maleta)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "llegamos": {
+    "pl": "przyjechać, przybyć, dotrzeć",
+    "fr": "arriver"
+   },
+   "lo": {
+    "pl": "to, go (zaimek)",
+    "fr": "le (pronom)"
+   },
+   "maleta": {
+    "pl": "walizka",
+    "fr": "valise"
+   },
+   "marchó": {
+    "pl": "odchodzić, wychodzić",
+    "fr": "partir, s'en aller"
+   },
+   "menos": {
+    "pl": "mniej",
+    "fr": "moins"
+   },
+   "minutos": {
+    "pl": "minuty",
+    "fr": "minutes"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "podemos": {
+    "pl": "móc, umieć",
+    "fr": "pouvoir"
+   },
+   "preocupes": {
+    "pl": "martwić się, niepokoić",
+    "fr": "s'inquiéter"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "sabido": {
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
+   },
+   "salir": {
+    "pl": "wychodzić, wyjść",
+    "fr": "sortir"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "sonó": {
+    "pl": "zadzwonić, brzmieć",
+    "fr": "sonner (il/elle)"
+   },
+   "tan": {
+    "pl": "tak, aż tak",
+    "fr": "si, autant"
+   },
+   "tarde": {
+    "pl": "późno; popołudnie",
+    "fr": "tard; après-midi"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "teléfono": {
+    "pl": "telefon",
+    "fr": "téléphone"
+   },
+   "temprano": {
+    "pl": "wcześnie",
+    "fr": "tôt"
+   },
+   "viaje": {
+    "pl": "podróż, wyjazd",
+    "fr": "voyage"
+   },
+   "viajero": {
+    "pl": "podróżnik, podróżny",
+    "fr": "voyageur"
+   },
+   "volvimos": {
+    "pl": "wracać, wrócić",
+    "fr": "revenir, rentrer"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "ait": {
+    "pl": "mieć (tryb łączący)",
+    "es": "tener (subjuntivo)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avec": {
+    "pl": "z, ze (przyimek)",
+    "es": "con"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "choses": {
+    "pl": "rzeczy",
+    "es": "cosas"
+   },
+   "croyais": {
+    "pl": "wierzyć, myśleć",
+    "es": "creer"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dix": {
+    "pl": "dziesięć",
+    "es": "diez"
+   },
+   "donc": {
+    "pl": "więc, zatem",
+    "es": "así que, por lo tanto"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "faire": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "fais": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "faisais": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "fait": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "fassiez": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "feras": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "ferions": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "fit": {
+    "pl": "pakować się (faire sa valise)",
+    "es": "hacer la maleta (faire sa valise)"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "j'aurais": {
+    "pl": "mieć (ja, tryb warunkowy)",
+    "es": "haber (yo, condicional)"
+   },
+   "j'avais": {
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "leur": {
+    "pl": "im, ich",
+    "es": "les, a ellos"
+   },
+   "là": {
+    "pl": "tam, tu",
+    "es": "allí, ahí"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
+   },
+   "minutes": {
+    "pl": "minuty",
+    "es": "minutos"
+   },
+   "moins": {
+    "pl": "mniej",
+    "es": "menos"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nos": {
+    "pl": "nasze",
+    "es": "nuestros, nuestras"
+   },
+   "notre": {
+    "pl": "nasz",
+    "es": "nuestro"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "partir": {
+    "pl": "od (à partir de - od)",
+    "es": "desde (a partir de - desde)"
+   },
+   "partit": {
+    "pl": "wyjechać, odjechać",
+    "es": "partir, irse"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "pour": {
+    "pl": "dla, żeby",
+    "es": "para, por"
+   },
+   "pouvons": {
+    "pl": "móc, umieć",
+    "es": "poder"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "rentrés": {
+    "pl": "wracać, wróceni",
+    "es": "volver, regresado"
+   },
+   "retard": {
+    "pl": "spóźnienie, opóźnienie",
+    "es": "retraso"
+   },
+   "sa": {
+    "pl": "swój, jego, jej",
+    "es": "su"
+   },
+   "si": {
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "tarde, noche"
+   },
+   "sommes": {
+    "pl": "być",
+    "es": "ser/estar"
+   },
+   "sonné": {
+    "pl": "dzwonić, zadzwonić",
+    "es": "sonar"
+   },
+   "su": {
+    "pl": "wiedzieć, znać",
+    "es": "saber"
+   },
+   "t'inquiète": {
+    "pl": "martwić się (ty)",
+    "es": "preocuparte"
+   },
+   "ta": {
+    "pl": "twój (rodz. żeń.)",
+    "es": "tu"
+   },
+   "toujours": {
+    "pl": "zawsze, nadal",
+    "es": "siempre"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "téléphone": {
+    "pl": "telefon",
+    "es": "teléfono"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano, pronto"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "valise": {
+    "pl": "walizka",
+    "es": "maleta"
+   },
+   "valises": {
+    "pl": "walizki",
+    "es": "maletas"
+   },
+   "veille": {
+    "pl": "czuwać, pilnować",
+    "es": "velar, vigilar"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "votre": {
+    "pl": "twój, wasz",
+    "es": "vuestro, su"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "voyage": {
+    "pl": "podróż, wyjazd",
+    "es": "viaje"
+   },
+   "voyageur": {
+    "pl": "podróżny, podróżnik",
+    "es": "viajero"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -627,41 +1507,104 @@
    "am packing": "en/tts/c5e9279b474a.m4a",
    "are packing": "en/tts/f0968d32877a.m4a",
    "is packing": "en/tts/585d8b0a845c.m4a",
+   "When we came back, they had packed.": "en/tts/bfc68a416c86.m4a",
+   "The traveller packed his bags and left early.": "en/tts/ec4249e0778e.m4a",
+   "You were packing when the phone rang.": "en/tts/bb4a5df70e1e.m4a",
+   "He packed his suitcase in ten minutes.": "en/tts/67d325b7af71.m4a",
+   "We have already packed, so we can leave.": "en/tts/6b413bf6b638.m4a",
+   "I always pack my suitcase the night before.": "en/tts/7e40f6be4110.m4a",
+   "Are you packing now? We are late.": "en/tts/4aed6765b083.m4a",
+   "I am going to pack my suitcase tonight.": "en/tts/d24e846ef5ce.m4a",
+   "You will pack quickly, do not worry.": "en/tts/a394e86360dd.m4a",
+   "We would pack fewer things.": "en/tts/2213d133d6fa.m4a",
+   "If I had known about the trip, I would have packed yesterday.": "en/tts/c81075fff63c.m4a",
+   "I want you to pack this evening.": "en/tts/2e869c34157d.m4a",
+   "I did not believe he had packed so quickly.": "en/tts/f6df664947e2.m4a",
    "He packed a small blue suitcase and arrived at the airport early.": "en/tts/59a246a42e85.m4a",
    "Alden packed his goods into one big package and carried it to his van.": "en/tts/9554e1f3be55.m4a",
    "She packed a stuffed giraffe, because baby Max could not sleep without it.": "en/tts/ebe36ba85aef.m4a",
+   "fewer": "en/tts/b353f3e57f35.m4a",
    "giraffe": "en/tts/da0ba68522f6.m4a",
    "package": "en/tts/945061f609a7.m4a",
+   "packing": "en/tts/b4d1d38e5903.m4a",
    "stuffed": "en/tts/6f6e2639244b.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "about": "en/tts/688722a467b2.m4a",
    "airport": "en/tts/5ae6a1da0c19.m4a",
    "alden": "en/tts/a1f49885a922.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
    "arrived": "en/tts/08b2246d7343.m4a",
    "at": "en/tts/0c7e22ac0c77.m4a",
    "baby": "en/tts/0f2b4d0eca9a.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "bags": "en/tts/7988a9bdfb0f.m4a",
    "because": "en/tts/436652023fd7.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "believe": "en/tts/7141b2c8cfaa.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
    "blue": "en/tts/753c0bbe8f10.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "can": "en/tts/f50245e15b7f.m4a",
    "carried": "en/tts/91578ef2c198.m4a",
    "could": "en/tts/0e4b363dd567.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "do": "en/tts/6843dbd751d1.m4a",
    "early": "en/tts/553d6140d8bf.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
    "goods": "en/tts/d104298c51b1.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
    "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
    "into": "en/tts/cf3135c4d4c8.m4a",
    "it": "en/tts/841fa5675358.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
+   "leave": "en/tts/c14268c89f12.m4a",
+   "left": "en/tts/18ce1b4e0b62.m4a",
    "max": "en/tts/da8c8efa4099.m4a",
+   "minutes": "en/tts/46cefb632c0f.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "night": "en/tts/fe961551436c.m4a",
    "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "one": "en/tts/773035adf4fd.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "quickly": "en/tts/ee61681974ed.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
    "she": "en/tts/ba88166c0592.m4a",
    "sleep": "en/tts/912ffa493884.m4a",
    "small": "en/tts/4f1624312440.m4a",
+   "so": "en/tts/eea444251607.m4a",
    "suitcase": "en/tts/37a515dcf901.m4a",
+   "ten": "en/tts/9855f42b1ca2.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "things": "en/tts/c9677f56899f.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tonight": "en/tts/593585b94ce2.m4a",
+   "traveller": "en/tts/8267350915cb.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
    "van": "en/tts/fe6dbef8f165.m4a",
-   "without": "en/tts/aff139d8107a.m4a"
+   "want": "en/tts/cddae722e7f2.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "were": "en/tts/73035781558e.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "worry": "en/tts/ea683a37350e.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "hacer la maleta": "es/tts/b06e36f0e032.m4a",
@@ -730,7 +1673,79 @@
    "hicieras la maleta": "es/tts/28be33b86c69.m4a",
    "hiciéramos la maleta": "es/tts/85ad2e6017ba.m4a",
    "hicierais la maleta": "es/tts/0eec9c6be89c.m4a",
-   "hicieran la maleta": "es/tts/eff5cb4cef3f.m4a"
+   "hicieran la maleta": "es/tts/eff5cb4cef3f.m4a",
+   "Cuando volvimos, ya habían hecho la maleta.": "es/tts/fa89f73d385e.m4a",
+   "El viajero hizo la maleta y se marchó temprano.": "es/tts/22eb92a9af59.m4a",
+   "Hacías la maleta cuando sonó el teléfono.": "es/tts/f194910b7c2d.m4a",
+   "Hizo la maleta en diez minutos.": "es/tts/d51dd9b09308.m4a",
+   "Ya hemos hecho la maleta, así que podemos salir.": "es/tts/169fe53081a1.m4a",
+   "Siempre hago la maleta la noche antes.": "es/tts/44dd5ccaa9c0.m4a",
+   "¿Estás haciendo la maleta ya? Llegamos tarde.": "es/tts/267a3be8246d.m4a",
+   "Voy a hacer la maleta esta noche.": "es/tts/b85dbbe517fd.m4a",
+   "Harás la maleta rápido, no te preocupes.": "es/tts/80ef730ba522.m4a",
+   "Haríamos la maleta con menos cosas.": "es/tts/3497934c40e5.m4a",
+   "Si hubiera sabido lo del viaje, habría hecho la maleta ayer.": "es/tts/8fd8d3991cce.m4a",
+   "Quiero que hagáis la maleta esta noche.": "es/tts/cb772880e964.m4a",
+   "No creía que hiciera la maleta tan rápido.": "es/tts/c329a89f1a5d.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cosas": "es/tts/45d0a5f5b982.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "diez": "es/tts/b064e5f29091.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hacer": "es/tts/1cdab88fd962.m4a",
+   "haciendo": "es/tts/1d0624ba4955.m4a",
+   "hacías": "es/tts/38130e2672c1.m4a",
+   "hago": "es/tts/2ba9aeb153e1.m4a",
+   "hagáis": "es/tts/c110060605aa.m4a",
+   "harás": "es/tts/52ab9742fc6d.m4a",
+   "haríamos": "es/tts/ceca378ad2ff.m4a",
+   "hecho": "es/tts/a10d219b868a.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hiciera": "es/tts/9d21c272e616.m4a",
+   "hizo": "es/tts/923e2a34d91d.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llegamos": "es/tts/0e0652a6a316.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "maleta": "es/tts/47b959a7667c.m4a",
+   "marchó": "es/tts/c25ef4cb360a.m4a",
+   "menos": "es/tts/e211428b5a4b.m4a",
+   "minutos": "es/tts/43e647cc6f33.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "podemos": "es/tts/95a0cf7bec86.m4a",
+   "preocupes": "es/tts/d8131ed9f939.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
+   "salir": "es/tts/e2c6bc5356b8.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "tan": "es/tts/f506768dafb9.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "temprano": "es/tts/d8471c306fb8.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "viajero": "es/tts/657574263928.m4a",
+   "volvimos": "es/tts/3209781d915b.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "faire sa valise": "fr/tts/a1fa368bad69.m4a",
@@ -805,7 +1820,91 @@
    "ait fait sa valise": "fr/tts/864a842a9e79.m4a",
    "ayons fait notre valise": "fr/tts/e34e4e1894c3.m4a",
    "ayez fait votre valise": "fr/tts/ec8ba72869f9.m4a",
-   "aient fait leur valise": "fr/tts/58080a7a71f9.m4a"
+   "aient fait leur valise": "fr/tts/58080a7a71f9.m4a",
+   "Quand nous sommes rentrés, ils avaient fait leur valise.": "fr/tts/6d1cbe234fba.m4a",
+   "Le voyageur fit sa valise et partit tôt.": "fr/tts/4e73d52ea5b2.m4a",
+   "Tu faisais ta valise quand le téléphone a sonné.": "fr/tts/e21cb2cb953a.m4a",
+   "Il a fait sa valise en dix minutes.": "fr/tts/ee8801f76515.m4a",
+   "Nous avons déjà fait nos valises, donc nous pouvons partir.": "fr/tts/53f461d21837.m4a",
+   "Je fais toujours ma valise la veille.": "fr/tts/aee8bc630611.m4a",
+   "Tu fais ta valise là ? Nous sommes en retard.": "fr/tts/7d8329853bd8.m4a",
+   "Je vais faire ma valise ce soir.": "fr/tts/32c9524c2f0e.m4a",
+   "Tu feras ta valise vite, ne t'inquiète pas.": "fr/tts/ec2417ca7143.m4a",
+   "Nous ferions notre valise avec moins de choses.": "fr/tts/5bcd3328702a.m4a",
+   "Si j'avais su pour le voyage, j'aurais fait ma valise hier.": "fr/tts/18305ca9111b.m4a",
+   "Je veux que vous fassiez votre valise ce soir.": "fr/tts/8324d87a7814.m4a",
+   "Je ne croyais pas qu'il ait fait sa valise si vite.": "fr/tts/ca528aa7e410.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ait": "fr/tts/5dedb148216d.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "choses": "fr/tts/66ce43ccd705.m4a",
+   "croyais": "fr/tts/975b38231819.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dix": "fr/tts/f221a94211df.m4a",
+   "donc": "fr/tts/b446b8aa5989.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
+   "fais": "fr/tts/d9c3bfb4809e.m4a",
+   "faisais": "fr/tts/de3d421340f6.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "fassiez": "fr/tts/ee683f624dc0.m4a",
+   "feras": "fr/tts/f5ed1388a924.m4a",
+   "ferions": "fr/tts/09f13d266026.m4a",
+   "fit": "fr/tts/114c6e719cc4.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "j'aurais": "fr/tts/8eecf43c5975.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "là": "fr/tts/04a8d572ecd4.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "minutes": "fr/tts/3188e9655904.m4a",
+   "moins": "fr/tts/dee42588197b.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nos": "fr/tts/4e748380eb87.m4a",
+   "notre": "fr/tts/ab607fe68bd5.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "partir": "fr/tts/3f5891d08743.m4a",
+   "partit": "fr/tts/993ecd2ce36e.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "pouvons": "fr/tts/bf3aae2f49f4.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentrés": "fr/tts/05aa70e10be1.m4a",
+   "retard": "fr/tts/9c4df05e2d27.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
+   "t'inquiète": "fr/tts/2579112e8dda.m4a",
+   "ta": "fr/tts/c6d90d36b546.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "téléphone": "fr/tts/ddc98b2d6fe0.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "valise": "fr/tts/9ddd6163fd52.m4a",
+   "valises": "fr/tts/2aa7918906a1.m4a",
+   "veille": "fr/tts/06245a488a14.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "votre": "fr/tts/c3b4fd9440f6.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "voyageur": "fr/tts/2db5bd20dcff.m4a"
   }
  }
 }

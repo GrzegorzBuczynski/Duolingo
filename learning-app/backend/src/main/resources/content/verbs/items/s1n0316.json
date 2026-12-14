@@ -385,9 +385,90 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Ta kurtka pasowała mu dobrze, zanim przybrał na wadze.",
+   "en": "The jacket had fitted him well before he gained weight.",
+   "es": "La chaqueta le había quedado bien antes de engordar.",
+   "fr": "La veste lui était allée avant qu'il ne grossisse."
+  },
+  "LIT": {
+   "pl": "Ale szklany pantofelek pasował jej idealnie.",
+   "en": "But the glass slipper fitted her foot perfectly.",
+   "es": "Pero el zapatito de cristal le quedó perfectamente.",
+   "fr": "Mais le petit chausson de verre lui alla parfaitement."
+  },
+  "IMPF": {
+   "pl": "Zeszłej zimy ten płaszcz pasował jej dobrze.",
+   "en": "This coat fitted her well last winter.",
+   "es": "El invierno pasado, este abrigo le quedaba bien.",
+   "fr": "L'hiver dernier, ce manteau lui allait bien."
+  },
+  "PAST": {
+   "pl": "Wczoraj ta sukienka dobrze pasowała.",
+   "en": "Yesterday this dress fitted well.",
+   "es": "Ayer este vestido quedó bien.",
+   "fr": "Hier cette robe est allée bien."
+  },
+  "PERF": {
+   "pl": "Te spodnie nigdy na mnie dobrze nie pasowały.",
+   "en": "These jeans have never fitted me properly.",
+   "es": "Estos vaqueros nunca me han quedado bien.",
+   "fr": "Je n'ai jamais été bien dans ce pantalon."
+  },
+  "PRES": {
+   "pl": "Ta sukienka pasuje ci dobrze.",
+   "en": "This dress fits you well.",
+   "es": "Este vestido te queda bien.",
+   "fr": "Cette robe te va bien."
+  },
+  "NEAR": {
+   "pl": "Te spodnie na pewno będą pasować.",
+   "en": "These trousers are going to fit well.",
+   "es": "Estos pantalones van a quedar bien seguro.",
+   "fr": "Ce pantalon va aller, c'est sûr."
+  },
+  "FUT": {
+   "pl": "Nowy mundurek będzie pasować wszystkim uczniom.",
+   "en": "The new uniform will fit all the pupils.",
+   "es": "El nuevo uniforme quedará bien a todos los alumnos.",
+   "fr": "Le nouvel uniforme ira à tous les élèves."
+  },
+  "COND": {
+   "pl": "To mieszkanie pasowałoby dużej rodzinie.",
+   "en": "This flat would fit a big family.",
+   "es": "Este piso quedaría bien a una familia grande.",
+   "fr": "Cet appartement irait à une grande famille."
+  },
+  "COND2": {
+   "pl": "Płaszcz pasowałby na niego, gdyby był większy.",
+   "en": "The coat would have fitted him if it had been bigger.",
+   "es": "El abrigo le habría quedado bien si hubiera sido más grande.",
+   "fr": "Le manteau lui serait allé s'il avait été plus grand."
+  },
+  "SUBJ": {
+   "pl": "Ta koszula musi na niego dobrze pasować.",
+   "en": "The shirt has to fit him well.",
+   "es": "Es necesario que esta camisa le quede bien.",
+   "fr": "Il faut que cette chemise lui aille bien."
+  },
+  "SUBJ2": {
+   "pl": "Wątpiłem, czy ta sukienka na nią pasowała.",
+   "en": "I doubted that the dress fitted her.",
+   "es": "Dudaba que el vestido le quedara bien.",
+   "fr": "Je doutais que la robe lui soit allée."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Ale szklany pantofelek pasował jej idealnie.",
+     "en": "But the glass slipper fitted her foot perfectly.",
+     "es": "Pero el zapatito de cristal le quedó perfectamente.",
+     "fr": "Mais le petit chausson de verre lui alla parfaitement."
+    }
+   ],
    "PRES": [
     {
      "en": "The pots fit nicely on the wide table near the door.",
@@ -417,111 +498,840 @@
  },
  "glossary": {
   "en": {
+   "a": {
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "all": {
+    "pl": "cały, wszystkie",
+    "es": "todo, todos",
+    "fr": "tout, tous"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "big": {
+    "pl": "duży, wielki",
+    "es": "grande",
+    "fr": "grand, gros"
+   },
+   "bigger": {
+    "pl": "większy",
+    "es": "más grande",
+    "fr": "plus grand"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "coat": {
+    "pl": "płaszcz, kurtka",
+    "es": "abrigo",
+    "fr": "manteau"
+   },
    "door": {
     "pl": "drzwi",
     "es": "puerta",
     "fr": "porte"
    },
+   "doubted": {
+    "pl": "wątpić, powątpiewać",
+    "es": "dudar",
+    "fr": "douter"
+   },
+   "dress": {
+    "pl": "sukienka, suknia",
+    "es": "vestido",
+    "fr": "robe"
+   },
+   "family": {
+    "pl": "rodzina",
+    "es": "familia",
+    "fr": "famille"
+   },
    "fit": {
-    "pl": "sprawny",
-    "es": "en forma",
-    "fr": "apte"
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien",
+    "fr": "aller"
+   },
+   "fits": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien",
+    "fr": "aller"
+   },
+   "fitted": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien",
+    "fr": "aller"
+   },
+   "flat": {
+    "pl": "mieszkanie, płaski",
+    "es": "piso, llano",
+    "fr": "appartement, plat"
+   },
+   "foot": {
+    "pl": "stopa, noga",
+    "es": "pie",
+    "fr": "pied"
+   },
+   "gained": {
+    "pl": "przybierać, zyskiwać, zdobywać",
+    "es": "ganar, subir",
+    "fr": "prendre, gagner"
+   },
+   "glass": {
+    "pl": "szklanka, szkło",
+    "es": "vaso, cristal",
+    "fr": "verre"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "has": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su, le",
+    "fr": "son, sa, lui"
+   },
+   "him": {
+    "pl": "jego, go",
+    "es": "le, lo",
+    "fr": "le, lui"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "jacket": {
+    "pl": "kurtka",
+    "es": "chaqueta",
+    "fr": "veste"
+   },
+   "jeans": {
+    "pl": "jeansy, dżinsy",
+    "es": "vaqueros",
+    "fr": "jean"
+   },
+   "last": {
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
+   },
+   "me": {
+    "pl": "mnie, mi",
+    "es": "mí, me",
+    "fr": "moi, me"
    },
    "near": {
-    "pl": "blisko",
+    "pl": "blisko, obok",
     "es": "cerca de",
     "fr": "près de"
    },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca, jamás",
+    "fr": "jamais"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
    "nicely": {
-    "pl": "ładnie",
-    "es": "bien",
-    "fr": "bien (joliment)"
+    "pl": "ładnie, miło",
+    "es": "bien, amablemente",
+    "fr": "bien, gentiment"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "perfectly": {
+    "pl": "idealnie, doskonale",
+    "es": "perfectamente",
+    "fr": "parfaitement"
    },
    "pots": {
-    "pl": "doniczki",
-    "es": "ollas",
-    "fr": "pots"
+    "pl": "garnci, garnuszki",
+    "es": "ollas, cazos",
+    "fr": "pots, marmites"
+   },
+   "properly": {
+    "pl": "poprawnie, właściwie",
+    "es": "correctamente, debidamente",
+    "fr": "correctement, comme il faut"
+   },
+   "pupils": {
+    "pl": "uczniowie",
+    "es": "alumnos",
+    "fr": "élèves"
+   },
+   "shirt": {
+    "pl": "koszula",
+    "es": "camisa",
+    "fr": "chemise"
+   },
+   "slipper": {
+    "pl": "kapcie, pantofel, papuč",
+    "es": "zapatilla",
+    "fr": "pantoufle"
    },
    "table": {
-    "pl": "stół",
+    "pl": "stół, stolik",
     "es": "mesa",
     "fr": "table"
    },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "these": {
+    "pl": "te",
+    "es": "estos, estas",
+    "fr": "ces"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "to": {
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "trousers": {
+    "pl": "spodnie",
+    "es": "pantalones",
+    "fr": "pantalon"
+   },
+   "uniform": {
+    "pl": "mundur, uniform",
+    "es": "uniforme",
+    "fr": "uniforme"
+   },
+   "weight": {
+    "pl": "waga, ciężar",
+    "es": "peso",
+    "fr": "poids"
+   },
+   "well": {
+    "pl": "dobrze",
+    "es": "bien",
+    "fr": "bien"
    },
    "wide": {
     "pl": "szeroki",
     "es": "ancha",
     "fr": "large"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "winter": {
+    "pl": "zima",
+    "es": "invierno",
+    "fr": "hiver"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abrigo": {
+    "pl": "płaszcz, płaszczyk",
+    "fr": "manteau"
+   },
+   "alumnos": {
+    "pl": "uczniowie",
+    "fr": "élèves"
+   },
    "ancha": {
     "pl": "szeroka",
     "fr": "large"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
    },
    "bien": {
     "pl": "dobrze",
     "fr": "bien"
    },
+   "camisa": {
+    "pl": "koszula",
+    "fr": "chemise"
+   },
    "cerca": {
-    "pl": "blisko",
-    "fr": "près"
+    "pl": "blisko, niedaleko",
+    "fr": "près, proche"
+   },
+   "chaqueta": {
+    "pl": "kurtka, marynarka",
+    "fr": "veste"
+   },
+   "cristal": {
+    "pl": "szkło, kryształ",
+    "fr": "verre, cristal"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "dudaba": {
+    "pl": "wątpić",
+    "fr": "douter"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "engordar": {
+    "pl": "tyć, grubieć",
+    "fr": "grossir, engraisser"
+   },
+   "es": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "celle-ci, cette"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estos": {
+    "pl": "te (męskoosobowe)",
+    "fr": "ceux-ci, ces"
+   },
+   "familia": {
+    "pl": "rodzina",
+    "fr": "famille"
+   },
+   "grande": {
+    "pl": "duży, wielki",
+    "fr": "grand, gros"
    },
    "gris": {
     "pl": "szary",
     "fr": "gris"
    },
+   "habría": {
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "han": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "invierno": {
+    "pl": "zima",
+    "fr": "hiver"
+   },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "macetas": {
     "pl": "doniczki",
     "fr": "pots de fleurs"
    },
+   "me": {
+    "pl": "mnie, mi",
+    "fr": "me, moi"
+   },
    "mesa": {
     "pl": "stół",
     "fr": "table"
+   },
+   "más": {
+    "pl": "więcej, bardziej",
+    "fr": "plus, davantage"
+   },
+   "necesario": {
+    "pl": "potrzebny, konieczny",
+    "fr": "nécessaire"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "pantalones": {
+    "pl": "spodnie",
+    "fr": "pantalon"
+   },
+   "pasado": {
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
+   },
+   "perfectamente": {
+    "pl": "doskonale, idealnie",
+    "fr": "parfaitement"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "piso": {
+    "pl": "mieszkanie, piętro",
+    "fr": "appartement, étage"
    },
    "puerta": {
     "pl": "drzwi",
     "fr": "porte"
    },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
    "queda": {
-    "pl": "staje się (jest znowu ładny)",
-    "fr": "reste (quedarse)"
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedaba": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
    },
    "quedaban": {
-    "pl": "pozostali (quedar)",
-    "fr": "quedar – rester, demeurer (imparfait)"
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedado": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedar": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedara": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedará": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedaría": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quede": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "quedó": {
+    "pl": "pasować (rozmiarem) (quedar bien)",
+    "fr": "aller (quedar bien)"
+   },
+   "seguro": {
+    "pl": "pewnie, na pewno, pewny",
+    "fr": "sûr, certainement"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "sido": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "fr": "te, toi"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
+   },
+   "una": {
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
+   },
+   "uniforme": {
+    "pl": "mundur, uniform",
+    "fr": "uniforme"
+   },
+   "van": {
+    "pl": "iść, jechać (oni)",
+    "fr": "aller (ils/elles)"
+   },
+   "vaqueros": {
+    "pl": "dżinsy",
+    "fr": "jean, pantalon en jean"
+   },
+   "vestido": {
+    "pl": "sukienka",
+    "fr": "robe"
+   },
+   "zapatito": {
+    "pl": "pantofelek",
+    "fr": "petit chausson, petite chaussure"
    }
   },
-  "fr": {}
+  "fr": {
+   "aille": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "alla": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "allait": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "aller": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "allé": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "allée": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "appartement": {
+    "pl": "mieszkanie, apartament",
+    "es": "apartamento, piso"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "bien": {
+    "pl": "dobrze, dobrze jest",
+    "es": "bien"
+   },
+   "c'est": {
+    "pl": "to jest, to",
+    "es": "es, esto es"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "chausson": {
+    "pl": "kapcie, skarpetka",
+    "es": "zapatilla de casa, pantufla"
+   },
+   "chemise": {
+    "pl": "koszula",
+    "es": "camisa"
+   },
+   "dans": {
+    "pl": "w, we",
+    "es": "en"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "dernier": {
+    "pl": "ostatni, ubiegły",
+    "es": "último"
+   },
+   "doutais": {
+    "pl": "wątpić",
+    "es": "dudar"
+   },
+   "est": {
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
+   },
+   "famille": {
+    "pl": "rodzina",
+    "es": "familia"
+   },
+   "faut": {
+    "pl": "trzeba, być koniecznym (il faut)",
+    "es": "hacer falta, ser necesario (il faut)"
+   },
+   "grand": {
+    "pl": "wielki, duży",
+    "es": "grande, gran"
+   },
+   "grande": {
+    "pl": "duża, wielka",
+    "es": "grande"
+   },
+   "grossisse": {
+    "pl": "tyć, przytyć (subjonctif)",
+    "es": "engordar (subjuntivo)"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ira": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "irait": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "jamais": {
+    "pl": "nigdy",
+    "es": "nunca, jamás"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'hiver": {
+    "pl": "zima",
+    "es": "invierno"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lui": {
+    "pl": "jemu, mu",
+    "es": "le, a él"
+   },
+   "mais": {
+    "pl": "ale, lecz",
+    "es": "pero, sino"
+   },
+   "manteau": {
+    "pl": "płaszcz, płaszczyk",
+    "es": "abrigo"
+   },
+   "n'ai": {
+    "pl": "nie mieć",
+    "es": "no tener"
+   },
+   "ne": {
+    "pl": "nie (przeczenie)",
+    "es": "no"
+   },
+   "nouvel": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "pantalon": {
+    "pl": "spodnie",
+    "es": "pantalón"
+   },
+   "parfaitement": {
+    "pl": "doskonale, idealnie",
+    "es": "perfectamente"
+   },
+   "petit": {
+    "pl": "mały, niewielki",
+    "es": "pequeño"
+   },
+   "plus": {
+    "pl": "więcej; bardziej",
+    "es": "más"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "robe": {
+    "pl": "sukienka, suknia",
+    "es": "vestido"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "serait": {
+    "pl": "być (on, tryb warunkowy)",
+    "es": "ser/estar (él, condicional)"
+   },
+   "soit": {
+    "pl": "być",
+    "es": "ser, estar"
+   },
+   "sûr": {
+    "pl": "pewny, pewnie",
+    "es": "seguro, seguro que"
+   },
+   "te": {
+    "pl": "cię, tobie",
+    "es": "te"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "uniforme": {
+    "pl": "mundurek, uniform",
+    "es": "uniforme"
+   },
+   "va": {
+    "pl": "pasować (rozmiarem)",
+    "es": "quedar bien"
+   },
+   "verre": {
+    "pl": "szklanka, kieliszek",
+    "es": "vaso, copa"
+   },
+   "veste": {
+    "pl": "kurtka, marynarka",
+    "es": "chaqueta"
+   },
+   "à": {
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
+   },
+   "élèves": {
+    "pl": "uczniowie",
+    "es": "alumnos"
+   },
+   "était": {
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -537,15 +1347,77 @@
    "will fit": "en/tts/188b6d5e69b9.m4a",
    "would fit": "en/tts/47784fef9cd5.m4a",
    "would have fitted": "en/tts/bd8006862309.m4a",
+   "The jacket had fitted him well before he gained weight.": "en/tts/2aa1da8f17cd.m4a",
+   "But the glass slipper fitted her foot perfectly.": "en/tts/15bd0ec84ff4.m4a",
+   "This coat fitted her well last winter.": "en/tts/0eed1059d251.m4a",
+   "Yesterday this dress fitted well.": "en/tts/b88bfbc34816.m4a",
+   "These jeans have never fitted me properly.": "en/tts/fbfccdbf69e4.m4a",
+   "This dress fits you well.": "en/tts/a79796c25346.m4a",
+   "These trousers are going to fit well.": "en/tts/ff50a01e63b1.m4a",
+   "The new uniform will fit all the pupils.": "en/tts/6fdea9cbcf40.m4a",
+   "This flat would fit a big family.": "en/tts/c9e35554c57b.m4a",
+   "The coat would have fitted him if it had been bigger.": "en/tts/06b4d96d5673.m4a",
+   "The shirt has to fit him well.": "en/tts/63525d878669.m4a",
+   "I doubted that the dress fitted her.": "en/tts/1c8b8baea665.m4a",
    "The pots fit nicely on the wide table near the door.": "en/tts/9cdc6dd4ad47.m4a",
+   "gained": "en/tts/88b5567f1c0d.m4a",
    "pots": "en/tts/8c487167fd82.m4a",
+   "slipper": "en/tts/2cacc0e5c96d.m4a",
+   "weight": "en/tts/edb337dc255e.m4a",
    "wide": "en/tts/d425a6f03c81.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "bigger": "en/tts/c307bcd8e764.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "coat": "en/tts/ceeb027c14af.m4a",
    "door": "en/tts/a825a0202b3f.m4a",
+   "doubted": "en/tts/037f337be684.m4a",
+   "dress": "en/tts/3a29ce97f2c9.m4a",
+   "family": "en/tts/12c072c2c9a5.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
+   "foot": "en/tts/85ca89221dfa.m4a",
+   "glass": "en/tts/9ba46bd3fb50.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "jacket": "en/tts/ebe95068f9b2.m4a",
+   "jeans": "en/tts/967b714c7ef7.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
    "near": "en/tts/668b06ab275c.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
    "nicely": "en/tts/595cf3d62c79.m4a",
    "on": "en/tts/58b9801000b3.m4a",
+   "perfectly": "en/tts/e1f0edc4029a.m4a",
+   "properly": "en/tts/be4b8df225fd.m4a",
+   "pupils": "en/tts/0b140e3aa03e.m4a",
+   "shirt": "en/tts/b17d31b0b878.m4a",
    "table": "en/tts/c30a62b420ec.m4a",
-   "the": "en/tts/7b71b96a4758.m4a"
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "these": "en/tts/c6a65a347b3b.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "trousers": "en/tts/9042ac91ca5b.m4a",
+   "uniform": "en/tts/4a439d9d8bc0.m4a",
+   "well": "en/tts/7e7859a97c5c.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "winter": "en/tts/52e491bf55b2.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "quedar bien": "es/tts/7a5acb97ed6b.m4a",
@@ -571,24 +1443,105 @@
    "queden bien": "es/tts/5ec677baa9c5.m4a",
    "quedara bien": "es/tts/3bd3209e936c.m4a",
    "quedaran bien": "es/tts/036faa73caa4.m4a",
+   "La chaqueta le había quedado bien antes de engordar.": "es/tts/f43ec77daeb1.m4a",
+   "Pero el zapatito de cristal le quedó perfectamente.": "es/tts/b615ed99cdb0.m4a",
+   "El invierno pasado, este abrigo le quedaba bien.": "es/tts/ea1c9b7a11be.m4a",
+   "Ayer este vestido quedó bien.": "es/tts/3ad437bb8dea.m4a",
+   "Estos vaqueros nunca me han quedado bien.": "es/tts/e7653e7c3e5a.m4a",
+   "Este vestido te queda bien.": "es/tts/2cb385a30a2c.m4a",
+   "Estos pantalones van a quedar bien seguro.": "es/tts/008895bc4fcc.m4a",
+   "El nuevo uniforme quedará bien a todos los alumnos.": "es/tts/33d291aec08b.m4a",
+   "Este piso quedaría bien a una familia grande.": "es/tts/334479a4c640.m4a",
+   "El abrigo le habría quedado bien si hubiera sido más grande.": "es/tts/f6f4b32ca88e.m4a",
+   "Es necesario que esta camisa le quede bien.": "es/tts/7f9228c4148a.m4a",
+   "Dudaba que el vestido le quedara bien.": "es/tts/2968f961ecf1.m4a",
    "Las macetas quedaban bien en la mesa ancha cerca de la puerta.": "es/tts/94d1e2357b96.m4a",
    "La gris le queda bien.": "es/tts/ade200cb3e10.m4a",
    "ancha": "es/tts/258500c4a1cf.m4a",
+   "cristal": "es/tts/15955c714c84.m4a",
+   "engordar": "es/tts/a6bfa7280a51.m4a",
+   "zapatito": "es/tts/3da0684d4673.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abrigo": "es/tts/f8b3b3f3a96e.m4a",
+   "alumnos": "es/tts/227e732bc492.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "bien": "es/tts/92a28fb4ebb8.m4a",
+   "camisa": "es/tts/3ce7040639c2.m4a",
    "cerca": "es/tts/10aaca59ed2c.m4a",
+   "chaqueta": "es/tts/557b4f49faa8.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "dudaba": "es/tts/38c3a1e9befa.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estos": "es/tts/35581b9e818d.m4a",
+   "familia": "es/tts/fe9cd8258ccf.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
    "gris": "es/tts/7c100e8bb8ff.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "han": "es/tts/a5669167626e.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "invierno": "es/tts/1bc3a6f7a917.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
    "las": "es/tts/03eae3cd147b.m4a",
    "le": "es/tts/daff42d8baf5.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
    "macetas": "es/tts/c2b48924c9c7.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "necesario": "es/tts/5c26a92b71c4.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "pantalones": "es/tts/26c12d3b04f0.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "perfectamente": "es/tts/2a67e922a8f3.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "piso": "es/tts/8bab2703d23a.m4a",
    "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
    "queda": "es/tts/83a9c33cbdea.m4a",
-   "quedaban": "es/tts/55dcfc62e051.m4a"
+   "quedaba": "es/tts/0df040a876eb.m4a",
+   "quedaban": "es/tts/55dcfc62e051.m4a",
+   "quedado": "es/tts/525483f965cd.m4a",
+   "quedar": "es/tts/82d4a9ccdfd0.m4a",
+   "quedara": "es/tts/b49199de3b5c.m4a",
+   "quedará": "es/tts/5608f0c1abf8.m4a",
+   "quedaría": "es/tts/056998377353.m4a",
+   "quede": "es/tts/a4db6314a7bc.m4a",
+   "quedó": "es/tts/5a612726bba1.m4a",
+   "seguro": "es/tts/8e1d865a7537.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sido": "es/tts/04597b44ec12.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "uniforme": "es/tts/51d7f47e0376.m4a",
+   "van": "es/tts/8d9771a5cd84.m4a",
+   "vaqueros": "es/tts/e6bd6172e1b8.m4a",
+   "vestido": "es/tts/dccf3770b99c.m4a"
   },
   "fr": {
+   "La veste lui était allée avant qu'il ne grossisse.": "fr/tts/289fdc86be58.m4a",
+   "Mais le petit chausson de verre lui alla parfaitement.": "fr/tts/16f6dd3f2fc4.m4a",
+   "L'hiver dernier, ce manteau lui allait bien.": "fr/tts/d97f79be25e5.m4a",
+   "Hier cette robe est allée bien.": "fr/tts/db5afd88b122.m4a",
+   "Je n'ai jamais été bien dans ce pantalon.": "fr/tts/262f78bbc0c7.m4a",
+   "Cette robe te va bien.": "fr/tts/feccdaf4de90.m4a",
+   "Ce pantalon va aller, c'est sûr.": "fr/tts/198989d38658.m4a",
+   "Le nouvel uniforme ira à tous les élèves.": "fr/tts/9ce29a5d8ff9.m4a",
+   "Cet appartement irait à une grande famille.": "fr/tts/ddd5491e0973.m4a",
+   "Le manteau lui serait allé s'il avait été plus grand.": "fr/tts/e09183e200a8.m4a",
+   "Il faut que cette chemise lui aille bien.": "fr/tts/1e6d7b919fa5.m4a",
+   "Je doutais que la robe lui soit allée.": "fr/tts/4351fa7b74f8.m4a",
+   "allée": "fr/tts/ff3ff6a1cec8.m4a",
+   "chausson": "fr/tts/561e89757054.m4a",
+   "grossisse": "fr/tts/55438f286d17.m4a",
+   "uniforme": "fr/tts/363489ef5456.m4a",
    "aller": "fr/tts/68bf78341818.m4a",
    "était allé(e)": "fr/tts/e60147bdfc51.m4a",
    "étaient allé(e)s": "fr/tts/bb52749a3910.m4a",
@@ -613,7 +1566,60 @@
    "aille": "fr/tts/053eb52cbe88.m4a",
    "aillent": "fr/tts/5f6e7251d4cd.m4a",
    "soit allé(e)": "fr/tts/909dcc84e3a4.m4a",
-   "soient allé(e)s": "fr/tts/c5754ca0a442.m4a"
+   "soient allé(e)s": "fr/tts/c5754ca0a442.m4a",
+   "allé": "fr/tts/20b443ff1234.m4a",
+   "appartement": "fr/tts/b846b1d1bcba.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "c'est": "fr/tts/4e62205f1b98.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chemise": "fr/tts/9cf714e53e15.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "doutais": "fr/tts/4a2cf404b760.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "famille": "fr/tts/d495189c5407.m4a",
+   "faut": "fr/tts/d00378e3be83.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "grande": "fr/tts/53e6217aea64.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "jamais": "fr/tts/c1b7c5d6b7f8.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'hiver": "fr/tts/bc96f05d1221.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "manteau": "fr/tts/e25865e780ed.m4a",
+   "n'ai": "fr/tts/d8c64d456d12.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nouvel": "fr/tts/37f90ccc2a61.m4a",
+   "pantalon": "fr/tts/9b4b8e5ffe5a.m4a",
+   "parfaitement": "fr/tts/17e55e327f2d.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "robe": "fr/tts/24f6c1fe16da.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "serait": "fr/tts/378f6d42610b.m4a",
+   "soit": "fr/tts/4b722c5606f0.m4a",
+   "sûr": "fr/tts/cbebd85e5dce.m4a",
+   "te": "fr/tts/d2376593d331.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "verre": "fr/tts/99abea4ef19e.m4a",
+   "veste": "fr/tts/bbe8f4cc4d33.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "élèves": "fr/tts/a1e949dbe23b.m4a",
+   "était": "fr/tts/557ef2a82082.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

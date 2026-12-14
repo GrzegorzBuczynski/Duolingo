@@ -409,9 +409,96 @@
    ]
   }
  },
- "examples": {},
+ "examples": {
+  "PQP": {
+   "pl": "Kliknęli już w link, zanim otworzyła się strona.",
+   "en": "They had clicked on the link before the page opened.",
+   "es": "Ya habían hecho clic en el enlace antes de que se abriera la página.",
+   "fr": "Ils avaient cliqué sur le lien avant que la page s'ouvre."
+  },
+  "LIT": {
+   "pl": "Kliknęła w tajemniczy link i zaczekała.",
+   "en": "She clicked on a strange link and waited.",
+   "es": "Hizo clic en un enlace extraño y esperó.",
+   "fr": "Elle cliqua sur un lien étrange et attendit."
+  },
+  "IMPF": {
+   "pl": "Wczoraj cały czas klikałem bezczynnie w okienko.",
+   "en": "Yesterday I was clicking idly on the window the whole time.",
+   "es": "Ayer hacía clic sin rumbo en la ventana todo el tiempo.",
+   "fr": "Hier je cliquais sans but sur la fenêtre tout le temps."
+  },
+  "PAST": {
+   "pl": "Wczoraj kliknął w złą reklamę.",
+   "en": "Yesterday he clicked on the wrong advert.",
+   "es": "Ayer hizo clic en un anuncio equivocado.",
+   "fr": "Hier il a cliqué sur une mauvaise publicité."
+  },
+  "PERF": {
+   "pl": "Dzisiaj już kliknęliśmy w ten link.",
+   "en": "We have already clicked on this link today.",
+   "es": "Hoy ya hemos hecho clic en este enlace.",
+   "fr": "Nous avons déjà cliqué sur ce lien aujourd'hui."
+  },
+  "PRES": {
+   "pl": "Klikam na ten link codziennie.",
+   "en": "I click on this link every day.",
+   "es": "Hago clic en este enlace todos los días.",
+   "fr": "Je clique sur ce lien tous les jours."
+  },
+  "CONT": {
+   "pl": "Ty klikasz teraz zbyt szybko.",
+   "en": "You are clicking too fast right now.",
+   "es": "Estás haciendo clic demasiado rápido ahora mismo.",
+   "fr": "Tu es en train de cliquer trop vite."
+  },
+  "NEAR": {
+   "pl": "Zaraz kliknę w ten przycisk.",
+   "en": "I am going to click on this button now.",
+   "es": "Voy a hacer clic en este botón ahora.",
+   "fr": "Je vais cliquer sur ce bouton maintenant."
+  },
+  "FUT": {
+   "pl": "Jutro klikniesz w nowy link.",
+   "en": "Tomorrow you will click on the new link.",
+   "es": "Mañana harás clic en el enlace nuevo.",
+   "fr": "Demain tu cliqueras sur le nouveau lien."
+  },
+  "COND": {
+   "pl": "Kliknęlibyśmy w tę reklamę.",
+   "en": "We would click on this advert.",
+   "es": "Haríamos clic en este anuncio.",
+   "fr": "Nous cliquerions sur cette publicité."
+  },
+  "COND2": {
+   "pl": "Kliknęlibyście w link, gdyby był prawdziwy.",
+   "en": "You would have clicked on the link if it had been real.",
+   "es": "Habríais hecho clic en el enlace si hubiera sido real.",
+   "fr": "Vous auriez cliqué sur le lien s'il avait été réel."
+  },
+  "SUBJ": {
+   "pl": "Chcę, żeby kliknęli w zielony przycisk.",
+   "en": "I want them to click on the green button.",
+   "es": "Quiero que hagan clic en el botón verde.",
+   "fr": "Je veux qu'ils cliquent sur le bouton vert."
+  },
+  "SUBJ2": {
+   "pl": "Było dziwne, że nie kliknęli w link.",
+   "en": "It was strange that they did not click on the link.",
+   "es": "Era extraño que no hicieran clic en el enlace.",
+   "fr": "C'était bizarre qu'ils n'aient pas cliqué sur le lien."
+  }
+ },
  "more": {
   "en": {
+   "PAST": [
+    {
+     "pl": "Kliknęła w tajemniczy link i zaczekała.",
+     "en": "She clicked on a strange link and waited.",
+     "es": "Hizo clic en un enlace extraño y esperó.",
+     "fr": "Elle cliqua sur un lien étrange et attendit."
+    }
+   ],
    "PRES": [
     {
      "en": "She clicks on a vocabulary quiz to practise.",
@@ -422,6 +509,14 @@
    ]
   },
   "es": {
+   "PAST": [
+    {
+     "pl": "Kliknęła w tajemniczy link i zaczekała.",
+     "en": "She clicked on a strange link and waited.",
+     "es": "Hizo clic en un enlace extraño y esperó.",
+     "fr": "Elle cliqua sur un lien étrange et attendit."
+    }
+   ],
    "PRES": [
     {
      "es": "Hace clic en un cuestionario de vocabulario para practicar.",
@@ -430,90 +525,865 @@
     }
    ]
   },
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "pl": "Dzisiaj już kliknęliśmy w ten link.",
+     "en": "We have already clicked on this link today.",
+     "es": "Hoy ya hemos hecho clic en este enlace.",
+     "fr": "Nous avons déjà cliqué sur ce lien aujourd'hui."
+    }
+   ]
+  }
  },
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
+   },
+   "advert": {
+    "pl": "reklama",
+    "es": "anuncio, publicidad",
+    "fr": "pub, publicité"
+   },
+   "already": {
+    "pl": "już",
+    "es": "ya",
+    "fr": "déjà"
+   },
+   "am": {
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
+   },
+   "and": {
+    "pl": "i, a",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
+   },
+   "been": {
+    "pl": "być (imiesłów)",
+    "es": "ser/estar (participio)",
+    "fr": "être (participe)"
+   },
+   "before": {
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
+   },
+   "button": {
+    "pl": "przycisk, guzik",
+    "es": "botón",
+    "fr": "bouton"
+   },
+   "click": {
+    "pl": "klikać",
+    "es": "hacer clic",
+    "fr": "cliquer"
+   },
+   "clicked": {
+    "pl": "klikać",
+    "es": "hacer clic",
+    "fr": "cliquer"
+   },
+   "clicking": {
+    "pl": "klikać",
+    "es": "hacer clic",
+    "fr": "cliquer"
    },
    "clicks": {
-    "pl": "klika",
-    "es": "hace clic",
-    "fr": "clique"
+    "pl": "klikać",
+    "es": "hacer clic",
+    "fr": "cliquer"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "did": {
+    "pl": "robić (czas przeszły)",
+    "es": "hacer (pasado)",
+    "fr": "faire (passé)"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "fast": {
+    "pl": "szybko; szybki",
+    "es": "rápido",
+    "fr": "vite, rapide"
+   },
+   "going": {
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
+   },
+   "green": {
+    "pl": "zielony, zielona",
+    "es": "verde",
+    "fr": "vert, verte"
+   },
+   "had": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
+   },
+   "have": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "idly": {
+    "pl": "bezmyślnie, bezczynnie",
+    "es": "sin pensar, distraídamente",
+    "fr": "distraitement, oisivement"
+   },
+   "if": {
+    "pl": "jeśli, jeżeli",
+    "es": "si",
+    "fr": "si"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo, eso",
+    "fr": "le, ça"
+   },
+   "link": {
+    "pl": "link, łącze",
+    "es": "enlace",
+    "fr": "lien"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "now": {
+    "pl": "teraz",
+    "es": "ahora",
+    "fr": "maintenant"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
+   },
+   "opened": {
+    "pl": "otwierać, otworzyć",
+    "es": "abrir",
+    "fr": "ouvrir"
+   },
+   "page": {
+    "pl": "strona",
+    "es": "página",
+    "fr": "page"
    },
    "practise": {
-    "pl": "ćwiczyć",
+    "pl": "ćwiczyć, uprawiać",
     "es": "practicar",
-    "fr": "s'entraîner"
+    "fr": "pratiquer"
    },
    "quiz": {
     "pl": "quiz",
     "es": "cuestionario",
     "fr": "quiz"
    },
+   "real": {
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "verdadero, real",
+    "fr": "vrai, réel"
+   },
+   "right": {
+    "pl": "teraz (właśnie), prawy, prawo",
+    "es": "ahora mismo, derecho",
+    "fr": "maintenant, droite, droit"
+   },
    "she": {
     "pl": "ona",
     "es": "ella",
     "fr": "elle"
    },
+   "strange": {
+    "pl": "dziwny, dziwne",
+    "es": "extraño, raro",
+    "fr": "étrange, bizarre"
+   },
+   "that": {
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
+   },
+   "the": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
+   },
+   "them": {
+    "pl": "ich, im",
+    "es": "los, les",
+    "fr": "les, leur"
+   },
+   "they": {
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
+   },
+   "this": {
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
+   },
+   "time": {
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
+   },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
+   },
+   "today": {
+    "pl": "dziś, dzisiaj",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "tomorrow": {
+    "pl": "jutro",
+    "es": "mañana",
+    "fr": "demain"
+   },
+   "too": {
+    "pl": "za, zbyt",
+    "es": "demasiado",
+    "fr": "trop"
    },
    "vocabulary": {
     "pl": "słownictwo",
     "es": "vocabulario",
     "fr": "vocabulaire"
+   },
+   "waited": {
+    "pl": "czekać, poczekać",
+    "es": "esperar",
+    "fr": "attendre"
+   },
+   "want": {
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
+   },
+   "was": {
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "whole": {
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
+   },
+   "will": {
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
+   },
+   "wrong": {
+    "pl": "zły, błędny",
+    "es": "equivocado, mal",
+    "fr": "faux, mauvais"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   },
+   "you": {
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    }
   },
   "es": {
+   "a": {
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
+   },
+   "abriera": {
+    "pl": "otwierać, otwierać (okno)",
+    "fr": "ouvrir"
+   },
+   "ahora": {
+    "pl": "teraz, obecnie",
+    "fr": "maintenant, actuellement"
+   },
+   "antes": {
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
+   },
+   "anuncio": {
+    "pl": "reklama, ogłoszenie",
+    "fr": "publicité, annonce"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "botón": {
+    "pl": "przycisk, guzik",
+    "fr": "bouton"
+   },
    "clic": {
-    "pl": "kliknięcie (hacer clic – klikać)",
-    "fr": "clic (hacer clic – cliquer)"
+    "pl": "kliknięcie",
+    "fr": "clic"
    },
    "cuestionario": {
     "pl": "quiz",
     "fr": "quiz"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
+   "demasiado": {
+    "pl": "zbyt, za bardzo",
+    "fr": "trop"
+   },
+   "días": {
+    "pl": "dni",
+    "fr": "jours"
+   },
+   "el": {
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
+   },
    "en": {
-    "pl": "w",
-    "fr": "dans"
+    "pl": "w, na",
+    "fr": "en, dans"
+   },
+   "enlace": {
+    "pl": "link, łącze",
+    "fr": "lien"
+   },
+   "equivocado": {
+    "pl": "błędny, mylny",
+    "fr": "faux, erroné"
+   },
+   "era": {
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
+   },
+   "esperó": {
+    "pl": "czekać, oczekiwać",
+    "fr": "attendre"
+   },
+   "este": {
+    "pl": "ten, ta, to",
+    "fr": "ce, cet, cette"
+   },
+   "estás": {
+    "pl": "być (ty)",
+    "fr": "être (tu)"
+   },
+   "extraño": {
+    "pl": "dziwny, osobliwy",
+    "fr": "étrange, bizarre"
+   },
+   "habríais": {
+    "pl": "(tryb warunkowy)",
+    "fr": "(conditionnel)"
+   },
+   "habían": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hace": {
-    "pl": "robi",
-    "fr": "fait"
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hacer": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "haciendo": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hacía": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hagan": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hago": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "harás": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "haríamos": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hecho": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hemos": {
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
+   },
+   "hicieran": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hizo": {
+    "pl": "klikać (hacer clic)",
+    "fr": "cliquer (hacer clic)"
+   },
+   "hoy": {
+    "pl": "dziś, dzisiaj",
+    "fr": "aujourd'hui"
+   },
+   "hubiera": {
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
+   },
+   "la": {
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
+   },
+   "los": {
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
+   },
+   "mañana": {
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
+   },
+   "mismo": {
+    "pl": "sam, ten sam",
+    "fr": "même"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas, non"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau, nouvelle"
    },
    "para": {
-    "pl": "dla",
+    "pl": "dla, aby, na",
     "fr": "pour"
    },
    "practicar": {
-    "pl": "ćwiczyć",
-    "fr": "s'exercer"
+    "pl": "ćwiczyć, praktykować",
+    "fr": "pratiquer"
+   },
+   "página": {
+    "pl": "strona, strona internetowa",
+    "fr": "page"
+   },
+   "que": {
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "quiero": {
+    "pl": "chcieć, kochać",
+    "fr": "vouloir, aimer"
+   },
+   "real": {
+    "pl": "prawdziwy, rzeczywisty",
+    "fr": "réel, vrai"
+   },
+   "rumbo": {
+    "pl": "kierunek, kurs",
+    "fr": "cap, direction"
+   },
+   "rápido": {
+    "pl": "szybko, szybki",
+    "fr": "vite, rapide"
+   },
+   "se": {
+    "pl": "się (zaimek zwrotny)",
+    "fr": "se"
+   },
+   "si": {
+    "pl": "jeśli, jeżeli",
+    "fr": "si"
+   },
+   "sido": {
+    "pl": "być",
+    "fr": "être"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "todo": {
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
+   },
+   "todos": {
+    "pl": "wszystkie, wszyscy",
+    "fr": "tous, toutes"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
+   "verde": {
+    "pl": "zielony",
+    "fr": "vert"
    },
    "vocabulario": {
     "pl": "słownictwo",
     "fr": "vocabulaire"
+   },
+   "voy": {
+    "pl": "iść, chodzić",
+    "fr": "aller"
+   },
+   "y": {
+    "pl": "i, a",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już, już teraz",
+    "fr": "déjà, maintenant"
    }
   },
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "attendit": {
+    "pl": "czekać, oczekiwać",
+    "es": "esperar"
+   },
+   "aujourd'hui": {
+    "pl": "dzisiaj",
+    "es": "hoy"
+   },
+   "auriez": {
+    "pl": "mieć (warunkowy)",
+    "es": "haber (condicional)"
+   },
+   "avaient": {
+    "pl": "mieć (oni mieli)",
+    "es": "tener (ellos tenían)"
+   },
+   "avait": {
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "tener (auxiliar)"
+   },
+   "avant": {
+    "pl": "przed, zanim",
+    "es": "antes"
+   },
+   "avons": {
+    "pl": "mieć (my)",
+    "es": "haber (nosotros)"
+   },
+   "bizarre": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
+   },
+   "bouton": {
+    "pl": "przycisk, guzik",
+    "es": "botón"
+   },
+   "but": {
+    "pl": "wypić (boire, czas przeszły)",
+    "es": "beber (pretérito de boire)"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era, fue"
+   },
+   "ce": {
+    "pl": "ten, to",
+    "es": "este, esto"
+   },
+   "cette": {
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
+   },
+   "cliqua": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliquais": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "clique": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliquent": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliquer": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliqueras": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliquerions": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "cliqué": {
+    "pl": "klikać",
+    "es": "hacer clic"
+   },
+   "de": {
+    "pl": "od, z (przyimek)",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "déjà": {
+    "pl": "już",
+    "es": "ya"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w, w trakcie (przyimek)",
+    "es": "en"
+   },
+   "es": {
+    "pl": "być (ty)",
+    "es": "ser/estar (tú)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "jours": {
+    "pl": "dni, doby",
+    "es": "días"
+   },
+   "la": {
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
+   },
+   "le": {
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
+   },
+   "les": {
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
+   },
+   "lien": {
+    "pl": "link, łącze",
+    "es": "enlace, vínculo"
+   },
+   "maintenant": {
+    "pl": "teraz",
+    "es": "ahora"
+   },
+   "mauvaise": {
+    "pl": "zła, zły",
+    "es": "mala, malo"
+   },
+   "n'aient": {
+    "pl": "mieć (nie)",
+    "es": "tener (no)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nouveau": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "page": {
+    "pl": "strona",
+    "es": "página"
+   },
+   "pas": {
+    "pl": "kroki, krok",
+    "es": "pasos, paso"
+   },
+   "publicité": {
+    "pl": "reklama",
+    "es": "anuncio, publicidad"
+   },
+   "qu'ils": {
+    "pl": "że oni",
+    "es": "que ellos"
+   },
+   "que": {
+    "pl": "że, który",
+    "es": "que"
+   },
+   "réel": {
+    "pl": "prawdziwy, rzeczywisty",
+    "es": "real, verdadero"
+   },
+   "s'il": {
+    "pl": "jeśli on, jeżeli on",
+    "es": "si él"
+   },
+   "s'ouvre": {
+    "pl": "otwierać się",
+    "es": "abrirse"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "sur": {
+    "pl": "na, o",
+    "es": "sobre, en"
+   },
+   "temps": {
+    "pl": "czas, pogoda",
+    "es": "tiempo"
+   },
+   "tous": {
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
+   },
+   "tout": {
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
+   },
+   "train": {
+    "pl": "pociąg; w trakcie",
+    "es": "tren; en proceso"
+   },
+   "trop": {
+    "pl": "za bardzo, zbyt",
+    "es": "demasiado, muy"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
+   },
+   "une": {
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
+   },
+   "vais": {
+    "pl": "iść, jechać (ja idę)",
+    "es": "ir (yo voy)"
+   },
+   "vert": {
+    "pl": "zielony",
+    "es": "verde"
+   },
+   "veux": {
+    "pl": "chcieć",
+    "es": "querer"
+   },
+   "vite": {
+    "pl": "szybko, prędko",
+    "es": "rápido, deprisa"
+   },
+   "vous": {
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
+   },
+   "étrange": {
+    "pl": "dziwny, osobliwy",
+    "es": "extraño"
+   },
+   "été": {
+    "pl": "być (imiesłów), lato",
+    "es": "ser/estar (participio), verano"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -535,14 +1405,78 @@
    "am clicking": "en/tts/0b765b945d34.m4a",
    "are clicking": "en/tts/c793c5af8c86.m4a",
    "is clicking": "en/tts/8b6a822ad577.m4a",
+   "They had clicked on the link before the page opened.": "en/tts/fbeca4675bfb.m4a",
+   "She clicked on a strange link and waited.": "en/tts/4ee5ef9c75c5.m4a",
+   "Yesterday I was clicking idly on the window the whole time.": "en/tts/ef93e4dfb25e.m4a",
+   "Yesterday he clicked on the wrong advert.": "en/tts/82ae69872347.m4a",
+   "We have already clicked on this link today.": "en/tts/4138a9e87ec5.m4a",
+   "I click on this link every day.": "en/tts/56a4fbd92c32.m4a",
+   "You are clicking too fast right now.": "en/tts/1879e3b38fd7.m4a",
+   "I am going to click on this button now.": "en/tts/149eaaa6b79c.m4a",
+   "Tomorrow you will click on the new link.": "en/tts/71c43c71e798.m4a",
+   "We would click on this advert.": "en/tts/34edb3e9dff5.m4a",
+   "You would have clicked on the link if it had been real.": "en/tts/fe20e66dd9de.m4a",
+   "I want them to click on the green button.": "en/tts/cc8540812103.m4a",
+   "It was strange that they did not click on the link.": "en/tts/c3155e3fcc63.m4a",
    "She clicks on a vocabulary quiz to practise.": "en/tts/6d55fe79a34e.m4a",
+   "advert": "en/tts/6efaf3426440.m4a",
+   "clicking": "en/tts/3eb972f99565.m4a",
+   "idly": "en/tts/3238a01cf8c1.m4a",
+   "link": "en/tts/75d517e95516.m4a",
    "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "am": "en/tts/0404d55093fd.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "been": "en/tts/1cebdbb00bda.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "button": "en/tts/b96a27527420.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "did": "en/tts/2a9658bb90b5.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "fast": "en/tts/6bef0d3d2496.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "green": "en/tts/b0d61d051ddd.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
    "on": "en/tts/58b9801000b3.m4a",
+   "opened": "en/tts/c5d1ff1691a5.m4a",
+   "page": "en/tts/f51e7a1de243.m4a",
    "practise": "en/tts/5c12f5f03ff0.m4a",
    "quiz": "en/tts/a7354bd81d96.m4a",
+   "real": "en/tts/337c68d836dc.m4a",
+   "right": "en/tts/e4f9d1fa45d5.m4a",
    "she": "en/tts/ba88166c0592.m4a",
+   "strange": "en/tts/048fc67d24c3.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
-   "vocabulary": "en/tts/7bb5112a42be.m4a"
+   "today": "en/tts/395d37117a81.m4a",
+   "tomorrow": "en/tts/a76f05f2fa53.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "vocabulary": "en/tts/7bb5112a42be.m4a",
+   "waited": "en/tts/1a508931ec4b.m4a",
+   "want": "en/tts/cddae722e7f2.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "whole": "en/tts/e79270787e40.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "window": "en/tts/40a8346d19c8.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "wrong": "en/tts/1591924326d7.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "hacer clic": "es/tts/a82cf5edfb35.m4a",
@@ -612,16 +1546,85 @@
    "hiciéramos clic": "es/tts/ec46300af0f0.m4a",
    "hicierais clic": "es/tts/dbfe26d667f8.m4a",
    "hicieran clic": "es/tts/04fb81115352.m4a",
+   "Ya habían hecho clic en el enlace antes de que se abriera la página.": "es/tts/06372646cb0f.m4a",
+   "Hizo clic en un enlace extraño y esperó.": "es/tts/8dc736cdc71d.m4a",
+   "Ayer hacía clic sin rumbo en la ventana todo el tiempo.": "es/tts/4d851ff1afc7.m4a",
+   "Ayer hizo clic en un anuncio equivocado.": "es/tts/cb3cea653bc6.m4a",
+   "Hoy ya hemos hecho clic en este enlace.": "es/tts/05fb6b5dc912.m4a",
+   "Hago clic en este enlace todos los días.": "es/tts/f329b5356b62.m4a",
+   "Estás haciendo clic demasiado rápido ahora mismo.": "es/tts/691de9e3ea41.m4a",
+   "Voy a hacer clic en este botón ahora.": "es/tts/374fc28232ac.m4a",
+   "Mañana harás clic en el enlace nuevo.": "es/tts/ccd1621974ea.m4a",
+   "Haríamos clic en este anuncio.": "es/tts/791cb6c3c18f.m4a",
+   "Habríais hecho clic en el enlace si hubiera sido real.": "es/tts/4764db838834.m4a",
+   "Quiero que hagan clic en el botón verde.": "es/tts/b3ee752a42e8.m4a",
+   "Era extraño que no hicieran clic en el enlace.": "es/tts/01b0fe47e066.m4a",
    "Hace clic en un cuestionario de vocabulario para practicar.": "es/tts/1ae98e80aaeb.m4a",
+   "anuncio": "es/tts/e559d92bef87.m4a",
    "clic": "es/tts/37eb359bb388.m4a",
    "cuestionario": "es/tts/3cb58089323e.m4a",
+   "enlace": "es/tts/0f0bef815668.m4a",
+   "rumbo": "es/tts/8103af49b719.m4a",
+   "verde": "es/tts/ca754d69fcfe.m4a",
    "vocabulario": "es/tts/c23e9c073685.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abriera": "es/tts/9d81dc2656f8.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "botón": "es/tts/9e940b2f4838.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
+   "demasiado": "es/tts/038147ca23ae.m4a",
+   "días": "es/tts/a0c8003bbfa0.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
    "en": "es/tts/d1aea7899263.m4a",
+   "equivocado": "es/tts/aa8c4f154ca9.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esperó": "es/tts/5b7dafc8c451.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "estás": "es/tts/da97c354ab6c.m4a",
+   "extraño": "es/tts/fc3f3cc2121d.m4a",
+   "habríais": "es/tts/2fb7ba4d9df7.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
    "hace": "es/tts/c39b7f85e49f.m4a",
+   "hacer": "es/tts/1cdab88fd962.m4a",
+   "haciendo": "es/tts/1d0624ba4955.m4a",
+   "hacía": "es/tts/55783b444b21.m4a",
+   "hagan": "es/tts/c177bc688c5e.m4a",
+   "hago": "es/tts/2ba9aeb153e1.m4a",
+   "harás": "es/tts/52ab9742fc6d.m4a",
+   "haríamos": "es/tts/ceca378ad2ff.m4a",
+   "hecho": "es/tts/a10d219b868a.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hicieran": "es/tts/77ce344a12ed.m4a",
+   "hizo": "es/tts/923e2a34d91d.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
    "para": "es/tts/95891f770908.m4a",
    "practicar": "es/tts/1e2ee43fbe63.m4a",
-   "un": "es/tts/fc4940493590.m4a"
+   "página": "es/tts/8fad2d7706cd.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quiero": "es/tts/699169862326.m4a",
+   "real": "es/tts/56ea65372304.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sido": "es/tts/04597b44ec12.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a",
+   "voy": "es/tts/b07aea63923c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "cliquer": "fr/tts/7ccb21e13fe6.m4a",
@@ -685,7 +1688,82 @@
    "ait cliqué": "fr/tts/b9eecf538352.m4a",
    "ayons cliqué": "fr/tts/9874ef68dfe0.m4a",
    "ayez cliqué": "fr/tts/d833652e9738.m4a",
-   "aient cliqué": "fr/tts/14cac1389ed6.m4a"
+   "aient cliqué": "fr/tts/14cac1389ed6.m4a",
+   "Ils avaient cliqué sur le lien avant que la page s'ouvre.": "fr/tts/a527c8cce082.m4a",
+   "Elle cliqua sur un lien étrange et attendit.": "fr/tts/33d359801156.m4a",
+   "Hier je cliquais sans but sur la fenêtre tout le temps.": "fr/tts/3e1308fd0434.m4a",
+   "Hier il a cliqué sur une mauvaise publicité.": "fr/tts/0556c5b20d43.m4a",
+   "Nous avons déjà cliqué sur ce lien aujourd'hui.": "fr/tts/c64340c5dbb0.m4a",
+   "Je clique sur ce lien tous les jours.": "fr/tts/b15cd3395d5a.m4a",
+   "Tu es en train de cliquer trop vite.": "fr/tts/e14c3a3d1477.m4a",
+   "Je vais cliquer sur ce bouton maintenant.": "fr/tts/caf4231aefb0.m4a",
+   "Demain tu cliqueras sur le nouveau lien.": "fr/tts/f2125f3a7517.m4a",
+   "Nous cliquerions sur cette publicité.": "fr/tts/188005dc3190.m4a",
+   "Vous auriez cliqué sur le lien s'il avait été réel.": "fr/tts/b0f01021ab4a.m4a",
+   "Je veux qu'ils cliquent sur le bouton vert.": "fr/tts/3db4fa98a810.m4a",
+   "C'était bizarre qu'ils n'aient pas cliqué sur le lien.": "fr/tts/b5d117ac1ac9.m4a",
+   "cliqué": "fr/tts/012d37c459e8.m4a",
+   "lien": "fr/tts/bfbc63497191.m4a",
+   "publicité": "fr/tts/ed18d2a3fa31.m4a",
+   "réel": "fr/tts/2ed9ead23e98.m4a",
+   "s'ouvre": "fr/tts/463652f18f7c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "attendit": "fr/tts/395a1a864eca.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "auriez": "fr/tts/552730bb3984.m4a",
+   "avaient": "fr/tts/2fd4220a6ba8.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "bouton": "fr/tts/61cd6bc396b7.m4a",
+   "but": "fr/tts/02430c591179.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "déjà": "fr/tts/73f593d74e4f.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "es": "fr/tts/79fc4b0ceda0.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "jours": "fr/tts/a04d8816fd4c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "maintenant": "fr/tts/2b4b98226033.m4a",
+   "mauvaise": "fr/tts/9277d1be3bf4.m4a",
+   "n'aient": "fr/tts/0e0153b2a6e1.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "page": "fr/tts/7fed421b119f.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "qu'ils": "fr/tts/378f479e42b3.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "temps": "fr/tts/87d650df85b7.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "trop": "fr/tts/8f88ce89ff9c.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vais": "fr/tts/43b14e02b2f8.m4a",
+   "vert": "fr/tts/cf63b13bdf9b.m4a",
+   "veux": "fr/tts/bec82da4ba3f.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "étrange": "fr/tts/27b06314e861.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a"
   }
  }
 }

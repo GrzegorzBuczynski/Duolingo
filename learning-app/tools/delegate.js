@@ -11,11 +11,11 @@ const PYTHON = process.env.PYTHON || 'python'
 
 /**
  * workDir - katalog wzgledem ROOT; prompts - katalog z poleceniami (<rodzaj>.txt = pelna instrukcja systemowa);
- * reasoning - poziom "myslenia" modelu. options.parallel mozna zmieniac miedzy partiami.
+ * temperature - brak = wg konfiguracji narzedzia; reasoning - poziom "myslenia" modelu. options.parallel i options.reasoning mozna zmieniac miedzy partiami.
  */
-function createSender({ workDir, prompts, reasoning }) {
+function createSender({ workDir, prompts, reasoning, temperature }) {
   const usage = { calls: 0, tokensIn: 0, tokensOut: 0, cost: 0 }
-  const options = { parallel: 8 }
+  const options = { parallel: 8, reasoning }
 
   /** Wysyla zlecenia [{ name, task }] rownolegle; zwraca Map name -> odpowiedz (bez nieudanych). */
   function send(kind, jobs) {
@@ -24,7 +24,7 @@ function createSender({ workDir, prompts, reasoning }) {
     fs.mkdirSync(path.join(ROOT, outDir), { recursive: true })
     const jobsFile = path.join(ROOT, outDir, 'jobs.json')
     const system = fs.readFileSync(path.join(prompts, `${kind}.txt`), 'utf8')
-    const batch = { outDir, parallel: options.parallel, reasoning, jobs: jobs.map((j) => ({ ...j, system })) }
+    const batch = { outDir, parallel: options.parallel, reasoning: options.reasoning, temperature, jobs: jobs.map((j) => ({ ...j, system })) }
     fs.writeFileSync(jobsFile, JSON.stringify(batch), 'utf8')
     const res = spawnSync(PYTHON, [path.join(__dirname, 'delegate_batch.py'), jobsFile],
       { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, env: { ...process.env, PYTHONIOENCODING: 'utf-8' } })

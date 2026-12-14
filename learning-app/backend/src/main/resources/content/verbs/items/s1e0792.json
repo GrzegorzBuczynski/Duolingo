@@ -464,6 +464,12 @@
    "es": "¿Vendrás a la clase mañana?",
    "fr": "Est-ce que tu viendras au cours demain ?"
   },
+  "COND": {
+   "pl": "Czy przyszedłbyś na moje urodziny?",
+   "en": "Would you come to my birthday party?",
+   "es": "¿Vendrías a mi fiesta de cumpleaños?",
+   "fr": "Viendrais-tu à ma fête d'anniversaire ?"
+  },
   "COND2": {
    "pl": "Przyszedłbym wcześniej, gdybym wiedział.",
    "en": "I would have come earlier if I had known.",
@@ -569,6 +575,13 @@
    ]
   },
   "es": {
+   "PQP": [
+    {
+     "es": "El cotilleo había venido de un socio celoso cuya empresa había fracasado.",
+     "pl": "Plotka pochodziła od zazdrosnego wspólnika, którego firma upadła.",
+     "fr": "La rumeur venait d'un associé jaloux dont l'entreprise avait fait faillite."
+    }
+   ],
    "IMPF": [
     {
      "es": "Durante la comida, les contó que él venía de Lyon.",
@@ -597,6 +610,11 @@
      "en": "Then I came to a big castle.",
      "es": "Entonces vine a un gran castillo.",
      "fr": "Alors je vins à un grand château."
+    },
+    {
+     "es": "Toda la familia vino a su casa.",
+     "pl": "Cała rodzina przyjechała do jej domu.",
+     "fr": "Toute la famille est venue chez elle."
     },
     {
      "es": "El hecho es que todo el barrio vino a ver sus fotos.",
@@ -720,9 +738,9 @@
  "glossary": {
   "en": {
    "a": {
-    "pl": "nieokreślony rodzajnik",
-    "es": "artículo indefinido",
-    "fr": "article indéfini"
+    "pl": "jakiś, pewien (przedimek)",
+    "es": "un, una",
+    "fr": "un, une"
    },
    "airport": {
     "pl": "lotnisko",
@@ -735,39 +753,39 @@
     "fr": "toujours"
    },
    "am": {
-    "pl": "jestem",
-    "es": "estoy",
-    "fr": "suis"
+    "pl": "być (ja)",
+    "es": "ser, estar (yo)",
+    "fr": "être (je)"
    },
    "are": {
-    "pl": "są",
-    "es": "son",
-    "fr": "sont"
+    "pl": "być (są)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "area": {
-    "pl": "teren",
-    "es": "zona",
-    "fr": "zone"
+    "pl": "obszar, okolica",
+    "es": "zona, área",
+    "fr": "région, zone"
    },
    "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar",
+    "fr": "arriver"
    },
    "at": {
-    "pl": "na",
-    "es": "en",
-    "fr": "à"
+    "pl": "w, przy, o (godz.)",
+    "es": "en, a",
+    "fr": "à, au"
    },
    "because": {
-    "pl": "ponieważ",
+    "pl": "ponieważ, bo",
     "es": "porque",
     "fr": "parce que"
    },
    "before": {
-    "pl": "przed",
-    "es": "antes de",
-    "fr": "avant"
+    "pl": "przed, zanim",
+    "es": "antes (de), antes de que",
+    "fr": "avant, avant que"
    },
    "bernard": {
     "pl": "Bernard (imię)",
@@ -775,14 +793,19 @@
     "fr": "Bernard (prénom)"
    },
    "big": {
-    "pl": "duży",
+    "pl": "duży, wielki",
     "es": "grande",
-    "fr": "grand"
+    "fr": "grand, gros"
+   },
+   "birthday": {
+    "pl": "urodziny",
+    "es": "cumpleaños",
+    "fr": "anniversaire"
    },
    "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
+    "pl": "przychodzić",
+    "es": "venir",
+    "fr": "venir"
    },
    "castle": {
     "pl": "zamek",
@@ -790,24 +813,24 @@
     "fr": "château"
    },
    "come": {
-    "pl": "przyjechać",
+    "pl": "przychodzić",
     "es": "venir",
     "fr": "venir"
    },
    "comes": {
-    "pl": "przychodzi",
-    "es": "viene",
-    "fr": "vient"
+    "pl": "przychodzić",
+    "es": "venir",
+    "fr": "venir"
    },
    "coming": {
-    "pl": "zbliżają się (was coming)",
-    "es": "se acercaba (was coming)",
-    "fr": "approche"
+    "pl": "przychodzić",
+    "es": "venir",
+    "fr": "venir"
    },
    "company": {
-    "pl": "firma",
-    "es": "empresa",
-    "fr": "entreprise"
+    "pl": "firma, spółka, towarzystwo",
+    "es": "empresa, compañía",
+    "fr": "entreprise, société"
    },
    "diego": {
     "pl": "Diego (imię)",
@@ -815,24 +838,24 @@
     "fr": "Diego (prénom)"
    },
    "earlier": {
-    "pl": "wcześniej",
-    "es": "antes",
-    "fr": "plus tôt"
+    "pl": "wcześniej, wcześniej (przym.)",
+    "es": "antes, más temprano",
+    "fr": "plus tôt, plus tôt (avant)"
    },
    "early": {
-    "pl": "wcześnie",
+    "pl": "wcześnie, rano",
     "es": "temprano",
     "fr": "tôt"
    },
    "evening": {
     "pl": "wieczór",
-    "es": "tarde",
+    "es": "tarde, noche",
     "fr": "soir"
    },
    "failed": {
-    "pl": "zakończyła się fiaskiem",
-    "es": "fracasó",
-    "fr": "échouait"
+    "pl": "nie udać się, zawieść",
+    "es": "fallar, fracasar",
+    "fr": "échouer, rater"
    },
    "family": {
     "pl": "rodzina",
@@ -840,14 +863,14 @@
     "fr": "famille"
    },
    "family's": {
-    "pl": "rodziny",
+    "pl": "rodziny (dopełniacz)",
     "es": "de la familia",
     "fr": "de la famille"
    },
    "finally": {
-    "pl": "w końcu",
-    "es": "por fin",
-    "fr": "enfin"
+    "pl": "w końcu, nareszcie",
+    "es": "finalmente, por fin",
+    "fr": "enfin, finalement"
    },
    "flood": {
     "pl": "powódź",
@@ -855,44 +878,44 @@
     "fr": "inondation"
    },
    "for": {
-    "pl": "dla",
-    "es": "para",
+    "pl": "dla, na",
+    "es": "para, por",
     "fr": "pour"
    },
    "friends": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "es": "amigos",
     "fr": "amis"
    },
    "from": {
-    "pl": "z",
-    "es": "de",
-    "fr": "de"
+    "pl": "od, z",
+    "es": "de, desde",
+    "fr": "de, depuis"
    },
    "glad": {
-    "pl": "zadowolony",
-    "es": "contento",
-    "fr": "content"
+    "pl": "zadowolony, rad",
+    "es": "contento, alegre",
+    "fr": "content, heureux"
    },
    "going": {
-    "pl": "zamierza (is going to)",
-    "es": "va a (is going to)",
-    "fr": "going to – avoir l'intention de"
+    "pl": "iść, zamierzać",
+    "es": "ir, ir a (futuro)",
+    "fr": "aller, aller (futur)"
    },
    "had": {
-    "pl": "miał",
-    "es": "tenía",
-    "fr": "avait"
+    "pl": "mieć (czas. zaprzeszły)",
+    "es": "haber (pret. pluscuam.)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "has": {
-    "pl": "ma",
-    "es": "tiene",
-    "fr": "a"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)",
+    "fr": "avoir (auxiliaire)"
    },
    "have": {
-    "pl": "mieć",
-    "es": "tener",
-    "fr": "avoir"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (tiempo compuesto)",
+    "fr": "avoir (temps composé)"
    },
    "he": {
     "pl": "on",
@@ -901,23 +924,23 @@
    },
    "her": {
     "pl": "jej",
-    "es": "su",
-    "fr": "son, sa, ses"
+    "es": "su, le",
+    "fr": "son, sa, lui"
    },
    "here": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "es": "aquí",
     "fr": "ici"
    },
    "himself": {
-    "pl": "siebie",
-    "es": "se (a sí mismo)",
+    "pl": "sam, sobą",
+    "es": "él mismo, sí mismo",
     "fr": "lui-même"
    },
    "home": {
-    "pl": "do domu",
-    "es": "a casa",
-    "fr": "maison"
+    "pl": "dom, do domu",
+    "es": "casa, a casa",
+    "fr": "maison, à la maison"
    },
    "house": {
     "pl": "dom",
@@ -926,8 +949,8 @@
    },
    "hungry": {
     "pl": "głodny",
-    "es": "hambriento",
-    "fr": "affamé"
+    "es": "hambriento, con hambre",
+    "fr": "affamé, avoir faim"
    },
    "i": {
     "pl": "ja",
@@ -935,29 +958,29 @@
     "fr": "je"
    },
    "if": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "es": "si",
     "fr": "si"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante",
     "fr": "important"
    },
    "in": {
-    "pl": "w",
-    "es": "en",
-    "fr": "dans"
+    "pl": "w, do",
+    "es": "en, dentro de",
+    "fr": "dans, en"
    },
    "into": {
-    "pl": "do",
-    "es": "en",
+    "pl": "w, do (wewnątrz)",
+    "es": "en, dentro de",
     "fr": "dans"
    },
    "it": {
     "pl": "to",
-    "es": "lo",
-    "fr": "il (impersonnel)"
+    "es": "lo, eso",
+    "fr": "le, ça"
    },
    "jealous": {
     "pl": "zazdrosnego",
@@ -970,34 +993,44 @@
     "fr": "Juan (prénom)"
    },
    "known": {
-    "pl": "znany",
-    "es": "conocido",
-    "fr": "connu"
+    "pl": "wiedzieć, znać",
+    "es": "saber, conocer",
+    "fr": "savoir, connaître"
    },
    "last": {
-    "pl": "zeszły",
-    "es": "pasado",
-    "fr": "dernier"
+    "pl": "ostatni, zeszły",
+    "es": "pasado, último",
+    "fr": "dernier, passé"
    },
    "late": {
-    "pl": "późno",
+    "pl": "późno, spóźniony",
     "es": "tarde",
-    "fr": "tard"
+    "fr": "tard, en retard"
    },
    "lesson": {
     "pl": "lekcja",
-    "es": "lección",
-    "fr": "leçon"
+    "es": "lección, clase",
+    "fr": "leçon, cours"
    },
    "magazine": {
     "pl": "czasopismo, magazyn",
     "es": "revista",
-    "fr": "revue, magazine"
+    "fr": "magazine, revue"
+   },
+   "mondays": {
+    "pl": "poniedziałki",
+    "es": "los lunes",
+    "fr": "les lundis"
    },
    "mrs": {
     "pl": "pani (tytuł)",
     "es": "señora (Mrs.)",
     "fr": "Madame (Mme)"
+   },
+   "my": {
+    "pl": "mój, moja",
+    "es": "mi",
+    "fr": "mon, ma"
    },
    "night": {
     "pl": "noc",
@@ -1010,43 +1043,43 @@
     "fr": "neuf"
    },
    "of": {
-    "pl": "o",
+    "pl": "od, z (przyimek)",
     "es": "de",
     "fr": "de"
    },
    "on": {
-    "pl": "na",
-    "es": "en",
-    "fr": "sur"
+    "pl": "na, w (dniu)",
+    "es": "en, el (día)",
+    "fr": "sur, le (jour)"
    },
    "one": {
-    "pl": "pewnego",
-    "es": "un",
-    "fr": "un"
+    "pl": "jeden",
+    "es": "uno, una",
+    "fr": "un, une"
    },
    "onto": {
-    "pl": "na",
-    "es": "sobre",
+    "pl": "na (ruch na powierzchnię)",
+    "es": "sobre, en",
     "fr": "sur"
    },
    "our": {
-    "pl": "nasze",
-    "es": "nuestro",
-    "fr": "notre"
+    "pl": "nasz, nasze",
+    "es": "nuestro, nuestra",
+    "fr": "notre, nos"
    },
    "partner": {
-    "pl": "partner, kolega",
-    "es": "compañero",
-    "fr": "camarade"
+    "pl": "partner, wspólnik",
+    "es": "socio, pareja",
+    "fr": "partenaire, associé"
    },
    "party": {
-    "pl": "impreza",
+    "pl": "impreza, przyjęcie",
     "es": "fiesta",
-    "fr": "fête"
+    "fr": "fête, soirée"
    },
    "picnic": {
     "pl": "piknik",
-    "es": "picnic",
+    "es": "picnic, excursión",
     "fr": "pique-nique"
    },
    "pierre": {
@@ -1055,14 +1088,14 @@
     "fr": "Pierre (prénom)"
    },
    "place": {
-    "pl": "miejsce",
-    "es": "lugar",
-    "fr": "endroit"
+    "pl": "miejsce, dom",
+    "es": "lugar, casa",
+    "fr": "endroit, chez"
    },
    "practice": {
-    "pl": "praktyka",
+    "pl": "praktyka, ćwiczenie",
     "es": "práctica",
-    "fr": "la pratique"
+    "fr": "pratique"
    },
    "reunion": {
     "pl": "spotkanie (po latach)",
@@ -1070,7 +1103,7 @@
     "fr": "retrouvailles"
    },
    "rumour": {
-    "pl": "plotka",
+    "pl": "pogłoska, plotka",
     "es": "rumor",
     "fr": "rumeur"
    },
@@ -1085,9 +1118,9 @@
     "fr": "elle"
    },
    "singer": {
-    "pl": "piosenkarz",
+    "pl": "piosenkarz, piosenkarka",
     "es": "cantante",
-    "fr": "le chanteur"
+    "fr": "chanteur, chanteuse"
    },
    "six": {
     "pl": "sześć",
@@ -1095,69 +1128,69 @@
     "fr": "six"
    },
    "soon": {
-    "pl": "wkrótce",
-    "es": "pronto",
-    "fr": "bientôt"
+    "pl": "wcześnie, wkrótce",
+    "es": "pronto, temprano",
+    "fr": "bientôt, tôt"
    },
    "spring": {
-    "pl": "wiosna",
-    "es": "primavera",
-    "fr": "printemps"
+    "pl": "wiosna, źródło",
+    "es": "primavera, manantial",
+    "fr": "printemps, source"
    },
    "stage": {
-    "pl": "scena",
-    "es": "escenario",
-    "fr": "scène"
+    "pl": "scena, estrada; etap",
+    "es": "escenario; etapa",
+    "fr": "scène; étape"
    },
    "teacher": {
-    "pl": "nauczycielka",
-    "es": "profesora",
-    "fr": "professeur"
+    "pl": "nauczyciel, nauczycielka",
+    "es": "profesor, maestro",
+    "fr": "professeur, maître"
    },
    "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
+    "pl": "że, tamten",
+    "es": "que, ese",
+    "fr": "que, ce"
    },
    "the": {
-    "pl": "rodzajnik określony",
-    "es": "artículo definido",
-    "fr": "article défini"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la",
+    "fr": "le, la"
    },
    "then": {
-    "pl": "potem",
+    "pl": "wtedy",
     "es": "entonces",
     "fr": "alors"
    },
    "they": {
-    "pl": "oni",
-    "es": "ellos",
-    "fr": "ils"
+    "pl": "oni, one",
+    "es": "ellos, ellas",
+    "fr": "ils, elles"
    },
    "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
+    "pl": "to, ten",
+    "es": "esto, este",
+    "fr": "ce, ceci"
    },
    "time": {
-    "pl": "czas",
-    "es": "tiempo",
-    "fr": "temps"
+    "pl": "czas, raz",
+    "es": "tiempo, vez",
+    "fr": "temps, fois"
    },
    "to": {
-    "pl": "do",
-    "es": "a",
-    "fr": "à"
+    "pl": "do, aby (bezokolicznik)",
+    "es": "a, para",
+    "fr": "à, pour"
    },
    "today": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "es": "hoy",
     "fr": "aujourd'hui"
    },
    "told": {
-    "pl": "powiedział",
-    "es": "dijo",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć",
+    "es": "decir",
+    "fr": "dire"
    },
    "tomorrow": {
     "pl": "jutro",
@@ -1165,14 +1198,14 @@
     "fr": "demain"
    },
    "trust": {
-    "pl": "zaufanie",
-    "es": "confianza",
-    "fr": "confiance"
+    "pl": "ufać, zaufać",
+    "es": "confiar",
+    "fr": "faire confiance, croire"
    },
    "understands": {
-    "pl": "rozumie",
-    "es": "comprende",
-    "fr": "comprend"
+    "pl": "rozumieć",
+    "es": "entender",
+    "fr": "comprendre"
    },
    "very": {
     "pl": "bardzo",
@@ -1185,14 +1218,14 @@
     "fr": "attendre"
    },
    "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
+    "pl": "chcieć, chcieć kogoś/coś",
+    "es": "querer",
+    "fr": "vouloir"
    },
    "was": {
-    "pl": "był",
-    "es": "era",
-    "fr": "était"
+    "pl": "być (czas. przeszły)",
+    "es": "ser, estar (pret.)",
+    "fr": "être (imparfait)"
    },
    "we": {
     "pl": "my",
@@ -1200,14 +1233,14 @@
     "fr": "nous"
    },
    "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
+    "pl": "być (byłeś/byliście)",
+    "es": "ser, estar",
+    "fr": "être"
    },
    "whole": {
-    "pl": "cały",
-    "es": "toda",
-    "fr": "toute"
+    "pl": "cały, cały (w całości)",
+    "es": "todo, entero",
+    "fr": "tout, entier"
    },
    "whose": {
     "pl": "którego",
@@ -1215,24 +1248,24 @@
     "fr": "dont"
    },
    "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
+    "pl": "(czas przyszły)",
+    "es": "(futuro)",
+    "fr": "(futur)"
    },
    "with": {
-    "pl": "z",
+    "pl": "z, przy użyciu",
     "es": "con",
     "fr": "avec"
    },
    "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
+    "pl": "(tryb warunkowy)",
+    "es": "(condicional)",
+    "fr": "(conditionnel)"
    },
    "year": {
     "pl": "rok",
     "es": "año",
-    "fr": "année"
+    "fr": "an, année"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -1240,39 +1273,39 @@
     "fr": "hier"
    },
    "you": {
-    "pl": "ty",
-    "es": "tú",
-    "fr": "tu"
+    "pl": "ty, wy",
+    "es": "tú, ustedes",
+    "fr": "tu, vous"
    },
    "young": {
-    "pl": "młody",
+    "pl": "młody, młoda",
     "es": "joven",
     "fr": "jeune"
    }
   },
   "es": {
    "a": {
-    "pl": "do",
-    "fr": "à"
+    "pl": "do, na (przyimek)",
+    "fr": "à (préposition)"
    },
    "al": {
-    "pl": "do (a + el)",
-    "fr": "au (à + le)"
+    "pl": "do, na (a + el)",
+    "fr": "au, à la (à + le)"
    },
    "allí": {
     "pl": "tam",
-    "fr": "là"
+    "fr": "là, là-bas"
    },
    "amigos": {
-    "pl": "przyjaciele",
+    "pl": "przyjaciele, znajomi",
     "fr": "amis"
    },
    "antes": {
-    "pl": "przed",
-    "fr": "avant"
+    "pl": "wcześniej, przedtem",
+    "fr": "avant, auparavant"
    },
    "aquí": {
-    "pl": "tu",
+    "pl": "tu, tutaj",
     "fr": "ici"
    },
    "ayer": {
@@ -1285,15 +1318,15 @@
    },
    "año": {
     "pl": "rok",
-    "fr": "année"
+    "fr": "an, année"
    },
    "barrio": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, osiedle",
     "fr": "quartier"
    },
    "caja": {
-    "pl": "pudełko",
-    "fr": "boîte"
+    "pl": "pudełko, skrzynka",
+    "fr": "boîte, caisse"
    },
    "camarero": {
     "pl": "kelner",
@@ -1307,16 +1340,20 @@
     "pl": "zamek",
     "fr": "château"
    },
+   "celoso": {
+    "pl": "zazdrosny",
+    "fr": "jaloux"
+   },
    "clase": {
-    "pl": "klasa",
-    "fr": "classe"
+    "pl": "klasa, lekcja",
+    "fr": "classe, cours"
    },
    "comida": {
-    "pl": "jedzenie",
-    "fr": "nourriture"
+    "pl": "jedzenie, posiłek",
+    "fr": "nourriture, repas"
    },
    "como": {
-    "pl": "jak",
+    "pl": "jak, jako",
     "fr": "comme"
    },
    "comprende": {
@@ -1324,143 +1361,171 @@
     "fr": "comprend"
    },
    "con": {
-    "pl": "z",
+    "pl": "z, ze",
     "fr": "avec"
    },
    "confianza": {
-    "pl": "zaufanie",
+    "pl": "zaufanie, pewność siebie",
     "fr": "confiance"
    },
    "conocido": {
-    "pl": "znany",
-    "fr": "connu"
+    "pl": "poznać, znać",
+    "fr": "connaître, faire connaissance"
    },
    "contento": {
-    "pl": "zadowolony",
-    "fr": "content"
+    "pl": "zadowolony, szczęśliwy",
+    "fr": "content, heureux"
    },
    "contó": {
-    "pl": "opowiedział",
-    "fr": "a raconté"
+    "pl": "liczyć, opowiadać",
+    "fr": "compter, raconter"
+   },
+   "cotilleo": {
+    "pl": "plotka",
+    "fr": "ragot"
+   },
+   "cumpleaños": {
+    "pl": "urodziny",
+    "fr": "anniversaire"
+   },
+   "cuya": {
+    "pl": "którego",
+    "fr": "dont"
    },
    "de": {
-    "pl": "z",
+    "pl": "od, z, o",
     "fr": "de"
    },
    "del": {
-    "pl": "z (de + el)",
-    "fr": "du (de + el)"
+    "pl": "od, z (de + el)",
+    "fr": "du, de la (de + le)"
    },
    "dijo": {
-    "pl": "powiedział",
-    "fr": "a dit"
+    "pl": "mówić, powiedzieć (on/ona)",
+    "fr": "dire (il/elle)"
    },
    "durante": {
-    "pl": "podczas",
-    "fr": "pendant"
+    "pl": "przez, podczas",
+    "fr": "pendant, durant"
    },
    "dónde": {
     "pl": "gdzie",
     "fr": "où"
    },
    "el": {
-    "pl": "rodzajnik męski",
-    "fr": "article masculin"
+    "pl": "ten, ta (przedimek określony)",
+    "fr": "le, la (article défini)"
    },
    "ellos": {
     "pl": "oni",
-    "fr": "eux"
+    "fr": "ils, eux"
+   },
+   "empresa": {
+    "pl": "firma, przedsiębiorstwo",
+    "fr": "entreprise"
    },
    "entonces": {
     "pl": "wtedy",
-    "fr": "alors"
+    "fr": "alors, à l'époque"
    },
    "era": {
-    "pl": "był",
-    "fr": "était"
+    "pl": "być (forma przeszła)",
+    "fr": "être (imparfait)"
    },
    "es": {
-    "pl": "jest",
-    "fr": "est"
+    "pl": "być",
+    "fr": "être"
    },
    "escuela": {
     "pl": "szkoła",
     "fr": "école"
    },
    "espera": {
-    "pl": "czeka",
-    "fr": "attend"
+    "pl": "czekać",
+    "fr": "attendre"
    },
    "esperaba": {
-    "pl": "czekała",
-    "fr": "attendait"
+    "pl": "oczekiwać, spodziewać się",
+    "fr": "attendre, s'attendre à"
    },
    "esta": {
     "pl": "ta",
-    "fr": "cette"
+    "fr": "celle-ci, cette"
    },
    "estoy": {
-    "pl": "jestem (z estar)",
-    "fr": "je suis (avec estar)"
+    "pl": "być, znajdować się",
+    "fr": "être"
    },
    "extraño": {
-    "pl": "dziwny",
-    "fr": "étrange"
+    "pl": "dziwny, osobliwy",
+    "fr": "étrange, bizarre"
    },
    "familia": {
     "pl": "rodzina",
     "fr": "famille"
    },
+   "fiesta": {
+    "pl": "impreza, przyjęcie, święto",
+    "fr": "fête"
+   },
    "finalmente": {
-    "pl": "w końcu",
-    "fr": "finalement"
+    "pl": "w końcu, ostatecznie",
+    "fr": "finalement, enfin"
    },
    "fondo": {
-    "pl": "dno",
+    "pl": "dno, spód",
     "fr": "fond"
    },
    "fotos": {
-    "pl": "zdjęcia",
+    "pl": "zdjęcia, fotki",
     "fr": "photos"
    },
+   "fracasado": {
+    "pl": "nieudany, przegrany",
+    "fr": "échoué, raté"
+   },
    "gerente": {
-    "pl": "kierownik",
-    "fr": "gérant"
+    "pl": "kierownik, menedżer",
+    "fr": "gérant, directeur"
    },
    "gran": {
-    "pl": "wielki",
+    "pl": "wielki, duży",
     "fr": "grand"
    },
    "ha": {
-    "pl": "ma (czasownik pomocniczy)",
-    "fr": "a (auxiliaire)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "habría": {
-    "pl": "by (tryb warunkowy)",
-    "fr": "aurait (conditionnel)"
+    "pl": "mieć (tryb warunkowy)",
+    "fr": "avoir (conditionnel)"
+   },
+   "había": {
+    "pl": "mieć (czas. zaprzeszły)",
+    "fr": "avoir (plus-que-parfait)"
    },
    "habían": {
-    "pl": "mieli (czas zaprzeszły)",
-    "fr": "avaient (plus-que-parfait)"
+    "pl": "mieć (czas. posiłkowy)",
+    "fr": "avoir (auxiliaire)"
    },
    "hecho": {
-    "pl": "zrobił (había hecho)",
-    "fr": "fait"
+    "pl": "robić, zrobić",
+    "fr": "faire"
    },
    "hombre": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "fr": "homme"
    },
    "hoy": {
-    "pl": "dziś",
+    "pl": "dziś, dzisiaj",
     "fr": "aujourd'hui"
    },
    "hubiera": {
-    "pl": "by (tryb łączący)",
-    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+    "pl": "mieć (tryb łączący)",
+    "fr": "avoir (subjonctif)"
    },
    "importante": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "fr": "important"
    },
    "juan": {
@@ -1472,40 +1537,40 @@
     "fr": "jubilarse – prendre sa retraite"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "fr": "article féminin"
+    "pl": "ta (przedimek), ją",
+    "fr": "la (article), la (pronom)"
    },
    "lago": {
     "pl": "jezioro",
     "fr": "lac"
    },
    "las": {
-    "pl": "rodzajnik żeński l.mn.",
-    "fr": "article féminin pluriel"
+    "pl": "te (przedimek), godzina (a las)",
+    "fr": "les (article), à (heure)"
    },
    "le": {
-    "pl": "mu",
-    "fr": "lui"
+    "pl": "jemu, jej (komuś)",
+    "fr": "lui (à qqn)"
    },
    "les": {
-    "pl": "im",
-    "fr": "leur"
+    "pl": "im, ich (komu?)",
+    "fr": "leur (à eux/elles)"
    },
    "llamado": {
-    "pl": "zwany",
-    "fr": "nommé"
+    "pl": "wołać, dzwonić, nazywać",
+    "fr": "appeler"
    },
    "llegara": {
-    "pl": "przyjdzie (tryb łączący)",
-    "fr": "arriverait (subjonctif)"
+    "pl": "przybywać, przyjść (tryb łączący)",
+    "fr": "arriver (subjonctif)"
    },
    "lo": {
-    "pl": "go",
+    "pl": "to, go (zaimek)",
     "fr": "le (pronom)"
    },
    "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
+    "pl": "ci, te (rodzajnik określony)",
+    "fr": "les"
    },
    "lunes": {
     "pl": "poniedziałek",
@@ -1516,20 +1581,24 @@
     "fr": "Lyon (ville)"
    },
    "mayor": {
-    "pl": "starszy",
-    "fr": "plus grande"
+    "pl": "starszy, większy",
+    "fr": "plus âgé, plus grand"
    },
    "mañana": {
-    "pl": "rano",
-    "fr": "matin"
+    "pl": "jutro, rano",
+    "fr": "demain, matin"
    },
    "mes": {
     "pl": "miesiąc",
     "fr": "mois"
    },
+   "mi": {
+    "pl": "mój, moja",
+    "fr": "mon, ma"
+   },
    "mover": {
-    "pl": "ruszyć",
-    "fr": "déplacer"
+    "pl": "ruszać, przenosić, poruszać",
+    "fr": "bouger, déplacer, remuer"
    },
    "muy": {
     "pl": "bardzo",
@@ -1541,23 +1610,23 @@
    },
    "nuestra": {
     "pl": "nasza",
-    "fr": "notre (féminin)"
+    "fr": "notre"
    },
    "orgánico": {
     "pl": "ekologiczny",
     "fr": "organique, biologique"
    },
    "oyeron": {
-    "pl": "usłyszeli",
-    "fr": "ont entendu"
+    "pl": "słyszeć (przypadkiem)",
+    "fr": "entendre par hasard"
    },
    "pared": {
     "pl": "ściana",
     "fr": "mur"
    },
    "pasado": {
-    "pl": "zeszły",
-    "fr": "dernier"
+    "pl": "przeszły, miniony",
+    "fr": "dernier, passé"
    },
    "pasajero": {
     "pl": "pasażer",
@@ -1568,68 +1637,76 @@
     "fr": "mais"
    },
    "pescado": {
-    "pl": "ryba",
-    "fr": "poisson"
+    "pl": "ryba (do jedzenia)",
+    "fr": "poisson (à manger)"
    },
    "picnic": {
     "pl": "piknik",
     "fr": "pique-nique"
    },
    "profesor": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "fr": "professeur"
    },
    "pronto": {
-    "pl": "wkrótce",
-    "fr": "bientôt"
+    "pl": "wcześnie, szybko, wkrótce",
+    "fr": "tôt, vite, bientôt"
    },
    "práctica": {
-    "pl": "praktyczny",
+    "pl": "praktyka, ćwiczenie",
     "fr": "pratique"
    },
    "que": {
-    "pl": "że",
-    "fr": "que"
+    "pl": "że, żeby",
+    "fr": "que (conjonction)"
+   },
+   "queremos": {
+    "pl": "chcieć (my)",
+    "fr": "vouloir (nous)"
    },
    "ramón": {
     "pl": "Ramón (imię)",
     "fr": "Ramón (prénom)"
    },
    "revista": {
-    "pl": "czasopismo",
-    "fr": "revue"
+    "pl": "czasopismo, magazyn",
+    "fr": "revue, magazine"
    },
    "ruido": {
-    "pl": "hałas",
+    "pl": "hałas, szum",
     "fr": "bruit"
    },
    "sabido": {
-    "pl": "wiedział (haber sabido)",
-    "fr": "su (participe passé)"
+    "pl": "wiedzieć, umieć",
+    "fr": "savoir"
    },
    "sabía": {
-    "pl": "wiedział",
-    "fr": "savait"
+    "pl": "wiedzieć, znać (ja)",
+    "fr": "savoir (je)"
    },
    "seis": {
     "pl": "sześć",
     "fr": "six"
    },
    "si": {
-    "pl": "jeśli",
+    "pl": "jeśli, jeżeli",
     "fr": "si"
    },
    "siempre": {
     "pl": "zawsze",
     "fr": "toujours"
    },
+   "socio": {
+    "pl": "wspólnik, partner",
+    "fr": "associé, partenaire"
+   },
    "su": {
-    "pl": "jego",
-    "fr": "son, sa"
+    "pl": "jego, jej, swój",
+    "fr": "son, sa, ses"
    },
    "sus": {
-    "pl": "swoje",
-    "fr": "ses"
+    "pl": "jego, jej, ich",
+    "fr": "ses, ses (possessif)"
    },
    "temprano": {
     "pl": "wcześnie",
@@ -1639,126 +1716,170 @@
     "pl": "czas",
     "fr": "temps"
    },
+   "toda": {
+    "pl": "cała, cały, wszyscy",
+    "fr": "tout, toute, tous"
+   },
    "todo": {
-    "pl": "wszystko",
-    "fr": "tout"
+    "pl": "wszystko, cały",
+    "fr": "tout, tout le"
    },
    "un": {
-    "pl": "jeden",
-    "fr": "un"
+    "pl": "jeden, jakiś",
+    "fr": "un, une"
    },
    "una": {
-    "pl": "rodzajnik nieokreślony",
-    "fr": "une"
+    "pl": "jedna, jakiś (przedimek)",
+    "fr": "une, un"
    },
    "va": {
-    "pl": "idzie",
-    "fr": "va (aller)"
+    "pl": "iść, jechać",
+    "fr": "aller"
+   },
+   "vais": {
+    "pl": "iść (wy), (czas przyszły)",
+    "fr": "aller (vous)"
    },
    "vendrá": {
-    "pl": "przyjdzie (venir, czas przyszły)",
-    "fr": "viendra (venir, futur)"
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "vendrás": {
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "vendrías": {
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "vengáis": {
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "venido": {
-    "pl": "przyszedł (imiesłów od venir)",
-    "fr": "venu (participe passé de venir)"
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "venir": {
     "pl": "przychodzić",
     "fr": "venir"
    },
    "venía": {
-    "pl": "przychodził",
-    "fr": "venait"
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "veníais": {
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "ver": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "fr": "voir"
    },
    "viene": {
-    "pl": "przychodzi (venir)",
-    "fr": "vient (venir)"
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "vienen": {
-    "pl": "przyjeżdżają",
-    "fr": "viennent"
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "vienes": {
-    "pl": "przychodzisz",
-    "fr": "tu viens"
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "vine": {
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "viniendo": {
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "viniera": {
-    "pl": "przyszedł (tryb łączący)",
-    "fr": "vienne (subjonctif)"
+    "pl": "przychodzić",
+    "fr": "venir"
+   },
+   "vinimos": {
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "vino": {
-    "pl": "wino",
-    "fr": "vin"
+    "pl": "przychodzić",
+    "fr": "venir"
    },
    "y": {
-    "pl": "i",
+    "pl": "i, a",
     "fr": "et"
    },
    "él": {
     "pl": "on",
-    "fr": "il"
+    "fr": "il, lui"
    }
   },
   "fr": {
    "a": {
-    "pl": "ma",
-    "es": "tiene"
+    "pl": "mieć (czas. posiłkowy)",
+    "es": "haber (auxiliar)"
+   },
+   "allez": {
+    "pl": "iść, chodzić",
+    "es": "ir"
    },
    "alors": {
-    "pl": "wtedy",
+    "pl": "wtedy, wówczas",
     "es": "entonces"
    },
    "amusante": {
-    "pl": "zabawny",
-    "es": "divertida"
+    "pl": "zabawna, śmieszna",
+    "es": "divertida, graciosa"
    },
    "arrive": {
-    "pl": "przychodzi",
-    "es": "llega"
+    "pl": "przyjeżdżać, przybywać",
+    "es": "llegar"
+   },
+   "attends": {
+    "pl": "czekać",
+    "es": "esperar"
    },
    "au": {
-    "pl": "w (à + le)",
-    "es": "al (à + le)"
+    "pl": "w, do, na (à + le)",
+    "es": "al, en el"
    },
    "aujourd'hui": {
-    "pl": "dziś",
+    "pl": "dzisiaj",
     "es": "hoy"
    },
    "avant": {
-    "pl": "przed",
+    "pl": "przed, zanim",
     "es": "antes"
    },
    "avec": {
-    "pl": "z",
+    "pl": "z, ze (przyimek)",
     "es": "con"
    },
    "bientôt": {
-    "pl": "wkrótce",
-    "es": "pronto"
+    "pl": "wkrótce, niedługo",
+    "es": "pronto, en breve"
    },
    "bizarre": {
-    "pl": "dziwny",
-    "es": "extraño"
+    "pl": "dziwny, osobliwy",
+    "es": "extraño, raro"
    },
    "boîte": {
-    "pl": "pudełko",
+    "pl": "pudełko, skrzynka",
     "es": "caja"
    },
    "bruit": {
-    "pl": "hałas",
+    "pl": "hałas, szum, dźwięk",
     "es": "ruido"
    },
    "cette": {
-    "pl": "ta",
-    "es": "esta"
+    "pl": "ta (rodzajnik wskazujący)",
+    "es": "esta, este"
    },
    "chez": {
-    "pl": "u",
+    "pl": "u, w domu",
     "es": "en casa de"
    },
    "château": {
@@ -1766,35 +1887,39 @@
     "es": "castillo"
    },
    "comprend": {
-    "pl": "rozumie",
-    "es": "entiende"
+    "pl": "rozumieć",
+    "es": "entender"
    },
    "confiance": {
-    "pl": "zaufanie",
+    "pl": "zaufanie, wiara",
     "es": "confianza"
    },
    "connaissance": {
-    "pl": "znajomy",
-    "es": "conocido, conocida"
+    "pl": "wiedza, znajomość",
+    "es": "conocimiento"
    },
    "contents": {
-    "pl": "zadowoleni",
+    "pl": "zadowolony, zadowoleni",
     "es": "contentos"
    },
    "cours": {
-    "pl": "kurs",
-    "es": "curso"
+    "pl": "lekcja, kurs",
+    "es": "clase, curso"
+   },
+   "d'anniversaire": {
+    "pl": "urodzinowy",
+    "es": "de cumpleaños"
    },
    "d'où": {
-    "pl": "skąd",
-    "es": "de dónde"
+    "pl": "skąd, dlatego",
+    "es": "de donde, por lo tanto"
    },
    "dans": {
-    "pl": "w",
+    "pl": "w, we",
     "es": "en"
    },
    "de": {
-    "pl": "przyimek de",
+    "pl": "od, z (przyimek)",
     "es": "de"
    },
    "demain": {
@@ -1802,11 +1927,11 @@
     "es": "mañana"
    },
    "dernière": {
-    "pl": "ostatnia",
-    "es": "última"
+    "pl": "ostatnia, zeszła",
+    "es": "última, pasada"
    },
    "derrière": {
-    "pl": "za",
+    "pl": "za, z tyłu",
     "es": "detrás de"
    },
    "devinette": {
@@ -1814,40 +1939,40 @@
     "es": "adivinanza"
    },
    "dit": {
-    "pl": "powiedział",
-    "es": "dijo"
+    "pl": "powiedzieć, mówić",
+    "es": "decir"
    },
    "du": {
-    "pl": "de + le",
-    "es": "del (de + le)"
+    "pl": "jakiegoś, część (rodzajnik)",
+    "es": "algo de (artículo)"
    },
    "elle": {
     "pl": "ona",
     "es": "ella"
    },
    "enfin": {
-    "pl": "w końcu",
-    "es": "por fin"
+    "pl": "wreszcie, na koniec",
+    "es": "por fin, finalmente"
    },
    "entendu": {
-    "pl": "usłyszał",
-    "es": "oyó"
+    "pl": "słyszeć, usłyszeć (imiesłów)",
+    "es": "oír, oído (participio)"
    },
    "est": {
-    "pl": "jest",
-    "es": "es"
+    "pl": "być (on/ona)",
+    "es": "ser/estar (él/ella)"
    },
    "est-ce": {
-    "pl": "est-ce que – cząstka pytająca (czy)",
-    "es": "est-ce que – partícula interrogativa (¿...?)"
+    "pl": "czy (pytanie)",
+    "es": "partícula interrogativa"
    },
    "et": {
     "pl": "i",
     "es": "y"
    },
    "fait": {
-    "pl": "robi",
-    "es": "hace"
+    "pl": "robić, zrobić",
+    "es": "hacer"
    },
    "famille": {
     "pl": "rodzina",
@@ -1857,9 +1982,13 @@
     "pl": "dno",
     "es": "fondo"
    },
+   "fête": {
+    "pl": "impreza, święto",
+    "es": "fiesta"
+   },
    "grand": {
-    "pl": "duży",
-    "es": "grande"
+    "pl": "wielki, duży",
+    "es": "grande, gran"
    },
    "heures": {
     "pl": "godziny",
@@ -1870,7 +1999,7 @@
     "es": "ayer"
    },
    "homme": {
-    "pl": "mężczyzna",
+    "pl": "mężczyzna, człowiek",
     "es": "hombre"
    },
    "ici": {
@@ -1886,23 +2015,23 @@
     "es": "ellos"
    },
    "important": {
-    "pl": "ważny",
+    "pl": "ważny, istotny",
     "es": "importante"
    },
    "j'avais": {
-    "pl": "miałam",
-    "es": "tenía"
+    "pl": "mieć (ja, czas przeszły)",
+    "es": "tener/haber (yo, imperfecto)"
    },
    "je": {
     "pl": "ja",
     "es": "yo"
    },
    "l'aider": {
-    "pl": "pomóc mu",
-    "es": "ayudarle"
+    "pl": "pomóc jej/mu",
+    "es": "ayudarla, ayudarle"
    },
    "l'année": {
-    "pl": "rok",
+    "pl": "rok, rok kalendarzowy",
     "es": "el año"
    },
    "l'heure": {
@@ -1910,24 +2039,24 @@
     "es": "la hora"
    },
    "la": {
-    "pl": "rodzajnik żeński",
-    "es": "artículo femenino"
+    "pl": "ta, ten (przedimek)",
+    "es": "la (artículo)"
    },
    "lac": {
     "pl": "jezioro",
     "es": "lago"
    },
    "le": {
-    "pl": "rodzajnik określony",
-    "es": "artículo determinado"
+    "pl": "ten, ta (przedimek określony)",
+    "es": "el, la (artículo)"
    },
    "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
+    "pl": "te, ci (przedimek)",
+    "es": "los, las"
    },
    "lui": {
-    "pl": "mu",
-    "es": "le"
+    "pl": "jemu, mu",
+    "es": "le, a él"
    },
    "lundi": {
     "pl": "poniedziałek",
@@ -1936,6 +2065,10 @@
    "lyon": {
     "pl": "Lyon (miasto)",
     "es": "Lyon (ciudad)"
+   },
+   "ma": {
+    "pl": "mój, moja",
+    "es": "mi"
    },
    "manchester": {
     "pl": "Manchester (miasto)",
@@ -1946,8 +2079,8 @@
     "es": "música"
    },
    "nommé": {
-    "pl": "o imieniu",
-    "es": "llamado"
+    "pl": "mianować, nazywać",
+    "es": "nombrar"
    },
    "nous": {
     "pl": "my",
@@ -1958,7 +2091,7 @@
     "es": "orgánico"
    },
    "pendant": {
-    "pl": "podczas",
+    "pl": "podczas, przez",
     "es": "durante"
    },
    "photos": {
@@ -1966,7 +2099,7 @@
     "es": "fotos"
    },
    "plus": {
-    "pl": "więcej",
+    "pl": "więcej; bardziej",
     "es": "más"
    },
    "poisson": {
@@ -1974,19 +2107,19 @@
     "es": "pescado"
    },
    "posa": {
-    "pl": "zadała",
-    "es": "planteó"
+    "pl": "kłaść, położyć",
+    "es": "poner, colocar"
    },
    "pour": {
-    "pl": "dla",
-    "es": "para"
+    "pl": "dla, żeby",
+    "es": "para, por"
    },
    "pratique": {
-    "pl": "praktyczny",
-    "es": "práctico"
+    "pl": "praktyka",
+    "es": "práctica"
    },
    "professeur": {
-    "pl": "nauczyciel",
+    "pl": "nauczyciel, profesor",
     "es": "profesor"
    },
    "qu'il": {
@@ -1994,20 +2127,20 @@
     "es": "que él"
    },
    "quartier": {
-    "pl": "dzielnica",
+    "pl": "dzielnica, okręg",
     "es": "barrio"
    },
    "que": {
-    "pl": "że",
+    "pl": "że, który",
     "es": "que"
    },
    "qui": {
-    "pl": "który",
-    "es": "que"
+    "pl": "kto, który",
+    "es": "quién, que"
    },
    "raconté": {
-    "pl": "opowiedział",
-    "es": "contó"
+    "pl": "opowiadać, opowiedzieć",
+    "es": "contar"
    },
    "ramón": {
     "pl": "Ramón (imię)",
@@ -2018,68 +2151,72 @@
     "es": "comida"
    },
    "rochers": {
-    "pl": "skały",
-    "es": "rocas"
+    "pl": "skały, głazy",
+    "es": "rocas, peñascos"
    },
    "sa": {
-    "pl": "swoją",
+    "pl": "swój, jego, jej",
     "es": "su"
    },
    "savoir": {
-    "pl": "wiedzieć",
+    "pl": "wiedzieć, umieć",
     "es": "saber"
+   },
+   "serais": {
+    "pl": "być (ja, tryb warunkowy)",
+    "es": "ser/estar (yo, condicional)"
    },
    "serveur": {
     "pl": "kelner",
     "es": "camarero"
    },
    "ses": {
-    "pl": "swoje",
+    "pl": "swoje, jego, jej",
     "es": "sus"
    },
    "si": {
-    "pl": "jeśli",
-    "es": "si"
+    "pl": "tak, tak bardzo",
+    "es": "tan, sí"
    },
    "six": {
     "pl": "sześć",
     "es": "seis"
    },
    "soit": {
-    "pl": "jest (tryb łączący)",
-    "es": "sea (subjuntivo)"
+    "pl": "być",
+    "es": "ser, estar"
    },
    "sommes": {
-    "pl": "są (my)",
-    "es": "estamos (nosotros)"
+    "pl": "być",
+    "es": "ser/estar"
    },
    "sont": {
-    "pl": "są",
-    "es": "son"
+    "pl": "być (oni)",
+    "es": "ser, estar (ellos)"
    },
    "su": {
-    "pl": "wiedział (savoir, imiesłów)",
-    "es": "sabido (savoir, participio)"
+    "pl": "wiedzieć, znać",
+    "es": "saber"
    },
    "tom": {
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
    },
    "toujours": {
-    "pl": "zawsze",
+    "pl": "zawsze, nadal",
     "es": "siempre"
    },
    "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
+    "pl": "wszyscy, wszystkie",
+    "es": "todos, todas"
    },
    "tout": {
-    "pl": "wszystko",
-    "es": "todo"
+    "pl": "cały, wszystko",
+    "es": "todo, todo el"
    },
    "toute": {
-    "pl": "cała",
-    "es": "toda"
+    "pl": "cały, cała, wszelki",
+    "es": "todo, toda"
    },
    "très": {
     "pl": "bardzo",
@@ -2091,59 +2228,79 @@
    },
    "tôt": {
     "pl": "wcześnie",
-    "es": "temprano"
+    "es": "temprano, pronto"
    },
    "un": {
-    "pl": "rodzajnik nieokreślony",
-    "es": "artículo indefinido"
+    "pl": "jeden, jakiś (przedimek)",
+    "es": "un, una"
    },
    "une": {
-    "pl": "rodzajnik nieokreślony (żeński)",
-    "es": "artículo indefinido (femenino)"
+    "pl": "jakaś, jedna (nieokreślony)",
+    "es": "un, una"
    },
    "venait": {
-    "pl": "pochodziła",
-    "es": "venía"
+    "pl": "przychodzić",
+    "es": "venir"
+   },
+   "veniez": {
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "venir": {
     "pl": "przychodzić",
     "es": "venir"
    },
    "venu": {
-    "pl": "przyszedł",
-    "es": "venido, vino"
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "venue": {
-    "pl": "przyszła, przyjechała (venir)",
-    "es": "venido (venir)"
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "venus": {
-    "pl": "przybyli",
-    "es": "venidos / llegados"
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "viendra": {
-    "pl": "przyjdzie",
-    "es": "vendrá"
+    "pl": "przychodzić",
+    "es": "venir"
+   },
+   "viendrais-tu": {
+    "pl": "przyjść (ty)",
+    "es": "venir (tú)"
+   },
+   "viendras": {
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "viens": {
-    "pl": "przychodzisz",
-    "es": "vienes"
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "vient": {
-    "pl": "przychodzi",
-    "es": "viene"
+    "pl": "przychodzić",
+    "es": "venir"
+   },
+   "vins": {
+    "pl": "przychodzić",
+    "es": "venir"
    },
    "voir": {
-    "pl": "zobaczyć",
+    "pl": "widzieć, zobaczyć",
     "es": "ver"
    },
+   "voulons": {
+    "pl": "chcieć (my)",
+    "es": "querer (nosotros)"
+   },
    "vous": {
-    "pl": "wy",
-    "es": "ustedes"
+    "pl": "wy, pan, państwo",
+    "es": "ustedes, vosotros, usted"
    },
    "à": {
-    "pl": "do",
-    "es": "a"
+    "pl": "do, w, na",
+    "es": "a, en, hacia"
    },
    "âgé": {
     "pl": "starszy",
@@ -2154,12 +2311,12 @@
     "es": "escuela"
    },
    "étaient": {
-    "pl": "były",
-    "es": "eran"
+    "pl": "być (oni, czas przeszły)",
+    "es": "ser/estar (ellos, pasado)"
    },
    "était": {
-    "pl": "był",
-    "es": "era"
+    "pl": "być (on był)",
+    "es": "ser, estar (él era/estaba)"
    }
   }
  },
@@ -2181,6 +2338,19 @@
    "am coming": "en/tts/fb92b3bc7d23.m4a",
    "are coming": "en/tts/4f757a1cd568.m4a",
    "is coming": "en/tts/fb01d5c7ca83.m4a",
+   "They had come before the teacher arrived.": "en/tts/77d1cdb9d75c.m4a",
+   "Then I came to a big castle.": "en/tts/a4347639df43.m4a",
+   "Yesterday you were coming to our place at six.": "en/tts/5dfbc2ca6e5d.m4a",
+   "We came to this school last year.": "en/tts/761a0c17c45f.m4a",
+   "He has come very early today.": "en/tts/f05cdc5bbc3a.m4a",
+   "You always come here on Mondays.": "en/tts/6c4915abb97a.m4a",
+   "Wait, I am coming!": "en/tts/92fa00a08e00.m4a",
+   "Are you going to come to our place soon?": "en/tts/5265ca646c94.m4a",
+   "Will you come to the lesson tomorrow?": "en/tts/510b0b8d0e16.m4a",
+   "Would you come to my birthday party?": "en/tts/3eb0e00767db.m4a",
+   "I would have come earlier if I had known.": "en/tts/c085d70dd87d.m4a",
+   "We want you to come on time.": "en/tts/98f02b7252a6.m4a",
+   "It was important that he came early.": "en/tts/b61719389842.m4a",
    "The rumour had come from a jealous partner whose company had failed.": "en/tts/0287de3f8607.m4a",
    "She had come to the airport because of her family's big reunion party.": "en/tts/d7c883104545.m4a",
    "Last night, Pierre came home late.": "en/tts/0562545ec0ba.m4a",
@@ -2195,27 +2365,15 @@
    "failed": "en/tts/f39500511c42.m4a",
    "family's": "en/tts/8b577b79a84e.m4a",
    "flood": "en/tts/c4eb295e8d79.m4a",
-   "into": "en/tts/cf3135c4d4c8.m4a",
    "jealous": "en/tts/226390eacbc6.m4a",
    "magazine": "en/tts/06ae8c30d9b9.m4a",
+   "mondays": "en/tts/f0874871967a.m4a",
    "onto": "en/tts/4d106b53fcb3.m4a",
    "partner": "en/tts/968c8253a321.m4a",
    "practice": "en/tts/bd42adc5ddb9.m4a",
    "reunion": "en/tts/007b1c13465c.m4a",
    "singer": "en/tts/a7629bf5fe57.m4a",
    "trust": "en/tts/f9bcfdd9511c.m4a",
-   "They had come before the teacher arrived.": "en/tts/77d1cdb9d75c.m4a",
-   "Then I came to a big castle.": "en/tts/a4347639df43.m4a",
-   "Yesterday you were coming to our place at six.": "en/tts/5dfbc2ca6e5d.m4a",
-   "We came to this school last year.": "en/tts/761a0c17c45f.m4a",
-   "He has come very early today.": "en/tts/f05cdc5bbc3a.m4a",
-   "You always come here on Mondays.": "en/tts/6c4915abb97a.m4a",
-   "Wait, I am coming!": "en/tts/92fa00a08e00.m4a",
-   "Are you going to come to our place soon?": "en/tts/5265ca646c94.m4a",
-   "Will you come to the lesson tomorrow?": "en/tts/510b0b8d0e16.m4a",
-   "I would have come earlier if I had known.": "en/tts/c085d70dd87d.m4a",
-   "We want you to come on time.": "en/tts/98f02b7252a6.m4a",
-   "It was important that he came early.": "en/tts/b61719389842.m4a",
    "came": "en/tts/5a6ecdef4498.m4a",
    "come": "en/tts/b29b6db79076.m4a",
    "a": "en/tts/714d685ab288.m4a",
@@ -2230,6 +2388,7 @@
    "before": "en/tts/66a411ca9632.m4a",
    "bernard": "en/tts/4b4e7aa0da85.m4a",
    "big": "en/tts/c3b0d5a7621d.m4a",
+   "birthday": "en/tts/6bf401e2b7fa.m4a",
    "castle": "en/tts/4d0c63878619.m4a",
    "coming": "en/tts/545d0e6da9ed.m4a",
    "company": "en/tts/aa3e2fbecb18.m4a",
@@ -2258,6 +2417,7 @@
    "if": "en/tts/86b4d5c5df21.m4a",
    "important": "en/tts/afeece58ebc5.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
+   "into": "en/tts/cf3135c4d4c8.m4a",
    "it": "en/tts/841fa5675358.m4a",
    "juan": "en/tts/5bd23ebe02d4.m4a",
    "known": "en/tts/db0c2321afdb.m4a",
@@ -2265,6 +2425,7 @@
    "late": "en/tts/7f00b3d6f817.m4a",
    "lesson": "en/tts/67026d91d9c9.m4a",
    "mrs": "en/tts/8ecafbcb3358.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
    "night": "en/tts/fe961551436c.m4a",
    "nine": "en/tts/e979925a008c.m4a",
    "of": "en/tts/9429daefc494.m4a",
@@ -2311,16 +2472,15 @@
    "young": "en/tts/c176f2005857.m4a"
   },
   "es": {
-   "venir": "es/tts/80686013f900.m4a",
    "había venido": "es/tts/ee57ed7cf825.m4a",
    "habías venido": "es/tts/524d0d5c410e.m4a",
    "habíamos venido": "es/tts/3afd8166501c.m4a",
    "habíais venido": "es/tts/39dc76f47005.m4a",
    "habían venido": "es/tts/1afea075a498.m4a",
-   "venía": "es/tts/7298eaee4dd5.m4a",
    "venías": "es/tts/4cbdb5c690df.m4a",
    "veníamos": "es/tts/f3b08e5fc7f8.m4a",
    "veníais": "es/tts/06a86af33ce9.m4a",
+   "venían": "es/tts/c4c90c6b58f7.m4a",
    "vine": "es/tts/fdb4f76a7d88.m4a",
    "viniste": "es/tts/8609dbddbf1e.m4a",
    "vinimos": "es/tts/97487e362442.m4a",
@@ -2375,30 +2535,6 @@
    "viniéramos": "es/tts/bf2e2db9fc37.m4a",
    "vinierais": "es/tts/c3238870425f.m4a",
    "vinieran": "es/tts/4350fca5dd32.m4a",
-   "Durante la comida, les contó que él venía de Lyon.": "es/tts/25da9c9f9bdb.m4a",
-   "Al mover la caja, oyeron un ruido extraño que venía de la pared.": "es/tts/57f71144bc6b.m4a",
-   "Nadie sabía de dónde venía, pero esperaba allí como un pasajero.": "es/tts/a1865f601d37.m4a",
-   "El camarero le dijo que el pescado era orgánico y venía del lago.": "es/tts/a7477018f74e.m4a",
-   "El hecho es que todo el barrio vino a ver sus fotos.": "es/tts/78600cbfcacb.m4a",
-   "Un conocido de la familia, un hombre mayor llamado Ramón, vino a ayudarle.": "es/tts/cf1914a5c915.m4a",
-   "Sus amigos vienen a un picnic.": "es/tts/cb5d9ed54478.m4a",
-   "Un ruido viene del fondo de la caja.": "es/tts/d466abcbd5ae.m4a",
-   "Juan viene muy contento con una revista.": "es/tts/656a27226825.m4a",
-   "Su gerente va a jubilarse el mes que viene.": "es/tts/db2db93da2a6.m4a",
-   "Finalmente comprende que la confianza vendrá con la práctica.": "es/tts/c0005d755bc6.m4a",
-   "ayudarle": "es/tts/3db55bc6b19f.m4a",
-   "comprende": "es/tts/e3bf28caaa1e.m4a",
-   "confianza": "es/tts/397b107c1979.m4a",
-   "finalmente": "es/tts/a3f042c892e8.m4a",
-   "fondo": "es/tts/6689353e120e.m4a",
-   "gerente": "es/tts/d60d6d29982d.m4a",
-   "jubilarse": "es/tts/9e141afd5de3.m4a",
-   "lago": "es/tts/369e2955483f.m4a",
-   "mover": "es/tts/8df73efc70b2.m4a",
-   "orgánico": "es/tts/17de94cd3b7c.m4a",
-   "pasajero": "es/tts/c1be8de5c8ce.m4a",
-   "práctica": "es/tts/44ae49b5aa33.m4a",
-   "revista": "es/tts/bc94172a0da6.m4a",
    "Ellos habían venido antes de que llegara el profesor.": "es/tts/cc7211808799.m4a",
    "Entonces vine a un gran castillo.": "es/tts/9f065990fc46.m4a",
    "Ayer veníais a nuestra casa a las seis.": "es/tts/01ff893afeff.m4a",
@@ -2408,12 +2544,45 @@
    "¡Espera, estoy viniendo!": "es/tts/ba893375cba7.m4a",
    "¿Vais a venir a nuestra casa pronto?": "es/tts/964a03e11f63.m4a",
    "¿Vendrás a la clase mañana?": "es/tts/b302834a4280.m4a",
+   "¿Vendrías a mi fiesta de cumpleaños?": "es/tts/6de3805d7e13.m4a",
    "Habría venido antes si lo hubiera sabido.": "es/tts/51cb01450062.m4a",
    "Queremos que vengáis a tiempo.": "es/tts/962f505695dc.m4a",
    "Era importante que viniera temprano.": "es/tts/a011457161c4.m4a",
-   "venían": "es/tts/c4c90c6b58f7.m4a",
+   "El cotilleo había venido de un socio celoso cuya empresa había fracasado.": "es/tts/a42fbb0fc942.m4a",
+   "Durante la comida, les contó que él venía de Lyon.": "es/tts/25da9c9f9bdb.m4a",
+   "Nadie sabía de dónde venía, pero esperaba allí como un pasajero.": "es/tts/a1865f601d37.m4a",
+   "El camarero le dijo que el pescado era orgánico y venía del lago.": "es/tts/a7477018f74e.m4a",
+   "Toda la familia vino a su casa.": "es/tts/27b3e1aa56be.m4a",
+   "El hecho es que todo el barrio vino a ver sus fotos.": "es/tts/78600cbfcacb.m4a",
+   "Un conocido de la familia, un hombre mayor llamado Ramón, vino a ayudarle.": "es/tts/cf1914a5c915.m4a",
+   "Sus amigos vienen a un picnic.": "es/tts/cb5d9ed54478.m4a",
+   "Un ruido viene del fondo de la caja.": "es/tts/d466abcbd5ae.m4a",
+   "Juan viene muy contento con una revista.": "es/tts/656a27226825.m4a",
+   "Su gerente va a jubilarse el mes que viene.": "es/tts/db2db93da2a6.m4a",
+   "Finalmente comprende que la confianza vendrá con la práctica.": "es/tts/c0005d755bc6.m4a",
+   "ayudarle": "es/tts/3db55bc6b19f.m4a",
+   "celoso": "es/tts/27b9620352fd.m4a",
+   "comprende": "es/tts/e3bf28caaa1e.m4a",
+   "confianza": "es/tts/397b107c1979.m4a",
+   "cotilleo": "es/tts/3ee1fe93e396.m4a",
+   "cuya": "es/tts/040c1de924af.m4a",
+   "finalmente": "es/tts/a3f042c892e8.m4a",
+   "fondo": "es/tts/6689353e120e.m4a",
+   "fracasado": "es/tts/77163b034789.m4a",
+   "gerente": "es/tts/d60d6d29982d.m4a",
+   "jubilarse": "es/tts/9e141afd5de3.m4a",
+   "lago": "es/tts/369e2955483f.m4a",
+   "orgánico": "es/tts/17de94cd3b7c.m4a",
+   "pasajero": "es/tts/c1be8de5c8ce.m4a",
+   "práctica": "es/tts/44ae49b5aa33.m4a",
+   "revista": "es/tts/bc94172a0da6.m4a",
+   "socio": "es/tts/e23be3c444fc.m4a",
+   "viniendo": "es/tts/2dcd7ba2089d.m4a",
+   "venir": "es/tts/80686013f900.m4a",
+   "venía": "es/tts/7298eaee4dd5.m4a",
    "vino": "es/tts/6ea606220d8b.m4a",
    "viene": "es/tts/3b9751dc0cfc.m4a",
+   "Al mover la caja, oyeron un ruido extraño que venía de la pared.": "es/tts/57f71144bc6b.m4a",
    "a": "es/tts/87f52d079bc2.m4a",
    "al": "es/tts/44aa61196e17.m4a",
    "allí": "es/tts/26322c630c66.m4a",
@@ -2434,6 +2603,7 @@
    "conocido": "es/tts/e2514a413c6a.m4a",
    "contento": "es/tts/01dc0f8b2aa1.m4a",
    "contó": "es/tts/fbfc44fc4b5b.m4a",
+   "cumpleaños": "es/tts/cfab0dd71ffb.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
    "dijo": "es/tts/86b37d4b2623.m4a",
@@ -2441,6 +2611,7 @@
    "dónde": "es/tts/17b0948da5be.m4a",
    "el": "es/tts/fda9ff138810.m4a",
    "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "empresa": "es/tts/8fe5a395a4c2.m4a",
    "entonces": "es/tts/ef7156b502fc.m4a",
    "era": "es/tts/d3a7d7a38c82.m4a",
    "es": "es/tts/6ff5b4ba4c99.m4a",
@@ -2451,10 +2622,12 @@
    "estoy": "es/tts/48b839d1eada.m4a",
    "extraño": "es/tts/fc3f3cc2121d.m4a",
    "familia": "es/tts/fe9cd8258ccf.m4a",
+   "fiesta": "es/tts/c6dfe416c1a4.m4a",
    "fotos": "es/tts/ab14b15f1326.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
    "ha": "es/tts/3a5e58840db0.m4a",
    "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
    "habían": "es/tts/8539146f0255.m4a",
    "hecho": "es/tts/a10d219b868a.m4a",
    "hombre": "es/tts/d2b561747d3b.m4a",
@@ -2475,6 +2648,8 @@
    "mayor": "es/tts/6ba63c23d792.m4a",
    "mañana": "es/tts/fee3dc4affe2.m4a",
    "mes": "es/tts/1a17ebc4a349.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mover": "es/tts/8df73efc70b2.m4a",
    "muy": "es/tts/14510ea18f9b.m4a",
    "nadie": "es/tts/13b44cc03efd.m4a",
    "nuestra": "es/tts/54fbaac6e960.m4a",
@@ -2487,6 +2662,7 @@
    "profesor": "es/tts/178dab42ed40.m4a",
    "pronto": "es/tts/81c48364692c.m4a",
    "que": "es/tts/6c8a796b7b2f.m4a",
+   "queremos": "es/tts/c54187616572.m4a",
    "ramón": "es/tts/83efa7e6dc96.m4a",
    "ruido": "es/tts/4b01874dc832.m4a",
    "sabido": "es/tts/61141ad1a188.m4a",
@@ -2498,24 +2674,24 @@
    "sus": "es/tts/751d5ef79dd9.m4a",
    "temprano": "es/tts/d8471c306fb8.m4a",
    "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
    "todo": "es/tts/050c5d4b3aa4.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
+   "vais": "es/tts/45afd6dcf7d6.m4a",
    "venido": "es/tts/422ec6af6ac0.m4a",
    "ver": "es/tts/e85239dbef51.m4a",
    "y": "es/tts/a9fe4378ffb7.m4a",
    "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
-   "venir": "fr/tts/d533842458ad.m4a",
    "étais venu(e)": "fr/tts/0249391600c1.m4a",
    "était venu(e)": "fr/tts/0a1da13c735e.m4a",
    "étions venu(e)s": "fr/tts/1e0e7a12bc71.m4a",
    "étiez venu(e)(s)": "fr/tts/d676932f9769.m4a",
    "étaient venu(e)s": "fr/tts/f2ae9df4f09d.m4a",
    "vins": "fr/tts/565543c41f81.m4a",
-   "vint": "fr/tts/9cc86b3956d7.m4a",
    "vînmes": "fr/tts/b38dac43fa06.m4a",
    "vîntes": "fr/tts/acb844f201b9.m4a",
    "vinrent": "fr/tts/d4d060665b94.m4a",
@@ -2530,8 +2706,6 @@
    "sommes venu(e)s": "fr/tts/0b3dd37ee06c.m4a",
    "êtes venu(e)(s)": "fr/tts/4fc8c86b2365.m4a",
    "sont venu(e)s": "fr/tts/89e20cc29df9.m4a",
-   "viens": "fr/tts/8c1b012752e1.m4a",
-   "vient": "fr/tts/9fcf83b0d64a.m4a",
    "venons": "fr/tts/11f64e74248d.m4a",
    "venez": "fr/tts/7a9a79ccf75a.m4a",
    "viennent": "fr/tts/1ad217345ca3.m4a",
@@ -2570,9 +2744,23 @@
    "soyons venu(e)s": "fr/tts/e0df73885ba3.m4a",
    "soyez venu(e)(s)": "fr/tts/103066f1fdd9.m4a",
    "soient venu(e)s": "fr/tts/fca1bc709c0b.m4a",
+   "Ils étaient venus avant que le professeur arrive.": "fr/tts/6b3fef6475a4.m4a",
+   "Alors je vins à un grand château.": "fr/tts/dd8b05f932ed.m4a",
+   "Hier, vous veniez chez nous à six heures.": "fr/tts/1874506e5e6a.m4a",
+   "L'année dernière, nous sommes venus dans cette école.": "fr/tts/da3b1dc8875f.m4a",
+   "Aujourd'hui, il est venu très tôt.": "fr/tts/2441714eb085.m4a",
+   "Tu viens toujours ici le lundi.": "fr/tts/15eed4d47483.m4a",
+   "Attends, je viens !": "fr/tts/bb81ae304d52.m4a",
+   "Vous allez venir chez nous bientôt ?": "fr/tts/77593b67a968.m4a",
+   "Est-ce que tu viendras au cours demain ?": "fr/tts/9b46411d6288.m4a",
+   "Viendrais-tu à ma fête d'anniversaire ?": "fr/tts/f3935217114a.m4a",
+   "Je serais venu plus tôt si j'avais su.": "fr/tts/ab893e68adfd.m4a",
+   "Nous voulons que vous veniez à l'heure.": "fr/tts/81001942b99d.m4a",
+   "Il était important qu'il soit venu tôt.": "fr/tts/3f15ebb45321.m4a",
    "Pendant le repas, il a raconté qu'il venait de Lyon.": "fr/tts/aa4926141224.m4a",
    "Le serveur lui a dit que le poisson était organique et venait du lac.": "fr/tts/1ac7b063f5c9.m4a",
    "Alors, il a entendu un bruit bizarre qui venait de derrière les rochers.": "fr/tts/01d301be9e91.m4a",
+   "Elle lui posa une devinette amusante pour savoir d'où venait sa musique.": "fr/tts/f6f4fd1f75e8.m4a",
    "Toute la famille est venue chez elle.": "fr/tts/2762030b938a.m4a",
    "Le fait est que tout le quartier est venu voir ses photos.": "fr/tts/8809a342ea28.m4a",
    "Une connaissance de la famille, un homme âgé nommé Ramón, est venu l'aider.": "fr/tts/309cb1170e11.m4a",
@@ -2580,18 +2768,51 @@
    "Tom vient et tous sont contents.": "fr/tts/9cd9c6e480ad.m4a",
    "Un bruit vient du fond de la boîte.": "fr/tts/263a00e62bb7.m4a",
    "Il comprend enfin que la confiance viendra avec la pratique.": "fr/tts/079a2252b6d6.m4a",
+   "amusante": "fr/tts/17ad8e06361b.m4a",
+   "attends": "fr/tts/15b6342b5ec5.m4a",
+   "confiance": "fr/tts/6d17caf9ea28.m4a",
+   "connaissance": "fr/tts/659be4d9a29e.m4a",
+   "d'où": "fr/tts/cd264f65c160.m4a",
+   "devinette": "fr/tts/2691ca014cde.m4a",
+   "fond": "fr/tts/ae52f43ce69a.m4a",
+   "l'aider": "fr/tts/358b0626e20b.m4a",
+   "manchester": "fr/tts/3725f069d6b0.m4a",
+   "nommé": "fr/tts/2e00dfbb7a74.m4a",
+   "organique": "fr/tts/aa2bebfcf938.m4a",
+   "posa": "fr/tts/d9639f0a28b3.m4a",
+   "pratique": "fr/tts/9c300d621904.m4a",
+   "ramón": "fr/tts/6fb58ceb5cdf.m4a",
+   "venue": "fr/tts/8459a8825936.m4a",
+   "venus": "fr/tts/591d244fabf9.m4a",
+   "viendrais-tu": "fr/tts/62555ed7a594.m4a",
+   "âgé": "fr/tts/2bfcb5432118.m4a",
+   "venir": "fr/tts/d533842458ad.m4a",
+   "vint": "fr/tts/9cc86b3956d7.m4a",
+   "viens": "fr/tts/8c1b012752e1.m4a",
+   "vient": "fr/tts/9fcf83b0d64a.m4a",
    "a": "fr/tts/4cc0fd477577.m4a",
+   "allez": "fr/tts/5c6bcc85410d.m4a",
    "alors": "fr/tts/04ea69526227.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
    "avec": "fr/tts/515061469b8c.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
    "bizarre": "fr/tts/a5eae0b50d8d.m4a",
    "boîte": "fr/tts/1d4fa57eb91f.m4a",
    "bruit": "fr/tts/3806f2137ca6.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
    "chez": "fr/tts/adb5c1b3b398.m4a",
+   "château": "fr/tts/cfa9bc06a516.m4a",
    "comprend": "fr/tts/ea5d7ec02b42.m4a",
-   "confiance": "fr/tts/6d17caf9ea28.m4a",
-   "connaissance": "fr/tts/659be4d9a29e.m4a",
    "contents": "fr/tts/297bea4bbebb.m4a",
+   "cours": "fr/tts/d564e9a7a2a4.m4a",
+   "d'anniversaire": "fr/tts/9b9c4f14172a.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
    "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
    "derrière": "fr/tts/3812cb6775f6.m4a",
    "dit": "fr/tts/df4f83eaebe1.m4a",
    "du": "fr/tts/ad86cc2bf8c6.m4a",
@@ -2599,47 +2820,74 @@
    "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
    "entendu": "fr/tts/54de881950b2.m4a",
    "est": "fr/tts/b6b58ebc7413.m4a",
+   "est-ce": "fr/tts/22215d2e8690.m4a",
    "et": "fr/tts/19e1998255b8.m4a",
    "fait": "fr/tts/6568ff66dd58.m4a",
    "famille": "fr/tts/d495189c5407.m4a",
-   "fond": "fr/tts/ae52f43ce69a.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
    "homme": "fr/tts/d0a2c22879c6.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
    "il": "fr/tts/263db663dbef.m4a",
-   "l'aider": "fr/tts/358b0626e20b.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "j'avais": "fr/tts/077b2e01f64b.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "l'année": "fr/tts/295aece991c2.m4a",
+   "l'heure": "fr/tts/3910005cf7e1.m4a",
    "la": "fr/tts/b3e7a576a576.m4a",
    "lac": "fr/tts/1871dfcacc44.m4a",
    "le": "fr/tts/3fe828f0ef39.m4a",
    "les": "fr/tts/fec05e027d1c.m4a",
    "lui": "fr/tts/6bb29891ff5f.m4a",
+   "lundi": "fr/tts/3a7d0c525e2e.m4a",
    "lyon": "fr/tts/053322320d66.m4a",
-   "manchester": "fr/tts/3725f069d6b0.m4a",
-   "nommé": "fr/tts/2e00dfbb7a74.m4a",
-   "organique": "fr/tts/aa2bebfcf938.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
    "pendant": "fr/tts/e43af3a82ae7.m4a",
    "photos": "fr/tts/35645c0fb5e7.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
    "poisson": "fr/tts/2e89bcd73a56.m4a",
-   "pratique": "fr/tts/9c300d621904.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "professeur": "fr/tts/3260e2b4875a.m4a",
    "qu'il": "fr/tts/b4d69cbe602b.m4a",
    "quartier": "fr/tts/0231eea66780.m4a",
    "que": "fr/tts/2af00b49fabd.m4a",
    "qui": "fr/tts/5858ff8072d2.m4a",
    "raconté": "fr/tts/4f7f0e2586a8.m4a",
-   "ramón": "fr/tts/6fb58ceb5cdf.m4a",
    "repas": "fr/tts/3b452b42e951.m4a",
    "rochers": "fr/tts/8faee7dd8aab.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "savoir": "fr/tts/a24e73d050f4.m4a",
+   "serais": "fr/tts/91d3d233b5e7.m4a",
    "serveur": "fr/tts/55dcb58496c4.m4a",
    "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "six": "fr/tts/71e5af9861a8.m4a",
+   "soit": "fr/tts/4b722c5606f0.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
    "sont": "fr/tts/e93474af4de4.m4a",
+   "su": "fr/tts/0775fcc0265e.m4a",
    "tom": "fr/tts/3e62ae997c14.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
    "tous": "fr/tts/c6010c2ea9b0.m4a",
    "tout": "fr/tts/68c2804255a5.m4a",
    "toute": "fr/tts/49b72cbd2ecb.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
    "un": "fr/tts/2d524cbc5554.m4a",
    "une": "fr/tts/8fe6e8b41b72.m4a",
    "venu": "fr/tts/729f2d84a0bb.m4a",
-   "venue": "fr/tts/8459a8825936.m4a",
    "voir": "fr/tts/5d9a594a13ff.m4a",
-   "âgé": "fr/tts/2bfcb5432118.m4a",
+   "voulons": "fr/tts/0159e005ed1c.m4a",
+   "vous": "fr/tts/13b4208ddc8a.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "école": "fr/tts/8ea3e77a98e3.m4a",
+   "étaient": "fr/tts/3316b47c2f40.m4a",
    "était": "fr/tts/557ef2a82082.m4a"
   }
  }
