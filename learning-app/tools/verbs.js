@@ -23,7 +23,7 @@ const { loadVerbs } = require('./verbs/lista')
 const M = require('./verbs/morph')
 const { conjugate } = require('./verbs/formyczasow')
 const { build, check } = require('./verbs/zbuduj')
-const { annotate, applyToStories, guess, loadStories, storyGlossary } = require('./verbs/opowiesci')
+const { annotate, applyToStories, formIndex, guess, loadStories, lookup, storyGlossary } = require('./verbs/opowiesci')
 const { reviewExamples, writeExamples, writeGlossary } = require('./verbs/przyklady')
 
 const DIR = path.join(__dirname, 'verbs')
@@ -269,7 +269,9 @@ function cmdStories(mode) {
 }
 
 function cmdBuild() {
-  const r = build(conjugated(), load('przyklady'), load('slowniczek'), storyGlossary())
+  const { verbs } = loadVerbs()
+  const index = Object.fromEntries(['en', 'es', 'fr'].map((l) => [l, formIndex(verbs, l, load('formy'))]))
+  const r = build(conjugated(), load('przyklady'), { glossary: load('slowniczek'), fallback: storyGlossary(), verbsOf: (lang, word) => lookup(index[lang], lang, word) })
   console.log(`content/verbs: czasownikow ${r.count}, bez kompletu przykladow ${r.gaps}`)
 }
 

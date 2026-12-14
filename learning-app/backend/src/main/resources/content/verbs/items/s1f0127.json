@@ -440,12 +440,6 @@
    "es": "Ya he tomado mi medicina hoy.",
    "fr": "J'ai déjà pris mon médicament aujourd'hui."
   },
-  "PRES": {
-   "pl": "Codziennie biorę leki rano.",
-   "en": "I take my medicine every morning.",
-   "es": "Todos los días tomo la medicina por la mañana.",
-   "fr": "Je prends mon médicament tous les matins."
-  },
   "CONT": {
    "pl": "Ty bierzesz teraz jabłko ze stołu.",
    "en": "You are taking an apple from the table now.",
@@ -563,6 +557,12 @@
      "pl": "Potem jedzie pociągiem do swojego kuzyna.",
      "es": "Luego ella toma un tren para ir a casa de su primo.",
      "fr": "Puis elle prend le train pour aller chez son cousin."
+    },
+    {
+     "en": "He takes some medicine to feel better.",
+     "pl": "Bierze lek, żeby poczuć się lepiej.",
+     "es": "Toma un medicamento para sentirse mejor.",
+     "fr": "Il prend un médicament pour aller mieux."
     }
    ],
    "NEAR": [
@@ -649,6 +649,11 @@
      "es": "Sofía termina su baño y toma la toalla.",
      "pl": "Sofía kończy kąpiel i bierze ręcznik.",
      "fr": "Sofía finit son bain et prend la serviette."
+    },
+    {
+     "es": "Toma un medicamento para sentirse mejor.",
+     "pl": "Bierze lek, żeby poczuć się lepiej.",
+     "fr": "Il prend un médicament pour aller mieux."
     }
    ],
    "NEAR": [
@@ -745,6 +750,11 @@
      "fr": "Elle prend un bonbon rouge sur la table.",
      "pl": "Bierze czerwony cukierek ze stołu.",
      "es": "Toma un caramelo rojo de la mesa."
+    },
+    {
+     "fr": "Il prend un médicament pour aller mieux.",
+     "pl": "Bierze lek, żeby poczuć się lepiej.",
+     "es": "Toma un medicamento para sentirse mejor."
     }
    ],
    "NEAR": [
@@ -818,6 +828,11 @@
     "es": "antes de",
     "fr": "avant"
    },
+   "better": {
+    "pl": "lepiej",
+    "es": "mejor",
+    "fr": "mieux"
+   },
    "bigger": {
     "pl": "większe",
     "es": "más grande",
@@ -873,15 +888,15 @@
     "es": "mayor",
     "fr": "âgé"
    },
-   "every": {
-    "pl": "każdy",
-    "es": "cada",
-    "fr": "chaque"
-   },
    "fatou": {
     "pl": "Fatou (imię)",
     "es": "Fatou (nombre)",
     "fr": "Fatou (prénom)"
+   },
+   "feel": {
+    "pl": "czuć się",
+    "es": "sentirse",
+    "fr": "se sentir"
    },
    "friday": {
     "pl": "piątek",
@@ -1168,6 +1183,11 @@
     "es": "así que",
     "fr": "alors"
    },
+   "some": {
+    "pl": "kilka",
+    "es": "algunas",
+    "fr": "quelques"
+   },
    "sophie": {
     "pl": "Sophie (imię)",
     "es": "Sophie (nombre)",
@@ -1429,10 +1449,6 @@
     "pl": "wahała się",
     "fr": "hésitait"
    },
-   "días": {
-    "pl": "dni",
-    "fr": "jours"
-   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
@@ -1529,10 +1545,6 @@
     "pl": "klucze",
     "fr": "clés"
    },
-   "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
-   },
    "luego": {
     "pl": "potem",
     "fr": "puis"
@@ -1561,9 +1573,17 @@
     "pl": "rano",
     "fr": "matin"
    },
+   "medicamento": {
+    "pl": "lek",
+    "fr": "médicament"
+   },
    "medicina": {
     "pl": "lekarstwo",
     "fr": "médicament"
+   },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
    },
    "mesa": {
     "pl": "stół",
@@ -1597,10 +1617,6 @@
     "pl": "plaża",
     "fr": "plage"
    },
-   "por": {
-    "pl": "przez",
-    "fr": "par"
-   },
    "puerta": {
     "pl": "drzwi",
     "fr": "porte"
@@ -1616,6 +1632,10 @@
    "salir": {
     "pl": "wyjść",
     "fr": "sortir"
+   },
+   "sentirse": {
+    "pl": "czuć się",
+    "fr": "se sentir"
    },
    "si": {
     "pl": "jeśli",
@@ -1672,10 +1692,6 @@
    "toalla": {
     "pl": "ręcznik",
     "fr": "serviette"
-   },
-   "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
    },
    "toma": {
     "pl": "bierze",
@@ -1758,6 +1774,10 @@
    "actrice": {
     "pl": "aktorka",
     "es": "actriz"
+   },
+   "aller": {
+    "pl": "pójść",
+    "es": "ir"
    },
    "au": {
     "pl": "w (à + le)",
@@ -1983,13 +2003,13 @@
     "pl": "ranek",
     "es": "mañana"
    },
-   "matins": {
-    "pl": "poranki",
-    "es": "mañanas"
-   },
    "met": {
     "pl": "zakłada (mettre)",
     "es": "se pone (mettre)"
+   },
+   "mieux": {
+    "pl": "lepiej",
+    "es": "mejor"
    },
    "moment": {
     "pl": "moment",
@@ -2223,10 +2243,6 @@
     "pl": "czas",
     "es": "tiempo"
    },
-   "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
-   },
    "train": {
     "pl": "pociąg",
     "es": "tren"
@@ -2292,8 +2308,6 @@
    "took": "en/tts/9e6aa5d43b20.m4a",
    "have taken": "en/tts/cacc1d02c136.m4a",
    "has taken": "en/tts/3db025577178.m4a",
-   "take": "en/tts/8ec78aba3bb6.m4a",
-   "takes": "en/tts/042b54045ba8.m4a",
    "am going to take": "en/tts/5c7ec4afc95f.m4a",
    "are going to take": "en/tts/36cd5274905f.m4a",
    "is going to take": "en/tts/ddafcb8e2e27.m4a",
@@ -2314,67 +2328,52 @@
    "Then she takes the bus.": "en/tts/573c52ac9122.m4a",
    "Fatou takes a photo with her camera.": "en/tts/ed8aa199b4c2.m4a",
    "She takes a red candy from the table.": "en/tts/d0ea1920001b.m4a",
+   "Then she takes a train to her cousin.": "en/tts/3791f47643ad.m4a",
+   "He takes some medicine to feel better.": "en/tts/8ee95d7b10ee.m4a",
    "This morning, Sophie is going to take the train to Lyon.": "en/tts/2d8745e2510e.m4a",
    "Next month she will take her driving test in a bigger town.": "en/tts/e2264ff6f955.m4a",
    "Nicolas decided that, next year, he would take a similar trip again.": "en/tts/78e76cc7c77d.m4a",
    "If his colleagues had not spoken so loudly, he would never have taken part.": "en/tts/860cf8342ba7.m4a",
-   "a": "en/tts/714d685ab288.m4a",
    "accidentally": "en/tts/442e6d0280d8.m4a",
    "again": "en/tts/fbb5fd67a4c3.m4a",
-   "an": "en/tts/731e3bd3b105.m4a",
-   "back": "en/tts/b869194563ef.m4a",
-   "beach": "en/tts/bcc433191195.m4a",
+   "airport": "en/tts/5ae6a1da0c19.m4a",
+   "apple": "en/tts/e73128c68f77.m4a",
    "bigger": "en/tts/c307bcd8e764.m4a",
-   "bus": "en/tts/e8b8ca702ac7.m4a",
    "camera": "en/tts/89e94d1d8251.m4a",
    "candy": "en/tts/37af054064f7.m4a",
    "colleagues": "en/tts/f9e141f3d52d.m4a",
+   "cousin": "en/tts/d001c1ca0f96.m4a",
    "decided": "en/tts/fbd0f1080925.m4a",
+   "doubted": "en/tts/037f337be684.m4a",
    "driving": "en/tts/05e11b4fb830.m4a",
    "elderly": "en/tts/40723343ebdf.m4a",
    "fatou": "en/tts/849572298fb3.m4a",
-   "friday": "en/tts/ee194f0becb0.m4a",
-   "from": "en/tts/7495922c08ea.m4a",
+   "feel": "en/tts/be6109a81246.m4a",
    "go": "en/tts/95054be6031f.m4a",
-   "going": "en/tts/bef09607bf6f.m4a",
-   "had": "en/tts/64ba5c14cc44.m4a",
-   "have": "en/tts/d34534463957.m4a",
-   "he": "en/tts/3d4e90077c2c.m4a",
-   "her": "en/tts/02a7eba1daa9.m4a",
-   "his": "en/tts/6d10857b8e80.m4a",
-   "if": "en/tts/86b4d5c5df21.m4a",
-   "in": "en/tts/41b6ba096cbd.m4a",
    "instead": "en/tts/37aabc58b1b4.m4a",
-   "is": "en/tts/0a936df9e4ce.m4a",
    "jar": "en/tts/4da320ec7b5a.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "keys": "en/tts/2c0539e31b63.m4a",
    "lady": "en/tts/2be33b8d6faf.m4a",
-   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "leaving": "en/tts/25c76853557c.m4a",
    "loudly": "en/tts/38ac39adc635.m4a",
    "lyon": "en/tts/443c68c316b3.m4a",
-   "léa": "en/tts/693526d463d6.m4a",
-   "many": "en/tts/d20722091198.m4a",
-   "marta": "en/tts/c1907d838487.m4a",
+   "medicine": "en/tts/2622c106c4ea.m4a",
    "monday": "en/tts/8e9d7bf30d15.m4a",
-   "month": "en/tts/9ed7d9091ba2.m4a",
-   "morning": "en/tts/6d2622c7d919.m4a",
-   "never": "en/tts/f6b288fe8dd2.m4a",
-   "next": "en/tts/7327c7e20728.m4a",
    "nice": "en/tts/223cea2ab837.m4a",
    "nicolas": "en/tts/d6a4ff8834b5.m4a",
-   "not": "en/tts/45aac081d0e8.m4a",
-   "of": "en/tts/9429daefc494.m4a",
-   "on": "en/tts/58b9801000b3.m4a",
    "own": "en/tts/29f102ac89d7.m4a",
    "parents": "en/tts/d9e7afe0e289.m4a",
    "part": "en/tts/d1b87861251e.m4a",
    "passport": "en/tts/321deeb9ce84.m4a",
    "photo": "en/tts/4391ce9efe8a.m4a",
    "photos": "en/tts/0701aaf5603e.m4a",
+   "rained": "en/tts/417b263672bf.m4a",
    "red": "en/tts/f50e322555f4.m4a",
    "school": "en/tts/7f2e537ae7d7.m4a",
-   "she": "en/tts/ba88166c0592.m4a",
+   "shower": "en/tts/dc673fd3c62a.m4a",
    "similar": "en/tts/fda0694ff107.m4a",
-   "so": "en/tts/eea444251607.m4a",
+   "some": "en/tts/42100ca8fee0.m4a",
    "sophie": "en/tts/957d70d7a16b.m4a",
    "spoken": "en/tts/1665fa1685c3.m4a",
    "surprise": "en/tts/e950a5370661.m4a",
@@ -2383,22 +2382,88 @@
    "taken": "en/tts/8d99395c412d.m4a",
    "taking": "en/tts/9140f074ba18.m4a",
    "tart": "en/tts/6ea3dee9eb9d.m4a",
+   "taxi": "en/tts/871bc23f23f0.m4a",
    "test": "en/tts/3c1dd7197744.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
+   "umbrella": "en/tts/86b7c361e05e.m4a",
+   "You had taken an umbrella before leaving.": "en/tts/7b841cbad5be.m4a",
+   "I took the sword and opened the door.": "en/tts/88cbed5b2dd4.m4a",
+   "He was taking a shower when the phone rang.": "en/tts/c7aec8f329b4.m4a",
+   "They took a taxi to the airport yesterday.": "en/tts/44f5c1dce0c0.m4a",
+   "I have already taken my medicine today.": "en/tts/5088d52e4a93.m4a",
+   "You are taking an apple from the table now.": "en/tts/7152d57db010.m4a",
+   "They are going to take the bus to town.": "en/tts/c7cbbfef3d2b.m4a",
+   "You will take my umbrella to work.": "en/tts/75d23b461934.m4a",
+   "We would take a taxi if it rained.": "en/tts/eb4c37e14d57.m4a",
+   "They would have taken more if they had had time.": "en/tts/fb214bb1fb6d.m4a",
+   "It is important that I take the keys.": "en/tts/bfa205e195dd.m4a",
+   "I doubted that you had taken my key.": "en/tts/19ef98ebb0c6.m4a",
+   "take": "en/tts/8ec78aba3bb6.m4a",
+   "takes": "en/tts/042b54045ba8.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "back": "en/tts/b869194563ef.m4a",
+   "beach": "en/tts/bcc433191195.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "bus": "en/tts/e8b8ca702ac7.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
+   "friday": "en/tts/ee194f0becb0.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "léa": "en/tts/693526d463d6.m4a",
+   "many": "en/tts/d20722091198.m4a",
+   "marta": "en/tts/c1907d838487.m4a",
+   "month": "en/tts/9ed7d9091ba2.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "opened": "en/tts/c5d1ff1691a5.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "rang": "en/tts/40e12736d286.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
    "that": "en/tts/301dc2bd7fec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
    "this": "en/tts/840f6c8390fb.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
    "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
    "town": "en/tts/66419330c0e6.m4a",
    "train": "en/tts/2b8eedfeb212.m4a",
-   "trip": "en/tts/919cc1475e20.m4a",
    "was": "en/tts/558a123d259a.m4a",
    "we": "en/tts/5c3e735139b6.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
    "will": "en/tts/23d3b59864a9.m4a",
    "with": "en/tts/d8fb5a994a11.m4a",
    "work": "en/tts/de00769dea24.m4a",
    "would": "en/tts/006058baabf0.m4a",
-   "year": "en/tts/afbf88820a50.m4a"
+   "year": "en/tts/afbf88820a50.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "tomar": "es/tts/da07573da6b7.m4a",
@@ -2425,8 +2490,6 @@
    "habéis tomado": "es/tts/2f825c350670.m4a",
    "han tomado": "es/tts/6606beff4d37.m4a",
    "tomo": "es/tts/8604312c04ec.m4a",
-   "tomas": "es/tts/f31df9b0cbb7.m4a",
-   "toma": "es/tts/72af71db9d7e.m4a",
    "tomáis": "es/tts/5d641da276e4.m4a",
    "toman": "es/tts/12466b347354.m4a",
    "estoy tomando": "es/tts/17c7a529a45d.m4a",
@@ -2474,55 +2537,117 @@
    "Luego ella toma el autobús.": "es/tts/683c4f8425ac.m4a",
    "Toma un caramelo rojo de la mesa.": "es/tts/c612d22ec812.m4a",
    "Fatou toma una foto con su cámara.": "es/tts/9f4cc4e77023.m4a",
+   "Toma un medicamento para sentirse mejor.": "es/tts/835c4c88febc.m4a",
    "Esta mañana, Sophie va a tomar el tren a Lyon.": "es/tts/cd33032ac7c9.m4a",
-   "a": "es/tts/87f52d079bc2.m4a",
-   "abuela": "es/tts/3405ba84b9d9.m4a",
-   "al": "es/tts/44aa61196e17.m4a",
-   "autobús": "es/tts/2cc916966cb0.m4a",
+   "abrí": "es/tts/661ebbb68a7e.m4a",
    "bendición": "es/tts/f221a8c19e99.m4a",
    "caramelo": "es/tts/aca165afb0fb.m4a",
+   "centro": "es/tts/f2934cd4efe1.m4a",
    "cine": "es/tts/c696aee5ded2.m4a",
-   "con": "es/tts/8b696e4cdcf8.m4a",
    "cámara": "es/tts/5e965118b89b.m4a",
-   "de": "es/tts/4b1fc4397795.m4a",
-   "dio": "es/tts/5de266bca4c1.m4a",
-   "el": "es/tts/fda9ff138810.m4a",
-   "ella": "es/tts/ff8b48dc3c6a.m4a",
-   "en": "es/tts/d1aea7899263.m4a",
+   "ducha": "es/tts/15844fa9dc17.m4a",
+   "dudaba": "es/tts/38c3a1e9befa.m4a",
    "endulzar": "es/tts/faf47450130b.m4a",
-   "esta": "es/tts/86b4318dd689.m4a",
    "estudio": "es/tts/133a068de12c.m4a",
    "fatou": "es/tts/84fec22bf0cb.m4a",
    "foto": "es/tts/d329b84595ae.m4a",
    "fotos": "es/tts/ab14b15f1326.m4a",
    "gran": "es/tts/0fdd39fe0665.m4a",
-   "había": "es/tts/4c0b601de720.m4a",
+   "he": "es/tts/4eb26b3fee78.m4a",
    "juliette": "es/tts/a0008eacab6e.m4a",
-   "la": "es/tts/9416d4f35ecb.m4a",
-   "le": "es/tts/daff42d8baf5.m4a",
+   "llaves": "es/tts/dcd0dbc1382f.m4a",
    "luego": "es/tts/7614dcc2b91c.m4a",
-   "lunes": "es/tts/10081070029b.m4a",
    "lyon": "es/tts/114b5bc7a9ac.m4a",
    "mano": "es/tts/d6a3dec55a60.m4a",
-   "marta": "es/tts/d339f358476d.m4a",
-   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "manzana": "es/tts/2652fb662dfc.m4a",
+   "medicamento": "es/tts/da50c4978ac0.m4a",
+   "medicina": "es/tts/c60e4a5ae59b.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
-   "muchas": "es/tts/01b04af7be28.m4a",
-   "para": "es/tts/95891f770908.m4a",
+   "mismo": "es/tts/32459ca85f1e.m4a",
+   "paraguas": "es/tts/0366ad586d0e.m4a",
    "playa": "es/tts/474d47ba57ff.m4a",
    "rojo": "es/tts/2789f4a814e6.m4a",
+   "salir": "es/tts/e2c6bc5356b8.m4a",
+   "sentirse": "es/tts/acfe8160ecd5.m4a",
    "sophie": "es/tts/1b5ec8c66cbe.m4a",
    "sorpresa": "es/tts/3e37b19b461e.m4a",
-   "su": "es/tts/c619ffd5590a.m4a",
    "tarro": "es/tts/fe511afe64b4.m4a",
    "tarta": "es/tts/95df6388df13.m4a",
    "taxi": "es/tts/86545699e22b.m4a",
    "tomado": "es/tts/623d5080d409.m4a",
+   "tomando": "es/tts/7b4d4257d624.m4a",
+   "van": "es/tts/8d9771a5cd84.m4a",
+   "Vosotros habíais tomado un paraguas antes de salir.": "es/tts/c43f7bdc04b7.m4a",
+   "Tomé la espada y abrí la puerta.": "es/tts/88f23bd71fc3.m4a",
+   "Él tomaba una ducha cuando sonó el teléfono.": "es/tts/bcaa258ad2ac.m4a",
+   "Ellos tomaron un taxi al aeropuerto ayer.": "es/tts/deb4d7d20dd8.m4a",
+   "Ya he tomado mi medicina hoy.": "es/tts/13f08eae1b5b.m4a",
+   "Estás tomando una manzana de la mesa ahora mismo.": "es/tts/b0d8245e12cf.m4a",
+   "Ellos van a tomar el autobús al centro.": "es/tts/9b9d64726a84.m4a",
+   "Tomarás mi paraguas para el trabajo.": "es/tts/cec44d645fca.m4a",
+   "Tomaríamos un taxi si lloviera.": "es/tts/2d282b503a6c.m4a",
+   "Habrían tomado más si hubieran tenido tiempo.": "es/tts/052a3c026cde.m4a",
+   "Es importante que yo tome las llaves.": "es/tts/95e9a1fa0e44.m4a",
+   "Dudaba que vosotros tomarais mi llave.": "es/tts/040a5880f920.m4a",
+   "tomas": "es/tts/f31df9b0cbb7.m4a",
+   "toma": "es/tts/72af71db9d7e.m4a",
+   "Sofía termina su baño y toma la toalla.": "es/tts/23e38210e717.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "aeropuerto": "es/tts/184a661ecf69.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "autobús": "es/tts/2cc916966cb0.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "baño": "es/tts/f5c2e7a8dc7f.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dio": "es/tts/5de266bca4c1.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "ellos": "es/tts/3dfc3bcdda3e.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "habrían": "es/tts/64e2c75d44fd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "hubieran": "es/tts/c4ef2aadb0d8.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "llave": "es/tts/5837dfb7de55.m4a",
+   "lunes": "es/tts/10081070029b.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "muchas": "es/tts/01b04af7be28.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sofía": "es/tts/a4b20394d7d2.m4a",
+   "sonó": "es/tts/ef219237451f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "teléfono": "es/tts/802f752ef421.m4a",
+   "tenido": "es/tts/942777aa4856.m4a",
+   "termina": "es/tts/18413de633d4.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "toalla": "es/tts/ba6766183d5f.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
    "tren": "es/tts/983bd14cae4d.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "yo": "es/tts/2ab923a76cd7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "prendre": "fr/tts/2088271eddf8.m4a",

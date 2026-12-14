@@ -422,12 +422,6 @@
    "es": "Me senté en el trono y me quedé callado.",
    "fr": "Je m'assis sur le trône et je me tus."
   },
-  "IMPF": {
-   "pl": "Siadałeś, kiedy przyszedłem.",
-   "en": "You were sitting down when I came in.",
-   "es": "Te sentabas cuando entré.",
-   "fr": "Tu t'assoyais quand je suis entré."
-  },
   "PAST": {
    "pl": "Wczoraj usiadł przy moim stole.",
    "en": "He sat down at my table yesterday.",
@@ -440,12 +434,6 @@
    "es": "Hoy nos hemos sentado cómodamente en el balcón.",
    "fr": "Aujourd'hui, nous nous sommes assis confortablement sur le balcon."
   },
-  "PRES": {
-   "pl": "Siadam na tym krześle codziennie.",
-   "en": "I sit down on this chair every day.",
-   "es": "Me siento en esta silla todos los días.",
-   "fr": "Je m'assois sur cette chaise tous les jours."
-  },
   "CONT": {
    "pl": "Właśnie siadasz obok mnie.",
    "en": "You are sitting down next to me now.",
@@ -457,36 +445,6 @@
    "en": "You are going to sit down next to grandma soon.",
    "es": "Vas a sentarte al lado de la abuela.",
    "fr": "Tu vas t'asseoir à côté de la grand-mère."
-  },
-  "FUT": {
-   "pl": "On usiądzie obok mnie.",
-   "en": "He will sit down next to me.",
-   "es": "Se sentará a mi lado.",
-   "fr": "Il s'assoira à côté de moi."
-  },
-  "COND": {
-   "pl": "Chętnie byśmy usiedli z wami.",
-   "en": "We would sit down with you gladly.",
-   "es": "Nos sentaríamos con vosotros con gusto.",
-   "fr": "Nous nous assoirions avec vous avec plaisir."
-  },
-  "COND2": {
-   "pl": "Usiedlibyście przy tym oknie.",
-   "en": "You would have sat down by the window.",
-   "es": "Os habríais sentado junto a la ventana.",
-   "fr": "Vous seriez assis près de la fenêtre."
-  },
-  "SUBJ": {
-   "pl": "Chcę, żeby oni usiedli tutaj.",
-   "en": "I want them to sit down here.",
-   "es": "Quiero que se sienten aquí.",
-   "fr": "Je veux qu'ils s'assoient ici."
-  },
-  "SUBJ2": {
-   "pl": "Miałem nadzieję, że ona usiądzie z nami.",
-   "en": "I hoped she would sit down with us.",
-   "es": "Esperaba que se sentara con nosotros.",
-   "fr": "J'espérais qu'elle se soit assise avec nous."
   }
  },
  "more": {
@@ -558,6 +516,11 @@
      "es": "Por la mañana todavía se sienta en el sofá.",
      "pl": "Przed południem wciąż siedzi na kanapie.",
      "fr": "Le matin, il est encore sur le canapé."
+    },
+    {
+     "es": "Una mosca pequeña se sienta en el bolígrafo.",
+     "pl": "Mała mucha siada na długopisie.",
+     "fr": "Une petite mouche s'assoit sur le stylo de Greg."
     }
    ]
   },
@@ -636,16 +599,6 @@
     "es": "balcón",
     "fr": "balcon"
    },
-   "by": {
-    "pl": "przez",
-    "es": "por",
-    "fr": "par"
-   },
-   "came": {
-    "pl": "przyszła",
-    "es": "llegó",
-    "fr": "venait"
-   },
    "chair": {
     "pl": "krzesło",
     "es": "silla",
@@ -656,30 +609,15 @@
     "es": "cómodamente",
     "fr": "confortablement"
    },
-   "day": {
-    "pl": "dzień",
-    "es": "día",
-    "fr": "jour"
-   },
    "down": {
     "pl": "w dół",
     "es": "abajo",
     "fr": "en bas"
    },
-   "every": {
-    "pl": "każdy",
-    "es": "cada",
-    "fr": "chaque"
-   },
    "fell": {
     "pl": "upadł",
     "es": "cayó",
     "fr": "est tombé"
-   },
-   "gladly": {
-    "pl": "chętnie",
-    "es": "de buen grado, con gusto",
-    "fr": "volontiers"
    },
    "going": {
     "pl": "zamierza (is going to)",
@@ -705,16 +643,6 @@
     "pl": "on",
     "es": "él",
     "fr": "il"
-   },
-   "here": {
-    "pl": "tu",
-    "es": "aquí",
-    "fr": "ici"
-   },
-   "hoped": {
-    "pl": "miał nadzieję",
-    "es": "esperaba",
-    "fr": "espérait"
    },
    "i": {
     "pl": "ja",
@@ -771,11 +699,6 @@
     "es": "se sentaba",
     "fr": "s'asseyait"
    },
-   "she": {
-    "pl": "ona",
-    "es": "ella",
-    "fr": "elle"
-   },
    "silent": {
     "pl": "cichy",
     "es": "silencioso",
@@ -806,20 +729,10 @@
     "es": "artículo definido",
     "fr": "article défini"
    },
-   "them": {
-    "pl": "im",
-    "es": "les",
-    "fr": "les"
-   },
    "they": {
     "pl": "oni",
     "es": "ellos",
     "fr": "ils"
-   },
-   "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
    },
    "to": {
     "pl": "do",
@@ -836,50 +749,15 @@
     "es": "incómodo",
     "fr": "mal à l'aise"
    },
-   "us": {
-    "pl": "nam",
-    "es": "nos",
-    "fr": "nous"
-   },
-   "want": {
-    "pl": "chcą",
-    "es": "quieren",
-    "fr": "veulent"
-   },
    "we": {
     "pl": "my",
     "es": "nosotros",
     "fr": "nous"
    },
-   "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
-   },
    "when": {
     "pl": "kiedy",
     "es": "cuando",
     "fr": "quand"
-   },
-   "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
-   },
-   "window": {
-    "pl": "okno",
-    "es": "ventana",
-    "fr": "fenêtre"
-   },
-   "with": {
-    "pl": "z",
-    "es": "con",
-    "fr": "avec"
-   },
-   "would": {
-    "pl": "by (tryb warunkowy)",
-    "es": "-ría (condicional)",
-    "fr": "serait (conditionnel)"
    },
    "yesterday": {
     "pl": "wczoraj",
@@ -909,10 +787,6 @@
     "pl": "do (a + el)",
     "fr": "au (à + le)"
    },
-   "aquí": {
-    "pl": "tu",
-    "fr": "ici"
-   },
    "asiento": {
     "pl": "miejsce",
     "fr": "siège"
@@ -933,13 +807,13 @@
     "pl": "bank",
     "fr": "banque"
    },
+   "bolígrafo": {
+    "pl": "długopis",
+    "fr": "stylo"
+   },
    "callado": {
     "pl": "milczący",
     "fr": "silencieux"
-   },
-   "con": {
-    "pl": "z",
-    "fr": "avec"
    },
    "cuando": {
     "pl": "kiedy",
@@ -969,10 +843,6 @@
     "pl": "przed (delante de)",
     "fr": "devant (delante de)"
    },
-   "días": {
-    "pl": "dni",
-    "fr": "jours"
-   },
    "el": {
     "pl": "rodzajnik męski",
     "fr": "article masculin"
@@ -993,25 +863,13 @@
     "pl": "scena",
     "fr": "scène"
    },
-   "esperaba": {
-    "pl": "czekała",
-    "fr": "attendait"
-   },
    "esperó": {
     "pl": "czekała",
     "fr": "a attendu"
    },
-   "esta": {
-    "pl": "ta",
-    "fr": "cette"
-   },
    "gato": {
     "pl": "kot",
     "fr": "chat"
-   },
-   "gusto": {
-    "pl": "przyjemność",
-    "fr": "plaisir"
    },
    "habían": {
     "pl": "mieli (czas zaprzeszły)",
@@ -1029,10 +887,6 @@
     "pl": "niezręczny",
     "fr": "inconfortable"
    },
-   "junto": {
-    "pl": "obok (junto a)",
-    "fr": "à côté (junto a)"
-   },
    "kate": {
     "pl": "Kate (imię)",
     "fr": "Kate (prénom)"
@@ -1044,10 +898,6 @@
    "lado": {
     "pl": "strona, bok",
     "fr": "côté"
-   },
-   "los": {
-    "pl": "rodzajnik męski l.mn.",
-    "fr": "article masculin pluriel"
    },
    "luego": {
     "pl": "potem",
@@ -1069,13 +919,17 @@
     "pl": "mój",
     "fr": "mon, ma"
    },
+   "mosca": {
+    "pl": "mucha",
+    "fr": "mouche"
+   },
    "nos": {
     "pl": "nam",
     "fr": "nous"
    },
-   "nosotros": {
-    "pl": "my / nami",
-    "fr": "nous"
+   "pequeña": {
+    "pl": "mała",
+    "fr": "petite"
    },
    "pescador": {
     "pl": "rybak",
@@ -1085,10 +939,6 @@
     "pl": "przez",
     "fr": "par"
    },
-   "que": {
-    "pl": "że",
-    "fr": "que"
-   },
    "se": {
     "pl": "się",
     "fr": "se (pronom réfléchi)"
@@ -1097,10 +947,6 @@
     "pl": "siedząc",
     "fr": "assis"
    },
-   "sentara": {
-    "pl": "usiadła (sentara – tryb łączący od sentarse)",
-    "fr": "s'asseye (subjonctif de sentarse)"
-   },
    "sentó": {
     "pl": "usiadł",
     "fr": "s'est assis"
@@ -1108,18 +954,6 @@
    "sienta": {
     "pl": "siada",
     "fr": "s'assoit"
-   },
-   "sienten": {
-    "pl": "czują (se sienten – czują się)",
-    "fr": "sentent (se sienten – ils se sentent)"
-   },
-   "siento": {
-    "pl": "czuję (sentirse – czuć się)",
-    "fr": "je me sens (sentirse – se sentir)"
-   },
-   "silla": {
-    "pl": "krzesło",
-    "fr": "chaise"
    },
    "sillón": {
     "pl": "fotel",
@@ -1149,10 +983,6 @@
     "pl": "wciąż",
     "fr": "encore"
    },
-   "todos": {
-    "pl": "wszyscy",
-    "fr": "tous"
-   },
    "tom": {
     "pl": "Tom (imię)",
     "fr": "Tom (prénom)"
@@ -1161,9 +991,9 @@
     "pl": "jeden",
     "fr": "un"
    },
-   "ventana": {
-    "pl": "okno",
-    "fr": "fenêtre"
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
    },
    "y": {
     "pl": "i",
@@ -1203,10 +1033,6 @@
     "pl": "dziś",
     "es": "hoy"
    },
-   "avec": {
-    "pl": "z",
-    "es": "con"
-   },
    "balcon": {
     "pl": "balkon",
     "es": "balcón"
@@ -1214,14 +1040,6 @@
    "banc": {
     "pl": "ławka",
     "es": "banco (asiento)"
-   },
-   "cette": {
-    "pl": "ta",
-    "es": "esta"
-   },
-   "chaise": {
-    "pl": "krzesło",
-    "es": "silla"
    },
    "confortable": {
     "pl": "wygodny",
@@ -1267,10 +1085,6 @@
     "pl": "w",
     "es": "en"
    },
-   "entré": {
-    "pl": "wszedł",
-    "es": "entró"
-   },
    "et": {
     "pl": "i",
     "es": "y"
@@ -1278,10 +1092,6 @@
    "fauteuil": {
     "pl": "fotel",
     "es": "sillón"
-   },
-   "fenêtre": {
-    "pl": "okno",
-    "es": "ventana"
    },
    "grand-mère": {
     "pl": "babcia",
@@ -1294,10 +1104,6 @@
    "hier": {
     "pl": "wczoraj",
     "es": "ayer"
-   },
-   "ici": {
-    "pl": "tutaj",
-    "es": "aquí"
    },
    "il": {
     "pl": "on",
@@ -1315,10 +1121,6 @@
     "pl": "ja",
     "es": "yo"
    },
-   "jours": {
-    "pl": "dni",
-    "es": "días"
-   },
    "l'aide": {
     "pl": "pomoc",
     "es": "ayuda"
@@ -1330,10 +1132,6 @@
    "le": {
     "pl": "rodzajnik określony",
     "es": "artículo determinado"
-   },
-   "les": {
-    "pl": "rodzajnik liczby mnogiej",
-    "es": "artículo plural"
    },
    "ma": {
     "pl": "moja",
@@ -1371,14 +1169,6 @@
     "pl": "mała",
     "es": "pequeña"
    },
-   "plaisir": {
-    "pl": "przyjemność",
-    "es": "placer"
-   },
-   "près": {
-    "pl": "blisko",
-    "es": "cerca"
-   },
    "puis": {
     "pl": "potem",
     "es": "luego"
@@ -1386,14 +1176,6 @@
    "pêcheur": {
     "pl": "rybak",
     "es": "pescador"
-   },
-   "qu'elle": {
-    "pl": "że ona",
-    "es": "que ella"
-   },
-   "qu'ils": {
-    "pl": "że oni",
-    "es": "que ellos"
    },
    "quand": {
     "pl": "kiedy",
@@ -1419,17 +1201,9 @@
     "pl": "scena",
     "es": "escenario"
    },
-   "se": {
-    "pl": "się",
-    "es": "se"
-   },
    "siège": {
     "pl": "miejsce (do siedzenia)",
     "es": "asiento"
-   },
-   "soit": {
-    "pl": "jest (tryb łączący)",
-    "es": "sea (subjuntivo)"
    },
    "soleil": {
     "pl": "słońce",
@@ -1447,10 +1221,6 @@
     "pl": "długopis",
     "es": "bolígrafo"
    },
-   "suis": {
-    "pl": "jestem",
-    "es": "soy/estoy"
-   },
    "sur": {
     "pl": "na",
     "es": "sobre"
@@ -1467,10 +1237,6 @@
     "pl": "Tom (imię)",
     "es": "Tom (nombre)"
    },
-   "tous": {
-    "pl": "wszyscy",
-    "es": "todos"
-   },
    "train": {
     "pl": "pociąg",
     "es": "tren"
@@ -1486,10 +1252,6 @@
    "une": {
     "pl": "rodzajnik nieokreślony (żeński)",
     "es": "artículo indefinido (femenino)"
-   },
-   "vous": {
-    "pl": "wy",
-    "es": "ustedes"
    },
    "à": {
     "pl": "do",
@@ -1519,18 +1281,52 @@
    "is sitting down": "en/tts/e0749dabe935.m4a",
    "He sat down in the uncomfortable leather chair.": "en/tts/4f8f7f11d758.m4a",
    "The pupils sit down and listen.": "en/tts/ac5600b74a8a.m4a",
+   "comfortably": "en/tts/165a4c110dc8.m4a",
+   "fell": "en/tts/59d8fb68d61a.m4a",
+   "leather": "en/tts/0e91fa3cde31.m4a",
+   "pupils": "en/tts/0b140e3aa03e.m4a",
+   "silent": "en/tts/87b90900a75d.m4a",
+   "sit": "en/tts/1fca9dfd7565.m4a",
+   "sitting": "en/tts/eff48ba9d5d3.m4a",
+   "uncomfortable": "en/tts/5c06c7f2660a.m4a",
+   "When we arrived, they had already sat down at the table.": "en/tts/f808de16a98c.m4a",
+   "I sat down on the throne and fell silent.": "en/tts/aa3588d71961.m4a",
+   "He sat down at my table yesterday.": "en/tts/d86422d4db6e.m4a",
+   "Today we have sat down comfortably on the balcony.": "en/tts/9b2041e08745.m4a",
+   "You are sitting down next to me now.": "en/tts/f5178e0ae986.m4a",
+   "You are going to sit down next to grandma soon.": "en/tts/7651a090d061.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
    "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "balcony": "en/tts/c57aa20e3592.m4a",
    "chair": "en/tts/d4548c9101df.m4a",
    "down": "en/tts/224fad890167.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "grandma": "en/tts/3faaa3f43861.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
    "he": "en/tts/3d4e90077c2c.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
-   "leather": "en/tts/0e91fa3cde31.m4a",
    "listen": "en/tts/b9c1a5d1c93a.m4a",
-   "pupils": "en/tts/0b140e3aa03e.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
    "sat": "en/tts/fa8b6273bed7.m4a",
-   "sit": "en/tts/1fca9dfd7565.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
+   "table": "en/tts/c30a62b420ec.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
-   "uncomfortable": "en/tts/5c06c7f2660a.m4a"
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "sentarse": "es/tts/0460b07ebfe7.m4a",
@@ -1611,11 +1407,33 @@
    "Su gato se sienta en la mesa.": "es/tts/25ca5d3b2a8f.m4a",
    "Emma se sienta entre Tom y Kate.": "es/tts/d0d4d12e1580.m4a",
    "Luego Tom se sienta en un banco al sol.": "es/tts/14c78a00b7e7.m4a",
-   "al": "es/tts/44aa61196e17.m4a",
+   "Por la mañana todavía se sienta en el sofá.": "es/tts/06d95bb7aed7.m4a",
+   "Una mosca pequeña se sienta en el bolígrafo.": "es/tts/86a2b869f4a2.m4a",
    "asiento": "es/tts/e695a1c9d3dc.m4a",
+   "balcón": "es/tts/ea2cbef0d1a4.m4a",
+   "callado": "es/tts/6f0cc5898d38.m4a",
+   "cuero": "es/tts/c8b633e48c88.m4a",
+   "cómodamente": "es/tts/c0672a8f4e48.m4a",
+   "incómodo": "es/tts/0b3f967db006.m4a",
+   "kate": "es/tts/519461c4c41e.m4a",
+   "mosca": "es/tts/ff9c2d335ee1.m4a",
+   "sillón": "es/tts/4c3c42d2ecd7.m4a",
+   "sofá": "es/tts/0d6cc3280f03.m4a",
+   "Cuando llegamos, ya se habían sentado en la mesa.": "es/tts/f3da5ac1acdb.m4a",
+   "Me senté en el trono y me quedé callado.": "es/tts/2e187869e987.m4a",
+   "Ayer se sentó en mi mesa.": "es/tts/aa34241751d7.m4a",
+   "Hoy nos hemos sentado cómodamente en el balcón.": "es/tts/f463fa986686.m4a",
+   "Te estás sentando a mi lado ahora.": "es/tts/b2fb527f4056.m4a",
+   "Vas a sentarte al lado de la abuela.": "es/tts/958676d70ce1.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
    "ayuda": "es/tts/a805e63c32d9.m4a",
    "banco": "es/tts/0af31e3df308.m4a",
-   "cuero": "es/tts/c8b633e48c88.m4a",
+   "bolígrafo": "es/tts/79325422d674.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
    "cómodo": "es/tts/c2ca2a2e0c2c.m4a",
    "de": "es/tts/4b1fc4397795.m4a",
    "del": "es/tts/d57a7983d7a4.m4a",
@@ -1627,22 +1445,34 @@
    "escenario": "es/tts/01baa63993e3.m4a",
    "esperó": "es/tts/5b7dafc8c451.m4a",
    "gato": "es/tts/a91152707cda.m4a",
-   "incómodo": "es/tts/0b3f967db006.m4a",
-   "kate": "es/tts/519461c4c41e.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
    "la": "es/tts/9416d4f35ecb.m4a",
+   "lado": "es/tts/dd98eea18ed9.m4a",
    "luego": "es/tts/7614dcc2b91c.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
    "mesa": "es/tts/f3b30cee4f47.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "nos": "es/tts/8122a3b51e04.m4a",
+   "pequeña": "es/tts/ab5a6aa54002.m4a",
    "pescador": "es/tts/70cc83d86670.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
    "se": "es/tts/fafa7ecb9d06.m4a",
+   "sentado": "es/tts/4a9fae26b2be.m4a",
    "sentó": "es/tts/28fea41f66d9.m4a",
    "sienta": "es/tts/9b809b2efe32.m4a",
-   "sillón": "es/tts/4c3c42d2ecd7.m4a",
    "sol": "es/tts/e94776c34dea.m4a",
    "su": "es/tts/c619ffd5590a.m4a",
    "suelo": "es/tts/f63812d63a9a.m4a",
+   "te": "es/tts/c1cfda726d63.m4a",
+   "todavía": "es/tts/97a2cf79a2a2.m4a",
    "tom": "es/tts/18b604f47c51.m4a",
    "un": "es/tts/fc4940493590.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "s'asseoir": "fr/tts/0c24feb29db6.m4a",

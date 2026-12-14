@@ -422,12 +422,6 @@
    "es": "El niño pagó y corrió a casa.",
    "fr": "Le garçon paya et courut à la maison."
   },
-  "IMPF": {
-   "pl": "Płaciłeś rachunek, kiedy przyszedłem.",
-   "en": "You were paying the bill when I arrived.",
-   "es": "Pagabas la cuenta cuando llegué.",
-   "fr": "Tu payais l'addition quand je suis arrivé."
-  },
   "PAST": {
    "pl": "On zapłacił wczoraj za obiad.",
    "en": "He paid for lunch yesterday.",
@@ -439,12 +433,6 @@
    "en": "We have already paid the bill.",
    "es": "Ya hemos pagado la cuenta.",
    "fr": "Nous avons déjà payé l'addition."
-  },
-  "PRES": {
-   "pl": "Płacę za kawę.",
-   "en": "I pay for the coffee.",
-   "es": "Pago el café.",
-   "fr": "Je paye le café."
   },
   "CONT": {
    "pl": "Płacicie teraz za obiad?",
@@ -458,35 +446,11 @@
    "es": "Vamos a pagar la pizza enseguida.",
    "fr": "Nous allons payer la pizza tout de suite."
   },
-  "FUT": {
-   "pl": "Zapłacą rachunek jutro.",
-   "en": "They will pay the bill tomorrow.",
-   "es": "Pagarán la cuenta mañana.",
-   "fr": "Ils payeront l'addition demain."
-  },
-  "COND": {
-   "pl": "Czy zapłaciłbyś za mnie?",
-   "en": "Would you pay for me?",
-   "es": "¿Pagarías por mí?",
-   "fr": "Payerais-tu pour moi ?"
-  },
   "COND2": {
    "pl": "Zapłacilibyśmy, ale nie mieliśmy pieniędzy.",
    "en": "We would have paid, but we had no money.",
    "es": "Habríamos pagado, pero no teníamos dinero.",
    "fr": "Nous aurions payé, mais nous n'avions pas d'argent."
-  },
-  "SUBJ": {
-   "pl": "Mam nadzieję, że zapłacicie zadatek dzisiaj.",
-   "en": "I hope that you pay the deposit today.",
-   "es": "Espero que paguéis la reserva hoy.",
-   "fr": "J'espère que vous payiez l'acompte aujourd'hui."
-  },
-  "SUBJ2": {
-   "pl": "Miałam nadzieję, że ona zapłaciła dziś rano.",
-   "en": "I hoped that she paid this morning.",
-   "es": "Esperaba que pagara esta mañana.",
-   "fr": "J'espérais qu'elle ait payé ce matin."
   }
  },
  "more": {
@@ -541,6 +505,12 @@
      "pl": "Potem płaci i wychodzi.",
      "es": "Después paga y sale.",
      "fr": "Après, il paie et sort."
+    },
+    {
+     "en": "But now, he always pays attention.",
+     "pl": "Teraz zawsze uważa.",
+     "es": "Ahora siempre presta mucha atención a sus llaves.",
+     "fr": "Maintenant, il fait toujours attention."
     }
    ]
   },
@@ -629,6 +599,11 @@
     "es": "ya",
     "fr": "déjà"
    },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
    "and": {
     "pl": "i",
     "es": "y",
@@ -644,10 +619,10 @@
     "es": "son",
     "fr": "sont"
    },
-   "arrived": {
-    "pl": "dotarł",
-    "es": "llegó",
-    "fr": "est arrivé"
+   "attention": {
+    "pl": "uwaga",
+    "es": "atención",
+    "fr": "attention"
    },
    "back": {
     "pl": "z powrotem",
@@ -673,11 +648,6 @@
     "pl": "gotówka",
     "es": "efectivo",
     "fr": "en liquide"
-   },
-   "coffee": {
-    "pl": "kawa",
-    "es": "café",
-    "fr": "café"
    },
    "earlier": {
     "pl": "wcześniej",
@@ -749,16 +719,6 @@
     "es": "a casa",
     "fr": "maison"
    },
-   "hope": {
-    "pl": "nadziei",
-    "es": "esperanza",
-    "fr": "espoir"
-   },
-   "hoped": {
-    "pl": "miał nadzieję",
-    "es": "esperaba",
-    "fr": "espérait"
-   },
    "hotel": {
     "pl": "hotel",
     "es": "hotel",
@@ -784,11 +744,6 @@
     "es": "almuerzo",
     "fr": "déjeuner"
    },
-   "me": {
-    "pl": "mnie",
-    "es": "me",
-    "fr": "me"
-   },
    "membership": {
     "pl": "członkostwo",
     "es": "afiliación",
@@ -798,11 +753,6 @@
     "pl": "pieniądze",
     "es": "dinero",
     "fr": "argent"
-   },
-   "morning": {
-    "pl": "rano",
-    "es": "mañana",
-    "fr": "matin"
    },
    "no": {
     "pl": "żaden",
@@ -869,20 +819,10 @@
     "es": "bastante",
     "fr": "plutôt"
    },
-   "she": {
-    "pl": "ona",
-    "es": "ella",
-    "fr": "elle"
-   },
    "soon": {
     "pl": "wkrótce",
     "es": "pronto",
     "fr": "bientôt"
-   },
-   "that": {
-    "pl": "że",
-    "es": "que",
-    "fr": "que"
    },
    "the": {
     "pl": "rodzajnik określony",
@@ -899,25 +839,10 @@
     "es": "ellos",
     "fr": "ils"
    },
-   "this": {
-    "pl": "ten",
-    "es": "este",
-    "fr": "ce"
-   },
    "to": {
     "pl": "do",
     "es": "a",
     "fr": "à"
-   },
-   "today": {
-    "pl": "dziś",
-    "es": "hoy",
-    "fr": "aujourd'hui"
-   },
-   "tomorrow": {
-    "pl": "jutro",
-    "es": "mañana",
-    "fr": "demain"
    },
    "twenty": {
     "pl": "dwadzieścia",
@@ -938,21 +863,6 @@
     "pl": "poszedł",
     "es": "fue",
     "fr": "est allé"
-   },
-   "were": {
-    "pl": "były",
-    "es": "eran",
-    "fr": "étaient"
-   },
-   "when": {
-    "pl": "kiedy",
-    "es": "cuando",
-    "fr": "quand"
-   },
-   "will": {
-    "pl": "będzie (czas przyszły)",
-    "es": "futuro (will + verbo)",
-    "fr": "futur"
    },
    "without": {
     "pl": "bez",
@@ -1000,10 +910,6 @@
     "pl": "wczoraj",
     "fr": "hier"
    },
-   "café": {
-    "pl": "kawa",
-    "fr": "café"
-   },
    "casa": {
     "pl": "dom",
     "fr": "maison"
@@ -1023,10 +929,6 @@
    "corrió": {
     "pl": "pobiegł",
     "fr": "courut"
-   },
-   "cuando": {
-    "pl": "kiedy",
-    "fr": "quand"
    },
    "cuenta": {
     "pl": "opowiada (contar)",
@@ -1072,18 +974,6 @@
     "pl": "od razu",
     "fr": "tout de suite"
    },
-   "esperaba": {
-    "pl": "czekała",
-    "fr": "attendait"
-   },
-   "espero": {
-    "pl": "mam nadzieję (esperar – mieć nadzieję)",
-    "fr": "j'espère (esperar – espérer)"
-   },
-   "esta": {
-    "pl": "ta",
-    "fr": "cette"
-   },
    "euros": {
     "pl": "euro",
     "fr": "euros"
@@ -1112,10 +1002,6 @@
     "pl": "hotel",
     "fr": "hôtel"
    },
-   "hoy": {
-    "pl": "dziś",
-    "fr": "aujourd'hui"
-   },
    "la": {
     "pl": "rodzajnik żeński",
     "fr": "article féminin"
@@ -1124,17 +1010,9 @@
     "pl": "mu",
     "fr": "lui"
    },
-   "mañana": {
-    "pl": "rano",
-    "fr": "matin"
-   },
    "mi": {
     "pl": "mój",
     "fr": "mon, ma"
-   },
-   "mí": {
-    "pl": "mnie",
-    "fr": "moi"
    },
    "niño": {
     "pl": "chłopiec",
@@ -1159,10 +1037,6 @@
    "pagar": {
     "pl": "zapłacić",
     "fr": "payer"
-   },
-   "pago": {
-    "pl": "płatność",
-    "fr": "paiement"
    },
    "pagué": {
     "pl": "zapłaciłem",
@@ -1192,10 +1066,6 @@
     "pl": "plastik",
     "fr": "plastique"
    },
-   "por": {
-    "pl": "przez",
-    "fr": "par"
-   },
    "problemas": {
     "pl": "problemy",
     "fr": "problèmes"
@@ -1203,14 +1073,6 @@
    "puerto": {
     "pl": "port",
     "fr": "port"
-   },
-   "que": {
-    "pl": "że",
-    "fr": "que"
-   },
-   "reserva": {
-    "pl": "rezerwacja",
-    "fr": "réservation"
    },
    "rápidamente": {
     "pl": "szybko",
@@ -1278,21 +1140,9 @@
     "pl": "ma",
     "es": "tiene"
    },
-   "ait": {
-    "pl": "ma (tryb łączący)",
-    "es": "haya (subjuntivo)"
-   },
    "allons": {
     "pl": "idziemy (aller)",
     "es": "vamos (aller)"
-   },
-   "arrivé": {
-    "pl": "dotarł",
-    "es": "llegó"
-   },
-   "aujourd'hui": {
-    "pl": "dziś",
-    "es": "hoy"
    },
    "aurions": {
     "pl": "aurions invité – zaprosilibyśmy",
@@ -1309,14 +1159,6 @@
    "avons": {
     "pl": "mieliśmy (czasownik avoir)",
     "es": "tenemos (avoir)"
-   },
-   "café": {
-    "pl": "kawa",
-    "es": "café"
-   },
-   "ce": {
-    "pl": "ten",
-    "es": "este"
    },
    "cher": {
     "pl": "drogo",
@@ -1341,10 +1183,6 @@
    "de": {
     "pl": "przyimek de",
     "es": "de"
-   },
-   "demain": {
-    "pl": "jutro",
-    "es": "mañana"
    },
    "donné": {
     "pl": "dała",
@@ -1398,10 +1236,6 @@
     "pl": "mam",
     "es": "tengo"
    },
-   "j'espère": {
-    "pl": "mam nadzieję",
-    "es": "espero"
-   },
    "je": {
     "pl": "ja",
     "es": "yo"
@@ -1442,10 +1276,6 @@
     "pl": "dom",
     "es": "casa"
    },
-   "matin": {
-    "pl": "ranek",
-    "es": "mañana"
-   },
    "moi": {
     "pl": "mnie",
     "es": "mí"
@@ -1478,10 +1308,6 @@
     "pl": "pizza",
     "es": "pizza"
    },
-   "pour": {
-    "pl": "dla",
-    "es": "para"
-   },
    "pâtisserie": {
     "pl": "ciasto",
     "es": "pastel"
@@ -1489,18 +1315,6 @@
    "père": {
     "pl": "ojciec",
     "es": "padre"
-   },
-   "qu'elle": {
-    "pl": "że ona",
-    "es": "que ella"
-   },
-   "quand": {
-    "pl": "kiedy",
-    "es": "cuando"
-   },
-   "que": {
-    "pl": "że",
-    "es": "que"
    },
    "rapidement": {
     "pl": "szybko",
@@ -1529,10 +1343,6 @@
    "train": {
     "pl": "pociąg",
     "es": "tren"
-   },
-   "tu": {
-    "pl": "ty",
-    "es": "tú"
    },
    "un": {
     "pl": "rodzajnik nieokreślony",
@@ -1586,36 +1396,71 @@
    "Anna pays and goes home.": "en/tts/38a9feec7c33.m4a",
    "Paul pays and goes home.": "en/tts/c4d7bacbd1b7.m4a",
    "Then he pays and leaves.": "en/tts/a6b9bd94adb2.m4a",
-   "a": "en/tts/714d685ab288.m4a",
-   "and": "en/tts/9ecdfd42716c.m4a",
+   "Then he pays and goes out.": "en/tts/4bb6f67a6740.m4a",
+   "But now, he always pays attention.": "en/tts/88338b880f58.m4a",
    "anna": "en/tts/103b40edc9ef.m4a",
+   "attention": "en/tts/b0fc144387c7.m4a",
    "back": "en/tts/b869194563ef.m4a",
-   "big": "en/tts/c3b0d5a7621d.m4a",
-   "but": "en/tts/bed05d6a91e6.m4a",
+   "boy": "en/tts/5adb761bfb23.m4a",
    "cash": "en/tts/7e3e35570a0c.m4a",
    "euros": "en/tts/24344335a6ff.m4a",
    "expensive": "en/tts/3a4018d2f7d0.m4a",
    "father": "en/tts/0f76ccf92f5c.m4a",
    "gave": "en/tts/6f503a096547.m4a",
    "goes": "en/tts/7ced26cafc4f.m4a",
-   "he": "en/tts/3d4e90077c2c.m4a",
    "hesitating": "en/tts/0db98515d3aa.m4a",
+   "hotel": "en/tts/a4a65d7ccb16.m4a",
+   "leaves": "en/tts/83103287e731.m4a",
+   "lunch": "en/tts/8320c9a932a5.m4a",
+   "membership": "en/tts/1ed21462acca.m4a",
+   "no": "en/tts/38526582a235.m4a",
+   "out": "en/tts/ea5e94e05b01.m4a",
+   "pastry": "en/tts/9cc877473f79.m4a",
+   "paul": "en/tts/99cf364eb745.m4a",
+   "paying": "en/tts/c98e73ec0a05.m4a",
+   "pizza": "en/tts/1666b740a60f.m4a",
+   "ran": "en/tts/f46638c55efb.m4a",
+   "rapidly": "en/tts/2e7a4efaffe1.m4a",
+   "rather": "en/tts/70a8d1bba0b2.m4a",
+   "twenty": "en/tts/82ba0a206a22.m4a",
+   "went": "en/tts/02e0d661c971.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "They had paid for the hotel earlier.": "en/tts/64fea0738f74.m4a",
+   "The boy paid and ran home.": "en/tts/9a988b268e3c.m4a",
+   "He paid for lunch yesterday.": "en/tts/8c133462a1ad.m4a",
+   "We have already paid the bill.": "en/tts/3feef5f731a4.m4a",
+   "Are you paying for lunch now?": "en/tts/c68ffd18833f.m4a",
+   "We are going to pay for the pizza soon.": "en/tts/b9d5466817e2.m4a",
+   "We would have paid, but we had no money.": "en/tts/b28e2317efc4.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "already": "en/tts/be336a00c5a3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "earlier": "en/tts/af7a7603cd8e.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
    "him": "en/tts/2118f4eb7e4b.m4a",
    "home": "en/tts/8f0684e0edcc.m4a",
    "i": "en/tts/ce71bba21ec8.m4a",
    "in": "en/tts/41b6ba096cbd.m4a",
-   "leaves": "en/tts/83103287e731.m4a",
-   "membership": "en/tts/1ed21462acca.m4a",
-   "pastry": "en/tts/9cc877473f79.m4a",
-   "paul": "en/tts/99cf364eb745.m4a",
-   "rapidly": "en/tts/2e7a4efaffe1.m4a",
-   "rather": "en/tts/70a8d1bba0b2.m4a",
+   "money": "en/tts/903cf8866804.m4a",
+   "now": "en/tts/ea12061777e4.m4a",
+   "soon": "en/tts/635aee2e4e0e.m4a",
    "the": "en/tts/7b71b96a4758.m4a",
    "then": "en/tts/93e76da41afb.m4a",
-   "twenty": "en/tts/82ba0a206a22.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
    "was": "en/tts/558a123d259a.m4a",
-   "went": "en/tts/02e0d661c971.m4a",
-   "without": "en/tts/aff139d8107a.m4a"
+   "we": "en/tts/5c3e735139b6.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "pagar": "es/tts/70663ae8aadd.m4a",
@@ -1690,36 +1535,72 @@
    "Después paga y sale.": "es/tts/75c4074a6bf9.m4a",
    "Anna paga y va a casa.": "es/tts/9bd0b92c3812.m4a",
    "Paul paga y vuelve a casa.": "es/tts/c08c5ee8c63c.m4a",
-   "a": "es/tts/87f52d079bc2.m4a",
+   "Ahora Diego paga la tasa del puerto sin problemas.": "es/tts/e46810ec52da.m4a",
+   "almuerzo": "es/tts/028eb61b8c31.m4a",
    "anna": "es/tts/ca31363bc5c2.m4a",
-   "casa": "es/tts/36882712a721.m4a",
    "compró": "es/tts/8f08950727dd.m4a",
-   "con": "es/tts/8b696e4cdcf8.m4a",
-   "de": "es/tts/4b1fc4397795.m4a",
-   "después": "es/tts/4fc9047f84dd.m4a",
-   "dio": "es/tts/5de266bca4c1.m4a",
+   "corrió": "es/tts/381c3e21583d.m4a",
+   "cuenta": "es/tts/ae3c1ed60207.m4a",
    "efectivo": "es/tts/167827b8aa99.m4a",
-   "en": "es/tts/d1aea7899263.m4a",
    "euros": "es/tts/6e8c7ddbc494.m4a",
    "gaseosa": "es/tts/3627f8cf9771.m4a",
    "grande": "es/tts/4cadfa0b2ab6.m4a",
-   "le": "es/tts/daff42d8baf5.m4a",
-   "mi": "es/tts/b1c80c73b76c.m4a",
+   "hotel": "es/tts/125fe03fe0d1.m4a",
+   "niño": "es/tts/c83346f70e8c.m4a",
    "padre": "es/tts/1228651231d0.m4a",
-   "pastel": "es/tts/7c7c033fa9cb.m4a",
+   "pagado": "es/tts/39a1ff563327.m4a",
    "paul": "es/tts/0f08cce32483.m4a",
+   "pizza": "es/tts/c0e1c05f6027.m4a",
    "plástico": "es/tts/da1f18944a47.m4a",
+   "problemas": "es/tts/9f0adada8d71.m4a",
+   "puerto": "es/tts/26b084c3c900.m4a",
    "rápidamente": "es/tts/1363672ddf43.m4a",
    "sale": "es/tts/596c72fa5547.m4a",
-   "su": "es/tts/c619ffd5590a.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
    "tarjeta": "es/tts/01a0b4feec3a.m4a",
+   "tasa": "es/tts/ead025a538f2.m4a",
+   "veinte": "es/tts/ccb58912f9c6.m4a",
+   "Habían pagado el hotel antes.": "es/tts/7f77724789b4.m4a",
+   "El niño pagó y corrió a casa.": "es/tts/5b3f5ebed43a.m4a",
+   "Ayer pagó la comida.": "es/tts/44df105d96f1.m4a",
+   "Ya hemos pagado la cuenta.": "es/tts/133d7603a848.m4a",
+   "¿Estáis pagando el almuerzo ahora?": "es/tts/9261e60ee756.m4a",
+   "Vamos a pagar la pizza enseguida.": "es/tts/0f2076a35d86.m4a",
+   "Habríamos pagado, pero no teníamos dinero.": "es/tts/97b30ba9ee41.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "ahora": "es/tts/b1cba20279d7.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "comida": "es/tts/435da6c0226b.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "diego": "es/tts/abeee62e7579.m4a",
+   "dinero": "es/tts/3d39d128368b.m4a",
+   "dio": "es/tts/5de266bca4c1.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "enseguida": "es/tts/970582973cd6.m4a",
+   "habríamos": "es/tts/f1a7e36d118a.m4a",
+   "habían": "es/tts/8539146f0255.m4a",
+   "hemos": "es/tts/635391b202cb.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "pastel": "es/tts/7c7c033fa9cb.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
    "un": "es/tts/fc4940493590.m4a",
    "una": "es/tts/1d958126de4a.m4a",
    "va": "es/tts/f3f0df750441.m4a",
-   "veinte": "es/tts/ccb58912f9c6.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
    "volví": "es/tts/92b7ca92c55c.m4a",
    "vuelve": "es/tts/512064d8dfc0.m4a",
-   "y": "es/tts/a9fe4378ffb7.m4a"
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "payer": "fr/tts/9f477ebe17e4.m4a",

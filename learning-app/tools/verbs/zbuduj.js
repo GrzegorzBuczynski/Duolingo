@@ -10,6 +10,7 @@ const { tenses } = require('./czasy')
 const { SLOTS } = require('./morph')
 const { hasForm } = require('./formyczasow')
 const { TARGETS, slotsOf } = require('./przyklady')
+const { formsOf, glossOptions } = require('./opowiesci')
 const { storyExamples, verbSentences } = require('./zopowiesci')
 
 const OUT = path.join(__dirname, '..', '..', 'backend', 'src', 'main', 'resources', 'content', 'verbs')
@@ -66,11 +67,35 @@ function textsToRecord(item) {
 }
 
 /**
+ * Dymki czasownikow w przykladach: zawsze bezokolicznik. Zwraca funkcje (czasownik pliku, jezyk, slowo, tlumaczenie
+ * z opowiesci) -> tlumaczenia albo null, gdy slowo nie jest czasownikiem. verbsOf(jezyk, slowo) - czasowniki o takiej formie.
+ */
+function infinitives(items, verbsOf) {
+  const byId = new Map(items.map((it) => [it.verb.id, it]))
+  const polish = new Map()
+  const known = (id) => {
+    if (!polish.has(id)) polish.set(id, formsOf(byId.get(id), 'pl'))
+    return polish.get(id)
+  }
+  return (own, lang, word, gloss) => {
+    const found = verbsOf(lang, word).filter((v) => byId.has(v.id))
+    const isOwn = found.some((v) => v[lang].head === own[lang].head)
+    // inny czasownik tylko, gdy tlumaczenie z opowiesci jest jego forma ("works": pracuje; nie rzeczownik "praca")
+    const verb = isOwn ? own : found.find((v) => glossOptions(gloss?.pl ?? '').some((o) => known(v.id).has(o)))
+    if (!verb) return null
+    const phrase = isOwn && verb[lang].rest ? ` (${verb.titles[lang]})` : '' // "take" w "take a shower"
+    const titles = { pl: verb.pl, ...verb.titles }
+    return Object.fromEntries(TARGETS[lang].filter((t) => titles[t]).map((t) => [t, titles[t] + phrase]))
+  }
+}
+
+/**
  * items z conjugated(), examples, glossary -> pliki; zwraca liczby do raportu. Czasownik z odmiana niepotwierdzona
  * druga odpowiedzia ("raz") nie wchodzi; bez przykladow wchodzi - widok pokazuje wtedy sama odmiane.
  * fallback - tlumaczenia z dymkow opowiesci dla slow, ktorych nie ma w glossary.
  */
-function build(items, examples, glossary, fallback = {}) {
+function build(items, examples, { glossary, fallback, verbsOf }) {
+  const infinitive = infinitives(items, verbsOf)
   fs.mkdirSync(ITEMS, { recursive: true })
   const list = []
   const names = tenses()
@@ -91,7 +116,11 @@ function build(items, examples, glossary, fallback = {}) {
     for (const lang of langs) {
       item.more[lang] = moreExamples(it, lang, names[lang], item.examples, stories)
       const words = new Set(sentencesOf(item, lang).flatMap((s) => (s[lang] || '').split(/\s+/).map(wordKey)).filter(Boolean))
-      item.glossary[lang] = Object.fromEntries([...words].sort().map((w) => [w, glossary[lang]?.[w] ?? fallback[lang]?.[w]]).filter(([, t]) => t))
+      item.glossary[lang] = Object.fromEntries([...words].sort().map((w) => {
+        const other = fallback[lang]?.[w]
+        const isOwn = verbsOf(lang, w).some((v) => v[lang].head === verb[lang].head)
+        return [w, (isOwn && infinitive(verb, lang, w)) || glossary[lang]?.[w] || infinitive(verb, lang, w, other) || other]
+      }).filter(([, t]) => t))
     }
     const old = oldAudio(verb.id)
     const needed = textsToRecord(item)

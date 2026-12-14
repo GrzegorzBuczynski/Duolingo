@@ -49,6 +49,7 @@
 - Osobny kafelek na Nauce: lista czasowników z wyborem poziomów jak w Opowieściach.
 - Widok czasownika: odmiana przez osoby w jednym czasie, obok odpowiednik w języku źródłowym, przykłady użycia na osobnej
   zakładce: w każdym czasie przyciski „Odmiana” i „Przykłady” (razem nie mieszczą się na telefonie).
+- Dymek czasownika w przykładach pokazuje bezokolicznik („play” → „grać”), a nie przypadkową formę osobową („grają”).
   Start od czasu teraźniejszego; strzałki przy dolnej krawędzi: w lewo kolejne czasy przeszłe, w prawo przyszłe, potem tryb
   przypuszczający i łączący.
 - W przykładach klik słowa = dymek z tłumaczeniem i dźwięk słowa.
