@@ -34,7 +34,8 @@
 
 ## Opowieści i Słuchanie ([interfejs.md](interfejs.md#opowieści-i-słuchanie))
 
-- Jeden ciągły tekst, małe przyciski ▶ i tłumaczenie na końcu zdań; „Dalej” odsłania i **od razu czyta** następne zdanie;
+- Tekst 20 px, przyciski 32 px. Przyciski zdania nie ciągną za sobą ostatniego słowa do nowej linii (tekst ma być zwarty).
+- Jeden ciągły tekst, przyciski ▶ i tłumaczenie na końcu zdań; „Dalej” odsłania i **od razu czyta** następne zdanie;
   dolny pasek zawsze widoczny.
 - Klik słowa = dymek z tłumaczeniem i dźwięk słowa; 🔊 w dymku powtarza.
 - Na ścieżce opowieści poziomu są rozłożone równo w drugiej połowie działu (nie jednym blokiem na końcu).

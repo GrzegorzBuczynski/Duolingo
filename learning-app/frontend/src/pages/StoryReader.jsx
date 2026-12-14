@@ -14,7 +14,7 @@ const TRANSLATION = 'translation' // "indeks slowa" dymka z tlumaczeniem calego 
 
 function TranslateIcon() {
   return (
-    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2"
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2"
       strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <path d="M2 6h11M7.5 3v3M11 6c-1 4-4 7-8.500 8.500M4.500 6c1 3.500 3 6 6 7.500" />
       <path d="M12 21l4.500-11L21 21M13.500 17.500h6" />
@@ -164,14 +164,12 @@ export default function StoryReader() {
 
   function renderSentence(s, i) {
     const words = tokens(s.text)
-    const last = words.length - 1
     const open = bubble?.sentence === i && bubble.index === TRANSLATION
     return (
       <span key={i}>
         <span ref={playing === i ? playingRef : null} className={`story-sentence ${playing === i ? 'playing' : ''}`}>
-          {words.slice(0, last).map((t, j) => <span key={j}>{renderWord(t, i, j)} </span>)}
+          {words.map((t, j) => <span key={j}>{renderWord(t, i, j)} </span>)}
           <span className="story-end">
-            {renderWord(words[last], i, last)}
             <button className="story-btn play" aria-label={`Odtwórz zdanie ${i + 1}`} onClick={() => playSentence(i)}>▶</button>
             <span className="story-word-wrap">
               <button className={`story-btn ${open ? 'open' : ''}`} aria-label={`Tłumaczenie zdania ${i + 1}`}
