@@ -1,6 +1,6 @@
 # Tracker treści kursów
 
-> Plik generowany: `node tools/course.js tracker` (z `learning-app/`), stan na 2026-12-13. Nie edytuj ręcznie —
+> Plik generowany: `node tools/course.js tracker` (z `learning-app/`), stan na 2026-12-14. Nie edytuj ręcznie —
 > cele zmieniasz w `learning-app/tools/tracker-cele.json`, treść w kursach ([datasety.md](narzedzia/datasety.md),
 > [opowiesci.md](narzedzia/opowiesci.md)). Poziom słów = pole `level` kolektora, poziom opowieści = `level` w pliku opowieści.
 
@@ -8,13 +8,13 @@
 
 | Kurs | Słowa | Opowieści (etap 20 / cel 100) | Nagrania kart | Lekcje ścieżki |
 |---|---|---|---|---|
-| Angielski (`english`) | 7194 | 20 | 7194/7194 | 1129 |
-| Angielski z hiszpańskiego (`en_es`) | 6889 | 20 | 6889/6889 | 1059 |
-| Angielski z francuskiego (`en_fr`) | 6889 | 20 | 6889/6889 | 1060 |
-| Hiszpański (`es_pl`) | 6496 | 20 | 6496/6496 | 1009 |
-| Francuski (`fr_pl`) | 6491 | 20 | 6491/6491 | 1011 |
-| Francuski z hiszpańskiego (`fr_es`) | 6299 | 20 | 6299/6299 | 981 |
-| Hiszpański z francuskiego (`es_fr`) | 6299 | 20 | 6299/6299 | 981 |
+| Angielski (`english`) | 7194 | 363 | 7194/7194 | 1129 |
+| Angielski z hiszpańskiego (`en_es`) | 6889 | 363 | 6889/6889 | 1059 |
+| Angielski z francuskiego (`en_fr`) | 6889 | 363 | 6889/6889 | 1060 |
+| Hiszpański (`es_pl`) | 6496 | 363 | 6496/6496 | 1009 |
+| Francuski (`fr_pl`) | 6491 | 363 | 6491/6491 | 1011 |
+| Francuski z hiszpańskiego (`fr_es`) | 6299 | 363 | 6299/6299 | 981 |
+| Hiszpański z francuskiego (`es_fr`) | 6299 | 363 | 6299/6299 | 981 |
 
 ## Angielski (`english`)
 
@@ -22,11 +22,11 @@ pl → en; kart w kursie: 7194.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1144 / 1000 | 5 / 5 |
-| A2 | 1190 / 1000 | 5 / 5 |
-| B1 | 1490 / 1000 | 5 / 5 |
+| A1 | 1144 / 1000 | 87 / 5 |
+| A2 | 1190 / 1000 | 84 / 5 |
+| B1 | 1490 / 1000 | 109 / 5 |
 | B1.1 | 1079 / 0 | 0 / 0 |
-| B2 | 975 / 1000 | 5 / 5 |
+| B2 | 975 / 1000 | 83 / 5 |
 | B2.1 | 982 / 0 | 0 / 0 |
 | B2.2 | 334 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -54,6 +54,349 @@ Opowieści:
 - B2 · Wolontariuszka-tłumaczka — 15 zdań
 - B2 · Przeprosiny dwadzieścia lat później — 14 zdań
 - B2 · Rozmowa, która odwróciła role — 14 zdań
+- A1 · Smacznego po meczu — 9 zdań
+- A1 · Piknik w ogrodzie — 10 zdań
+- A1 · Nowy nauczyciel historii — 9 zdań
+- A1 · Nasza kopalnia w telewizji — 9 zdań
+- A1 · Nowa kurtka na wakacje — 10 zdań
+- A2 · Niedzielne ciasto dziadka — 14 zdań
+- A2 · Sztuka o tajemniczej wyspie — 14 zdań
+- A2 · Nowe mieszkanie Niny — 14 zdań
+- A2 · Nieznany piłkarz — 14 zdań
+- A2 · Debata o szkolnej modzie — 14 zdań
+- B1 · Kasjer z gitarą — 18 zdań
+- B1 · Wazon i stary list — 18 zdań
+- B1 · Fragment listu — 18 zdań
+- B1 · Nocna furgonetka Marty — 16 zdań
+- B1 · Burza nad targiem — 16 zdań
+- B2 · Rzeźbiarz spod cmentarza — 23 zdań
+- B2 · Ślubowanie dziadka — 23 zdań
+- B2 · Stragan Victora — 24 zdań
+- B2 · Surowy test młodego elektryka — 21 zdań
+- B2 · Niedzielne opowieści dziadka — 23 zdań
+- A1 · Moja rodzina — 6 zdań
+- A1 · W kawiarni — 6 zdań
+- A1 · Nowe mieszkanie — 8 zdań
+- A1 · Na plaży — 8 zdań
+- A1 · Mój pies — 8 zdań
+- A2 · Wycieczka do Barcelony — 10 zdań
+- A2 · Mecz piłki nożnej — 10 zdań
+- A2 · Gotujemy paellę — 10 zdań
+- A2 · Deszczowy weekend — 10 zdań
+- A2 · U lekarza — 10 zdań
+- B1 · Przepis babci, którego nikt nie zapisał — 13 zdań
+- B1 · Wolontariat w schronisku dla psów — 13 zdań
+- B1 · Zepsuty samochód na pustej drodze — 13 zdań
+- B1 · Pożegnalna impreza, która nie poszła zgodnie z planem — 13 zdań
+- B1 · Lekcje pływania w wieku sześćdziesięciu lat — 13 zdań
+- B2 · Rozmowa o pracę przez pomyłkę — 13 zdań
+- B2 · Wieś, która nie chciała autostrady — 15 zdań
+- B2 · Obraz kupiony za grosze — 15 zdań
+- B2 · Restauracja, która się nie poddała — 14 zdań
+- B2 · Pamiętny nocny dyżur — 14 zdań
+- A1 · Wizyta w rodzinnym mieście — 8 zdań
+- A1 · Nowe mieszkanie Pawła — 8 zdań
+- A1 · Kawałek tuńczyka dla przyjaciela — 10 zdań
+- A1 · Opowieść o wróżce i duchu — 9 zdań
+- A1 · Paella w Walencji — 9 zdań
+- A2 · Wizyta u lekarza — 13 zdań
+- A2 · Błąd na tablicy — 13 zdań
+- A2 · Podróż na południe — 14 zdań
+- A2 · Przyjaciel z listów — 14 zdań
+- A2 · Tydzień na wsi — 14 zdań
+- B1 · List uciekiniera — 16 zdań
+- B1 · Julia i warsztat nauki — 16 zdań
+- B1 · Widmo z pałacu — 17 zdań
+- B1 · Polityk w górskim domku — 16 zdań
+- B1 · Stary dom i nowe fundamenty — 18 zdań
+- B2 · Wyczyn na karnawale — 24 zdań
+- B2 · Wytrwałość Nadii — 23 zdań
+- A1 · Poranek Marie — 6 zdań
+- A1 · Na targu — 6 zdań
+- A1 · Moja rodzina — 8 zdań
+- A1 · W kawiarni — 8 zdań
+- A1 · Kot Léi — 8 zdań
+- A2 · Wakacje nad morzem — 9 zdań
+- A2 · Pierwszy dzień w pracy — 9 zdań
+- A2 · Zgubiony klucz — 9 zdań
+- A2 · Urodziny babci — 9 zdań
+- A2 · Pociągiem do Lyonu — 9 zdań
+- B1 · Zgubiony klucz sąsiadki — 13 zdań
+- B1 · Pierwszy dzień w nowej pracy — 13 zdań
+- B1 · Awaria pociągu i nowa znajomość — 13 zdań
+- B1 · Zdjęcie z 1968 roku — 13 zdań
+- B1 · Słodka wygrana — 13 zdań
+- B2 · List znaleziony podczas remontu — 15 zdań
+- B2 · Dziennikarka i anonimowy rozmówca — 15 zdań
+- B2 · Drzewo na granicy — 14 zdań
+- B2 · Nowe korzenie — 15 zdań
+- B2 · Kiedy głos zamilkł — 15 zdań
+- A1 · E-mail od siostry — 9 zdań
+- A1 · Ucieczka ze farmy — 9 zdań
+- A1 · Ból zęba Niny — 9 zdań
+- A1 · Urodziny babci — 10 zdań
+- A1 · Koncert w weekend — 9 zdań
+- A2 · Nowy kierownik — 14 zdań
+- A2 · Rowerem na południe — 14 zdań
+- A2 · Smok, skarb i sztuczka Huga — 12 zdań
+- A2 · Wielka podróż Camille — 13 zdań
+- A2 · Fotograf z fast foodu — 14 zdań
+- B1 · Dyplom, sklep i wioska — 16 zdań
+- B1 · Nowe życie Clary — 17 zdań
+- B1 · Wizyta u ojca — 18 zdań
+- B1 · Tajemnica starej piwnicy — 17 zdań
+- B1 · Telewizja przyjeżdża do osady — 18 zdań
+- B2 · Wszystko, co naprawdę się liczy — 21 zdań
+- B2 · Hélène i stary dwór — 23 zdań
+- B2 · Wyprawa na koniec mapy — 20 zdań
+- B2 · Bokser, który nigdy się nie poddał — 21 zdań
+- A1 · Lew w parku — 10 zdań
+- A2 · Felix i pole słoneczników — 14 zdań
+- B1 · Podejrzany nieznajomy z Maple Street — 18 zdań
+- B2 · Wyspa wygnańca — 25 zdań
+- A1 · Bęben to nie stół — 10 zdań
+- A2 · Zoe uczy się hiszpańskiego — 14 zdań
+- B1 · Tajemniczy list w skrzynce — 18 zdań
+- B2 · Cena uczciwości — 24 zdań
+- A1 · Nicolas, babcia i nowy braciszek — 10 zdań
+- A2 · Potwór w korytarzu — 14 zdań
+- B1 · Hugo, inżynier i grill bez wifi — 18 zdań
+- B2 · Buntownik, który zjednoczył wioskę — 25 zdań
+- A1 · Małpa w pudełku — 10 zdań
+- A2 · Kevin i znikająca kaczka — 13 zdań
+- B1 · Przyjaźń w nowej szkole — 16 zdań
+- B2 · Perła babci — 23 zdań
+- A1 · Sara i tajemniczy chłopak — 10 zdań
+- A2 · Tajemnica starej fotografii — 14 zdań
+- B1 · Powrót Nerei do pracy — 18 zdań
+- B2 · Fermín i toksyczna reputacja dyrektora — 25 zdań
+- A1 · Zoé, festiwal i frytki — 10 zdań
+- A2 · Tajemnica na trzecim piętrze — 14 zdań
+- B1 · Oscar i goryl z dżungli — 18 zdań
+- B2 · Przyjaźń pisana sercem — 22 zdań
+- A1 · Nowa praca w hotelu — 10 zdań
+- A2 · Julia i rodzinny przepis — 14 zdań
+- B1 · Tajemnica starej stacji kolejowej — 18 zdań
+- B2 · Tajemnica starego obserwatorium — 23 zdań
+- A1 · Zoe i wielki mecz siatkówki — 10 zdań
+- A2 · Biegacz i rybak — 14 zdań
+- B1 · Beatriz i zagadka kradzieży na turnieju — 18 zdań
+- B2 · Maraton czystego powietrza — 22 zdań
+- A1 · Śnieżny poranek Giulii — 10 zdań
+- A2 · Wyścig Victora — 14 zdań
+- B1 · Błogosławieństwo babci — 18 zdań
+- B2 · Jeniec z piwnicy — 23 zdań
+- A1 · Bilet z niespodzianką — 10 zdań
+- A2 · Paul i jego szalony wynalazek — 14 zdań
+- B1 · Didżej, byk i dzbanek lemoniady — 18 zdań
+- B2 · Zagadka nocnego intruza — 23 zdań
+- A1 · Irene i ważny egzamin — 10 zdań
+- A2 · Sekret w starym kubku — 14 zdań
+- B1 · Zagadka trzydziestego piętra — 18 zdań
+- B2 · Orzeł za żywopłotem — 25 zdań
+- A1 · Lalka z jeziora — 10 zdań
+- A2 · Karim i jego starszy sąsiad — 13 zdań
+- B1 · Podejrzany sąsiad — 18 zdań
+- B2 · Cena prawdy — 24 zdań
+- A1 · Prezent dla dziadka — 10 zdań
+- A2 · Adam detektyw i sprawa z melonem — 14 zdań
+- B1 · Iris i obrona mokradeł — 18 zdań
+- B2 · Elena i dolina, która odzyskała nadzieję — 22 zdań
+- A1 · Isabel wraca do domu — 10 zdań
+- A2 · Julio i podejrzany turysta — 13 zdań
+- B1 · Wiadomość pod piaskiem — 18 zdań
+- B2 · Sekret starej wanny — 25 zdań
+- A1 · Wrześniowa przejażdżka Victora — 10 zdań
+- A2 · Zagadka w muzeum — 14 zdań
+- B1 · François i śliski pomost — 18 zdań
+- B2 · Drzewo, które połączyło sąsiadów — 25 zdań
+- A1 · Szczęśliwi żeglarze — 10 zdań
+- A2 · Paul i powódź w fabryce zabawek — 14 zdań
+- B1 · Papuga Pepper i nowa przyjaźń — 18 zdań
+- B2 · Julia i cicha rewolucja w firmie — 22 zdań
+- A1 · Kot w garnku — 9 zdań
+- A2 · Pomoc dla sąsiada — 14 zdań
+- B1 · Feniks z ringu — 18 zdań
+- B2 · Nieporozumienie w zakładzie fryzjerskim — 25 zdań
+- A1 · Świętowanie w klubie — 10 zdań
+- A2 · Nad morze z przyjacielem — 14 zdań
+- B1 · Jazz i szczyt, czyli podróż Karima do Lyonu — 17 zdań
+- B2 · Élodie i wioska we mgle — 24 zdań
+- A1 · Anna, Tom i ciasto — 10 zdań
+- A2 · Spotkanie rodzinne w dolinie — 14 zdań
+- B1 · Odwaga Zuzanny — 18 zdań
+- B2 · Zack i najtrudniejszy powrót na boisko — 25 zdań
+- A1 · Pablo i ciężarówka wujka — 10 zdań
+- A2 · Odpowiedź dla klienta — 13 zdań
+- B1 · Słynny sąsiad z piątego piętra — 18 zdań
+- B2 · Kevin i wielki powrót — 23 zdań
+- A1 · Pamięć babci — 10 zdań
+- A2 · Zniknięty miód — 14 zdań
+- B1 · Olivier i tajemniczy dysk — 18 zdań
+- B2 · Sekret ukryty w wąwozie — 23 zdań
+- A1 · Latawiec na podwórku — 10 zdań
+- A2 · Wycieczka Marty i Tomka na tamę — 14 zdań
+- B1 · Tomasz i wielka propozycja — 17 zdań
+- B2 · Hałas nad browarem — 21 zdań
+- A1 · Oscar i kawiarnia obok — 10 zdań
+- A2 · Marcos i jego praca o tenisie stołowym — 14 zdań
+- B1 · Przyjaciel z morza — 18 zdań
+- B2 · Odznaka dla Zoe — 24 zdań
+- A1 · Krowa pod oknem — 10 zdań
+- A2 · Strona przyjaźni — 14 zdań
+- B1 · Kozica uwięziona w skale — 17 zdań
+- B2 · Tajemnica willi na południu — 22 zdań
+- A1 · Norman i spóźniona randka — 10 zdań
+- A2 · Pusty dom i srebrne pudełko — 14 zdań
+- B1 · Niezapomniana podróż Patryka — 18 zdań
+- B2 · Skandal w Ministerstwie Żeglugi — 24 zdań
+- A1 · Kanapka, która zniknęła — 10 zdań
+- A2 · Diego i stary kapitan — 14 zdań
+- B1 · Najgadatliwszy kucharz w miasteczku — 16 zdań
+- B2 · Emilio, lombard i plastikowy storczyk — 25 zdań
+- A1 · Podróż Toma — 10 zdań
+- A2 · Streszczenie i przyjaciel — 14 zdań
+- B1 · Spotkanie, które zmieniło rodzinę — 18 zdań
+- B2 · Tajemnica starej willi na przedmieściach — 25 zdań
+- A1 · Niespodzianka od brata — 10 zdań
+- A2 · Sąsiad z głośną muzyką — 13 zdań
+- B1 · Pomyłka na lotnisku — 18 zdań
+- B2 · Przeklęty mikrokomputer archeolożki Barbary — 24 zdań
+- A1 · Szczotka czy but? — 10 zdań
+- A2 · Bruno i wielka wspinaczka — 14 zdań
+- B1 · Nagła wizyta u babci — 18 zdań
+- B2 · Fernando i referat o języku ojczystym — 25 zdań
+- A1 · Félix i jego przyjaciółka — 10 zdań
+- A2 · Oscar w Lyonie — 14 zdań
+- B1 · Daleka podróż Nicolasa — 17 zdań
+- B2 · Walentynka przez pomyłkę — 25 zdań
+- A1 · Parasol na ławce — 10 zdań
+- A2 · Podróż do królestwa — 14 zdań
+- B2 · Zaręczyny u babci Helen — 24 zdań
+- A1 · Zaskakująca kartka na farmie — 10 zdań
+- A2 · Pierścionek w rękawie — 14 zdań
+- B1 · Zagadka zegara na obrazie — 18 zdań
+- B2 · Zapach niedzielnej kuchni — 23 zdań
+- A1 · Benoît i jego szczur Nino — 10 zdań
+- A2 · Wesele na zachodzie Francji — 13 zdań
+- B1 · Jonas, Lucas i ceramika nad kanałem — 17 zdań
+- B2 · Weekend u dziadków: dziadek, wnuk i ekologiczny skuter — 25 zdań
+- B1 · Zagadka marmurowego hotelu — 16 zdań
+- A1 · Fiona i jej pierwszy wyścig — 10 zdań
+- A2 · Wielkie marzenie małego Toma — 12 zdań
+- B1 · Rodzinne nagranie — 18 zdań
+- B2 · Buntownik z Willow Street — 23 zdań
+- A1 · Wielkanocna przygoda Brunona — 10 zdań
+- A2 · Mój sąsiad – klaun — 14 zdań
+- B1 · Nowa praca Pablo — 18 zdań
+- B2 · Klauzula Sebastiána — 25 zdań
+- A1 · Isabelle i kurs francuskiego — 10 zdań
+- A2 · Nowa próbka w galerii — 14 zdań
+- B2 · Isabelle i sąsiedzkie śledztwo — 25 zdań
+- A1 · Tajemnicza muzyka za zamkniętymi drzwiami — 10 zdań
+- A2 · Podróż Julii do Szwajcarii — 14 zdań
+- B1 · Wizyta u dziadków — 18 zdań
+- B2 · Cicha rewolucja Barbary — 22 zdań
+- A1 · Nowa ściana i dobra przyjaźń — 9 zdań
+- A2 · Wędrówka, która dała mu siłę — 14 zdań
+- B1 · Gawędziarz z wybrzeża — 15 zdań
+- A1 · Podróż Pawła do Ameryki — 10 zdań
+- A2 · Sąsiad ze skrzypcami — 14 zdań
+- B1 · Przełom Raphaëla — 16 zdań
+- B2 · Ogród Émile'a — 24 zdań
+- B2 · Podwórze pełne dzieci — 25 zdań
+- A1 · Zapałka na Boże Narodzenie — 10 zdań
+- A2 · Sąsiedzi i marzenie o ciepłym morzu — 14 zdań
+- B1 · Niezwykła zima Roberta nad jeziorem — 18 zdań
+- B2 · Klara i seminarium z języka polskiego — 24 zdań
+- A1 · Dobranoc, Europo — 10 zdań
+- A2 · Elena i upragniona praca — 14 zdań
+- B1 · Tajemnica starego magnetofonu — 18 zdań
+- B2 · Tajemnica zaginionej batuty — 25 zdań
+- A1 · Wielki dzień Hugo — 10 zdań
+- A2 · Nowe buty i prawdziwa przyjaźń — 13 zdań
+- B1 · Zagadka pustego pudełka — 18 zdań
+- B2 · Pauline i podejrzany hotel na wyspie wulkanu — 22 zdań
+- A1 · Paula i złoty bilet — 10 zdań
+- A2 · Niespodzianka w studiu filmowym — 14 zdań
+- B2 · Burza nad doliną — 24 zdań
+- A1 · Przygoda na wyspie — 10 zdań
+- A2 · Niedzielny obiad w domu Rosy — 14 zdań
+- B1 · Potwór ze szczytu — 18 zdań
+- B2 · Niedźwiedź polarny na pełnym morzu — 25 zdań
+- A1 · Rozmowa o pracę Wiktora — 10 zdań
+- A2 · Jules i jego pierwszy koszykarski kontrakt — 14 zdań
+- B1 · Kawiarnia pełna przyjaźni — 17 zdań
+- B2 · Noc na transatlantyku — 25 zdań
+- B1 · Vera i tajemnicza innowatorka — 18 zdań
+- A1 · Policjantka i skradziona biżuteria — 10 zdań
+- A2 · Sąsiad, który naprawił kran — 13 zdań
+- B1 · Miesiąc miodowy na pustyni — 17 zdań
+- B2 · Nieporozumienie przy trawniku — 24 zdań
+- A1 · To nie fortepian — 10 zdań
+- A2 · Medal dziadka — 14 zdań
+- B2 · Nicolás i kunszt spokoju — 25 zdań
+- A1 · Tajemnicza lista Juliana — 10 zdań
+- A2 · Podróż tancerza do stolicy — 14 zdań
+- B1 · Słodka pomyłka Oliviera — 18 zdań
+- B2 · Podarta zakładka — 23 zdań
+- A1 · Podróż Olivii do Hiszpanii — 10 zdań
+- A2 · Nowy sąsiad — 13 zdań
+- B1 · Sekret w starym domku — 18 zdań
+- B2 · Ułamek sekundy — 24 zdań
+- A1 · Szpieg z poczty — 10 zdań
+- A2 · Zagubiony balon — 14 zdań
+- B2 · Ogród, który połączył sąsiadów — 22 zdań
+- A1 · Simon idzie do zoo — 10 zdań
+- A2 · Zimna niedziela na lodowisku — 14 zdań
+- B1 · Malinowy raj Paula — 18 zdań
+- B2 · Siarka na dnie ładowni — 22 zdań
+- B1 · Sofía i dom, w którym mieszkał duch — 17 zdań
+- A1 · Tajemnicze ślady przy ziemniaczanym polu — 10 zdań
+- A2 · Pani adwokat i zaginiony milion — 14 zdań
+- B1 · Klara i wieloryby z północy — 18 zdań
+- B2 · Vera i książka, która zmieniła wszystko — 25 zdań
+- A1 · Czerwiec w domu — 10 zdań
+- A2 · Federico i szympans-recyklingowiec — 14 zdań
+- B1 · Nowa sąsiadka — 16 zdań
+- B2 · Tajemny rękopis Fernanda — 21 zdań
+- A1 · Hugo żabka i zaskakujący gość — 10 zdań
+- A2 · Mowa na ślub siostry — 13 zdań
+- B1 · Śmieciowy konflikt w kamienicy — 16 zdań
+- B2 · Nekrolog nieznanego malarza — 25 zdań
+- A1 · Flaga dla przyjaciela — 10 zdań
+- B1 · Grant odkrywa prawdę — 18 zdań
+- B2 · Napis, który wywołał burzę — 25 zdań
+- A1 · Wstążka od sąsiada — 10 zdań
+- B1 · Nuda i przyjaźń w miasteczku przy kolei — 18 zdań
+- B2 · Robak w zupie, czyli wielki dzień firmy Javiera — 22 zdań
+- A1 · Victor w podróży wzdłuż wybrzeża — 10 zdań
+- B1 · Paul i powrót na stok — 18 zdań
+- B2 · Wielka fuzja — 22 zdań
+- B1 · Safari, które zmieniło życie Marka — 16 zdań
+- B1 · Ramiro i nowiutki kontrakt — 16 zdań
+- B1 · Laurent, badacz w Quebecu — 16 zdań
+- B1 · Pikantny sekret babci — 18 zdań
+- B1 · Gorące lato, dobra sąsiadka — 18 zdań
+- B1 · Wygrana, której nie było — 18 zdań
+- B1 · Tajemniczy diler — 17 zdań
+- B1 · Zagadka figury z jadeitu — 18 zdań
+- B1 · Zagadka zegara słonecznego — 18 zdań
+- B1 · Feralny załącznik — 18 zdań
+- B1 · Raquel i wolne stanowisko — 17 zdań
+- B1 · Tajemnica białego proszku — 18 zdań
+- B1 · Dzień z małym Maxem w parku zwierząt — 18 zdań
+- B1 · Wyścig na dalekiej północy — 18 zdań
+- B1 · Tajemnicza fotokopia — 18 zdań
+- B1 · Sąsiedzki spór o stare drzewo — 17 zdań
+- B1 · Diana i zaległa płatność — 16 zdań
+- B1 · Oscar i złośliwy sąsiad — 18 zdań
+- B1 · Niespodzianka w górskiej kabinie — 17 zdań
+- B1 · Zagadka świętych organów — 18 zdań
+- B1 · List od babci — 18 zdań
+- B1 · Olivia i kurs, który zmienił jej życie — 16 zdań
+- B1 · Własny pogrzeb — 18 zdań
+- B1 · Babciny spodek — 18 zdań
 
 ## Angielski z hiszpańskiego (`en_es`)
 
@@ -61,11 +404,11 @@ es → en; kart w kursie: 6889.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1177 / 1000 | 5 / 5 |
-| A2 | 1269 / 1000 | 5 / 5 |
-| B1 | 1000 / 1000 | 5 / 5 |
+| A1 | 1177 / 1000 | 87 / 5 |
+| A2 | 1269 / 1000 | 84 / 5 |
+| B1 | 1000 / 1000 | 109 / 5 |
 | B1.1 | 1106 / 0 | 0 / 0 |
-| B2 | 1000 / 1000 | 5 / 5 |
+| B2 | 1000 / 1000 | 83 / 5 |
 | B2.1 | 1000 / 0 | 0 / 0 |
 | B2.2 | 337 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -93,6 +436,349 @@ Opowieści:
 - B2 · La voluntaria traductora — 15 zdań
 - B2 · Una disculpa veinte años después — 14 zdań
 - B2 · La conversación que invirtió los papeles — 14 zdań
+- A1 · ¡Que aproveche después del partido! — 9 zdań
+- A1 · Picnic en el jardín — 10 zdań
+- A1 · El nuevo profesor de historia — 9 zdań
+- A1 · Nuestra mina en la televisión — 9 zdań
+- A1 · Una cazadora nueva para las vacaciones — 10 zdań
+- A2 · El pastel dominical del abuelo — 14 zdań
+- A2 · La obra sobre la isla misteriosa — 14 zdań
+- A2 · El piso nuevo de Nina — 14 zdań
+- A2 · El futbolista desconocido — 14 zdań
+- A2 · El debate sobre la moda escolar — 14 zdań
+- B1 · El cajero con guitarra — 18 zdań
+- B1 · El jarrón y la carta antigua — 18 zdań
+- B1 · Fragmento de una carta — 18 zdań
+- B1 · La furgoneta nocturna de Marta — 16 zdań
+- B1 · Tormenta sobre el mercado — 16 zdań
+- B2 · El escultor de junto al cementerio — 23 zdań
+- B2 · El voto del abuelo — 23 zdań
+- B2 · El puesto de Victor — 24 zdań
+- B2 · La dura prueba de un joven electricista — 21 zdań
+- B2 · Los cuentos dominicales del abuelo — 23 zdań
+- A1 · Mi familia — 6 zdań
+- A1 · En la cafetería — 6 zdań
+- A1 · El piso nuevo — 8 zdań
+- A1 · En la playa — 8 zdań
+- A1 · Mi perro — 8 zdań
+- A2 · Excursión a Barcelona — 10 zdań
+- A2 · El partido de fútbol — 10 zdań
+- A2 · Cocinamos paella — 10 zdań
+- A2 · Fin de semana lluvioso — 10 zdań
+- A2 · En el médico — 10 zdań
+- B1 · La receta de la abuela que nadie escribió — 13 zdań
+- B1 · Voluntariado en un refugio de perros — 13 zdań
+- B1 · Coche averiado en una carretera vacía — 13 zdań
+- B1 · La fiesta de despedida que no salió según lo previsto — 13 zdań
+- B1 · Clases de natación a los sesenta años — 13 zdań
+- B2 · Una entrevista de trabajo gracias a un error — 13 zdań
+- B2 · El pueblo que no quería la autopista — 15 zdań
+- B2 · El cuadro comprado por cuatro duros — 15 zdań
+- B2 · El restaurante que no se rindió — 14 zdań
+- B2 · Una noche de guardia memorable — 14 zdań
+- A1 · Visita a la ciudad natal — 8 zdań
+- A1 · El nuevo piso de Pablo — 8 zdań
+- A1 · Un trozo de atún para un amigo — 10 zdań
+- A1 · Cuento del hada y el fantasma — 9 zdań
+- A1 · Paella en Valencia — 9 zdań
+- A2 · Visita al médico — 13 zdań
+- A2 · El error en la pizarra — 13 zdań
+- A2 · Viaje al Sur — 14 zdań
+- A2 · El amigo por correspondencia — 14 zdań
+- A2 · Una semana en el campo — 14 zdań
+- B1 · La carta del fugitivo — 16 zdań
+- B1 · Julia y el taller de ciencia — 16 zdań
+- B1 · El fantasma del palacio — 17 zdań
+- B1 · El político en la cabaña de montaña — 16 zdań
+- B1 · La casa vieja y los nuevos cimientos — 18 zdań
+- B2 · Una hazaña en el carnaval — 24 zdań
+- B2 · La persistencia de Nadia — 23 zdań
+- A1 · La mañana de Marie — 6 zdań
+- A1 · En el mercado — 6 zdań
+- A1 · Mi familia — 8 zdań
+- A1 · En la cafetería — 8 zdań
+- A1 · El gato Léi — 8 zdań
+- A2 · Vacaciones junto al mar — 9 zdań
+- A2 · El primer día de trabajo — 9 zdań
+- A2 · La llave perdida — 9 zdań
+- A2 · El cumpleaños de la abuela — 9 zdań
+- A2 · En tren a Lyon — 9 zdań
+- B1 · La llave perdida de la vecina — 13 zdań
+- B1 · El primer día en el trabajo nuevo — 13 zdań
+- B1 · Una avería de tren y una nueva amistad — 13 zdań
+- B1 · La foto de 1968 — 13 zdań
+- B1 · Una dulce victoria — 13 zdań
+- B2 · La carta encontrada durante las obras de renovación — 15 zdań
+- B2 · La periodista y el interlocutor anónimo — 15 zdań
+- B2 · El árbol en la linde — 14 zdań
+- B2 · Nuevas raíces — 15 zdań
+- B2 · Cuando la voz enmudeció — 15 zdań
+- A1 · Un correo electrónico de la hermana — 9 zdań
+- A1 · Fuga de la granja — 9 zdań
+- A1 · El dolor de muela de Nina — 9 zdań
+- A1 · El cumpleaños de la abuela — 10 zdań
+- A1 · El concierto del fin de semana — 9 zdań
+- A2 · El nuevo gerente — 14 zdań
+- A2 · En bicicleta hacia el sur — 14 zdań
+- A2 · El dragón, el tesoro y el truco de Hugo — 12 zdań
+- A2 · El gran viaje de Camille — 13 zdań
+- A2 · El fotógrafo de la comida rápida — 14 zdań
+- B1 · El diploma, la tienda y la aldea — 16 zdań
+- B1 · La nueva vida de Clara — 17 zdań
+- B1 · La visita al padre — 18 zdań
+- B1 · El misterio del viejo sótano — 17 zdań
+- B1 · La televisión llega al asentamiento — 18 zdań
+- B2 · Todo lo que de verdad cuenta — 21 zdań
+- B2 · Hélène y la vieja mansión — 23 zdań
+- B2 · Expedición al final del mapa — 20 zdań
+- B2 · El boxeador que nunca se rindió — 21 zdań
+- A1 · El león en el parque — 10 zdań
+- A2 · Felix y el campo de girasoles — 14 zdań
+- B1 · El desconocido sospechoso de Maple Street — 18 zdań
+- B2 · La isla del desterrado — 25 zdań
+- A1 · El tambor no es una mesa — 10 zdań
+- A2 · Zoe aprende español — 14 zdań
+- B1 · Una carta misteriosa en el buzón — 18 zdań
+- B2 · El precio de la honestidad — 24 zdań
+- A1 · Nicolás, la abuela y el nuevo hermanito — 10 zdań
+- A2 · El monstruo en el pasillo — 14 zdań
+- B1 · Hugo, el ingeniero y la parrilla sin wifi — 18 zdań
+- B2 · El rebelde que unió a la aldea — 25 zdań
+- A1 · El mono en la caja — 10 zdań
+- A2 · Kevin y el pato que desaparece — 13 zdań
+- B1 · Una amistad en la escuela nueva — 16 zdań
+- B2 · La perla de la abuela — 23 zdań
+- A1 · Sara y el chico misterioso — 10 zdań
+- A2 · El misterio de la fotografía antigua — 14 zdań
+- B1 · El regreso de Nerea al trabajo — 18 zdań
+- B2 · Fermín y la reputación tóxica del director — 25 zdań
+- A1 · Zoé, el festival y las patatas fritas — 10 zdań
+- A2 · El secreto del tercer piso — 14 zdań
+- B1 · Oscar y el gorila de la selva — 18 zdań
+- B2 · La amistad escrita con el corazón — 22 zdań
+- A1 · Nuevo trabajo en el hotel — 10 zdań
+- A2 · Julia y la receta familiar — 14 zdań
+- B1 · El misterio de la antigua estación de ferrocarril — 18 zdań
+- B2 · El misterio del viejo observatorio — 23 zdań
+- A1 · Zoe y el gran partido de voleibol — 10 zdań
+- A2 · El corredor y el pescador — 14 zdań
+- B1 · Beatriz y el misterio del robo en el torneo — 18 zdań
+- B2 · El maratón del aire limpio — 22 zdań
+- A1 · La mañana nevada de Giulia — 10 zdań
+- A2 · La carrera de Victor — 14 zdań
+- B1 · La bendición de la abuela — 18 zdań
+- B2 · El cautivo del sótano — 23 zdań
+- A1 · Un billete con sorpresa — 10 zdań
+- A2 · Paul y su loco invento — 14 zdań
+- B1 · El disc jockey, el toro y la jarra de limonada — 18 zdań
+- B2 · El misterio del intruso nocturno — 23 zdań
+- A1 · Irene y un examen importante — 10 zdań
+- A2 · El secreto del tazón antiguo — 14 zdań
+- B1 · El misterio del piso treinta — 18 zdań
+- B2 · El águila tras el seto — 25 zdań
+- A1 · La muñeca del lago — 10 zdań
+- A2 · Karim y su vecino mayor — 13 zdań
+- B1 · El vecino sospechoso — 18 zdań
+- B2 · El precio de la verdad — 24 zdań
+- A1 · Un regalo para el abuelo — 10 zdań
+- A2 · Adam detective y el caso del melón — 14 zdań
+- B1 · Iris y la defensa del humedal — 18 zdań
+- B2 · Elena y el valle que recuperó la esperanza — 22 zdań
+- A1 · Isabel vuelve a casa — 10 zdań
+- A2 · Julio y el turista sospechoso — 13 zdań
+- B1 · Un mensaje bajo la arena — 18 zdań
+- B2 · El secreto de la vieja bañera — 25 zdań
+- A1 · El paseo de septiembre de Victor — 10 zdań
+- A2 · El misterio del museo — 14 zdań
+- B1 · François y el muelle resbaladizo — 18 zdań
+- B2 · El árbol que unió a los vecinos — 25 zdań
+- A1 · Marineros afortunados — 10 zdań
+- A2 · Paul y la inundación en la fábrica de juguetes — 14 zdań
+- B1 · La cotorra Pepper y una nueva amistad — 18 zdań
+- B2 · Julia y la revolución silenciosa en la empresa — 22 zdań
+- A1 · El gato en la olla — 9 zdań
+- A2 · Ayuda para el vecino — 14 zdań
+- B1 · El fénix del ring — 18 zdań
+- B2 · Un malentendido en la barbería — 25 zdań
+- A1 · Celebración en el club — 10 zdań
+- A2 · A la orilla del mar con un amigo — 14 zdań
+- B1 · Jazz y cima: el viaje de Karim a Lyon — 17 zdań
+- B2 · Élodie y el pueblo entre la neblina — 24 zdań
+- A1 · Anna, Tom y la tarta — 10 zdań
+- A2 · Reencuentro familiar en el valle — 14 zdań
+- B1 · La valentía de Zuzanna — 18 zdań
+- B2 · Zack y el regreso más difícil al campo — 25 zdań
+- A1 · Pablo y el camión del tío — 10 zdań
+- A2 · Respuesta para un cliente — 13 zdań
+- B1 · El famoso vecino del quinto piso — 18 zdań
+- B2 · Kevin y el gran regreso — 23 zdań
+- A1 · La memoria de la abuela — 10 zdań
+- A2 · La miel desaparecida — 14 zdań
+- B1 · Olivier y el disco misterioso — 18 zdań
+- B2 · El secreto escondido en el desfiladero — 23 zdań
+- A1 · La cometa en el patio — 10 zdań
+- A2 · El viaje de Marta y Tom a la presa — 14 zdań
+- B1 · Tomasz y la gran propuesta — 17 zdań
+- B2 · El ruido sobre la cervecería — 21 zdań
+- A1 · Oscar y la cafetería de al lado — 10 zdań
+- A2 · Marcos y su trabajo sobre el tenis de mesa — 14 zdań
+- B1 · El amigo del mar — 18 zdań
+- B2 · Una insignia para Zoe — 24 zdań
+- A1 · La vaca bajo la ventana — 10 zdań
+- A2 · La página de la amistad — 14 zdań
+- B1 · La cabra atrapada en la roca — 17 zdań
+- B2 · El misterio de la villa del sur — 22 zdań
+- A1 · Norman y la cita tardía — 10 zdań
+- A2 · La casa vacía y la caja de plata — 14 zdań
+- B1 · El viaje inolvidable de Patryk — 18 zdań
+- B2 · Escándalo en el Ministerio de Transporte Marítimo — 24 zdań
+- A1 · El bocadillo que desapareció — 10 zdań
+- A2 · Diego y el viejo capitán — 14 zdań
+- B1 · El cocinero más hablador del pueblo — 16 zdań
+- B2 · Emilio, la casa de empeños y la orquídea de plástico — 25 zdań
+- A1 · El viaje de Tom — 10 zdań
+- A2 · El resumen y el amigo — 14 zdań
+- B1 · El encuentro que cambió a la familia — 18 zdań
+- B2 · El misterio de la vieja residencia en el suburbio — 25 zdań
+- A1 · Una sorpresa de mi hermano — 10 zdań
+- A2 · El vecino con música alta — 13 zdań
+- B1 · Un malentendido en el aeropuerto — 18 zdań
+- B2 · El microordenador maldito de la arqueóloga Barbara — 24 zdań
+- A1 · ¿Cepillo o zapato? — 10 zdań
+- A2 · Bruno y la gran escalada — 14 zdań
+- B1 · Una visita inesperada a la abuela — 18 zdań
+- B2 · Fernando y la ponencia sobre la lengua materna — 25 zdań
+- A1 · Félix y su amiga — 10 zdań
+- A2 · Oscar en Lyon — 14 zdań
+- B1 · El largo viaje de Nicolas — 17 zdań
+- B2 · Una tarjeta de San Valentín por equivocación — 25 zdań
+- A1 · El paraguas en el banco — 10 zdań
+- A2 · Viaje al reino — 14 zdań
+- B2 · El compromiso en la casa de la abuela Helen — 24 zdań
+- A1 · Una tarjeta sorprendente en la granja — 10 zdań
+- A2 · El anillo en la manga — 14 zdań
+- B1 · El enigma del reloj del cuadro — 18 zdań
+- B2 · El aroma de la cocina dominical — 23 zdań
+- A1 · Benoît y su rata Nino — 10 zdań
+- A2 · Una boda en el oeste de Francia — 13 zdań
+- B1 · Jonas, Lucas y la cerámica junto al canal — 17 zdań
+- B2 · Fin de semana en casa de los abuelos: el abuelo, el nieto y el scooter ecológico — 25 zdań
+- B1 · El misterio del hotel de mármol — 16 zdań
+- A1 · Fiona y su primera carrera — 10 zdań
+- A2 · El gran sueño del pequeño Tom — 12 zdań
+- B1 · Una grabación familiar — 18 zdań
+- B2 · El rebelde de Willow Street — 23 zdań
+- A1 · La aventura de Pascua de Bruno — 10 zdań
+- A2 · Mi vecino, el payaso — 14 zdań
+- B1 · El nuevo trabajo de Pablo — 18 zdań
+- B2 · La cláusula de Sebastián — 25 zdań
+- A1 · Isabelle y el curso de francés — 10 zdań
+- A2 · Una nueva muestra en la galería — 14 zdań
+- B2 · Isabelle y la investigación del barrio — 25 zdań
+- A1 · La misteriosa música tras la puerta cerrada — 10 zdań
+- A2 · El viaje de Julia a Suiza — 14 zdań
+- B1 · Una visita a los abuelos — 18 zdań
+- B2 · La revolución silenciosa de Bárbara — 22 zdań
+- A1 · Una pared nueva y una buena amistad — 9 zdań
+- A2 · La caminata que le dio fuerza — 14 zdań
+- B1 · El cuentacuentos de la costa — 15 zdań
+- A1 · El viaje de Paul a América — 10 zdań
+- A2 · El vecino con el violín — 14 zdań
+- B1 · El gran avance de Raphaël — 16 zdań
+- B2 · El jardín de Émile — 24 zdań
+- B2 · Un patio lleno de niños — 25 zdań
+- A1 · Una cerilla para la Navidad — 10 zdań
+- A2 · Los vecinos y el sueño del mar cálido — 14 zdań
+- B1 · El invierno extraordinario de Robert junto al lago — 18 zdań
+- B2 · Clara y el seminario de polaco — 24 zdań
+- A1 · Buenas noches, Europa — 10 zdań
+- A2 · Elena y el trabajo soñado — 14 zdań
+- B1 · El misterio del viejo magnetófono — 18 zdań
+- B2 · El misterio de la batuta perdida — 25 zdań
+- A1 · El gran día de Hugo — 10 zdań
+- A2 · Zapatillas nuevas y una amistad verdadera — 13 zdań
+- B1 · El misterio de la caja vacía — 18 zdań
+- B2 · Pauline y el hotel sospechoso en la isla volcánica — 22 zdań
+- A1 · Paula y el billete dorado — 10 zdań
+- A2 · Sorpresa en el estudio de cine — 14 zdań
+- B2 · Tormenta sobre el valle — 24 zdań
+- A1 · Aventura en la isla — 10 zdań
+- A2 · El almuerzo dominical en casa de Rosa — 14 zdań
+- B1 · El monstruo de la cima — 18 zdań
+- B2 · Un oso polar en alta mar — 25 zdań
+- A1 · La entrevista de trabajo de Victor — 10 zdań
+- A2 · Jules y su primer contrato de baloncesto — 14 zdań
+- B1 · Una cafetería llena de amistad — 17 zdań
+- B2 · Noche en el transatlántico — 25 zdań
+- B1 · Vera y la innovadora misteriosa — 18 zdań
+- A1 · La policía y las joyas robadas — 10 zdań
+- A2 · El vecino que arregló el grifo — 13 zdań
+- B1 · Luna de miel en el desierto — 17 zdań
+- B2 · Un malentendido en el césped — 24 zdań
+- A1 · No es un piano — 10 zdań
+- A2 · La medalla del abuelo — 14 zdań
+- B2 · Nicolás y el arte de la serenidad — 25 zdań
+- A1 · La lista misteriosa de Julien — 10 zdań
+- A2 · El viaje de un bailarín a la capital — 14 zdań
+- B1 · El dulce error de Olivier — 18 zdań
+- B2 · El marcador rasgado — 23 zdań
+- A1 · El viaje de Olivia a España — 10 zdań
+- A2 · El nuevo vecino — 13 zdań
+- B1 · El secreto de la vieja cabina — 18 zdań
+- B2 · Una fracción de segundo — 24 zdań
+- A1 · La espía de la oficina de correos — 10 zdań
+- A2 · El globo perdido — 14 zdań
+- B2 · El jardín que unió a los vecinos — 22 zdań
+- A1 · Simon va al zoológico — 10 zdań
+- A2 · Un domingo frío en la pista de hielo — 14 zdań
+- B1 · El paraíso de frambuesas de Paul — 18 zdań
+- B2 · Siarka na dnie ładowni — 22 zdań
+- B1 · Sofía y la casa donde vivía un fantasma — 17 zdań
+- A1 · Misteriosas huellas junto al campo de patatas — 10 zdań
+- A2 · La abogada y el millón desaparecido — 14 zdań
+- B1 · Clara y las ballenas del norte — 18 zdań
+- B2 · Vera y el libro que lo cambió todo — 25 zdań
+- A1 · Junio en casa — 10 zdań
+- A2 · Federico y el chimpancé reciclador — 14 zdań
+- B1 · La nueva vecina — 16 zdań
+- B2 · El manuscrito secreto de Fernando — 21 zdań
+- A1 · Hugo la ranita y un invitado sorpresa — 10 zdań
+- A2 · Discurso en la boda de su hermana — 13 zdań
+- B1 · El conflicto de la basura en el edificio — 16 zdań
+- B2 · El obituario de un pintor desconocido — 25 zdań
+- A1 · Una bandera para un amigo — 10 zdań
+- B1 · Grant descubre la verdad — 18 zdań
+- B2 · El subtítulo que provocó una tormenta — 25 zdań
+- A1 · La cinta del vecino — 10 zdań
+- B1 · Aburrimiento y amistad en un pueblo junto al ferrocarril — 18 zdań
+- B2 · Un gusano en la sopa, o el gran día de la empresa de Javier — 22 zdań
+- A1 · Victor de viaje por la costa — 10 zdań
+- B1 · Paul y el regreso a las pistas — 18 zdań
+- B2 · La gran fusión — 22 zdań
+- B1 · El safari que cambió la vida de Marek — 16 zdań
+- B1 · Ramiro y el flamante contrato — 16 zdań
+- B1 · Laurent, investigador en Quebec — 16 zdań
+- B1 · El secreto picante de la abuela — 18 zdań
+- B1 · Verano caluroso, buena vecina — 18 zdań
+- B1 · La victoria que nunca existió — 18 zdań
+- B1 · El misterioso traficante — 17 zdań
+- B1 · El misterio de la figura de jade — 18 zdań
+- B1 · El enigma del reloj de sol — 18 zdań
+- B1 · El adjunto fatídico — 18 zdań
+- B1 · Raquel y la plaza vacante — 17 zdań
+- B1 · El misterio del polvo blanco — 18 zdań
+- B1 · Un día con el pequeño Max en el parque de animales — 18 zdań
+- B1 · La carrera del lejano norte — 18 zdań
+- B1 · La fotocopia misteriosa — 18 zdań
+- B1 · Una disputa vecinal por el árbol viejo — 17 zdań
+- B1 · Diana y el pago pendiente — 16 zdań
+- B1 · Oscar y el vecino malhumorado — 18 zdań
+- B1 · Sorpresa en la cabaña de montaña — 17 zdań
+- B1 · El misterio del órgano sagrado — 18 zdań
+- B1 · Carta de la abuela — 18 zdań
+- B1 · Olivia y el curso que cambió su vida — 16 zdań
+- B1 · Su propio funeral — 18 zdań
+- B1 · El platillo de la abuela — 18 zdań
 
 ## Angielski z francuskiego (`en_fr`)
 
@@ -100,11 +786,11 @@ fr → en; kart w kursie: 6889.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1176 / 1000 | 5 / 5 |
-| A2 | 1270 / 1000 | 5 / 5 |
-| B1 | 1000 / 1000 | 5 / 5 |
+| A1 | 1176 / 1000 | 87 / 5 |
+| A2 | 1270 / 1000 | 84 / 5 |
+| B1 | 1000 / 1000 | 109 / 5 |
 | B1.1 | 1106 / 0 | 0 / 0 |
-| B2 | 1000 / 1000 | 5 / 5 |
+| B2 | 1000 / 1000 | 83 / 5 |
 | B2.1 | 1000 / 0 | 0 / 0 |
 | B2.2 | 337 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -132,6 +818,349 @@ Opowieści:
 - B2 · La bénévole-interprète — 15 zdań
 - B2 · Des excuses vingt ans plus tard — 14 zdań
 - B2 · L'entretien qui a inversé les rôles — 14 zdań
+- A1 · Bon appétit après le match — 9 zdań
+- A1 · Pique-nique dans le jardin — 10 zdań
+- A1 · Le nouveau professeur d'histoire — 9 zdań
+- A1 · Notre mine à la télévision — 9 zdań
+- A1 · Nouveau blouson pour les vacances — 10 zdań
+- A2 · Le gâteau dominical de grand-père — 14 zdań
+- A2 · La pièce sur une île mystérieuse — 14 zdań
+- A2 · Le nouvel appartement de Nina — 14 zdań
+- A2 · Le footballeur inconnu — 14 zdań
+- A2 · Le débat sur la mode scolaire — 14 zdań
+- B1 · Le caissier à la guitare — 18 zdań
+- B1 · Le vase et la vieille lettre — 18 zdań
+- B1 · Fragment de lettre — 18 zdań
+- B1 · La camionnette nocturne de Marta — 16 zdań
+- B1 · L'orage sur le marché — 16 zdań
+- B2 · Le sculpteur du cimetière — 23 zdań
+- B2 · Le vœu du grand-père — 23 zdań
+- B2 · L'étal de Victor — 24 zdań
+- B2 · L'épreuve exigeante d'un jeune électricien — 21 zdań
+- B2 · Les récits dominicaux de grand-père — 23 zdań
+- A1 · Ma famille — 6 zdań
+- A1 · Au café — 6 zdań
+- A1 · Nouvel appartement — 8 zdań
+- A1 · À la plage — 8 zdań
+- A1 · Mon chien — 8 zdań
+- A2 · Voyage à Barcelone — 10 zdań
+- A2 · Un match de football — 10 zdań
+- A2 · Nous cuisinons la paella — 10 zdań
+- A2 · Un week-end pluvieux — 10 zdań
+- A2 · Chez le médecin — 10 zdań
+- B1 · La recette de mamie que personne n'a notée — 13 zdań
+- B1 · Bénévolat dans un abri pour chiens — 13 zdań
+- B1 · Une voiture en panne sur une route déserte — 13 zdań
+- B1 · La fête d'adieux qui n'a pas suivi le plan — 13 zdań
+- B1 · Des cours de natation à soixante ans — 13 zdań
+- B2 · Un entretien d'embauche obtenu par erreur — 13 zdań
+- B2 · Le village qui ne voulait pas d'autoroute — 15 zdań
+- B2 · Le tableau acheté pour une bouchée de pain — 15 zdań
+- B2 · Le restaurant qui n'a pas abandonné — 14 zdań
+- B2 · Une garde de nuit mémorable — 14 zdań
+- A1 · Visite dans la ville natale — 8 zdań
+- A1 · Le nouvel appartement de Pablo — 8 zdań
+- A1 · Un morceau de thon pour un ami — 10 zdań
+- A1 · L'histoire de la fée et du fantôme — 9 zdań
+- A1 · Paella à Valence — 9 zdań
+- A2 · Une visite chez le médecin — 13 zdań
+- A2 · Une erreur au tableau — 13 zdań
+- A2 · Voyage vers le sud — 14 zdań
+- A2 · Un ami par correspondance — 14 zdań
+- A2 · Une semaine à la campagne — 14 zdań
+- B1 · La lettre du fugitif — 16 zdań
+- B1 · Julia et l'atelier des sciences — 16 zdań
+- B1 · Le fantôme du palais — 17 zdań
+- B1 · Un politique au chalet de montagne — 16 zdań
+- B1 · La vieille maison et les nouvelles fondations — 18 zdań
+- B2 · Un exploit au carnaval — 24 zdań
+- B2 · La persévérance de Nadia — 23 zdań
+- A1 · Le matin de Marie — 6 zdań
+- A1 · Au marché — 6 zdań
+- A1 · Ma famille — 8 zdań
+- A1 · Au café — 8 zdań
+- A1 · Le chat Léi — 8 zdań
+- A2 · Les vacances au bord de la mer — 9 zdań
+- A2 · Premier jour de travail — 9 zdań
+- A2 · La clé perdue — 9 zdań
+- A2 · L'anniversaire de mamie — 9 zdań
+- A2 · En train pour Lyon — 9 zdań
+- B1 · La clé perdue de la voisine — 13 zdań
+- B1 · Premier jour dans un nouveau travail — 13 zdań
+- B1 · Une panne de train et une nouvelle rencontre — 13 zdań
+- B1 · La photo de 1968 — 13 zdań
+- B1 · Une douce victoire — 13 zdań
+- B2 · Une lettre découverte pendant les travaux — 15 zdań
+- B2 · La journaliste et l'appelant anonyme — 15 zdań
+- B2 · L'arbre à la limite — 14 zdań
+- B2 · De nouvelles racines — 15 zdań
+- B2 · Quand la voix s'est tue — 15 zdań
+- A1 · Un e-mail de la sœur — 9 zdań
+- A1 · L'évasion de la ferme — 9 zdań
+- A1 · Le mal de dent de Nina — 9 zdań
+- A1 · L'anniversaire de Mamie — 10 zdań
+- A1 · Le concert ce week-end — 9 zdań
+- A2 · Le nouveau gérant — 14 zdań
+- A2 · À vélo vers le sud — 14 zdań
+- A2 · Le dragon, le trésor et le tour de Hugo — 12 zdań
+- A2 · Le grand voyage de Camille — 13 zdań
+- A2 · Le photographe du fast-food — 14 zdań
+- B1 · Diplôme, boutique et village — 16 zdań
+- B1 · La nouvelle vie de Clara — 17 zdań
+- B1 · Une visite à mon père — 18 zdań
+- B1 · Le mystère du vieux sous-sol — 17 zdań
+- B1 · La télévision arrive à la colonie — 18 zdań
+- B2 · Tout ce qui compte vraiment — 21 zdań
+- B2 · Hélène et le vieux manoir — 23 zdań
+- B2 · Expédition au bout de la carte — 20 zdań
+- B2 · Le boxeur qui n'a jamais abandonné — 21 zdań
+- A1 · Le lion dans le parc — 10 zdań
+- A2 · Felix et le champ de tournesols — 14 zdań
+- B1 · L'inconnu suspect de la Maple Street — 18 zdań
+- B2 · L'île de l'exilé — 25 zdań
+- A1 · Le tambour n’est pas une table — 10 zdań
+- A2 · Zoe apprend l'espagnol — 14 zdań
+- B1 · Une lettre mystérieuse dans la boîte aux lettres — 18 zdań
+- B2 · Le prix de l'honnêteté — 24 zdań
+- A1 · Nicolas, la grand-mère et le petit frère — 10 zdań
+- A2 · Le monstre dans le couloir — 14 zdań
+- B1 · Hugo, l'ingénieur et le barbecue sans wifi — 18 zdań
+- B2 · Le rebelle qui a unifié le village — 25 zdań
+- A1 · Le singe dans la boîte — 10 zdań
+- A2 · Kevin et le canard disparu — 13 zdań
+- B1 · L'amitié dans une nouvelle école — 16 zdań
+- B2 · La Perle de la grand-mère — 23 zdań
+- A1 · Sara et le garçon mystérieux — 10 zdań
+- A2 · Le mystère de la vieille photographie — 14 zdań
+- B1 · Le retour de Nerea au travail — 18 zdań
+- B2 · Fermín et la réputation toxique du directeur — 25 zdań
+- A1 · Zoé, le festival et les frites — 10 zdań
+- A2 · Un mystère au troisième étage — 14 zdań
+- B1 · Oscar et le gorille de la jungle — 18 zdań
+- B2 · Une amitié écrite avec le cœur — 22 zdań
+- A1 · Un nouvel emploi à l'hôtel — 10 zdań
+- A2 · Julia et la recette de famille — 14 zdań
+- B1 · Le mystère de la vieille gare — 18 zdań
+- B2 · Le mystère du vieil observatoire — 23 zdań
+- A1 · Zoe et le grand match de volley-ball — 10 zdań
+- A2 · Le coureur et le pêcheur — 14 zdań
+- B1 · Beatriz et le mystère du vol au tournoi — 18 zdań
+- B2 · Le marathon de l'air pur — 22 zdań
+- A1 · Un matin de neige pour Giulia — 10 zdań
+- A2 · La course de Victor — 14 zdań
+- B1 · La bénédiction de la grand-mère — 18 zdań
+- B2 · Le captif de la cave — 23 zdań
+- A1 · Un billet surprise — 10 zdań
+- A2 · Paul et sa folle invention — 14 zdań
+- B1 · Le DJ, le taureau et la cruche de limonade — 18 zdań
+- B2 · Zagadka nocnego intruza — 23 zdań
+- A1 · Irene et un examen important — 10 zdań
+- A2 · Le secret dans le vieux mug — 14 zdań
+- B1 · L'énigme du trentième étage — 18 zdań
+- B2 · Un aigle derrière la haie — 25 zdań
+- A1 · La poupée du lac — 10 zdań
+- A2 · Karim et son voisin âgé — 13 zdań
+- B1 · Le voisin suspect — 18 zdań
+- B2 · Le prix de la vérité — 24 zdań
+- A1 · Un cadeau pour le grand-père — 10 zdań
+- A2 · Adam détective et l'affaire du melon — 14 zdań
+- B1 · Iris et la défense des zones humides — 18 zdań
+- B2 · Elena et la vallée qui a retrouvé l'espoir — 22 zdań
+- A1 · Isabel rentre à la maison — 10 zdań
+- A2 · Julio et le touriste suspect — 13 zdań
+- B1 · Un message sous le sable — 18 zdań
+- B2 · Le secret de la vieille baignoire — 25 zdań
+- A1 · La balade de Victor en septembre — 10 zdań
+- A2 · Une énigme au musée — 14 zdań
+- B1 · François et le ponton glissant — 18 zdań
+- B2 · L'arbre qui a rapproché les voisins — 25 zdań
+- A1 · Heureux marins — 10 zdań
+- A2 · Paul et l'inondation dans l'usine de jouets — 14 zdań
+- B1 · Le perroquet Pepper et une nouvelle amitié — 18 zdań
+- B2 · Julia et la révolution silencieuse de l'entreprise — 22 zdań
+- A1 · Le chat dans la marmite — 9 zdań
+- A2 · De l'aide pour le voisin — 14 zdań
+- B1 · Le phénix du ring — 18 zdań
+- B2 · Un malentendu au salon de coiffure — 25 zdań
+- A1 · Célébration au club — 10 zdań
+- A2 · Au bord de la mer avec un ami — 14 zdań
+- B1 · Jazz et sommet, ou le voyage de Karim à Lyon — 17 zdań
+- B2 · Élodie et le village dans la brume — 24 zdań
+- A1 · Anna, Tom et le gâteau — 10 zdań
+- A2 · Des retrouvailles familiales dans la vallée — 14 zdań
+- B1 · Le courage de Zuzanna — 18 zdań
+- B2 · Zack et le retour le plus difficile sur le terrain — 25 zdań
+- A1 · Pablo et le camion de l'oncle — 10 zdań
+- A2 · Réponse pour un client — 13 zdań
+- B1 · Le célèbre voisin du cinquième étage — 18 zdań
+- B2 · Kevin et le grand retour — 23 zdań
+- A1 · La mémoire de mamie — 10 zdań
+- A2 · Le miel disparu — 14 zdań
+- B1 · Olivier et le disque mystérieux — 18 zdań
+- B2 · Le secret caché dans les gorges — 23 zdań
+- A1 · Le cerf-volant dans la cour — 10 zdań
+- A2 · L'excursion de Marta et Tom au barrage — 14 zdań
+- B1 · Tomasz et la grande proposition — 17 zdań
+- B2 · Le bruit au-dessus de la brasserie — 21 zdań
+- A1 · Oscar et la cafétéria d'à côté — 10 zdań
+- A2 · Marcos et son travail sur le tennis de table — 14 zdań
+- B1 · L'ami de la mer — 18 zdań
+- B2 · Un insigne pour Zoe — 24 zdań
+- A1 · La vache devant la fenêtre — 10 zdań
+- A2 · La page de l'amitié — 14 zdań
+- B1 · La chèvre piégée dans le rocher — 17 zdań
+- B2 · Le mystère de la villa du sud — 22 zdań
+- A1 · Norman et le rendez-vous en retard — 10 zdań
+- A2 · La maison vide et la boîte en argent — 14 zdań
+- B1 · Le voyage inoubliable de Patryk — 18 zdań
+- B2 · Un scandale au ministère du transport maritime — 24 zdań
+- A1 · Le sandwich qui a disparu — 10 zdań
+- A2 · Diego et le vieux capitaine — 14 zdań
+- B1 · Le cuisinier le plus bavard du village — 16 zdań
+- B2 · Emilio, lombard i plastikowy storczyk — 25 zdań
+- A1 · Le voyage de Tom — 10 zdań
+- A2 · Le résumé et l'ami — 14 zdań
+- B1 · La rencontre qui a changé la famille — 18 zdań
+- B2 · Le mystère de la vieille demeure de la banlieue — 25 zdań
+- A1 · Une surprise de mon frère — 10 zdań
+- A2 · Le voisin à la musique forte — 13 zdań
+- B1 · Une erreur à l'aéroport — 18 zdań
+- B2 · Le micro-ordinateur maudit de l'archéologue Barbara — 24 zdań
+- A1 · Brosse ou chaussure ? — 10 zdań
+- A2 · Bruno et la grande escalade — 14 zdań
+- B1 · Une visite surprise chez grand-mère — 18 zdań
+- B2 · Fernando et l'exposé sur la langue maternelle — 25 zdań
+- A1 · Félix et son amie — 10 zdań
+- A2 · Oscar à Lyon — 14 zdań
+- B1 · Le long voyage de Nicolas — 17 zdań
+- B2 · Une carte de la Saint-Valentin par erreur — 25 zdań
+- A1 · Le parapluie sur le banc — 10 zdań
+- A2 · Voyage au royaume — 14 zdań
+- B2 · Les fiançailles chez grand-mère Helen — 24 zdań
+- A1 · Une carte surprenante à la ferme — 10 zdań
+- A2 · La bague dans la manche — 14 zdań
+- B1 · Le mystère de l'horloge du tableau — 18 zdań
+- B2 · Le parfum de la cuisine du dimanche — 23 zdań
+- A1 · Benoît et son rat Nino — 10 zdań
+- A2 · Un mariage dans l'ouest de la France — 13 zdań
+- B1 · Jonas, Lucas et la céramique au bord du canal — 17 zdań
+- B2 · Week-end chez les grands-parents : grand-père, petit-fils et un scooter écologique — 25 zdań
+- B1 · Le mystère de l'hôtel de marbre — 16 zdań
+- A1 · Fiona et sa première course — 10 zdań
+- A2 · Le grand rêve du petit Tom — 12 zdań
+- B1 · L'enregistrement familial — 18 zdań
+- B2 · Le Rebelle de Willow Street — 23 zdań
+- A1 · L'aventure de Pâques de Bruno — 10 zdań
+- A2 · Mon voisin – le clown — 14 zdań
+- B1 · Le nouveau travail de Pablo — 18 zdań
+- B2 · La clause de Sebastián — 25 zdań
+- A1 · Isabelle et le cours de français — 10 zdań
+- A2 · Un nouvel échantillon dans la galerie — 14 zdań
+- B2 · Isabelle et l'enquête du quartier — 25 zdań
+- A1 · Une musique mystérieuse derrière la porte fermée — 10 zdań
+- A2 · Le voyage de Julia en Suisse — 14 zdań
+- B1 · Visite chez les grands-parents — 18 zdań
+- B2 · La révolution tranquille de Barbara — 22 zdań
+- A1 · Un nouveau mur et une bonne amitié — 9 zdań
+- A2 · La randonnée qui lui a donné de la force — 14 zdań
+- B1 · Le conteur du littoral — 15 zdań
+- A1 · Le voyage de Paul en Amérique — 10 zdań
+- A2 · Le voisin au violon — 14 zdań
+- B1 · La percée de Raphaël — 16 zdań
+- B2 · Le jardin d'Émile — 24 zdań
+- B2 · Une cour pleine d'enfants — 25 zdań
+- A1 · Une allumette pour Noël — 10 zdań
+- A2 · Les voisins et le rêve d'une mer chaude — 14 zdań
+- B1 · L'hiver extraordinaire de Robert au bord du lac — 18 zdań
+- B2 · Clara et le séminaire de polonais — 24 zdań
+- A1 · Bonne nuit, Europe — 10 zdań
+- A2 · Elena et l'emploi tant désiré — 14 zdań
+- B1 · Le mystère du vieux magnétophone — 18 zdań
+- B2 · Le mystère de la baguette disparue — 25 zdań
+- A1 · Le grand jour de Hugo — 10 zdań
+- A2 · De nouvelles chaussures et une vraie amitié — 13 zdań
+- B1 · Le mystère de la boîte vide — 18 zdań
+- B2 · Pauline et l'hôtel louche sur une île volcanique — 22 zdań
+- A1 · Paula et le billet doré — 10 zdań
+- A2 · Une surprise dans un studio de cinéma — 14 zdań
+- B2 · La tempête sur la vallée — 24 zdań
+- A1 · Aventure sur une île — 10 zdań
+- A2 · Un déjeuner dominical chez Rosa — 14 zdań
+- B1 · Le monstre du sommet — 18 zdań
+- B2 · Un ours polaire en pleine mer — 25 zdań
+- A1 · L'entretien de travail de Victor — 10 zdań
+- A2 · Jules et son premier contrat de basket — 14 zdań
+- B1 · Un café plein d'amitié — 17 zdań
+- B2 · Une nuit sur le paquebot — 25 zdań
+- B1 · Vera et l'innovatrice mystérieuse — 18 zdań
+- A1 · La flic et les bijoux volés — 10 zdań
+- A2 · Le voisin qui a réparé le robinet — 13 zdań
+- B1 · Lune de miel dans le désert — 17 zdań
+- B2 · Un malentendu autour de la pelouse — 24 zdań
+- A1 · Ce n'est pas un piano — 10 zdań
+- A2 · La médaille du grand-père — 14 zdań
+- B2 · Nicolás et l'art du calme — 25 zdań
+- A1 · La liste mystérieuse de Julien — 10 zdań
+- A2 · Le voyage d'un danseur dans la capitale — 14 zdań
+- B1 · La douce erreur d'Olivier — 18 zdań
+- B2 · Le marque-page déchiré — 23 zdań
+- A1 · Le voyage d'Olivia en Espagne — 10 zdań
+- A2 · Un nouveau voisin — 13 zdań
+- B1 · Le secret dans la vieille cabane — 18 zdań
+- B2 · Une fraction de seconde — 24 zdań
+- A1 · L'espionne de la poste — 10 zdań
+- A2 · Le ballon perdu — 14 zdań
+- B2 · Le jardin qui a réuni les voisins — 22 zdań
+- A1 · Simon va au zoo — 10 zdań
+- A2 · Un dimanche froid à la patinoire — 14 zdań
+- B1 · Le paradis framboisé de Paul — 18 zdań
+- B2 · Du soufre au fond de la cale — 22 zdań
+- B1 · Sofía et la maison hantée par un fantôme — 17 zdań
+- A1 · Des traces mystérieuses près du champ de pommes de terre — 10 zdań
+- A2 · L’avocate et le million disparu — 14 zdań
+- B1 · Clara et les baleines du nord — 18 zdań
+- B2 · Vera et le livre qui a tout changé — 25 zdań
+- A1 · Juin à la maison — 10 zdań
+- A2 · Federico et le chimpanzé recycleur — 14 zdań
+- B1 · La nouvelle voisine — 16 zdań
+- B2 · Le manuscrit secret de Fernando — 21 zdań
+- A1 · Hugo la grenouille et l'invité surprise — 10 zdań
+- A2 · Le discours pour le mariage de sa sœur — 13 zdań
+- B1 · Le conflit des ordures dans l'immeuble — 16 zdań
+- B2 · La nécrologie d’un peintre inconnu — 25 zdań
+- A1 · Un drapeau pour un ami — 10 zdań
+- B1 · Grant découvre la vérité — 18 zdań
+- B2 · Les sous-titres qui déclenchèrent une tempête — 25 zdań
+- A1 · Le ruban du voisin — 10 zdań
+- B1 · L'ennui et l'amitié dans un village près du chemin de fer — 18 zdań
+- B2 · Un ver dans la soupe, ou le grand jour de l'entreprise de Javier — 22 zdań
+- A1 · Victor en voyage le long de la côte — 10 zdań
+- B1 · Paul et le retour sur les pistes — 18 zdań
+- B2 · La grande fusion — 22 zdań
+- B1 · Le safari qui a changé la vie de Marek — 16 zdań
+- B1 · Ramiro et le contrat flambant neuf — 16 zdań
+- B1 · Laurent, chercheur au Québec — 16 zdań
+- B1 · Le secret épicé de la grand-mère — 18 zdań
+- B1 · Un été chaud, une bonne voisine — 18 zdań
+- B1 · La victoire qui n'a pas eu lieu — 18 zdań
+- B1 · Le dealer mystérieux — 17 zdań
+- B1 · L'énigme de la figure de jade — 18 zdań
+- B1 · L'énigme du cadran solaire — 18 zdań
+- B1 · La pièce jointe fatale — 18 zdań
+- B1 · Raquel et le poste vacant — 17 zdań
+- B1 · Le mystère de la poudre blanche — 18 zdań
+- B1 · Une journée avec le petit Max au parc animalier — 18 zdań
+- B1 · La course au grand nord — 18 zdań
+- B1 · Une photocopie mystérieuse — 18 zdań
+- B1 · Le conflit de voisinage autour du vieil arbre — 17 zdań
+- B1 · Diana et le paiement dû — 16 zdań
+- B1 · Oscar et le voisin malveillant — 18 zdań
+- B1 · La surprise dans le chalet de montagne — 17 zdań
+- B1 · Le mystère des orgues sacrés — 18 zdań
+- B1 · La lettre de la grand-mère — 18 zdań
+- B1 · Olivia et le cours qui a changé sa vie — 16 zdań
+- B1 · Son propre enterrement — 18 zdań
+- B1 · La soucoupe de grand-mère — 18 zdań
 
 ## Hiszpański (`es_pl`)
 
@@ -139,11 +1168,11 @@ pl → es; kart w kursie: 6496.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1158 / 1000 | 5 / 5 |
-| A2 | 1210 / 1000 | 5 / 5 |
-| B1 | 932 / 1000 | 5 / 5 |
+| A1 | 1158 / 1000 | 87 / 5 |
+| A2 | 1210 / 1000 | 84 / 5 |
+| B1 | 932 / 1000 | 109 / 5 |
 | B1.1 | 1021 / 0 | 0 / 0 |
-| B2 | 940 / 1000 | 5 / 5 |
+| B2 | 940 / 1000 | 83 / 5 |
 | B2.1 | 922 / 0 | 0 / 0 |
 | B2.2 | 313 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -171,6 +1200,349 @@ Opowieści:
 - B2 · Obraz kupiony za grosze — 15 zdań
 - B2 · Restauracja, która się nie poddała — 14 zdań
 - B2 · Pamiętny nocny dyżur — 14 zdań
+- A1 · Wizyta w rodzinnym mieście — 8 zdań
+- A1 · Nowe mieszkanie Pawła — 8 zdań
+- A1 · Kawałek tuńczyka dla przyjaciela — 10 zdań
+- A1 · Opowieść o wróżce i duchu — 9 zdań
+- A1 · Paella w Walencji — 9 zdań
+- A2 · Wizyta u lekarza — 13 zdań
+- A2 · Błąd na tablicy — 13 zdań
+- A2 · Podróż na południe — 14 zdań
+- A2 · Przyjaciel z listów — 14 zdań
+- A2 · Tydzień na wsi — 14 zdań
+- B1 · List uciekiniera — 16 zdań
+- B1 · Julia i warsztat nauki — 16 zdań
+- B1 · Widmo z pałacu — 17 zdań
+- B1 · Polityk w górskim domku — 16 zdań
+- B1 · Stary dom i nowe fundamenty — 18 zdań
+- B2 · Wyczyn na karnawale — 24 zdań
+- B2 · Wytrwałość Nadii — 23 zdań
+- A1 · Poranek Toma — 6 zdań
+- A1 · W sklepie — 6 zdań
+- A1 · Mój pokój — 8 zdań
+- A1 · W parku — 8 zdań
+- A1 · Nowa koleżanka — 8 zdań
+- A2 · Wakacje w Londynie — 10 zdań
+- A2 · Zgubiony portfel — 10 zdań
+- A2 · Przyjęcie urodzinowe — 9 zdań
+- A2 · Pierwszy dzień w pracy — 10 zdań
+- A2 · Wizyta u dentysty — 10 zdań
+- B1 · Nie ta walizka — 13 zdań
+- B1 · Tajemniczy ogród sąsiada — 13 zdań
+- B1 · Katastrofa na przedstawieniu szkolnym — 13 zdań
+- B1 · Prawo jazdy po czterdziestce — 13 zdań
+- B1 · Pies, który wsiadł do autobusu — 13 zdań
+- B2 · Ostatnia księgarnia w miasteczku — 14 zdań
+- B2 · Obietnica złożona na górze — 15 zdań
+- B2 · Wolontariuszka-tłumaczka — 15 zdań
+- B2 · Przeprosiny dwadzieścia lat później — 14 zdań
+- B2 · Rozmowa, która odwróciła role — 14 zdań
+- A1 · Smacznego po meczu — 9 zdań
+- A1 · Piknik w ogrodzie — 10 zdań
+- A1 · Nowy nauczyciel historii — 9 zdań
+- A1 · Nasza kopalnia w telewizji — 9 zdań
+- A1 · Nowa kurtka na wakacje — 10 zdań
+- A2 · Niedzielne ciasto dziadka — 14 zdań
+- A2 · Sztuka o tajemniczej wyspie — 14 zdań
+- A2 · Nowe mieszkanie Niny — 14 zdań
+- A2 · Nieznany piłkarz — 14 zdań
+- A2 · Debata o szkolnej modzie — 14 zdań
+- B1 · Kasjer z gitarą — 18 zdań
+- B1 · Wazon i stary list — 18 zdań
+- B1 · Fragment listu — 18 zdań
+- B1 · Nocna furgonetka Marty — 16 zdań
+- B1 · Burza nad targiem — 16 zdań
+- B2 · Rzeźbiarz spod cmentarza — 23 zdań
+- B2 · Ślubowanie dziadka — 23 zdań
+- B2 · Stragan Victora — 24 zdań
+- B2 · Surowy test młodego elektryka — 21 zdań
+- B2 · Niedzielne opowieści dziadka — 23 zdań
+- A1 · Poranek Marii — 6 zdań
+- A1 · Na targu — 6 zdań
+- A1 · Moja rodzina — 8 zdań
+- A1 · W kawiarni — 8 zdań
+- A1 · Kot Léi — 8 zdań
+- A2 · Wakacje nad morzem — 9 zdań
+- A2 · Pierwszy dzień w pracy — 9 zdań
+- A2 · Zgubiony klucz — 9 zdań
+- A2 · Urodziny babci — 9 zdań
+- A2 · Pociągiem do Lyonu — 9 zdań
+- B1 · Zgubiony klucz do mieszkania sąsiadki — 13 zdań
+- B1 · Pierwszy dzień w nowej pracy — 13 zdań
+- B1 · Awaria pociągu i nowa znajomość — 13 zdań
+- B1 · Zdjęcie z 1968 roku — 13 zdań
+- B1 · Słodka wygrana — 13 zdań
+- B2 · List znaleziony podczas remontu — 15 zdań
+- B2 · Dziennikarka i anonimowy rozmówca — 15 zdań
+- B2 · Drzewo na granicy — 14 zdań
+- B2 · Nowe korzenie — 15 zdań
+- B2 · Kiedy głos zamilkł — 15 zdań
+- A1 · E-mail od siostry — 9 zdań
+- A1 · Ucieczka ze farmy — 9 zdań
+- A1 · Ból zęba Niny — 9 zdań
+- A1 · Urodziny babci — 10 zdań
+- A1 · Koncert w weekend — 9 zdań
+- A2 · Nowy kierownik — 14 zdań
+- A2 · Rowerem na południe — 14 zdań
+- A2 · Smok, skarb i sztuczka Huga — 12 zdań
+- A2 · Wielka podróż Camille — 13 zdań
+- A2 · Fotograf z fast foodu — 14 zdań
+- B1 · Dyplom, sklep i wioska — 16 zdań
+- B1 · Nowe życie Clary — 17 zdań
+- B1 · Wizyta u ojca — 18 zdań
+- B1 · Tajemnica starej piwnicy — 17 zdań
+- B1 · Telewizja przyjeżdża do osady — 18 zdań
+- B2 · Wszystko, co naprawdę się liczy — 21 zdań
+- B2 · Hélène i stary dwór — 23 zdań
+- B2 · Wyprawa na koniec mapy — 20 zdań
+- B2 · Bokser, który nigdy się nie poddał — 21 zdań
+- A1 · Bęben to nie stół — 10 zdań
+- A2 · Zoe uczy się hiszpańskiego — 14 zdań
+- B1 · Tajemniczy list w skrzynce — 18 zdań
+- B2 · Cena uczciwości — 24 zdań
+- A1 · Lew w parku — 10 zdań
+- A2 · Felix i pole słoneczników — 14 zdań
+- B1 · Podejrzany nieznajomy z Maple Street — 18 zdań
+- B2 · Wyspa wygnańca — 25 zdań
+- A1 · Nicolas, babcia i nowy braciszek — 10 zdań
+- A2 · Potwór w korytarzu — 14 zdań
+- B1 · Hugo, inżynier i grill bez wifi — 18 zdań
+- B2 · Buntownik, który zjednoczył wioskę — 25 zdań
+- A1 · Sara i tajemniczy chłopak — 10 zdań
+- A2 · Tajemnica starej fotografii — 14 zdań
+- B1 · Powrót Nerei do pracy — 18 zdań
+- B2 · Fermín i toksyczna fama dyrektora — 25 zdań
+- A1 · Małpa w pudełku — 10 zdań
+- B1 · Przyjaźń w nowej szkole — 16 zdań
+- B2 · Perła babci — 23 zdań
+- A1 · Zoé, festiwal i frytki — 10 zdań
+- A2 · Tajemnica na trzecim piętrze — 14 zdań
+- B1 · Oscar i goryl z dżungli — 18 zdań
+- B2 · Przyjaźń pisana sercem — 22 zdań
+- A2 · Kevin i znikająca kaczka — 13 zdań
+- A1 · Zoe i wielki mecz siatkówki — 10 zdań
+- A2 · Biegacz i rybak — 14 zdań
+- B1 · Beatriz i zagadka kradzieży na turnieju — 18 zdań
+- B2 · Maraton czystego powietrza — 22 zdań
+- A1 · Nowa praca w hotelu — 10 zdań
+- A2 · Julia i rodzinny przepis — 14 zdań
+- B1 · Tajemnica starej stacji kolejowej — 18 zdań
+- B2 · Tajemnica starego obserwatorium — 23 zdań
+- A1 · Śnieżny poranek Giulii — 10 zdań
+- A2 · Wyścig Victora — 14 zdań
+- B1 · Błogosławieństwo babci — 18 zdań
+- B2 · Jeniec z piwnicy — 23 zdań
+- A1 · Irene i ważny egzamin — 10 zdań
+- A2 · Sekret w starym kubku — 14 zdań
+- B1 · Zagadka trzydziestego piętra — 18 zdań
+- B2 · Orzeł za żywopłotem — 25 zdań
+- A1 · Bilet z niespodzianką — 10 zdań
+- A2 · Paul i jego szalony wynalazek — 14 zdań
+- B1 · Didżej, byk i dzbanek lemoniady — 18 zdań
+- B2 · Zagadka nocnego intruza — 23 zdań
+- A1 · Lalka z jeziora — 10 zdań
+- A2 · Karim i jego starszy sąsiad — 13 zdań
+- B1 · Podejrzany sąsiad — 18 zdań
+- B2 · Cena prawdy — 24 zdań
+- A1 · Isabel wraca do domu — 10 zdań
+- A2 · Julio i podejrzany turysta — 13 zdań
+- B1 · Wiadomość pod piaskiem — 18 zdań
+- B2 · Sekret starej wanny — 25 zdań
+- A1 · Prezent dla dziadka — 10 zdań
+- A2 · Adam detektyw i sprawa melonowa — 14 zdań
+- B1 · Iris i obrona mokradeł — 18 zdań
+- B2 · Elena i dolina, która odzyskała nadzieję — 22 zdań
+- A1 · Wrześniowa przejażdżka Victora — 10 zdań
+- A2 · Zagadka w muzeum — 14 zdań
+- B1 · François i śliski pomost — 18 zdań
+- B2 · Drzewo, które połączyło sąsiadów — 25 zdań
+- A1 · Kot w garnku — 9 zdań
+- A2 · Pomoc dla sąsiada — 14 zdań
+- B1 · Feniks z ringu — 18 zdań
+- B2 · Nieporozumienie w zakładzie fryzjerskim — 25 zdań
+- A1 · Szczęśliwi żeglarze — 10 zdań
+- A2 · Paul i powódź w fabryce zabawek — 14 zdań
+- B1 · Papuga Pepper i nowa przyjaźń — 18 zdań
+- B2 · Julia i cicha rewolucja w firmie — 22 zdań
+- A1 · Świętowanie w klubie — 10 zdań
+- A2 · Nad morze z przyjacielem — 14 zdań
+- B1 · Jazz i szczyt, czyli podróż Karima do Lyonu — 17 zdań
+- B2 · Élodie i wioska we mgle — 24 zdań
+- A1 · Pablo i ciężarówka wujka — 10 zdań
+- A2 · Odpowiedź dla klienta — 13 zdań
+- B1 · Słynny sąsiad z piątego piętra — 18 zdań
+- B2 · Kevin i wielki powrót — 23 zdań
+- A1 · Anna, Tom i ciasto — 10 zdań
+- A2 · Spotkanie rodzinne w dolinie — 14 zdań
+- B1 · Odwaga Zuzanny — 18 zdań
+- B2 · Zack i najtrudniejszy powrót na boisko — 25 zdań
+- A1 · Pamięć babci — 10 zdań
+- A2 · Zniknięty miód — 14 zdań
+- B1 · Olivier i tajemniczy dysk — 18 zdań
+- B2 · Sekret ukryty w wąwozie — 23 zdań
+- A1 · Oscar i kawiarnia obok — 10 zdań
+- A2 · Marcos i jego praca o tenisie stołowym — 14 zdań
+- B1 · Przyjaciel z morza — 18 zdań
+- B2 · Odznaka dla Zoe — 24 zdań
+- A1 · Latawiec na podwórku — 10 zdań
+- A2 · Wycieczka Marty i Tomka na tamę — 14 zdań
+- B1 · Tomasz i wielka propozycja — 17 zdań
+- B2 · Hałas nad browarem — 21 zdań
+- A1 · Krowa pod oknem — 10 zdań
+- A2 · Strona przyjaźni — 14 zdań
+- B1 · Kozica uwięziona w skale — 17 zdań
+- B2 · Tajemnica willi na południu — 22 zdań
+- A1 · Kanapka, która zniknęła — 10 zdań
+- A2 · Diego i stary kapitan — 14 zdań
+- B1 · Najgadatliwszy kucharz w miasteczku — 16 zdań
+- B2 · Emilio, lombard i plastikowy storczyk — 25 zdań
+- A1 · Norman i spóźniona randka — 10 zdań
+- A2 · Pusty dom i srebrne pudełko — 14 zdań
+- B1 · Niezapomniana podróż Patryka — 18 zdań
+- A1 · Podróż Toma — 10 zdań
+- A2 · Streszczenie i przyjaciel — 14 zdań
+- B1 · Spotkanie, które zmieniło rodzinę — 18 zdań
+- B2 · Tajemnica starej willi na przedmieściach — 25 zdań
+- B2 · Skandal w Ministerstwie Żeglugi — 24 zdań
+- A1 · Szczotka czy but? — 10 zdań
+- A2 · Bruno i wielka wspinaczka — 14 zdań
+- B1 · Nagła wizyta u babci — 18 zdań
+- B2 · Fernando i referat o języku ojczystym — 25 zdań
+- A1 · Niespodzianka od brata — 10 zdań
+- A2 · Sąsiad z głośną muzyką — 13 zdań
+- B1 · Pomyłka na lotnisku — 18 zdań
+- B2 · Przeklęty mikrokomputer archeolożki Barbary — 24 zdań
+- A1 · Félix i jego przyjaciółka — 10 zdań
+- A2 · Oscar w Lyonie — 14 zdań
+- B1 · Daleka podróż Nicolasa — 17 zdań
+- B2 · Walentynka przez pomyłkę — 25 zdań
+- A1 · Zaskakująca kartka na farmie — 10 zdań
+- A2 · Pierścionek w rękawie — 14 zdań
+- B1 · Zagadka zegara na obrazie — 18 zdań
+- B2 · Zapach niedzielnej kuchni — 23 zdań
+- A1 · Parasol na ławce — 10 zdań
+- A2 · Podróż do królestwa — 14 zdań
+- B2 · Zaręczyny u babci Helen — 24 zdań
+- A1 · Benoît i jego szczur Nino — 10 zdań
+- A2 · Wesele na zachodzie Francji — 13 zdań
+- B1 · Jonas, Lucas i ceramika nad kanałem — 17 zdań
+- B2 · Weekend u dziadków: dziadek, wnuk i ekologiczny skuter — 25 zdań
+- A1 · Wielkanocna przygoda Brunona — 10 zdań
+- A2 · Mój sąsiad klaun — 14 zdań
+- B1 · Nowa praca Pablo — 18 zdań
+- B2 · Klauzula Sebastiána — 25 zdań
+- B1 · Zagadka marmurowego hotelu — 16 zdań
+- A1 · Fiona i jej pierwszy wyścig — 10 zdań
+- A2 · Wielkie marzenie małego Toma — 12 zdań
+- B1 · Rodzinne nagranie — 18 zdań
+- B2 · Buntownik z Willow Street — 23 zdań
+- A1 · Isabelle i kurs francuskiego — 10 zdań
+- A2 · Nowa próbka w galerii — 14 zdań
+- B2 · Isabelle i sąsiedzkie śledztwo — 25 zdań
+- A1 · Nowa ściana i dobra przyjaźń — 9 zdań
+- A2 · Wędrówka, która dała mu siłę — 14 zdań
+- B1 · Gawędziarz z wybrzeża — 15 zdań
+- B2 · Podwórze pełne dzieci — 25 zdań
+- A1 · Tajemnicza muzyka za zamkniętymi drzwiami — 10 zdań
+- A2 · Podróż Julii do Szwajcarii — 14 zdań
+- B1 · Wizyta u dziadków — 18 zdań
+- B2 · Cicha rewolucja Barbary — 22 zdań
+- A1 · Podróż Pawła do Ameryki — 10 zdań
+- A2 · Sąsiad ze skrzypcami — 14 zdań
+- B1 · Przełom Raphaëla — 16 zdań
+- B2 · Ogród Émile'a — 24 zdań
+- A1 · Dobranoc, Europo — 10 zdań
+- A2 · Elena i upragniona praca — 14 zdań
+- B1 · Tajemnica starego magnetofonu — 18 zdań
+- B2 · Tajemnica zaginionej batuty — 25 zdań
+- A1 · Zapałka na Boże Narodzenie — 10 zdań
+- A2 · Sąsiedzi i marzenie o ciepłym morzu — 14 zdań
+- B1 · Niezwykła zima Roberta nad jeziorem — 18 zdań
+- B2 · Klara i seminarium z języka polskiego — 24 zdań
+- A1 · Wielki dzień Hugo — 10 zdań
+- A2 · Nowe buty i prawdziwa przyjaźń — 13 zdań
+- B1 · Zagadka pustego pudełka — 18 zdań
+- B2 · Pauline i podejrzany hotel na wyspie wulkanicznej — 22 zdań
+- A1 · Przygoda na wyspie — 10 zdań
+- A2 · Niedzielny obiad w domu Rosy — 14 zdań
+- B1 · Potwór ze szczytu — 18 zdań
+- B2 · Niedźwiedź polarny na pełnym morzu — 25 zdań
+- A1 · Paula i złoty bilet — 10 zdań
+- A2 · Niespodzianka w studiu filmowym — 14 zdań
+- B2 · Burza nad doliną — 24 zdań
+- A1 · Rozmowa Wiktora o pracę — 10 zdań
+- A2 · Jules i jego pierwszy koszykarski kontrakt — 14 zdań
+- B1 · Kawiarnia pełna przyjaźni — 17 zdań
+- B2 · Noc na transatlantyku — 25 zdań
+- A1 · To nie fortepian — 10 zdań
+- A2 · Medal dziadka — 14 zdań
+- B2 · Nicolás i kunszt spokoju — 25 zdań
+- B1 · Vera i tajemnicza innowatorka — 18 zdań
+- A1 · Policjantka i skradziona biżuteria — 10 zdań
+- A2 · Sąsiad, który naprawił kran — 13 zdań
+- B1 · Miesiąc miodowy na pustyni — 17 zdań
+- A1 · Tajemnicza lista Juliana — 10 zdań
+- A2 · Podróż tancerza do stolicy — 14 zdań
+- B1 · Słodka pomyłka Oliviera — 18 zdań
+- B2 · Podarta zakładka — 23 zdań
+- B2 · Nieporozumienie przy trawniku — 24 zdań
+- A1 · Szpieg z poczty — 10 zdań
+- A2 · Zagubiony balon — 14 zdań
+- B1 · Sofía i dom, w którym mieszkał duch — 17 zdań
+- B2 · Ogród, który połączył sąsiadów — 22 zdań
+- A1 · Podróż Olivii do Hiszpanii — 10 zdań
+- A2 · Nowy sąsiad — 13 zdań
+- B1 · Sekret w starym domku — 18 zdań
+- B2 · Ułamek sekundy — 24 zdań
+- A1 · Simon idzie do zoo — 10 zdań
+- A2 · Zimna niedziela na lodowisku — 14 zdań
+- B1 · Paul i malinowy raj — 18 zdań
+- B2 · Siarka na dnie ładowni — 22 zdań
+- A1 · Czerwiec w domu — 10 zdań
+- A2 · Federico i szympans recyklingowiec — 14 zdań
+- B1 · Nowa sąsiadka — 16 zdań
+- B2 · Sekretny rękopis Fernanda — 21 zdań
+- A1 · Tajemnicze ślady przy ziemniaczanym polu — 10 zdań
+- A2 · Pani adwokat i zaginiony milion — 14 zdań
+- B1 · Klara i wieloryby z północy — 18 zdań
+- B2 · Vera i książka, która zmieniła wszystko — 25 zdań
+- A1 · Hugo żabka i zaskakujący gość — 10 zdań
+- A2 · Mowa na ślub siostry — 13 zdań
+- B1 · Śmieciowy konflikt w kamienicy — 16 zdań
+- B2 · Nekrolog nieznanego malarza — 25 zdań
+- A1 · Wstążka od sąsiada — 10 zdań
+- B1 · Nuda i przyjaźń w miasteczku przy kolei — 18 zdań
+- B2 · Robak w zupie, czyli wielki dzień firmy Javiera — 22 zdań
+- A1 · Flaga dla przyjaciela — 10 zdań
+- B1 · Grant odkrywa prawdę — 18 zdań
+- B2 · Napis, który wywołał burzę — 25 zdań
+- A1 · Victor w podróży wzdłuż wybrzeża — 10 zdań
+- B1 · Paul i powrót na stok — 18 zdań
+- B2 · Wielka fuzja — 22 zdań
+- B1 · Ramiro i nowiutki kontrakt — 16 zdań
+- B1 · Safari, które zmieniło życie Marka — 16 zdań
+- B1 · Laurent, badacz w Quebecu — 16 zdań
+- B1 · Gorące lato, dobra sąsiadka — 18 zdań
+- B1 · Pikantny sekret babci — 18 zdań
+- B1 · Wygrana, której nie było — 18 zdań
+- B1 · Zagadka figury z jadeitu — 18 zdań
+- B1 · Tajemniczy diler — 17 zdań
+- B1 · Zagadka zegara słonecznego — 18 zdań
+- B1 · Raquel i wolne stanowisko — 17 zdań
+- B1 · Feralny załącznik — 18 zdań
+- B1 · Tajemnica białego proszku — 18 zdań
+- B1 · Wyścig daleko na północy — 18 zdań
+- B1 · Dzień z małym Maxem w parku zwierząt — 18 zdań
+- B1 · Tajemnicza fotokopia — 18 zdań
+- B1 · Diana i zaległa płatność — 16 zdań
+- B1 · Sąsiedzki spór o stare drzewo — 17 zdań
+- B1 · Oscar i złośliwy sąsiad — 18 zdań
+- B1 · Zagadka świętych organów — 18 zdań
+- B1 · Niespodzianka w górskiej chatce — 17 zdań
+- B1 · List od babci — 18 zdań
+- B1 · Własny pogrzeb — 18 zdań
+- B1 · Olivia i kurs, który zmienił jej życie — 16 zdań
+- B1 · Cenny spodek babci — 18 zdań
 
 ## Francuski (`fr_pl`)
 
@@ -178,11 +1550,11 @@ pl → fr; kart w kursie: 6491.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1156 / 1000 | 5 / 5 |
-| A2 | 1219 / 1000 | 5 / 5 |
-| B1 | 934 / 1000 | 5 / 5 |
+| A1 | 1156 / 1000 | 87 / 5 |
+| A2 | 1219 / 1000 | 84 / 5 |
+| B1 | 934 / 1000 | 109 / 5 |
 | B1.1 | 1009 / 0 | 0 / 0 |
-| B2 | 939 / 1000 | 5 / 5 |
+| B2 | 939 / 1000 | 83 / 5 |
 | B2.1 | 923 / 0 | 0 / 0 |
 | B2.2 | 311 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -210,6 +1582,349 @@ Opowieści:
 - B2 · Drzewo na granicy — 14 zdań
 - B2 · Nowe korzenie — 15 zdań
 - B2 · Kiedy głos zamilkł — 15 zdań
+- A1 · E-mail od siostry — 9 zdań
+- A1 · Ucieczka ze farmy — 9 zdań
+- A1 · Ból zęba Niny — 9 zdań
+- A1 · Urodziny babci — 10 zdań
+- A1 · Koncert w weekend — 9 zdań
+- A2 · Nowy kierownik — 14 zdań
+- A2 · Rowerem na południe — 14 zdań
+- A2 · Smok, skarb i sztuczka Huga — 12 zdań
+- A2 · Wielka podróż Camille — 13 zdań
+- A2 · Fotograf z fast foodu — 14 zdań
+- B1 · Dyplom, sklep i wioska — 16 zdań
+- B1 · Nowe życie Clary — 17 zdań
+- B1 · Wizyta u ojca — 18 zdań
+- B1 · Tajemnica starej piwnicy — 17 zdań
+- B1 · Telewizja przyjeżdża do osady — 18 zdań
+- B2 · Wszystko, co naprawdę się liczy — 21 zdań
+- B2 · Hélène i stary dwór — 23 zdań
+- B2 · Wyprawa na koniec mapy — 20 zdań
+- B2 · Bokser, który nigdy się nie poddał — 21 zdań
+- A1 · Poranek Toma — 6 zdań
+- A1 · W sklepie — 6 zdań
+- A1 · Mój pokój — 8 zdań
+- A1 · W parku — 8 zdań
+- A1 · Nowa koleżanka — 8 zdań
+- A2 · Wakacje w Londynie — 10 zdań
+- A2 · Zgubiony portfel — 10 zdań
+- A2 · Przyjęcie urodzinowe — 9 zdań
+- A2 · Pierwszy dzień w pracy — 10 zdań
+- A2 · Wizyta u dentysty — 10 zdań
+- B1 · Nie ta walizka — 13 zdań
+- B1 · Tajemniczy ogród sąsiada — 13 zdań
+- B1 · Katastrofa na przedstawieniu szkolnym — 13 zdań
+- B1 · Prawo jazdy po czterdziestce — 13 zdań
+- B1 · Pies, który wsiadł do autobusu — 13 zdań
+- B2 · Ostatnia księgarnia w miasteczku — 14 zdań
+- B2 · Obietnica złożona na górze — 15 zdań
+- B2 · Wolontariuszka-tłumaczka — 15 zdań
+- B2 · Przeprosiny dwadzieścia lat później — 14 zdań
+- B2 · Rozmowa, która odwróciła role — 14 zdań
+- A1 · Smacznego po meczu — 9 zdań
+- A1 · Piknik w ogrodzie — 10 zdań
+- A1 · Nowy nauczyciel historii — 9 zdań
+- A1 · Nasza kopalnia w telewizji — 9 zdań
+- A1 · Nowa kurtka na wakacje — 10 zdań
+- A2 · Niedzielne ciasto dziadka — 14 zdań
+- A2 · Sztuka o tajemniczej wyspie — 14 zdań
+- A2 · Nowe mieszkanie Niny — 14 zdań
+- A2 · Nieznany piłkarz — 14 zdań
+- A2 · Debata o szkolnej modzie — 14 zdań
+- B1 · Kasjer z gitarą — 18 zdań
+- B1 · Wazon i stary list — 18 zdań
+- B1 · Fragment listu — 18 zdań
+- B1 · Nocna furgonetka Marty — 16 zdań
+- B1 · Burza nad targiem — 16 zdań
+- B2 · Rzeźbiarz przy cmentarzu — 23 zdań
+- B2 · Ślubowanie dziadka — 23 zdań
+- B2 · Stragan Victora — 24 zdań
+- B2 · Surowy test młodego elektryka — 21 zdań
+- B2 · Niedzielne opowieści dziadka — 23 zdań
+- A1 · Moja rodzina — 6 zdań
+- A1 · W kawiarni — 6 zdań
+- A1 · Nowe mieszkanie — 8 zdań
+- A1 · Na plaży — 8 zdań
+- A1 · Mój pies — 8 zdań
+- A2 · Wycieczka do Barcelony — 10 zdań
+- A2 · Mecz piłki nożnej — 10 zdań
+- A2 · Gotujemy paellę — 10 zdań
+- A2 · Deszczowy weekend — 10 zdań
+- A2 · U lekarza — 10 zdań
+- B1 · Przepis babci, którego nikt nie zapisał — 13 zdań
+- B1 · Wolontariat w schronisku dla psów — 13 zdań
+- B1 · Zepsuty samochód na pustej drodze — 13 zdań
+- B1 · Pożegnalna impreza, która nie poszła zgodnie z planem — 13 zdań
+- B1 · Lekcje pływania w wieku sześćdziesięciu lat — 13 zdań
+- B2 · Rozmowa o pracę przez pomyłkę — 13 zdań
+- B2 · Wieś, która nie chciała autostrady — 15 zdań
+- B2 · Obraz kupiony za grosze — 15 zdań
+- B2 · Restauracja, która się nie poddała — 14 zdań
+- B2 · Pamiętny nocny dyżur — 14 zdań
+- A1 · Wizyta w rodzinnym mieście — 8 zdań
+- A1 · Nowe mieszkanie Pablo — 8 zdań
+- A1 · Kawałek tuńczyka dla przyjaciela — 10 zdań
+- A1 · Opowieść o wróżce i duchu — 9 zdań
+- A1 · Paella w Walencji — 9 zdań
+- A2 · Wizyta u lekarza — 13 zdań
+- A2 · Błąd na tablicy — 13 zdań
+- A2 · Podróż na południe — 14 zdań
+- A2 · Przyjaciel z listów — 14 zdań
+- A2 · Tydzień na wsi — 14 zdań
+- B1 · List uciekiniera — 16 zdań
+- B1 · Julia i warsztat nauki — 16 zdań
+- B1 · Widmo z pałacu — 17 zdań
+- B1 · Polityk w górskim domku — 16 zdań
+- B1 · Stary dom i nowe fundamenty — 18 zdań
+- B2 · Wyczyn na karnawale — 24 zdań
+- B2 · Wytrwałość Nadii — 23 zdań
+- A1 · Nicolas, babcia i nowy braciszek — 10 zdań
+- A2 · Potwór w korytarzu — 14 zdań
+- B1 · Hugo, inżynier i grill bez wifi — 18 zdań
+- B2 · Buntownik, który zjednoczył wioskę — 25 zdań
+- A1 · Lew w parku — 10 zdań
+- A2 · Felix i pole słoneczników — 14 zdań
+- B1 · Podejrzany nieznajomy z Maple Street — 18 zdań
+- B2 · Wyspa wygnańca — 25 zdań
+- A1 · Bęben to nie stół — 10 zdań
+- A2 · Zoe uczy się hiszpańskiego — 14 zdań
+- B1 · Tajemniczy list w skrzynce — 18 zdań
+- B2 · Cena uczciwości — 24 zdań
+- A1 · Zoé, festiwal i frytki — 10 zdań
+- A2 · Tajemnica na trzecim piętrze — 14 zdań
+- B1 · Oscar i goryl z dżungli — 18 zdań
+- B2 · Przyjaźń pisana sercem — 22 zdań
+- A1 · Małpa w pudełku — 10 zdań
+- A2 · Kevin i znikająca kaczka — 13 zdań
+- B1 · Przyjaźń w nowej szkole — 16 zdań
+- B2 · Perła babci — 23 zdań
+- A1 · Sara i tajemniczy chłopak — 10 zdań
+- A2 · Tajemnica starej fotografii — 14 zdań
+- B1 · Powrót Nerei do pracy — 18 zdań
+- B2 · Fermín i toksyczna opinia o dyrektorze — 25 zdań
+- A1 · Śnieżny poranek Giulii — 10 zdań
+- A2 · Wyścig Victora — 14 zdań
+- B1 · Błogosławieństwo babci — 18 zdań
+- B2 · Jeniec z piwnicy — 23 zdań
+- A1 · Nowa praca w hotelu — 10 zdań
+- A2 · Julia i rodzinny przepis — 14 zdań
+- B1 · Tajemnica starego dworca kolejowego — 18 zdań
+- B2 · Tajemnica starego obserwatorium — 23 zdań
+- A1 · Zoe i wielki mecz siatkówki — 10 zdań
+- A2 · Biegacz i rybak — 14 zdań
+- B1 · Beatriz i zagadka kradzieży na turnieju — 18 zdań
+- B2 · Maraton czystego powietrza — 22 zdań
+- A1 · Lalka z jeziora — 10 zdań
+- A2 · Karim i jego starszy sąsiad — 13 zdań
+- B1 · Podejrzany sąsiad — 18 zdań
+- B2 · Cena prawdy — 24 zdań
+- A1 · Bilet z niespodzianką — 10 zdań
+- A2 · Paul i jego szalony wynalazek — 14 zdań
+- B1 · Didżej, byk i dzbanek lemoniady — 18 zdań
+- B2 · Zagadka nocnego intruza — 23 zdań
+- A1 · Irena i ważny egzamin — 10 zdań
+- A2 · Sekret w starym kubku — 14 zdań
+- B1 · Zagadka trzydziestego piętra — 18 zdań
+- B2 · Orzeł za żywopłotem — 25 zdań
+- A1 · Wrześniowa przejażdżka Victora — 10 zdań
+- A2 · Zagadka w muzeum — 14 zdań
+- B1 · François i śliski pomost — 18 zdań
+- B2 · Drzewo, które połączyło sąsiadów — 25 zdań
+- A1 · Prezent dla dziadka — 10 zdań
+- A2 · Detektyw Adam i sprawa z melonem — 14 zdań
+- B1 · Iris i obrona mokradeł — 18 zdań
+- B2 · Elena i dolina, która odzyskała nadzieję — 22 zdań
+- A1 · Isabel wraca do domu — 10 zdań
+- A2 · Julio i podejrzany turysta — 13 zdań
+- B1 · Wiadomość pod piaskiem — 18 zdań
+- B2 · Sekret starej wanny — 25 zdań
+- A1 · Świętowanie w klubie — 10 zdań
+- A2 · Nad morze z przyjacielem — 14 zdań
+- B1 · Jazz i szczyt, czyli podróż Karima do Lyonu — 17 zdań
+- B2 · Élodie i wioska we mgle — 24 zdań
+- A1 · Szczęśliwi żeglarze — 10 zdań
+- A2 · Paul i powódź w fabryce zabawek — 14 zdań
+- B1 · Papuga Pepper i nowa przyjaźń — 18 zdań
+- B2 · Julia i cicha rewolucja w firmie — 22 zdań
+- A1 · Kot w garnku — 9 zdań
+- A2 · Pomoc dla sąsiada — 14 zdań
+- B1 · Feniks z ringu — 18 zdań
+- B2 · Nieporozumienie w zakładzie fryzjerskim — 25 zdań
+- A1 · Pamięć babci — 10 zdań
+- A2 · Zniknięty miód — 14 zdań
+- B1 · Olivier i tajemniczy dysk — 18 zdań
+- B2 · Sekret ukryty w wąwozie — 23 zdań
+- A1 · Anna, Tom i ciasto — 10 zdań
+- A2 · Spotkanie rodzinne w dolinie — 14 zdań
+- B1 · Odwaga Zuzanny — 18 zdań
+- B2 · Zack i najtrudniejszy powrót na boisko — 25 zdań
+- A1 · Pablo i ciężarówka wujka — 10 zdań
+- A2 · Odpowiedź dla klienta — 13 zdań
+- B1 · Słynny sąsiad z piątego piętra — 18 zdań
+- B2 · Kevin i wielki powrót — 23 zdań
+- A1 · Krowa pod oknem — 10 zdań
+- A2 · Strona przyjaźni — 14 zdań
+- B1 · Kozica uwięziona w skale — 17 zdań
+- B2 · Tajemnica willi na południu — 22 zdań
+- A1 · Latawiec na podwórku — 10 zdań
+- A2 · Wycieczka Marty i Tomka do tamy — 14 zdań
+- B1 · Tomasz i wielka propozycja — 17 zdań
+- B2 · Hałas nad browarem — 21 zdań
+- A1 · Oscar i kawiarnia obok — 10 zdań
+- A2 · Marcos i jego praca o tenisie stołowym — 14 zdań
+- B1 · Przyjaciel z morza — 18 zdań
+- B2 · Odznaka dla Zoe — 24 zdań
+- A1 · Podróż Toma — 10 zdań
+- A2 · Streszczenie i przyjaciel — 14 zdań
+- B1 · Spotkanie, które zmieniło rodzinę — 18 zdań
+- B2 · Tajemnica starej willi na przedmieściach — 25 zdań
+- A1 · Norman i spóźniona randka — 10 zdań
+- A2 · Pusty dom i srebrne pudełko — 14 zdań
+- B1 · Niezapomniana podróż Patryka — 18 zdań
+- B2 · Skandal w Ministerstwie Żeglugi — 24 zdań
+- A1 · Kanapka, która zniknęła — 10 zdań
+- A2 · Diego i stary kapitan — 14 zdań
+- B1 · Najgadatliwszy kucharz w miasteczku — 16 zdań
+- B2 · Emilio, lombard i plastikowy storczyk — 25 zdań
+- A1 · Félix i jego przyjaciółka — 10 zdań
+- A2 · Oscar w Lyonie — 14 zdań
+- B1 · Daleka podróż Nicolasa — 17 zdań
+- B2 · Walentynka przez pomyłkę — 25 zdań
+- A1 · Niespodzianka od brata — 10 zdań
+- A2 · Sąsiad z głośną muzyką — 13 zdań
+- B1 · Pomyłka na lotnisku — 18 zdań
+- B2 · Przeklęty mikrokomputer archeolożki Barbary — 24 zdań
+- A1 · Szczotka czy but? — 10 zdań
+- A2 · Bruno i wielka wspinaczka — 14 zdań
+- B1 · Nagła wizyta u babci — 18 zdań
+- B2 · Fernando i referat o języku ojczystym — 25 zdań
+- A1 · Benoît i jego szczur Nino — 10 zdań
+- A2 · Wesele na zachodzie Francji — 13 zdań
+- B1 · Jonas, Lucas i ceramika nad kanałem — 17 zdań
+- B2 · Weekend u dziadków: dziadek, wnuk i ekologiczny skuter — 25 zdań
+- A1 · Parasol na ławce — 10 zdań
+- A2 · Podróż do królestwa — 14 zdań
+- B2 · Zaręczyny u babci Helen — 24 zdań
+- A1 · Zaskakująca kartka na farmie — 10 zdań
+- A2 · Pierścionek w rękawie — 14 zdań
+- B1 · Zagadka zegarka na obrazie — 18 zdań
+- B2 · Zapach niedzielnej kuchni — 23 zdań
+- A1 · Isabelle i kurs francuskiego — 10 zdań
+- A2 · Nowa próbka w galerii — 14 zdań
+- B2 · Isabelle i sąsiedzkie śledztwo — 25 zdań
+- B1 · Zagadka marmurowego hotelu — 16 zdań
+- A1 · Fiona i jej pierwszy wyścig — 10 zdań
+- A2 · Wielkie marzenie małego Toma — 12 zdań
+- B1 · Rodzinne nagranie — 18 zdań
+- B2 · Buntownik z Willow Street — 23 zdań
+- A1 · Wielkanocna przygoda Brunona — 10 zdań
+- A2 · Mój sąsiad – klaun — 14 zdań
+- B1 · Nowa praca Pablo — 18 zdań
+- B2 · Klauzula Sebastiána — 25 zdań
+- A1 · Podróż Pawła do Ameryki — 10 zdań
+- A2 · Sąsiad ze skrzypcami — 14 zdań
+- B1 · Przełom Raphaëla — 16 zdań
+- B2 · Ogród Émile'a — 24 zdań
+- A1 · Tajemnicza muzyka za zamkniętymi drzwiami — 10 zdań
+- A2 · Podróż Julii do Szwajcarii — 14 zdań
+- B2 · Cicha rewolucja Barbary — 22 zdań
+- A1 · Nowa ściana i dobra przyjaźń — 9 zdań
+- A2 · Wędrówka, która dała mu siłę — 14 zdań
+- B1 · Gawędziarz z wybrzeża — 15 zdań
+- B2 · Podwórko pełne dzieci — 25 zdań
+- A1 · Wielki dzień Hugo — 10 zdań
+- A2 · Nowe buty i prawdziwa przyjaźń — 13 zdań
+- B1 · Zagadka pustego pudełka — 18 zdań
+- B2 · Pauline i podejrzany hotel na wyspie wulkanu — 22 zdań
+- B1 · Wizyta u dziadków — 18 zdań
+- A1 · Zapałka na Boże Narodzenie — 10 zdań
+- A2 · Sąsiedzi i marzenie o ciepłym morzu — 14 zdań
+- B1 · Niezwykła zima Roberta nad jeziorem — 18 zdań
+- B2 · Klara i seminarium z języka polskiego — 24 zdań
+- A1 · Dobranoc, Europo — 10 zdań
+- A2 · Elena i upragniona praca — 14 zdań
+- B1 · Tajemnica starego magnetofonu — 18 zdań
+- B2 · Tajemnica zaginionej batuty — 25 zdań
+- A1 · Rozmowa o pracę Wiktora — 10 zdań
+- A2 · Jules i jego pierwszy koszykarski kontrakt — 14 zdań
+- B1 · Kawiarnia pełna przyjaźni — 17 zdań
+- B2 · Noc na transatlantyku — 25 zdań
+- A1 · Paula i złoty bilet — 10 zdań
+- A2 · Niespodzianka w studiu filmowym — 14 zdań
+- B2 · Burza nad doliną — 24 zdań
+- A1 · Przygoda na wyspie — 10 zdań
+- A2 · Niedzielny obiad w domu Rosy — 14 zdań
+- B1 · Potwór ze szczytu — 18 zdań
+- B2 · Niedźwiedź polarny na pełnym morzu — 25 zdań
+- A1 · Tajemnicza lista Juliana — 10 zdań
+- A2 · Podróż tancerza do stolicy — 14 zdań
+- B1 · Słodka pomyłka Oliviera — 18 zdań
+- B2 · Podarta zakładka — 23 zdań
+- B1 · Vera i tajemnicza innowatorka — 18 zdań
+- A1 · Policjantka i skradziona biżuteria — 10 zdań
+- A2 · Sąsiad, który naprawił kran — 13 zdań
+- B1 · Miesiąc miodowy na pustyni — 17 zdań
+- B2 · Nieporozumienie przy trawniku — 24 zdań
+- A1 · To nie fortepian — 10 zdań
+- A2 · Medal dziadka — 14 zdań
+- B2 · Nicolás i kunszt spokoju — 25 zdań
+- A1 · Simon idzie do zoo — 10 zdań
+- A2 · Zimna niedziela na lodowisku — 14 zdań
+- B1 · Malinowy raj Paula — 18 zdań
+- B2 · Siarka na dnie ładowni — 22 zdań
+- A1 · Podróż Olivii do Hiszpanii — 10 zdań
+- A2 · Nowy sąsiad — 13 zdań
+- B1 · Sekret w starym domku — 18 zdań
+- A1 · Szpieg z poczty — 10 zdań
+- A2 · Zagubiony balon — 14 zdań
+- B1 · Sofía i dom, w którym mieszkał duch — 17 zdań
+- B2 · Ogród, który połączył sąsiadów — 22 zdań
+- B2 · Ułamek sekundy — 24 zdań
+- A1 · Hugo żabka i zaskakujący gość — 10 zdań
+- A2 · Mowa na ślub siostry — 13 zdań
+- B1 · Śmieciowy konflikt w kamienicy — 16 zdań
+- B2 · Nekrolog nieznanego malarza — 25 zdań
+- A1 · Tajemnicze ślady przy ziemniaczanym polu — 10 zdań
+- A2 · Pani adwokat i zaginiony milion — 14 zdań
+- B1 · Klara i wieloryby z północy — 18 zdań
+- B2 · Vera i książka, która zmieniła wszystko — 25 zdań
+- A1 · Czerwiec w domu — 10 zdań
+- A2 · Federico i szympans-recyklingowiec — 14 zdań
+- B1 · Nowa sąsiadka — 16 zdań
+- B2 · Sekretny rękopis Fernanda — 21 zdań
+- A1 · Victor w podróży wzdłuż wybrzeża — 10 zdań
+- B1 · Paul i powrót na stok — 18 zdań
+- B2 · Wielka fuzja — 22 zdań
+- A1 · Flaga dla przyjaciela — 10 zdań
+- B1 · Grant odkrywa prawdę — 18 zdań
+- B2 · Napisy, które wywołały burzę — 25 zdań
+- A1 · Wstążka od sąsiada — 10 zdań
+- B1 · Nuda i przyjaźń w wiosce przy kolei — 18 zdań
+- B2 · Robak w zupie, czyli wielki dzień firmy Javiera — 22 zdań
+- B1 · Laurent, badacz w Quebecu — 16 zdań
+- B1 · Safari, które zmieniło życie Marka — 16 zdań
+- B1 · Ramiro i nowiutki kontrakt — 16 zdań
+- B1 · Wygrana, której nie było — 18 zdań
+- B1 · Pikantny sekret babci — 18 zdań
+- B1 · Gorące lato, dobra sąsiadka — 18 zdań
+- B1 · Zagadka zegara słonecznego — 18 zdań
+- B1 · Tajemniczy diler — 17 zdań
+- B1 · Zagadka figury z jadeitu — 18 zdań
+- B1 · Tajemnica białego proszku — 18 zdań
+- B1 · Feralny załącznik — 18 zdań
+- B1 · Raquel i wolne stanowisko — 17 zdań
+- B1 · Tajemnicza fotokopia — 18 zdań
+- B1 · Dzień z małym Maxem w parku zwierząt — 18 zdań
+- B1 · Wyścig daleko na północy — 18 zdań
+- B1 · Oscar i złośliwy sąsiad — 18 zdań
+- B1 · Sąsiedzki spór o stare drzewo — 17 zdań
+- B1 · Diana i zaległa płatność — 16 zdań
+- B1 · List od babci — 18 zdań
+- B1 · Niespodzianka w górskiej kabinie — 17 zdań
+- B1 · Zagadka świętych organów — 18 zdań
+- B1 · Cenny spodek babci — 18 zdań
+- B1 · Olivia i kurs, który zmienił jej życie — 16 zdań
+- B1 · Własny pogrzeb — 18 zdań
 
 ## Francuski z hiszpańskiego (`fr_es`)
 
@@ -217,11 +1932,11 @@ es → fr; kart w kursie: 6299.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1099 / 1000 | 5 / 5 |
-| A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 910 / 1000 | 5 / 5 |
+| A1 | 1099 / 1000 | 87 / 5 |
+| A2 | 1178 / 1000 | 84 / 5 |
+| B1 | 910 / 1000 | 109 / 5 |
 | B1.1 | 991 / 0 | 0 / 0 |
-| B2 | 913 / 1000 | 5 / 5 |
+| B2 | 913 / 1000 | 83 / 5 |
 | B2.1 | 907 / 0 | 0 / 0 |
 | B2.2 | 301 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -249,6 +1964,349 @@ Opowieści:
 - B2 · El árbol en el límite — 14 zdań
 - B2 · Raíces nuevas — 15 zdań
 - B2 · Cuando la voz enmudeció — 15 zdań
+- A1 · Un correo electrónico de la hermana — 9 zdań
+- A1 · La fuga de la granja — 9 zdań
+- A1 · El dolor de diente de Nina — 9 zdań
+- A1 · El cumpleaños de la abuela — 10 zdań
+- A1 · El concierto del fin de semana — 9 zdań
+- A2 · El nuevo gerente — 14 zdań
+- A2 · En bicicleta hacia el sur — 14 zdań
+- A2 · El dragón, el tesoro y el truco de Hugo — 12 zdań
+- A2 · El gran viaje de Camille — 13 zdań
+- A2 · Fotógrafo en una comida rápida — 14 zdań
+- B1 · El diploma, la tienda y el pueblo — 16 zdań
+- B1 · La nueva vida de Clara — 17 zdań
+- B1 · Visita al padre — 18 zdań
+- B1 · El misterio del sótano viejo — 17 zdań
+- B1 · La televisión llega al asentamiento — 18 zdań
+- B2 · Todo lo que de verdad cuenta — 21 zdań
+- B2 · Hélène y la vieja mansión — 23 zdań
+- B2 · Expedición al final del mapa — 20 zdań
+- B2 · El boxeador que nunca se rindió — 21 zdań
+- A1 · La mañana de Tom — 6 zdań
+- A1 · En la tienda — 6 zdań
+- A1 · Mi cuarto — 8 zdań
+- A1 · En el parque — 8 zdań
+- A1 · Una nueva amiga — 8 zdań
+- A2 · Vacaciones en Londres — 10 zdań
+- A2 · La cartera perdida — 10 zdań
+- A2 · Fiesta de cumpleaños — 9 zdań
+- A2 · Primer día de trabajo — 10 zdań
+- A2 · Visita al dentista — 10 zdań
+- B1 · La maleta equivocada — 13 zdań
+- B1 · El jardín secreto del vecino — 13 zdań
+- B1 · El desastre en la obra de teatro del colegio — 13 zdań
+- B1 · El permiso de conducir a los cuarenta — 13 zdań
+- B1 · El perro que subió al autobús — 13 zdań
+- B2 · La última librería del pueblo — 14 zdań
+- B2 · La promesa hecha en la montaña — 15 zdań
+- B2 · La traductora voluntaria — 15 zdań
+- B2 · Las disculpas veinte años después — 14 zdań
+- B2 · La conversación que invirtió los papeles — 14 zdań
+- A1 · ¡Que aproveche después del partido! — 9 zdań
+- A1 · Pícnic en el jardín — 10 zdań
+- A1 · El nuevo maestro de historia — 9 zdań
+- A1 · Nuestra mina en la televisión — 9 zdań
+- A1 · Nueva cazadora para las vacaciones — 10 zdań
+- A2 · El pastel de los domingos del abuelo — 14 zdań
+- A2 · La obra de la isla misteriosa — 14 zdań
+- A2 · El piso nuevo de Nina — 14 zdań
+- A2 · El futbolista desconocido — 14 zdań
+- A2 · Debate sobre la moda escolar — 14 zdań
+- B1 · El cajero con guitarra — 18 zdań
+- B1 · El jarrón y la carta antigua — 18 zdań
+- B1 · Fragmento de una carta — 18 zdań
+- B1 · La furgoneta nocturna de Marta — 16 zdań
+- B1 · Tormenta sobre el mercado — 16 zdań
+- B2 · El escultor junto al cementerio — 23 zdań
+- B2 · El voto del abuelo — 23 zdań
+- B2 · El puesto de Victor — 24 zdań
+- B2 · La dura prueba del joven electricista — 21 zdań
+- B2 · Los cuentos dominicales del abuelo — 23 zdań
+- A1 · Mi familia — 6 zdań
+- A1 · En la cafetería — 6 zdań
+- A1 · El piso nuevo — 8 zdań
+- A1 · En la playa — 8 zdań
+- A1 · Mi perro — 8 zdań
+- A2 · Viaje a Barcelona — 10 zdań
+- A2 · El partido de fútbol — 10 zdań
+- A2 · Cocinamos paella — 10 zdań
+- A2 · Un fin de semana lluvioso — 10 zdań
+- A2 · En el médico — 10 zdań
+- B1 · La receta de la abuela que nadie escribió — 13 zdań
+- B1 · Voluntariado en un refugio de perros — 13 zdań
+- B1 · El coche averiado en una carretera vacía — 13 zdań
+- B1 · La fiesta de despedida que no salió como estaba planeada — 13 zdań
+- B1 · Clases de natación a los sesenta años — 13 zdań
+- B2 · Una entrevista de trabajo por error — 13 zdań
+- B2 · El pueblo que no quería la autopista — 15 zdań
+- B2 · El cuadro comprado por cuatro duros — 15 zdań
+- B2 · El restaurante que no se rindió — 14 zdań
+- B2 · Un turno de noche inolvidable — 14 zdań
+- A1 · Visita a la ciudad natal — 8 zdań
+- A1 · El nuevo piso de Pablo — 8 zdań
+- A1 · Un trozo de atún para un amigo — 10 zdań
+- A1 · El cuento del hada y el fantasma — 9 zdań
+- A1 · Paella en Valencia — 9 zdań
+- A2 · La visita al médico — 13 zdań
+- A2 · El error en la pizarra — 13 zdań
+- A2 · Viaje al sur — 14 zdań
+- A2 · El amigo por correspondencia — 14 zdań
+- A2 · Una semana en el campo — 14 zdań
+- B1 · La carta del fugitivo — 16 zdań
+- B1 · Julia y el taller de ciencia — 16 zdań
+- B1 · El fantasma del palacio — 17 zdań
+- B1 · Un político en la cabaña de montaña — 16 zdań
+- B1 · La casa vieja y los nuevos cimientos — 18 zdań
+- B2 · Una hazaña en el carnaval — 24 zdań
+- B2 · La perseverancia de Nadia — 23 zdań
+- A1 · Nicolás, la abuela y el hermanito — 10 zdań
+- A2 · El monstruo del pasillo — 14 zdań
+- B1 · Hugo, ingeniero y parrilla sin wifi — 18 zdań
+- B2 · El rebelde que unió a la aldea — 25 zdań
+- A1 · El león en el parque — 10 zdań
+- A2 · Felix y el campo de girasoles — 14 zdań
+- B1 · El desconocido sospechoso de Maple Street — 18 zdań
+- B2 · La isla del desterrado — 25 zdań
+- A1 · El tambor no es una mesa — 10 zdań
+- A2 · Zoe aprende español — 14 zdań
+- B1 · Una carta misteriosa en el buzón — 18 zdań
+- B2 · El precio de la honestidad — 24 zdań
+- A1 · Zoé, el festival y las patatas fritas — 10 zdań
+- A2 · Un secreto en el tercer piso — 14 zdań
+- B1 · Óscar y el gorila de la selva — 18 zdań
+- B2 · La amistad escrita con el corazón — 22 zdań
+- A1 · El mono en la caja — 10 zdań
+- A2 · Kevin y el pato desaparecido — 13 zdań
+- B1 · Amistad en la nueva escuela — 16 zdań
+- B2 · La perla de la abuela — 23 zdań
+- A1 · Sara y el chico misterioso — 10 zdań
+- A2 · El misterio de la fotografía antigua — 14 zdań
+- B1 · El regreso de Nerea al trabajo — 18 zdań
+- B2 · Fermín y la opinión tóxica sobre el director — 25 zdań
+- A1 · Una mañana de nieve de Giulia — 10 zdań
+- A2 · La carrera de Víctor — 14 zdań
+- B1 · La bendición de la abuela — 18 zdań
+- B2 · El cautivo del sótano — 23 zdań
+- A1 · Un trabajo nuevo en el hotel — 10 zdań
+- A2 · Julia y la receta familiar — 14 zdań
+- B1 · El misterio de la vieja estación de tren — 18 zdań
+- B2 · El misterio del viejo observatorio — 23 zdań
+- A1 · Zoe y el gran partido de voleibol — 10 zdań
+- A2 · El corredor y el pescador — 14 zdań
+- B1 · Beatriz y el misterio del robo en el torneo — 18 zdań
+- B2 · El maratón del aire limpio — 22 zdań
+- A1 · La muñeca del lago — 10 zdań
+- A2 · Karim y su vecino mayor — 13 zdań
+- B1 · El vecino sospechoso — 18 zdań
+- B2 · El precio de la verdad — 24 zdań
+- A1 · Un billete con sorpresa — 10 zdań
+- A2 · Paul y su loco invento — 14 zdań
+- B1 · El disc jockey, el toro y la jarra de limonada — 18 zdań
+- B2 · El enigma del intruso nocturno — 23 zdań
+- A1 · Irene y un examen importante — 10 zdań
+- A2 · El secreto del tazón antiguo — 14 zdań
+- B1 · El enigma del piso treinta — 18 zdań
+- B2 · El águila detrás del seto — 25 zdań
+- A1 · El paseo de septiembre de Víctor — 10 zdań
+- A2 · Un misterio en el museo — 14 zdań
+- B1 · François y el muelle resbaladizo — 18 zdań
+- B2 · El árbol que unió a los vecinos — 25 zdań
+- A1 · Un regalo para el abuelo — 10 zdań
+- A2 · El detective Adam y el caso del melón — 14 zdań
+- B1 · Iris y la defensa de los humedales — 18 zdań
+- B2 · Elena y el valle que recuperó la esperanza — 22 zdań
+- A1 · Isabel vuelve a casa — 10 zdań
+- A2 · Julio y el turista sospechoso — 13 zdań
+- B1 · Un mensaje bajo la arena — 18 zdań
+- B2 · El secreto de la bañera antigua — 25 zdań
+- A1 · La celebración en el club — 10 zdań
+- A2 · Al mar con un amigo — 14 zdań
+- B1 · El jazz y la cumbre: el viaje de Karim a Lyon — 17 zdań
+- B2 · Élodie y el pueblo en la niebla — 24 zdań
+- A1 · Marineros afortunados — 10 zdań
+- A2 · Paul y la inundación en la fábrica de juguetes — 14 zdań
+- B1 · La cotorra Pepper y una nueva amistad — 18 zdań
+- B2 · Julia y la revolución silenciosa en la empresa — 22 zdań
+- A1 · El gato en la olla — 9 zdań
+- A2 · Ayuda para el vecino — 14 zdań
+- B1 · El fénix del ring — 18 zdań
+- B2 · El malentendido en la barbería — 25 zdań
+- A1 · La memoria de la abuela — 10 zdań
+- A2 · La miel desaparecida — 14 zdań
+- B1 · Olivier y el disco misterioso — 18 zdań
+- B2 · El secreto escondido en el desfiladero — 23 zdań
+- A1 · Anna, Tom y la tarta — 10 zdań
+- A2 · Reencuentro familiar en el valle — 14 zdań
+- B1 · El valor de Zuzanna — 18 zdań
+- B2 · Zack y el regreso más difícil al campo — 25 zdań
+- A1 · Pablo y el camión del tío — 10 zdań
+- A2 · Respuesta para el cliente — 13 zdań
+- B1 · El famoso vecino del quinto piso — 18 zdań
+- B2 · Kevin y el gran regreso — 23 zdań
+- A1 · La vaca junto a la ventana — 10 zdań
+- A2 · La página de la amistad — 14 zdań
+- B1 · La cabra atrapada en la roca — 17 zdań
+- B2 · El misterio de la villa en el sur — 22 zdań
+- A1 · La cometa en el patio — 10 zdań
+- A2 · El viaje de Marta y Tom a la presa — 14 zdań
+- B1 · Tomasz y la gran propuesta — 17 zdań
+- B2 · El ruido sobre la cervecería — 21 zdań
+- A1 · Oscar y la cafetería de al lado — 10 zdań
+- A2 · Marcos y su trabajo sobre el tenis de mesa — 14 zdań
+- B1 · El amigo del mar — 18 zdań
+- B2 · Una insignia para Zoe — 24 zdań
+- A1 · El viaje de Tom — 10 zdań
+- A2 · El resumen y el amigo — 14 zdań
+- B1 · Un encuentro que cambió a la familia — 18 zdań
+- B2 · El misterio de la vieja residencia en las afueras — 25 zdań
+- A1 · Norman y la cita tardía — 10 zdań
+- A2 · La casa vacía y la caja de plata — 14 zdań
+- B1 · El viaje inolvidable de Patryk — 18 zdań
+- B2 · Escándalo en el Ministerio de Transporte Marítimo — 24 zdań
+- A1 · El bocadillo que desapareció — 10 zdań
+- A2 · Diego y el viejo capitán — 14 zdań
+- B1 · El cocinero más charlatán del pueblo — 16 zdań
+- B2 · Emilio, el monte de piedad y la orquídea de plástico — 25 zdań
+- A1 · Félix y su amiga — 10 zdań
+- A2 · Oscar en Lyon — 14 zdań
+- B1 · El largo viaje de Nicolás — 17 zdań
+- B2 · Una tarjeta de San Valentín por error — 25 zdań
+- A1 · Una sorpresa de su hermano — 10 zdań
+- A2 · El vecino con la música alta — 13 zdań
+- B1 · Un malentendido en el aeropuerto — 18 zdań
+- B2 · El microordenador maldito de la arqueóloga Barbara — 24 zdań
+- A1 · ¿Cepillo o zapato? — 10 zdań
+- A2 · Bruno y la gran escalada — 14 zdań
+- B1 · La visita inesperada a la abuela — 18 zdań
+- B2 · Fernando y el trabajo sobre la lengua materna — 25 zdań
+- A1 · Benoît y su rata Nino — 10 zdań
+- A2 · Una boda en el oeste de Francia — 13 zdań
+- B1 · Jonas, Lucas y la cerámica junto al canal — 17 zdań
+- B2 · Fin de semana en casa de los abuelos: el abuelo, el nieto y el scooter ecológico — 25 zdań
+- A1 · El paraguas en el banco — 10 zdań
+- A2 · Un viaje al reino — 14 zdań
+- B2 · El compromiso en casa de la abuela Helen — 24 zdań
+- A1 · Una tarjeta sorprendente en la granja — 10 zdań
+- A2 · El anillo en la manga — 14 zdań
+- B1 · El enigma del reloj en el cuadro — 18 zdań
+- B2 · El aroma de la cocina de los domingos — 23 zdań
+- A1 · Isabelle y el curso de francés — 10 zdań
+- A2 · Nueva muestra en la galería — 14 zdań
+- B2 · Isabelle y la investigación del barrio — 25 zdań
+- B1 · El misterio del hotel de mármol — 16 zdań
+- A1 · Fiona y su primera carrera — 10 zdań
+- A2 · El gran sueño del pequeño Tom — 12 zdań
+- B1 · Una grabación familiar — 18 zdań
+- B2 · El rebelde de Willow Street — 23 zdań
+- A1 · La aventura de Pascua de Bruno — 10 zdań
+- A2 · Mi vecino, payaso — 14 zdań
+- B1 · El nuevo trabajo de Pablo — 18 zdań
+- B2 · La cláusula de Sebastián — 25 zdań
+- A1 · El viaje de Paul a América — 10 zdań
+- A2 · El vecino del violín — 14 zdań
+- B1 · El gran avance de Raphaël — 16 zdań
+- B2 · El jardín de Émile — 24 zdań
+- A1 · Música misteriosa tras la puerta cerrada — 10 zdań
+- A2 · El viaje de Julia a Suiza — 14 zdań
+- B2 · La revolución silenciosa de Barbara — 22 zdań
+- A1 · Una pared nueva y una buena amistad — 9 zdań
+- A2 · La caminata que le dio fuerza — 14 zdań
+- B1 · El cuentacuentos de la costa — 15 zdań
+- B2 · Un patio lleno de niños — 25 zdań
+- A1 · El gran día de Hugo — 10 zdań
+- A2 · Zapatillas nuevas y una amistad verdadera — 13 zdań
+- B1 · El misterio de la caja vacía — 18 zdań
+- B2 · Pauline y el hotel sospechoso en la isla del volcán — 22 zdań
+- B1 · Visita a los abuelos — 18 zdań
+- A1 · La cerilla de Navidad — 10 zdań
+- A2 · Los vecinos y el sueño de un mar cálido — 14 zdań
+- B1 · El invierno extraordinario de Robert junto al lago — 18 zdań
+- B2 · Clara y el seminario de polaco — 24 zdań
+- A1 · Buenas noches, Europa — 10 zdań
+- A2 · Elena y el trabajo soñado — 14 zdań
+- B1 · El misterio del viejo magnetófono — 18 zdań
+- B2 · El misterio de la batuta perdida — 25 zdań
+- A1 · La entrevista de trabajo de Victor — 10 zdań
+- A2 · Jules y su primer contrato de baloncesto — 14 zdań
+- B1 · La cafetería llena de amistad — 17 zdań
+- B2 · Una noche en el transatlántico — 25 zdań
+- A1 · Paula y el billete dorado — 10 zdań
+- A2 · Sorpresa en el estudio de cine — 14 zdań
+- B2 · La tormenta sobre el valle — 24 zdań
+- A1 · Una aventura en la isla — 10 zdań
+- A2 · Almuerzo de domingo en casa de Rosa — 14 zdań
+- B1 · El monstruo de la cumbre — 18 zdań
+- B2 · El oso polar en alta mar — 25 zdań
+- A1 · La lista misteriosa de Julián — 10 zdań
+- A2 · El viaje de un bailarín a la capital — 14 zdań
+- B1 · El dulce error de Olivier — 18 zdań
+- B2 · El marcapáginas rasgado — 23 zdań
+- B1 · Vera y la misteriosa innovadora — 18 zdań
+- A1 · La poli y las joyas robadas — 10 zdań
+- A2 · El vecino que reparó el grifo — 13 zdań
+- B1 · Luna de miel en el desierto — 17 zdań
+- B2 · Un malentendido en el césped — 24 zdań
+- A1 · No es un piano — 10 zdań
+- A2 · La medalla del abuelo — 14 zdań
+- B2 · Nicolás y el arte de la calma — 25 zdań
+- A1 · Simon va al zoológico — 10 zdań
+- A2 · Un domingo frío en la pista de hielo — 14 zdań
+- B1 · El paraíso de las frambuesas de Paul — 18 zdań
+- B2 · Azufre en el fondo de la bodega — 22 zdań
+- A1 · El viaje de Olivia a España — 10 zdań
+- A2 · El nuevo vecino — 13 zdań
+- B1 · El secreto de la cabaña vieja — 18 zdań
+- A1 · La espía del correo — 10 zdań
+- A2 · El globo perdido — 14 zdań
+- B1 · Sofía y la casa donde vivía un fantasma — 17 zdań
+- B2 · El jardín que unió a los vecinos — 22 zdań
+- B2 · Una fracción de segundo — 24 zdań
+- A1 · Hugo la ranita y un invitado sorpresa — 10 zdań
+- A2 · Discurso para la boda de su hermana — 13 zdań
+- B1 · Conflicto de basura en el edificio — 16 zdań
+- B2 · El obituario de un pintor desconocido — 25 zdań
+- A1 · Misteriosas huellas junto al campo de patatas — 10 zdań
+- A2 · La abogada y el millón desaparecido — 14 zdań
+- B1 · Clara y las ballenas del norte — 18 zdań
+- B2 · Vera y el libro que lo cambió todo — 25 zdań
+- A1 · Junio en casa — 10 zdań
+- A2 · Federico y el chimpancé reciclador — 14 zdań
+- B1 · La nueva vecina — 16 zdań
+- B2 · El manuscrito secreto de Fernando — 21 zdań
+- A1 · Victor en viaje a lo largo de la costa — 10 zdań
+- B1 · Paul y el regreso a las pistas — 18 zdań
+- B2 · La gran fusión — 22 zdań
+- A1 · Una bandera para un amigo — 10 zdań
+- B1 · Grant descubre la verdad — 18 zdań
+- B2 · Los subtítulos que provocaron una tormenta — 25 zdań
+- A1 · La cinta de la vecina — 10 zdań
+- B1 · Aburrimiento y amistad en un pueblo junto al ferrocarril — 18 zdań
+- B2 · El gusano en la sopa, o el gran día de la empresa de Javier — 22 zdań
+- B1 · Laurent, investigador en Quebec — 16 zdań
+- B1 · El safari que cambió la vida de Marek — 16 zdań
+- B1 · Ramiro y el flamante contrato — 16 zdań
+- B1 · La victoria que no existió — 18 zdań
+- B1 · El secreto picante de la abuela — 18 zdań
+- B1 · Un verano caluroso, una buena vecina — 18 zdań
+- B1 · El enigma del reloj de sol — 18 zdań
+- B1 · El traficante misterioso — 17 zdań
+- B1 · El misterio de la figura de jade — 18 zdań
+- B1 · El misterio del polvo blanco — 18 zdań
+- B1 · El adjunto funesto — 18 zdań
+- B1 · Raquel y la plaza vacante — 17 zdań
+- B1 · Fotocopia misteriosa — 18 zdań
+- B1 · Un día con el pequeño Max en el parque de animales — 18 zdań
+- B1 · La carrera en el lejano norte — 18 zdań
+- B1 · Oscar y el vecino gruñón — 18 zdań
+- B1 · La disputa vecinal por el árbol viejo — 17 zdań
+- B1 · Diana y el pago pendiente — 16 zdań
+- B1 · Carta de la abuela — 18 zdań
+- B1 · Una sorpresa en la cabaña de montaña — 17 zdań
+- B1 · El misterio del órgano sagrado — 18 zdań
+- B1 · El valioso platillo de la abuela — 18 zdań
+- B1 · Olivia y el curso que cambió su vida — 16 zdań
+- B1 · Su propio funeral — 18 zdań
 
 ## Hiszpański z francuskiego (`es_fr`)
 
@@ -256,11 +2314,11 @@ fr → es; kart w kursie: 6299.
 
 | Poziom | Słowa: jest / cel | Opowieści: jest / etap |
 |---|---|---|
-| A1 | 1099 / 1000 | 5 / 5 |
-| A2 | 1178 / 1000 | 5 / 5 |
-| B1 | 910 / 1000 | 5 / 5 |
+| A1 | 1099 / 1000 | 87 / 5 |
+| A2 | 1178 / 1000 | 84 / 5 |
+| B1 | 910 / 1000 | 109 / 5 |
 | B1.1 | 991 / 0 | 0 / 0 |
-| B2 | 913 / 1000 | 5 / 5 |
+| B2 | 913 / 1000 | 83 / 5 |
 | B2.1 | 907 / 0 | 0 / 0 |
 | B2.2 | 301 / 0 | 0 / 0 |
 | C1 | 0 / 0 | 0 / 0 |
@@ -288,6 +2346,349 @@ Opowieści:
 - B2 · Un tableau acheté pour presque rien — 15 zdań
 - B2 · Le restaurant qui n'a pas baissé les bras — 14 zdań
 - B2 · Une nuit de garde inoubliable — 14 zdań
+- A1 · Visite dans la ville natale — 8 zdań
+- A1 · Le nouvel appartement de Pablo — 8 zdań
+- A1 · Un morceau de thon pour un ami — 10 zdań
+- A1 · L'histoire de la fée et du fantôme — 9 zdań
+- A1 · La paella à Valence — 9 zdań
+- A2 · La visite chez le docteur — 13 zdań
+- A2 · Une erreur au tableau — 13 zdań
+- A2 · Voyage vers le sud — 14 zdań
+- A2 · Un ami par correspondance — 14 zdań
+- A2 · Une semaine à la campagne — 14 zdań
+- B1 · La lettre du fugitif — 16 zdań
+- B1 · Julia et l'atelier de science — 16 zdań
+- B1 · Le fantôme du palais — 17 zdań
+- B1 · Un politicien dans un chalet à la montagne — 16 zdań
+- B1 · Une vieille maison et de nouvelles fondations — 18 zdań
+- B2 · L'exploit du carnaval — 24 zdań
+- B2 · La persévérance de Nadia — 23 zdań
+- A1 · Le matin de Tom — 6 zdań
+- A1 · Au magasin — 6 zdań
+- A1 · Ma chambre — 8 zdań
+- A1 · Au parc — 8 zdań
+- A1 · Une nouvelle copine — 8 zdań
+- A2 · Vacances à Londres — 10 zdań
+- A2 · Le portefeuille perdu — 10 zdań
+- A2 · La fête d'anniversaire — 9 zdań
+- A2 · Premier jour au travail — 10 zdań
+- A2 · Une visite chez le dentiste — 10 zdań
+- B1 · Ce n'est pas la bonne valise — 13 zdań
+- B1 · Le jardin mystérieux du voisin — 13 zdań
+- B1 · Catastrophe à la représentation scolaire — 13 zdań
+- B1 · Le permis de conduire à la quarantaine — 13 zdań
+- B1 · Le chien qui est monté dans le bus — 13 zdań
+- B2 · La dernière librairie du village — 14 zdań
+- B2 · Une promesse faite sur la montagne — 15 zdań
+- B2 · Bénévole traductrice — 15 zdań
+- B2 · Des excuses vingt ans plus tard — 14 zdań
+- B2 · L'entretien qui a inversé les rôles — 14 zdań
+- A1 · Bon appétit après le match — 9 zdań
+- A1 · Pique-nique dans le jardin — 10 zdań
+- A1 · Le nouveau professeur d'histoire — 9 zdań
+- A1 · Notre mine à la télévision — 9 zdań
+- A1 · Une nouvelle veste pour les vacances — 10 zdań
+- A2 · Le gâteau du dimanche de grand-père — 14 zdań
+- A2 · La pièce sur l'île mystérieuse — 14 zdań
+- A2 · Le nouvel appartement de Nina — 14 zdań
+- A2 · Le footballeur inconnu — 14 zdań
+- A2 · Le débat sur la mode scolaire — 14 zdań
+- B1 · Le guichetier à la guitare — 18 zdań
+- B1 · Le vase et la vieille lettre — 18 zdań
+- B1 · Fragment d'une lettre — 18 zdań
+- B1 · La camionnette nocturne de Marta — 16 zdań
+- B1 · Un orage au marché — 16 zdań
+- B2 · Le sculpteur du cimetière — 23 zdań
+- B2 · Le serment du grand-père — 23 zdań
+- B2 · L'étal de Victor — 24 zdań
+- B2 · L'épreuve difficile d'un jeune électricien — 21 zdań
+- B2 · Les récits du dimanche du grand-père — 23 zdań
+- A1 · Le matin de Marie — 6 zdań
+- A1 · Au marché — 6 zdań
+- A1 · Ma famille — 8 zdań
+- A1 · Au café — 8 zdań
+- A1 · Le chat de Léa — 8 zdań
+- A2 · Vacances au bord de la mer — 9 zdań
+- A2 · Le premier jour au travail — 9 zdań
+- A2 · La clé perdue — 9 zdań
+- A2 · L'anniversaire de mamie — 9 zdań
+- A2 · En train pour Lyon — 9 zdań
+- B1 · La clé perdue de l'appartement de la voisine — 13 zdań
+- B1 · Premier jour dans un nouveau travail — 13 zdań
+- B1 · Une panne de train et une nouvelle rencontre — 13 zdań
+- B1 · Une photo de 1968 — 13 zdań
+- B1 · Une douce victoire — 13 zdań
+- B2 · Une lettre découverte pendant les travaux de rénovation — 15 zdań
+- B2 · La journaliste et l'appelant anonyme — 15 zdań
+- B2 · L'arbre à la limite — 14 zdań
+- B2 · De nouvelles racines — 15 zdań
+- B2 · Quand la voix s'est tue — 15 zdań
+- A1 · Un e-mail de sa sœur — 9 zdań
+- A1 · L'évasion de la ferme — 9 zdań
+- A1 · Le mal de dent de Nina — 9 zdań
+- A1 · L'anniversaire de Mamie — 10 zdań
+- A1 · Un concert ce week-end — 9 zdań
+- A2 · Le nouveau gérant — 14 zdań
+- A2 · À vélo vers le sud — 14 zdań
+- A2 · Le dragon, le trésor et le tour de magie de Hugo — 12 zdań
+- A2 · Le grand voyage de Camille — 13 zdań
+- A2 · Fotograf z fast foodu — 14 zdań
+- B1 · Le diplôme, la boutique et le village — 16 zdań
+- B1 · La nouvelle vie de Clara — 17 zdań
+- B1 · Visite au père — 18 zdań
+- B1 · Le mystère du vieux sous-sol — 17 zdań
+- B1 · La télévision arrive à la colonie — 18 zdań
+- B2 · Tout ce qui compte vraiment — 21 zdań
+- B2 · Hélène et le vieux manoir — 23 zdań
+- B2 · L’expédition au bout de la carte — 20 zdań
+- B2 · Le boxeur qui n'a jamais abandonné — 21 zdań
+- A1 · Le tambour n'est pas une table — 10 zdań
+- A2 · Zoe apprend l'espagnol — 14 zdań
+- B1 · Une lettre mystérieuse dans la boîte aux lettres — 18 zdań
+- B2 · Le prix de l'honnêteté — 24 zdań
+- A1 · Le lion dans le parc — 10 zdań
+- A2 · Félix et le champ de tournesols — 14 zdań
+- B1 · L'inconnu suspect de la Maple Street — 18 zdań
+- B2 · L'île de l'exilé — 25 zdań
+- A1 · Nicolas, la grand-mère et le petit frère — 10 zdań
+- A2 · Le monstre dans le couloir — 14 zdań
+- B1 · Hugo, l'ingénieur et le barbecue sans wifi — 18 zdań
+- B2 · Le rebelle qui a unifié le village — 25 zdań
+- A1 · Sara et le garçon mystérieux — 10 zdań
+- A2 · Le mystère de la vieille photographie — 14 zdań
+- B1 · Le retour de Nerea au travail — 18 zdań
+- B2 · Fermín et la réputation toxique du directeur — 25 zdań
+- A1 · Le singe dans la boîte — 10 zdań
+- B1 · L'amitié dans une nouvelle école — 16 zdań
+- B2 · La perle de la grand-mère — 23 zdań
+- A1 · Zoé, le festival et les frites — 10 zdań
+- A2 · Le mystère du troisième étage — 14 zdań
+- B1 · Oscar et le gorille de la jungle — 18 zdań
+- B2 · Une amitié écrite avec le cœur — 22 zdań
+- A2 · Kevin et le canard disparu — 13 zdań
+- A1 · Zoe et le grand match de volley — 10 zdań
+- A2 · Le coureur et le pêcheur — 14 zdań
+- B1 · Beatriz et le mystère du vol au tournoi — 18 zdań
+- B2 · Le marathon de l'air pur — 22 zdań
+- A1 · Un nouveau travail à l'hôtel — 10 zdań
+- A2 · Julia et la recette de famille — 14 zdań
+- B1 · Le mystère de la vieille gare — 18 zdań
+- B2 · Le mystère du vieil observatoire — 23 zdań
+- A1 · Un matin de neige pour Giulia — 10 zdań
+- A2 · La course de Victor — 14 zdań
+- B1 · La bénédiction de la grand-mère — 18 zdań
+- B2 · Le captif de la cave — 23 zdań
+- A1 · Irene et un examen important — 10 zdań
+- A2 · Le secret dans le vieux mug — 14 zdań
+- B1 · Le mystère du trentième étage — 18 zdań
+- B2 · L'aigle derrière la haie — 25 zdań
+- A1 · Un billet surprise — 10 zdań
+- A2 · Paul et sa folle invention — 14 zdań
+- B1 · Le DJ, le taureau et la cruche de limonade — 18 zdań
+- B2 · Le mystère de l'intrus nocturne — 23 zdań
+- A1 · La poupée du lac — 10 zdań
+- A2 · Karim et son vieux voisin — 13 zdań
+- B1 · Le voisin suspect — 18 zdań
+- B2 · Le Prix de la vérité — 24 zdań
+- A1 · Isabel rentre à la maison — 10 zdań
+- A2 · Julio et le touriste suspect — 13 zdań
+- B1 · Le message sous le sable — 18 zdań
+- B2 · Le secret de la vieille baignoire — 25 zdań
+- A1 · Un cadeau pour grand-père — 10 zdań
+- A2 · Adam détective et l'affaire du melon — 14 zdań
+- B1 · Iris et la défense des zones humides — 18 zdań
+- B2 · Elena et la vallée qui a retrouvé l'espoir — 22 zdań
+- A1 · La balade de Victor en septembre — 10 zdań
+- A2 · Une énigme au musée — 14 zdań
+- B1 · François et le ponton glissant — 18 zdań
+- B2 · L'arbre qui a réuni les voisins — 25 zdań
+- A1 · Le chat dans la marmite — 9 zdań
+- A2 · Un coup de main pour le voisin — 14 zdań
+- B1 · Le phénix du ring — 18 zdań
+- B2 · Un malentendu au salon de coiffure — 25 zdań
+- A1 · Heureux marins — 10 zdań
+- A2 · Paul et l'inondation dans l'usine de jouets — 14 zdań
+- B1 · Pepper le perroquet et une nouvelle amitié — 18 zdań
+- B2 · Julia et la révolution silencieuse dans l’entreprise — 22 zdań
+- A1 · La fête au club — 10 zdań
+- A2 · Au bord de la mer avec un ami — 14 zdań
+- B1 · Jazz et sommet, ou le voyage de Karim à Lyon — 17 zdań
+- B2 · Élodie et le village dans la brume — 24 zdań
+- A1 · Pablo et le camion de l'oncle — 10 zdań
+- A2 · La réponse au client — 13 zdań
+- B1 · Le célèbre voisin du cinquième étage — 18 zdań
+- B2 · Kevin et le grand retour — 23 zdań
+- A1 · Anna, Tom et le gâteau — 10 zdań
+- A2 · Retrouvailles familiales dans la vallée — 14 zdań
+- B1 · Le courage de Zuzanna — 18 zdań
+- B2 · Zack et le retour le plus difficile sur le terrain — 25 zdań
+- A1 · La mémoire de mamie — 10 zdań
+- A2 · Le miel disparu — 14 zdań
+- B1 · Olivier et le disque mystérieux — 18 zdań
+- B2 · Le secret caché dans les gorges — 23 zdań
+- A1 · Oscar et la cafétéria d'à côté — 10 zdań
+- A2 · Marcos et son travail sur le tennis de table — 14 zdań
+- B1 · L'ami de la mer — 18 zdań
+- B2 · Une insigne pour Zoe — 24 zdań
+- A1 · Un cerf-volant dans la cour — 10 zdań
+- A2 · L’excursion de Marta et Tom au barrage — 14 zdań
+- B1 · Tomasz et la grande proposition — 17 zdań
+- B2 · Le bruit au-dessus de la brasserie — 21 zdań
+- A1 · La vache devant la fenêtre — 10 zdań
+- A2 · La page de l'amitié — 14 zdań
+- B1 · La chèvre prisonnière du rocher — 17 zdań
+- B2 · Le mystère de la villa du sud — 22 zdań
+- A1 · Le sandwich qui a disparu — 10 zdań
+- A2 · Diego et le vieux capitaine — 14 zdań
+- B1 · Le cuisinier le plus bavard du village — 16 zdań
+- B2 · Emilio, le mont-de-piété et l'orchidée en plastique — 25 zdań
+- A1 · Norman et le rendez-vous en retard — 10 zdań
+- A2 · La maison vide et la boîte en argent — 14 zdań
+- B1 · Le voyage inoubliable de Patryk — 18 zdań
+- A1 · Le voyage de Tom — 10 zdań
+- A2 · Le résumé et l'ami — 14 zdań
+- B1 · La rencontre qui a changé toute une famille — 18 zdań
+- B2 · Le mystère de la vieille villa en banlieue — 25 zdań
+- B2 · Un scandale au ministère de la Marine marchande — 24 zdań
+- A1 · Brosse ou chaussure ? — 10 zdań
+- A2 · Bruno et la grande escalade — 14 zdań
+- B1 · Une visite inattendue chez grand-mère — 18 zdań
+- B2 · Fernando et le devoir sur la langue maternelle — 25 zdań
+- A1 · Une surprise de son frère — 10 zdań
+- A2 · Le voisin à la musique forte — 13 zdań
+- B1 · Une méprise à l'aéroport — 18 zdań
+- B2 · Le micro-ordinateur maudit de l'archéologue Barbara — 24 zdań
+- A1 · Félix et son amie — 10 zdań
+- A2 · Oscar à Lyon — 14 zdań
+- B1 · Le long voyage de Nicolas — 17 zdań
+- B2 · Une carte de Saint-Valentin par erreur — 25 zdań
+- A1 · Une carte surprenante à la ferme — 10 zdań
+- A2 · La bague dans la manche — 14 zdań
+- B1 · L'énigme de la montre du tableau — 18 zdań
+- B2 · Le parfum de la cuisine du dimanche — 23 zdań
+- A1 · Le parapluie sur le banc — 10 zdań
+- A2 · Voyage au royaume — 14 zdań
+- B2 · Les fiançailles chez la grand-mère Helen — 24 zdań
+- A1 · Benoît et son rat Nino — 10 zdań
+- A2 · Un mariage dans l'ouest de la France — 13 zdań
+- B1 · Jonas, Lucas et la poterie au bord du canal — 17 zdań
+- B2 · Week-end chez les grands-parents : le grand-père, le petit-fils et le scooter écologique — 25 zdań
+- A1 · L’aventure de Pâques de Bruno — 10 zdań
+- A2 · Mon voisin clown — 14 zdań
+- B1 · Le nouveau travail de Pablo — 18 zdań
+- B2 · La clause de Sebastián — 25 zdań
+- B1 · Le mystère de l'hôtel de marbre — 16 zdań
+- A1 · Fiona et sa première course — 10 zdań
+- A2 · Le grand rêve du petit Tom — 12 zdań
+- B1 · Un enregistrement familial — 18 zdań
+- B2 · Le rebelle de Willow Street — 23 zdań
+- A1 · Isabelle et le cours de français — 10 zdań
+- A2 · Un nouvel échantillon à la galerie — 14 zdań
+- B2 · Isabelle et l'enquête du quartier — 25 zdań
+- A1 · Un nouveau mur et une bonne amitié — 9 zdań
+- A2 · La randonnée qui lui a donné de la force — 14 zdań
+- B1 · Le conteur du littoral — 15 zdań
+- B2 · Une cour pleine d'enfants — 25 zdań
+- A1 · Une musique mystérieuse derrière la porte fermée — 10 zdań
+- A2 · Le voyage de Julia en Suisse — 14 zdań
+- B1 · Visite chez les grands-parents — 18 zdań
+- B2 · La révolution silencieuse de Barbara — 22 zdań
+- A1 · Le voyage de Paul en Amérique — 10 zdań
+- A2 · Le voisin au violon — 14 zdań
+- B1 · La percée de Raphaël — 16 zdań
+- B2 · Le jardin d'Émile — 24 zdań
+- A1 · Bonne nuit, Europe — 10 zdań
+- A2 · Elena et le travail de ses rêves — 14 zdań
+- B1 · Le mystère du vieux magnétophone — 18 zdań
+- B2 · Le mystère de la baguette disparue — 25 zdań
+- A1 · Une allumette pour Noël — 10 zdań
+- A2 · Les voisins et le rêve d'une mer chaude — 14 zdań
+- B1 · L'hiver extraordinaire de Robert au bord du lac — 18 zdań
+- B2 · Clara et le séminaire de polonais — 24 zdań
+- A1 · Le grand jour de Hugo — 10 zdań
+- A2 · De nouvelles chaussures et une vraie amitié — 13 zdań
+- B1 · L'énigme de la boîte vide — 18 zdań
+- B2 · Pauline et l'hôtel suspect d'une île volcanique — 22 zdań
+- A1 · Aventure sur une île — 10 zdań
+- A2 · Le déjeuner du dimanche chez Rosa — 14 zdań
+- B1 · Le monstre du sommet — 18 zdań
+- B2 · Un ours polaire en pleine mer — 25 zdań
+- A1 · Paula et le billet doré — 10 zdań
+- A2 · Surprise dans un studio de cinéma — 14 zdań
+- B2 · La tempête sur la vallée — 24 zdań
+- A1 · L'entretien d'embauche de Victor — 10 zdań
+- A2 · Jules et son premier contrat de basket — 14 zdań
+- B1 · Un café plein d'amitié — 17 zdań
+- B2 · Une nuit sur le paquebot — 25 zdań
+- A1 · Ce n'est pas un piano — 10 zdań
+- A2 · La médaille du grand-père — 14 zdań
+- B2 · Nicolás et l'art du calme — 25 zdań
+- B1 · Vera et la mystérieuse innovatrice — 18 zdań
+- A1 · La policière et les bijoux volés — 10 zdań
+- A2 · Le voisin qui a réparé le robinet — 13 zdań
+- B1 · Lune de miel dans le désert — 17 zdań
+- A1 · La liste mystérieuse de Julien — 10 zdań
+- A2 · Le voyage d'un danseur dans la capitale — 14 zdań
+- B1 · La douce erreur d'Olivier — 18 zdań
+- B2 · Le marque-page déchiré — 23 zdań
+- B2 · Un malentendu sur la pelouse — 24 zdań
+- A1 · L'espionne de la poste — 10 zdań
+- A2 · Le ballon perdu — 14 zdań
+- B1 · Sofía et la maison où vivait un fantôme — 17 zdań
+- B2 · Le jardin qui a uni les voisins — 22 zdań
+- A1 · Le voyage d'Olivia en Espagne — 10 zdań
+- A2 · Le nouveau voisin — 13 zdań
+- B1 · Le secret de la vieille cabane — 18 zdań
+- B2 · Une fraction de seconde — 24 zdań
+- A1 · Simon va au zoo — 10 zdań
+- A2 · Un dimanche froid sur la patinoire — 14 zdań
+- B1 · Paul et le paradis des framboises — 18 zdań
+- B2 · Le soufre au fond de la cale — 22 zdań
+- A1 · Juin à la maison — 10 zdań
+- A2 · Federico et le chimpanzé recycleur — 14 zdań
+- B1 · Nouvelle voisine — 16 zdań
+- B2 · Le manuscrit secret de Fernando — 21 zdań
+- A1 · Des traces mystérieuses près du champ de pommes de terre — 10 zdań
+- A2 · Pani adwokat i zaginiony milion — 14 zdań
+- B1 · Clara et les baleines du nord — 18 zdań
+- B2 · Vera et le livre qui a tout changé — 25 zdań
+- A1 · Hugo la petite grenouille et l'invité surprise — 10 zdań
+- A2 · Un discours pour le mariage de sa sœur — 13 zdań
+- B1 · Le conflit des ordures dans l'immeuble — 16 zdań
+- B2 · La nécrologie d'un peintre inconnu — 25 zdań
+- A1 · Le ruban de la voisine — 10 zdań
+- B1 · L'ennui et l'amitié dans un petit village près du chemin de fer — 18 zdań
+- B2 · Le ver dans la soupe, ou le grand jour de l'entreprise de Javier — 22 zdań
+- A1 · Un drapeau pour un ami — 10 zdań
+- B1 · Grant découvre la vérité — 18 zdań
+- B2 · Le sous-titre qui fit un bruit considérable — 25 zdań
+- A1 · Victor en voyage le long de la côte — 10 zdań
+- B1 · Paul et le retour sur les pistes — 18 zdań
+- B2 · La grande fusion — 22 zdań
+- B1 · Ramiro et le contrat flambant neuf — 16 zdań
+- B1 · Le safari qui a changé la vie de Marek — 16 zdań
+- B1 · Laurent, chercheur au Québec — 16 zdań
+- B1 · Un été chaud, une bonne voisine — 18 zdań
+- B1 · Le secret piquant de grand-mère — 18 zdań
+- B1 · La victoire qui n’a jamais eu lieu — 18 zdań
+- B1 · Le mystère de la statuette de jade — 18 zdań
+- B1 · Le dealer mystérieux — 17 zdań
+- B1 · L'énigme du cadran solaire — 18 zdań
+- B1 · Raquel et le poste vacant — 17 zdań
+- B1 · La pièce jointe fatale — 18 zdań
+- B1 · Le mystère de la poudre blanche — 18 zdań
+- B1 · La course au grand nord — 18 zdań
+- B1 · Une journée avec le petit Max au parc animalier — 18 zdań
+- B1 · La photocopie mystérieuse — 18 zdań
+- B1 · Diana et le paiement en retard — 16 zdań
+- B1 · Un conflit de voisinage au sujet du vieil arbre — 17 zdań
+- B1 · Oscar et le voisin méchant — 18 zdań
+- B1 · Le mystère de l'orgue sacré — 18 zdań
+- B1 · Une surprise dans la cabane de montagne — 17 zdań
+- B1 · Une lettre de grand-mère — 18 zdań
+- B1 · Ses propres funérailles — 18 zdań
+- B1 · Olivia et la formation qui a changé sa vie — 16 zdań
+- B1 · La précieuse soucoupe de grand-mère — 18 zdań
 
 ## Do zlecenia
 
