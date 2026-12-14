@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "umyłem / umyłam (wcześniej)",
-    "umyłeś / umyłaś (wcześniej)",
-    "umył / umyła (wcześniej)",
-    "umyliśmy / umyłyśmy (wcześniej)",
-    "umyliście / umyłyście (wcześniej)",
-    "umyli / umyły (wcześniej)"
+    "umyłem / umyłam",
+    "umyłeś / umyłaś",
+    "umył / umyła",
+    "umyliśmy / umyłyśmy",
+    "umyliście / umyłyście",
+    "umyli / umyły"
    ],
    "LIT": [
     "umyłem / umyłam",
@@ -42,12 +42,12 @@
     "umyli / umyły"
    ],
    "PERF": [
-    "umyłem / umyłam (już)",
-    "umyłeś / umyłaś (już)",
-    "umył / umyła (już)",
-    "umyliśmy / umyłyśmy (już)",
-    "umyliście / umyłyście (już)",
-    "umyli / umyły (już)"
+    "umyłem / umyłam",
+    "umyłeś / umyłaś",
+    "umył / umyła",
+    "umyliśmy / umyłyśmy",
+    "umyliście / umyłyście",
+    "umyli / umyły"
    ],
    "PRES": [
     "myję",
@@ -58,20 +58,20 @@
     "myją"
    ],
    "CONT": [
-    "myję (teraz)",
-    "myjesz (teraz)",
-    "myje (teraz)",
-    "myjemy (teraz)",
-    "myjecie (teraz)",
-    "myją (teraz)"
+    "myję",
+    "myjesz",
+    "myje",
+    "myjemy",
+    "myjecie",
+    "myją"
    ],
    "NEAR": [
-    "umyję (zaraz)",
-    "umyjesz (zaraz)",
-    "umyje (zaraz)",
-    "umyjemy (zaraz)",
-    "umyjecie (zaraz)",
-    "umyją (zaraz)"
+    "umyję",
+    "umyjesz",
+    "umyje",
+    "umyjemy",
+    "umyjecie",
+    "umyją"
    ],
    "FUT": [
     "umyję",
@@ -90,12 +90,12 @@
     "umyliby / umyłyby"
    ],
    "COND2": [
-    "umyłbym / umyłabym (wtedy)",
-    "umyłbyś / umyłabyś (wtedy)",
-    "umyłby / umyłaby (wtedy)",
-    "umylibyśmy / umyłybyśmy (wtedy)",
-    "umylibyście / umyłybyście (wtedy)",
-    "umyliby / umyłyby (wtedy)"
+    "umyłbym / umyłabym",
+    "umyłbyś / umyłabyś",
+    "umyłby / umyłaby",
+    "umylibyśmy / umyłybyśmy",
+    "umylibyście / umyłybyście",
+    "umyliby / umyłyby"
    ],
    "SUBJ": [
     "żebym umył / umyła",
@@ -106,12 +106,12 @@
     "żeby umyli / umyły"
    ],
    "SUBJ2": [
-    "żebym umył / umyła (wtedy)",
-    "żebyś umył / umyła (wtedy)",
-    "żeby umył / umyła (wtedy)",
-    "żebyśmy umyli / umyły (wtedy)",
-    "żebyście umyli / umyły (wtedy)",
-    "żeby umyli / umyły (wtedy)"
+    "żebym umył / umyła",
+    "żebyś umył / umyła",
+    "żeby umył / umyła",
+    "żebyśmy umyli / umyły",
+    "żebyście umyli / umyły",
+    "żeby umyli / umyły"
    ]
   },
   "en": {
@@ -410,10 +410,138 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "She washes the window and looks out.",
+     "pl": "Myje okno i patrzy na zewnątrz.",
+     "es": "Ella lava la ventana y mira hacia fuera.",
+     "fr": "Elle lave la fenêtre et regarde dehors."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Ella lava la ventana y mira hacia fuera.",
+     "pl": "Myje okno i patrzy na zewnątrz.",
+     "fr": "Elle lave la fenêtre et regarde dehors."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Elle lave la fenêtre et regarde dehors.",
+     "pl": "Myje okno i patrzy na zewnątrz.",
+     "es": "Ella lava la ventana y mira hacia fuera."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "looks": {
+    "pl": "patrzy",
+    "es": "mira",
+    "fr": "regarde"
+   },
+   "out": {
+    "pl": "na zewnątrz",
+    "es": "fuera, hacia fuera",
+    "fr": "dehors"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "washes": {
+    "pl": "myje się",
+    "es": "se lava",
+    "fr": "se lave"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   }
+  },
+  "es": {
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "fuera": {
+    "pl": "był (tryb łączący)",
+    "fr": "était (subjonctif)"
+   },
+   "hacia": {
+    "pl": "w kierunku",
+    "fr": "vers"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lava": {
+    "pl": "myje",
+    "fr": "lave (laver)"
+   },
+   "mira": {
+    "pl": "patrzy",
+    "fr": "regarde"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "dehors": {
+    "pl": "na zewnątrz",
+    "es": "afuera"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "lave": {
+    "pl": "myje",
+    "es": "se lava (se laver: lavarse)"
+   },
+   "regarde": {
+    "pl": "patrzy na",
+    "es": "mira"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +562,14 @@
    "were washing": "en/tts/1ce965378e35.m4a",
    "am washing": "en/tts/75ce7088cf78.m4a",
    "are washing": "en/tts/21f66d59cb9e.m4a",
-   "is washing": "en/tts/8cfb003dbc9f.m4a"
+   "is washing": "en/tts/8cfb003dbc9f.m4a",
+   "She washes the window and looks out.": "en/tts/e71f81178d05.m4a",
+   "looks": "en/tts/bc16c7164d1e.m4a",
+   "out": "en/tts/ea5e94e05b01.m4a",
+   "window": "en/tts/40a8346d19c8.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
    "lavar": "es/tts/02b0fb59caa0.m4a",
@@ -502,7 +637,15 @@
    "lavaras": "es/tts/f38d53526392.m4a",
    "laváramos": "es/tts/b48911e8fe39.m4a",
    "lavarais": "es/tts/ed759d6910f8.m4a",
-   "lavaran": "es/tts/e39d72eb7664.m4a"
+   "lavaran": "es/tts/e39d72eb7664.m4a",
+   "Ella lava la ventana y mira hacia fuera.": "es/tts/931dc31ccba1.m4a",
+   "fuera": "es/tts/356c4e1bc1cd.m4a",
+   "hacia": "es/tts/6e717dfba5a6.m4a",
+   "mira": "es/tts/73e08cbaecb3.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "laver": "fr/tts/bd86b4af063f.m4a",
@@ -566,7 +709,14 @@
    "ait lavé": "fr/tts/dba68b05a245.m4a",
    "ayons lavé": "fr/tts/339d3333b259.m4a",
    "ayez lavé": "fr/tts/a36f2f142a75.m4a",
-   "aient lavé": "fr/tts/c894cc1741e3.m4a"
+   "aient lavé": "fr/tts/c894cc1741e3.m4a",
+   "Elle lave la fenêtre et regarde dehors.": "fr/tts/5e6cb4941724.m4a",
+   "dehors": "fr/tts/bad39310b26f.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "regarde": "fr/tts/5a4619c29bcf.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a"
   }
  }
 }

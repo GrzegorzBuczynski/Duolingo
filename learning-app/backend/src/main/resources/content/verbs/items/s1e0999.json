@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zapaliłem / zapaliłam (wcześniej)",
-    "zapaliłeś / zapaliłaś (wcześniej)",
-    "zapalił / zapaliła (wcześniej)",
-    "zapaliliśmy / zapaliłyśmy (wcześniej)",
-    "zapaliliście / zapaliłyście (wcześniej)",
-    "zapalili / zapaliły (wcześniej)"
+    "zapaliłem / zapaliłam",
+    "zapaliłeś / zapaliłaś",
+    "zapalił / zapaliła",
+    "zapaliliśmy / zapaliłyśmy",
+    "zapaliliście / zapaliłyście",
+    "zapalili / zapaliły"
    ],
    "LIT": [
     "zapaliłem / zapaliłam",
@@ -42,12 +42,12 @@
     "zapalili / zapaliły"
    ],
    "PERF": [
-    "zapaliłem / zapaliłam (już)",
-    "zapaliłeś / zapaliłaś (już)",
-    "zapalił / zapaliła (już)",
-    "zapaliliśmy / zapaliłyśmy (już)",
-    "zapaliliście / zapaliłyście (już)",
-    "zapalili / zapaliły (już)"
+    "zapaliłem / zapaliłam",
+    "zapaliłeś / zapaliłaś",
+    "zapalił / zapaliła",
+    "zapaliliśmy / zapaliłyśmy",
+    "zapaliliście / zapaliłyście",
+    "zapalili / zapaliły"
    ],
    "PRES": [
     "palę",
@@ -58,20 +58,20 @@
     "palą"
    ],
    "CONT": [
-    "palę (teraz)",
-    "palisz (teraz)",
-    "pali (teraz)",
-    "palimy (teraz)",
-    "palicie (teraz)",
-    "palą (teraz)"
+    "palę",
+    "palisz",
+    "pali",
+    "palimy",
+    "palicie",
+    "palą"
    ],
    "NEAR": [
-    "zapalę (zaraz)",
-    "zapalisz (zaraz)",
-    "zapali (zaraz)",
-    "zapalimy (zaraz)",
-    "zapalicie (zaraz)",
-    "zapalą (zaraz)"
+    "zapalę",
+    "zapalisz",
+    "zapali",
+    "zapalimy",
+    "zapalicie",
+    "zapalą"
    ],
    "FUT": [
     "zapalę",
@@ -90,12 +90,12 @@
     "zapaliliby / zapaliłyby"
    ],
    "COND2": [
-    "zapaliłbym / zapaliłabym (wtedy)",
-    "zapaliłbyś / zapaliłabyś (wtedy)",
-    "zapaliłby / zapaliłaby (wtedy)",
-    "zapalilibyśmy / zapaliłybyśmy (wtedy)",
-    "zapalilibyście / zapaliłybyście (wtedy)",
-    "zapaliliby / zapaliłyby (wtedy)"
+    "zapaliłbym / zapaliłabym",
+    "zapaliłbyś / zapaliłabyś",
+    "zapaliłby / zapaliłaby",
+    "zapalilibyśmy / zapaliłybyśmy",
+    "zapalilibyście / zapaliłybyście",
+    "zapaliliby / zapaliłyby"
    ],
    "SUBJ": [
     "żebym zapalił / zapaliła",
@@ -106,12 +106,12 @@
     "żeby zapalili / zapaliły"
    ],
    "SUBJ2": [
-    "żebym zapalił / zapaliła (wtedy)",
-    "żebyś zapalił / zapaliła (wtedy)",
-    "żeby zapalił / zapaliła (wtedy)",
-    "żebyśmy zapalili / zapaliły (wtedy)",
-    "żebyście zapalili / zapaliły (wtedy)",
-    "żeby zapalili / zapaliły (wtedy)"
+    "żebym zapalił / zapaliła",
+    "żebyś zapalił / zapaliła",
+    "żeby zapalił / zapaliła",
+    "żebyśmy zapalili / zapaliły",
+    "żebyście zapalili / zapaliły",
+    "żeby zapalili / zapaliły"
    ]
   },
   "en": {
@@ -410,10 +410,160 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "His neighbour, don Ramiro, always smokes at the window.",
+     "pl": "Jego sąsiad, don Ramiro, zawsze pali przy oknie.",
+     "es": "Su vecino, don Ramiro, siempre fuma en la ventana.",
+     "fr": "Son voisin, don Ramiro, fume toujours à la fenêtre."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Su vecino, don Ramiro, siempre fuma en la ventana.",
+     "pl": "Jego sąsiad, don Ramiro, zawsze pali przy oknie.",
+     "fr": "Son voisin, don Ramiro, fume toujours à la fenêtre."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Son voisin, don Ramiro, fume toujours à la fenêtre.",
+     "pl": "Jego sąsiad, don Ramiro, zawsze pali przy oknie.",
+     "es": "Su vecino, don Ramiro, siempre fuma en la ventana."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "don": {
+    "pl": "don (hiszpański tytuł grzecznościowy)",
+    "es": "don (título español)",
+    "fr": "don (titre espagnol)"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "neighbour": {
+    "pl": "sąsiad",
+    "es": "vecino",
+    "fr": "voisin"
+   },
+   "ramiro": {
+    "pl": "Ramiro (imię)",
+    "es": "Ramiro (nombre)",
+    "fr": "Ramiro (prénom)"
+   },
+   "smokes": {
+    "pl": "pali",
+    "es": "fuma",
+    "fr": "fume"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   }
+  },
+  "es": {
+   "don": {
+    "pl": "don (zwrot grzecznościowy)",
+    "fr": "don (titre de respect espagnol)"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "fuma": {
+    "pl": "pali",
+    "fr": "fume"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "ramiro": {
+    "pl": "Ramiro (imię)",
+    "fr": "Ramiro (nombre)"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "vecino": {
+    "pl": "sąsiad",
+    "fr": "voisin"
+   },
+   "ventana": {
+    "pl": "okno",
+    "fr": "fenêtre"
+   }
+  },
+  "fr": {
+   "don": {
+    "pl": "don (tytuł)",
+    "es": "don (título)"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "fume": {
+    "pl": "pali",
+    "es": "fuma"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "ramiro": {
+    "pl": "Ramiro (imię)",
+    "es": "Ramiro (nombre)"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "toujours": {
+    "pl": "zawsze",
+    "es": "siempre"
+   },
+   "voisin": {
+    "pl": "sąsiad",
+    "es": "vecino"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +584,16 @@
    "were smoking": "en/tts/10800b4dacae.m4a",
    "am smoking": "en/tts/4a11aed2479a.m4a",
    "are smoking": "en/tts/f095e9d388b6.m4a",
-   "is smoking": "en/tts/8f64a6756377.m4a"
+   "is smoking": "en/tts/8f64a6756377.m4a",
+   "His neighbour, don Ramiro, always smokes at the window.": "en/tts/c1f85df040e0.m4a",
+   "don": "en/tts/562d593812e9.m4a",
+   "ramiro": "en/tts/efd9206de3f3.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "neighbour": "en/tts/52def2e18ad2.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "window": "en/tts/40a8346d19c8.m4a"
   },
   "es": {
    "fumar": "es/tts/09db5ce9a658.m4a",
@@ -502,7 +661,16 @@
    "fumaras": "es/tts/1c387b9b20b6.m4a",
    "fumáramos": "es/tts/ab0f382eeab8.m4a",
    "fumarais": "es/tts/3f7e48a0a13f.m4a",
-   "fumaran": "es/tts/4128090d2631.m4a"
+   "fumaran": "es/tts/4128090d2631.m4a",
+   "Su vecino, don Ramiro, siempre fuma en la ventana.": "es/tts/d931eca71395.m4a",
+   "don": "es/tts/982419b12a71.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "ramiro": "es/tts/f1faae31a380.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "vecino": "es/tts/e1830b3124ec.m4a",
+   "ventana": "es/tts/b45eec53a8db.m4a"
   },
   "fr": {
    "fumer": "fr/tts/bfc516bd371c.m4a",
@@ -566,7 +734,16 @@
    "ait fumé": "fr/tts/6002e4e581aa.m4a",
    "ayons fumé": "fr/tts/f9f8ab2d31e9.m4a",
    "ayez fumé": "fr/tts/d970d3be6b3d.m4a",
-   "aient fumé": "fr/tts/1ee8fcbd509b.m4a"
+   "aient fumé": "fr/tts/1ee8fcbd509b.m4a",
+   "Son voisin, don Ramiro, fume toujours à la fenêtre.": "fr/tts/4d75f8160a33.m4a",
+   "don": "fr/tts/471df25d27d2.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "ramiro": "fr/tts/489a5f0d0d8a.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "toujours": "fr/tts/787dd8f3931f.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

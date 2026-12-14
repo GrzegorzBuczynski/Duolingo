@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "błagałem / błagałam (wcześniej)",
-    "błagałeś / błagałaś (wcześniej)",
-    "błagał / błagała (wcześniej)",
-    "błagaliśmy / błagałyśmy (wcześniej)",
-    "błagaliście / błagałyście (wcześniej)",
-    "błagali / błagały (wcześniej)"
+    "błagałem / błagałam",
+    "błagałeś / błagałaś",
+    "błagał / błagała",
+    "błagaliśmy / błagałyśmy",
+    "błagaliście / błagałyście",
+    "błagali / błagały"
    ],
    "LIT": [
     "błagałem / błagałam",
@@ -42,12 +42,12 @@
     "błagali / błagały"
    ],
    "PERF": [
-    "błagałem / błagałam (już)",
-    "błagałeś / błagałaś (już)",
-    "błagał / błagała (już)",
-    "błagaliśmy / błagałyśmy (już)",
-    "błagaliście / błagałyście (już)",
-    "błagali / błagały (już)"
+    "błagałem / błagałam",
+    "błagałeś / błagałaś",
+    "błagał / błagała",
+    "błagaliśmy / błagałyśmy",
+    "błagaliście / błagałyście",
+    "błagali / błagały"
    ],
    "PRES": [
     "błagam",
@@ -58,20 +58,20 @@
     "błagają"
    ],
    "CONT": [
-    "błagam (teraz)",
-    "błagasz (teraz)",
-    "błaga (teraz)",
-    "błagamy (teraz)",
-    "błagacie (teraz)",
-    "błagają (teraz)"
+    "błagam",
+    "błagasz",
+    "błaga",
+    "błagamy",
+    "błagacie",
+    "błagają"
    ],
    "NEAR": [
-    "będę błagał / błagała (zaraz)",
-    "będziesz błagał / błagała (zaraz)",
-    "będzie błagał / błagała (zaraz)",
-    "będziemy błagali / błagały (zaraz)",
-    "będziecie błagali / błagały (zaraz)",
-    "będą błagali / błagały (zaraz)"
+    "będę błagał / błagała",
+    "będziesz błagał / błagała",
+    "będzie błagał / błagała",
+    "będziemy błagali / błagały",
+    "będziecie błagali / błagały",
+    "będą błagali / błagały"
    ],
    "FUT": [
     "będę błagał / błagała",
@@ -90,12 +90,12 @@
     "błagaliby / błagałyby"
    ],
    "COND2": [
-    "błagałbym / błagałabym (wtedy)",
-    "błagałbyś / błagałabyś (wtedy)",
-    "błagałby / błagałaby (wtedy)",
-    "błagalibyśmy / błagałybyśmy (wtedy)",
-    "błagalibyście / błagałybyście (wtedy)",
-    "błagaliby / błagałyby (wtedy)"
+    "błagałbym / błagałabym",
+    "błagałbyś / błagałabyś",
+    "błagałby / błagałaby",
+    "błagalibyśmy / błagałybyśmy",
+    "błagalibyście / błagałybyście",
+    "błagaliby / błagałyby"
    ],
    "SUBJ": [
     "żebym błagał / błagała",
@@ -106,12 +106,12 @@
     "żeby błagali / błagały"
    ],
    "SUBJ2": [
-    "żebym błagał / błagała (wtedy)",
-    "żebyś błagał / błagała (wtedy)",
-    "żeby błagał / błagała (wtedy)",
-    "żebyśmy błagali / błagały (wtedy)",
-    "żebyście błagali / błagały (wtedy)",
-    "żeby błagali / błagały (wtedy)"
+    "żebym błagał / błagała",
+    "żebyś błagał / błagała",
+    "żeby błagał / błagała",
+    "żebyśmy błagali / błagały",
+    "żebyście błagali / błagały",
+    "żeby błagali / błagały"
    ]
   },
   "en": {
@@ -410,10 +410,169 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Near the fountain, a dog begs for a bit of bread.",
+     "pl": "Obok fontanny pies błaga o kawałek chleba.",
+     "es": "Cerca de la fuente, un perro suplica un trozo de pan.",
+     "fr": "Près de la fontaine, un chien supplie pour un morceau de pain."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Cerca de la fuente, un perro suplica un trozo de pan.",
+     "pl": "Obok fontanny pies błaga o kawałek chleba.",
+     "fr": "Près de la fontaine, un chien supplie pour un morceau de pain."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Près de la fontaine, un chien supplie pour un morceau de pain.",
+     "pl": "Obok fontanny pies błaga o kawałek chleba.",
+     "es": "Cerca de la fuente, un perro suplica un trozo de pan."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "begs": {
+    "pl": "błaga",
+    "es": "suplica",
+    "fr": "supplie"
+   },
+   "bit": {
+    "pl": "kawałek",
+    "es": "un poco",
+    "fr": "morceau"
+   },
+   "bread": {
+    "pl": "chleb",
+    "es": "pan",
+    "fr": "pain"
+   },
+   "dog": {
+    "pl": "pies",
+    "es": "perro",
+    "fr": "chien"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "fountain": {
+    "pl": "fontanna",
+    "es": "fuente",
+    "fr": "fontaine"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   }
+  },
+  "es": {
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "fuente": {
+    "pl": "fontanna",
+    "fr": "fontaine"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "pan": {
+    "pl": "chleb",
+    "fr": "pain"
+   },
+   "perro": {
+    "pl": "pies",
+    "fr": "chien"
+   },
+   "suplica": {
+    "pl": "błaga",
+    "fr": "supplie"
+   },
+   "trozo": {
+    "pl": "kawałek",
+    "fr": "morceau"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "chien": {
+    "pl": "pies",
+    "es": "perro"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "fontaine": {
+    "pl": "fontanna",
+    "es": "fuente"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "morceau": {
+    "pl": "kawałek",
+    "es": "trozo"
+   },
+   "pain": {
+    "pl": "chleb",
+    "es": "pan"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "supplie": {
+    "pl": "supplier – błaga",
+    "es": "supplier – suplica, mendiga"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +593,17 @@
    "were begging": "en/tts/031d9a80b730.m4a",
    "am begging": "en/tts/b2c950b18eb0.m4a",
    "are begging": "en/tts/0f858b97b362.m4a",
-   "is begging": "en/tts/11ab9d1bdbef.m4a"
+   "is begging": "en/tts/11ab9d1bdbef.m4a",
+   "Near the fountain, a dog begs for a bit of bread.": "en/tts/442acdf4a01f.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "bit": "en/tts/2e4fe85dee60.m4a",
+   "bread": "en/tts/79bfe22edf8a.m4a",
+   "dog": "en/tts/41b7899376f4.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "fountain": "en/tts/ceae7ae438b2.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
    "suplicar": "es/tts/cf7f16dfda19.m4a",
@@ -502,7 +671,16 @@
    "suplicaras": "es/tts/eec735cea842.m4a",
    "suplicáramos": "es/tts/94901ad831ac.m4a",
    "suplicarais": "es/tts/93f3a84c3bc5.m4a",
-   "suplicaran": "es/tts/95210f239186.m4a"
+   "suplicaran": "es/tts/95210f239186.m4a",
+   "Cerca de la fuente, un perro suplica un trozo de pan.": "es/tts/41c1d8970df9.m4a",
+   "fuente": "es/tts/29830f0f21c1.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "pan": "es/tts/1d6d3226a53b.m4a",
+   "perro": "es/tts/87ad436e72aa.m4a",
+   "trozo": "es/tts/e9ecb7c8bc5b.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "supplier": "fr/tts/551163c5c76f.m4a",
@@ -566,7 +744,17 @@
    "ait supplié": "fr/tts/e852258539bb.m4a",
    "ayons supplié": "fr/tts/f8f14144086e.m4a",
    "ayez supplié": "fr/tts/17f9396cf731.m4a",
-   "aient supplié": "fr/tts/b465bdeb3085.m4a"
+   "aient supplié": "fr/tts/b465bdeb3085.m4a",
+   "Près de la fontaine, un chien supplie pour un morceau de pain.": "fr/tts/c60adf2f475c.m4a",
+   "morceau": "fr/tts/c99b6419a061.m4a",
+   "chien": "fr/tts/0e59082e93ad.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "fontaine": "fr/tts/d33163dd4fc2.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "pain": "fr/tts/60c2b3efc62d.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

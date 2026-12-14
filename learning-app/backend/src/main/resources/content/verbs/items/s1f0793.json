@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zgubiłem / zgubiłam się (wcześniej)",
-    "zgubiłeś / zgubiłaś się (wcześniej)",
-    "zgubił / zgubiła się (wcześniej)",
-    "zgubiliśmy / zgubiłyśmy się (wcześniej)",
-    "zgubiliście / zgubiłyście się (wcześniej)",
-    "zgubili / zgubiły się (wcześniej)"
+    "zgubiłem / zgubiłam się",
+    "zgubiłeś / zgubiłaś się",
+    "zgubił / zgubiła się",
+    "zgubiliśmy / zgubiłyśmy się",
+    "zgubiliście / zgubiłyście się",
+    "zgubili / zgubiły się"
    ],
    "LIT": [
     "zgubiłem / zgubiłam się",
@@ -42,12 +42,12 @@
     "zgubili / zgubiły się"
    ],
    "PERF": [
-    "zgubiłem / zgubiłam się (już)",
-    "zgubiłeś / zgubiłaś się (już)",
-    "zgubił / zgubiła się (już)",
-    "zgubiliśmy / zgubiłyśmy się (już)",
-    "zgubiliście / zgubiłyście się (już)",
-    "zgubili / zgubiły się (już)"
+    "zgubiłem / zgubiłam się",
+    "zgubiłeś / zgubiłaś się",
+    "zgubił / zgubiła się",
+    "zgubiliśmy / zgubiłyśmy się",
+    "zgubiliście / zgubiłyście się",
+    "zgubili / zgubiły się"
    ],
    "PRES": [
     "gubię się",
@@ -58,20 +58,20 @@
     "gubią się"
    ],
    "CONT": [
-    "gubię się (teraz)",
-    "gubisz się (teraz)",
-    "gubi się (teraz)",
-    "gubimy się (teraz)",
-    "gubicie się (teraz)",
-    "gubią się (teraz)"
+    "gubię się",
+    "gubisz się",
+    "gubi się",
+    "gubimy się",
+    "gubicie się",
+    "gubią się"
    ],
    "NEAR": [
-    "zgubię się (zaraz)",
-    "zgubisz się (zaraz)",
-    "zgubi się (zaraz)",
-    "zgubimy się (zaraz)",
-    "zgubicie się (zaraz)",
-    "zgubią się (zaraz)"
+    "zgubię się",
+    "zgubisz się",
+    "zgubi się",
+    "zgubimy się",
+    "zgubicie się",
+    "zgubią się"
    ],
    "FUT": [
     "zgubię się",
@@ -90,12 +90,12 @@
     "zgubiliby / zgubiłyby się"
    ],
    "COND2": [
-    "zgubiłbym / zgubiłabym się (wtedy)",
-    "zgubiłbyś / zgubiłabyś się (wtedy)",
-    "zgubiłby / zgubiłaby się (wtedy)",
-    "zgubilibyśmy / zgubiłybyśmy się (wtedy)",
-    "zgubilibyście / zgubiłybyście się (wtedy)",
-    "zgubiliby / zgubiłyby się (wtedy)"
+    "zgubiłbym / zgubiłabym się",
+    "zgubiłbyś / zgubiłabyś się",
+    "zgubiłby / zgubiłaby się",
+    "zgubilibyśmy / zgubiłybyśmy się",
+    "zgubilibyście / zgubiłybyście się",
+    "zgubiliby / zgubiłyby się"
    ],
    "SUBJ": [
     "żebym się zgubił / zgubiła",
@@ -106,12 +106,12 @@
     "żeby się zgubili / zgubiły"
    ],
    "SUBJ2": [
-    "żebym się zgubił / zgubiła (wtedy)",
-    "żebyś się zgubił / zgubiła (wtedy)",
-    "żeby się zgubił / zgubiła (wtedy)",
-    "żebyśmy się zgubili / zgubiły (wtedy)",
-    "żebyście się zgubili / zgubiły (wtedy)",
-    "żeby się zgubili / zgubiły (wtedy)"
+    "żebym się zgubił / zgubiła",
+    "żebyś się zgubił / zgubiła",
+    "żeby się zgubił / zgubiła",
+    "żebyśmy się zgubili / zgubiły",
+    "żebyście się zgubili / zgubiły",
+    "żeby się zgubili / zgubiły"
    ]
   },
   "en": {
@@ -410,10 +410,164 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PERF": [
+    {
+     "es": "En las calles de Lyon, Oscar se ha perdido por completo.",
+     "pl": "Na ulicach Lyonu Oscar całkowicie się zgubił.",
+     "fr": "Oscar s'est complètement perdu."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "En el semáforo se pierde un poco, pero sigue caminando.",
+     "pl": "Na światłach trochę się gubi, ale idzie dalej.",
+     "fr": "Au feu tricolore, elle se perd un peu, mais continue de marcher."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Au feu tricolore, elle se perd un peu, mais continue de marcher.",
+     "pl": "Na światłach trochę się gubi, ale idzie dalej.",
+     "es": "En el semáforo se pierde un poco, pero sigue caminando."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "calles": {
+    "pl": "ulice",
+    "fr": "rues"
+   },
+   "caminando": {
+    "pl": "idąc",
+    "fr": "en marchant"
+   },
+   "completo": {
+    "pl": "pełny",
+    "fr": "complet"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "lyon": {
+    "pl": "Lyon (miasto)",
+    "fr": "Lyon (ville)"
+   },
+   "oscar": {
+    "pl": "Oscar (imię)",
+    "fr": "Oscar (prénom)"
+   },
+   "perdido": {
+    "pl": "zagubiony",
+    "fr": "perdu"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pierde": {
+    "pl": "se pierde – gubić się",
+    "fr": "se pierde – se perdre"
+   },
+   "poco": {
+    "pl": "trochę",
+    "fr": "un peu"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "semáforo": {
+    "pl": "sygnalizacja świetlna",
+    "fr": "feu tricolore"
+   },
+   "sigue": {
+    "pl": "podąża",
+    "fr": "continue"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "continue": {
+    "pl": "potoczy się",
+    "es": "sigue"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "feu": {
+    "pl": "ogień",
+    "es": "fuego"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "marcher": {
+    "pl": "iść",
+    "es": "caminar"
+   },
+   "perd": {
+    "pl": "se perdre – gubić się",
+    "es": "se perdre – perderse"
+   },
+   "peu": {
+    "pl": "mało",
+    "es": "poco"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "tricolore": {
+    "pl": "feu tricolore – sygnalizacja świetlna",
+    "es": "feu tricolore – semáforo"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -437,7 +591,6 @@
    "is getting lost": "en/tts/d38b4820d42c.m4a"
   },
   "es": {
-   "perderse": "es/tts/ed1f6120617b.m4a",
    "me había perdido": "es/tts/17a15b1f8e12.m4a",
    "te habías perdido": "es/tts/1180859e691a.m4a",
    "se había perdido": "es/tts/11a4964f601a.m4a",
@@ -509,7 +662,29 @@
    "se perdiera": "es/tts/7514ac56d66c.m4a",
    "nos perdiéramos": "es/tts/ac4c66a85161.m4a",
    "os perdierais": "es/tts/ffbb507ca1bb.m4a",
-   "se perdieran": "es/tts/696f45703879.m4a"
+   "se perdieran": "es/tts/696f45703879.m4a",
+   "En las calles de Lyon, Oscar se ha perdido por completo.": "es/tts/f32005dfad10.m4a",
+   "En el semáforo se pierde un poco, pero sigue caminando.": "es/tts/e2d1db44307c.m4a",
+   "caminando": "es/tts/09f7992025f5.m4a",
+   "semáforo": "es/tts/11efade64ec9.m4a",
+   "sigue": "es/tts/98f46092f24b.m4a",
+   "perderse": "es/tts/ed1f6120617b.m4a",
+   "calles": "es/tts/8483243c453a.m4a",
+   "completo": "es/tts/e5e0d449f8b1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "lyon": "es/tts/114b5bc7a9ac.m4a",
+   "oscar": "es/tts/eed2459d4dae.m4a",
+   "perdido": "es/tts/b8788168cf2c.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "pierde": "es/tts/3991c0cafce9.m4a",
+   "poco": "es/tts/303a7e17ec88.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "se perdre": "fr/tts/486dd00e649a.m4a",
@@ -581,7 +756,20 @@
    "se soit perdu(e)": "fr/tts/538b781fd976.m4a",
    "nous soyons perdu(e)s": "fr/tts/148b078f9ac3.m4a",
    "vous soyez perdu(e)(s)": "fr/tts/508bffb2b6d4.m4a",
-   "se soient perdu(e)s": "fr/tts/89efb5b36fd8.m4a"
+   "se soient perdu(e)s": "fr/tts/89efb5b36fd8.m4a",
+   "Au feu tricolore, elle se perd un peu, mais continue de marcher.": "fr/tts/2e3537a5fffe.m4a",
+   "feu": "fr/tts/f4fff90c75ee.m4a",
+   "tricolore": "fr/tts/9e35de1f9377.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "continue": "fr/tts/05777d33e651.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "marcher": "fr/tts/c4b0ea2ba567.m4a",
+   "perd": "fr/tts/a026c18a0d96.m4a",
+   "peu": "fr/tts/74729f472e29.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

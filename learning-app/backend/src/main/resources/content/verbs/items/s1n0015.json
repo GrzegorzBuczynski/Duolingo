@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "skłamałem / skłamałam (wcześniej)",
-    "skłamałeś / skłamałaś (wcześniej)",
-    "skłamał / skłamała (wcześniej)",
-    "skłamaliśmy / skłamałyśmy (wcześniej)",
-    "skłamaliście / skłamałyście (wcześniej)",
-    "skłamali / skłamały (wcześniej)"
+    "skłamałem / skłamałam",
+    "skłamałeś / skłamałaś",
+    "skłamał / skłamała",
+    "skłamaliśmy / skłamałyśmy",
+    "skłamaliście / skłamałyście",
+    "skłamali / skłamały"
    ],
    "LIT": [
     "skłamałem / skłamałam",
@@ -42,12 +42,12 @@
     "skłamali / skłamały"
    ],
    "PERF": [
-    "skłamałem / skłamałam (już)",
-    "skłamałeś / skłamałaś (już)",
-    "skłamał / skłamała (już)",
-    "skłamaliśmy / skłamałyśmy (już)",
-    "skłamaliście / skłamałyście (już)",
-    "skłamali / skłamały (już)"
+    "skłamałem / skłamałam",
+    "skłamałeś / skłamałaś",
+    "skłamał / skłamała",
+    "skłamaliśmy / skłamałyśmy",
+    "skłamaliście / skłamałyście",
+    "skłamali / skłamały"
    ],
    "PRES": [
     "kłamię",
@@ -58,20 +58,20 @@
     "kłamią"
    ],
    "CONT": [
-    "kłamię (teraz)",
-    "kłamiesz (teraz)",
-    "kłamie (teraz)",
-    "kłamiemy (teraz)",
-    "kłamiecie (teraz)",
-    "kłamią (teraz)"
+    "kłamię",
+    "kłamiesz",
+    "kłamie",
+    "kłamiemy",
+    "kłamiecie",
+    "kłamią"
    ],
    "NEAR": [
-    "skłamię (zaraz)",
-    "skłamiesz (zaraz)",
-    "skłamie (zaraz)",
-    "skłamiemy (zaraz)",
-    "skłamiecie (zaraz)",
-    "skłamią (zaraz)"
+    "skłamię",
+    "skłamiesz",
+    "skłamie",
+    "skłamiemy",
+    "skłamiecie",
+    "skłamią"
    ],
    "FUT": [
     "skłamię",
@@ -90,12 +90,12 @@
     "skłamaliby / skłamałyby"
    ],
    "COND2": [
-    "skłamałbym / skłamałabym (wtedy)",
-    "skłamałbyś / skłamałabyś (wtedy)",
-    "skłamałby / skłamałaby (wtedy)",
-    "skłamalibyśmy / skłamałybyśmy (wtedy)",
-    "skłamalibyście / skłamałybyście (wtedy)",
-    "skłamaliby / skłamałyby (wtedy)"
+    "skłamałbym / skłamałabym",
+    "skłamałbyś / skłamałabyś",
+    "skłamałby / skłamałaby",
+    "skłamalibyśmy / skłamałybyśmy",
+    "skłamalibyście / skłamałybyście",
+    "skłamaliby / skłamałyby"
    ],
    "SUBJ": [
     "żebym skłamał / skłamała",
@@ -106,12 +106,12 @@
     "żeby skłamali / skłamały"
    ],
    "SUBJ2": [
-    "żebym skłamał / skłamała (wtedy)",
-    "żebyś skłamał / skłamała (wtedy)",
-    "żeby skłamał / skłamała (wtedy)",
-    "żebyśmy skłamali / skłamały (wtedy)",
-    "żebyście skłamali / skłamały (wtedy)",
-    "żeby skłamali / skłamały (wtedy)"
+    "żebym skłamał / skłamała",
+    "żebyś skłamał / skłamała",
+    "żeby skłamał / skłamała",
+    "żebyśmy skłamali / skłamały",
+    "żebyście skłamali / skłamały",
+    "żeby skłamali / skłamały"
    ]
   },
   "en": {
@@ -410,16 +410,236 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He said that he was ill, but he lied.",
+     "pl": "Powiedział, że jest chory, ale skłamał.",
+     "es": "Dijo que estaba enfermo, pero mintió.",
+     "fr": "Il a dit qu'il était malade, mais il a menti."
+    },
+    {
+     "en": "Her boss said he was at home, but he lied.",
+     "pl": "Jej szef powiedział, że był w domu, ale skłamał.",
+     "es": "Su jefe dijo que estaba en casa, pero mintió.",
+     "fr": "Son chef a dit qu'il était chez lui, mais il a menti."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Dijo que estaba enfermo, pero mintió.",
+     "pl": "Powiedział, że jest chory, ale skłamał.",
+     "fr": "Il a dit qu'il était malade, mais il a menti."
+    },
+    {
+     "es": "Su jefe dijo que estaba en casa, pero mintió.",
+     "pl": "Jej szef powiedział, że był w domu, ale skłamał.",
+     "fr": "Son chef a dit qu'il était chez lui, mais il a menti."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Il a dit qu'il était malade, mais il a menti.",
+     "pl": "Powiedział, że jest chory, ale skłamał.",
+     "es": "Dijo que estaba enfermo, pero mintió."
+    },
+    {
+     "fr": "Son chef a dit qu'il était chez lui, mais il a menti.",
+     "pl": "Jej szef powiedział, że był w domu, ale skłamał.",
+     "es": "Su jefe dijo que estaba en casa, pero mintió."
+    },
+    {
+     "fr": "Mais le garçon a menti, il a dit qu'il avait fait ses devoirs.",
+     "pl": "Ale chłopiec skłamał: powiedział, że zrobił zadania.",
+     "es": "Pero el niño mintió: dijo que hizo los deberes."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "boss": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "ill": {
+    "pl": "chory",
+    "es": "enfermo",
+    "fr": "malade"
+   },
+   "lied": {
+    "pl": "skłamał",
+    "es": "mintió",
+    "fr": "avait menti"
+   },
+   "said": {
+    "pl": "powiedział",
+    "es": "dijo",
+    "fr": "a dit"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   }
+  },
+  "es": {
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "dijo": {
+    "pl": "powiedział",
+    "fr": "a dit"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "enfermo": {
+    "pl": "chory",
+    "fr": "malade"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "jefe": {
+    "pl": "szef",
+    "fr": "chef"
+   },
+   "mintió": {
+    "pl": "skłamał",
+    "fr": "a menti"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "chef": {
+    "pl": "szef",
+    "es": "jefe"
+   },
+   "chez": {
+    "pl": "u",
+    "es": "en casa de"
+   },
+   "devoirs": {
+    "pl": "zadanie domowe",
+    "es": "deberes"
+   },
+   "dit": {
+    "pl": "powiedział",
+    "es": "dijo"
+   },
+   "fait": {
+    "pl": "robi",
+    "es": "hace"
+   },
+   "garçon": {
+    "pl": "chłopiec",
+    "es": "chico"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "malade": {
+    "pl": "chory",
+    "es": "enfermo"
+   },
+   "menti": {
+    "pl": "skłamał",
+    "es": "mintió"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
    "to lie": "en/tts/bbaabbfd73cc.m4a",
    "had lied": "en/tts/30cbba3f8d52.m4a",
-   "lied": "en/tts/53fbb98f98dd.m4a",
    "have lied": "en/tts/cc9d1c013674.m4a",
    "has lied": "en/tts/e87ff8a1a39b.m4a",
    "lie": "en/tts/44a9b2c20816.m4a",
@@ -434,7 +654,20 @@
    "were lying": "en/tts/230c64abeb5f.m4a",
    "am lying": "en/tts/94076891fac4.m4a",
    "are lying": "en/tts/a5e165a06b7e.m4a",
-   "is lying": "en/tts/badb2e9037f1.m4a"
+   "is lying": "en/tts/badb2e9037f1.m4a",
+   "lied": "en/tts/53fbb98f98dd.m4a",
+   "He said that he was ill, but he lied.": "en/tts/130e7c78d78e.m4a",
+   "Her boss said he was at home, but he lied.": "en/tts/16a77e2d6c37.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "ill": "en/tts/e9d6dacd76e8.m4a",
+   "said": "en/tts/094d41662475.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "was": "en/tts/558a123d259a.m4a"
   },
   "es": {
    "mentir": "es/tts/9733c0f4dcc1.m4a",
@@ -450,7 +683,6 @@
    "mentían": "es/tts/f2a2088685b0.m4a",
    "mentí": "es/tts/45d80d9c9846.m4a",
    "mentiste": "es/tts/5b07d872175b.m4a",
-   "mintió": "es/tts/7a2988356ecc.m4a",
    "mentimos": "es/tts/a6ca34d6c310.m4a",
    "mentisteis": "es/tts/47d7cbbd6d42.m4a",
    "mintieron": "es/tts/5fa1d30c381e.m4a",
@@ -502,7 +734,19 @@
    "mintieras": "es/tts/2c2217b2406a.m4a",
    "mintiéramos": "es/tts/5e8878b5dee2.m4a",
    "mintierais": "es/tts/e57f80094d68.m4a",
-   "mintieran": "es/tts/b67d3a195274.m4a"
+   "mintieran": "es/tts/b67d3a195274.m4a",
+   "Su jefe dijo que estaba en casa, pero mintió.": "es/tts/72a7b47dc0e5.m4a",
+   "mintió": "es/tts/7a2988356ecc.m4a",
+   "Dijo que estaba enfermo, pero mintió.": "es/tts/87cddd995c34.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "dijo": "es/tts/86b37d4b2623.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "enfermo": "es/tts/1a8f980f54e7.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a"
   },
   "fr": {
    "mentir": "fr/tts/0d8bd81b9e47.m4a",
@@ -567,7 +811,28 @@
    "ait menti": "fr/tts/319bd32f4b33.m4a",
    "ayons menti": "fr/tts/2c7f14433632.m4a",
    "ayez menti": "fr/tts/32550e543fcd.m4a",
-   "aient menti": "fr/tts/09fbcbc67123.m4a"
+   "aient menti": "fr/tts/09fbcbc67123.m4a",
+   "Son chef a dit qu'il était chez lui, mais il a menti.": "fr/tts/b03c687650d7.m4a",
+   "Mais le garçon a menti, il a dit qu'il avait fait ses devoirs.": "fr/tts/4cb3226226f1.m4a",
+   "devoirs": "fr/tts/460b8c96a109.m4a",
+   "Il a dit qu'il était malade, mais il a menti.": "fr/tts/be0606859afb.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "dit": "fr/tts/df4f83eaebe1.m4a",
+   "fait": "fr/tts/6568ff66dd58.m4a",
+   "garçon": "fr/tts/ef7c13c783a3.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "malade": "fr/tts/c1561c8c221c.m4a",
+   "menti": "fr/tts/52cdf1fd67e7.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wynająłem / wynajęłam (wcześniej)",
-    "wynająłeś / wynajęłaś (wcześniej)",
-    "wynajął / wynajęła (wcześniej)",
-    "wynajęliśmy / wynajęłyśmy (wcześniej)",
-    "wynajęliście / wynajęłyście (wcześniej)",
-    "wynajęli / wynajęły (wcześniej)"
+    "wynająłem / wynajęłam",
+    "wynająłeś / wynajęłaś",
+    "wynajął / wynajęła",
+    "wynajęliśmy / wynajęłyśmy",
+    "wynajęliście / wynajęłyście",
+    "wynajęli / wynajęły"
    ],
    "LIT": [
     "wynająłem / wynajęłam",
@@ -42,12 +42,12 @@
     "wynajęli / wynajęły"
    ],
    "PERF": [
-    "wynająłem / wynajęłam (już)",
-    "wynająłeś / wynajęłaś (już)",
-    "wynajął / wynajęła (już)",
-    "wynajęliśmy / wynajęłyśmy (już)",
-    "wynajęliście / wynajęłyście (już)",
-    "wynajęli / wynajęły (już)"
+    "wynająłem / wynajęłam",
+    "wynająłeś / wynajęłaś",
+    "wynajął / wynajęła",
+    "wynajęliśmy / wynajęłyśmy",
+    "wynajęliście / wynajęłyście",
+    "wynajęli / wynajęły"
    ],
    "PRES": [
     "wynajmuję",
@@ -58,20 +58,20 @@
     "wynajmują"
    ],
    "CONT": [
-    "wynajmuję (teraz)",
-    "wynajmujesz (teraz)",
-    "wynajmuje (teraz)",
-    "wynajmujemy (teraz)",
-    "wynajmujecie (teraz)",
-    "wynajmują (teraz)"
+    "wynajmuję",
+    "wynajmujesz",
+    "wynajmuje",
+    "wynajmujemy",
+    "wynajmujecie",
+    "wynajmują"
    ],
    "NEAR": [
-    "wynajmę (zaraz)",
-    "wynajmiesz (zaraz)",
-    "wynajmie (zaraz)",
-    "wynajmiemy (zaraz)",
-    "wynajmiecie (zaraz)",
-    "wynajmą (zaraz)"
+    "wynajmę",
+    "wynajmiesz",
+    "wynajmie",
+    "wynajmiemy",
+    "wynajmiecie",
+    "wynajmą"
    ],
    "FUT": [
     "wynajmę",
@@ -90,12 +90,12 @@
     "wynajęliby / wynajęłyby"
    ],
    "COND2": [
-    "wynająłbym / wynajęłabym (wtedy)",
-    "wynająłbyś / wynajęłabyś (wtedy)",
-    "wynająłby / wynajęłaby (wtedy)",
-    "wynajęlibyśmy / wynajęłybyśmy (wtedy)",
-    "wynajęlibyście / wynajęłybyście (wtedy)",
-    "wynajęliby / wynajęłyby (wtedy)"
+    "wynająłbym / wynajęłabym",
+    "wynająłbyś / wynajęłabyś",
+    "wynająłby / wynajęłaby",
+    "wynajęlibyśmy / wynajęłybyśmy",
+    "wynajęlibyście / wynajęłybyście",
+    "wynajęliby / wynajęłyby"
    ],
    "SUBJ": [
     "żebym wynajął / wynajęła",
@@ -106,12 +106,12 @@
     "żeby wynajęli / wynajęły"
    ],
    "SUBJ2": [
-    "żebym wynajął / wynajęła (wtedy)",
-    "żebyś wynajął / wynajęła (wtedy)",
-    "żeby wynajął / wynajęła (wtedy)",
-    "żebyśmy wynajęli / wynajęły (wtedy)",
-    "żebyście wynajęli / wynajęły (wtedy)",
-    "żeby wynajęli / wynajęły (wtedy)"
+    "żebym wynajął / wynajęła",
+    "żebyś wynajął / wynajęła",
+    "żeby wynajął / wynajęła",
+    "żebyśmy wynajęli / wynajęły",
+    "żebyście wynajęli / wynajęły",
+    "żeby wynajęli / wynajęły"
    ]
   },
   "en": {
@@ -410,9 +410,55 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Entonces alquila patines y pronto encuentra su felicidad.",
+     "pl": "Wtedy wypożycza łyżwy i wkrótce znajduje swoje szczęście.",
+     "fr": "Alors il loue des patins et trouve vite son bonheur."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "alquila": {
+    "pl": "wypożycza",
+    "fr": "loue"
+   },
+   "encuentra": {
+    "pl": "znajduje",
+    "fr": "trouve"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "felicidad": {
+    "pl": "szczęście",
+    "fr": "bonheur"
+   },
+   "patines": {
+    "pl": "łyżwy",
+    "fr": "patins"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -437,7 +483,6 @@
    "is hiring": "en/tts/ef1bb377576d.m4a"
   },
   "es": {
-   "alquilar": "es/tts/0bd0ec230fee.m4a",
    "había alquilado": "es/tts/776ddc623b2a.m4a",
    "habías alquilado": "es/tts/c37d756e4b4f.m4a",
    "habíamos alquilado": "es/tts/180e76e9e9ed.m4a",
@@ -502,10 +547,18 @@
    "alquilaras": "es/tts/d4a4db2a1fb1.m4a",
    "alquiláramos": "es/tts/2d56e62fffbf.m4a",
    "alquilarais": "es/tts/710449e8b4f1.m4a",
-   "alquilaran": "es/tts/cb4e77a193a9.m4a"
+   "alquilaran": "es/tts/cb4e77a193a9.m4a",
+   "Entonces alquila patines y pronto encuentra su felicidad.": "es/tts/86b73f4203da.m4a",
+   "alquilar": "es/tts/0bd0ec230fee.m4a",
+   "encuentra": "es/tts/7bb29b50928d.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "felicidad": "es/tts/664655a37ae5.m4a",
+   "patines": "es/tts/e909bfbceb96.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
-   "louer": "fr/tts/9d1627a332d0.m4a",
    "avais loué": "fr/tts/b4e17d607610.m4a",
    "avait loué": "fr/tts/c027753c68e4.m4a",
    "avions loué": "fr/tts/633ed03c7c40.m4a",
@@ -566,7 +619,8 @@
    "ait loué": "fr/tts/c44199e84a62.m4a",
    "ayons loué": "fr/tts/956b9d936042.m4a",
    "ayez loué": "fr/tts/7cd89ff4cbec.m4a",
-   "aient loué": "fr/tts/9b5122a199f8.m4a"
+   "aient loué": "fr/tts/9b5122a199f8.m4a",
+   "louer": "fr/tts/9d1627a332d0.m4a"
   }
  }
 }

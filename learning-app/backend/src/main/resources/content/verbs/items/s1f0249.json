@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "obejrzałem / obejrzałam (wcześniej)",
-    "obejrzałeś / obejrzałaś (wcześniej)",
-    "obejrzał / obejrzała (wcześniej)",
-    "obejrzeliśmy / obejrzałyśmy (wcześniej)",
-    "obejrzeliście / obejrzałyście (wcześniej)",
-    "obejrzeli / obejrzały (wcześniej)"
+    "obejrzałem / obejrzałam",
+    "obejrzałeś / obejrzałaś",
+    "obejrzał / obejrzała",
+    "obejrzeliśmy / obejrzałyśmy",
+    "obejrzeliście / obejrzałyście",
+    "obejrzeli / obejrzały"
    ],
    "LIT": [
     "obejrzałem / obejrzałam",
@@ -42,12 +42,12 @@
     "obejrzeli / obejrzały"
    ],
    "PERF": [
-    "obejrzałem / obejrzałam (już)",
-    "obejrzałeś / obejrzałaś (już)",
-    "obejrzał / obejrzała (już)",
-    "obejrzeliśmy / obejrzałyśmy (już)",
-    "obejrzeliście / obejrzałyście (już)",
-    "obejrzeli / obejrzały (już)"
+    "obejrzałem / obejrzałam",
+    "obejrzałeś / obejrzałaś",
+    "obejrzał / obejrzała",
+    "obejrzeliśmy / obejrzałyśmy",
+    "obejrzeliście / obejrzałyście",
+    "obejrzeli / obejrzały"
    ],
    "PRES": [
     "oglądam",
@@ -58,20 +58,20 @@
     "oglądają"
    ],
    "CONT": [
-    "oglądam (teraz)",
-    "oglądasz (teraz)",
-    "ogląda (teraz)",
-    "oglądamy (teraz)",
-    "oglądacie (teraz)",
-    "oglądają (teraz)"
+    "oglądam",
+    "oglądasz",
+    "ogląda",
+    "oglądamy",
+    "oglądacie",
+    "oglądają"
    ],
    "NEAR": [
-    "obejrzę (zaraz)",
-    "obejrzysz (zaraz)",
-    "obejrzy (zaraz)",
-    "obejrzymy (zaraz)",
-    "obejrzycie (zaraz)",
-    "obejrzą (zaraz)"
+    "obejrzę",
+    "obejrzysz",
+    "obejrzy",
+    "obejrzymy",
+    "obejrzycie",
+    "obejrzą"
    ],
    "FUT": [
     "obejrzę",
@@ -90,12 +90,12 @@
     "obejrzeliby / obejrzałyby"
    ],
    "COND2": [
-    "obejrzałbym / obejrzałabym (wtedy)",
-    "obejrzałbyś / obejrzałabyś (wtedy)",
-    "obejrzałby / obejrzałaby (wtedy)",
-    "obejrzelibyśmy / obejrzałybyśmy (wtedy)",
-    "obejrzelibyście / obejrzałybyście (wtedy)",
-    "obejrzeliby / obejrzałyby (wtedy)"
+    "obejrzałbym / obejrzałabym",
+    "obejrzałbyś / obejrzałabyś",
+    "obejrzałby / obejrzałaby",
+    "obejrzelibyśmy / obejrzałybyśmy",
+    "obejrzelibyście / obejrzałybyście",
+    "obejrzeliby / obejrzałyby"
    ],
    "SUBJ": [
     "żebym obejrzał / obejrzała",
@@ -106,12 +106,12 @@
     "żeby obejrzeli / obejrzały"
    ],
    "SUBJ2": [
-    "żebym obejrzał / obejrzała (wtedy)",
-    "żebyś obejrzał / obejrzała (wtedy)",
-    "żeby obejrzał / obejrzała (wtedy)",
-    "żebyśmy obejrzeli / obejrzały (wtedy)",
-    "żebyście obejrzeli / obejrzały (wtedy)",
-    "żeby obejrzeli / obejrzały (wtedy)"
+    "żebym obejrzał / obejrzała",
+    "żebyś obejrzał / obejrzała",
+    "żeby obejrzał / obejrzała",
+    "żebyśmy obejrzeli / obejrzały",
+    "żebyście obejrzeli / obejrzały",
+    "żeby obejrzeli / obejrzały"
    ]
   },
   "en": {
@@ -410,16 +410,776 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Although she lived nearby, she had never really watched the birds there.",
+     "pl": "Choć mieszkała niedaleko, nigdy naprawdę nie przyglądała się tam ptakom.",
+     "es": "Aunque vivía cerca, nunca había observado de verdad las aves de allí.",
+     "fr": "Même si elle habitait tout près, elle n'avait jamais vraiment observé les oiseaux."
+    }
+   ],
+   "PERF": [
+    {
+     "en": "My friend has watched two films.",
+     "pl": "Moja przyjaciółka obejrzała dwa filmy.",
+     "es": "Mi amiga ha visto dos películas.",
+     "fr": "Mon amie a vu deux films."
+    }
+   ],
+   "IMPF": [
+    {
+     "en": "Someone took the prize money while everybody was watching the final.",
+     "pl": "Ktoś zabrał pieniądze z nagrody, kiedy wszyscy oglądali finał.",
+     "es": "Alguien se llevó el dinero del premio cuando todos estaban mirando la final.",
+     "fr": "Quelqu'un a pris l'argent du prix pendant que tout le monde regardait la finale."
+    },
+    {
+     "en": "The dude from the third floor was watching the scene from his window.",
+     "pl": "Typ z trzeciego piętra obserwował scenę ze swojego okna.",
+     "es": "El tío del tercer piso observaba la escena desde su ventana.",
+     "fr": "Le mec du troisième étage observait la scène depuis sa fenêtre."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "From the window, they watched a beautiful green landscape.",
+     "pl": "Z okna oglądali piękny zielony krajobraz.",
+     "es": "Desde la ventana, vieron un paisaje verde muy bonito.",
+     "fr": "Par la fenêtre, ils ont regardé un beau paysage vert."
+    },
+    {
+     "en": "One evening, they watched eagles glide above the tall acacia trees.",
+     "pl": "Pewnego wieczoru obserwowali, jak orły szybują nad wysokimi akacjami.",
+     "es": "Una tarde, observaron el planeo de las águilas sobre los altos árboles de acacia.",
+     "fr": "Un soir, ils admiraient le plané des aigles au-dessus des grands acacias."
+    },
+    {
+     "en": "There, under the stars, they watched a huge turtle slowly lay her eggs.",
+     "pl": "Tam, pod gwiazdami, obserwowali, jak ogromny żółw powoli znosi jaja.",
+     "es": "Allí, bajo las estrellas, vieron cómo una tortuga enorme ponía sus huevos lentamente.",
+     "fr": "Là, sous les étoiles, ils ont regardé une énorme tortue qui pondait lentement ses œufs."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "He watches soccer and eats a banana.",
+     "pl": "Ogląda piłkę nożną i je banana.",
+     "es": "Él mira el fútbol y come un plátano.",
+     "fr": "Il regarde le football et mange une banane."
+    },
+    {
+     "en": "In the evening Paula watches a movie.",
+     "pl": "Wieczorem Paula ogląda film.",
+     "es": "Por la noche Paula mira una película.",
+     "fr": "Le soir, Paula regarde un film."
+    },
+    {
+     "en": "In the evening, he watches the birds.",
+     "pl": "Wieczorem patrzy na ptaki.",
+     "es": "Por la noche mira los pájaros.",
+     "fr": "Le soir, il regarde les oiseaux."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "En casa, Rosa miró la pantalla del ordenador con enfado.",
+     "pl": "W domu Rosa gniewnie spojrzała na ekran komputera.",
+     "fr": "À la maison, Rosa a regardé l'écran de l'ordinateur avec colère."
+    },
+    {
+     "es": "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida.",
+     "pl": "Daniel uwolnił ją bardzo ostrożnie, a koza spojrzała na niego z wdzięcznością.",
+     "fr": "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude."
+    },
+    {
+     "es": "Miró a su alrededor y vio a un hombre informal que lo observaba con calma.",
+     "pl": "Rozglądnął się i zauważył swobodnie ubranego mężczyznę, który spokojnie go obserwował.",
+     "fr": "Il a regardé autour de lui et a aperçu un homme décontracté qui l'observait calmement."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Ella mira los lirios blancos.",
+     "pl": "Patrzy na białe lilie.",
+     "fr": "Elle regarde les lis blancs."
+    },
+    {
+     "es": "Por la noche mira los pájaros.",
+     "pl": "Wieczorem patrzy na ptaki.",
+     "fr": "Le soir, il regarde les oiseaux."
+    },
+    {
+     "es": "La mujer entra y mira el tambor.",
+     "pl": "Kobieta wchodzi i patrzy na bęben.",
+     "fr": "La femme entre et regarde le tambour."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude.",
+     "pl": "Daniel uwolnił ją bardzo ostrożnie, a koza spojrzała na niego z wdzięcznością.",
+     "es": "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Il a regardé aussi dans son sac.",
+     "pl": "Zajrzał też do torby.",
+     "es": "También miró en su bolso."
+    },
+    {
+     "fr": "Par la fenêtre, ils ont regardé un beau paysage vert.",
+     "pl": "Z okna oglądali piękny zielony krajobraz.",
+     "es": "Desde la ventana, vieron un paisaje verde muy bonito."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle regarde les lis blancs.",
+     "pl": "Patrzy na białe lilie.",
+     "es": "Ella mira los lirios blancos."
+    },
+    {
+     "fr": "Le soir, Paula regarde un film.",
+     "pl": "Wieczorem Paula ogląda film.",
+     "es": "Por la noche Paula mira una película."
+    },
+    {
+     "fr": "Le soir, il regarde les oiseaux.",
+     "pl": "Wieczorem patrzy na ptaki.",
+     "es": "Por la noche, mira los pájaros."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "above": {
+    "pl": "nad",
+    "es": "sobre",
+    "fr": "au-dessus de"
+   },
+   "acacia": {
+    "pl": "akacjami",
+    "es": "acacia",
+    "fr": "acacias"
+   },
+   "although": {
+    "pl": "chociaż",
+    "es": "aunque",
+    "fr": "bien que"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "banana": {
+    "pl": "banan",
+    "es": "plátano",
+    "fr": "banane"
+   },
+   "beautiful": {
+    "pl": "piękny",
+    "es": "bonito",
+    "fr": "beau"
+   },
+   "birds": {
+    "pl": "ptaki",
+    "es": "pájaros",
+    "fr": "oiseaux"
+   },
+   "dude": {
+    "pl": "typ",
+    "es": "el tío (tipo)",
+    "fr": "mec"
+   },
+   "eagles": {
+    "pl": "orły",
+    "es": "águilas",
+    "fr": "aigles"
+   },
+   "eats": {
+    "pl": "je",
+    "es": "come",
+    "fr": "mange"
+   },
+   "eggs": {
+    "pl": "jajka",
+    "es": "huevos",
+    "fr": "œufs"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
+   },
+   "everybody": {
+    "pl": "wszyscy",
+    "es": "todos",
+    "fr": "tout le monde"
+   },
+   "films": {
+    "pl": "filmy",
+    "es": "películas",
+    "fr": "films"
+   },
+   "final": {
+    "pl": "końcowy",
+    "es": "final",
+    "fr": "final"
+   },
+   "floor": {
+    "pl": "piętro",
+    "es": "piso",
+    "fr": "étage"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "glide": {
+    "pl": "szybować",
+    "es": "planear, deslizarse por el aire",
+    "fr": "planer"
+   },
+   "green": {
+    "pl": "zielony",
+    "es": "verde",
+    "fr": "vert"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "huge": {
+    "pl": "ogromny",
+    "es": "enorme",
+    "fr": "énorme"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "landscape": {
+    "pl": "krajobraz",
+    "es": "paisaje",
+    "fr": "paysage"
+   },
+   "lay": {
+    "pl": "znosi (jaja)",
+    "es": "ponía (huevos)",
+    "fr": "pondait"
+   },
+   "lived": {
+    "pl": "mieszkał",
+    "es": "vivía",
+    "fr": "vivait"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   },
+   "movie": {
+    "pl": "film",
+    "es": "película",
+    "fr": "film"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "nearby": {
+    "pl": "niedaleko",
+    "es": "cerca",
+    "fr": "tout près, à proximité"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "paula": {
+    "pl": "Paula (imię)",
+    "es": "Paula (nombre)",
+    "fr": "Paula (prénom)"
+   },
+   "prize": {
+    "pl": "nagroda",
+    "es": "premio",
+    "fr": "prix"
+   },
+   "really": {
+    "pl": "naprawdę",
+    "es": "realmente",
+    "fr": "vraiment"
+   },
+   "scene": {
+    "pl": "scena",
+    "es": "escena",
+    "fr": "scène"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "soccer": {
+    "pl": "piłka nożna",
+    "es": "fútbol",
+    "fr": "football"
+   },
+   "someone": {
+    "pl": "ktoś",
+    "es": "alguien",
+    "fr": "quelqu'un"
+   },
+   "stars": {
+    "pl": "gwiazdy",
+    "es": "estrellas",
+    "fr": "étoiles"
+   },
+   "tall": {
+    "pl": "wysoka",
+    "es": "alto",
+    "fr": "grands"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "third": {
+    "pl": "trzeci",
+    "es": "tercer",
+    "fr": "troisième"
+   },
+   "took": {
+    "pl": "wziął",
+    "es": "tomó",
+    "fr": "a pris"
+   },
+   "trees": {
+    "pl": "drzewa",
+    "es": "árboles",
+    "fr": "arbres"
+   },
+   "turtle": {
+    "pl": "żółw",
+    "es": "tortuga",
+    "fr": "tortue"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "under": {
+    "pl": "pod",
+    "es": "bajo",
+    "fr": "sous"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "watched": {
+    "pl": "przyglądała się",
+    "es": "observaba",
+    "fr": "observait"
+   },
+   "watches": {
+    "pl": "ogląda",
+    "es": "mira",
+    "fr": "regarde"
+   },
+   "watching": {
+    "pl": "obserwowała (was watching)",
+    "es": "observaba",
+    "fr": "observait"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "agradecida": {
+    "pl": "wdzięczna",
+    "fr": "reconnaissante"
+   },
+   "alrededor": {
+    "pl": "wokół",
+    "fr": "autour"
+   },
+   "blancos": {
+    "pl": "białe",
+    "fr": "blancs"
+   },
+   "cabra": {
+    "pl": "kozica",
+    "fr": "chèvre"
+   },
+   "calma": {
+    "pl": "spokój",
+    "fr": "calme"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuidado": {
+    "pl": "ostrożnością",
+    "fr": "soin"
+   },
+   "daniel": {
+    "pl": "Daniel (imię)",
+    "fr": "Daniel (prénom)"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "enfado": {
+    "pl": "gniew",
+    "fr": "colère"
+   },
+   "entra": {
+    "pl": "wchodzi",
+    "fr": "entre"
+   },
+   "hombre": {
+    "pl": "mężczyzna",
+    "fr": "homme"
+   },
+   "informal": {
+    "pl": "nieformalny (swobodnie ubrany)",
+    "fr": "décontracté"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "liberó": {
+    "pl": "uwolnił",
+    "fr": "a libéré"
+   },
+   "lirios": {
+    "pl": "lilie",
+    "fr": "lis"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mira": {
+    "pl": "patrzy",
+    "fr": "regarde"
+   },
+   "miró": {
+    "pl": "spojrzał",
+    "fr": "regarda"
+   },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
+   "mujer": {
+    "pl": "kobieta",
+    "fr": "femme"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "observaba": {
+    "pl": "obserwował",
+    "fr": "observait"
+   },
+   "ordenador": {
+    "pl": "komputer",
+    "fr": "ordinateur"
+   },
+   "pantalla": {
+    "pl": "ekran",
+    "fr": "écran"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "pájaros": {
+    "pl": "ptaki",
+    "fr": "oiseaux"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "rosa": {
+    "pl": "Rosa (imię)",
+    "fr": "Rosa (prénom)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tambor": {
+    "pl": "bęben",
+    "fr": "tambour"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "vio": {
+    "pl": "zobaczył",
+    "fr": "a vu"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aussi": {
+    "pl": "też",
+    "es": "también"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "beau": {
+    "pl": "piękny",
+    "es": "bonito"
+   },
+   "blancs": {
+    "pl": "białe",
+    "es": "blancos"
+   },
+   "chèvre": {
+    "pl": "kozica",
+    "es": "cabra"
+   },
+   "daniel": {
+    "pl": "Daniel (imię)",
+    "es": "Daniel (nombre)"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fenêtre": {
+    "pl": "okno",
+    "es": "ventana"
+   },
+   "film": {
+    "pl": "film",
+    "es": "película"
+   },
+   "gratitude": {
+    "pl": "wdzięczność",
+    "es": "gratitud"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "libéra": {
+    "pl": "uwolnił",
+    "es": "liberó"
+   },
+   "lis": {
+    "pl": "lilie",
+    "es": "lirios"
+   },
+   "oiseaux": {
+    "pl": "ptaki",
+    "es": "pájaros"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "par": {
+    "pl": "przez",
+    "es": "por"
+   },
+   "paula": {
+    "pl": "Paula (imię)",
+    "es": "Paula (nombre)"
+   },
+   "paysage": {
+    "pl": "krajobraz",
+    "es": "paisaje"
+   },
+   "regarda": {
+    "pl": "spojrzał",
+    "es": "miró"
+   },
+   "regarde": {
+    "pl": "patrzy na",
+    "es": "mira"
+   },
+   "regardé": {
+    "pl": "rozglądnął się",
+    "es": "observado (regarder)"
+   },
+   "sac": {
+    "pl": "torba",
+    "es": "bolsa"
+   },
+   "soigneusement": {
+    "pl": "starannie",
+    "es": "cuidadosamente"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "vert": {
+    "pl": "zielony",
+    "es": "verde"
+   }
+  }
  },
  "audio": {
   "en": {
    "to watch": "en/tts/4cde5312b90f.m4a",
    "had watched": "en/tts/365810c74cd8.m4a",
-   "watched": "en/tts/fd864c760b59.m4a",
    "have watched": "en/tts/262fbff5c8f5.m4a",
    "has watched": "en/tts/b4744a265699.m4a",
    "watch": "en/tts/78361181d2d8.m4a",
@@ -434,7 +1194,78 @@
    "were watching": "en/tts/6966974bd2be.m4a",
    "am watching": "en/tts/a9ded3b0b9c0.m4a",
    "are watching": "en/tts/e791e6cfd53d.m4a",
-   "is watching": "en/tts/af3b7603c489.m4a"
+   "is watching": "en/tts/af3b7603c489.m4a",
+   "My friend has watched two films.": "en/tts/25dec4fa4637.m4a",
+   "Someone took the prize money while everybody was watching the final.": "en/tts/7d3a80c8d34a.m4a",
+   "The dude from the third floor was watching the scene from his window.": "en/tts/d3e1673b42b7.m4a",
+   "From the window, they watched a beautiful green landscape.": "en/tts/cfad779fdee2.m4a",
+   "One evening, they watched eagles glide above the tall acacia trees.": "en/tts/887191841920.m4a",
+   "There, under the stars, they watched a huge turtle slowly lay her eggs.": "en/tts/3d7031acff96.m4a",
+   "He watches soccer and eats a banana.": "en/tts/0af6014f28ea.m4a",
+   "In the evening Paula watches a movie.": "en/tts/659638427349.m4a",
+   "In the evening, he watches the birds.": "en/tts/2d4c3708557a.m4a",
+   "above": "en/tts/0bbf1530e3ec.m4a",
+   "acacia": "en/tts/a0fda33a0d37.m4a",
+   "banana": "en/tts/2260ce320455.m4a",
+   "beautiful": "en/tts/7e9267944595.m4a",
+   "dude": "en/tts/c0167b659e37.m4a",
+   "eagles": "en/tts/6c47858f51a2.m4a",
+   "eats": "en/tts/d0ed5cd9c942.m4a",
+   "eggs": "en/tts/3278660030e8.m4a",
+   "everybody": "en/tts/6d5bdb327b16.m4a",
+   "films": "en/tts/a1244986fbe2.m4a",
+   "final": "en/tts/c0588964bd0a.m4a",
+   "floor": "en/tts/482924144a10.m4a",
+   "glide": "en/tts/82137cec4bfe.m4a",
+   "green": "en/tts/b0d61d051ddd.m4a",
+   "landscape": "en/tts/7491c7ef34ca.m4a",
+   "lay": "en/tts/8fcc6d04dd97.m4a",
+   "movie": "en/tts/c9f2fd13ef7d.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "paula": "en/tts/d7eb27d0097d.m4a",
+   "prize": "en/tts/4ff1b31c8505.m4a",
+   "scene": "en/tts/444cdb56d05b.m4a",
+   "soccer": "en/tts/fe763a740c22.m4a",
+   "tall": "en/tts/276c257070ae.m4a",
+   "third": "en/tts/a88d06eb2296.m4a",
+   "trees": "en/tts/62a09054dc52.m4a",
+   "turtle": "en/tts/cb463540e26d.m4a",
+   "watching": "en/tts/bdbff27fc55a.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a",
+   "watched": "en/tts/fd864c760b59.m4a",
+   "Although she lived nearby, she had never really watched the birds there.": "en/tts/9a8471142c68.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "although": "en/tts/f532ec7a563c.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "birds": "en/tts/4c19c21703b9.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "friend": "en/tts/9f910d787bd4.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "huge": "en/tts/4b1bcd6b7392.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "lived": "en/tts/c1df3b319d41.m4a",
+   "money": "en/tts/903cf8866804.m4a",
+   "nearby": "en/tts/d82230d2932f.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "really": "en/tts/0530010cb0c3.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "slowly": "en/tts/958c8f9a043c.m4a",
+   "someone": "en/tts/c66ddd921bff.m4a",
+   "stars": "en/tts/75245a7781b1.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "took": "en/tts/9e6aa5d43b20.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "under": "en/tts/3fd998778109.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "window": "en/tts/40a8346d19c8.m4a"
   },
   "es": {
    "mirar": "es/tts/e544d1f27c26.m4a",
@@ -462,7 +1293,6 @@
    "han mirado": "es/tts/d12745a77b32.m4a",
    "miro": "es/tts/929a7b2ff084.m4a",
    "miras": "es/tts/f84010a15429.m4a",
-   "mira": "es/tts/73e08cbaecb3.m4a",
    "miráis": "es/tts/3bbe1b7bff37.m4a",
    "miran": "es/tts/96a30761fff3.m4a",
    "estoy mirando": "es/tts/3c93eac16215.m4a",
@@ -502,7 +1332,52 @@
    "miraras": "es/tts/aec86f1002d0.m4a",
    "miráramos": "es/tts/a2b6d0f4ec24.m4a",
    "mirarais": "es/tts/a828503c3ddd.m4a",
-   "miraran": "es/tts/337542ed3ee2.m4a"
+   "miraran": "es/tts/337542ed3ee2.m4a",
+   "En casa, Rosa miró la pantalla del ordenador con enfado.": "es/tts/44da43917999.m4a",
+   "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida.": "es/tts/86c4300bdd24.m4a",
+   "Miró a su alrededor y vio a un hombre informal que lo observaba con calma.": "es/tts/194782f6ac7b.m4a",
+   "Ella mira los lirios blancos.": "es/tts/a028d1f3604d.m4a",
+   "Por la noche mira los pájaros.": "es/tts/a3e31a8d7edb.m4a",
+   "La mujer entra y mira el tambor.": "es/tts/27ec4d6e5033.m4a",
+   "agradecida": "es/tts/4bb1a3710162.m4a",
+   "alrededor": "es/tts/ae716e3731f6.m4a",
+   "blancos": "es/tts/79240e287d2b.m4a",
+   "cabra": "es/tts/d5a12c60c759.m4a",
+   "daniel": "es/tts/cc765c514252.m4a",
+   "enfado": "es/tts/eaf913a7af08.m4a",
+   "entra": "es/tts/004424686b08.m4a",
+   "informal": "es/tts/7525187bc51d.m4a",
+   "liberó": "es/tts/c654b98adc0d.m4a",
+   "lirios": "es/tts/dfb583cc4d9a.m4a",
+   "mujer": "es/tts/17a8a9844fd3.m4a",
+   "observaba": "es/tts/156f809ac1f8.m4a",
+   "ordenador": "es/tts/b6426e5d5b9c.m4a",
+   "pantalla": "es/tts/59c263595e6c.m4a",
+   "mira": "es/tts/73e08cbaecb3.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "calma": "es/tts/64dda8d00a62.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuidado": "es/tts/d9e52b102a5f.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "hombre": "es/tts/d2b561747d3b.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "pájaros": "es/tts/b6d10f5b2ba6.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "rosa": "es/tts/e5ba9b494251.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tambor": "es/tts/a64b4f46635f.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "vio": "es/tts/2362b98a7dbc.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "regarder": "fr/tts/98ce70c44cf0.m4a",
@@ -528,7 +1403,6 @@
    "avons regardé": "fr/tts/bc9cdea2d0e3.m4a",
    "avez regardé": "fr/tts/ef794d2a6ac7.m4a",
    "ont regardé": "fr/tts/6491a1e8933a.m4a",
-   "regarde": "fr/tts/5a4619c29bcf.m4a",
    "regardes": "fr/tts/bfbf5467beb5.m4a",
    "regardons": "fr/tts/73439ed756ba.m4a",
    "regardez": "fr/tts/de2b1565972e.m4a",
@@ -566,7 +1440,47 @@
    "ait regardé": "fr/tts/cb9bab53aee9.m4a",
    "ayons regardé": "fr/tts/9f135823c252.m4a",
    "ayez regardé": "fr/tts/82c3a083ad27.m4a",
-   "aient regardé": "fr/tts/07df10d9e3d8.m4a"
+   "aient regardé": "fr/tts/07df10d9e3d8.m4a",
+   "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude.": "fr/tts/ad1915f86a4c.m4a",
+   "Il a regardé aussi dans son sac.": "fr/tts/89ce12b5ae39.m4a",
+   "Par la fenêtre, ils ont regardé un beau paysage vert.": "fr/tts/b4825c2dc9c0.m4a",
+   "Elle regarde les lis blancs.": "fr/tts/88b0c1c4840e.m4a",
+   "Le soir, Paula regarde un film.": "fr/tts/4e31ca694e54.m4a",
+   "Le soir, il regarde les oiseaux.": "fr/tts/2fee075852da.m4a",
+   "blancs": "fr/tts/54c81edc5e1b.m4a",
+   "chèvre": "fr/tts/e6bdeed10d0b.m4a",
+   "daniel": "fr/tts/e887bc90d862.m4a",
+   "gratitude": "fr/tts/904851f2b41a.m4a",
+   "libéra": "fr/tts/fccf3436fcff.m4a",
+   "lis": "fr/tts/1d7efe18e299.m4a",
+   "paula": "fr/tts/dc5199aec666.m4a",
+   "paysage": "fr/tts/0df7a9d1b824.m4a",
+   "regardé": "fr/tts/d8ebe8ac1183.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "vert": "fr/tts/cf63b13bdf9b.m4a",
+   "regarde": "fr/tts/5a4619c29bcf.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aussi": "fr/tts/a46f0dc9b117.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "beau": "fr/tts/b7fc2f3274f1.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fenêtre": "fr/tts/a01bc79b8aee.m4a",
+   "film": "fr/tts/66efb496bc04.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "oiseaux": "fr/tts/9b2f9fd26e73.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "par": "fr/tts/654b07c9444f.m4a",
+   "soigneusement": "fr/tts/d77b276bbf95.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

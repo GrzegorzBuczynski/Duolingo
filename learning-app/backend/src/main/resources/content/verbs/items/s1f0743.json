@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wziąłem / wzięłam ślub (wcześniej)",
-    "wziąłeś / wzięłaś ślub (wcześniej)",
-    "wziął / wzięła ślub (wcześniej)",
-    "wzięliśmy / wzięłyśmy ślub (wcześniej)",
-    "wzięliście / wzięłyście ślub (wcześniej)",
-    "wzięli / wzięły ślub (wcześniej)"
+    "wziąłem / wzięłam ślub",
+    "wziąłeś / wzięłaś ślub",
+    "wziął / wzięła ślub",
+    "wzięliśmy / wzięłyśmy ślub",
+    "wzięliście / wzięłyście ślub",
+    "wzięli / wzięły ślub"
    ],
    "LIT": [
     "wziąłem / wzięłam ślub",
@@ -42,12 +42,12 @@
     "wzięli / wzięły ślub"
    ],
    "PERF": [
-    "wziąłem / wzięłam ślub (już)",
-    "wziąłeś / wzięłaś ślub (już)",
-    "wziął / wzięła ślub (już)",
-    "wzięliśmy / wzięłyśmy ślub (już)",
-    "wzięliście / wzięłyście ślub (już)",
-    "wzięli / wzięły ślub (już)"
+    "wziąłem / wzięłam ślub",
+    "wziąłeś / wzięłaś ślub",
+    "wziął / wzięła ślub",
+    "wzięliśmy / wzięłyśmy ślub",
+    "wzięliście / wzięłyście ślub",
+    "wzięli / wzięły ślub"
    ],
    "PRES": [
     "biorę ślub",
@@ -58,20 +58,20 @@
     "biorą ślub"
    ],
    "CONT": [
-    "biorę ślub (teraz)",
-    "bierzesz ślub (teraz)",
-    "bierze ślub (teraz)",
-    "bierzemy ślub (teraz)",
-    "bierzecie ślub (teraz)",
-    "biorą ślub (teraz)"
+    "biorę ślub",
+    "bierzesz ślub",
+    "bierze ślub",
+    "bierzemy ślub",
+    "bierzecie ślub",
+    "biorą ślub"
    ],
    "NEAR": [
-    "wezmę ślub (zaraz)",
-    "weźmiesz ślub (zaraz)",
-    "weźmie ślub (zaraz)",
-    "weźmiemy ślub (zaraz)",
-    "weźmiecie ślub (zaraz)",
-    "wezmą ślub (zaraz)"
+    "wezmę ślub",
+    "weźmiesz ślub",
+    "weźmie ślub",
+    "weźmiemy ślub",
+    "weźmiecie ślub",
+    "wezmą ślub"
    ],
    "FUT": [
     "wezmę ślub",
@@ -90,12 +90,12 @@
     "wzięliby / wzięłyby ślub"
    ],
    "COND2": [
-    "wziąłbym / wzięłabym ślub (wtedy)",
-    "wziąłbyś / wzięłabyś ślub (wtedy)",
-    "wziąłby / wzięłaby ślub (wtedy)",
-    "wzięlibyśmy / wzięłybyśmy ślub (wtedy)",
-    "wzięlibyście / wzięłybyście ślub (wtedy)",
-    "wzięliby / wzięłyby ślub (wtedy)"
+    "wziąłbym / wzięłabym ślub",
+    "wziąłbyś / wzięłabyś ślub",
+    "wziąłby / wzięłaby ślub",
+    "wzięlibyśmy / wzięłybyśmy ślub",
+    "wzięlibyście / wzięłybyście ślub",
+    "wzięliby / wzięłyby ślub"
    ],
    "SUBJ": [
     "żebym wziął / wzięła ślub",
@@ -106,12 +106,12 @@
     "żeby wzięli / wzięły ślub"
    ],
    "SUBJ2": [
-    "żebym wziął / wzięła ślub (wtedy)",
-    "żebyś wziął / wzięła ślub (wtedy)",
-    "żeby wziął / wzięła ślub (wtedy)",
-    "żebyśmy wzięli / wzięły ślub (wtedy)",
-    "żebyście wzięli / wzięły ślub (wtedy)",
-    "żeby wzięli / wzięły ślub (wtedy)"
+    "żebym wziął / wzięła ślub",
+    "żebyś wziął / wzięła ślub",
+    "żeby wziął / wzięła ślub",
+    "żebyśmy wzięli / wzięły ślub",
+    "żebyście wzięli / wzięły ślub",
+    "żeby wzięli / wzięły ślub"
    ]
   },
   "en": {
@@ -410,10 +410,195 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "NEAR": [
+    {
+     "es": "Rosa va a casarse con Diego, pero él vive en el extranjero.",
+     "pl": "Rosa wyjdzie za mąż za Diego, ale on mieszka za granicą.",
+     "fr": "Rosa va se marier avec Diego, mais il vit à l'étranger."
+    },
+    {
+     "es": "Théo aprende francés porque su hermana va a casarse en París.",
+     "pl": "Théo uczy się francuskiego, ponieważ jego siostra zamierza wyjść za mąż w Paryżu.",
+     "fr": "Théo apprend le français car sa sœur va se marier à Paris."
+    }
+   ]
+  },
+  "fr": {
+   "NEAR": [
+    {
+     "fr": "Rosa va se marier avec Diego, mais il vit à l'étranger.",
+     "pl": "Rosa wyjdzie za mąż za Diego, ale on mieszka za granicą.",
+     "es": "Rosa va a casarse con Diego, pero él vive en el extranjero."
+    },
+    {
+     "fr": "Théo apprend le français car sa sœur va se marier à Paris.",
+     "pl": "Théo uczy się francuskiego, ponieważ jego siostra zamierza wyjść za mąż w Paryżu.",
+     "es": "Théo aprende francés porque su hermana va a casarse en París."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "aprende": {
+    "pl": "uczy się",
+    "fr": "apprend"
+   },
+   "casarse": {
+    "pl": "wyjść za mąż",
+    "fr": "se marier"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "diego": {
+    "pl": "Diego (imię)",
+    "fr": "Diego (prénom)"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "extranjero": {
+    "pl": "zagranicą (en el extranjero)",
+    "fr": "étranger"
+   },
+   "francés": {
+    "pl": "francuski",
+    "fr": "le français"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
+   },
+   "parís": {
+    "pl": "Paryż (miasto)",
+    "fr": "Paris (ville)"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "rosa": {
+    "pl": "Rosa (imię)",
+    "fr": "Rosa (prénom)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "théo": {
+    "pl": "Théo (imię)",
+    "fr": "Théo (prénom)"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
+   },
+   "vive": {
+    "pl": "mieszka",
+    "fr": "habite"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "apprend": {
+    "pl": "uczy się",
+    "es": "aprende"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "car": {
+    "pl": "ponieważ",
+    "es": "porque"
+   },
+   "diego": {
+    "pl": "Diego (imię)",
+    "es": "Diego (nombre)"
+   },
+   "français": {
+    "pl": "francuski (język)",
+    "es": "francés (idioma)"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'étranger": {
+    "pl": "l'étranger – zagranica",
+    "es": "l'étranger – el extranjero"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "marier": {
+    "pl": "se marier – wychodzić za mąż",
+    "es": "se marier – casarse"
+   },
+   "paris": {
+    "pl": "Paryż (miasto)",
+    "es": "París (ciudad)"
+   },
+   "rosa": {
+    "pl": "Rosa (imię)",
+    "es": "Rosa (nombre)"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
+   "théo": {
+    "pl": "Théo (imię)",
+    "es": "Théo (nombre)"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "vit": {
+    "pl": "mieszka, żyje",
+    "es": "vive"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -508,7 +693,27 @@
    "se casara": "es/tts/83c97713324b.m4a",
    "nos casáramos": "es/tts/92f31fe7f473.m4a",
    "os casarais": "es/tts/39032713d5c2.m4a",
-   "se casaran": "es/tts/a888d5273220.m4a"
+   "se casaran": "es/tts/a888d5273220.m4a",
+   "Rosa va a casarse con Diego, pero él vive en el extranjero.": "es/tts/d0f5ef5a6b22.m4a",
+   "Théo aprende francés porque su hermana va a casarse en París.": "es/tts/7ab02d229621.m4a",
+   "extranjero": "es/tts/9db6fb63da53.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "aprende": "es/tts/5ae9fa0c5a92.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "diego": "es/tts/abeee62e7579.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "francés": "es/tts/eade1979be53.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
+   "parís": "es/tts/6fd042461a9b.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "rosa": "es/tts/e5ba9b494251.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "théo": "es/tts/51fa66cbc8c1.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "vive": "es/tts/06978c9c8c86.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "se marier": "fr/tts/3ac2d935515c.m4a",
@@ -577,7 +782,28 @@
    "se soit marié(e)": "fr/tts/f89d7e2088bd.m4a",
    "nous soyons marié(e)s": "fr/tts/16861668771a.m4a",
    "vous soyez marié(e)(s)": "fr/tts/a49db08a6b82.m4a",
-   "se soient marié(e)s": "fr/tts/0508fa73b148.m4a"
+   "se soient marié(e)s": "fr/tts/0508fa73b148.m4a",
+   "Rosa va se marier avec Diego, mais il vit à l'étranger.": "fr/tts/d1aac527406a.m4a",
+   "Théo apprend le français car sa sœur va se marier à Paris.": "fr/tts/c0ee5c770f41.m4a",
+   "marier": "fr/tts/f49c49ee069a.m4a",
+   "apprend": "fr/tts/6da810273196.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "car": "fr/tts/f54f191431f7.m4a",
+   "diego": "fr/tts/e6981071b865.m4a",
+   "français": "fr/tts/48d140297e3f.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "l'étranger": "fr/tts/603e50fad4ff.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "paris": "fr/tts/b3651ad344c7.m4a",
+   "rosa": "fr/tts/8150c148e23d.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "théo": "fr/tts/b1d216629633.m4a",
+   "va": "fr/tts/e869473c73e3.m4a",
+   "vit": "fr/tts/a7685d25e5a7.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dostarczyłem / dostarczyłam (wcześniej)",
-    "dostarczyłeś / dostarczyłaś (wcześniej)",
-    "dostarczył / dostarczyła (wcześniej)",
-    "dostarczyliśmy / dostarczyłyśmy (wcześniej)",
-    "dostarczyliście / dostarczyłyście (wcześniej)",
-    "dostarczyli / dostarczyły (wcześniej)"
+    "dostarczyłem / dostarczyłam",
+    "dostarczyłeś / dostarczyłaś",
+    "dostarczył / dostarczyła",
+    "dostarczyliśmy / dostarczyłyśmy",
+    "dostarczyliście / dostarczyłyście",
+    "dostarczyli / dostarczyły"
    ],
    "LIT": [
     "dostarczyłem / dostarczyłam",
@@ -42,12 +42,12 @@
     "dostarczyli / dostarczyły"
    ],
    "PERF": [
-    "dostarczyłem / dostarczyłam (już)",
-    "dostarczyłeś / dostarczyłaś (już)",
-    "dostarczył / dostarczyła (już)",
-    "dostarczyliśmy / dostarczyłyśmy (już)",
-    "dostarczyliście / dostarczyłyście (już)",
-    "dostarczyli / dostarczyły (już)"
+    "dostarczyłem / dostarczyłam",
+    "dostarczyłeś / dostarczyłaś",
+    "dostarczył / dostarczyła",
+    "dostarczyliśmy / dostarczyłyśmy",
+    "dostarczyliście / dostarczyłyście",
+    "dostarczyli / dostarczyły"
    ],
    "PRES": [
     "dostarczam",
@@ -58,20 +58,20 @@
     "dostarczają"
    ],
    "CONT": [
-    "dostarczam (teraz)",
-    "dostarczasz (teraz)",
-    "dostarcza (teraz)",
-    "dostarczamy (teraz)",
-    "dostarczacie (teraz)",
-    "dostarczają (teraz)"
+    "dostarczam",
+    "dostarczasz",
+    "dostarcza",
+    "dostarczamy",
+    "dostarczacie",
+    "dostarczają"
    ],
    "NEAR": [
-    "dostarczę (zaraz)",
-    "dostarczysz (zaraz)",
-    "dostarczy (zaraz)",
-    "dostarczymy (zaraz)",
-    "dostarczycie (zaraz)",
-    "dostarczą (zaraz)"
+    "dostarczę",
+    "dostarczysz",
+    "dostarczy",
+    "dostarczymy",
+    "dostarczycie",
+    "dostarczą"
    ],
    "FUT": [
     "dostarczę",
@@ -90,12 +90,12 @@
     "dostarczyliby / dostarczyłyby"
    ],
    "COND2": [
-    "dostarczyłbym / dostarczyłabym (wtedy)",
-    "dostarczyłbyś / dostarczyłabyś (wtedy)",
-    "dostarczyłby / dostarczyłaby (wtedy)",
-    "dostarczylibyśmy / dostarczyłybyśmy (wtedy)",
-    "dostarczylibyście / dostarczyłybyście (wtedy)",
-    "dostarczyliby / dostarczyłyby (wtedy)"
+    "dostarczyłbym / dostarczyłabym",
+    "dostarczyłbyś / dostarczyłabyś",
+    "dostarczyłby / dostarczyłaby",
+    "dostarczylibyśmy / dostarczyłybyśmy",
+    "dostarczylibyście / dostarczyłybyście",
+    "dostarczyliby / dostarczyłyby"
    ],
    "SUBJ": [
     "żebym dostarczył / dostarczyła",
@@ -106,12 +106,12 @@
     "żeby dostarczyli / dostarczyły"
    ],
    "SUBJ2": [
-    "żebym dostarczył / dostarczyła (wtedy)",
-    "żebyś dostarczył / dostarczyła (wtedy)",
-    "żeby dostarczył / dostarczyła (wtedy)",
-    "żebyśmy dostarczyli / dostarczyły (wtedy)",
-    "żebyście dostarczyli / dostarczyły (wtedy)",
-    "żeby dostarczyli / dostarczyły (wtedy)"
+    "żebym dostarczył / dostarczyła",
+    "żebyś dostarczył / dostarczyła",
+    "żeby dostarczył / dostarczyła",
+    "żebyśmy dostarczyli / dostarczyły",
+    "żebyście dostarczyli / dostarczyły",
+    "żeby dostarczyli / dostarczyły"
    ]
   },
   "en": {
@@ -410,9 +410,115 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "She provides him with a list of fruits and vegetables.",
+     "pl": "Daje mu listę owoców i warzyw.",
+     "es": "Le proporciona una lista de frutas y verduras.",
+     "fr": "Elle lui fournit une liste de fruits et de légumes."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Le proporciona una lista de frutas y verduras.",
+     "pl": "Daje mu listę owoców i warzyw.",
+     "fr": "Elle lui fournit une liste de fruits et de légumes."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "fruits": {
+    "pl": "owoce",
+    "es": "frutas",
+    "fr": "fruits"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "list": {
+    "pl": "lista",
+    "es": "lista",
+    "fr": "liste"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "provides": {
+    "pl": "dostarcza (provides him with – wręcza mu)",
+    "es": "proporciona (provides him with – le proporciona)",
+    "fr": "fournit (fournit à quelqu'un – lui fournit)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "vegetables": {
+    "pl": "warzywa",
+    "es": "verduras",
+    "fr": "légumes"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "frutas": {
+    "pl": "owoce",
+    "fr": "fruits"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "lista": {
+    "pl": "lista",
+    "fr": "liste"
+   },
+   "proporciona": {
+    "pl": "daje, dostarcza",
+    "fr": "fournit"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "verduras": {
+    "pl": "warzywa",
+    "fr": "légumes"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -434,7 +540,17 @@
    "were providing": "en/tts/a701d56e8256.m4a",
    "am providing": "en/tts/fa43bd240da8.m4a",
    "are providing": "en/tts/ef0136347b48.m4a",
-   "is providing": "en/tts/28b9a2071e3d.m4a"
+   "is providing": "en/tts/28b9a2071e3d.m4a",
+   "She provides him with a list of fruits and vegetables.": "en/tts/5b9df3f8c9b0.m4a",
+   "fruits": "en/tts/5a7b8061e51a.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "list": "en/tts/f43de9f93db6.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "vegetables": "en/tts/6218b5f95580.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "proporcionar": "es/tts/7db1db9a54d9.m4a",
@@ -502,7 +618,15 @@
    "proporcionaras": "es/tts/0a987d9895de.m4a",
    "proporcionáramos": "es/tts/d12ecfb2efc5.m4a",
    "proporcionarais": "es/tts/1a25f6d8acba.m4a",
-   "proporcionaran": "es/tts/60d849840f71.m4a"
+   "proporcionaran": "es/tts/60d849840f71.m4a",
+   "Le proporciona una lista de frutas y verduras.": "es/tts/6422fd9ec6bf.m4a",
+   "frutas": "es/tts/7fed53617d28.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "lista": "es/tts/3be31dec98a5.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "verduras": "es/tts/e8f5e77d53fe.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "fournir": "fr/tts/983b27dbd43b.m4a",

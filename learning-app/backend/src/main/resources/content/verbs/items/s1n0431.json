@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "skupiłem / skupiłam się (wcześniej)",
-    "skupiłeś / skupiłaś się (wcześniej)",
-    "skupił / skupiła się (wcześniej)",
-    "skupiliśmy / skupiłyśmy się (wcześniej)",
-    "skupiliście / skupiłyście się (wcześniej)",
-    "skupili / skupiły się (wcześniej)"
+    "skupiłem / skupiłam się",
+    "skupiłeś / skupiłaś się",
+    "skupił / skupiła się",
+    "skupiliśmy / skupiłyśmy się",
+    "skupiliście / skupiłyście się",
+    "skupili / skupiły się"
    ],
    "LIT": [
     "skupiłem / skupiłam się",
@@ -42,12 +42,12 @@
     "skupili / skupiły się"
    ],
    "PERF": [
-    "skupiłem / skupiłam się (już)",
-    "skupiłeś / skupiłaś się (już)",
-    "skupił / skupiła się (już)",
-    "skupiliśmy / skupiłyśmy się (już)",
-    "skupiliście / skupiłyście się (już)",
-    "skupili / skupiły się (już)"
+    "skupiłem / skupiłam się",
+    "skupiłeś / skupiłaś się",
+    "skupił / skupiła się",
+    "skupiliśmy / skupiłyśmy się",
+    "skupiliście / skupiłyście się",
+    "skupili / skupiły się"
    ],
    "PRES": [
     "skupiam się",
@@ -58,20 +58,20 @@
     "skupiają się"
    ],
    "CONT": [
-    "skupiam się (teraz)",
-    "skupiasz się (teraz)",
-    "skupia się (teraz)",
-    "skupiamy się (teraz)",
-    "skupiacie się (teraz)",
-    "skupiają się (teraz)"
+    "skupiam się",
+    "skupiasz się",
+    "skupia się",
+    "skupiamy się",
+    "skupiacie się",
+    "skupiają się"
    ],
    "NEAR": [
-    "skupię się (zaraz)",
-    "skupisz się (zaraz)",
-    "skupi się (zaraz)",
-    "skupimy się (zaraz)",
-    "skupicie się (zaraz)",
-    "skupią się (zaraz)"
+    "skupię się",
+    "skupisz się",
+    "skupi się",
+    "skupimy się",
+    "skupicie się",
+    "skupią się"
    ],
    "FUT": [
     "skupię się",
@@ -90,12 +90,12 @@
     "skupiliby / skupiłyby się"
    ],
    "COND2": [
-    "skupiłbym / skupiłabym się (wtedy)",
-    "skupiłbyś / skupiłabyś się (wtedy)",
-    "skupiłby / skupiłaby się (wtedy)",
-    "skupilibyśmy / skupiłybyśmy się (wtedy)",
-    "skupilibyście / skupiłybyście się (wtedy)",
-    "skupiliby / skupiłyby się (wtedy)"
+    "skupiłbym / skupiłabym się",
+    "skupiłbyś / skupiłabyś się",
+    "skupiłby / skupiłaby się",
+    "skupilibyśmy / skupiłybyśmy się",
+    "skupilibyście / skupiłybyście się",
+    "skupiliby / skupiłyby się"
    ],
    "SUBJ": [
     "żebym się skupił / skupiła",
@@ -106,12 +106,12 @@
     "żeby się skupili / skupiły"
    ],
    "SUBJ2": [
-    "żebym się skupił / skupiła (wtedy)",
-    "żebyś się skupił / skupiła (wtedy)",
-    "żeby się skupił / skupiła (wtedy)",
-    "żebyśmy się skupili / skupiły (wtedy)",
-    "żebyście się skupili / skupiły (wtedy)",
-    "żeby się skupili / skupiły (wtedy)"
+    "żebym się skupił / skupiła",
+    "żebyś się skupił / skupiła",
+    "żeby się skupił / skupiła",
+    "żebyśmy się skupili / skupiły",
+    "żebyście się skupili / skupiły",
+    "żeby się skupili / skupiły"
    ]
   },
   "en": {
@@ -410,10 +410,125 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "To catch a fish, he focuses.",
+     "pl": "Żeby złapać rybę, skupia się.",
+     "es": "Para coger un pez, se concentra.",
+     "fr": "Pour attraper un poisson, il se concentre."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Para coger un pez, se concentra.",
+     "pl": "Żeby złapać rybę, skupia się.",
+     "fr": "Pour attraper un poisson, il se concentre."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Pour attraper un poisson, il se concentre.",
+     "pl": "Żeby złapać rybę, skupia się.",
+     "es": "Para coger un pez, se concentra."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "catch": {
+    "pl": "złapać",
+    "es": "coger, atrapar",
+    "fr": "attraper"
+   },
+   "fish": {
+    "pl": "ryba",
+    "es": "pescado",
+    "fr": "poisson"
+   },
+   "focuses": {
+    "pl": "skupia się",
+    "es": "se concentra (concentrarse)",
+    "fr": "il se concentre"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   }
+  },
+  "es": {
+   "coger": {
+    "pl": "złapać",
+    "fr": "attraper"
+   },
+   "concentra": {
+    "pl": "concentrarse – skupiać się",
+    "fr": "concentrarse – se concentrer"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pez": {
+    "pl": "ryba",
+    "fr": "un poisson"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "attraper": {
+    "pl": "złapać",
+    "es": "coger / atrapar"
+   },
+   "concentre": {
+    "pl": "skupia",
+    "es": "se concentra (concentrarse)"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "poisson": {
+    "pl": "ryba",
+    "es": "pescado"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,10 +549,15 @@
    "were focusing": "en/tts/db7562a9c2e0.m4a",
    "am focusing": "en/tts/9ee3423071cf.m4a",
    "are focusing": "en/tts/3cb72a3f81c3.m4a",
-   "is focusing": "en/tts/f705a214912f.m4a"
+   "is focusing": "en/tts/f705a214912f.m4a",
+   "To catch a fish, he focuses.": "en/tts/0dfcc8893475.m4a",
+   "catch": "en/tts/bfdd86647d13.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "fish": "en/tts/d69c93893a65.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a"
   },
   "es": {
-   "concentrarse": "es/tts/fcc51bdcb1a3.m4a",
    "me había concentrado": "es/tts/79fdf7468f4d.m4a",
    "te habías concentrado": "es/tts/742b7d5a74a4.m4a",
    "se había concentrado": "es/tts/fb9e268c6fa6.m4a",
@@ -508,7 +628,15 @@
    "se concentrara": "es/tts/7a354bdf993e.m4a",
    "nos concentráramos": "es/tts/89c39d5916e6.m4a",
    "os concentrarais": "es/tts/57262b65b8d0.m4a",
-   "se concentraran": "es/tts/2f0996cec339.m4a"
+   "se concentraran": "es/tts/2f0996cec339.m4a",
+   "Para coger un pez, se concentra.": "es/tts/04a8b44369e5.m4a",
+   "coger": "es/tts/2a89922bbd04.m4a",
+   "concentra": "es/tts/818ca18f0bfa.m4a",
+   "pez": "es/tts/ee179a5638a6.m4a",
+   "concentrarse": "es/tts/fcc51bdcb1a3.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "se concentrer": "fr/tts/3dd9b9130c7c.m4a",
@@ -577,7 +705,15 @@
    "se soit concentré(e)": "fr/tts/2e7327db9dbe.m4a",
    "nous soyons concentré(e)s": "fr/tts/51e648504f0d.m4a",
    "vous soyez concentré(e)(s)": "fr/tts/15cb6e2b73f3.m4a",
-   "se soient concentré(e)s": "fr/tts/b836179c5793.m4a"
+   "se soient concentré(e)s": "fr/tts/b836179c5793.m4a",
+   "Pour attraper un poisson, il se concentre.": "fr/tts/d1f54454e530.m4a",
+   "attraper": "fr/tts/e7d457c231ed.m4a",
+   "concentre": "fr/tts/8b8120ae72a1.m4a",
+   "poisson": "fr/tts/2e89bcd73a56.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

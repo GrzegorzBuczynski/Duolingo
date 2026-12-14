@@ -30,6 +30,7 @@ node tools/verbs.js build && node tools/tts.js verbs && node tools/verbs.js chec
 | `tools/verbs/czasy.js` | kolejność i nazwy czasów w każdym języku |
 | `tools/verbs/przyklady.js`, `przyklady.json`, `slowniczek.json` | zdania i dymki |
 | `tools/verbs/opowiesci.js`, `opowiesci.json` | słowo opowieści → ID czasownika, przepisywane do pola `verb` słowniczków |
+| `tools/verbs/zopowiesci.js` | dodatkowe przykłady z opowieści |
 | `tools/verbs/zbuduj.js` | `content/verbs/`: `index.json` (lista), `tenses.json`, `items/<ID>.json` |
 | `tools/verbs/polecenia/*.txt` | pełne instrukcje dla modelu |
 
@@ -45,6 +46,8 @@ node tools/verbs.js build && node tools/tts.js verbs && node tools/verbs.js chec
 - `stories lokalnie`: słowo musi być formą czasownika, a jego tłumaczenie z dymka formą odpowiednika w co najmniej jednym
   kursie; słowa po przedimku odpadają. Na 519 opowieściach ocenionych przez model 98% wspólnych wskazań to ten sam czasownik,
   a ok. 1/5 czasowników zostaje bez przycisku. Odpowiedź delegate ma pierwszeństwo.
+- Dalsze strony przykładów (`verbs/zopowiesci.js`, pole `more`): zdania opowieści z tym czasownikiem, tylko gdy czas jest
+  jednoznaczny (bez posiłkowych, strony biernej, form wspólnych dla dwóch czasów); mają już tłumaczenie i nagranie, więc są bez kosztu.
 - Dymki zdań: gdy słowa nie ma w `slowniczek.json`, `build` bierze najczęstsze tłumaczenie z dymków opowieści.
 - `check`: każdy pokazywany czas ma odpowiednik, każde słowo zdania ma dymek, każdy tekst ma nagranie.
 

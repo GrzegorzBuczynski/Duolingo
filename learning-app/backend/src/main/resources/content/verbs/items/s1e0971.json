@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wymieniłem / wymieniłam (wcześniej)",
-    "wymieniłeś / wymieniłaś (wcześniej)",
-    "wymienił / wymieniła (wcześniej)",
-    "wymieniliśmy / wymieniłyśmy (wcześniej)",
-    "wymieniliście / wymieniłyście (wcześniej)",
-    "wymienili / wymieniły (wcześniej)"
+    "wymieniłem / wymieniłam",
+    "wymieniłeś / wymieniłaś",
+    "wymienił / wymieniła",
+    "wymieniliśmy / wymieniłyśmy",
+    "wymieniliście / wymieniłyście",
+    "wymienili / wymieniły"
    ],
    "LIT": [
     "wymieniłem / wymieniłam",
@@ -42,12 +42,12 @@
     "wymienili / wymieniły"
    ],
    "PERF": [
-    "wymieniłem / wymieniłam (już)",
-    "wymieniłeś / wymieniłaś (już)",
-    "wymienił / wymieniła (już)",
-    "wymieniliśmy / wymieniłyśmy (już)",
-    "wymieniliście / wymieniłyście (już)",
-    "wymienili / wymieniły (już)"
+    "wymieniłem / wymieniłam",
+    "wymieniłeś / wymieniłaś",
+    "wymienił / wymieniła",
+    "wymieniliśmy / wymieniłyśmy",
+    "wymieniliście / wymieniłyście",
+    "wymienili / wymieniły"
    ],
    "PRES": [
     "wymieniam",
@@ -58,20 +58,20 @@
     "wymieniają"
    ],
    "CONT": [
-    "wymieniam (teraz)",
-    "wymieniasz (teraz)",
-    "wymienia (teraz)",
-    "wymieniamy (teraz)",
-    "wymieniacie (teraz)",
-    "wymieniają (teraz)"
+    "wymieniam",
+    "wymieniasz",
+    "wymienia",
+    "wymieniamy",
+    "wymieniacie",
+    "wymieniają"
    ],
    "NEAR": [
-    "wymienię (zaraz)",
-    "wymienisz (zaraz)",
-    "wymieni (zaraz)",
-    "wymienimy (zaraz)",
-    "wymienicie (zaraz)",
-    "wymienią (zaraz)"
+    "wymienię",
+    "wymienisz",
+    "wymieni",
+    "wymienimy",
+    "wymienicie",
+    "wymienią"
    ],
    "FUT": [
     "wymienię",
@@ -90,12 +90,12 @@
     "wymieniliby / wymieniłyby"
    ],
    "COND2": [
-    "wymieniłbym / wymieniłabym (wtedy)",
-    "wymieniłbyś / wymieniłabyś (wtedy)",
-    "wymieniłby / wymieniłaby (wtedy)",
-    "wymienilibyśmy / wymieniłybyśmy (wtedy)",
-    "wymienilibyście / wymieniłybyście (wtedy)",
-    "wymieniliby / wymieniłyby (wtedy)"
+    "wymieniłbym / wymieniłabym",
+    "wymieniłbyś / wymieniłabyś",
+    "wymieniłby / wymieniłaby",
+    "wymienilibyśmy / wymieniłybyśmy",
+    "wymienilibyście / wymieniłybyście",
+    "wymieniliby / wymieniłyby"
    ],
    "SUBJ": [
     "żebym wymienił / wymieniła",
@@ -106,12 +106,12 @@
     "żeby wymienili / wymieniły"
    ],
    "SUBJ2": [
-    "żebym wymienił / wymieniła (wtedy)",
-    "żebyś wymienił / wymieniła (wtedy)",
-    "żeby wymienił / wymieniła (wtedy)",
-    "żebyśmy wymienili / wymieniły (wtedy)",
-    "żebyście wymienili / wymieniły (wtedy)",
-    "żeby wymienili / wymieniły (wtedy)"
+    "żebym wymienił / wymieniła",
+    "żebyś wymienił / wymieniła",
+    "żeby wymienił / wymieniła",
+    "żebyśmy wymienili / wymieniły",
+    "żebyście wymienili / wymieniły",
+    "żeby wymienili / wymieniły"
    ]
   },
   "en": {
@@ -410,10 +410,224 @@
   }
  },
  "examples": {},
- "glossary": {
-  "en": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "At the airport she exchanged her euros for local money.",
+     "pl": "Na lotnisku wymieniła swoje euro na lokalne pieniądze.",
+     "es": "En el aeropuerto cambió sus euros por dinero local.",
+     "fr": "À l'aéroport, elle a échangé ses euros contre la monnaie locale."
+    },
+    {
+     "en": "When the train finally started again, they exchanged their phone numbers.",
+     "pl": "Kiedy pociąg w końcu ruszył, wymieniły się numerami telefonów.",
+     "es": "Cuando el tren por fin volvió a partir, ellas intercambiaron sus números.",
+     "fr": "Quand le train est enfin reparti, elles ont échangé leurs numéros."
+    }
+   ]
+  },
   "es": {},
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "fr": "À l'aéroport, elle a échangé ses euros contre la monnaie locale.",
+     "pl": "Na lotnisku wymieniła swoje euro na lokalne pieniądze.",
+     "es": "En el aeropuerto cambió sus euros por dinero local."
+    },
+    {
+     "fr": "Quand le train est enfin reparti, elles ont échangé leurs numéros.",
+     "pl": "Kiedy pociąg w końcu ruszył, wymieniły swoje numery.",
+     "es": "Cuando el tren por fin se puso en marcha, intercambiaron sus números."
+    }
+   ]
+  }
+ },
+ "glossary": {
+  "en": {
+   "again": {
+    "pl": "znowu",
+    "es": "otra vez",
+    "fr": "de nouveau"
+   },
+   "airport": {
+    "pl": "lotnisko",
+    "es": "aeropuerto",
+    "fr": "aéroport"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "euros": {
+    "pl": "euro",
+    "es": "euros",
+    "fr": "euros"
+   },
+   "exchanged": {
+    "pl": "wymieniła",
+    "es": "cambió",
+    "fr": "a échangé"
+   },
+   "finally": {
+    "pl": "w końcu",
+    "es": "por fin",
+    "fr": "enfin"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "local": {
+    "pl": "lokalny",
+    "es": "local",
+    "fr": "local"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   },
+   "numbers": {
+    "pl": "liczby",
+    "es": "números",
+    "fr": "chiffres"
+   },
+   "phone": {
+    "pl": "telefon",
+    "es": "teléfono",
+    "fr": "téléphone"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "started": {
+    "pl": "zaczęła",
+    "es": "empezó",
+    "fr": "a commencé"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "their": {
+    "pl": "ich",
+    "es": "sus",
+    "fr": "leur"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren",
+    "fr": "train"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   }
+  },
+  "es": {},
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "contre": {
+    "pl": "przeciw",
+    "es": "contra"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "elles": {
+    "pl": "one",
+    "es": "ellas"
+   },
+   "enfin": {
+    "pl": "w końcu",
+    "es": "por fin"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "euros": {
+    "pl": "euro",
+    "es": "euros"
+   },
+   "l'aéroport": {
+    "pl": "lotnisko",
+    "es": "el aeropuerto"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "leurs": {
+    "pl": "ich",
+    "es": "sus"
+   },
+   "locale": {
+    "pl": "lokalna",
+    "es": "local"
+   },
+   "monnaie": {
+    "pl": "waluta, pieniądze",
+    "es": "moneda, dinero"
+   },
+   "numéros": {
+    "pl": "numery",
+    "es": "números"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "reparti": {
+    "pl": "ruszył (est reparti)",
+    "es": "reparti (est reparti – se puso en marcha)"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "train": {
+    "pl": "pociąg",
+    "es": "tren"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "échangé": {
+    "pl": "wymieniły",
+    "es": "intercambiaron"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +648,27 @@
    "were exchanging": "en/tts/fec2a80c6e4b.m4a",
    "am exchanging": "en/tts/df02a5df227b.m4a",
    "are exchanging": "en/tts/79edf10cfdb3.m4a",
-   "is exchanging": "en/tts/9e7742101261.m4a"
+   "is exchanging": "en/tts/9e7742101261.m4a",
+   "At the airport she exchanged her euros for local money.": "en/tts/0a5a0532d9be.m4a",
+   "When the train finally started again, they exchanged their phone numbers.": "en/tts/44cad70375c0.m4a",
+   "again": "en/tts/fbb5fd67a4c3.m4a",
+   "airport": "en/tts/5ae6a1da0c19.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "euros": "en/tts/24344335a6ff.m4a",
+   "finally": "en/tts/a4bb793ebe3a.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "local": "en/tts/18d6f244bbfd.m4a",
+   "money": "en/tts/903cf8866804.m4a",
+   "numbers": "en/tts/2d0afa3129be.m4a",
+   "phone": "en/tts/5ed69cf6b02a.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "their": "en/tts/b1acbd76f218.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "train": "en/tts/2b8eedfeb212.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a"
   },
   "es": {
    "cambiar": "es/tts/81f59dd5a798.m4a",
@@ -566,7 +800,30 @@
    "ait échangé": "fr/tts/70dddb92d33d.m4a",
    "ayons échangé": "fr/tts/6a4be6d6a007.m4a",
    "ayez échangé": "fr/tts/1518ef09b9a8.m4a",
-   "aient échangé": "fr/tts/88538b5f5ae8.m4a"
+   "aient échangé": "fr/tts/88538b5f5ae8.m4a",
+   "À l'aéroport, elle a échangé ses euros contre la monnaie locale.": "fr/tts/8985417fd3ec.m4a",
+   "Quand le train est enfin reparti, elles ont échangé leurs numéros.": "fr/tts/59cea772890b.m4a",
+   "locale": "fr/tts/05b6aaec15d7.m4a",
+   "monnaie": "fr/tts/61e8e821ac9c.m4a",
+   "numéros": "fr/tts/1f2cdd8d7cb3.m4a",
+   "reparti": "fr/tts/63d1cf8a44ee.m4a",
+   "échangé": "fr/tts/192858b4b29f.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "contre": "fr/tts/f8087d08fbb8.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "elles": "fr/tts/e49fa77964a8.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "euros": "fr/tts/1403873ee20e.m4a",
+   "l'aéroport": "fr/tts/36cbfe61dfe8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leurs": "fr/tts/2908150a6ce6.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "train": "fr/tts/aa01248b7301.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

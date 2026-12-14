@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przepisałem / przepisałam (wcześniej)",
-    "przepisałeś / przepisałaś (wcześniej)",
-    "przepisał / przepisała (wcześniej)",
-    "przepisaliśmy / przepisałyśmy (wcześniej)",
-    "przepisaliście / przepisałyście (wcześniej)",
-    "przepisali / przepisały (wcześniej)"
+    "przepisałem / przepisałam",
+    "przepisałeś / przepisałaś",
+    "przepisał / przepisała",
+    "przepisaliśmy / przepisałyśmy",
+    "przepisaliście / przepisałyście",
+    "przepisali / przepisały"
    ],
    "LIT": [
     "przepisałem / przepisałam",
@@ -42,12 +42,12 @@
     "przepisali / przepisały"
    ],
    "PERF": [
-    "przepisałem / przepisałam (już)",
-    "przepisałeś / przepisałaś (już)",
-    "przepisał / przepisała (już)",
-    "przepisaliśmy / przepisałyśmy (już)",
-    "przepisaliście / przepisałyście (już)",
-    "przepisali / przepisały (już)"
+    "przepisałem / przepisałam",
+    "przepisałeś / przepisałaś",
+    "przepisał / przepisała",
+    "przepisaliśmy / przepisałyśmy",
+    "przepisaliście / przepisałyście",
+    "przepisali / przepisały"
    ],
    "PRES": [
     "przepisuję",
@@ -58,20 +58,20 @@
     "przepisują"
    ],
    "CONT": [
-    "przepisuję (teraz)",
-    "przepisujesz (teraz)",
-    "przepisuje (teraz)",
-    "przepisujemy (teraz)",
-    "przepisujecie (teraz)",
-    "przepisują (teraz)"
+    "przepisuję",
+    "przepisujesz",
+    "przepisuje",
+    "przepisujemy",
+    "przepisujecie",
+    "przepisują"
    ],
    "NEAR": [
-    "przepiszę (zaraz)",
-    "przepiszesz (zaraz)",
-    "przepisze (zaraz)",
-    "przepiszemy (zaraz)",
-    "przepiszecie (zaraz)",
-    "przepiszą (zaraz)"
+    "przepiszę",
+    "przepiszesz",
+    "przepisze",
+    "przepiszemy",
+    "przepiszecie",
+    "przepiszą"
    ],
    "FUT": [
     "przepiszę",
@@ -90,12 +90,12 @@
     "przepisaliby / przepisałyby"
    ],
    "COND2": [
-    "przepisałbym / przepisałabym (wtedy)",
-    "przepisałbyś / przepisałabyś (wtedy)",
-    "przepisałby / przepisałaby (wtedy)",
-    "przepisalibyśmy / przepisałybyśmy (wtedy)",
-    "przepisalibyście / przepisałybyście (wtedy)",
-    "przepisaliby / przepisałyby (wtedy)"
+    "przepisałbym / przepisałabym",
+    "przepisałbyś / przepisałabyś",
+    "przepisałby / przepisałaby",
+    "przepisalibyśmy / przepisałybyśmy",
+    "przepisalibyście / przepisałybyście",
+    "przepisaliby / przepisałyby"
    ],
    "SUBJ": [
     "żebym przepisał / przepisała",
@@ -106,12 +106,12 @@
     "żeby przepisali / przepisały"
    ],
    "SUBJ2": [
-    "żebym przepisał / przepisała (wtedy)",
-    "żebyś przepisał / przepisała (wtedy)",
-    "żeby przepisał / przepisała (wtedy)",
-    "żebyśmy przepisali / przepisały (wtedy)",
-    "żebyście przepisali / przepisały (wtedy)",
-    "żeby przepisali / przepisały (wtedy)"
+    "żebym przepisał / przepisała",
+    "żebyś przepisał / przepisała",
+    "żeby przepisał / przepisała",
+    "żebyśmy przepisali / przepisały",
+    "żebyście przepisali / przepisały",
+    "żeby przepisali / przepisały"
    ]
   },
   "en": {
@@ -410,9 +410,127 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He prescribed rest, comfort and a little exercise every week.",
+     "pl": "Zalecił mu odpoczynek, wygodne warunki i trochę ruchu co tydzień.",
+     "es": "Le recetó descanso, comodidad y un poco de ejercicio cada semana.",
+     "fr": "Il a prescrit du repos, du confort et un peu d'exercice chaque semaine."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Le recetó descanso, comodidad y un poco de ejercicio cada semana.",
+     "pl": "Zalecił mu odpoczynek, wygodne warunki i trochę ruchu co tydzień.",
+     "fr": "Il a prescrit du repos, du confort et un peu d'exercice chaque semaine."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "comfort": {
+    "pl": "wygoda",
+    "es": "comodidad",
+    "fr": "confort"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "exercise": {
+    "pl": "ćwiczenie",
+    "es": "ejercicio",
+    "fr": "exercice"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "prescribed": {
+    "pl": "zalecił",
+    "es": "recetó",
+    "fr": "a prescrit"
+   },
+   "rest": {
+    "pl": "odpoczywać",
+    "es": "descansar",
+    "fr": "se reposer"
+   },
+   "week": {
+    "pl": "tydzień",
+    "es": "semana",
+    "fr": "semaine"
+   }
+  },
+  "es": {
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "comodidad": {
+    "pl": "wygoda",
+    "fr": "confort"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "descanso": {
+    "pl": "odpoczynek",
+    "fr": "repos"
+   },
+   "ejercicio": {
+    "pl": "ćwiczenie",
+    "fr": "exercice"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "poco": {
+    "pl": "trochę",
+    "fr": "un peu"
+   },
+   "recetó": {
+    "pl": "zalecił (recetar)",
+    "fr": "a prescrit (recetar)"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -434,7 +552,17 @@
    "were prescribing": "en/tts/82d945d0ec3a.m4a",
    "am prescribing": "en/tts/b1d75a1c5d50.m4a",
    "are prescribing": "en/tts/3faba9053871.m4a",
-   "is prescribing": "en/tts/152b83009310.m4a"
+   "is prescribing": "en/tts/152b83009310.m4a",
+   "He prescribed rest, comfort and a little exercise every week.": "en/tts/250c6a50a81f.m4a",
+   "comfort": "en/tts/160d6b867187.m4a",
+   "exercise": "en/tts/3793853c1f21.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "little": "en/tts/915caf88ae14.m4a",
+   "rest": "en/tts/f221f21e0fd3.m4a",
+   "week": "en/tts/0fa1db67b9b1.m4a"
   },
   "es": {
    "recetar": "es/tts/fe50f70110f8.m4a",
@@ -461,8 +589,6 @@
    "habéis recetado": "es/tts/71335c3c8dbe.m4a",
    "han recetado": "es/tts/f767c808ec15.m4a",
    "receto": "es/tts/b7f568d0a2c4.m4a",
-   "recetas": "es/tts/6234dea351b1.m4a",
-   "receta": "es/tts/59e0d474058e.m4a",
    "recetáis": "es/tts/4db6f2dc504d.m4a",
    "recetan": "es/tts/a7b53919ab7d.m4a",
    "estoy recetando": "es/tts/583143e5d1d7.m4a",
@@ -502,7 +628,20 @@
    "recetaras": "es/tts/5832d056557a.m4a",
    "recetáramos": "es/tts/44cd4e3156bc.m4a",
    "recetarais": "es/tts/6e9b826a08ef.m4a",
-   "recetaran": "es/tts/8411f6542e64.m4a"
+   "recetaran": "es/tts/8411f6542e64.m4a",
+   "Le recetó descanso, comodidad y un poco de ejercicio cada semana.": "es/tts/3dd71968ddbf.m4a",
+   "recetas": "es/tts/6234dea351b1.m4a",
+   "receta": "es/tts/59e0d474058e.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "comodidad": "es/tts/1edf2ea8ab12.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "descanso": "es/tts/6d8762088954.m4a",
+   "ejercicio": "es/tts/946a27af5f00.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "poco": "es/tts/303a7e17ec88.m4a",
+   "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "prescrire": "fr/tts/b0631477f406.m4a",

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "życzyłem / życzyłam (wcześniej)",
-    "życzyłeś / życzyłaś (wcześniej)",
-    "życzył / życzyła (wcześniej)",
-    "życzyliśmy / życzyłyśmy (wcześniej)",
-    "życzyliście / życzyłyście (wcześniej)",
-    "życzyli / życzyły (wcześniej)"
+    "życzyłem / życzyłam",
+    "życzyłeś / życzyłaś",
+    "życzył / życzyła",
+    "życzyliśmy / życzyłyśmy",
+    "życzyliście / życzyłyście",
+    "życzyli / życzyły"
    ],
    "LIT": [
     "życzyłem / życzyłam",
@@ -42,12 +42,12 @@
     "życzyli / życzyły"
    ],
    "PERF": [
-    "życzyłem / życzyłam (już)",
-    "życzyłeś / życzyłaś (już)",
-    "życzył / życzyła (już)",
-    "życzyliśmy / życzyłyśmy (już)",
-    "życzyliście / życzyłyście (już)",
-    "życzyli / życzyły (już)"
+    "życzyłem / życzyłam",
+    "życzyłeś / życzyłaś",
+    "życzył / życzyła",
+    "życzyliśmy / życzyłyśmy",
+    "życzyliście / życzyłyście",
+    "życzyli / życzyły"
    ],
    "PRES": [
     "życzę",
@@ -58,20 +58,20 @@
     "życzą"
    ],
    "CONT": [
-    "życzę (teraz)",
-    "życzysz (teraz)",
-    "życzy (teraz)",
-    "życzymy (teraz)",
-    "życzycie (teraz)",
-    "życzą (teraz)"
+    "życzę",
+    "życzysz",
+    "życzy",
+    "życzymy",
+    "życzycie",
+    "życzą"
    ],
    "NEAR": [
-    "będę życzył / życzyła (zaraz)",
-    "będziesz życzył / życzyła (zaraz)",
-    "będzie życzył / życzyła (zaraz)",
-    "będziemy życzyli / życzyły (zaraz)",
-    "będziecie życzyli / życzyły (zaraz)",
-    "będą życzyli / życzyły (zaraz)"
+    "będę życzył / życzyła",
+    "będziesz życzył / życzyła",
+    "będzie życzył / życzyła",
+    "będziemy życzyli / życzyły",
+    "będziecie życzyli / życzyły",
+    "będą życzyli / życzyły"
    ],
    "FUT": [
     "będę życzył / życzyła",
@@ -90,12 +90,12 @@
     "życzyliby / życzyłyby"
    ],
    "COND2": [
-    "życzyłbym / życzyłabym (wtedy)",
-    "życzyłbyś / życzyłabyś (wtedy)",
-    "życzyłby / życzyłaby (wtedy)",
-    "życzylibyśmy / życzyłybyśmy (wtedy)",
-    "życzylibyście / życzyłybyście (wtedy)",
-    "życzyliby / życzyłyby (wtedy)"
+    "życzyłbym / życzyłabym",
+    "życzyłbyś / życzyłabyś",
+    "życzyłby / życzyłaby",
+    "życzylibyśmy / życzyłybyśmy",
+    "życzylibyście / życzyłybyście",
+    "życzyliby / życzyłyby"
    ],
    "SUBJ": [
     "żebym życzył / życzyła",
@@ -106,12 +106,12 @@
     "żeby życzyli / życzyły"
    ],
    "SUBJ2": [
-    "żebym życzył / życzyła (wtedy)",
-    "żebyś życzył / życzyła (wtedy)",
-    "żeby życzył / życzyła (wtedy)",
-    "żebyśmy życzyli / życzyły (wtedy)",
-    "żebyście życzyli / życzyły (wtedy)",
-    "żeby życzyli / życzyły (wtedy)"
+    "żebym życzył / życzyła",
+    "żebyś życzył / życzyła",
+    "żeby życzył / życzyła",
+    "żebyśmy życzyli / życzyły",
+    "żebyście życzyli / życzyły",
+    "żeby życzyli / życzyły"
    ]
   },
   "en": {
@@ -410,10 +410,210 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "The employee wishes him a good trip.",
+     "pl": "Pracownik życzy mu dobrej podróży.",
+     "es": "El empleado le desea un buen viaje.",
+     "fr": "L'employé lui souhaite un bon voyage."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "El oficial sonrió y les deseó un viaje maravilloso con su voz cálida.",
+     "pl": "Urzędnik się uśmiechnął i swoim ciepłym głosem życzył im cudownej podróży.",
+     "fr": "Le fonctionnaire a souri et leur a souhaité un merveilleux voyage de sa voix chaleureuse."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "El empleado le desea un buen viaje.",
+     "pl": "Pracownik życzy mu dobrej podróży.",
+     "fr": "L'employé lui souhaite un bon voyage."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "L'employé lui souhaite un bon voyage.",
+     "pl": "Pracownik życzy mu dobrej podróży.",
+     "es": "El empleado le desea un buen viaje."
+    },
+    {
+     "fr": "Je souhaite découvrir la culture américaine, répond Paul.",
+     "pl": "Pragnę poznać amerykańską kulturę, odpowiada Paul.",
+     "es": "Yo deseo descubrir la cultura americana, responde Paul."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "employee": {
+    "pl": "pracownik",
+    "es": "empleado",
+    "fr": "employé"
+   },
+   "good": {
+    "pl": "dobry",
+    "es": "bueno",
+    "fr": "bon"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "trip": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "wishes": {
+    "pl": "życzenia",
+    "es": "deseos",
+    "fr": "vœux"
+   }
+  },
+  "es": {
+   "buen": {
+    "pl": "dobry",
+    "fr": "bon"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cálida": {
+    "pl": "ciepła",
+    "fr": "chaude"
+   },
+   "desea": {
+    "pl": "życzy",
+    "fr": "souhaite"
+   },
+   "deseó": {
+    "pl": "życzył (desear)",
+    "fr": "a souhaité"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "empleado": {
+    "pl": "pracownik",
+    "fr": "employé"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "les": {
+    "pl": "im",
+    "fr": "leur"
+   },
+   "maravilloso": {
+    "pl": "wspaniały",
+    "fr": "merveilleux"
+   },
+   "oficial": {
+    "pl": "oficjalne",
+    "fr": "officielle"
+   },
+   "sonrió": {
+    "pl": "uśmiechnął się",
+    "fr": "a souri"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "viaje": {
+    "pl": "podróż",
+    "fr": "voyage"
+   },
+   "voz": {
+    "pl": "głos",
+    "fr": "voix"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "américaine": {
+    "pl": "amerykańska",
+    "es": "americana"
+   },
+   "bon": {
+    "pl": "dobry",
+    "es": "bueno"
+   },
+   "culture": {
+    "pl": "uprawa",
+    "es": "cultivo"
+   },
+   "découvrir": {
+    "pl": "odkryć",
+    "es": "descubrir"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "l'employé": {
+    "pl": "pracownik",
+    "es": "el empleado"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)"
+   },
+   "répond": {
+    "pl": "odpowiada",
+    "es": "responde"
+   },
+   "souhaite": {
+    "pl": "życzy",
+    "es": "desea"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "voyage": {
+    "pl": "podróż",
+    "es": "viaje"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +634,14 @@
    "were wishing": "en/tts/d4e7c92beb6e.m4a",
    "am wishing": "en/tts/42f2018a93a5.m4a",
    "are wishing": "en/tts/22a15aa6cc1f.m4a",
-   "is wishing": "en/tts/49b0d9b6bde8.m4a"
+   "is wishing": "en/tts/49b0d9b6bde8.m4a",
+   "The employee wishes him a good trip.": "en/tts/8c3a0538d722.m4a",
+   "employee": "en/tts/970e6cbf98dc.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "good": "en/tts/1622d122f4ad.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "trip": "en/tts/919cc1475e20.m4a"
   },
   "es": {
    "desear": "es/tts/ab6de624887f.m4a",
@@ -502,7 +709,24 @@
    "desearas": "es/tts/26e568746822.m4a",
    "deseáramos": "es/tts/c685886f93c9.m4a",
    "desearais": "es/tts/26656a26f765.m4a",
-   "desearan": "es/tts/88d713b1cbf8.m4a"
+   "desearan": "es/tts/88d713b1cbf8.m4a",
+   "El oficial sonrió y les deseó un viaje maravilloso con su voz cálida.": "es/tts/8ba5986ab7e6.m4a",
+   "El empleado le desea un buen viaje.": "es/tts/78dc6134c82c.m4a",
+   "cálida": "es/tts/e6d91c1084fb.m4a",
+   "empleado": "es/tts/a2191a60d310.m4a",
+   "oficial": "es/tts/d867b90d4937.m4a",
+   "sonrió": "es/tts/e06c0c55b5ba.m4a",
+   "buen": "es/tts/a590f34139e2.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "les": "es/tts/54b55284d5ba.m4a",
+   "maravilloso": "es/tts/86cdd6c4fdcf.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "voz": "es/tts/a4ab0dbd4a3e.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "souhaiter": "fr/tts/338afd8426ac.m4a",
@@ -566,7 +790,21 @@
    "ait souhaité": "fr/tts/446e8967536c.m4a",
    "ayons souhaité": "fr/tts/b84956ba8541.m4a",
    "ayez souhaité": "fr/tts/aaa6eeb49bbe.m4a",
-   "aient souhaité": "fr/tts/7bd1a6e17e45.m4a"
+   "aient souhaité": "fr/tts/7bd1a6e17e45.m4a",
+   "L'employé lui souhaite un bon voyage.": "fr/tts/3f83ea540c43.m4a",
+   "Je souhaite découvrir la culture américaine, répond Paul.": "fr/tts/48c26eaa3e5f.m4a",
+   "américaine": "fr/tts/5a0356de7b62.m4a",
+   "bon": "fr/tts/b8d0972fae04.m4a",
+   "culture": "fr/tts/44f782353365.m4a",
+   "découvrir": "fr/tts/cf1dee1bfe8a.m4a",
+   "l'employé": "fr/tts/c8e7c6457738.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "paul": "fr/tts/7376869869d0.m4a",
+   "répond": "fr/tts/6908e8b63537.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a"
   }
  }
 }

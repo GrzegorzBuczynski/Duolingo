@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zmieszałem / zmieszałam (wcześniej)",
-    "zmieszałeś / zmieszałaś (wcześniej)",
-    "zmieszał / zmieszała (wcześniej)",
-    "zmieszaliśmy / zmieszałyśmy (wcześniej)",
-    "zmieszaliście / zmieszałyście (wcześniej)",
-    "zmieszali / zmieszały (wcześniej)"
+    "zmieszałem / zmieszałam",
+    "zmieszałeś / zmieszałaś",
+    "zmieszał / zmieszała",
+    "zmieszaliśmy / zmieszałyśmy",
+    "zmieszaliście / zmieszałyście",
+    "zmieszali / zmieszały"
    ],
    "LIT": [
     "zmieszałem / zmieszałam",
@@ -42,12 +42,12 @@
     "zmieszali / zmieszały"
    ],
    "PERF": [
-    "zmieszałem / zmieszałam (już)",
-    "zmieszałeś / zmieszałaś (już)",
-    "zmieszał / zmieszała (już)",
-    "zmieszaliśmy / zmieszałyśmy (już)",
-    "zmieszaliście / zmieszałyście (już)",
-    "zmieszali / zmieszały (już)"
+    "zmieszałem / zmieszałam",
+    "zmieszałeś / zmieszałaś",
+    "zmieszał / zmieszała",
+    "zmieszaliśmy / zmieszałyśmy",
+    "zmieszaliście / zmieszałyście",
+    "zmieszali / zmieszały"
    ],
    "PRES": [
     "mieszam",
@@ -58,20 +58,20 @@
     "mieszają"
    ],
    "CONT": [
-    "mieszam (teraz)",
-    "mieszasz (teraz)",
-    "miesza (teraz)",
-    "mieszamy (teraz)",
-    "mieszacie (teraz)",
-    "mieszają (teraz)"
+    "mieszam",
+    "mieszasz",
+    "miesza",
+    "mieszamy",
+    "mieszacie",
+    "mieszają"
    ],
    "NEAR": [
-    "zmieszam (zaraz)",
-    "zmieszasz (zaraz)",
-    "zmiesza (zaraz)",
-    "zmieszamy (zaraz)",
-    "zmieszacie (zaraz)",
-    "zmieszają (zaraz)"
+    "zmieszam",
+    "zmieszasz",
+    "zmiesza",
+    "zmieszamy",
+    "zmieszacie",
+    "zmieszają"
    ],
    "FUT": [
     "zmieszam",
@@ -90,12 +90,12 @@
     "zmieszaliby / zmieszałyby"
    ],
    "COND2": [
-    "zmieszałbym / zmieszałabym (wtedy)",
-    "zmieszałbyś / zmieszałabyś (wtedy)",
-    "zmieszałby / zmieszałaby (wtedy)",
-    "zmieszalibyśmy / zmieszałybyśmy (wtedy)",
-    "zmieszalibyście / zmieszałybyście (wtedy)",
-    "zmieszaliby / zmieszałyby (wtedy)"
+    "zmieszałbym / zmieszałabym",
+    "zmieszałbyś / zmieszałabyś",
+    "zmieszałby / zmieszałaby",
+    "zmieszalibyśmy / zmieszałybyśmy",
+    "zmieszalibyście / zmieszałybyście",
+    "zmieszaliby / zmieszałyby"
    ],
    "SUBJ": [
     "żebym zmieszał / zmieszała",
@@ -106,12 +106,12 @@
     "żeby zmieszali / zmieszały"
    ],
    "SUBJ2": [
-    "żebym zmieszał / zmieszała (wtedy)",
-    "żebyś zmieszał / zmieszała (wtedy)",
-    "żeby zmieszał / zmieszała (wtedy)",
-    "żebyśmy zmieszali / zmieszały (wtedy)",
-    "żebyście zmieszali / zmieszały (wtedy)",
-    "żeby zmieszali / zmieszały (wtedy)"
+    "żebym zmieszał / zmieszała",
+    "żebyś zmieszał / zmieszała",
+    "żeby zmieszał / zmieszała",
+    "żebyśmy zmieszali / zmieszały",
+    "żebyście zmieszali / zmieszały",
+    "żeby zmieszali / zmieszały"
    ]
   },
   "en": {
@@ -410,16 +410,249 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Then she mixes the pastry with a wooden spoon.",
+     "pl": "Potem miesza ciasto drewnianą łyżką.",
+     "es": "Luego mezcla la masa con una cuchara de madera.",
+     "fr": "Puis il mélange la pâte avec une cuillère en bois."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Después frió la cebolla despacio y la mezcló con los tomates.",
+     "pl": "Potem usmażyła cebulę powoli i wymieszała ją z pomidorami.",
+     "fr": "Puis elle a fait frire les oignons lentement et les a mélangés aux tomates."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Luego mezcla la masa con una cuchara de madera.",
+     "pl": "Potem miesza ciasto drewnianą łyżką.",
+     "fr": "Puis il mélange la pâte avec une cuillère en bois."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Puis il mélange la pâte avec une cuillère en bois.",
+     "pl": "Potem miesza ciasto drewnianą łyżką.",
+     "es": "Luego mezcla la masa con una cuchara de madera."
+    },
+    {
+     "fr": "Il mélange tout dans un grand saladier et il goûte plusieurs fois.",
+     "pl": "Wszystko miesza w wielkiej misie i kilka razy smakuje.",
+     "es": "Mezcla todo en un bol grande y comprueba el sabor de la mezcla varias veces."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "mixes": {
+    "pl": "miesza",
+    "es": "mezcla",
+    "fr": "mélange"
+   },
+   "pastry": {
+    "pl": "ciastko",
+    "es": "pastel",
+    "fr": "pâtisserie"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "spoon": {
+    "pl": "łyżka",
+    "es": "la cuchara",
+    "fr": "cuillère"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "wooden": {
+    "pl": "drewniany",
+    "es": "de madera",
+    "fr": "en bois"
+   }
+  },
+  "es": {
+   "cebolla": {
+    "pl": "cebulę",
+    "fr": "oignon"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuchara": {
+    "pl": "łyżka",
+    "fr": "cuillère"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "despacio": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "frió": {
+    "pl": "usmażyła",
+    "fr": "a fait frire"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "luego": {
+    "pl": "potem",
+    "fr": "puis"
+   },
+   "madera": {
+    "pl": "drewno",
+    "fr": "bois"
+   },
+   "masa": {
+    "pl": "ciasto (masa)",
+    "fr": "pâte"
+   },
+   "mezcla": {
+    "pl": "mieszanka",
+    "fr": "mélange"
+   },
+   "mezcló": {
+    "pl": "wymieszała",
+    "fr": "a mélangé"
+   },
+   "tomates": {
+    "pl": "pomidory",
+    "fr": "tomates"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bois": {
+    "pl": "drewno",
+    "es": "madera"
+   },
+   "cuillère": {
+    "pl": "łyżka",
+    "es": "cuchara"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fois": {
+    "pl": "raz",
+    "es": "vez"
+   },
+   "goûte": {
+    "pl": "próbuje",
+    "es": "prueba"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "mélange": {
+    "pl": "miesza",
+    "es": "mezcla"
+   },
+   "plusieurs": {
+    "pl": "kilka",
+    "es": "varios"
+   },
+   "puis": {
+    "pl": "potem",
+    "es": "luego"
+   },
+   "pâte": {
+    "pl": "ciasto",
+    "es": "masa"
+   },
+   "saladier": {
+    "pl": "misa",
+    "es": "bol"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   }
+  }
  },
  "audio": {
   "en": {
    "to mix": "en/tts/21effdb29d92.m4a",
    "had mixed": "en/tts/6b325b3de81f.m4a",
-   "mixed": "en/tts/fea9f18b26b4.m4a",
    "have mixed": "en/tts/a5d6ad85e5e4.m4a",
    "has mixed": "en/tts/cf323e79f4fb.m4a",
    "mix": "en/tts/e1ef6e77535a.m4a",
@@ -434,7 +667,17 @@
    "were mixing": "en/tts/c52d6b7f3609.m4a",
    "am mixing": "en/tts/3a9840230861.m4a",
    "are mixing": "en/tts/353d9a38fa92.m4a",
-   "is mixing": "en/tts/6abe35d99a5d.m4a"
+   "is mixing": "en/tts/6abe35d99a5d.m4a",
+   "Then she mixes the pastry with a wooden spoon.": "en/tts/cb1346d5ad88.m4a",
+   "spoon": "en/tts/7ed36337e4bb.m4a",
+   "wooden": "en/tts/7d9a84f5e2d0.m4a",
+   "mixed": "en/tts/fea9f18b26b4.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "pastry": "en/tts/9cc877473f79.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "mezclar": "es/tts/facdc5025756.m4a",
@@ -502,7 +745,24 @@
    "mezclaras": "es/tts/7de36875899d.m4a",
    "mezcláramos": "es/tts/c1064a463db7.m4a",
    "mezclarais": "es/tts/ecaf2b9cd226.m4a",
-   "mezclaran": "es/tts/13378c89c3a0.m4a"
+   "mezclaran": "es/tts/13378c89c3a0.m4a",
+   "Después frió la cebolla despacio y la mezcló con los tomates.": "es/tts/cc54f75f7adf.m4a",
+   "Luego mezcla la masa con una cuchara de madera.": "es/tts/0ce56329b732.m4a",
+   "cuchara": "es/tts/2b9bb7c21542.m4a",
+   "frió": "es/tts/54ac584a415a.m4a",
+   "madera": "es/tts/9372f09533f2.m4a",
+   "masa": "es/tts/60460518edb9.m4a",
+   "cebolla": "es/tts/adfcb20ead79.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "despacio": "es/tts/0ea009245baf.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "luego": "es/tts/7614dcc2b91c.m4a",
+   "tomates": "es/tts/7b252b095fd1.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "mélanger": "fr/tts/86d38249da59.m4a",
@@ -566,7 +826,27 @@
    "ait mélangé": "fr/tts/638a738e34f0.m4a",
    "ayons mélangé": "fr/tts/5f616a5e69b0.m4a",
    "ayez mélangé": "fr/tts/bd41b3b42edd.m4a",
-   "aient mélangé": "fr/tts/48d60ee40611.m4a"
+   "aient mélangé": "fr/tts/48d60ee40611.m4a",
+   "Puis il mélange la pâte avec une cuillère en bois.": "fr/tts/02c12a800659.m4a",
+   "Il mélange tout dans un grand saladier et il goûte plusieurs fois.": "fr/tts/ff9cf56c5d6b.m4a",
+   "cuillère": "fr/tts/9b0b84404e72.m4a",
+   "pâte": "fr/tts/5c156988d902.m4a",
+   "saladier": "fr/tts/a2d90fdab3db.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "bois": "fr/tts/550e6991471a.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "goûte": "fr/tts/83b065dd530c.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "plusieurs": "fr/tts/229abc976f9a.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a"
   }
  }
 }

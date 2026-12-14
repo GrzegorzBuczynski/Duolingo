@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "skusiłem / skusiłam (wcześniej)",
-    "skusiłeś / skusiłaś (wcześniej)",
-    "skusił / skusiła (wcześniej)",
-    "skusiliśmy / skusiłyśmy (wcześniej)",
-    "skusiliście / skusiłyście (wcześniej)",
-    "skusili / skusiły (wcześniej)"
+    "skusiłem / skusiłam",
+    "skusiłeś / skusiłaś",
+    "skusił / skusiła",
+    "skusiliśmy / skusiłyśmy",
+    "skusiliście / skusiłyście",
+    "skusili / skusiły"
    ],
    "LIT": [
     "skusiłem / skusiłam",
@@ -42,12 +42,12 @@
     "skusili / skusiły"
    ],
    "PERF": [
-    "skusiłem / skusiłam (już)",
-    "skusiłeś / skusiłaś (już)",
-    "skusił / skusiła (już)",
-    "skusiliśmy / skusiłyśmy (już)",
-    "skusiliście / skusiłyście (już)",
-    "skusili / skusiły (już)"
+    "skusiłem / skusiłam",
+    "skusiłeś / skusiłaś",
+    "skusił / skusiła",
+    "skusiliśmy / skusiłyśmy",
+    "skusiliście / skusiłyście",
+    "skusili / skusiły"
    ],
    "PRES": [
     "kuszę",
@@ -58,20 +58,20 @@
     "kuszą"
    ],
    "CONT": [
-    "kuszę (teraz)",
-    "kusisz (teraz)",
-    "kusi (teraz)",
-    "kusimy (teraz)",
-    "kusicie (teraz)",
-    "kuszą (teraz)"
+    "kuszę",
+    "kusisz",
+    "kusi",
+    "kusimy",
+    "kusicie",
+    "kuszą"
    ],
    "NEAR": [
-    "skuszę (zaraz)",
-    "skusisz (zaraz)",
-    "skusi (zaraz)",
-    "skusimy (zaraz)",
-    "skusicie (zaraz)",
-    "skuszą (zaraz)"
+    "skuszę",
+    "skusisz",
+    "skusi",
+    "skusimy",
+    "skusicie",
+    "skuszą"
    ],
    "FUT": [
     "skuszę",
@@ -90,12 +90,12 @@
     "skusiliby / skusiłyby"
    ],
    "COND2": [
-    "skusiłbym / skusiłabym (wtedy)",
-    "skusiłbyś / skusiłabyś (wtedy)",
-    "skusiłby / skusiłaby (wtedy)",
-    "skusilibyśmy / skusiłybyśmy (wtedy)",
-    "skusilibyście / skusiłybyście (wtedy)",
-    "skusiliby / skusiłyby (wtedy)"
+    "skusiłbym / skusiłabym",
+    "skusiłbyś / skusiłabyś",
+    "skusiłby / skusiłaby",
+    "skusilibyśmy / skusiłybyśmy",
+    "skusilibyście / skusiłybyście",
+    "skusiliby / skusiłyby"
    ],
    "SUBJ": [
     "żebym skusił / skusiła",
@@ -106,12 +106,12 @@
     "żeby skusili / skusiły"
    ],
    "SUBJ2": [
-    "żebym skusił / skusiła (wtedy)",
-    "żebyś skusił / skusiła (wtedy)",
-    "żeby skusił / skusiła (wtedy)",
-    "żebyśmy skusili / skusiły (wtedy)",
-    "żebyście skusili / skusiły (wtedy)",
-    "żeby skusili / skusiły (wtedy)"
+    "żebym skusił / skusiła",
+    "żebyś skusił / skusiła",
+    "żeby skusił / skusiła",
+    "żebyśmy skusili / skusiły",
+    "żebyście skusili / skusiły",
+    "żeby skusili / skusiły"
    ]
   },
   "en": {
@@ -410,9 +410,71 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "IMPF": [
+    {
+     "es": "Sin embargo, la idea de probar algo nuevo la tentaba cada vez más.",
+     "pl": "Jednak idea spróbowania czegoś nowego kusiła ją coraz bardziej.",
+     "fr": "Néanmoins, l'idée d'essayer quelque chose de neuf la tentait de plus en plus."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "algo": {
+    "pl": "coś",
+    "fr": "quelque chose"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "embargo": {
+    "pl": "jednak (sin embargo)",
+    "fr": "sin embargo — cependant"
+   },
+   "idea": {
+    "pl": "pomysł",
+    "fr": "idée"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau"
+   },
+   "probar": {
+    "pl": "spróbować",
+    "fr": "essayer"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "tentaba": {
+    "pl": "kusiła",
+    "fr": "tentait"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,7 +564,19 @@
    "tentaras": "es/tts/5bb5063be0b4.m4a",
    "tentáramos": "es/tts/f03d6a2e6eff.m4a",
    "tentarais": "es/tts/028b7167caf7.m4a",
-   "tentaran": "es/tts/dc8a2e2bd878.m4a"
+   "tentaran": "es/tts/dc8a2e2bd878.m4a",
+   "Sin embargo, la idea de probar algo nuevo la tentaba cada vez más.": "es/tts/a3a8f42a3840.m4a",
+   "probar": "es/tts/f80ef4d31144.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "embargo": "es/tts/55eb9bdf61af.m4a",
+   "idea": "es/tts/081770b41fba.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a"
   },
   "fr": {
    "tenter": "fr/tts/3ad2af87ffae.m4a",
@@ -528,7 +602,6 @@
    "avons tenté": "fr/tts/c4048f9ea34b.m4a",
    "avez tenté": "fr/tts/c63c0ed2801c.m4a",
    "ont tenté": "fr/tts/9e2648c5528a.m4a",
-   "tente": "fr/tts/93db1f8a5c75.m4a",
    "tentes": "fr/tts/dfbc4c52f33e.m4a",
    "tentons": "fr/tts/25880b88bdf6.m4a",
    "tentez": "fr/tts/51980f0985dc.m4a",
@@ -566,7 +639,8 @@
    "ait tenté": "fr/tts/519b98af0133.m4a",
    "ayons tenté": "fr/tts/604258792641.m4a",
    "ayez tenté": "fr/tts/a77f12254e14.m4a",
-   "aient tenté": "fr/tts/602e530c9370.m4a"
+   "aient tenté": "fr/tts/602e530c9370.m4a",
+   "tente": "fr/tts/93db1f8a5c75.m4a"
   }
  }
 }

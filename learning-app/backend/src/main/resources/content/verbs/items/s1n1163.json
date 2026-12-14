@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "walczyłem / walczyłam (wcześniej)",
-    "walczyłeś / walczyłaś (wcześniej)",
-    "walczył / walczyła (wcześniej)",
-    "walczyliśmy / walczyłyśmy (wcześniej)",
-    "walczyliście / walczyłyście (wcześniej)",
-    "walczyli / walczyły (wcześniej)"
+    "walczyłem / walczyłam",
+    "walczyłeś / walczyłaś",
+    "walczył / walczyła",
+    "walczyliśmy / walczyłyśmy",
+    "walczyliście / walczyłyście",
+    "walczyli / walczyły"
    ],
    "LIT": [
     "walczyłem / walczyłam",
@@ -42,12 +42,12 @@
     "walczyli / walczyły"
    ],
    "PERF": [
-    "walczyłem / walczyłam (już)",
-    "walczyłeś / walczyłaś (już)",
-    "walczył / walczyła (już)",
-    "walczyliśmy / walczyłyśmy (już)",
-    "walczyliście / walczyłyście (już)",
-    "walczyli / walczyły (już)"
+    "walczyłem / walczyłam",
+    "walczyłeś / walczyłaś",
+    "walczył / walczyła",
+    "walczyliśmy / walczyłyśmy",
+    "walczyliście / walczyłyście",
+    "walczyli / walczyły"
    ],
    "PRES": [
     "walczę",
@@ -58,20 +58,20 @@
     "walczą"
    ],
    "CONT": [
-    "walczę (teraz)",
-    "walczysz (teraz)",
-    "walczy (teraz)",
-    "walczymy (teraz)",
-    "walczycie (teraz)",
-    "walczą (teraz)"
+    "walczę",
+    "walczysz",
+    "walczy",
+    "walczymy",
+    "walczycie",
+    "walczą"
    ],
    "NEAR": [
-    "będę walczył / walczyła (zaraz)",
-    "będziesz walczył / walczyła (zaraz)",
-    "będzie walczył / walczyła (zaraz)",
-    "będziemy walczyli / walczyły (zaraz)",
-    "będziecie walczyli / walczyły (zaraz)",
-    "będą walczyli / walczyły (zaraz)"
+    "będę walczył / walczyła",
+    "będziesz walczył / walczyła",
+    "będzie walczył / walczyła",
+    "będziemy walczyli / walczyły",
+    "będziecie walczyli / walczyły",
+    "będą walczyli / walczyły"
    ],
    "FUT": [
     "będę walczył / walczyła",
@@ -90,12 +90,12 @@
     "walczyliby / walczyłyby"
    ],
    "COND2": [
-    "walczyłbym / walczyłabym (wtedy)",
-    "walczyłbyś / walczyłabyś (wtedy)",
-    "walczyłby / walczyłaby (wtedy)",
-    "walczylibyśmy / walczyłybyśmy (wtedy)",
-    "walczylibyście / walczyłybyście (wtedy)",
-    "walczyliby / walczyłyby (wtedy)"
+    "walczyłbym / walczyłabym",
+    "walczyłbyś / walczyłabyś",
+    "walczyłby / walczyłaby",
+    "walczylibyśmy / walczyłybyśmy",
+    "walczylibyście / walczyłybyście",
+    "walczyliby / walczyłyby"
    ],
    "SUBJ": [
     "żebym walczył / walczyła",
@@ -106,12 +106,12 @@
     "żeby walczyli / walczyły"
    ],
    "SUBJ2": [
-    "żebym walczył / walczyła (wtedy)",
-    "żebyś walczył / walczyła (wtedy)",
-    "żeby walczył / walczyła (wtedy)",
-    "żebyśmy walczyli / walczyły (wtedy)",
-    "żebyście walczyli / walczyły (wtedy)",
-    "żeby walczyli / walczyły (wtedy)"
+    "żebym walczył / walczyła",
+    "żebyś walczył / walczyła",
+    "żeby walczył / walczyła",
+    "żebyśmy walczyli / walczyły",
+    "żebyście walczyli / walczyły",
+    "żeby walczyli / walczyły"
    ]
   },
   "en": {
@@ -410,9 +410,75 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "En la final, Dani luchó con pura determinación y ganó en el último asalto.",
+     "pl": "W finale Dani walczył z czystą determinacją i wygrał w ostatniej rundzie.",
+     "fr": "En finale, Dani a lutté avec une pure détermination et a gagné au dernier round."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "asalto": {
+    "pl": "runda (w boksie)",
+    "fr": "round (en boxe)"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "dani": {
+    "pl": "Dani (imię)",
+    "fr": "Dani (nombre)"
+   },
+   "determinación": {
+    "pl": "determinacja",
+    "fr": "détermination"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "final": {
+    "pl": "koniec",
+    "fr": "fin"
+   },
+   "ganó": {
+    "pl": "wygrał",
+    "fr": "a gagné"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "luchó": {
+    "pl": "walczył",
+    "fr": "a lutté / a combattu"
+   },
+   "pura": {
+    "pl": "czysta",
+    "fr": "pure"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "último": {
+    "pl": "ostatni",
+    "fr": "dernier"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,7 +568,20 @@
    "lucharas": "es/tts/aeaa0a701cac.m4a",
    "lucháramos": "es/tts/73a8c0bc32ee.m4a",
    "lucharais": "es/tts/ada59dd12e82.m4a",
-   "lucharan": "es/tts/bbf2243b351f.m4a"
+   "lucharan": "es/tts/bbf2243b351f.m4a",
+   "En la final, Dani luchó con pura determinación y ganó en el último asalto.": "es/tts/da685264141e.m4a",
+   "asalto": "es/tts/a0951da220c9.m4a",
+   "determinación": "es/tts/83cbf818ff7d.m4a",
+   "pura": "es/tts/7380105ab7b4.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "dani": "es/tts/02300b40d1fa.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "final": "es/tts/ceb9fcfaa8c1.m4a",
+   "ganó": "es/tts/c6e2bba21fcb.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "último": "es/tts/c435a1b36640.m4a"
   },
   "fr": {
    "se battre": "fr/tts/1c0b1b0c6d97.m4a",

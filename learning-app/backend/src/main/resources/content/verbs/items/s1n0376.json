@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przypomniałem / przypomniałam (wcześniej)",
-    "przypomniałeś / przypomniałaś (wcześniej)",
-    "przypomniał / przypomniała (wcześniej)",
-    "przypomnieliśmy / przypomniałyśmy (wcześniej)",
-    "przypomnieliście / przypomniałyście (wcześniej)",
-    "przypomnieli / przypomniały (wcześniej)"
+    "przypomniałem / przypomniałam",
+    "przypomniałeś / przypomniałaś",
+    "przypomniał / przypomniała",
+    "przypomnieliśmy / przypomniałyśmy",
+    "przypomnieliście / przypomniałyście",
+    "przypomnieli / przypomniały"
    ],
    "LIT": [
     "przypomniałem / przypomniałam",
@@ -42,12 +42,12 @@
     "przypomnieli / przypomniały"
    ],
    "PERF": [
-    "przypomniałem / przypomniałam (już)",
-    "przypomniałeś / przypomniałaś (już)",
-    "przypomniał / przypomniała (już)",
-    "przypomnieliśmy / przypomniałyśmy (już)",
-    "przypomnieliście / przypomniałyście (już)",
-    "przypomnieli / przypomniały (już)"
+    "przypomniałem / przypomniałam",
+    "przypomniałeś / przypomniałaś",
+    "przypomniał / przypomniała",
+    "przypomnieliśmy / przypomniałyśmy",
+    "przypomnieliście / przypomniałyście",
+    "przypomnieli / przypomniały"
    ],
    "PRES": [
     "przypominam",
@@ -58,20 +58,20 @@
     "przypominają"
    ],
    "CONT": [
-    "przypominam (teraz)",
-    "przypominasz (teraz)",
-    "przypomina (teraz)",
-    "przypominamy (teraz)",
-    "przypominacie (teraz)",
-    "przypominają (teraz)"
+    "przypominam",
+    "przypominasz",
+    "przypomina",
+    "przypominamy",
+    "przypominacie",
+    "przypominają"
    ],
    "NEAR": [
-    "przypomnę (zaraz)",
-    "przypomnisz (zaraz)",
-    "przypomni (zaraz)",
-    "przypomnimy (zaraz)",
-    "przypomnicie (zaraz)",
-    "przypomną (zaraz)"
+    "przypomnę",
+    "przypomnisz",
+    "przypomni",
+    "przypomnimy",
+    "przypomnicie",
+    "przypomną"
    ],
    "FUT": [
     "przypomnę",
@@ -90,12 +90,12 @@
     "przypomnieliby / przypomniałyby"
    ],
    "COND2": [
-    "przypomniałbym / przypomniałabym (wtedy)",
-    "przypomniałbyś / przypomniałabyś (wtedy)",
-    "przypomniałby / przypomniałaby (wtedy)",
-    "przypomnielibyśmy / przypomniałybyśmy (wtedy)",
-    "przypomnielibyście / przypomniałybyście (wtedy)",
-    "przypomnieliby / przypomniałyby (wtedy)"
+    "przypomniałbym / przypomniałabym",
+    "przypomniałbyś / przypomniałabyś",
+    "przypomniałby / przypomniałaby",
+    "przypomnielibyśmy / przypomniałybyśmy",
+    "przypomnielibyście / przypomniałybyście",
+    "przypomnieliby / przypomniałyby"
    ],
    "SUBJ": [
     "żebym przypomniał / przypomniała",
@@ -106,12 +106,12 @@
     "żeby przypomnieli / przypomniały"
    ],
    "SUBJ2": [
-    "żebym przypomniał / przypomniała (wtedy)",
-    "żebyś przypomniał / przypomniała (wtedy)",
-    "żeby przypomniał / przypomniała (wtedy)",
-    "żebyśmy przypomnieli / przypomniały (wtedy)",
-    "żebyście przypomnieli / przypomniały (wtedy)",
-    "żeby przypomnieli / przypomniały (wtedy)"
+    "żebym przypomniał / przypomniała",
+    "żebyś przypomniał / przypomniała",
+    "żeby przypomniał / przypomniała",
+    "żebyśmy przypomnieli / przypomniały",
+    "żebyście przypomnieli / przypomniały",
+    "żeby przypomnieli / przypomniały"
    ]
   },
   "en": {
@@ -410,10 +410,355 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "IMPF": [
+    {
+     "es": "Mi abuela Carmen cocinaba un arroz con pollo que toda la familia recordaba.",
+     "pl": "Moja babcia Carmen gotowała ryż z kurczakiem, który cała rodzina pamiętała.",
+     "fr": "Ma grand-mère Carmen préparait un riz au poulet dont toute la famille se souvenait."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "El entrenador recordó a Victor que esa calidad era necesaria.",
+     "pl": "Trener przypomniał Victorowi, że taka jakość jest konieczna.",
+     "fr": "L'entraîneur a rappelé à Victor que cette qualité était nécessaire."
+    },
+    {
+     "es": "Recordó que la receta era de su abuela, la mejor cocinera del pueblo.",
+     "pl": "Przypomniał sobie, że ten przepis należał do jego babci, najlepszej kucharki w miasteczku.",
+     "fr": "Il s'est rappelé que la recette appartenait à sa grand-mère, la meilleure cuisinière du village."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Zoe recuerda a la mujer de la falda roja.",
+     "pl": "Zoe przypomina sobie kobietę w czerwonej spódnicy.",
+     "fr": "Zoe pense à la femme à la jupe rouge."
+    },
+    {
+     "es": "Hay un montón de pastel, y cada pastel le recuerda al abuelo su infancia.",
+     "pl": "Jest mnóstwo ciasta, a każde ciasto przypomina dziadkowi jego dzieciństwo.",
+     "fr": "Il y a plein de gâteau, et chaque gâteau rappelle son enfance."
+    }
+   ],
+   "COND": [
+    {
+     "es": "El agente le dijo que recordaría aquel lugar vívidamente para siempre.",
+     "pl": "Agent powiedział mu, że na zawsze żywo zapamięta to miejsce.",
+     "fr": "L'agent lui a dit qu'il se souviendrait toujours vivement de cet endroit."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "L'entraîneur a rappelé à Victor que cette qualité était nécessaire.",
+     "pl": "Trener przypomniał Victorowi, że taka jakość jest konieczna.",
+     "es": "El entrenador recordó a Victor que esa calidad era necesaria."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Il y a plein de gâteau, et chaque gâteau rappelle son enfance.",
+     "pl": "Jest mnóstwo ciasta, a każde ciasto przypomina dziadkowi jego dzieciństwo.",
+     "es": "Hay un montón de pastel, y cada pastel le recuerda al abuelo su infancia."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "abuelo": {
+    "pl": "dziadek",
+    "fr": "grand-père"
+   },
+   "agente": {
+    "pl": "agent",
+    "fr": "agent"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "cet"
+   },
+   "arroz": {
+    "pl": "ryż",
+    "fr": "riz"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "calidad": {
+    "pl": "jakość",
+    "fr": "qualité"
+   },
+   "carmen": {
+    "pl": "Carmen (imię)",
+    "fr": "Carmen (prénom)"
+   },
+   "cocinaba": {
+    "pl": "gotował",
+    "fr": "cuisinait"
+   },
+   "cocinera": {
+    "pl": "kucharka",
+    "fr": "cuisinière"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "dijo": {
+    "pl": "powiedział",
+    "fr": "a dit"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "entrenador": {
+    "pl": "trener",
+    "fr": "entraîneur"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "falda": {
+    "pl": "spódnica",
+    "fr": "jupe"
+   },
+   "familia": {
+    "pl": "rodzina",
+    "fr": "famille"
+   },
+   "hay": {
+    "pl": "jest, znajduje się",
+    "fr": "il y a"
+   },
+   "infancia": {
+    "pl": "dzieciństwo",
+    "fr": "enfance"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "lugar": {
+    "pl": "miejsce",
+    "fr": "endroit"
+   },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "montón": {
+    "pl": "sterta",
+    "fr": "tas / pile"
+   },
+   "mujer": {
+    "pl": "kobieta",
+    "fr": "femme"
+   },
+   "necesaria": {
+    "pl": "konieczna, potrzebna",
+    "fr": "nécessaire"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pastel": {
+    "pl": "ciasto",
+    "fr": "gâteau"
+   },
+   "pollo": {
+    "pl": "kurczak",
+    "fr": "poulet"
+   },
+   "pueblo": {
+    "pl": "miasteczko",
+    "fr": "village"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "receta": {
+    "pl": "przepis",
+    "fr": "recette"
+   },
+   "recordaba": {
+    "pl": "pamiętała",
+    "fr": "se souvenait"
+   },
+   "recordaría": {
+    "pl": "zapamięta (czas przyszły w przeszłości)",
+    "fr": "se souviendrait (futur dans le passé)"
+   },
+   "recordó": {
+    "pl": "przypomniał sobie",
+    "fr": "rappela"
+   },
+   "recuerda": {
+    "pl": "przypomina sobie",
+    "fr": "pense à / se rappelle"
+   },
+   "roja": {
+    "pl": "czerwona",
+    "fr": "rouge"
+   },
+   "siempre": {
+    "pl": "zawsze",
+    "fr": "toujours"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "toda": {
+    "pl": "cała",
+    "fr": "toute"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "victor": {
+    "pl": "Victor (imię)",
+    "fr": "Victor (prénom)"
+   },
+   "vívidamente": {
+    "pl": "żywo",
+    "fr": "vivement"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "zoe": {
+    "pl": "Zoe (imię)",
+    "fr": "Zoe (prénom)"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "cette": {
+    "pl": "ta",
+    "es": "esta"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "enfance": {
+    "pl": "dzieciństwo",
+    "es": "infancia"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "gâteau": {
+    "pl": "ciasto",
+    "es": "pastel"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'entraîneur": {
+    "pl": "trener",
+    "es": "el entrenador"
+   },
+   "nécessaire": {
+    "pl": "konieczny",
+    "es": "necesario"
+   },
+   "plein": {
+    "pl": "pełen",
+    "es": "lleno"
+   },
+   "qualité": {
+    "pl": "jakość",
+    "es": "calidad"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "rappelle": {
+    "pl": "przypomina",
+    "es": "recuerda"
+   },
+   "rappelé": {
+    "pl": "przypomniał",
+    "es": "recordado"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "victor": {
+    "pl": "Victor (imię)",
+    "es": "Victor (nombre)"
+   },
+   "y": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -443,7 +788,6 @@
    "habíamos recordado": "es/tts/4f265215e323.m4a",
    "habíais recordado": "es/tts/8eb77b88164c.m4a",
    "habían recordado": "es/tts/16da27ceff5b.m4a",
-   "recordaba": "es/tts/9e3834af3997.m4a",
    "recordabas": "es/tts/57277cdc3218.m4a",
    "recordábamos": "es/tts/d8b21e9a0180.m4a",
    "recordabais": "es/tts/22bab60cca16.m4a",
@@ -460,7 +804,6 @@
    "hemos recordado": "es/tts/172bbd5dd716.m4a",
    "habéis recordado": "es/tts/9d2d7b25ebd2.m4a",
    "han recordado": "es/tts/61e6f4fa6cf4.m4a",
-   "recuerdo": "es/tts/4cc91d89c418.m4a",
    "recuerdas": "es/tts/51d5e1697474.m4a",
    "recuerda": "es/tts/464e452c30e5.m4a",
    "recordáis": "es/tts/b8019ddedadc.m4a",
@@ -502,7 +845,62 @@
    "recordaras": "es/tts/895a37893f19.m4a",
    "recordáramos": "es/tts/b0baea2bb5c3.m4a",
    "recordarais": "es/tts/4c5633eeb137.m4a",
-   "recordaran": "es/tts/6ab5c82af3ce.m4a"
+   "recordaran": "es/tts/6ab5c82af3ce.m4a",
+   "El entrenador recordó a Victor que esa calidad era necesaria.": "es/tts/4b0a08e4aafa.m4a",
+   "Recordó que la receta era de su abuela, la mejor cocinera del pueblo.": "es/tts/2153e6c4a0a9.m4a",
+   "Zoe recuerda a la mujer de la falda roja.": "es/tts/aa5a906cd55e.m4a",
+   "Hay un montón de pastel, y cada pastel le recuerda al abuelo su infancia.": "es/tts/928504841eb2.m4a",
+   "El agente le dijo que recordaría aquel lugar vívidamente para siempre.": "es/tts/7224605ab60e.m4a",
+   "calidad": "es/tts/f0441f1cff5e.m4a",
+   "cocinera": "es/tts/44d59c8a143a.m4a",
+   "falda": "es/tts/81df4659f6ca.m4a",
+   "hay": "es/tts/303b47a69e6e.m4a",
+   "montón": "es/tts/3c1e3fff58f5.m4a",
+   "necesaria": "es/tts/42bcb654685f.m4a",
+   "vívidamente": "es/tts/a6dda96af832.m4a",
+   "recordaba": "es/tts/9e3834af3997.m4a",
+   "recuerdo": "es/tts/4cc91d89c418.m4a",
+   "Mi abuela Carmen cocinaba un arroz con pollo que toda la familia recordaba.": "es/tts/45edc5d24815.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "abuelo": "es/tts/a21cec211fb7.m4a",
+   "agente": "es/tts/7eb145586e89.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "arroz": "es/tts/4c11548097f8.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "carmen": "es/tts/4a16e1c0b66e.m4a",
+   "cocinaba": "es/tts/047fc7b06c70.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "dijo": "es/tts/86b37d4b2623.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "entrenador": "es/tts/9810d1ec311a.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "familia": "es/tts/fe9cd8258ccf.m4a",
+   "infancia": "es/tts/d6558d311856.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "lugar": "es/tts/add788c2f982.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "mujer": "es/tts/17a8a9844fd3.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "pastel": "es/tts/7c7c033fa9cb.m4a",
+   "pollo": "es/tts/4fc9d0ced768.m4a",
+   "pueblo": "es/tts/e5cab4a8a7e6.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "receta": "es/tts/59e0d474058e.m4a",
+   "roja": "es/tts/82e61d30cc95.m4a",
+   "siempre": "es/tts/aa77f334b779.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "victor": "es/tts/9c5ce28fd70c.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "zoe": "es/tts/05d3248efa8b.m4a"
   },
   "fr": {
    "rappeler": "fr/tts/ca18c79f1adc.m4a",
@@ -566,7 +964,28 @@
    "ait rappelé": "fr/tts/57faf8094212.m4a",
    "ayons rappelé": "fr/tts/788c74dc439b.m4a",
    "ayez rappelé": "fr/tts/60e3a5d2284b.m4a",
-   "aient rappelé": "fr/tts/fbd9490b0318.m4a"
+   "aient rappelé": "fr/tts/fbd9490b0318.m4a",
+   "L'entraîneur a rappelé à Victor que cette qualité était nécessaire.": "fr/tts/55738ac1a33c.m4a",
+   "Il y a plein de gâteau, et chaque gâteau rappelle son enfance.": "fr/tts/0301c21ba02f.m4a",
+   "enfance": "fr/tts/81eb6415cc9f.m4a",
+   "nécessaire": "fr/tts/7f27bdd19187.m4a",
+   "qualité": "fr/tts/8c8e2745da2c.m4a",
+   "rappelé": "fr/tts/0f3718111a9b.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "cette": "fr/tts/686ff2091db2.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "gâteau": "fr/tts/ceff49293c52.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "l'entraîneur": "fr/tts/33f41ae7ef77.m4a",
+   "plein": "fr/tts/9285a8097b8c.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "victor": "fr/tts/f36a39899bba.m4a",
+   "y": "fr/tts/fba3fe4f5941.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

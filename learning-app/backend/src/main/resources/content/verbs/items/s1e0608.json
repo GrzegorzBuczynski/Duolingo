@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "podróżowałem / podróżowałam (wcześniej)",
-    "podróżowałeś / podróżowałaś (wcześniej)",
-    "podróżował / podróżowała (wcześniej)",
-    "podróżowaliśmy / podróżowałyśmy (wcześniej)",
-    "podróżowaliście / podróżowałyście (wcześniej)",
-    "podróżowali / podróżowały (wcześniej)"
+    "podróżowałem / podróżowałam",
+    "podróżowałeś / podróżowałaś",
+    "podróżował / podróżowała",
+    "podróżowaliśmy / podróżowałyśmy",
+    "podróżowaliście / podróżowałyście",
+    "podróżowali / podróżowały"
    ],
    "LIT": [
     "podróżowałem / podróżowałam",
@@ -42,12 +42,12 @@
     "podróżowali / podróżowały"
    ],
    "PERF": [
-    "podróżowałem / podróżowałam (już)",
-    "podróżowałeś / podróżowałaś (już)",
-    "podróżował / podróżowała (już)",
-    "podróżowaliśmy / podróżowałyśmy (już)",
-    "podróżowaliście / podróżowałyście (już)",
-    "podróżowali / podróżowały (już)"
+    "podróżowałem / podróżowałam",
+    "podróżowałeś / podróżowałaś",
+    "podróżował / podróżowała",
+    "podróżowaliśmy / podróżowałyśmy",
+    "podróżowaliście / podróżowałyście",
+    "podróżowali / podróżowały"
    ],
    "PRES": [
     "podróżuję",
@@ -58,20 +58,20 @@
     "podróżują"
    ],
    "CONT": [
-    "podróżuję (teraz)",
-    "podróżujesz (teraz)",
-    "podróżuje (teraz)",
-    "podróżujemy (teraz)",
-    "podróżujecie (teraz)",
-    "podróżują (teraz)"
+    "podróżuję",
+    "podróżujesz",
+    "podróżuje",
+    "podróżujemy",
+    "podróżujecie",
+    "podróżują"
    ],
    "NEAR": [
-    "będę podróżował / podróżowała (zaraz)",
-    "będziesz podróżował / podróżowała (zaraz)",
-    "będzie podróżował / podróżowała (zaraz)",
-    "będziemy podróżowali / podróżowały (zaraz)",
-    "będziecie podróżowali / podróżowały (zaraz)",
-    "będą podróżowali / podróżowały (zaraz)"
+    "będę podróżował / podróżowała",
+    "będziesz podróżował / podróżowała",
+    "będzie podróżował / podróżowała",
+    "będziemy podróżowali / podróżowały",
+    "będziecie podróżowali / podróżowały",
+    "będą podróżowali / podróżowały"
    ],
    "FUT": [
     "będę podróżował / podróżowała",
@@ -90,12 +90,12 @@
     "podróżowaliby / podróżowałyby"
    ],
    "COND2": [
-    "podróżowałbym / podróżowałabym (wtedy)",
-    "podróżowałbyś / podróżowałabyś (wtedy)",
-    "podróżowałby / podróżowałaby (wtedy)",
-    "podróżowalibyśmy / podróżowałybyśmy (wtedy)",
-    "podróżowalibyście / podróżowałybyście (wtedy)",
-    "podróżowaliby / podróżowałyby (wtedy)"
+    "podróżowałbym / podróżowałabym",
+    "podróżowałbyś / podróżowałabyś",
+    "podróżowałby / podróżowałaby",
+    "podróżowalibyśmy / podróżowałybyśmy",
+    "podróżowalibyście / podróżowałybyście",
+    "podróżowaliby / podróżowałyby"
    ],
    "SUBJ": [
     "żebym podróżował / podróżowała",
@@ -106,12 +106,12 @@
     "żeby podróżowali / podróżowały"
    ],
    "SUBJ2": [
-    "żebym podróżował / podróżowała (wtedy)",
-    "żebyś podróżował / podróżowała (wtedy)",
-    "żeby podróżował / podróżowała (wtedy)",
-    "żebyśmy podróżowali / podróżowały (wtedy)",
-    "żebyście podróżowali / podróżowały (wtedy)",
-    "żeby podróżowali / podróżowały (wtedy)"
+    "żebym podróżował / podróżowała",
+    "żebyś podróżował / podróżowała",
+    "żeby podróżował / podróżowała",
+    "żebyśmy podróżowali / podróżowały",
+    "żebyście podróżowali / podróżowały",
+    "żeby podróżowali / podróżowały"
    ]
   },
   "en": {
@@ -410,10 +410,615 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "We travelled there by plane.",
+     "pl": "Polecieliśmy tam samolotem.",
+     "es": "Fuimos allí en avión.",
+     "fr": "Nous y sommes allés en avion."
+    },
+    {
+     "en": "Julián travelled in an enormous balloon over the mountains in the south.",
+     "pl": "Julián poleciał ogromnym balonem nad górami na południu.",
+     "es": "Julián viajó en un globo enorme sobre las montañas del sur.",
+     "fr": "Julián a volé dans un ballon énorme au-dessus des montagnes du sud."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "He travels along the coast.",
+     "pl": "Podróżuje wzdłuż wybrzeża.",
+     "es": "Viaja a lo largo de la costa.",
+     "fr": "Il voyage au long de la côte."
+    },
+    {
+     "en": "Blas travels to Europe in July.",
+     "pl": "Blas podróżuje do Europy w lipcu.",
+     "es": "Blas viaja a Europa en julio.",
+     "fr": "Blas voyage en Europe en juillet."
+    },
+    {
+     "en": "Pablo travels in his uncle's truck.",
+     "pl": "Pablo podróżuje ciężarówką swojego wujka.",
+     "es": "Pablo viaja en el camión de su tío.",
+     "fr": "Pablo voyage dans le camion de son oncle."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Era un joven alfarero que viajaba con un circo.",
+     "pl": "Był młodym garncarzem, który podróżował z cyrkiem.",
+     "fr": "C'était un jeune potier qui voyageait avec un cirque."
+    },
+    {
+     "es": "Nathan era un joven mochilero que viajaba por el sureste de Asia.",
+     "pl": "Nathan był młodym turystą z plecakiem, który podróżował po południowo-wschodniej Azji.",
+     "fr": "Nathan était un jeune routard qui voyageait dans le sud-est de l'Asie."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Julián viajó en un globo enorme sobre las montañas del sur.",
+     "pl": "Julián poleciał ogromnym balonem nad górami na południu.",
+     "fr": "Julián a volé dans un ballon énorme au-dessus des montagnes du sud."
+    },
+    {
+     "es": "El pasado diciembre Daniel viajó a un reencuentro familiar en un valle.",
+     "pl": "W zeszłym grudniu Daniel pojechał na spotkanie rodzinne w dolinie.",
+     "fr": "En décembre dernier, Daniel est allé à des retrouvailles dans une petite vallée."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Blas viaja a Europa en julio.",
+     "pl": "Blas podróżuje do Europy w lipcu.",
+     "fr": "Blas voyage en Europe en juillet."
+    },
+    {
+     "es": "Viaja a lo largo de la costa.",
+     "pl": "Podróżuje wzdłuż wybrzeża.",
+     "fr": "Il voyage au long de la côte."
+    },
+    {
+     "es": "Pablo viaja en el camión de su tío.",
+     "pl": "Pablo podróżuje ciężarówką swojego wujka.",
+     "fr": "Pablo voyage dans le camion de son oncle."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "C'était un jeune potier qui voyageait avec un cirque.",
+     "pl": "Był młodym garncarzem, który podróżował z cyrkiem.",
+     "es": "Era un joven alfarero que viajaba con un circo."
+    },
+    {
+     "fr": "Nathan était un jeune routard qui voyageait dans le sud-est de l'Asie.",
+     "pl": "Nathan był młodym turystą z plecakiem, który podróżował po południowo-wschodniej Azji.",
+     "es": "Nathan era un joven mochilero que viajaba por el sureste de Asia."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Nous y avons voyagé en avion.",
+     "pl": "Polecieliśmy tam samolotem.",
+     "es": "Viajamos allí en avión."
+    },
+    {
+     "fr": "L'été dernier, Julia a voyagé en Suisse avec son ami Mark.",
+     "pl": "W zeszłe lato Julia pojechała do Szwajcarii ze swoim przyjacielem Markiem.",
+     "es": "El verano pasado Julia viajó a Suiza con su amigo Mark."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Il voyage au long de la côte.",
+     "pl": "Podróżuje wzdłuż wybrzeża.",
+     "es": "Viaja a lo largo de la costa."
+    },
+    {
+     "fr": "Tom part en voyage avec sa voiture.",
+     "pl": "Tom wyjeżdża w podróż swoim samochodem.",
+     "es": "Tom sale de viaje con su coche."
+    },
+    {
+     "fr": "Pablo voyage dans le camion de son oncle.",
+     "pl": "Pablo podróżuje w ciężarówce swojego wujka.",
+     "es": "Pablo viaja en el camión de su tío."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "along": {
+    "pl": "wzdłuż",
+    "es": "a lo largo de",
+    "fr": "le long de"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "balloon": {
+    "pl": "balon",
+    "es": "globo",
+    "fr": "ballon"
+   },
+   "blas": {
+    "pl": "Blas (imię)",
+    "es": "Blas (nombre)",
+    "fr": "Blas (prénom)"
+   },
+   "by": {
+    "pl": "przez",
+    "es": "por",
+    "fr": "par"
+   },
+   "coast": {
+    "pl": "wybrzeże",
+    "es": "costa",
+    "fr": "côte"
+   },
+   "enormous": {
+    "pl": "ogromne",
+    "es": "enorme",
+    "fr": "énorme"
+   },
+   "europe": {
+    "pl": "Europa (kontynent)",
+    "es": "Europa (continente)",
+    "fr": "Europe (continent)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "julián": {
+    "pl": "Julián (imię)",
+    "es": "Julián (nombre)",
+    "fr": "Julián (prénom)"
+   },
+   "july": {
+    "pl": "lipiec (miesiąc)",
+    "es": "julio",
+    "fr": "juillet"
+   },
+   "mountains": {
+    "pl": "góry",
+    "es": "montañas",
+    "fr": "montagnes"
+   },
+   "over": {
+    "pl": "nad",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "pablo": {
+    "pl": "Pablo (imię)",
+    "es": "Pablo (nombre)",
+    "fr": "Pablo (prénom)"
+   },
+   "plane": {
+    "pl": "samolot",
+    "es": "avión",
+    "fr": "avion"
+   },
+   "south": {
+    "pl": "południe",
+    "es": "sur",
+    "fr": "sud"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "travelled": {
+    "pl": "podróżował",
+    "es": "viajó",
+    "fr": "voyageait"
+   },
+   "travels": {
+    "pl": "podróżuje",
+    "es": "viaja",
+    "fr": "voyage"
+   },
+   "truck": {
+    "pl": "ciężarówka",
+    "es": "el camión",
+    "fr": "camion"
+   },
+   "uncle's": {
+    "pl": "wujka",
+    "es": "del tío (posesivo)",
+    "fr": "de l'oncle"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "alfarero": {
+    "pl": "garncarz",
+    "fr": "potier"
+   },
+   "asia": {
+    "pl": "Azja (kontynent)",
+    "fr": "Asie (continent)"
+   },
+   "blas": {
+    "pl": "Blas (imię)",
+    "fr": "Blas (prénom)"
+   },
+   "camión": {
+    "pl": "ciężarówka",
+    "fr": "camion"
+   },
+   "circo": {
+    "pl": "cyrk",
+    "fr": "cirque"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "costa": {
+    "pl": "wybrzeże",
+    "fr": "côte"
+   },
+   "daniel": {
+    "pl": "Daniel (imię)",
+    "fr": "Daniel (prénom)"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "diciembre": {
+    "pl": "grudzień",
+    "fr": "décembre"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "enorme": {
+    "pl": "ogromny",
+    "fr": "énorme"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "europa": {
+    "pl": "Europa (kontynent)",
+    "fr": "Europe (continent)"
+   },
+   "familiar": {
+    "pl": "rodzinny",
+    "fr": "familial"
+   },
+   "globo": {
+    "pl": "globus",
+    "fr": "globe"
+   },
+   "joven": {
+    "pl": "młody",
+    "fr": "jeune"
+   },
+   "julio": {
+    "pl": "lipiec",
+    "fr": "juillet"
+   },
+   "julián": {
+    "pl": "Julián (imię)",
+    "fr": "Julián (nombre)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "largo": {
+    "pl": "długi",
+    "fr": "long"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "mochilero": {
+    "pl": "turysta z plecakiem",
+    "fr": "routard (voyageur sac au dos)"
+   },
+   "montañas": {
+    "pl": "góry",
+    "fr": "montagnes"
+   },
+   "nathan": {
+    "pl": "Nathan (imię)",
+    "fr": "Nathan (prénom)"
+   },
+   "pablo": {
+    "pl": "Pablo (imię)",
+    "fr": "Pablo (prénom)"
+   },
+   "pasado": {
+    "pl": "zeszły",
+    "fr": "dernier"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "reencuentro": {
+    "pl": "spotkanie po latach",
+    "fr": "retrouvailles"
+   },
+   "sobre": {
+    "pl": "o",
+    "fr": "sur"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sur": {
+    "pl": "południe",
+    "fr": "sud"
+   },
+   "sureste": {
+    "pl": "południowy wschód",
+    "fr": "sud-est"
+   },
+   "tío": {
+    "pl": "wujek",
+    "fr": "oncle"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "valle": {
+    "pl": "dolina",
+    "fr": "vallée"
+   },
+   "viaja": {
+    "pl": "podróżuje",
+    "fr": "voyage"
+   },
+   "viajaba": {
+    "pl": "podróżował",
+    "fr": "voyageait"
+   },
+   "viajó": {
+    "pl": "pojechała",
+    "fr": "a voyagé"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "avion": {
+    "pl": "samolot",
+    "es": "avión"
+   },
+   "avons": {
+    "pl": "mieliśmy (czasownik avoir)",
+    "es": "tenemos (avoir)"
+   },
+   "c'était": {
+    "pl": "to było",
+    "es": "era"
+   },
+   "camion": {
+    "pl": "ciężarówka",
+    "es": "camión"
+   },
+   "cirque": {
+    "pl": "cyrk",
+    "es": "circo"
+   },
+   "côte": {
+    "pl": "wybrzeże",
+    "es": "costa"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "dernier": {
+    "pl": "zeszły",
+    "es": "último"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "jeune": {
+    "pl": "młody",
+    "es": "joven"
+   },
+   "julia": {
+    "pl": "Julia (imię)",
+    "es": "Julia (nombre)"
+   },
+   "l'asie": {
+    "pl": "Azja",
+    "es": "Asia"
+   },
+   "l'été": {
+    "pl": "lato",
+    "es": "el verano"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo"
+   },
+   "mark": {
+    "pl": "Mark (imię)",
+    "es": "Mark (nombre)"
+   },
+   "nathan": {
+    "pl": "Nathan (imię)",
+    "es": "Nathan (nombre)"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "oncle": {
+    "pl": "wujek",
+    "es": "tío"
+   },
+   "pablo": {
+    "pl": "Pablo (imię)",
+    "es": "Pablo (nombre)"
+   },
+   "part": {
+    "pl": "odjeżdża (partir)",
+    "es": "sale (de viaje)"
+   },
+   "potier": {
+    "pl": "garncarz",
+    "es": "alfarero"
+   },
+   "qui": {
+    "pl": "który",
+    "es": "que"
+   },
+   "routard": {
+    "pl": "turysta z plecakiem",
+    "es": "mochilero"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sud-est": {
+    "pl": "południowy wschód",
+    "es": "sureste"
+   },
+   "suisse": {
+    "pl": "Szwajcaria",
+    "es": "Suiza"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche"
+   },
+   "voyage": {
+    "pl": "podróż",
+    "es": "viaje"
+   },
+   "voyageait": {
+    "pl": "podróżował",
+    "es": "viajaba"
+   },
+   "voyagé": {
+    "pl": "podróżowali",
+    "es": "viajado"
+   },
+   "y": {
+    "pl": "tam",
+    "es": "allí"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1039,36 @@
    "were travelling": "en/tts/af2ac4e9a2f3.m4a",
    "am travelling": "en/tts/fa1b80b902b3.m4a",
    "are travelling": "en/tts/b9cc5fece200.m4a",
-   "is travelling": "en/tts/026807ec83c9.m4a"
+   "is travelling": "en/tts/026807ec83c9.m4a",
+   "We travelled there by plane.": "en/tts/e10fa8b453bf.m4a",
+   "Julián travelled in an enormous balloon over the mountains in the south.": "en/tts/e7e3fae29590.m4a",
+   "He travels along the coast.": "en/tts/1d1823bcc2d1.m4a",
+   "Blas travels to Europe in July.": "en/tts/aa9d5584106f.m4a",
+   "Pablo travels in his uncle's truck.": "en/tts/6ed77d388638.m4a",
+   "blas": "en/tts/31ddb605ca94.m4a",
+   "coast": "en/tts/46d08d68faad.m4a",
+   "enormous": "en/tts/d5c38f6ec866.m4a",
+   "july": "en/tts/d761b7eb7990.m4a",
+   "over": "en/tts/d0b3bea6e3bd.m4a",
+   "south": "en/tts/a0663e8fcb85.m4a",
+   "truck": "en/tts/cba97e73b510.m4a",
+   "uncle's": "en/tts/c125e9cecd8b.m4a",
+   "along": "en/tts/ececd5755411.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "balloon": "en/tts/54ea5fe6af1b.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "europe": "en/tts/b163397a0909.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "julián": "en/tts/edf4fc21edc6.m4a",
+   "mountains": "en/tts/78bf0358893d.m4a",
+   "pablo": "en/tts/01b17be6347c.m4a",
+   "plane": "en/tts/93eb548b5801.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "we": "en/tts/5c3e735139b6.m4a"
   },
   "es": {
    "viajar": "es/tts/25c9d7bf23c3.m4a",
@@ -493,7 +1127,6 @@
    "habríamos viajado": "es/tts/1a5825ef58db.m4a",
    "habríais viajado": "es/tts/7ed098c7f780.m4a",
    "habrían viajado": "es/tts/8a09f93d757b.m4a",
-   "viaje": "es/tts/ba178ae9eb2f.m4a",
    "viajes": "es/tts/7b577e4ef569.m4a",
    "viajemos": "es/tts/60f1b4165ec5.m4a",
    "viajéis": "es/tts/5b56c2c90529.m4a",
@@ -502,7 +1135,56 @@
    "viajaras": "es/tts/5a6f8e2608c3.m4a",
    "viajáramos": "es/tts/106b083ae1a0.m4a",
    "viajarais": "es/tts/d4527e0b4a34.m4a",
-   "viajaran": "es/tts/5c6df2a159bd.m4a"
+   "viajaran": "es/tts/5c6df2a159bd.m4a",
+   "Era un joven alfarero que viajaba con un circo.": "es/tts/4e2bef89e063.m4a",
+   "Nathan era un joven mochilero que viajaba por el sureste de Asia.": "es/tts/e79ef3e15e0f.m4a",
+   "Julián viajó en un globo enorme sobre las montañas del sur.": "es/tts/fff17ff8a32c.m4a",
+   "El pasado diciembre Daniel viajó a un reencuentro familiar en un valle.": "es/tts/10d3128ef464.m4a",
+   "Blas viaja a Europa en julio.": "es/tts/bdb9cebf954c.m4a",
+   "Viaja a lo largo de la costa.": "es/tts/14cad2023030.m4a",
+   "Pablo viaja en el camión de su tío.": "es/tts/165feb74965e.m4a",
+   "alfarero": "es/tts/415e5edb8819.m4a",
+   "asia": "es/tts/7952b8c23d5e.m4a",
+   "blas": "es/tts/0da1e830ae50.m4a",
+   "camión": "es/tts/3ee7d4c423b9.m4a",
+   "circo": "es/tts/fa31ddbcf2c7.m4a",
+   "costa": "es/tts/d33ce76c0fee.m4a",
+   "diciembre": "es/tts/1dacbc357e16.m4a",
+   "enorme": "es/tts/2243b9025896.m4a",
+   "familiar": "es/tts/b6530d243f6e.m4a",
+   "largo": "es/tts/58699dd45825.m4a",
+   "mochilero": "es/tts/2cc2397cfdb5.m4a",
+   "montañas": "es/tts/25d64be9917b.m4a",
+   "nathan": "es/tts/c548d72a1cd5.m4a",
+   "reencuentro": "es/tts/554bb25c3696.m4a",
+   "sur": "es/tts/e24b535ab6fb.m4a",
+   "sureste": "es/tts/5cce78429553.m4a",
+   "valle": "es/tts/d598b342f693.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "daniel": "es/tts/cc765c514252.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "europa": "es/tts/259c50673a2c.m4a",
+   "globo": "es/tts/8b9bf6faff69.m4a",
+   "joven": "es/tts/a0f6390cdfd4.m4a",
+   "julio": "es/tts/607ad46a4f2f.m4a",
+   "julián": "es/tts/d9cf9a86f442.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "pablo": "es/tts/1149ef7075f2.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tío": "es/tts/dc5b3bf161d3.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "voyager": "fr/tts/a32a7654091c.m4a",
@@ -528,7 +1210,6 @@
    "avons voyagé": "fr/tts/5b27a7151655.m4a",
    "avez voyagé": "fr/tts/005006db2b5b.m4a",
    "ont voyagé": "fr/tts/ce5d341c1481.m4a",
-   "voyage": "fr/tts/ce949e8c8bff.m4a",
    "voyages": "fr/tts/b022cd9350fd.m4a",
    "voyageons": "fr/tts/74889501556b.m4a",
    "voyagez": "fr/tts/62b92fed36d4.m4a",
@@ -566,7 +1247,56 @@
    "ait voyagé": "fr/tts/bcebf59777c8.m4a",
    "ayons voyagé": "fr/tts/09b8bce8a3bf.m4a",
    "ayez voyagé": "fr/tts/ab9b6d668c69.m4a",
-   "aient voyagé": "fr/tts/4bb6e713d219.m4a"
+   "aient voyagé": "fr/tts/4bb6e713d219.m4a",
+   "C'était un jeune potier qui voyageait avec un cirque.": "fr/tts/fc6422df10ae.m4a",
+   "Nathan était un jeune routard qui voyageait dans le sud-est de l'Asie.": "fr/tts/17ade3f7dc3b.m4a",
+   "Nous y avons voyagé en avion.": "fr/tts/7ce5a28dfc27.m4a",
+   "L'été dernier, Julia a voyagé en Suisse avec son ami Mark.": "fr/tts/d03bc637df87.m4a",
+   "Il voyage au long de la côte.": "fr/tts/acc8a367b4cc.m4a",
+   "Tom part en voyage avec sa voiture.": "fr/tts/efcbd7a25878.m4a",
+   "Pablo voyage dans le camion de son oncle.": "fr/tts/9199dc889462.m4a",
+   "avion": "fr/tts/e8ca14392acc.m4a",
+   "camion": "fr/tts/909f1ca00c57.m4a",
+   "cirque": "fr/tts/8c76c3fb0831.m4a",
+   "côte": "fr/tts/77f5457fa68f.m4a",
+   "julia": "fr/tts/2f3bd92f2e54.m4a",
+   "l'asie": "fr/tts/2ff28656563e.m4a",
+   "long": "fr/tts/e979963881df.m4a",
+   "mark": "fr/tts/19f31e59303d.m4a",
+   "nathan": "fr/tts/1084013a43bc.m4a",
+   "oncle": "fr/tts/7fb71c496c8f.m4a",
+   "part": "fr/tts/15bde6b5b81c.m4a",
+   "potier": "fr/tts/fc91d1d83c76.m4a",
+   "routard": "fr/tts/cbcaa341f8f1.m4a",
+   "sud-est": "fr/tts/1e01e721d219.m4a",
+   "suisse": "fr/tts/8beb3b466466.m4a",
+   "voyagé": "fr/tts/6b28d86d3e69.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "avons": "fr/tts/97cb76f8d7c2.m4a",
+   "c'était": "fr/tts/8281b8e0fc87.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dernier": "fr/tts/ec40ba354645.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "jeune": "fr/tts/21e3bf55027d.m4a",
+   "l'été": "fr/tts/071b98db1312.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "pablo": "fr/tts/09fc20317791.m4a",
+   "qui": "fr/tts/5858ff8072d2.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "y": "fr/tts/fba3fe4f5941.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

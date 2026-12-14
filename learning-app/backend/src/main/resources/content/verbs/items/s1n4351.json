@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wyrwałem / wyrwałam (wcześniej)",
-    "wyrwałeś / wyrwałaś (wcześniej)",
-    "wyrwał / wyrwała (wcześniej)",
-    "wyrwaliśmy / wyrwałyśmy (wcześniej)",
-    "wyrwaliście / wyrwałyście (wcześniej)",
-    "wyrwali / wyrwały (wcześniej)"
+    "wyrwałem / wyrwałam",
+    "wyrwałeś / wyrwałaś",
+    "wyrwał / wyrwała",
+    "wyrwaliśmy / wyrwałyśmy",
+    "wyrwaliście / wyrwałyście",
+    "wyrwali / wyrwały"
    ],
    "LIT": [
     "wyrwałem / wyrwałam",
@@ -42,12 +42,12 @@
     "wyrwali / wyrwały"
    ],
    "PERF": [
-    "wyrwałem / wyrwałam (już)",
-    "wyrwałeś / wyrwałaś (już)",
-    "wyrwał / wyrwała (już)",
-    "wyrwaliśmy / wyrwałyśmy (już)",
-    "wyrwaliście / wyrwałyście (już)",
-    "wyrwali / wyrwały (już)"
+    "wyrwałem / wyrwałam",
+    "wyrwałeś / wyrwałaś",
+    "wyrwał / wyrwała",
+    "wyrwaliśmy / wyrwałyśmy",
+    "wyrwaliście / wyrwałyście",
+    "wyrwali / wyrwały"
    ],
    "PRES": [
     "wyrywam",
@@ -58,20 +58,20 @@
     "wyrywają"
    ],
    "CONT": [
-    "wyrywam (teraz)",
-    "wyrywasz (teraz)",
-    "wyrywa (teraz)",
-    "wyrywamy (teraz)",
-    "wyrywacie (teraz)",
-    "wyrywają (teraz)"
+    "wyrywam",
+    "wyrywasz",
+    "wyrywa",
+    "wyrywamy",
+    "wyrywacie",
+    "wyrywają"
    ],
    "NEAR": [
-    "wyrwę (zaraz)",
-    "wyrwiesz (zaraz)",
-    "wyrwie (zaraz)",
-    "wyrwiemy (zaraz)",
-    "wyrwiecie (zaraz)",
-    "wyrwą (zaraz)"
+    "wyrwę",
+    "wyrwiesz",
+    "wyrwie",
+    "wyrwiemy",
+    "wyrwiecie",
+    "wyrwą"
    ],
    "FUT": [
     "wyrwę",
@@ -90,12 +90,12 @@
     "wyrwaliby / wyrwałyby"
    ],
    "COND2": [
-    "wyrwałbym / wyrwałabym (wtedy)",
-    "wyrwałbyś / wyrwałabyś (wtedy)",
-    "wyrwałby / wyrwałaby (wtedy)",
-    "wyrwalibyśmy / wyrwałybyśmy (wtedy)",
-    "wyrwalibyście / wyrwałybyście (wtedy)",
-    "wyrwaliby / wyrwałyby (wtedy)"
+    "wyrwałbym / wyrwałabym",
+    "wyrwałbyś / wyrwałabyś",
+    "wyrwałby / wyrwałaby",
+    "wyrwalibyśmy / wyrwałybyśmy",
+    "wyrwalibyście / wyrwałybyście",
+    "wyrwaliby / wyrwałyby"
    ],
    "SUBJ": [
     "żebym wyrwał / wyrwała",
@@ -106,12 +106,12 @@
     "żeby wyrwali / wyrwały"
    ],
    "SUBJ2": [
-    "żebym wyrwał / wyrwała (wtedy)",
-    "żebyś wyrwał / wyrwała (wtedy)",
-    "żeby wyrwał / wyrwała (wtedy)",
-    "żebyśmy wyrwali / wyrwały (wtedy)",
-    "żebyście wyrwali / wyrwały (wtedy)",
-    "żeby wyrwali / wyrwały (wtedy)"
+    "żebym wyrwał / wyrwała",
+    "żebyś wyrwał / wyrwała",
+    "żeby wyrwał / wyrwała",
+    "żebyśmy wyrwali / wyrwały",
+    "żebyście wyrwali / wyrwały",
+    "żeby wyrwali / wyrwały"
    ]
   },
   "en": {
@@ -410,10 +410,76 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {},
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Il a arraché un rang de salades en croyant cueillir des mauvaises herbes.",
+     "pl": "Wyrwał rząd sałaty, myśląc, że zbiera chwasty.",
+     "es": "Arrancó una fila de lechugas creyendo que recogía malas hierbas."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
   "es": {},
-  "fr": {}
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "arraché": {
+    "pl": "wyrwał",
+    "es": "arrancado"
+   },
+   "croyant": {
+    "pl": "myśląc, że",
+    "es": "creyendo"
+   },
+   "cueillir": {
+    "pl": "zbierać",
+    "es": "recoger"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "herbes": {
+    "pl": "zioła",
+    "es": "hierbas"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "mauvaises": {
+    "pl": "nieprzyjemne",
+    "es": "malos"
+   },
+   "rang": {
+    "pl": "rząd",
+    "es": "fila"
+   },
+   "salades": {
+    "pl": "sałata",
+    "es": "lechugas"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -493,7 +559,6 @@
    "habríamos arrancado": "es/tts/e2a46af09ae2.m4a",
    "habríais arrancado": "es/tts/bddb20eaec16.m4a",
    "habrían arrancado": "es/tts/74c745779845.m4a",
-   "arranque": "es/tts/d2c8f4e9f637.m4a",
    "arranques": "es/tts/a94b02406816.m4a",
    "arranquemos": "es/tts/b78ca680c1d7.m4a",
    "arranquéis": "es/tts/ebf73d6b1d30.m4a",
@@ -502,7 +567,8 @@
    "arrancaras": "es/tts/46f71c1d02f5.m4a",
    "arrancáramos": "es/tts/f13732f601eb.m4a",
    "arrancarais": "es/tts/5145f6e3ddea.m4a",
-   "arrancaran": "es/tts/d5098d10341a.m4a"
+   "arrancaran": "es/tts/d5098d10341a.m4a",
+   "arranque": "es/tts/d2c8f4e9f637.m4a"
   },
   "fr": {
    "arracher": "fr/tts/1d71eaec0078.m4a",
@@ -566,7 +632,21 @@
    "ait arraché": "fr/tts/727d1ebad09c.m4a",
    "ayons arraché": "fr/tts/19fd9a04d50c.m4a",
    "ayez arraché": "fr/tts/0cd98be56519.m4a",
-   "aient arraché": "fr/tts/3b8facccd09a.m4a"
+   "aient arraché": "fr/tts/3b8facccd09a.m4a",
+   "Il a arraché un rang de salades en croyant cueillir des mauvaises herbes.": "fr/tts/e8e97d96a76a.m4a",
+   "arraché": "fr/tts/c60cd5966e96.m4a",
+   "croyant": "fr/tts/ab8bfc899594.m4a",
+   "cueillir": "fr/tts/f002fbc0d1ca.m4a",
+   "herbes": "fr/tts/2014bf2b5828.m4a",
+   "mauvaises": "fr/tts/75174981d807.m4a",
+   "rang": "fr/tts/6c333dddae33.m4a",
+   "salades": "fr/tts/3dd522744eb6.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

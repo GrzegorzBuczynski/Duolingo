@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wystąpiłem / wystąpiłam (wcześniej)",
-    "wystąpiłeś / wystąpiłaś (wcześniej)",
-    "wystąpił / wystąpiła (wcześniej)",
-    "wystąpiliśmy / wystąpiłyśmy (wcześniej)",
-    "wystąpiliście / wystąpiłyście (wcześniej)",
-    "wystąpili / wystąpiły (wcześniej)"
+    "wystąpiłem / wystąpiłam",
+    "wystąpiłeś / wystąpiłaś",
+    "wystąpił / wystąpiła",
+    "wystąpiliśmy / wystąpiłyśmy",
+    "wystąpiliście / wystąpiłyście",
+    "wystąpili / wystąpiły"
    ],
    "LIT": [
     "wystąpiłem / wystąpiłam",
@@ -42,12 +42,12 @@
     "wystąpili / wystąpiły"
    ],
    "PERF": [
-    "wystąpiłem / wystąpiłam (już)",
-    "wystąpiłeś / wystąpiłaś (już)",
-    "wystąpił / wystąpiła (już)",
-    "wystąpiliśmy / wystąpiłyśmy (już)",
-    "wystąpiliście / wystąpiłyście (już)",
-    "wystąpili / wystąpiły (już)"
+    "wystąpiłem / wystąpiłam",
+    "wystąpiłeś / wystąpiłaś",
+    "wystąpił / wystąpiła",
+    "wystąpiliśmy / wystąpiłyśmy",
+    "wystąpiliście / wystąpiłyście",
+    "wystąpili / wystąpiły"
    ],
    "PRES": [
     "występuję",
@@ -58,20 +58,20 @@
     "występują"
    ],
    "CONT": [
-    "występuję (teraz)",
-    "występujesz (teraz)",
-    "występuje (teraz)",
-    "występujemy (teraz)",
-    "występujecie (teraz)",
-    "występują (teraz)"
+    "występuję",
+    "występujesz",
+    "występuje",
+    "występujemy",
+    "występujecie",
+    "występują"
    ],
    "NEAR": [
-    "wystąpię (zaraz)",
-    "wystąpisz (zaraz)",
-    "wystąpi (zaraz)",
-    "wystąpimy (zaraz)",
-    "wystąpicie (zaraz)",
-    "wystąpią (zaraz)"
+    "wystąpię",
+    "wystąpisz",
+    "wystąpi",
+    "wystąpimy",
+    "wystąpicie",
+    "wystąpią"
    ],
    "FUT": [
     "wystąpię",
@@ -90,12 +90,12 @@
     "wystąpiliby / wystąpiłyby"
    ],
    "COND2": [
-    "wystąpiłbym / wystąpiłabym (wtedy)",
-    "wystąpiłbyś / wystąpiłabyś (wtedy)",
-    "wystąpiłby / wystąpiłaby (wtedy)",
-    "wystąpilibyśmy / wystąpiłybyśmy (wtedy)",
-    "wystąpilibyście / wystąpiłybyście (wtedy)",
-    "wystąpiliby / wystąpiłyby (wtedy)"
+    "wystąpiłbym / wystąpiłabym",
+    "wystąpiłbyś / wystąpiłabyś",
+    "wystąpiłby / wystąpiłaby",
+    "wystąpilibyśmy / wystąpiłybyśmy",
+    "wystąpilibyście / wystąpiłybyście",
+    "wystąpiliby / wystąpiłyby"
    ],
    "SUBJ": [
     "żebym wystąpił / wystąpiła",
@@ -106,12 +106,12 @@
     "żeby wystąpili / wystąpiły"
    ],
    "SUBJ2": [
-    "żebym wystąpił / wystąpiła (wtedy)",
-    "żebyś wystąpił / wystąpiła (wtedy)",
-    "żeby wystąpił / wystąpiła (wtedy)",
-    "żebyśmy wystąpili / wystąpiły (wtedy)",
-    "żebyście wystąpili / wystąpiły (wtedy)",
-    "żeby wystąpili / wystąpiły (wtedy)"
+    "żebym wystąpił / wystąpiła",
+    "żebyś wystąpił / wystąpiła",
+    "żeby wystąpił / wystąpiła",
+    "żebyśmy wystąpili / wystąpiły",
+    "żebyście wystąpili / wystąpiły",
+    "żeby wystąpili / wystąpiły"
    ]
   },
   "en": {
@@ -410,9 +410,71 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PQP": [
+    {
+     "es": "Olivia se puso pálida porque no había actuado en toda su vida.",
+     "pl": "Olivia zbladła, ponieważ nigdy w życiu niczego nie grała.",
+     "fr": "Olivia est devenue pâle, parce qu'elle n'avait jamais joué la comédie de toute sa vie."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "actuado": {
+    "pl": "grała (w filmie/sztuce)",
+    "fr": "agi"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "olivia": {
+    "pl": "Olivia (imię)",
+    "fr": "Olivia (prénom)"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "puso": {
+    "pl": "położyła",
+    "fr": "a posé"
+   },
+   "pálida": {
+    "pl": "blada",
+    "fr": "pâle"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "toda": {
+    "pl": "cała",
+    "fr": "toute"
+   },
+   "vida": {
+    "pl": "życie",
+    "fr": "vie"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,7 +564,20 @@
    "actuaras": "es/tts/9420e656477f.m4a",
    "actuáramos": "es/tts/f77152ce6666.m4a",
    "actuarais": "es/tts/7a04799cd79a.m4a",
-   "actuaran": "es/tts/a315f814152c.m4a"
+   "actuaran": "es/tts/a315f814152c.m4a",
+   "Olivia se puso pálida porque no había actuado en toda su vida.": "es/tts/c1f8e4b830bf.m4a",
+   "actuado": "es/tts/3de2d5c0a3fa.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "olivia": "es/tts/35efee8d53f2.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "puso": "es/tts/34d1648df53b.m4a",
+   "pálida": "es/tts/b065d55caa12.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "toda": "es/tts/09e63915f0a7.m4a",
+   "vida": "es/tts/aa93425c80a9.m4a"
   },
   "fr": {
    "se produire": "fr/tts/37d9c3acc55c.m4a",

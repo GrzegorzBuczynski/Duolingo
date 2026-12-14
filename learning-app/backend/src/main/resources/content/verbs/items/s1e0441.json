@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "studiowałem / studiowałam (wcześniej)",
-    "studiowałeś / studiowałaś (wcześniej)",
-    "studiował / studiowała (wcześniej)",
-    "studiowaliśmy / studiowałyśmy (wcześniej)",
-    "studiowaliście / studiowałyście (wcześniej)",
-    "studiowali / studiowały (wcześniej)"
+    "studiowałem / studiowałam",
+    "studiowałeś / studiowałaś",
+    "studiował / studiowała",
+    "studiowaliśmy / studiowałyśmy",
+    "studiowaliście / studiowałyście",
+    "studiowali / studiowały"
    ],
    "LIT": [
     "studiowałem / studiowałam",
@@ -42,12 +42,12 @@
     "studiowali / studiowały"
    ],
    "PERF": [
-    "studiowałem / studiowałam (już)",
-    "studiowałeś / studiowałaś (już)",
-    "studiował / studiowała (już)",
-    "studiowaliśmy / studiowałyśmy (już)",
-    "studiowaliście / studiowałyście (już)",
-    "studiowali / studiowały (już)"
+    "studiowałem / studiowałam",
+    "studiowałeś / studiowałaś",
+    "studiował / studiowała",
+    "studiowaliśmy / studiowałyśmy",
+    "studiowaliście / studiowałyście",
+    "studiowali / studiowały"
    ],
    "PRES": [
     "studiuję",
@@ -58,20 +58,20 @@
     "studiują"
    ],
    "CONT": [
-    "studiuję (teraz)",
-    "studiujesz (teraz)",
-    "studiuje (teraz)",
-    "studiujemy (teraz)",
-    "studiujecie (teraz)",
-    "studiują (teraz)"
+    "studiuję",
+    "studiujesz",
+    "studiuje",
+    "studiujemy",
+    "studiujecie",
+    "studiują"
    ],
    "NEAR": [
-    "będę studiował / studiowała (zaraz)",
-    "będziesz studiował / studiowała (zaraz)",
-    "będzie studiował / studiowała (zaraz)",
-    "będziemy studiowali / studiowały (zaraz)",
-    "będziecie studiowali / studiowały (zaraz)",
-    "będą studiowali / studiowały (zaraz)"
+    "będę studiował / studiowała",
+    "będziesz studiował / studiowała",
+    "będzie studiował / studiowała",
+    "będziemy studiowali / studiowały",
+    "będziecie studiowali / studiowały",
+    "będą studiowali / studiowały"
    ],
    "FUT": [
     "będę studiował / studiowała",
@@ -90,12 +90,12 @@
     "studiowaliby / studiowałyby"
    ],
    "COND2": [
-    "studiowałbym / studiowałabym (wtedy)",
-    "studiowałbyś / studiowałabyś (wtedy)",
-    "studiowałby / studiowałaby (wtedy)",
-    "studiowalibyśmy / studiowałybyśmy (wtedy)",
-    "studiowalibyście / studiowałybyście (wtedy)",
-    "studiowaliby / studiowałyby (wtedy)"
+    "studiowałbym / studiowałabym",
+    "studiowałbyś / studiowałabyś",
+    "studiowałby / studiowałaby",
+    "studiowalibyśmy / studiowałybyśmy",
+    "studiowalibyście / studiowałybyście",
+    "studiowaliby / studiowałyby"
    ],
    "SUBJ": [
     "żebym studiował / studiowała",
@@ -106,12 +106,12 @@
     "żeby studiowali / studiowały"
    ],
    "SUBJ2": [
-    "żebym studiował / studiowała (wtedy)",
-    "żebyś studiował / studiowała (wtedy)",
-    "żeby studiował / studiowała (wtedy)",
-    "żebyśmy studiowali / studiowały (wtedy)",
-    "żebyście studiowali / studiowały (wtedy)",
-    "żeby studiowali / studiowały (wtedy)"
+    "żebym studiował / studiowała",
+    "żebyś studiował / studiowała",
+    "żeby studiował / studiowała",
+    "żebyśmy studiowali / studiowały",
+    "żebyście studiowali / studiowały",
+    "żeby studiowali / studiowały"
    ]
   },
   "en": {
@@ -410,10 +410,694 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "A prominent professor had studied this book before the tremendous fire.",
+     "pl": "Wybitny profesor badał tę książkę przed wielkim pożarem.",
+     "es": "Un destacado profesor había estudiado este libro antes del tremendo incendio.",
+     "fr": "Un éminent professeur avait étudié ce livre avant le grand incendie."
+    }
+   ],
+   "IMPF": [
+    {
+     "en": "Ben was a freshman studying finance in a small town near the mountains.",
+     "pl": "Ben był studentem pierwszego roku i studiował finanse w małym miasteczku w pobliżu gór.",
+     "es": "Ben era estudiante de primer curso de finanzas en un pueblo cerca de las montañas.",
+     "fr": "Ben était étudiant de première année en finance dans une petite ville près des montagnes."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "From that day he studied the economy and all the numbers closely.",
+     "pl": "Od tamtego dnia dokładnie analizował gospodarkę i wszystkie liczby.",
+     "es": "Desde aquel día estudió detenidamente la economía y todos los números.",
+     "fr": "À partir de ce jour, il a suivi étroitement l'économie et tous les chiffres."
+    },
+    {
+     "en": "Afterward, she studied arithmetic to check every calculation in her budget.",
+     "pl": "Potem studiowała arytmetykę, aby sprawdzić każde obliczenie w swoim budżecie.",
+     "es": "Después estudió aritmética para verificar cada cálculo de su presupuesto.",
+     "fr": "Ensuite, elle a étudié l'arithmétique pour vérifier chaque calcul de son budget."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Vera studies English in Germany.",
+     "pl": "Vera studiuje angielski w Niemczech.",
+     "es": "Vera estudia inglés en Alemania.",
+     "fr": "Vera étudie l'anglais en Allemagne."
+    },
+    {
+     "en": "Irene studies theatre at a small school.",
+     "pl": "Irene studiuje teatr w małej szkole.",
+     "es": "Irene estudia teatro en una escuela pequeña.",
+     "fr": "Irene étudie le théâtre dans une petite école."
+    },
+    {
+     "en": "Elena studies at the college in Valencia.",
+     "pl": "Elena studiuje na uniwersytecie w Walencji.",
+     "es": "Elena estudia en la universidad de Valencia.",
+     "fr": "Elena étudie à l'université de Valence."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Tomás, alumno de la academia de la ciudad, estudiaba historia de su país.",
+     "pl": "Tomás, uczeń akademii w mieście, studiował historię swojego kraju.",
+     "fr": "Tomás, élève de l'académie de la ville, étudiait l'histoire de son pays."
+    },
+    {
+     "es": "Sus padres no tenían dinero, así que Julia trabajaba y estudiaba a la vez.",
+     "pl": "Jej rodzice nie mieli pieniędzy, więc Julia pracowała i uczyła się jednocześnie.",
+     "fr": "Ses parents n'avaient pas d'argent, alors Julia travaillait et étudiait en même temps."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Desde aquel día estudió detenidamente la economía y todos los números.",
+     "pl": "Od tamtego dnia dokładnie analizował gospodarkę i wszystkie liczby.",
+     "fr": "À partir de ce jour, il a suivi étroitement l'économie et tous les chiffres."
+    },
+    {
+     "es": "Después estudió aritmética para verificar cada cálculo de su presupuesto.",
+     "pl": "Potem studiowała arytmetykę, aby sprawdzić każde obliczenie w swoim budżecie.",
+     "fr": "Ensuite, elle a étudié l'arithmétique pour vérifier chaque calcul de son budget."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Vera estudia inglés en Alemania.",
+     "pl": "Vera studiuje angielski w Niemczech.",
+     "fr": "Vera étudie l'anglais en Allemagne."
+    },
+    {
+     "es": "Irene estudia teatro en una escuela pequeña.",
+     "pl": "Irene uczy się teatru w małej szkole.",
+     "fr": "Irene étudie le théâtre dans une petite école."
+    },
+    {
+     "es": "Elena estudia en la universidad de Valencia.",
+     "pl": "Elena studiuje na uniwersytecie w Walencji.",
+     "fr": "Elena étudie à l'université de Valence."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Tomás, élève de l'académie de la ville, étudiait l'histoire de son pays.",
+     "pl": "Tomás, uczeń akademii w mieście, studiował historię swojego kraju.",
+     "es": "Tomás, alumno de la academia de la ciudad, estudiaba historia de su país."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Vera étudie l'anglais en Allemagne.",
+     "pl": "Vera studiuje angielski w Niemczech.",
+     "es": "Vera estudia inglés en Alemania."
+    },
+    {
+     "fr": "Elena étudie à l'université de Valence.",
+     "pl": "Elena studiuje na uniwersytecie w Walencji.",
+     "es": "Elena estudia en la universidad de Valencia."
+    },
+    {
+     "fr": "Marta étudie sur un campus grand et moderne.",
+     "pl": "Marta studiuje na dużym i nowoczesnym kampusie.",
+     "es": "Marta estudia en un campus grande y moderno."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "afterward": {
+    "pl": "potem",
+    "es": "después",
+    "fr": "ensuite"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "arithmetic": {
+    "pl": "arytmetyka",
+    "es": "la aritmética",
+    "fr": "arithmétique"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "ben": {
+    "pl": "Ben (imię)",
+    "es": "Ben (nombre)",
+    "fr": "Ben (prénom)"
+   },
+   "book": {
+    "pl": "książka",
+    "es": "libro",
+    "fr": "livre"
+   },
+   "budget": {
+    "pl": "budżet",
+    "es": "presupuesto",
+    "fr": "budget"
+   },
+   "calculation": {
+    "pl": "obliczenie",
+    "es": "el cálculo",
+    "fr": "calcul"
+   },
+   "check": {
+    "pl": "sprawdzić",
+    "es": "comprobar",
+    "fr": "vérifier"
+   },
+   "closely": {
+    "pl": "dokładnie",
+    "es": "detenidamente",
+    "fr": "étroitement"
+   },
+   "college": {
+    "pl": "uczelnia",
+    "es": "universidad",
+    "fr": "université"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "economy": {
+    "pl": "gospodarkę",
+    "es": "economía",
+    "fr": "économie"
+   },
+   "elena": {
+    "pl": "Elena (imię)",
+    "es": "Elena (nombre)",
+    "fr": "Elena (prénom)"
+   },
+   "english": {
+    "pl": "angielski",
+    "es": "inglés",
+    "fr": "anglais"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "finance": {
+    "pl": "sfinansuje",
+    "es": "financiará",
+    "fr": "finance, finance"
+   },
+   "fire": {
+    "pl": "ogień",
+    "es": "fuego",
+    "fr": "feu"
+   },
+   "freshman": {
+    "pl": "student pierwszego roku",
+    "es": "estudiante de primer curso",
+    "fr": "étudiant de première année"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "germany": {
+    "pl": "Niemcy",
+    "es": "Alemania",
+    "fr": "Allemagne"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "irene": {
+    "pl": "Irene (imię)",
+    "es": "Irene (nombre)",
+    "fr": "Irene (prénom)"
+   },
+   "mountains": {
+    "pl": "góry",
+    "es": "montañas",
+    "fr": "montagnes"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "numbers": {
+    "pl": "liczby",
+    "es": "números",
+    "fr": "chiffres"
+   },
+   "professor": {
+    "pl": "profesor",
+    "es": "profesor",
+    "fr": "professeur"
+   },
+   "prominent": {
+    "pl": "wybitny",
+    "es": "destacado",
+    "fr": "éminent"
+   },
+   "school": {
+    "pl": "szkoła",
+    "es": "escuela",
+    "fr": "école"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "studied": {
+    "pl": "studiowała",
+    "es": "estudió",
+    "fr": "a étudié"
+   },
+   "studies": {
+    "pl": "uczy się",
+    "es": "estudia",
+    "fr": "étudie"
+   },
+   "studying": {
+    "pl": "studiowaniu",
+    "es": "que estudia",
+    "fr": "étudier"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "theatre": {
+    "pl": "teatr",
+    "es": "teatro",
+    "fr": "théâtre"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "town": {
+    "pl": "miasteczko",
+    "es": "pueblo",
+    "fr": "ville"
+   },
+   "tremendous": {
+    "pl": "potworny",
+    "es": "tremendo",
+    "fr": "terrible"
+   },
+   "valencia": {
+    "pl": "Walencja (miasto)",
+    "es": "Valencia (ciudad)",
+    "fr": "Valence (ville)"
+   },
+   "vera": {
+    "pl": "Vera (imię)",
+    "es": "Vera (nombre)",
+    "fr": "Vera (prénom)"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "academia": {
+    "pl": "akademia",
+    "fr": "académie"
+   },
+   "alemania": {
+    "pl": "Niemcy",
+    "fr": "Allemagne"
+   },
+   "alumno": {
+    "pl": "uczeń",
+    "fr": "élève"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "cet"
+   },
+   "aritmética": {
+    "pl": "arytmetyka",
+    "fr": "arithmétique"
+   },
+   "así": {
+    "pl": "tak",
+    "fr": "ainsi"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "ciudad": {
+    "pl": "miasto",
+    "fr": "ville"
+   },
+   "cálculo": {
+    "pl": "obliczenie",
+    "fr": "calcul"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "desde": {
+    "pl": "od",
+    "fr": "depuis"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "detenidamente": {
+    "pl": "dokładnie, uważnie",
+    "fr": "attentivement, en détail"
+   },
+   "dinero": {
+    "pl": "pieniądze",
+    "fr": "argent"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
+   "economía": {
+    "pl": "gospodarka",
+    "fr": "économie"
+   },
+   "elena": {
+    "pl": "Elena (imię)",
+    "fr": "Elena (prénom)"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "escuela": {
+    "pl": "szkoła",
+    "fr": "école"
+   },
+   "estudia": {
+    "pl": "uczy się",
+    "fr": "étudie"
+   },
+   "estudiaba": {
+    "pl": "uczyła się",
+    "fr": "étudiait"
+   },
+   "estudió": {
+    "pl": "studiowała",
+    "fr": "elle a étudié"
+   },
+   "historia": {
+    "pl": "historia",
+    "fr": "histoire"
+   },
+   "inglés": {
+    "pl": "angielski",
+    "fr": "anglais"
+   },
+   "irene": {
+    "pl": "Irene (imię)",
+    "fr": "Irene (prénom)"
+   },
+   "julia": {
+    "pl": "Julia (imię)",
+    "fr": "Julia (prénom)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "números": {
+    "pl": "liczby",
+    "fr": "chiffres"
+   },
+   "padres": {
+    "pl": "rodzice",
+    "fr": "parents"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "país": {
+    "pl": "kraj",
+    "fr": "pays"
+   },
+   "pequeña": {
+    "pl": "mała",
+    "fr": "petite"
+   },
+   "presupuesto": {
+    "pl": "budżet",
+    "fr": "budget"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "teatro": {
+    "pl": "teatr",
+    "fr": "théâtre"
+   },
+   "tenían": {
+    "pl": "mieli",
+    "fr": "avaient"
+   },
+   "todos": {
+    "pl": "wszyscy",
+    "fr": "tous"
+   },
+   "tomás": {
+    "pl": "Tomás (imię)",
+    "fr": "Tomás (prénom)"
+   },
+   "trabajaba": {
+    "pl": "pracował",
+    "fr": "travaillait"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "universidad": {
+    "pl": "uniwersytet",
+    "fr": "université"
+   },
+   "valencia": {
+    "pl": "Walencja (miasto)",
+    "fr": "Valence (ville)"
+   },
+   "vera": {
+    "pl": "Vera (imię)",
+    "fr": "Vera (prénom)"
+   },
+   "verificar": {
+    "pl": "sprawdzić",
+    "fr": "vérifier"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "allemagne": {
+    "pl": "Niemcy",
+    "es": "Alemania"
+   },
+   "campus": {
+    "pl": "kampus",
+    "es": "campus"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "elena": {
+    "pl": "Elena (imię)",
+    "es": "Elena (nombre)"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "l'académie": {
+    "pl": "akademia",
+    "es": "la academia"
+   },
+   "l'anglais": {
+    "pl": "angielski",
+    "es": "el inglés"
+   },
+   "l'histoire": {
+    "pl": "historia",
+    "es": "la historia"
+   },
+   "l'université": {
+    "pl": "uniwersytet",
+    "es": "la universidad"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)"
+   },
+   "moderne": {
+    "pl": "nowoczesny",
+    "es": "moderno"
+   },
+   "pays": {
+    "pl": "kraj",
+    "es": "país"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "tomás": {
+    "pl": "Tomás (imię)",
+    "es": "Tomás (nombre)"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "valence": {
+    "pl": "Valence (miasto)",
+    "es": "Valencia (ciudad)"
+   },
+   "vera": {
+    "pl": "Vera (imię)",
+    "es": "Vera (nombre)"
+   },
+   "ville": {
+    "pl": "miasto",
+    "es": "ciudad"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "élève": {
+    "pl": "uczeń",
+    "es": "alumno"
+   },
+   "étudiait": {
+    "pl": "uczyła się",
+    "es": "estudiaba"
+   },
+   "étudie": {
+    "pl": "studiuje",
+    "es": "estudia"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1118,62 @@
    "were studying": "en/tts/54e3462d9c09.m4a",
    "am studying": "en/tts/d479e1713740.m4a",
    "are studying": "en/tts/4d38cc20fde1.m4a",
-   "is studying": "en/tts/28d7c6499800.m4a"
+   "is studying": "en/tts/28d7c6499800.m4a",
+   "A prominent professor had studied this book before the tremendous fire.": "en/tts/df9e6ce846e5.m4a",
+   "Ben was a freshman studying finance in a small town near the mountains.": "en/tts/8ca8502591c6.m4a",
+   "From that day he studied the economy and all the numbers closely.": "en/tts/cdd8956c986b.m4a",
+   "Afterward, she studied arithmetic to check every calculation in her budget.": "en/tts/6163b7391b95.m4a",
+   "Vera studies English in Germany.": "en/tts/407e63de930b.m4a",
+   "Irene studies theatre at a small school.": "en/tts/48ff744729be.m4a",
+   "Elena studies at the college in Valencia.": "en/tts/3317143cf9bf.m4a",
+   "afterward": "en/tts/2317eb524aaf.m4a",
+   "arithmetic": "en/tts/fd1a6422270b.m4a",
+   "budget": "en/tts/04a86cf997af.m4a",
+   "calculation": "en/tts/fe23dcfdb713.m4a",
+   "check": "en/tts/b941ecaae110.m4a",
+   "closely": "en/tts/6021bcaea74a.m4a",
+   "college": "en/tts/5456a0ebcdd6.m4a",
+   "economy": "en/tts/0696b9c809a3.m4a",
+   "elena": "en/tts/bac58a3261c7.m4a",
+   "english": "en/tts/183623f835a7.m4a",
+   "finance": "en/tts/80c2f65ed608.m4a",
+   "fire": "en/tts/e9e33c5c37c4.m4a",
+   "freshman": "en/tts/580af2bcf0a4.m4a",
+   "germany": "en/tts/0810524f957f.m4a",
+   "mountains": "en/tts/78bf0358893d.m4a",
+   "numbers": "en/tts/2d0afa3129be.m4a",
+   "professor": "en/tts/6427afc1c572.m4a",
+   "prominent": "en/tts/e4e5a50a25a7.m4a",
+   "studying": "en/tts/860b0673e297.m4a",
+   "theatre": "en/tts/0fa9b337aae9.m4a",
+   "valencia": "en/tts/6af63bdf52ee.m4a",
+   "vera": "en/tts/0f9da02a234c.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "ben": "en/tts/0dc937928585.m4a",
+   "book": "en/tts/a63977104f80.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "irene": "en/tts/8b5608ea3d51.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "school": "en/tts/7f2e537ae7d7.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "town": "en/tts/66419330c0e6.m4a",
+   "tremendous": "en/tts/ec07dc087796.m4a",
+   "was": "en/tts/558a123d259a.m4a"
   },
   "es": {
    "estudiar": "es/tts/edaf0e3e6a5a.m4a",
@@ -460,7 +1199,6 @@
    "hemos estudiado": "es/tts/42d389457272.m4a",
    "habéis estudiado": "es/tts/204444d8c46d.m4a",
    "han estudiado": "es/tts/d403d78da049.m4a",
-   "estudio": "es/tts/133a068de12c.m4a",
    "estudias": "es/tts/3ac2df66d3c0.m4a",
    "estudia": "es/tts/0cbf57f167a7.m4a",
    "estudiáis": "es/tts/b4ddcc7a1407.m4a",
@@ -502,7 +1240,63 @@
    "estudiaras": "es/tts/f290535917d1.m4a",
    "estudiáramos": "es/tts/12f08ea122ca.m4a",
    "estudiarais": "es/tts/358a8ba988f7.m4a",
-   "estudiaran": "es/tts/5c71161a531e.m4a"
+   "estudiaran": "es/tts/5c71161a531e.m4a",
+   "Tomás, alumno de la academia de la ciudad, estudiaba historia de su país.": "es/tts/9052f5ba1a48.m4a",
+   "Sus padres no tenían dinero, así que Julia trabajaba y estudiaba a la vez.": "es/tts/8aaee06977e8.m4a",
+   "Desde aquel día estudió detenidamente la economía y todos los números.": "es/tts/6b4cee29b540.m4a",
+   "Después estudió aritmética para verificar cada cálculo de su presupuesto.": "es/tts/89f8d2e4fb62.m4a",
+   "Vera estudia inglés en Alemania.": "es/tts/0b7ea6a83210.m4a",
+   "Irene estudia teatro en una escuela pequeña.": "es/tts/a6a405ab6a2d.m4a",
+   "Elena estudia en la universidad de Valencia.": "es/tts/7c603c488a4b.m4a",
+   "alemania": "es/tts/29e29fdb3395.m4a",
+   "alumno": "es/tts/a9864ffbb727.m4a",
+   "aritmética": "es/tts/403ac6f5d3bc.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "cálculo": "es/tts/b72a2b9348a3.m4a",
+   "detenidamente": "es/tts/a0c63101e105.m4a",
+   "economía": "es/tts/68b3a9ae52be.m4a",
+   "elena": "es/tts/d7421cde7a1f.m4a",
+   "julia": "es/tts/38d8182f96c2.m4a",
+   "país": "es/tts/f872df080fb7.m4a",
+   "presupuesto": "es/tts/f3043b5f6c75.m4a",
+   "teatro": "es/tts/992698b33544.m4a",
+   "tomás": "es/tts/e090ddab5a2e.m4a",
+   "trabajaba": "es/tts/f7b5f75594ac.m4a",
+   "universidad": "es/tts/109c44934549.m4a",
+   "valencia": "es/tts/f92b665da98d.m4a",
+   "vera": "es/tts/b0dd62344328.m4a",
+   "verificar": "es/tts/addcbc8a6311.m4a",
+   "estudio": "es/tts/133a068de12c.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "academia": "es/tts/24042773cc05.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "ciudad": "es/tts/dd93c4bf5b18.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "desde": "es/tts/67d6c65e2731.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "dinero": "es/tts/3d39d128368b.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "escuela": "es/tts/a07350b343cf.m4a",
+   "historia": "es/tts/1daa2e48207e.m4a",
+   "inglés": "es/tts/33e0ab3aa4af.m4a",
+   "irene": "es/tts/52d47f8e30f8.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "números": "es/tts/b51ca7b194e1.m4a",
+   "padres": "es/tts/c74c3eba439a.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "pequeña": "es/tts/ab5a6aa54002.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "tenían": "es/tts/591fdb90284d.m4a",
+   "todos": "es/tts/7c111d4f37f5.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "étudier": "fr/tts/aef0bc8cb2da.m4a",
@@ -566,7 +1360,35 @@
    "ait étudié": "fr/tts/a7c78dcf0979.m4a",
    "ayons étudié": "fr/tts/a7075e040277.m4a",
    "ayez étudié": "fr/tts/b41eef5ccb3d.m4a",
-   "aient étudié": "fr/tts/7e6cd3d937ec.m4a"
+   "aient étudié": "fr/tts/7e6cd3d937ec.m4a",
+   "Tomás, élève de l'académie de la ville, étudiait l'histoire de son pays.": "fr/tts/1d9b8663a393.m4a",
+   "Vera étudie l'anglais en Allemagne.": "fr/tts/e9638c0bf02b.m4a",
+   "Elena étudie à l'université de Valence.": "fr/tts/f609aef343ad.m4a",
+   "Marta étudie sur un campus grand et moderne.": "fr/tts/f2236522f2a4.m4a",
+   "allemagne": "fr/tts/8a38b2d5941d.m4a",
+   "campus": "fr/tts/4cfedb9df36d.m4a",
+   "elena": "fr/tts/d0c6c35f676e.m4a",
+   "l'anglais": "fr/tts/a587422ff8fd.m4a",
+   "l'histoire": "fr/tts/e4ffac704141.m4a",
+   "l'université": "fr/tts/f4053173fec9.m4a",
+   "moderne": "fr/tts/7665c79c9270.m4a",
+   "pays": "fr/tts/4b28a8f1e06f.m4a",
+   "tomás": "fr/tts/31f7bcbea5bc.m4a",
+   "valence": "fr/tts/054eea451d56.m4a",
+   "élève": "fr/tts/0e51f624b6e9.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "l'académie": "fr/tts/4828332d107c.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vera": "fr/tts/c2999a26d6cb.m4a",
+   "ville": "fr/tts/542bcc3096a5.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

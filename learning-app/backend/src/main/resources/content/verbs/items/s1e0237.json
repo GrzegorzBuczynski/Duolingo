@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zatańczyłem / zatańczyłam (wcześniej)",
-    "zatańczyłeś / zatańczyłaś (wcześniej)",
-    "zatańczył / zatańczyła (wcześniej)",
-    "zatańczyliśmy / zatańczyłyśmy (wcześniej)",
-    "zatańczyliście / zatańczyłyście (wcześniej)",
-    "zatańczyli / zatańczyły (wcześniej)"
+    "zatańczyłem / zatańczyłam",
+    "zatańczyłeś / zatańczyłaś",
+    "zatańczył / zatańczyła",
+    "zatańczyliśmy / zatańczyłyśmy",
+    "zatańczyliście / zatańczyłyście",
+    "zatańczyli / zatańczyły"
    ],
    "LIT": [
     "zatańczyłem / zatańczyłam",
@@ -42,12 +42,12 @@
     "zatańczyli / zatańczyły"
    ],
    "PERF": [
-    "zatańczyłem / zatańczyłam (już)",
-    "zatańczyłeś / zatańczyłaś (już)",
-    "zatańczył / zatańczyła (już)",
-    "zatańczyliśmy / zatańczyłyśmy (już)",
-    "zatańczyliście / zatańczyłyście (już)",
-    "zatańczyli / zatańczyły (już)"
+    "zatańczyłem / zatańczyłam",
+    "zatańczyłeś / zatańczyłaś",
+    "zatańczył / zatańczyła",
+    "zatańczyliśmy / zatańczyłyśmy",
+    "zatańczyliście / zatańczyłyście",
+    "zatańczyli / zatańczyły"
    ],
    "PRES": [
     "tańczę",
@@ -58,20 +58,20 @@
     "tańczą"
    ],
    "CONT": [
-    "tańczę (teraz)",
-    "tańczysz (teraz)",
-    "tańczy (teraz)",
-    "tańczymy (teraz)",
-    "tańczycie (teraz)",
-    "tańczą (teraz)"
+    "tańczę",
+    "tańczysz",
+    "tańczy",
+    "tańczymy",
+    "tańczycie",
+    "tańczą"
    ],
    "NEAR": [
-    "zatańczę (zaraz)",
-    "zatańczysz (zaraz)",
-    "zatańczy (zaraz)",
-    "zatańczymy (zaraz)",
-    "zatańczycie (zaraz)",
-    "zatańczą (zaraz)"
+    "zatańczę",
+    "zatańczysz",
+    "zatańczy",
+    "zatańczymy",
+    "zatańczycie",
+    "zatańczą"
    ],
    "FUT": [
     "zatańczę",
@@ -90,12 +90,12 @@
     "zatańczyliby / zatańczyłyby"
    ],
    "COND2": [
-    "zatańczyłbym / zatańczyłabym (wtedy)",
-    "zatańczyłbyś / zatańczyłabyś (wtedy)",
-    "zatańczyłby / zatańczyłaby (wtedy)",
-    "zatańczylibyśmy / zatańczyłybyśmy (wtedy)",
-    "zatańczylibyście / zatańczyłybyście (wtedy)",
-    "zatańczyliby / zatańczyłyby (wtedy)"
+    "zatańczyłbym / zatańczyłabym",
+    "zatańczyłbyś / zatańczyłabyś",
+    "zatańczyłby / zatańczyłaby",
+    "zatańczylibyśmy / zatańczyłybyśmy",
+    "zatańczylibyście / zatańczyłybyście",
+    "zatańczyliby / zatańczyłyby"
    ],
    "SUBJ": [
     "żebym zatańczył / zatańczyła",
@@ -106,12 +106,12 @@
     "żeby zatańczyli / zatańczyły"
    ],
    "SUBJ2": [
-    "żebym zatańczył / zatańczyła (wtedy)",
-    "żebyś zatańczył / zatańczyła (wtedy)",
-    "żeby zatańczył / zatańczyła (wtedy)",
-    "żebyśmy zatańczyli / zatańczyły (wtedy)",
-    "żebyście zatańczyli / zatańczyły (wtedy)",
-    "żeby zatańczyli / zatańczyły (wtedy)"
+    "żebym zatańczył / zatańczyła",
+    "żebyś zatańczył / zatańczyła",
+    "żeby zatańczył / zatańczyła",
+    "żebyśmy zatańczyli / zatańczyły",
+    "żebyście zatańczyli / zatańczyły",
+    "żeby zatańczyli / zatańczyły"
    ]
   },
   "en": {
@@ -410,10 +410,394 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "The boy dances very well and Sara laughs.",
+     "pl": "Chłopak bardzo dobrze tańczy i Sara się śmieje.",
+     "es": "El chico baila muy bien y Sara ríe.",
+     "fr": "Le garçon danse très bien et Sara rit."
+    },
+    {
+     "en": "In the evening, the newlyweds dance under the stars.",
+     "pl": "Wieczorem nowożeńcy tańczą pod gwiazdami.",
+     "es": "Por la noche, los novios bailan bajo las estrellas.",
+     "fr": "Le soir, les mariés dansent sous les étoiles."
+    },
+    {
+     "en": "On stage, the music has a magical effect and releases his dance.",
+     "pl": "Na scenie muzyka działa magicznie i wyzwala jego taniec.",
+     "es": "En el escenario, la música tiene un efecto mágico y libera su danza.",
+     "fr": "Sur scène, la musique a un effet magique et libère sa danse."
+    }
+   ],
+   "NEAR": [
+    {
+     "en": "We are going to play games and dance.",
+     "pl": "Będziemy grać w gry i tańczyć.",
+     "es": "Vamos a jugar y a bailar.",
+     "fr": "Nous allons jouer à des jeux et danser."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "El chico baila muy bien y Sara ríe.",
+     "pl": "Chłopak bardzo dobrze tańczy i Sara się śmieje.",
+     "fr": "Le garçon danse très bien et Sara rit."
+    },
+    {
+     "es": "Por la noche, los novios bailan bajo las estrellas.",
+     "pl": "Wieczorem nowożeńcy tańczą pod gwiazdami.",
+     "fr": "Le soir, les mariés dansent sous les étoiles."
+    }
+   ],
+   "NEAR": [
+    {
+     "es": "Vamos a jugar y a bailar.",
+     "pl": "Będziemy grać w gry i tańczyć.",
+     "fr": "Nous allons jouer à des jeux et danser."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Après, nous allons au club de danse.",
+     "pl": "Potem idziemy razem do klubu tanecznego.",
+     "es": "Después, nosotros vamos al club de baile."
+    },
+    {
+     "fr": "Le garçon danse très bien et Sara rit.",
+     "pl": "Chłopak bardzo dobrze tańczy i Sara się śmieje.",
+     "es": "El chico baila muy bien y Sara ríe."
+    },
+    {
+     "fr": "Le soir, les mariés dansent sous les étoiles.",
+     "pl": "Wieczorem nowożeńcy tańczą pod gwiazdami.",
+     "es": "Por la noche, los novios bailan bajo las estrellas."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "are": {
+    "pl": "są",
+    "es": "son",
+    "fr": "sont"
+   },
+   "boy": {
+    "pl": "chłopiec",
+    "es": "niño",
+    "fr": "garçon"
+   },
+   "dance": {
+    "pl": "tańczyć",
+    "es": "bailar",
+    "fr": "danser"
+   },
+   "dances": {
+    "pl": "tańczy",
+    "es": "baila",
+    "fr": "danse"
+   },
+   "effect": {
+    "pl": "efekt",
+    "es": "efecto",
+    "fr": "effet"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
+   },
+   "games": {
+    "pl": "gry",
+    "es": "juegos",
+    "fr": "jeux"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "laughs": {
+    "pl": "śmieje się",
+    "es": "se ríe",
+    "fr": "rit"
+   },
+   "magical": {
+    "pl": "magiczny",
+    "es": "mágico",
+    "fr": "magique"
+   },
+   "music": {
+    "pl": "muzyka",
+    "es": "música",
+    "fr": "musique"
+   },
+   "newlyweds": {
+    "pl": "nowożeńcy",
+    "es": "novios (recién casados)",
+    "fr": "les mariés"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "play": {
+    "pl": "grają",
+    "es": "juegan",
+    "fr": "jouer"
+   },
+   "releases": {
+    "pl": "uwalnia",
+    "es": "libera",
+    "fr": "libère"
+   },
+   "sara": {
+    "pl": "Sara (imię)",
+    "es": "Sara (nombre)",
+    "fr": "Sara (prénom)"
+   },
+   "stage": {
+    "pl": "scena",
+    "es": "escenario",
+    "fr": "scène"
+   },
+   "stars": {
+    "pl": "gwiazdy",
+    "es": "estrellas",
+    "fr": "étoiles"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "under": {
+    "pl": "pod",
+    "es": "bajo",
+    "fr": "sous"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "well": {
+    "pl": "dobrze",
+    "es": "bien",
+    "fr": "bien"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "baila": {
+    "pl": "tańczy",
+    "fr": "danse"
+   },
+   "bailan": {
+    "pl": "tańczą",
+    "fr": "dansent"
+   },
+   "bailar": {
+    "pl": "tańczyć",
+    "fr": "danser"
+   },
+   "bajo": {
+    "pl": "pod",
+    "fr": "sous"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
+   },
+   "chico": {
+    "pl": "chłopak",
+    "fr": "garçon"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "estrellas": {
+    "pl": "gwiazdy",
+    "fr": "étoiles"
+   },
+   "jugar": {
+    "pl": "grać",
+    "fr": "jouer"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "novios": {
+    "pl": "nowożeńcy",
+    "fr": "mariés"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "ríe": {
+    "pl": "śmieje się",
+    "fr": "rit"
+   },
+   "sara": {
+    "pl": "Sara (imię)",
+    "fr": "Sara (prénom)"
+   },
+   "vamos": {
+    "pl": "idziemy",
+    "fr": "allons"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "allons": {
+    "pl": "idziemy (aller)",
+    "es": "vamos (aller)"
+   },
+   "après": {
+    "pl": "po",
+    "es": "después de"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "es": "bien"
+   },
+   "club": {
+    "pl": "klub",
+    "es": "club"
+   },
+   "danse": {
+    "pl": "taniec",
+    "es": "baile"
+   },
+   "dansent": {
+    "pl": "tańczą",
+    "es": "bailan"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "garçon": {
+    "pl": "chłopiec",
+    "es": "chico"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mariés": {
+    "pl": "para młoda",
+    "es": "los novios, la pareja"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "rit": {
+    "pl": "śmieje się",
+    "es": "se ríe"
+   },
+   "sara": {
+    "pl": "Sara (imię)",
+    "es": "Sara (nombre)"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "sous": {
+    "pl": "pod",
+    "es": "bajo"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "étoiles": {
+    "pl": "gwiazdy",
+    "es": "estrellas"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +818,38 @@
    "were dancing": "en/tts/b44cc41b896f.m4a",
    "am dancing": "en/tts/c3f79a198c4a.m4a",
    "are dancing": "en/tts/d625be59682d.m4a",
-   "is dancing": "en/tts/c6095eddf465.m4a"
+   "is dancing": "en/tts/c6095eddf465.m4a",
+   "The boy dances very well and Sara laughs.": "en/tts/677d9545683a.m4a",
+   "In the evening, the newlyweds dance under the stars.": "en/tts/843aabc0f115.m4a",
+   "On stage, the music has a magical effect and releases his dance.": "en/tts/dac65e502ada.m4a",
+   "We are going to play games and dance.": "en/tts/27375dac30db.m4a",
+   "boy": "en/tts/5adb761bfb23.m4a",
+   "effect": "en/tts/f2755a3735a3.m4a",
+   "games": "en/tts/1c27db9868df.m4a",
+   "laughs": "en/tts/461cd792e7aa.m4a",
+   "magical": "en/tts/2a3191aab5cd.m4a",
+   "newlyweds": "en/tts/601521aeb24a.m4a",
+   "play": "en/tts/07056c0ef310.m4a",
+   "releases": "en/tts/f3bc4fbde5ea.m4a",
+   "sara": "en/tts/e44bda4690e3.m4a",
+   "stage": "en/tts/175832b16c3f.m4a",
+   "stars": "en/tts/75245a7781b1.m4a",
+   "under": "en/tts/3fd998778109.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "are": "en/tts/3abca4d16fdd.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "music": "en/tts/6b00f4ef444f.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "very": "en/tts/19f24c2c896c.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "well": "en/tts/7e7859a97c5c.m4a"
   },
   "es": {
    "bailar": "es/tts/8e280d1f7707.m4a",
@@ -502,7 +917,28 @@
    "bailaras": "es/tts/fc5aed13f97e.m4a",
    "bailáramos": "es/tts/2012c56ce037.m4a",
    "bailarais": "es/tts/832addb81b02.m4a",
-   "bailaran": "es/tts/633d668394ee.m4a"
+   "bailaran": "es/tts/633d668394ee.m4a",
+   "El chico baila muy bien y Sara ríe.": "es/tts/82bbe2ebdfc1.m4a",
+   "Por la noche, los novios bailan bajo las estrellas.": "es/tts/5591cdd870c0.m4a",
+   "Vamos a jugar y a bailar.": "es/tts/050a74e97d3b.m4a",
+   "chico": "es/tts/54ca461a4df9.m4a",
+   "estrellas": "es/tts/a2ccf69ca73f.m4a",
+   "jugar": "es/tts/841957702eaa.m4a",
+   "novios": "es/tts/5295d00ca70b.m4a",
+   "ríe": "es/tts/0883929efcaa.m4a",
+   "sara": "es/tts/56d3648d6b78.m4a",
+   "vamos": "es/tts/34b0167f92e1.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "bajo": "es/tts/a572cdebb212.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "danser": "fr/tts/35db53cafac5.m4a",
@@ -566,7 +1002,28 @@
    "ait dansé": "fr/tts/d5de737e6aeb.m4a",
    "ayons dansé": "fr/tts/a309405efa2e.m4a",
    "ayez dansé": "fr/tts/c928fe7564e2.m4a",
-   "aient dansé": "fr/tts/6e4f1990b0b6.m4a"
+   "aient dansé": "fr/tts/6e4f1990b0b6.m4a",
+   "Après, nous allons au club de danse.": "fr/tts/7823502de8fa.m4a",
+   "Le garçon danse très bien et Sara rit.": "fr/tts/29109479d0c8.m4a",
+   "Le soir, les mariés dansent sous les étoiles.": "fr/tts/39ccb3ccb5c6.m4a",
+   "allons": "fr/tts/97ec2f67c4f2.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "club": "fr/tts/44092c744e1a.m4a",
+   "garçon": "fr/tts/ef7c13c783a3.m4a",
+   "mariés": "fr/tts/729e03d9c03c.m4a",
+   "rit": "fr/tts/97104709afec.m4a",
+   "sara": "fr/tts/537da7877fc4.m4a",
+   "étoiles": "fr/tts/57e64434d750.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "bien": "fr/tts/76516328387a.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sous": "fr/tts/3bb717fa58e9.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a"
   }
  }
 }

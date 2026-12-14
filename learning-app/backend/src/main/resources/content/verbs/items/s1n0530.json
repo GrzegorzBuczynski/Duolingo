@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "ugotowałem / ugotowałam (wcześniej)",
-    "ugotowałeś / ugotowałaś (wcześniej)",
-    "ugotował / ugotowała (wcześniej)",
-    "ugotowaliśmy / ugotowałyśmy (wcześniej)",
-    "ugotowaliście / ugotowałyście (wcześniej)",
-    "ugotowali / ugotowały (wcześniej)"
+    "ugotowałem / ugotowałam",
+    "ugotowałeś / ugotowałaś",
+    "ugotował / ugotowała",
+    "ugotowaliśmy / ugotowałyśmy",
+    "ugotowaliście / ugotowałyście",
+    "ugotowali / ugotowały"
    ],
    "LIT": [
     "ugotowałem / ugotowałam",
@@ -42,12 +42,12 @@
     "ugotowali / ugotowały"
    ],
    "PERF": [
-    "ugotowałem / ugotowałam (już)",
-    "ugotowałeś / ugotowałaś (już)",
-    "ugotował / ugotowała (już)",
-    "ugotowaliśmy / ugotowałyśmy (już)",
-    "ugotowaliście / ugotowałyście (już)",
-    "ugotowali / ugotowały (już)"
+    "ugotowałem / ugotowałam",
+    "ugotowałeś / ugotowałaś",
+    "ugotował / ugotowała",
+    "ugotowaliśmy / ugotowałyśmy",
+    "ugotowaliście / ugotowałyście",
+    "ugotowali / ugotowały"
    ],
    "PRES": [
     "gotuję",
@@ -58,20 +58,20 @@
     "gotują"
    ],
    "CONT": [
-    "gotuję (teraz)",
-    "gotujesz (teraz)",
-    "gotuje (teraz)",
-    "gotujemy (teraz)",
-    "gotujecie (teraz)",
-    "gotują (teraz)"
+    "gotuję",
+    "gotujesz",
+    "gotuje",
+    "gotujemy",
+    "gotujecie",
+    "gotują"
    ],
    "NEAR": [
-    "ugotuję (zaraz)",
-    "ugotujesz (zaraz)",
-    "ugotuje (zaraz)",
-    "ugotujemy (zaraz)",
-    "ugotujecie (zaraz)",
-    "ugotują (zaraz)"
+    "ugotuję",
+    "ugotujesz",
+    "ugotuje",
+    "ugotujemy",
+    "ugotujecie",
+    "ugotują"
    ],
    "FUT": [
     "ugotuję",
@@ -90,12 +90,12 @@
     "ugotowaliby / ugotowałyby"
    ],
    "COND2": [
-    "ugotowałbym / ugotowałabym (wtedy)",
-    "ugotowałbyś / ugotowałabyś (wtedy)",
-    "ugotowałby / ugotowałaby (wtedy)",
-    "ugotowalibyśmy / ugotowałybyśmy (wtedy)",
-    "ugotowalibyście / ugotowałybyście (wtedy)",
-    "ugotowaliby / ugotowałyby (wtedy)"
+    "ugotowałbym / ugotowałabym",
+    "ugotowałbyś / ugotowałabyś",
+    "ugotowałby / ugotowałaby",
+    "ugotowalibyśmy / ugotowałybyśmy",
+    "ugotowalibyście / ugotowałybyście",
+    "ugotowaliby / ugotowałyby"
    ],
    "SUBJ": [
     "żebym ugotował / ugotowała",
@@ -106,12 +106,12 @@
     "żeby ugotowali / ugotowały"
    ],
    "SUBJ2": [
-    "żebym ugotował / ugotowała (wtedy)",
-    "żebyś ugotował / ugotowała (wtedy)",
-    "żeby ugotował / ugotowała (wtedy)",
-    "żebyśmy ugotowali / ugotowały (wtedy)",
-    "żebyście ugotowali / ugotowały (wtedy)",
-    "żeby ugotowali / ugotowały (wtedy)"
+    "żebym ugotował / ugotowała",
+    "żebyś ugotował / ugotowała",
+    "żeby ugotował / ugotowała",
+    "żebyśmy ugotowali / ugotowały",
+    "żebyście ugotowali / ugotowały",
+    "żeby ugotowali / ugotowały"
    ]
   },
   "en": {
@@ -410,10 +410,159 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "In the kitchen, water boils for the chef's soup.",
+     "pl": "W kuchni woda wrze na zupę szefa kuchni.",
+     "es": "En la cocina, el agua hierve para la sopa del chef.",
+     "fr": "Dans la cuisine, l'eau bouillit pour la soupe du chef."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "En la cocina, el agua hierve para la sopa del chef.",
+     "pl": "W kuchni woda wrze na zupę szefa kuchni.",
+     "fr": "Dans la cuisine, l'eau bouillit pour la soupe du chef."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Dans la cuisine, l'eau bouillit pour la soupe du chef.",
+     "pl": "W kuchni woda wrze na zupę szefa kuchni.",
+     "es": "En la cocina, el agua hierve para la sopa del chef."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "boils": {
+    "pl": "wrze",
+    "es": "hiere",
+    "fr": "bout"
+   },
+   "chef's": {
+    "pl": "szefa kuchni",
+    "es": "del chef",
+    "fr": "du chef"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "soup": {
+    "pl": "zupa",
+    "es": "sopa",
+    "fr": "soupe"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "water": {
+    "pl": "woda",
+    "es": "agua",
+    "fr": "eau"
+   }
+  },
+  "es": {
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "chef": {
+    "pl": "szef kuchni",
+    "fr": "chef"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "hierve": {
+    "pl": "hervir – wrze",
+    "fr": "hervir – bouillir"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "sopa": {
+    "pl": "zupa",
+    "fr": "soupe"
+   }
+  },
+  "fr": {
+   "bouillit": {
+    "pl": "wrze (bouillir)",
+    "es": "hierve (bouillir)"
+   },
+   "chef": {
+    "pl": "szef",
+    "es": "jefe"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "l'eau": {
+    "pl": "woda",
+    "es": "el agua"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "soupe": {
+    "pl": "zupa",
+    "es": "sopa"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,10 +583,17 @@
    "were boiling": "en/tts/e524de0f2109.m4a",
    "am boiling": "en/tts/662a3cdeb70c.m4a",
    "are boiling": "en/tts/752208022885.m4a",
-   "is boiling": "en/tts/e6141650e0d7.m4a"
+   "is boiling": "en/tts/e6141650e0d7.m4a",
+   "In the kitchen, water boils for the chef's soup.": "en/tts/9a1df22326a7.m4a",
+   "chef's": "en/tts/e118e27c3644.m4a",
+   "soup": "en/tts/428bc9a60602.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "kitchen": "en/tts/a0708424217b.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "water": "en/tts/7508ef12b723.m4a"
   },
   "es": {
-   "hervir": "es/tts/ae206b633125.m4a",
    "había hervido": "es/tts/dfeab497846f.m4a",
    "habías hervido": "es/tts/d99c6277470a.m4a",
    "habíamos hervido": "es/tts/900492a82ba2.m4a",
@@ -502,7 +658,18 @@
    "hirvieras": "es/tts/2640de4bd313.m4a",
    "hirviéramos": "es/tts/55e7a6c8e7d5.m4a",
    "hirvierais": "es/tts/14debb24e2a6.m4a",
-   "hirvieran": "es/tts/189004e6bfad.m4a"
+   "hirvieran": "es/tts/189004e6bfad.m4a",
+   "En la cocina, el agua hierve para la sopa del chef.": "es/tts/561827eb0151.m4a",
+   "chef": "es/tts/e7922f57017b.m4a",
+   "hervir": "es/tts/ae206b633125.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "sopa": "es/tts/b1ee8c356f55.m4a"
   },
   "fr": {
    "bouillir": "fr/tts/bada0ee22edc.m4a",
@@ -567,7 +734,16 @@
    "ait bouilli": "fr/tts/d38dcbb29952.m4a",
    "ayons bouilli": "fr/tts/ed0fc9ae1e07.m4a",
    "ayez bouilli": "fr/tts/94f36165ce94.m4a",
-   "aient bouilli": "fr/tts/58bd49347a38.m4a"
+   "aient bouilli": "fr/tts/58bd49347a38.m4a",
+   "Dans la cuisine, l'eau bouillit pour la soupe du chef.": "fr/tts/9c69ffb7c493.m4a",
+   "soupe": "fr/tts/f38eaaa1c459.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a"
   }
  }
 }

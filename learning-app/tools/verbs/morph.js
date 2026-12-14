@@ -197,21 +197,21 @@ function polish({ nd, dk, stative, neuter }) {
   const I = imperfective ?? perfective
   // stany (wiedzieć, mieć) zostaja niedokonane takze w czasach "zakonczonych"
   const P = stative ? I : perfective ?? imperfective
-  const note = (list, text) => list.map((f) => `${f} (${text})`)
+  // te same formy w kilku slotach (PAST, PERF, PQP): roznice wyjasnia podpis czasu w widoku
   return {
-    PQP: note(P.past, 'wcześniej'),
+    PQP: P.past,
     LIT: P.past,
     IMPF: I.past,
     PAST: P.past,
-    PERF: note(P.past, 'już'),
+    PERF: P.past,
     PRES: I.pres,
-    CONT: note(I.pres, 'teraz'),
-    NEAR: note(P.future, 'zaraz'),
+    CONT: I.pres,
+    NEAR: P.future,
     FUT: P.future,
     COND: P.cond,
-    COND2: note(P.cond, 'wtedy'),
+    COND2: P.cond,
     SUBJ: P.subj,
-    SUBJ2: note(P.subj, 'wtedy'),
+    SUBJ2: P.subj,
   }
 }
 

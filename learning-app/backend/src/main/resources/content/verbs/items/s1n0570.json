@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "rozważyłem / rozważyłam (wcześniej)",
-    "rozważyłeś / rozważyłaś (wcześniej)",
-    "rozważył / rozważyła (wcześniej)",
-    "rozważyliśmy / rozważyłyśmy (wcześniej)",
-    "rozważyliście / rozważyłyście (wcześniej)",
-    "rozważyli / rozważyły (wcześniej)"
+    "rozważyłem / rozważyłam",
+    "rozważyłeś / rozważyłaś",
+    "rozważył / rozważyła",
+    "rozważyliśmy / rozważyłyśmy",
+    "rozważyliście / rozważyłyście",
+    "rozważyli / rozważyły"
    ],
    "LIT": [
     "rozważyłem / rozważyłam",
@@ -42,12 +42,12 @@
     "rozważyli / rozważyły"
    ],
    "PERF": [
-    "rozważyłem / rozważyłam (już)",
-    "rozważyłeś / rozważyłaś (już)",
-    "rozważył / rozważyła (już)",
-    "rozważyliśmy / rozważyłyśmy (już)",
-    "rozważyliście / rozważyłyście (już)",
-    "rozważyli / rozważyły (już)"
+    "rozważyłem / rozważyłam",
+    "rozważyłeś / rozważyłaś",
+    "rozważył / rozważyła",
+    "rozważyliśmy / rozważyłyśmy",
+    "rozważyliście / rozważyłyście",
+    "rozważyli / rozważyły"
    ],
    "PRES": [
     "rozważam",
@@ -58,20 +58,20 @@
     "rozważają"
    ],
    "CONT": [
-    "rozważam (teraz)",
-    "rozważasz (teraz)",
-    "rozważa (teraz)",
-    "rozważamy (teraz)",
-    "rozważacie (teraz)",
-    "rozważają (teraz)"
+    "rozważam",
+    "rozważasz",
+    "rozważa",
+    "rozważamy",
+    "rozważacie",
+    "rozważają"
    ],
    "NEAR": [
-    "rozważę (zaraz)",
-    "rozważysz (zaraz)",
-    "rozważy (zaraz)",
-    "rozważymy (zaraz)",
-    "rozważycie (zaraz)",
-    "rozważą (zaraz)"
+    "rozważę",
+    "rozważysz",
+    "rozważy",
+    "rozważymy",
+    "rozważycie",
+    "rozważą"
    ],
    "FUT": [
     "rozważę",
@@ -90,12 +90,12 @@
     "rozważyliby / rozważyłyby"
    ],
    "COND2": [
-    "rozważyłbym / rozważyłabym (wtedy)",
-    "rozważyłbyś / rozważyłabyś (wtedy)",
-    "rozważyłby / rozważyłaby (wtedy)",
-    "rozważylibyśmy / rozważyłybyśmy (wtedy)",
-    "rozważylibyście / rozważyłybyście (wtedy)",
-    "rozważyliby / rozważyłyby (wtedy)"
+    "rozważyłbym / rozważyłabym",
+    "rozważyłbyś / rozważyłabyś",
+    "rozważyłby / rozważyłaby",
+    "rozważylibyśmy / rozważyłybyśmy",
+    "rozważylibyście / rozważyłybyście",
+    "rozważyliby / rozważyłyby"
    ],
    "SUBJ": [
     "żebym rozważył / rozważyła",
@@ -106,12 +106,12 @@
     "żeby rozważyli / rozważyły"
    ],
    "SUBJ2": [
-    "żebym rozważył / rozważyła (wtedy)",
-    "żebyś rozważył / rozważyła (wtedy)",
-    "żeby rozważył / rozważyła (wtedy)",
-    "żebyśmy rozważyli / rozważyły (wtedy)",
-    "żebyście rozważyli / rozważyły (wtedy)",
-    "żeby rozważyli / rozważyły (wtedy)"
+    "żebym rozważył / rozważyła",
+    "żebyś rozważył / rozważyła",
+    "żeby rozważył / rozważyła",
+    "żebyśmy rozważyli / rozważyły",
+    "żebyście rozważyli / rozważyły",
+    "żeby rozważyli / rozważyły"
    ]
   },
   "en": {
@@ -410,10 +410,236 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "He later confessed that he had once considered her plan utterly impossible.",
+     "pl": "Później przyznał, że kiedyś uważał jej plan za całkowicie niemożliwy.",
+     "es": "Más tarde confesó que en su día había considerado su plan totalmente imposible.",
+     "fr": "Il avoua plus tard qu'il avait autrefois considéré le plan de Barbara comme totalement impossible."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "His friend Lucas considered the problem with a lot of patience.",
+     "pl": "Jego przyjaciel Lucas rozważał problem z dużą cierpliwością.",
+     "es": "Su amigo Lucas consideró el problema con mucha paciencia.",
+     "fr": "Son ami Lucas a considéré le problème avec beaucoup de patience."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Su amigo Lucas consideró el problema con mucha paciencia.",
+     "pl": "Jego przyjaciel Lucas rozważył problem z dużą cierpliwością.",
+     "fr": "Son ami Lucas a considéré le problème avec beaucoup de patience."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Son ami Lucas a considéré le problème avec beaucoup de patience.",
+     "pl": "Jego przyjaciel Lucas rozważył problem z dużą cierpliwością.",
+     "es": "Su amigo Lucas consideró el problema con mucha paciencia."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "confessed": {
+    "pl": "wyznał",
+    "es": "confesó",
+    "fr": "avoua"
+   },
+   "considered": {
+    "pl": "uważał",
+    "es": "considerado",
+    "fr": "considérait"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "impossible": {
+    "pl": "niemożliwe",
+    "es": "imposible",
+    "fr": "impossible"
+   },
+   "later": {
+    "pl": "później",
+    "es": "más tarde",
+    "fr": "plus tard"
+   },
+   "lot": {
+    "pl": "dużo (a lot of)",
+    "es": "mucho (a lot)",
+    "fr": "beaucoup (a lot of)"
+   },
+   "lucas": {
+    "pl": "Lucas (imię)",
+    "es": "Lucas (nombre)",
+    "fr": "Lucas (prénom)"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "once": {
+    "pl": "kiedyś",
+    "es": "una vez",
+    "fr": "autrefois"
+   },
+   "patience": {
+    "pl": "cierpliwość",
+    "es": "paciencia",
+    "fr": "patience"
+   },
+   "plan": {
+    "pl": "plan",
+    "es": "plan",
+    "fr": "plan"
+   },
+   "problem": {
+    "pl": "problem",
+    "es": "problema",
+    "fr": "problème"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "utterly": {
+    "pl": "zupełnie",
+    "es": "totalmente",
+    "fr": "totalement"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "amigo": {
+    "pl": "przyjaciel",
+    "fr": "ami"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "consideró": {
+    "pl": "uznał",
+    "fr": "a considéré"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "lucas": {
+    "pl": "Lucas (imię)",
+    "fr": "Lucas (prénom)"
+   },
+   "mucha": {
+    "pl": "dużo",
+    "fr": "beaucoup de"
+   },
+   "paciencia": {
+    "pl": "cierpliwość",
+    "fr": "patience"
+   },
+   "problema": {
+    "pl": "problem",
+    "fr": "problème"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "considéré": {
+    "pl": "uznawany",
+    "es": "considerado"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lucas": {
+    "pl": "Lucas (imię)",
+    "es": "Lucas (nombre)"
+   },
+   "patience": {
+    "pl": "cierpliwość",
+    "es": "paciencia"
+   },
+   "problème": {
+    "pl": "problem",
+    "es": "problema"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +660,29 @@
    "were considering": "en/tts/dda0f222d5f7.m4a",
    "am considering": "en/tts/2e7b427829c0.m4a",
    "are considering": "en/tts/e40f8ac79e30.m4a",
-   "is considering": "en/tts/b6ef0043bec3.m4a"
+   "is considering": "en/tts/b6ef0043bec3.m4a",
+   "He later confessed that he had once considered her plan utterly impossible.": "en/tts/5a243d7a5492.m4a",
+   "His friend Lucas considered the problem with a lot of patience.": "en/tts/8193711f4ddf.m4a",
+   "confessed": "en/tts/f863810096c3.m4a",
+   "impossible": "en/tts/ac65589084cd.m4a",
+   "patience": "en/tts/e1cfe294b2fa.m4a",
+   "utterly": "en/tts/72cfcb0219dd.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "friend": "en/tts/9f910d787bd4.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "later": "en/tts/7741bd1098d2.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "lucas": "en/tts/c09e2d4cdd98.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "once": "en/tts/7e5b0fc03142.m4a",
+   "plan": "en/tts/3a3aebb9afef.m4a",
+   "problem": "en/tts/4c8ee5ac5afb.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "considerar": "es/tts/683f28062bbb.m4a",
@@ -502,7 +750,16 @@
    "consideraras": "es/tts/f306460a8f4f.m4a",
    "consideráramos": "es/tts/dd17d04b7cd5.m4a",
    "considerarais": "es/tts/18a7270b08a9.m4a",
-   "consideraran": "es/tts/8222d5db8600.m4a"
+   "consideraran": "es/tts/8222d5db8600.m4a",
+   "Su amigo Lucas consideró el problema con mucha paciencia.": "es/tts/af44f106d604.m4a",
+   "problema": "es/tts/bffe90f13efb.m4a",
+   "amigo": "es/tts/b9b30cb37992.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "lucas": "es/tts/9ac27ce50167.m4a",
+   "mucha": "es/tts/57f924b2b662.m4a",
+   "paciencia": "es/tts/0f963f75b135.m4a",
+   "su": "es/tts/c619ffd5590a.m4a"
   },
   "fr": {
    "considérer": "fr/tts/c65d779672c5.m4a",
@@ -566,7 +823,19 @@
    "ait considéré": "fr/tts/3c418e473ec6.m4a",
    "ayons considéré": "fr/tts/95bc8747490c.m4a",
    "ayez considéré": "fr/tts/9971a2669710.m4a",
-   "aient considéré": "fr/tts/059bf03a883d.m4a"
+   "aient considéré": "fr/tts/059bf03a883d.m4a",
+   "Son ami Lucas a considéré le problème avec beaucoup de patience.": "fr/tts/cbab32b766d5.m4a",
+   "considéré": "fr/tts/83ad454b8324.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lucas": "fr/tts/68650a627c03.m4a",
+   "patience": "fr/tts/78d4a26e9288.m4a",
+   "problème": "fr/tts/591496a9566d.m4a",
+   "son": "fr/tts/463e51b6e257.m4a"
   }
  }
 }

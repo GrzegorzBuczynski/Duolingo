@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wypiłem / wypiłam (wcześniej)",
-    "wypiłeś / wypiłaś (wcześniej)",
-    "wypił / wypiła (wcześniej)",
-    "wypiliśmy / wypiłyśmy (wcześniej)",
-    "wypiliście / wypiłyście (wcześniej)",
-    "wypili / wypiły (wcześniej)"
+    "wypiłem / wypiłam",
+    "wypiłeś / wypiłaś",
+    "wypił / wypiła",
+    "wypiliśmy / wypiłyśmy",
+    "wypiliście / wypiłyście",
+    "wypili / wypiły"
    ],
    "LIT": [
     "wypiłem / wypiłam",
@@ -42,12 +42,12 @@
     "wypili / wypiły"
    ],
    "PERF": [
-    "wypiłem / wypiłam (już)",
-    "wypiłeś / wypiłaś (już)",
-    "wypił / wypiła (już)",
-    "wypiliśmy / wypiłyśmy (już)",
-    "wypiliście / wypiłyście (już)",
-    "wypili / wypiły (już)"
+    "wypiłem / wypiłam",
+    "wypiłeś / wypiłaś",
+    "wypił / wypiła",
+    "wypiliśmy / wypiłyśmy",
+    "wypiliście / wypiłyście",
+    "wypili / wypiły"
    ],
    "PRES": [
     "piję",
@@ -58,20 +58,20 @@
     "piją"
    ],
    "CONT": [
-    "piję (teraz)",
-    "pijesz (teraz)",
-    "pije (teraz)",
-    "pijemy (teraz)",
-    "pijecie (teraz)",
-    "piją (teraz)"
+    "piję",
+    "pijesz",
+    "pije",
+    "pijemy",
+    "pijecie",
+    "piją"
    ],
    "NEAR": [
-    "wypiję (zaraz)",
-    "wypijesz (zaraz)",
-    "wypije (zaraz)",
-    "wypijemy (zaraz)",
-    "wypijecie (zaraz)",
-    "wypiją (zaraz)"
+    "wypiję",
+    "wypijesz",
+    "wypije",
+    "wypijemy",
+    "wypijecie",
+    "wypiją"
    ],
    "FUT": [
     "wypiję",
@@ -90,12 +90,12 @@
     "wypiliby / wypiłyby"
    ],
    "COND2": [
-    "wypiłbym / wypiłabym (wtedy)",
-    "wypiłbyś / wypiłabyś (wtedy)",
-    "wypiłby / wypiłaby (wtedy)",
-    "wypilibyśmy / wypiłybyśmy (wtedy)",
-    "wypilibyście / wypiłybyście (wtedy)",
-    "wypiliby / wypiłyby (wtedy)"
+    "wypiłbym / wypiłabym",
+    "wypiłbyś / wypiłabyś",
+    "wypiłby / wypiłaby",
+    "wypilibyśmy / wypiłybyśmy",
+    "wypilibyście / wypiłybyście",
+    "wypiliby / wypiłyby"
    ],
    "SUBJ": [
     "żebym wypił / wypiła",
@@ -106,12 +106,12 @@
     "żeby wypili / wypiły"
    ],
    "SUBJ2": [
-    "żebym wypił / wypiła (wtedy)",
-    "żebyś wypił / wypiła (wtedy)",
-    "żeby wypił / wypiła (wtedy)",
-    "żebyśmy wypili / wypiły (wtedy)",
-    "żebyście wypili / wypiły (wtedy)",
-    "żeby wypili / wypiły (wtedy)"
+    "żebym wypił / wypiła",
+    "żebyś wypił / wypiła",
+    "żeby wypił / wypiła",
+    "żebyśmy wypili / wypiły",
+    "żebyście wypili / wypiły",
+    "żeby wypili / wypiły"
    ]
   },
   "en": {
@@ -410,10 +410,642 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "IMPF": [
+    {
+     "en": "A patient mechanic agreed to mend it while Nicolas was drinking a coffee.",
+     "pl": "Cierpliwy mechanik zgodził się go naprawić, podczas gdy Nicolas pił kawę.",
+     "es": "Un mecánico paciente aceptó repararlo mientras Nicolas bebía un café.",
+     "fr": "Un mécanicien patient a accepté de la réparer pendant que Nicolas buvait un café."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "During the break in the written test, he drank water and breathed slowly.",
+     "pl": "Podczas przerwy w teście pisemnym napił się wody i powoli odetchnął.",
+     "es": "En el descanso de la prueba escrita, bebió agua y respiró despacio.",
+     "fr": "Pendant la pause de l'épreuve écrite, il a bu de l'eau et a respiré lentement."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "She drinks hot coffee.",
+     "pl": "Pije gorącą kawę.",
+     "es": "Ella bebe un café caliente.",
+     "fr": "Elle boit un café chaud."
+    },
+    {
+     "en": "He drinks a cup of coffee.",
+     "pl": "Pije filiżankę kawy.",
+     "es": "Él bebe una taza de café.",
+     "fr": "Il boit une tasse de café."
+    },
+    {
+     "en": "Sophie drinks a coffee and waits.",
+     "pl": "Sophie pije kawę i czeka.",
+     "es": "Sophie bebe un café y espera.",
+     "fr": "Sophie boit un café et attend."
+    }
+   ],
+   "CONT": [
+    {
+     "en": "My mum is drinking coffee and talking to her friend.",
+     "pl": "Mama pije kawę i rozmawia z przyjaciółką.",
+     "es": "Mi mamá está bebiendo café y hablando con su amiga.",
+     "fr": "Ma maman boit un café et parle à son amie."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Un mecánico paciente aceptó repararlo mientras Nicolas bebía un café.",
+     "pl": "Cierpliwy mechanik zgodził się go naprawić, podczas gdy Nicolas pił kawę.",
+     "fr": "Un mécanicien patient a accepté de la réparer pendant que Nicolas buvait un café."
+    },
+    {
+     "es": "Su única debilidad era el café, que bebía desde la mañana hasta la noche.",
+     "pl": "Jego jedyną słabością była kawa, którą pił od rana do nocy.",
+     "fr": "Sa seule faiblesse était le café, qu'il buvait du matin jusqu'au soir."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "En el descanso de la prueba escrita, bebió agua y respiró despacio.",
+     "pl": "W przerwie testu pisemnego napił się wody i powoli odetchnął.",
+     "fr": "Pendant la pause de l'épreuve écrite, il a bu de l'eau et a respiré lentement."
+    },
+    {
+     "es": "La primera lección fue difícil y Carmen bebió más agua de lo normal.",
+     "pl": "Pierwsza lekcja była trudna i Carmen napiła się więcej wody niż zwykle.",
+     "fr": "La première leçon a été difficile et Carmen a bu plus d'eau que la normale."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Bebe una taza de café.",
+     "pl": "Pije filiżankę kawy.",
+     "fr": "Il boit une tasse de café."
+    },
+    {
+     "es": "Ella bebe un café caliente.",
+     "pl": "Pije gorącą kawę.",
+     "fr": "Elle boit un café chaud."
+    },
+    {
+     "es": "Sophie bebe un café y espera.",
+     "pl": "Sophie pije kawę i czeka.",
+     "fr": "Sophie boit un café et attend."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Sa seule faiblesse était le café, qu'il buvait du matin jusqu'au soir.",
+     "pl": "Jego jedyną słabością była kawa, którą pił od rana do wieczora.",
+     "es": "Su única debilidad era el café, que bebía desde la mañana hasta la noche."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "La première leçon a été difficile et Carmen a bu plus d'eau que d'habitude.",
+     "pl": "Pierwsza lekcja była trudna i Carmen napiła się więcej wody niż zwykle.",
+     "es": "La primera lección fue difícil y Carmen bebió más agua de lo normal."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle boit un café chaud.",
+     "pl": "Pije gorącą kawę.",
+     "es": "Ella bebe un café caliente."
+    },
+    {
+     "fr": "Il boit une tasse de café.",
+     "pl": "Pije filiżankę kawy.",
+     "es": "Bebe una taza de café."
+    },
+    {
+     "fr": "Sophie boit un café et attend.",
+     "pl": "Sophie pije kawę i czeka.",
+     "es": "Sophie bebe un café y espera."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "agreed": {
+    "pl": "zgodziła się",
+    "es": "aceptó",
+    "fr": "a accepté"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "break": {
+    "pl": "przerwa",
+    "es": "descanso",
+    "fr": "pause"
+   },
+   "breathed": {
+    "pl": "oddychał",
+    "es": "respiró",
+    "fr": "respirait"
+   },
+   "coffee": {
+    "pl": "kawa",
+    "es": "café",
+    "fr": "café"
+   },
+   "cup": {
+    "pl": "filiżanka",
+    "es": "taza",
+    "fr": "tasse"
+   },
+   "drank": {
+    "pl": "wypił",
+    "es": "bebió",
+    "fr": "a bu"
+   },
+   "drinking": {
+    "pl": "pił",
+    "es": "bebía",
+    "fr": "buvait"
+   },
+   "drinks": {
+    "pl": "pije",
+    "es": "bebe",
+    "fr": "boit"
+   },
+   "during": {
+    "pl": "podczas",
+    "es": "durante",
+    "fr": "pendant"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "hot": {
+    "pl": "gorący",
+    "es": "caliente",
+    "fr": "chaud"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "mechanic": {
+    "pl": "mechanik",
+    "es": "mecánico",
+    "fr": "mécanicien"
+   },
+   "mend": {
+    "pl": "naprawić",
+    "es": "reparar",
+    "fr": "réparer"
+   },
+   "mum": {
+    "pl": "mama",
+    "es": "mamá",
+    "fr": "maman"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "nicolas": {
+    "pl": "Nicolas (imię)",
+    "es": "Nicolas (nombre)",
+    "fr": "Nicolas (prénom)"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "patient": {
+    "pl": "cierpliwy",
+    "es": "paciente",
+    "fr": "patient"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "sophie": {
+    "pl": "Sophie (imię)",
+    "es": "Sophie (nombre)",
+    "fr": "Sophie (prénom)"
+   },
+   "talking": {
+    "pl": "rozmawiając",
+    "es": "hablando",
+    "fr": "parlant"
+   },
+   "test": {
+    "pl": "test",
+    "es": "prueba",
+    "fr": "test"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "waits": {
+    "pl": "czeka",
+    "es": "espera",
+    "fr": "attend"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "water": {
+    "pl": "woda",
+    "es": "agua",
+    "fr": "eau"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "written": {
+    "pl": "napisany",
+    "es": "escrito",
+    "fr": "écrit"
+   }
+  },
+  "es": {
+   "aceptó": {
+    "pl": "zgodził się",
+    "fr": "a accepté"
+   },
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "bebe": {
+    "pl": "pije",
+    "fr": "boit"
+   },
+   "bebió": {
+    "pl": "napił się",
+    "fr": "a bu"
+   },
+   "bebía": {
+    "pl": "pił",
+    "fr": "buvait"
+   },
+   "café": {
+    "pl": "kawa",
+    "fr": "café"
+   },
+   "caliente": {
+    "pl": "gorący",
+    "fr": "chaud"
+   },
+   "carmen": {
+    "pl": "Carmen (imię)",
+    "fr": "Carmen (prénom)"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "debilidad": {
+    "pl": "słabość",
+    "fr": "faiblesse"
+   },
+   "descanso": {
+    "pl": "odpoczynek",
+    "fr": "repos"
+   },
+   "desde": {
+    "pl": "od",
+    "fr": "depuis"
+   },
+   "despacio": {
+    "pl": "powoli",
+    "fr": "lentement"
+   },
+   "difícil": {
+    "pl": "trudny",
+    "fr": "difficile"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "escrita": {
+    "pl": "napisana",
+    "fr": "écrite"
+   },
+   "espera": {
+    "pl": "czeka",
+    "fr": "attend"
+   },
+   "fue": {
+    "pl": "był",
+    "fr": "fut"
+   },
+   "hasta": {
+    "pl": "aż do",
+    "fr": "jusqu'à"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lección": {
+    "pl": "lekcję",
+    "fr": "leçon"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mecánico": {
+    "pl": "mechanik",
+    "fr": "mécanicien"
+   },
+   "mientras": {
+    "pl": "podczas gdy",
+    "fr": "pendant que"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "nicolas": {
+    "pl": "Nicolas (imię)",
+    "fr": "Nicolas (prénom)"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "normal": {
+    "pl": "normalny",
+    "fr": "normal"
+   },
+   "paciente": {
+    "pl": "cierpliwy",
+    "fr": "patient"
+   },
+   "primera": {
+    "pl": "pierwsza",
+    "fr": "première"
+   },
+   "prueba": {
+    "pl": "test",
+    "fr": "épreuve"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "repararlo": {
+    "pl": "naprawić go",
+    "fr": "la réparer"
+   },
+   "respiró": {
+    "pl": "odetchnął",
+    "fr": "a respiré"
+   },
+   "sophie": {
+    "pl": "Sophie (imię)",
+    "fr": "Sophie (prénom)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "taza": {
+    "pl": "filiżanka",
+    "fr": "tasse"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "única": {
+    "pl": "jedyna",
+    "fr": "unique"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "attend": {
+    "pl": "czeka",
+    "es": "espera"
+   },
+   "boit": {
+    "pl": "pije",
+    "es": "bebe"
+   },
+   "bu": {
+    "pl": "wypił (boire)",
+    "es": "bebió"
+   },
+   "buvait": {
+    "pl": "pił",
+    "es": "bebía"
+   },
+   "café": {
+    "pl": "kawa",
+    "es": "café"
+   },
+   "carmen": {
+    "pl": "Carmen (imię)",
+    "es": "Carmen (nombre)"
+   },
+   "chaud": {
+    "pl": "ciepły",
+    "es": "caliente"
+   },
+   "d'eau": {
+    "pl": "wody",
+    "es": "de agua"
+   },
+   "d'habitude": {
+    "pl": "zwykle",
+    "es": "normalmente"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "difficile": {
+    "pl": "trudny",
+    "es": "difícil"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "faiblesse": {
+    "pl": "słabość",
+    "es": "debilidad"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "jusqu'au": {
+    "pl": "aż do",
+    "es": "hasta el"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "leçon": {
+    "pl": "lekcja",
+    "es": "lección"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "première": {
+    "pl": "pierwsza",
+    "es": "primera"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "seule": {
+    "pl": "jedyna",
+    "es": "sola"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "sophie": {
+    "pl": "Sophie (imię)",
+    "es": "Sophie (nombre)"
+   },
+   "tasse": {
+    "pl": "filiżanka",
+    "es": "taza"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   },
+   "été": {
+    "pl": "lato",
+    "es": "sido (participio de être)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1066,48 @@
    "were drinking": "en/tts/8ed8a651f57f.m4a",
    "am drinking": "en/tts/60919ea2bbc1.m4a",
    "are drinking": "en/tts/2bd6635318ab.m4a",
-   "is drinking": "en/tts/805bb2407ed2.m4a"
+   "is drinking": "en/tts/805bb2407ed2.m4a",
+   "A patient mechanic agreed to mend it while Nicolas was drinking a coffee.": "en/tts/a51c406db9da.m4a",
+   "During the break in the written test, he drank water and breathed slowly.": "en/tts/fe443303d58e.m4a",
+   "She drinks hot coffee.": "en/tts/ca44bc2c3c92.m4a",
+   "He drinks a cup of coffee.": "en/tts/ca09dcf4d35a.m4a",
+   "Sophie drinks a coffee and waits.": "en/tts/d0830f585cf2.m4a",
+   "agreed": "en/tts/83c10e2505bf.m4a",
+   "breathed": "en/tts/4381e9e242e8.m4a",
+   "mechanic": "en/tts/360083f17720.m4a",
+   "mend": "en/tts/305fe1c17e33.m4a",
+   "patient": "en/tts/faae1dcba0fc.m4a",
+   "waits": "en/tts/806ace0512f4.m4a",
+   "water": "en/tts/7508ef12b723.m4a",
+   "My mum is drinking coffee and talking to her friend.": "en/tts/4fac40eacabc.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "break": "en/tts/4f0c4440e275.m4a",
+   "coffee": "en/tts/4d8a5f9d49c7.m4a",
+   "cup": "en/tts/9ef49c3faf5d.m4a",
+   "drinking": "en/tts/f3892bebbaac.m4a",
+   "during": "en/tts/ecfecf9585f7.m4a",
+   "friend": "en/tts/9f910d787bd4.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "hot": "en/tts/1cf8c11dd6bf.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "mum": "en/tts/f16c9b4b355e.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "nicolas": "en/tts/d6a4ff8834b5.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "slowly": "en/tts/958c8f9a043c.m4a",
+   "sophie": "en/tts/957d70d7a16b.m4a",
+   "talking": "en/tts/7120372a701b.m4a",
+   "test": "en/tts/3c1dd7197744.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a",
+   "written": "en/tts/fe7439179725.m4a"
   },
   "es": {
    "beber": "es/tts/3dd0e82a94f0.m4a",
@@ -503,7 +1176,56 @@
    "bebieras": "es/tts/e061b9deec85.m4a",
    "bebiéramos": "es/tts/91ef28211432.m4a",
    "bebierais": "es/tts/12051c809dc1.m4a",
-   "bebieran": "es/tts/692101f0ced1.m4a"
+   "bebieran": "es/tts/692101f0ced1.m4a",
+   "Un mecánico paciente aceptó repararlo mientras Nicolas bebía un café.": "es/tts/bf9247dbc264.m4a",
+   "Su única debilidad era el café, que bebía desde la mañana hasta la noche.": "es/tts/652f8851a1f0.m4a",
+   "En el descanso de la prueba escrita, bebió agua y respiró despacio.": "es/tts/64f20cf7fcb4.m4a",
+   "La primera lección fue difícil y Carmen bebió más agua de lo normal.": "es/tts/6d30dc0a887e.m4a",
+   "Bebe una taza de café.": "es/tts/01e589322455.m4a",
+   "Ella bebe un café caliente.": "es/tts/fb46a8665c3e.m4a",
+   "Sophie bebe un café y espera.": "es/tts/1c762a511600.m4a",
+   "aceptó": "es/tts/c85fc3aaef4f.m4a",
+   "caliente": "es/tts/f77f334fb865.m4a",
+   "debilidad": "es/tts/b2d9b41767c4.m4a",
+   "descanso": "es/tts/6d8762088954.m4a",
+   "escrita": "es/tts/e3fe2836afbb.m4a",
+   "espera": "es/tts/d0fe3b1ee3a7.m4a",
+   "mecánico": "es/tts/48613ad3557e.m4a",
+   "normal": "es/tts/2fb40c644429.m4a",
+   "prueba": "es/tts/917a2e9b1d5f.m4a",
+   "repararlo": "es/tts/0f5f7336b574.m4a",
+   "taza": "es/tts/2b539fd0b14b.m4a",
+   "única": "es/tts/3e028f8c2696.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "café": "es/tts/9157448a2eae.m4a",
+   "carmen": "es/tts/4a16e1c0b66e.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "desde": "es/tts/67d6c65e2731.m4a",
+   "despacio": "es/tts/0ea009245baf.m4a",
+   "difícil": "es/tts/0e2ecc1bd00d.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
+   "hasta": "es/tts/2255427a9705.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lección": "es/tts/e3a298b8e7a9.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mientras": "es/tts/f5c3b8e1da89.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "nicolas": "es/tts/b35cdd4ae313.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "paciente": "es/tts/4646600f804f.m4a",
+   "primera": "es/tts/1b77b12b4b69.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "respiró": "es/tts/e84d2459ef6b.m4a",
+   "sophie": "es/tts/1b5ec8c66cbe.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "boire": "fr/tts/38e7d9324779.m4a",
@@ -512,7 +1234,6 @@
    "avions bu": "fr/tts/d0f272320e09.m4a",
    "aviez bu": "fr/tts/f18f11bd3693.m4a",
    "avaient bu": "fr/tts/c3d925c78395.m4a",
-   "bus": "fr/tts/465c98aefb9e.m4a",
    "but": "fr/tts/02430c591179.m4a",
    "bûmes": "fr/tts/5dc559c5b276.m4a",
    "bûtes": "fr/tts/1231459666df.m4a",
@@ -568,7 +1289,46 @@
    "ait bu": "fr/tts/d7611f2a96ba.m4a",
    "ayons bu": "fr/tts/ca42ec83cf10.m4a",
    "ayez bu": "fr/tts/57a425074dcb.m4a",
-   "aient bu": "fr/tts/ad15c1c98113.m4a"
+   "aient bu": "fr/tts/ad15c1c98113.m4a",
+   "Sa seule faiblesse était le café, qu'il buvait du matin jusqu'au soir.": "fr/tts/8bee22800441.m4a",
+   "La première leçon a été difficile et Carmen a bu plus d'eau que d'habitude.": "fr/tts/c1e2090f5f36.m4a",
+   "Elle boit un café chaud.": "fr/tts/e96a16b3dc4d.m4a",
+   "Il boit une tasse de café.": "fr/tts/845ec43736df.m4a",
+   "Sophie boit un café et attend.": "fr/tts/831122b9e382.m4a",
+   "attend": "fr/tts/d840e662c124.m4a",
+   "bu": "fr/tts/fa5243b45849.m4a",
+   "carmen": "fr/tts/8bfdc814bf50.m4a",
+   "chaud": "fr/tts/60d17e0b1c6d.m4a",
+   "d'eau": "fr/tts/87994b868e68.m4a",
+   "d'habitude": "fr/tts/17ec0daaaf60.m4a",
+   "faiblesse": "fr/tts/74d26d5aa5ef.m4a",
+   "seule": "fr/tts/a0d5d820530c.m4a",
+   "été": "fr/tts/3a3636cb289e.m4a",
+   "bus": "fr/tts/465c98aefb9e.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "difficile": "fr/tts/18ab944ae54f.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "jusqu'au": "fr/tts/7903fe1eb057.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leçon": "fr/tts/b5c340f821e2.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "première": "fr/tts/d1313c8080cd.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sophie": "fr/tts/4ef58d831156.m4a",
+   "tasse": "fr/tts/6b11ccbf268c.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

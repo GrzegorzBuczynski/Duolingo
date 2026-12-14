@@ -1,7 +1,6 @@
 package com.mojelingo.content;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertNull;
 
 import java.util.List;
 import java.util.Map;
@@ -26,6 +25,7 @@ class VerbServiceTest {
                     "es", Map.of("PAST", List.of("", "", "|llovió", "", "", ""), "PRES", List.of("yo|tengo", "tú|tienes")),
                     "pl", Map.of("PAST", List.of("", "", "padał / padała", "", "", ""))),
             Map.of("PAST", Map.of("fr", "Il a plu.", "es", "Llovió.", "pl", "Padało.")),
+            Map.of("fr", Map.of("PAST", List.of(Map.of("fr", "Hier, il a plu.", "pl", "Wczoraj padało.")))),
             Map.of("fr", Map.of("plu", Map.of("pl", "padało", "es", "llovido"))),
             Map.of("fr", Map.of("a plu", "fr/tts/1.m4a", "Il a plu.", "fr/tts/2.m4a", "plu", "fr/tts/3.m4a")));
 
@@ -40,13 +40,15 @@ class VerbServiceTest {
         assertEquals(List.of(new VerbDto.Row("il", "a plu", "llovió", "/media/fr/tts/1.m4a")), dto.tenses().get(0).rows());
         assertEquals(List.of(new VerbDto.Row("j'", "ai", "yo tengo", null), new VerbDto.Row("tu", "as", "tú tienes", null)),
                 dto.tenses().get(1).rows());
-        assertNull(dto.tenses().get(1).example());
+        assertEquals(List.of(), dto.tenses().get(1).examples());
+        assertEquals(1, dto.tenses().get(0).examples().size(), "zdanie bez tlumaczenia na jezyk zrodlowy odpada");
     }
 
     @Test
     void exampleAndGlossaryInTheSourceLanguage() {
         VerbDto dto = verb("pl");
-        assertEquals(new StoryDto.Sentence("Il a plu.", "Padało.", "/media/fr/tts/2.m4a", null), dto.tenses().get(0).example());
+        assertEquals(List.of(new StoryDto.Sentence("Il a plu.", "Padało.", "/media/fr/tts/2.m4a", null),
+                new StoryDto.Sentence("Hier, il a plu.", "Wczoraj padało.", null, null)), dto.tenses().get(0).examples());
         assertEquals(new StoryDto.Gloss("padało", "/media/fr/tts/3.m4a", null), dto.glossary().get("plu"));
         assertEquals("padał / padała", dto.tenses().get(0).rows().get(0).source());
     }

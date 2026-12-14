@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dotknąłem / dotknęłam (wcześniej)",
-    "dotknąłeś / dotknęłaś (wcześniej)",
-    "dotknął / dotknęła (wcześniej)",
-    "dotknęliśmy / dotknęłyśmy (wcześniej)",
-    "dotknęliście / dotknęłyście (wcześniej)",
-    "dotknęli / dotknęły (wcześniej)"
+    "dotknąłem / dotknęłam",
+    "dotknąłeś / dotknęłaś",
+    "dotknął / dotknęła",
+    "dotknęliśmy / dotknęłyśmy",
+    "dotknęliście / dotknęłyście",
+    "dotknęli / dotknęły"
    ],
    "LIT": [
     "dotknąłem / dotknęłam",
@@ -42,12 +42,12 @@
     "dotknęli / dotknęły"
    ],
    "PERF": [
-    "dotknąłem / dotknęłam (już)",
-    "dotknąłeś / dotknęłaś (już)",
-    "dotknął / dotknęła (już)",
-    "dotknęliśmy / dotknęłyśmy (już)",
-    "dotknęliście / dotknęłyście (już)",
-    "dotknęli / dotknęły (już)"
+    "dotknąłem / dotknęłam",
+    "dotknąłeś / dotknęłaś",
+    "dotknął / dotknęła",
+    "dotknęliśmy / dotknęłyśmy",
+    "dotknęliście / dotknęłyście",
+    "dotknęli / dotknęły"
    ],
    "PRES": [
     "dotykam",
@@ -58,20 +58,20 @@
     "dotykają"
    ],
    "CONT": [
-    "dotykam (teraz)",
-    "dotykasz (teraz)",
-    "dotyka (teraz)",
-    "dotykamy (teraz)",
-    "dotykacie (teraz)",
-    "dotykają (teraz)"
+    "dotykam",
+    "dotykasz",
+    "dotyka",
+    "dotykamy",
+    "dotykacie",
+    "dotykają"
    ],
    "NEAR": [
-    "dotknę (zaraz)",
-    "dotkniesz (zaraz)",
-    "dotknie (zaraz)",
-    "dotkniemy (zaraz)",
-    "dotkniecie (zaraz)",
-    "dotkną (zaraz)"
+    "dotknę",
+    "dotkniesz",
+    "dotknie",
+    "dotkniemy",
+    "dotkniecie",
+    "dotkną"
    ],
    "FUT": [
     "dotknę",
@@ -90,12 +90,12 @@
     "dotknęliby / dotknęłyby"
    ],
    "COND2": [
-    "dotknąłbym / dotknęłabym (wtedy)",
-    "dotknąłbyś / dotknęłabyś (wtedy)",
-    "dotknąłby / dotknęłaby (wtedy)",
-    "dotknęlibyśmy / dotknęłybyśmy (wtedy)",
-    "dotknęlibyście / dotknęłybyście (wtedy)",
-    "dotknęliby / dotknęłyby (wtedy)"
+    "dotknąłbym / dotknęłabym",
+    "dotknąłbyś / dotknęłabyś",
+    "dotknąłby / dotknęłaby",
+    "dotknęlibyśmy / dotknęłybyśmy",
+    "dotknęlibyście / dotknęłybyście",
+    "dotknęliby / dotknęłyby"
    ],
    "SUBJ": [
     "żebym dotknął / dotknęła",
@@ -106,12 +106,12 @@
     "żeby dotknęli / dotknęły"
    ],
    "SUBJ2": [
-    "żebym dotknął / dotknęła (wtedy)",
-    "żebyś dotknął / dotknęła (wtedy)",
-    "żeby dotknął / dotknęła (wtedy)",
-    "żebyśmy dotknęli / dotknęły (wtedy)",
-    "żebyście dotknęli / dotknęły (wtedy)",
-    "żeby dotknęli / dotknęły (wtedy)"
+    "żebym dotknął / dotknęła",
+    "żebyś dotknął / dotknęła",
+    "żeby dotknął / dotknęła",
+    "żebyśmy dotknęli / dotknęły",
+    "żebyście dotknęli / dotknęły",
+    "żeby dotknęli / dotknęły"
    ]
   },
   "en": {
@@ -410,10 +410,88 @@
   }
  },
  "examples": {},
- "glossary": {
-  "en": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "He touches the horse with pleasure.",
+     "pl": "Z przyjemnością dotyka konia.",
+     "es": "Toca el caballo con gusto.",
+     "fr": "Il touche le cheval avec plaisir."
+    }
+   ]
+  },
   "es": {},
-  "fr": {}
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Il touche le cheval avec plaisir.",
+     "pl": "Z przyjemnością dotyka konia.",
+     "es": "Toca el caballo con gusto."
+    }
+   ]
+  }
+ },
+ "glossary": {
+  "en": {
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "horse": {
+    "pl": "koń",
+    "es": "caballo",
+    "fr": "un cheval"
+   },
+   "pleasure": {
+    "pl": "przyjemność",
+    "es": "gusto",
+    "fr": "plaisir"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "touches": {
+    "pl": "dotyka",
+    "es": "toca",
+    "fr": "touche"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {},
+  "fr": {
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "cheval": {
+    "pl": "koń",
+    "es": "caballo"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "plaisir": {
+    "pl": "przyjemność",
+    "es": "placer"
+   },
+   "touche": {
+    "pl": "dotyka",
+    "es": "toca"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +512,13 @@
    "were touching": "en/tts/c207464e90b1.m4a",
    "am touching": "en/tts/7de07a10718b.m4a",
    "are touching": "en/tts/f1d489ced57c.m4a",
-   "is touching": "en/tts/0a3e0c40336c.m4a"
+   "is touching": "en/tts/0a3e0c40336c.m4a",
+   "He touches the horse with pleasure.": "en/tts/743bd0019fba.m4a",
+   "horse": "en/tts/660cd6361ea0.m4a",
+   "pleasure": "en/tts/4191e1d3f3c9.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "tocar": "es/tts/a40ab21fc118.m4a",
@@ -566,7 +650,13 @@
    "ait touché": "fr/tts/36a24a5993b9.m4a",
    "ayons touché": "fr/tts/bc2b8e39ae3b.m4a",
    "ayez touché": "fr/tts/fe5fe0c7249f.m4a",
-   "aient touché": "fr/tts/0b46bacb149e.m4a"
+   "aient touché": "fr/tts/0b46bacb149e.m4a",
+   "Il touche le cheval avec plaisir.": "fr/tts/ca69892d10c7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "cheval": "fr/tts/8682e5bb1b5e.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "plaisir": "fr/tts/82456ae2b97f.m4a"
   }
  }
 }

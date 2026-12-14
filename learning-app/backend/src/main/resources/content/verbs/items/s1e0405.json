@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "znalazłem / znalazłam (wcześniej)",
-    "znalazłeś / znalazłaś (wcześniej)",
-    "znalazł / znalazła (wcześniej)",
-    "znaleźliśmy / znalazłyśmy (wcześniej)",
-    "znaleźliście / znalazłyście (wcześniej)",
-    "znaleźli / znalazły (wcześniej)"
+    "znalazłem / znalazłam",
+    "znalazłeś / znalazłaś",
+    "znalazł / znalazła",
+    "znaleźliśmy / znalazłyśmy",
+    "znaleźliście / znalazłyście",
+    "znaleźli / znalazły"
    ],
    "LIT": [
     "znalazłem / znalazłam",
@@ -42,12 +42,12 @@
     "znaleźli / znalazły"
    ],
    "PERF": [
-    "znalazłem / znalazłam (już)",
-    "znalazłeś / znalazłaś (już)",
-    "znalazł / znalazła (już)",
-    "znaleźliśmy / znalazłyśmy (już)",
-    "znaleźliście / znalazłyście (już)",
-    "znaleźli / znalazły (już)"
+    "znalazłem / znalazłam",
+    "znalazłeś / znalazłaś",
+    "znalazł / znalazła",
+    "znaleźliśmy / znalazłyśmy",
+    "znaleźliście / znalazłyście",
+    "znaleźli / znalazły"
    ],
    "PRES": [
     "znajduję",
@@ -58,20 +58,20 @@
     "znajdują"
    ],
    "CONT": [
-    "znajduję (teraz)",
-    "znajdujesz (teraz)",
-    "znajduje (teraz)",
-    "znajdujemy (teraz)",
-    "znajdujecie (teraz)",
-    "znajdują (teraz)"
+    "znajduję",
+    "znajdujesz",
+    "znajduje",
+    "znajdujemy",
+    "znajdujecie",
+    "znajdują"
    ],
    "NEAR": [
-    "znajdę (zaraz)",
-    "znajdziesz (zaraz)",
-    "znajdzie (zaraz)",
-    "znajdziemy (zaraz)",
-    "znajdziecie (zaraz)",
-    "znajdą (zaraz)"
+    "znajdę",
+    "znajdziesz",
+    "znajdzie",
+    "znajdziemy",
+    "znajdziecie",
+    "znajdą"
    ],
    "FUT": [
     "znajdę",
@@ -90,12 +90,12 @@
     "znaleźliby / znalazłyby"
    ],
    "COND2": [
-    "znalazłbym / znalazłabym (wtedy)",
-    "znalazłbyś / znalazłabyś (wtedy)",
-    "znalazłby / znalazłaby (wtedy)",
-    "znaleźlibyśmy / znalazłybyśmy (wtedy)",
-    "znaleźlibyście / znalazłybyście (wtedy)",
-    "znaleźliby / znalazłyby (wtedy)"
+    "znalazłbym / znalazłabym",
+    "znalazłbyś / znalazłabyś",
+    "znalazłby / znalazłaby",
+    "znaleźlibyśmy / znalazłybyśmy",
+    "znaleźlibyście / znalazłybyście",
+    "znaleźliby / znalazłyby"
    ],
    "SUBJ": [
     "żebym znalazł / znalazła",
@@ -106,12 +106,12 @@
     "żeby znaleźli / znalazły"
    ],
    "SUBJ2": [
-    "żebym znalazł / znalazła (wtedy)",
-    "żebyś znalazł / znalazła (wtedy)",
-    "żeby znalazł / znalazła (wtedy)",
-    "żebyśmy znaleźli / znalazły (wtedy)",
-    "żebyście znaleźli / znalazły (wtedy)",
-    "żeby znaleźli / znalazły (wtedy)"
+    "żebym znalazł / znalazła",
+    "żebyś znalazł / znalazła",
+    "żeby znalazł / znalazła",
+    "żebyśmy znaleźli / znalazły",
+    "żebyście znaleźli / znalazły",
+    "żeby znaleźli / znalazły"
    ]
   },
   "en": {
@@ -410,10 +410,863 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Her doctor had found a virus that made her tired all the time.",
+     "pl": "Jej lekarz odkrył wirusa, który sprawiał, że była cały czas zmęczona.",
+     "es": "Su médico había descubierto un virus que la fatigaba constantemente.",
+     "fr": "Son médecin avait trouvé un virus qui la fatiguait sans cesse."
+    },
+    {
+     "en": "If Dani had not found boxing, he might have ended up very badly.",
+     "pl": "Gdyby Dani nie znalazł boksu, skończyłoby się z nim bardzo źle.",
+     "es": "Si Dani no hubiera encontrado el boxeo, quizás habría terminado muy mal.",
+     "fr": "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini."
+    },
+    {
+     "en": "He was holding a small golden key that he had found near the fountain.",
+     "pl": "Trzymał mały złoty klucz, który znalazł blisko fontanny.",
+     "es": "Tenía en la mano una pequeña llave dorada que había encontrado cerca de la fuente.",
+     "fr": "Il tenait une petite clé dorée qu'il avait trouvée près de la fontaine."
+    }
+   ],
+   "PERF": [
+    {
+     "en": "It is clear that Karim has found a real friend here.",
+     "pl": "Jest oczywiste, że Karim znalazł tu prawdziwego przyjaciela.",
+     "es": "Está claro que Karim ha encontrado un verdadero amigo aquí.",
+     "fr": "Il est clair que Karim a trouvé un vrai ami ici."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "He found a list from his aunt.",
+     "pl": "Znalazł listę od cioci.",
+     "es": "Encuentra una lista de su tía.",
+     "fr": "Il trouve une liste de sa tante."
+    },
+    {
+     "en": "Then she found it in the kitchen.",
+     "pl": "Potem znalazła go w kuchni.",
+     "es": "Luego la encontró en la cocina.",
+     "fr": "Puis elle l'a trouvé dans la cuisine."
+    },
+    {
+     "en": "They also found a picture of a palm tree.",
+     "pl": "Znaleźli też obrazek przedstawiający palmę.",
+     "es": "También encontraron un dibujo de una palma.",
+     "fr": "Ils ont aussi trouvé une image d'un palmier."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "He finds a beautiful vase for Mamie.",
+     "pl": "On znajduje piękny wazon dla babci.",
+     "es": "Encuentra un jarrón bonito para Mamie.",
+     "fr": "Il trouve un beau vase pour Mamie."
+    },
+    {
+     "en": "Pablo finds another flat in the city.",
+     "pl": "Pablo znajduje inne mieszkanie w mieście.",
+     "es": "Pablo encuentra otro piso en la ciudad.",
+     "fr": "Pablo trouve un autre appartement dans la ville."
+    },
+    {
+     "en": "Finally, he finds a bean under a leaf.",
+     "pl": "W końcu znajduje fasolkę pod liściem.",
+     "es": "Al final, encuentra una judía debajo de una hoja.",
+     "fr": "Enfin, il trouve un haricot sous une feuille."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Luego la encontró en la cocina.",
+     "pl": "Potem znalazła go w kuchni.",
+     "fr": "Puis elle l'a trouvé dans la cuisine."
+    },
+    {
+     "es": "También encontraron un dibujo de una palma.",
+     "pl": "Znaleźli też obrazek przedstawiający palmę.",
+     "fr": "Ils ont aussi trouvé une image d'un palmier."
+    },
+    {
+     "es": "En una carpeta encontró números muy precisos.",
+     "pl": "W jednej teczce znalazła bardzo dokładne liczby.",
+     "fr": "Dans un dossier, elle a trouvé des chiffres très précis."
+    }
+   ],
+   "PERF": [
+    {
+     "es": "Está claro que Karim ha encontrado un verdadero amigo aquí.",
+     "pl": "Jest oczywiste, że Karim znalazł tu prawdziwego przyjaciela.",
+     "fr": "Il est clair que Karim a trouvé un vrai ami ici."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Encuentra una lista de su tía.",
+     "pl": "Znajduje listę od swojej cioci.",
+     "fr": "Il trouve une liste de sa tante."
+    },
+    {
+     "es": "Ella no encuentra la dirección.",
+     "pl": "Ona nie znajduje adresu.",
+     "fr": "Elle ne trouve pas l'adresse."
+    },
+    {
+     "es": "Lucy entra y encuentra a su tío.",
+     "pl": "Lucy wchodzi i spotyka wujka.",
+     "fr": "Lucy entre et rencontre son oncle."
+    }
+   ]
+  },
+  "fr": {
+   "PQP": [
+    {
+     "fr": "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini.",
+     "pl": "Gdyby Dani nie znalazł boksu, skończyłoby się z nim bardzo źle.",
+     "es": "Si Dani no hubiera encontrado el boxeo, quizás habría terminado muy mal."
+    }
+   ],
+   "IMPF": [
+    {
+     "fr": "Au début, elle trouvait son nouveau voisin un peu agaçant.",
+     "pl": "Na początku sądziła, że jej nowy sąsiad jest trochę irytujący.",
+     "es": "Al principio pensaba que su nuevo vecino era un poco molesto."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Puis elle l'a trouvé dans la cuisine.",
+     "pl": "Potem znalazła go w kuchni.",
+     "es": "Luego la encontró en la cocina."
+    },
+    {
+     "fr": "Ils ont aussi trouvé une image d'un palmier.",
+     "pl": "Znaleźli też obrazek przedstawiający palmę.",
+     "es": "También encontraron un dibujo de una palma."
+    },
+    {
+     "fr": "Il est clair que Karim a trouvé un vrai ami ici.",
+     "pl": "Jest oczywiste, że Karim znalazł tu prawdziwego przyjaciela.",
+     "es": "Está claro que Karim ha encontrado un verdadero amigo aquí."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle ne trouve pas l'adresse.",
+     "pl": "Ona nie znajduje adresu.",
+     "es": "Ella no encuentra la dirección."
+    },
+    {
+     "fr": "Il trouve une liste de sa tante.",
+     "pl": "Znajduje listę od cioci.",
+     "es": "Encuentra una lista de su tía."
+    },
+    {
+     "fr": "Il trouve un beau vase pour Mamie.",
+     "pl": "On znajduje piękny wazon dla babci.",
+     "es": "Encuentra un jarrón bonito para Mamie."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "also": {
+    "pl": "także",
+    "es": "también",
+    "fr": "aussi"
+   },
+   "another": {
+    "pl": "inny",
+    "es": "otro",
+    "fr": "une autre"
+   },
+   "aunt": {
+    "pl": "ciotka",
+    "es": "tía",
+    "fr": "tante"
+   },
+   "badly": {
+    "pl": "źle",
+    "es": "mal",
+    "fr": "mal"
+   },
+   "bean": {
+    "pl": "fasolka",
+    "es": "judía",
+    "fr": "haricot"
+   },
+   "beautiful": {
+    "pl": "piękny",
+    "es": "bonito",
+    "fr": "beau"
+   },
+   "boxing": {
+    "pl": "boks",
+    "es": "boxeo",
+    "fr": "boxe"
+   },
+   "city": {
+    "pl": "miasto",
+    "es": "ciudad",
+    "fr": "ville"
+   },
+   "clear": {
+    "pl": "jasne",
+    "es": "clara",
+    "fr": "claire"
+   },
+   "dani": {
+    "pl": "Dani (imię)",
+    "es": "Dani (nombre)",
+    "fr": "Dani (prénom)"
+   },
+   "doctor": {
+    "pl": "lekarz",
+    "es": "médico",
+    "fr": "médecin"
+   },
+   "ended": {
+    "pl": "zakończyła",
+    "es": "terminó",
+    "fr": "termina"
+   },
+   "finally": {
+    "pl": "w końcu",
+    "es": "por fin",
+    "fr": "enfin"
+   },
+   "finds": {
+    "pl": "znajduje",
+    "es": "encuentra",
+    "fr": "trouve"
+   },
+   "flat": {
+    "pl": "mieszkanie",
+    "es": "piso",
+    "fr": "appartement"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "found": {
+    "pl": "znalazł",
+    "es": "encontró",
+    "fr": "a trouvé"
+   },
+   "fountain": {
+    "pl": "fontanna",
+    "es": "fuente",
+    "fr": "fontaine"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "golden": {
+    "pl": "złoty",
+    "es": "dorado",
+    "fr": "doré"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "here": {
+    "pl": "tu",
+    "es": "aquí",
+    "fr": "ici"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "holding": {
+    "pl": "trzymał",
+    "es": "sosteniendo",
+    "fr": "tenait"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "karim": {
+    "pl": "Karim (imię)",
+    "es": "Karim (nombre)",
+    "fr": "Karim (prénom)"
+   },
+   "key": {
+    "pl": "klucz",
+    "es": "la llave",
+    "fr": "clé"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "leaf": {
+    "pl": "liść",
+    "es": "hoja",
+    "fr": "feuille"
+   },
+   "list": {
+    "pl": "lista",
+    "es": "lista",
+    "fr": "liste"
+   },
+   "made": {
+    "pl": "sprawiła",
+    "es": "hizo",
+    "fr": "a fait"
+   },
+   "mamie": {
+    "pl": "Mamie (imię)",
+    "es": "Mamie (nombre)",
+    "fr": "Mamie (nombre)"
+   },
+   "might": {
+    "pl": "mogłaby",
+    "es": "podría",
+    "fr": "aurait pu"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "pablo": {
+    "pl": "Pablo (imię)",
+    "es": "Pablo (nombre)",
+    "fr": "Pablo (prénom)"
+   },
+   "palm": {
+    "pl": "palmy",
+    "es": "palmera",
+    "fr": "palmier"
+   },
+   "picture": {
+    "pl": "obrazek",
+    "es": "cuadro",
+    "fr": "image"
+   },
+   "real": {
+    "pl": "prawdziwy",
+    "es": "verdadero",
+    "fr": "vrai"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "tired": {
+    "pl": "zmęczona",
+    "es": "cansada",
+    "fr": "fatiguée"
+   },
+   "tree": {
+    "pl": "drzewo",
+    "es": "árbol",
+    "fr": "arbre"
+   },
+   "under": {
+    "pl": "pod",
+    "es": "bajo",
+    "fr": "sous"
+   },
+   "up": {
+    "pl": "wychowana (brought up)",
+    "es": "por (las escaleras, hacia arriba)",
+    "fr": "élevée (brought up)"
+   },
+   "vase": {
+    "pl": "wazon",
+    "es": "jarrón",
+    "fr": "vase"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   },
+   "virus": {
+    "pl": "wirus",
+    "es": "el virus",
+    "fr": "virus"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "amigo": {
+    "pl": "przyjaciel",
+    "fr": "ami"
+   },
+   "aquí": {
+    "pl": "tu",
+    "fr": "ici"
+   },
+   "carpeta": {
+    "pl": "teczka",
+    "fr": "dossier"
+   },
+   "claro": {
+    "pl": "oczywiście",
+    "fr": "bien sûr"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "dibujo": {
+    "pl": "rysunek",
+    "fr": "dessin"
+   },
+   "dirección": {
+    "pl": "adres",
+    "fr": "direction"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "encontrado": {
+    "pl": "znalazła",
+    "fr": "trouvé"
+   },
+   "encontraron": {
+    "pl": "znaleźli",
+    "fr": "ont trouvé"
+   },
+   "encontró": {
+    "pl": "znalazł",
+    "fr": "a trouvé"
+   },
+   "encuentra": {
+    "pl": "znajduje",
+    "fr": "trouve"
+   },
+   "entra": {
+    "pl": "wchodzi",
+    "fr": "entre"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "karim": {
+    "pl": "Karim (imię)",
+    "fr": "Karim (prénom)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lista": {
+    "pl": "lista",
+    "fr": "liste"
+   },
+   "lucy": {
+    "pl": "Lucy (imię)",
+    "fr": "Lucy (prénom)"
+   },
+   "luego": {
+    "pl": "potem",
+    "fr": "puis"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "números": {
+    "pl": "liczby",
+    "fr": "chiffres"
+   },
+   "palma": {
+    "pl": "palma",
+    "fr": "palmier"
+   },
+   "precisos": {
+    "pl": "dokładne",
+    "fr": "précis"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "también": {
+    "pl": "też",
+    "fr": "aussi"
+   },
+   "tía": {
+    "pl": "ciotka",
+    "fr": "tante"
+   },
+   "tío": {
+    "pl": "wujek",
+    "fr": "oncle"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "verdadero": {
+    "pl": "prawdziwy",
+    "fr": "vrai"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "agaçant": {
+    "pl": "irytujący",
+    "es": "irritante, molesto"
+   },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "aussi": {
+    "pl": "też",
+    "es": "también"
+   },
+   "beau": {
+    "pl": "piękny",
+    "es": "bonito"
+   },
+   "boxe": {
+    "pl": "boks",
+    "es": "boxeo"
+   },
+   "clair": {
+    "pl": "jasny",
+    "es": "claro"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "d'un": {
+    "pl": "jakiegoś (de + un)",
+    "es": "de un (de + un)"
+   },
+   "dani": {
+    "pl": "Dani (imię)",
+    "es": "Dani (nombre)"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "début": {
+    "pl": "początek",
+    "es": "principio"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "fini": {
+    "pl": "ukończył",
+    "es": "terminado"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "image": {
+    "pl": "obrazek",
+    "es": "imagen"
+   },
+   "karim": {
+    "pl": "Karim (imię)",
+    "es": "Karim (nombre)"
+   },
+   "l'a": {
+    "pl": "ją (zaimek + avoir)",
+    "es": "la (pronombre + avoir)"
+   },
+   "l'adresse": {
+    "pl": "adres",
+    "es": "la dirección"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "liste": {
+    "pl": "lista",
+    "es": "lista"
+   },
+   "mal": {
+    "pl": "źle",
+    "es": "mal"
+   },
+   "mamie": {
+    "pl": "babcia",
+    "es": "abuela"
+   },
+   "n'avait": {
+    "pl": "nie miał",
+    "es": "no había"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nouveau": {
+    "pl": "nowy",
+    "es": "nuevo"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "palmier": {
+    "pl": "palma",
+    "es": "palmera"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "peu": {
+    "pl": "mało",
+    "es": "poco"
+   },
+   "peut-être": {
+    "pl": "może",
+    "es": "quizás"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "puis": {
+    "pl": "potem",
+    "es": "luego"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "tante": {
+    "pl": "ciotka",
+    "es": "tía"
+   },
+   "trouvait": {
+    "pl": "znajdował się",
+    "es": "se encontraba"
+   },
+   "trouve": {
+    "pl": "znajduje",
+    "es": "encuentra"
+   },
+   "trouvé": {
+    "pl": "znalazł",
+    "es": "encontrado"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vase": {
+    "pl": "wazon",
+    "es": "jarrón"
+   },
+   "voisin": {
+    "pl": "sąsiad",
+    "es": "vecino"
+   },
+   "vrai": {
+    "pl": "prawdziwy",
+    "es": "verdadero"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -422,7 +1275,6 @@
    "found": "en/tts/c7f207b838c0.m4a",
    "have found": "en/tts/9f20486686c7.m4a",
    "has found": "en/tts/bd13da1ec68a.m4a",
-   "find": "en/tts/d73e9eda738b.m4a",
    "finds": "en/tts/b688289463f6.m4a",
    "am going to find": "en/tts/a4560af8559b.m4a",
    "are going to find": "en/tts/2c8cfeea5c1c.m4a",
@@ -434,7 +1286,81 @@
    "were finding": "en/tts/34fbc00e61c1.m4a",
    "am finding": "en/tts/1ed146c7fdf1.m4a",
    "are finding": "en/tts/e03a92bfce25.m4a",
-   "is finding": "en/tts/f58246867be2.m4a"
+   "is finding": "en/tts/f58246867be2.m4a",
+   "Her doctor had found a virus that made her tired all the time.": "en/tts/721c202b266a.m4a",
+   "If Dani had not found boxing, he might have ended up very badly.": "en/tts/abd45da98ded.m4a",
+   "He was holding a small golden key that he had found near the fountain.": "en/tts/b6f0f2dc6946.m4a",
+   "It is clear that Karim has found a real friend here.": "en/tts/a104e8a96349.m4a",
+   "He found a list from his aunt.": "en/tts/156e0d0e6e31.m4a",
+   "Then she found it in the kitchen.": "en/tts/6391ccc0fd71.m4a",
+   "They also found a picture of a palm tree.": "en/tts/ddc50664f183.m4a",
+   "He finds a beautiful vase for Mamie.": "en/tts/b3bf04587735.m4a",
+   "Pablo finds another flat in the city.": "en/tts/835a1f1d01a9.m4a",
+   "Finally, he finds a bean under a leaf.": "en/tts/5b013ba10376.m4a",
+   "aunt": "en/tts/17837576e03c.m4a",
+   "badly": "en/tts/cf7e64e5bc58.m4a",
+   "bean": "en/tts/d8daff6fb5c4.m4a",
+   "boxing": "en/tts/9b40ee7cee38.m4a",
+   "clear": "en/tts/18a48faf7a10.m4a",
+   "dani": "en/tts/8280584d858e.m4a",
+   "ended": "en/tts/fce6188bb7da.m4a",
+   "finally": "en/tts/a4bb793ebe3a.m4a",
+   "fountain": "en/tts/ceae7ae438b2.m4a",
+   "golden": "en/tts/65e03c1fa26e.m4a",
+   "here": "en/tts/e49f0a9937ad.m4a",
+   "karim": "en/tts/4392e0235327.m4a",
+   "kitchen": "en/tts/a0708424217b.m4a",
+   "leaf": "en/tts/f07a136a04a8.m4a",
+   "list": "en/tts/f43de9f93db6.m4a",
+   "made": "en/tts/8ef9f3b27dc8.m4a",
+   "mamie": "en/tts/263d5c8017d8.m4a",
+   "might": "en/tts/b3acbffba85b.m4a",
+   "palm": "en/tts/3dce914af955.m4a",
+   "tree": "en/tts/f8b9a8e6593f.m4a",
+   "vase": "en/tts/1b4cffe60f16.m4a",
+   "virus": "en/tts/165eb769ada7.m4a",
+   "find": "en/tts/d73e9eda738b.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "also": "en/tts/ee1d47090611.m4a",
+   "another": "en/tts/0100d967d64b.m4a",
+   "beautiful": "en/tts/7e9267944595.m4a",
+   "city": "en/tts/67868734165a.m4a",
+   "doctor": "en/tts/051edab52ce2.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "friend": "en/tts/9f910d787bd4.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "holding": "en/tts/ba43004c42d6.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "pablo": "en/tts/01b17be6347c.m4a",
+   "picture": "en/tts/bb307817e715.m4a",
+   "real": "en/tts/337c68d836dc.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "tired": "en/tts/3c1c594b57fe.m4a",
+   "under": "en/tts/3fd998778109.m4a",
+   "up": "en/tts/0f4f8cac1f87.m4a",
+   "very": "en/tts/19f24c2c896c.m4a",
+   "was": "en/tts/558a123d259a.m4a"
   },
   "es": {
    "encontrar": "es/tts/685c3935a2fc.m4a",
@@ -443,7 +1369,6 @@
    "habíamos encontrado": "es/tts/5c6436c659c6.m4a",
    "habíais encontrado": "es/tts/9391aa96cc33.m4a",
    "habían encontrado": "es/tts/87efed8b29a9.m4a",
-   "encontraba": "es/tts/709138a3d1f7.m4a",
    "encontrabas": "es/tts/8554f501755d.m4a",
    "encontrábamos": "es/tts/0cc40e5b28d9.m4a",
    "encontrabais": "es/tts/9264a5f562a1.m4a",
@@ -502,7 +1427,49 @@
    "encontraras": "es/tts/de332a315562.m4a",
    "encontráramos": "es/tts/754383516e60.m4a",
    "encontrarais": "es/tts/efc9aa04283c.m4a",
-   "encontraran": "es/tts/4261c965b2fc.m4a"
+   "encontraran": "es/tts/4261c965b2fc.m4a",
+   "Luego la encontró en la cocina.": "es/tts/1cc2fc637f2c.m4a",
+   "También encontraron un dibujo de una palma.": "es/tts/d9e74ab91911.m4a",
+   "En una carpeta encontró números muy precisos.": "es/tts/bd6546b541e6.m4a",
+   "Está claro que Karim ha encontrado un verdadero amigo aquí.": "es/tts/c573f784fff9.m4a",
+   "Encuentra una lista de su tía.": "es/tts/22077630af63.m4a",
+   "Ella no encuentra la dirección.": "es/tts/85792c1c78d7.m4a",
+   "Lucy entra y encuentra a su tío.": "es/tts/4b6a8ac816e1.m4a",
+   "aquí": "es/tts/c279256f977c.m4a",
+   "carpeta": "es/tts/09536e12a171.m4a",
+   "claro": "es/tts/c7096c355d34.m4a",
+   "dirección": "es/tts/5a084ca264ed.m4a",
+   "karim": "es/tts/11f60bee7eec.m4a",
+   "lista": "es/tts/3be31dec98a5.m4a",
+   "números": "es/tts/b51ca7b194e1.m4a",
+   "palma": "es/tts/50093c4cff52.m4a",
+   "precisos": "es/tts/a6221ac4f145.m4a",
+   "tía": "es/tts/b412d959a4ae.m4a",
+   "tío": "es/tts/dc5b3bf161d3.m4a",
+   "verdadero": "es/tts/3ef1a2400a72.m4a",
+   "encontraba": "es/tts/709138a3d1f7.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "amigo": "es/tts/b9b30cb37992.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dibujo": "es/tts/20a4e27b793b.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encontrado": "es/tts/d8633b5fe689.m4a",
+   "entra": "es/tts/004424686b08.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lucy": "es/tts/f31f28286d62.m4a",
+   "luego": "es/tts/7614dcc2b91c.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "también": "es/tts/b01ae36917e4.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "trouver": "fr/tts/41bf9d03f34a.m4a",
@@ -566,7 +1533,66 @@
    "ait trouvé": "fr/tts/7395ad46e50c.m4a",
    "ayons trouvé": "fr/tts/bbb1e63fa7b5.m4a",
    "ayez trouvé": "fr/tts/c4fb7ff0ae59.m4a",
-   "aient trouvé": "fr/tts/1b8a9c7073c4.m4a"
+   "aient trouvé": "fr/tts/1b8a9c7073c4.m4a",
+   "Au début, elle trouvait son nouveau voisin un peu agaçant.": "fr/tts/79bf0d5d0701.m4a",
+   "Puis elle l'a trouvé dans la cuisine.": "fr/tts/417749652d12.m4a",
+   "Ils ont aussi trouvé une image d'un palmier.": "fr/tts/985b9470f6ca.m4a",
+   "Il est clair que Karim a trouvé un vrai ami ici.": "fr/tts/d129f46739eb.m4a",
+   "Elle ne trouve pas l'adresse.": "fr/tts/d95f27941bd1.m4a",
+   "Il trouve une liste de sa tante.": "fr/tts/82501d807db3.m4a",
+   "Il trouve un beau vase pour Mamie.": "fr/tts/bf7034024f69.m4a",
+   "agaçant": "fr/tts/384fe0ddfeac.m4a",
+   "clair": "fr/tts/1ecdb50598c4.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "début": "fr/tts/52824eee04ac.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "karim": "fr/tts/3cbdadea3d35.m4a",
+   "l'adresse": "fr/tts/a87312e2b4df.m4a",
+   "liste": "fr/tts/a4d03280e30f.m4a",
+   "palmier": "fr/tts/73d9b7f944db.m4a",
+   "tante": "fr/tts/fc24d9296494.m4a",
+   "vase": "fr/tts/e91afc40fc88.m4a",
+   "vrai": "fr/tts/6265c5695c40.m4a",
+   "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini.": "fr/tts/557f86314084.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "aussi": "fr/tts/a46f0dc9b117.m4a",
+   "beau": "fr/tts/b7fc2f3274f1.m4a",
+   "boxe": "fr/tts/49e8e04d6c96.m4a",
+   "d'un": "fr/tts/b1802abc2106.m4a",
+   "dani": "fr/tts/17707a50d08a.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "fini": "fr/tts/8f55c59367a4.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "image": "fr/tts/6b5485a98755.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "mal": "fr/tts/d97c5c4f1832.m4a",
+   "mamie": "fr/tts/1dc2c46f4c98.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nouveau": "fr/tts/1b05d3361211.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "peu": "fr/tts/74729f472e29.m4a",
+   "peut-être": "fr/tts/4e2b926ed550.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "trouvé": "fr/tts/9154151a44b1.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a"
   }
  }
 }

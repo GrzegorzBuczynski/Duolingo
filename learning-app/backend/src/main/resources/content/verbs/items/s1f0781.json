@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wróciłem / wróciłam (wcześniej)",
-    "wróciłeś / wróciłaś (wcześniej)",
-    "wrócił / wróciła (wcześniej)",
-    "wróciliśmy / wróciłyśmy (wcześniej)",
-    "wróciliście / wróciłyście (wcześniej)",
-    "wrócili / wróciły (wcześniej)"
+    "wróciłem / wróciłam",
+    "wróciłeś / wróciłaś",
+    "wrócił / wróciła",
+    "wróciliśmy / wróciłyśmy",
+    "wróciliście / wróciłyście",
+    "wrócili / wróciły"
    ],
    "LIT": [
     "wróciłem / wróciłam",
@@ -42,12 +42,12 @@
     "wrócili / wróciły"
    ],
    "PERF": [
-    "wróciłem / wróciłam (już)",
-    "wróciłeś / wróciłaś (już)",
-    "wrócił / wróciła (już)",
-    "wróciliśmy / wróciłyśmy (już)",
-    "wróciliście / wróciłyście (już)",
-    "wrócili / wróciły (już)"
+    "wróciłem / wróciłam",
+    "wróciłeś / wróciłaś",
+    "wrócił / wróciła",
+    "wróciliśmy / wróciłyśmy",
+    "wróciliście / wróciłyście",
+    "wrócili / wróciły"
    ],
    "PRES": [
     "wracam",
@@ -58,20 +58,20 @@
     "wracają"
    ],
    "CONT": [
-    "wracam (teraz)",
-    "wracasz (teraz)",
-    "wraca (teraz)",
-    "wracamy (teraz)",
-    "wracacie (teraz)",
-    "wracają (teraz)"
+    "wracam",
+    "wracasz",
+    "wraca",
+    "wracamy",
+    "wracacie",
+    "wracają"
    ],
    "NEAR": [
-    "wrócę (zaraz)",
-    "wrócisz (zaraz)",
-    "wróci (zaraz)",
-    "wrócimy (zaraz)",
-    "wrócicie (zaraz)",
-    "wrócą (zaraz)"
+    "wrócę",
+    "wrócisz",
+    "wróci",
+    "wrócimy",
+    "wrócicie",
+    "wrócą"
    ],
    "FUT": [
     "wrócę",
@@ -90,12 +90,12 @@
     "wróciliby / wróciłyby"
    ],
    "COND2": [
-    "wróciłbym / wróciłabym (wtedy)",
-    "wróciłbyś / wróciłabyś (wtedy)",
-    "wróciłby / wróciłaby (wtedy)",
-    "wrócilibyśmy / wróciłybyśmy (wtedy)",
-    "wrócilibyście / wróciłybyście (wtedy)",
-    "wróciliby / wróciłyby (wtedy)"
+    "wróciłbym / wróciłabym",
+    "wróciłbyś / wróciłabyś",
+    "wróciłby / wróciłaby",
+    "wrócilibyśmy / wróciłybyśmy",
+    "wrócilibyście / wróciłybyście",
+    "wróciliby / wróciłyby"
    ],
    "SUBJ": [
     "żebym wrócił / wróciła",
@@ -106,12 +106,12 @@
     "żeby wrócili / wróciły"
    ],
    "SUBJ2": [
-    "żebym wrócił / wróciła (wtedy)",
-    "żebyś wrócił / wróciła (wtedy)",
-    "żeby wrócił / wróciła (wtedy)",
-    "żebyśmy wrócili / wróciły (wtedy)",
-    "żebyście wrócili / wróciły (wtedy)",
-    "żeby wrócili / wróciły (wtedy)"
+    "żebym wrócił / wróciła",
+    "żebyś wrócił / wróciła",
+    "żeby wrócił / wróciła",
+    "żebyśmy wrócili / wróciły",
+    "żebyście wrócili / wróciły",
+    "żeby wrócili / wróciły"
    ]
   },
   "en": {
@@ -410,10 +410,474 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "She returns home late, but she is very glad.",
+     "pl": "Wraca późno, ale jest bardzo zadowolona.",
+     "es": "Vuelve tarde, pero está muy contenta.",
+     "fr": "Elle rentre tard, mais elle est très contente."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Volvimos a casa muy cansados pero contentos.",
+     "pl": "Wróciliśmy do domu bardzo zmęczeni, ale zadowoleni.",
+     "fr": "Nous sommes rentrés à la maison très fatigués mais contents."
+    },
+    {
+     "es": "El verano pasado volví solo a casa desde la playa en mi coche viejo.",
+     "pl": "W zeszłe lato wróciłem sam do domu z plaży moim starym samochodem.",
+     "fr": "L'été dernier, je suis rentré seul à la maison depuis la plage dans ma vieille voiture."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Pronto volvemos a casa felices.",
+     "pl": "Wkrótce wracamy do domu szczęśliwi.",
+     "fr": "Bientôt, nous rentrons à la maison heureux."
+    },
+    {
+     "es": "Isabel vuelve a casa en el metro.",
+     "pl": "Isabel wraca do domu metrem.",
+     "fr": "Isabel rentre à la maison en métro."
+    },
+    {
+     "es": "La oveja y el cerdo vuelven a casa.",
+     "pl": "Owca i świnia wracają do domu.",
+     "fr": "Le mouton et le cochon rentrent à la maison."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Elle rentrait chez elle quand elle a remarqué que sa poche était vide.",
+     "pl": "Wracała do domu, kiedy zauważyła, że jej kieszeń jest pusta.",
+     "es": "Volvía a casa cuando se dio cuenta de que su bolsillo estaba vacío."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Hier soir, Pierre est rentré tard.",
+     "pl": "Wczoraj wieczorem Pierre wrócił późno.",
+     "es": "Anoche, Pierre volvió tarde."
+    },
+    {
+     "fr": "Nous sommes rentrés à la maison très fatigués mais contents.",
+     "pl": "Wróciliśmy do domu bardzo zmęczeni, ale zadowoleni.",
+     "es": "Volvimos a casa muy cansados pero contentos."
+    },
+    {
+     "fr": "Heureusement, son meilleur ami Tom est rentré du travail à ce moment.",
+     "pl": "Na szczęście w tym momencie wrócił z pracy jej najlepszy przyjaciel Tom.",
+     "es": "Por suerte, su mejor amigo Tom volvió del trabajo en ese momento."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Désolée, maman, je rentre tard…",
+     "pl": "Przykro mi, mamo, wracam późno…",
+     "es": "Lo siento, mamá, llego tarde…"
+    },
+    {
+     "fr": "Paul paie et rentre à la maison.",
+     "pl": "Paul płaci i wraca do domu.",
+     "es": "Paul paga y vuelve a casa."
+    },
+    {
+     "fr": "Anna paie et rentre à la maison.",
+     "pl": "Anna płaci i idzie do domu.",
+     "es": "Anna paga y va a casa."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Madame Bernard lui a dit qu'elle rentrera avant neuf heures du soir.",
+     "pl": "Pani Bernard powiedziała jej, że wróci przed dziewiątą wieczorem.",
+     "es": "La señora Bernard le dijo que volvería antes de las nueve de la noche."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "glad": {
+    "pl": "zadowolony",
+    "es": "contento",
+    "fr": "content"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "late": {
+    "pl": "późno",
+    "es": "tarde",
+    "fr": "tard"
+   },
+   "returns": {
+    "pl": "wraca",
+    "es": "vuelve",
+    "fr": "rentre"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "cansados": {
+    "pl": "zmęczone",
+    "fr": "fatigués"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerdo": {
+    "pl": "świnia",
+    "fr": "cochon"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "contentos": {
+    "pl": "zadowoleni",
+    "fr": "contents"
+   },
+   "desde": {
+    "pl": "od",
+    "fr": "depuis"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "felices": {
+    "pl": "szczęśliwi",
+    "fr": "heureux"
+   },
+   "isabel": {
+    "pl": "Isabel (imię)",
+    "fr": "Isabel (nombre)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "metro": {
+    "pl": "metro",
+    "fr": "métro"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "oveja": {
+    "pl": "owca",
+    "fr": "mouton"
+   },
+   "pasado": {
+    "pl": "zeszły",
+    "fr": "dernier"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "playa": {
+    "pl": "plaża",
+    "fr": "plage"
+   },
+   "pronto": {
+    "pl": "wkrótce",
+    "fr": "bientôt"
+   },
+   "solo": {
+    "pl": "tylko",
+    "fr": "seulement"
+   },
+   "verano": {
+    "pl": "lato",
+    "fr": "été"
+   },
+   "viejo": {
+    "pl": "stary",
+    "fr": "vieux"
+   },
+   "volvemos": {
+    "pl": "wracamy",
+    "fr": "rentrons"
+   },
+   "volvimos": {
+    "pl": "wróciliśmy (volver – wracać)",
+    "fr": "nous sommes rentrés (volver – rentrer)"
+   },
+   "volví": {
+    "pl": "wróciłem",
+    "fr": "je suis rentré"
+   },
+   "vuelve": {
+    "pl": "wraca",
+    "fr": "revient"
+   },
+   "vuelven": {
+    "pl": "wracają",
+    "fr": "reviennent"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "anna": {
+    "pl": "Anna (imię)",
+    "es": "Anna (nombre)"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "bernard": {
+    "pl": "Bernard (nazwisko)",
+    "es": "Bernard (apellido)"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chez": {
+    "pl": "u",
+    "es": "en casa de"
+   },
+   "contents": {
+    "pl": "zadowoleni",
+    "es": "contentos"
+   },
+   "dit": {
+    "pl": "powiedział",
+    "es": "dijo"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "désolée": {
+    "pl": "przykro mi (forma żeńska)",
+    "es": "lo siento (forma femenina)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fatigués": {
+    "pl": "zmęczone",
+    "es": "cansados"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "heureusement": {
+    "pl": "na szczęście",
+    "es": "por suerte"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "madame": {
+    "pl": "pani",
+    "es": "señora"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "maman": {
+    "pl": "mama",
+    "es": "mamá"
+   },
+   "meilleur": {
+    "pl": "najlepszy",
+    "es": "mejor"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "neuf": {
+    "pl": "nowiutki",
+    "es": "nuevo"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "paie": {
+    "pl": "płaci",
+    "es": "paga"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)"
+   },
+   "pierre": {
+    "pl": "kamień",
+    "es": "piedra"
+   },
+   "poche": {
+    "pl": "kieszeń",
+    "es": "bolsillo"
+   },
+   "qu'elle": {
+    "pl": "że ona",
+    "es": "que ella"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "remarqué": {
+    "pl": "zauważyła",
+    "es": "notó"
+   },
+   "rentrait": {
+    "pl": "wracała",
+    "es": "volvía"
+   },
+   "rentre": {
+    "pl": "wraca",
+    "es": "vuelve (a casa)"
+   },
+   "rentrera": {
+    "pl": "wróci",
+    "es": "volvería"
+   },
+   "rentré": {
+    "pl": "wróciłem",
+    "es": "volví"
+   },
+   "rentrés": {
+    "pl": "wróciliśmy (rentrer – wracać)",
+    "es": "vuelto (rentrer – volver)"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "sommes": {
+    "pl": "są (my)",
+    "es": "estamos (nosotros)"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "travail": {
+    "pl": "praca",
+    "es": "trabajo"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "vide": {
+    "pl": "pusty",
+    "es": "vacío"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +898,16 @@
    "were returning home": "en/tts/93af44a6e73d.m4a",
    "am returning home": "en/tts/0db4bb3288fd.m4a",
    "are returning home": "en/tts/32a6639b2065.m4a",
-   "is returning home": "en/tts/3528020055dd.m4a"
+   "is returning home": "en/tts/3528020055dd.m4a",
+   "She returns home late, but she is very glad.": "en/tts/f98a7b368a0e.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "glad": "en/tts/d7882e32f52e.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "late": "en/tts/7f00b3d6f817.m4a",
+   "returns": "en/tts/3028adfb2e15.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "very": "en/tts/19f24c2c896c.m4a"
   },
   "es": {
    "volver a casa": "es/tts/677c59a3074c.m4a",
@@ -503,7 +976,41 @@
    "volvieras a casa": "es/tts/b893b9489f9d.m4a",
    "volviéramos a casa": "es/tts/6da12b8ac3c8.m4a",
    "volvierais a casa": "es/tts/3eaa0d5c4df9.m4a",
-   "volvieran a casa": "es/tts/9038c569af33.m4a"
+   "volvieran a casa": "es/tts/9038c569af33.m4a",
+   "Volvimos a casa muy cansados pero contentos.": "es/tts/2d0f873e6021.m4a",
+   "El verano pasado volví solo a casa desde la playa en mi coche viejo.": "es/tts/735624fd4d93.m4a",
+   "Pronto volvemos a casa felices.": "es/tts/44478aa6cd8f.m4a",
+   "Isabel vuelve a casa en el metro.": "es/tts/d3aba4b4e470.m4a",
+   "La oveja y el cerdo vuelven a casa.": "es/tts/77ad32b85047.m4a",
+   "cansados": "es/tts/0222bf03d14d.m4a",
+   "cerdo": "es/tts/ccb06457731c.m4a",
+   "contentos": "es/tts/db3ee3f4e2dc.m4a",
+   "felices": "es/tts/d8fc4238836c.m4a",
+   "metro": "es/tts/add35edbb950.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "desde": "es/tts/67d6c65e2731.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "isabel": "es/tts/b1a8f05439fa.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "oveja": "es/tts/f6cbc2e29136.m4a",
+   "pasado": "es/tts/a64853ce2d06.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "playa": "es/tts/474d47ba57ff.m4a",
+   "pronto": "es/tts/81c48364692c.m4a",
+   "solo": "es/tts/d84d121b6ffc.m4a",
+   "verano": "es/tts/2a45470f4170.m4a",
+   "viejo": "es/tts/6ac5f54420dc.m4a",
+   "volvemos": "es/tts/5cb9755d1319.m4a",
+   "volvimos": "es/tts/3209781d915b.m4a",
+   "volví": "es/tts/92b7ca92c55c.m4a",
+   "vuelve": "es/tts/512064d8dfc0.m4a",
+   "vuelven": "es/tts/8e82fcd10349.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "rentrer": "fr/tts/fec71f302ada.m4a",
@@ -529,7 +1036,6 @@
    "sommes rentré(e)s": "fr/tts/bcdb8ae486e6.m4a",
    "êtes rentré(e)(s)": "fr/tts/3286a0193ce6.m4a",
    "sont rentré(e)s": "fr/tts/a41db2d527bb.m4a",
-   "rentre": "fr/tts/c2a182b37de3.m4a",
    "rentres": "fr/tts/05be5f43e131.m4a",
    "rentrons": "fr/tts/2fc2ce20e2ed.m4a",
    "rentrez": "fr/tts/59507f794553.m4a",
@@ -566,7 +1072,66 @@
    "soit rentré(e)": "fr/tts/f078885172a8.m4a",
    "soyons rentré(e)s": "fr/tts/e236fa7b7821.m4a",
    "soyez rentré(e)(s)": "fr/tts/fb2eda0024ac.m4a",
-   "soient rentré(e)s": "fr/tts/37fa49dce8d2.m4a"
+   "soient rentré(e)s": "fr/tts/37fa49dce8d2.m4a",
+   "Elle rentrait chez elle quand elle a remarqué que sa poche était vide.": "fr/tts/1e452406c72a.m4a",
+   "Hier soir, Pierre est rentré tard.": "fr/tts/384b9e0cdcc9.m4a",
+   "Nous sommes rentrés à la maison très fatigués mais contents.": "fr/tts/04e90ad138c5.m4a",
+   "Heureusement, son meilleur ami Tom est rentré du travail à ce moment.": "fr/tts/a44a747ac597.m4a",
+   "Désolée, maman, je rentre tard…": "fr/tts/b87da9b77ec4.m4a",
+   "Paul paie et rentre à la maison.": "fr/tts/8e84952c15df.m4a",
+   "Anna paie et rentre à la maison.": "fr/tts/6d08d94d6108.m4a",
+   "Madame Bernard lui a dit qu'elle rentrera avant neuf heures du soir.": "fr/tts/0f2e06a8f139.m4a",
+   "anna": "fr/tts/e094414fca42.m4a",
+   "désolée": "fr/tts/d0bdd5b35693.m4a",
+   "fatigués": "fr/tts/7d98c6377d48.m4a",
+   "heureusement": "fr/tts/027efac8f01d.m4a",
+   "meilleur": "fr/tts/851a067ab126.m4a",
+   "remarqué": "fr/tts/ead6347e62c5.m4a",
+   "rentrés": "fr/tts/05aa70e10be1.m4a",
+   "vide": "fr/tts/044d6fabe49a.m4a",
+   "rentre": "fr/tts/c2a182b37de3.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "bernard": "fr/tts/e10c035fd40d.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "contents": "fr/tts/297bea4bbebb.m4a",
+   "dit": "fr/tts/df4f83eaebe1.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "madame": "fr/tts/ebf94e9f4803.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "neuf": "fr/tts/597b28a8a542.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "paie": "fr/tts/00ddba2f7a89.m4a",
+   "paul": "fr/tts/7376869869d0.m4a",
+   "pierre": "fr/tts/12a6fc5de18b.m4a",
+   "poche": "fr/tts/65d6c9c6a971.m4a",
+   "qu'elle": "fr/tts/4afcf5574fc7.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rentré": "fr/tts/f3600fdf0934.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "sommes": "fr/tts/496d84c943ac.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "travail": "fr/tts/90ad29dd4ddb.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

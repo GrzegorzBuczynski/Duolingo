@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "oczekiwałem / oczekiwałam (wcześniej)",
-    "oczekiwałeś / oczekiwałaś (wcześniej)",
-    "oczekiwał / oczekiwała (wcześniej)",
-    "oczekiwaliśmy / oczekiwałyśmy (wcześniej)",
-    "oczekiwaliście / oczekiwałyście (wcześniej)",
-    "oczekiwali / oczekiwały (wcześniej)"
+    "oczekiwałem / oczekiwałam",
+    "oczekiwałeś / oczekiwałaś",
+    "oczekiwał / oczekiwała",
+    "oczekiwaliśmy / oczekiwałyśmy",
+    "oczekiwaliście / oczekiwałyście",
+    "oczekiwali / oczekiwały"
    ],
    "LIT": [
     "oczekiwałem / oczekiwałam",
@@ -42,12 +42,12 @@
     "oczekiwali / oczekiwały"
    ],
    "PERF": [
-    "oczekiwałem / oczekiwałam (już)",
-    "oczekiwałeś / oczekiwałaś (już)",
-    "oczekiwał / oczekiwała (już)",
-    "oczekiwaliśmy / oczekiwałyśmy (już)",
-    "oczekiwaliście / oczekiwałyście (już)",
-    "oczekiwali / oczekiwały (już)"
+    "oczekiwałem / oczekiwałam",
+    "oczekiwałeś / oczekiwałaś",
+    "oczekiwał / oczekiwała",
+    "oczekiwaliśmy / oczekiwałyśmy",
+    "oczekiwaliście / oczekiwałyście",
+    "oczekiwali / oczekiwały"
    ],
    "PRES": [
     "oczekuję",
@@ -58,20 +58,20 @@
     "oczekują"
    ],
    "CONT": [
-    "oczekuję (teraz)",
-    "oczekujesz (teraz)",
-    "oczekuje (teraz)",
-    "oczekujemy (teraz)",
-    "oczekujecie (teraz)",
-    "oczekują (teraz)"
+    "oczekuję",
+    "oczekujesz",
+    "oczekuje",
+    "oczekujemy",
+    "oczekujecie",
+    "oczekują"
    ],
    "NEAR": [
-    "będę oczekiwał / oczekiwała (zaraz)",
-    "będziesz oczekiwał / oczekiwała (zaraz)",
-    "będzie oczekiwał / oczekiwała (zaraz)",
-    "będziemy oczekiwali / oczekiwały (zaraz)",
-    "będziecie oczekiwali / oczekiwały (zaraz)",
-    "będą oczekiwali / oczekiwały (zaraz)"
+    "będę oczekiwał / oczekiwała",
+    "będziesz oczekiwał / oczekiwała",
+    "będzie oczekiwał / oczekiwała",
+    "będziemy oczekiwali / oczekiwały",
+    "będziecie oczekiwali / oczekiwały",
+    "będą oczekiwali / oczekiwały"
    ],
    "FUT": [
     "będę oczekiwał / oczekiwała",
@@ -90,12 +90,12 @@
     "oczekiwaliby / oczekiwałyby"
    ],
    "COND2": [
-    "oczekiwałbym / oczekiwałabym (wtedy)",
-    "oczekiwałbyś / oczekiwałabyś (wtedy)",
-    "oczekiwałby / oczekiwałaby (wtedy)",
-    "oczekiwalibyśmy / oczekiwałybyśmy (wtedy)",
-    "oczekiwalibyście / oczekiwałybyście (wtedy)",
-    "oczekiwaliby / oczekiwałyby (wtedy)"
+    "oczekiwałbym / oczekiwałabym",
+    "oczekiwałbyś / oczekiwałabyś",
+    "oczekiwałby / oczekiwałaby",
+    "oczekiwalibyśmy / oczekiwałybyśmy",
+    "oczekiwalibyście / oczekiwałybyście",
+    "oczekiwaliby / oczekiwałyby"
    ],
    "SUBJ": [
     "żebym oczekiwał / oczekiwała",
@@ -106,12 +106,12 @@
     "żeby oczekiwali / oczekiwały"
    ],
    "SUBJ2": [
-    "żebym oczekiwał / oczekiwała (wtedy)",
-    "żebyś oczekiwał / oczekiwała (wtedy)",
-    "żeby oczekiwał / oczekiwała (wtedy)",
-    "żebyśmy oczekiwali / oczekiwały (wtedy)",
-    "żebyście oczekiwali / oczekiwały (wtedy)",
-    "żeby oczekiwali / oczekiwały (wtedy)"
+    "żebym oczekiwał / oczekiwała",
+    "żebyś oczekiwał / oczekiwała",
+    "żeby oczekiwał / oczekiwała",
+    "żebyśmy oczekiwali / oczekiwały",
+    "żebyście oczekiwali / oczekiwały",
+    "żeby oczekiwali / oczekiwały"
    ]
   },
   "en": {
@@ -410,8 +410,73 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "The doctors say his recovery happened faster than they expected.",
+     "pl": "Lekarze mówią, że jego wyzdrowienie nastąpiło szybciej, niż oczekiwali.",
+     "es": "Los médicos dicen que su recuperación ocurrió más rápido de lo que esperaban.",
+     "fr": "Les médecins disent que son rétablissement a été plus rapide qu'ils ne l'attendaient."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "doctors": {
+    "pl": "lekarze",
+    "es": "médicos",
+    "fr": "médecins"
+   },
+   "expected": {
+    "pl": "oczekiwali",
+    "es": "esperaba",
+    "fr": "s'attendait à"
+   },
+   "faster": {
+    "pl": "szybciej",
+    "es": "más rápido",
+    "fr": "plus vite"
+   },
+   "happened": {
+    "pl": "wydarzyła się",
+    "es": "ocurrió",
+    "fr": "est arrivée"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "recovery": {
+    "pl": "powrót do zdrowia",
+    "es": "recuperación",
+    "fr": "rétablissement"
+   },
+   "say": {
+    "pl": "mówią",
+    "es": "decir",
+    "fr": "dire"
+   },
+   "than": {
+    "pl": "niż",
+    "es": "que (comparativo)",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -419,7 +484,6 @@
   "en": {
    "to expect": "en/tts/72bbdb5c9f01.m4a",
    "had expected": "en/tts/649fddba65e5.m4a",
-   "expected": "en/tts/332c9658b44e.m4a",
    "have expected": "en/tts/a439bce534f6.m4a",
    "has expected": "en/tts/bc3c5e4552ef.m4a",
    "expect": "en/tts/b3283fdaa7aa.m4a",
@@ -434,7 +498,18 @@
    "were expecting": "en/tts/da14f23c27dc.m4a",
    "am expecting": "en/tts/792955c4fe5f.m4a",
    "are expecting": "en/tts/4c3d1359e32d.m4a",
-   "is expecting": "en/tts/a6fcc19807c0.m4a"
+   "is expecting": "en/tts/a6fcc19807c0.m4a",
+   "expected": "en/tts/332c9658b44e.m4a",
+   "The doctors say his recovery happened faster than they expected.": "en/tts/ac9fcb146ef6.m4a",
+   "doctors": "en/tts/ef2b142974e3.m4a",
+   "faster": "en/tts/d1f6ee4165d2.m4a",
+   "happened": "en/tts/bc8af5750c60.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "recovery": "en/tts/62cf55e17713.m4a",
+   "say": "en/tts/750103579080.m4a",
+   "than": "en/tts/bde89601e5e8.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a"
   },
   "es": {
    "esperar": "es/tts/f4666ef4ab20.m4a",

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zszedłem / zeszłam (wcześniej)",
-    "zszedłeś / zeszłaś (wcześniej)",
-    "zszedł / zeszła (wcześniej)",
-    "zeszliśmy / zeszłyśmy (wcześniej)",
-    "zeszliście / zeszłyście (wcześniej)",
-    "zeszli / zeszły (wcześniej)"
+    "zszedłem / zeszłam",
+    "zszedłeś / zeszłaś",
+    "zszedł / zeszła",
+    "zeszliśmy / zeszłyśmy",
+    "zeszliście / zeszłyście",
+    "zeszli / zeszły"
    ],
    "LIT": [
     "zszedłem / zeszłam",
@@ -42,12 +42,12 @@
     "zeszli / zeszły"
    ],
    "PERF": [
-    "zszedłem / zeszłam (już)",
-    "zszedłeś / zeszłaś (już)",
-    "zszedł / zeszła (już)",
-    "zeszliśmy / zeszłyśmy (już)",
-    "zeszliście / zeszłyście (już)",
-    "zeszli / zeszły (już)"
+    "zszedłem / zeszłam",
+    "zszedłeś / zeszłaś",
+    "zszedł / zeszła",
+    "zeszliśmy / zeszłyśmy",
+    "zeszliście / zeszłyście",
+    "zeszli / zeszły"
    ],
    "PRES": [
     "schodzę",
@@ -58,20 +58,20 @@
     "schodzą"
    ],
    "CONT": [
-    "schodzę (teraz)",
-    "schodzisz (teraz)",
-    "schodzi (teraz)",
-    "schodzimy (teraz)",
-    "schodzicie (teraz)",
-    "schodzą (teraz)"
+    "schodzę",
+    "schodzisz",
+    "schodzi",
+    "schodzimy",
+    "schodzicie",
+    "schodzą"
    ],
    "NEAR": [
-    "zejdę (zaraz)",
-    "zejdziesz (zaraz)",
-    "zejdzie (zaraz)",
-    "zejdziemy (zaraz)",
-    "zejdziecie (zaraz)",
-    "zejdą (zaraz)"
+    "zejdę",
+    "zejdziesz",
+    "zejdzie",
+    "zejdziemy",
+    "zejdziecie",
+    "zejdą"
    ],
    "FUT": [
     "zejdę",
@@ -90,12 +90,12 @@
     "zeszliby / zeszłyby"
    ],
    "COND2": [
-    "zszedłbym / zeszłabym (wtedy)",
-    "zszedłbyś / zeszłabyś (wtedy)",
-    "zszedłby / zeszłaby (wtedy)",
-    "zeszlibyśmy / zeszłybyśmy (wtedy)",
-    "zeszlibyście / zeszłybyście (wtedy)",
-    "zeszliby / zeszłyby (wtedy)"
+    "zszedłbym / zeszłabym",
+    "zszedłbyś / zeszłabyś",
+    "zszedłby / zeszłaby",
+    "zeszlibyśmy / zeszłybyśmy",
+    "zeszlibyście / zeszłybyście",
+    "zeszliby / zeszłyby"
    ],
    "SUBJ": [
     "żebym zszedł / zeszła",
@@ -106,12 +106,12 @@
     "żeby zeszli / zeszły"
    ],
    "SUBJ2": [
-    "żebym zszedł / zeszła (wtedy)",
-    "żebyś zszedł / zeszła (wtedy)",
-    "żeby zszedł / zeszła (wtedy)",
-    "żebyśmy zeszli / zeszły (wtedy)",
-    "żebyście zeszli / zeszły (wtedy)",
-    "żeby zeszli / zeszły (wtedy)"
+    "żebym zszedł / zeszła",
+    "żebyś zszedł / zeszła",
+    "żeby zszedł / zeszła",
+    "żebyśmy zeszli / zeszły",
+    "żebyście zeszli / zeszły",
+    "żeby zeszli / zeszły"
    ]
   },
   "en": {
@@ -410,10 +410,382 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "Un altavoz indicó el nombre de la función y las luces bajaron.",
+     "pl": "Głośnik podał nazwę przedstawienia i światła przygaszyły.",
+     "fr": "Le haut-parleur a indiqué la représentation et les lumières se sont abaissées."
+    },
+    {
+     "es": "Marta la sujetó rápido y las dos bajaron a salvo al jardín.",
+     "pl": "Marta szybko ją przytrzymała i obie zeszły cało do ogrodu.",
+     "fr": "Marta l'a rattrapée rapidement et les deux sont descendues saines et sauves au jardin."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Léo baja a la calle.",
+     "pl": "Léo schodzi na ulicę.",
+     "fr": "Léo descend dans la rue."
+    },
+    {
+     "es": "Cada mañana baja a la piscina.",
+     "pl": "Każdego ranka schodzi do basenu.",
+     "fr": "Chaque matin, elle descend à la piscine."
+    },
+    {
+     "es": "Por la noche, baja con un pastel y una sonrisa.",
+     "pl": "Wieczorem schodzi z ciastem i uśmiechem.",
+     "fr": "Le soir, il descend avec un gâteau et un sourire."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Léa est descendue avec les autres pour attendre sur le quai.",
+     "pl": "Léa wysiadła z innymi, żeby czekać na peronie.",
+     "es": "Léa bajó con los demás para esperar en el andén."
+    },
+    {
+     "fr": "Ana est vite descendue et a ri quand elle a vu les deux valises.",
+     "pl": "Ana szybko przyszła i roześmiała się, kiedy zobaczyła dwie walizki.",
+     "es": "Ana bajó rápidamente y se rió cuando vio las dos maletas."
+    },
+    {
+     "fr": "Puis il est descendu, a remué la queue et a disparu parmi les arbres.",
+     "pl": "Potem wysiadł, zamachał ogonem i zniknął między drzewami.",
+     "es": "Después se bajó, movió la cola y desapareció entre los árboles."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Léo descend dans la rue.",
+     "pl": "Léo schodzi na ulicę.",
+     "es": "Léo baja a la calle."
+    },
+    {
+     "fr": "Chaque matin, elle descend à la piscine.",
+     "pl": "Każdego ranka schodzi do basenu.",
+     "es": "Cada mañana baja a la piscina."
+    },
+    {
+     "fr": "Ensuite, il descend en bas de l'immeuble.",
+     "pl": "Potem schodzi na dół, przed budynek.",
+     "es": "Después va abajo, delante del edificio."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "altavoz": {
+    "pl": "głośnik",
+    "fr": "haut-parleur"
+   },
+   "baja": {
+    "pl": "schodzi",
+    "fr": "descend"
+   },
+   "bajaron": {
+    "pl": "przygaszyły",
+    "fr": "se sont abaissées"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "calle": {
+    "pl": "ulica",
+    "fr": "rue"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "función": {
+    "pl": "widowisko/przedstawienie",
+    "fr": "représentation"
+   },
+   "indicó": {
+    "pl": "wskazał",
+    "fr": "a indiqué"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "luces": {
+    "pl": "światła",
+    "fr": "lumières"
+   },
+   "léo": {
+    "pl": "Léo (imię)",
+    "fr": "Léo (prénom)"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "fr": "Marta (prénom)"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "nombre": {
+    "pl": "imię",
+    "fr": "nom"
+   },
+   "pastel": {
+    "pl": "ciasto",
+    "fr": "gâteau"
+   },
+   "piscina": {
+    "pl": "basen",
+    "fr": "piscine"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "rápido": {
+    "pl": "szybko",
+    "fr": "vite"
+   },
+   "salvo": {
+    "pl": "oprócz",
+    "fr": "sauf"
+   },
+   "sonrisa": {
+    "pl": "uśmiech",
+    "fr": "sourire"
+   },
+   "sujetó": {
+    "pl": "przytrzymała",
+    "fr": "elle a tenu fermement"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ana": {
+    "pl": "Ana (imię)",
+    "es": "Ana (nombre)"
+   },
+   "arbres": {
+    "pl": "drzewa",
+    "es": "árboles"
+   },
+   "attendre": {
+    "pl": "czekać",
+    "es": "esperar"
+   },
+   "autres": {
+    "pl": "inni",
+    "es": "otros"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bas": {
+    "pl": "niski",
+    "es": "bajo"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "descend": {
+    "pl": "schodzi",
+    "es": "baja"
+   },
+   "descendu": {
+    "pl": "wysiadł",
+    "es": "bajó, se bajó"
+   },
+   "descendue": {
+    "pl": "wysiadła",
+    "es": "bajó"
+   },
+   "deux": {
+    "pl": "dwa",
+    "es": "dos"
+   },
+   "disparu": {
+    "pl": "zniknął",
+    "es": "desaparecido"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "ensuite": {
+    "pl": "potem",
+    "es": "después"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'immeuble": {
+    "pl": "budynek",
+    "es": "el edificio"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "es": "Léa (nombre)"
+   },
+   "léo": {
+    "pl": "Léo (imię)",
+    "es": "Léo (nombre)"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "parmi": {
+    "pl": "wśród",
+    "es": "entre"
+   },
+   "piscine": {
+    "pl": "basen",
+    "es": "piscina"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "puis": {
+    "pl": "potem",
+    "es": "luego"
+   },
+   "quai": {
+    "pl": "peron",
+    "es": "andén"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "queue": {
+    "pl": "kolejka",
+    "es": "la cola"
+   },
+   "remué": {
+    "pl": "zamachał (remuer – poruszać)",
+    "es": "movió (remuer – mover)"
+   },
+   "ri": {
+    "pl": "roześmiała się (a ri)",
+    "es": "se rió (a ri)"
+   },
+   "rue": {
+    "pl": "ulica",
+    "es": "calle"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "valises": {
+    "pl": "walizki (liczba mnoga od valise)",
+    "es": "maletas (plural de valise)"
+   },
+   "vite": {
+    "pl": "szybko",
+    "es": "rápido"
+   },
+   "vu": {
+    "pl": "zobaczył",
+    "es": "visto"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -437,7 +809,6 @@
    "is going down": "en/tts/4b9b53ac5062.m4a"
   },
   "es": {
-   "bajar": "es/tts/252328cfb1d6.m4a",
    "había bajado": "es/tts/2976439f5517.m4a",
    "habías bajado": "es/tts/4fb5bde32aec.m4a",
    "habíamos bajado": "es/tts/3f9470aa9382.m4a",
@@ -460,9 +831,7 @@
    "hemos bajado": "es/tts/03937c1ff186.m4a",
    "habéis bajado": "es/tts/30e3484c1560.m4a",
    "han bajado": "es/tts/84627b81f48e.m4a",
-   "bajo": "es/tts/a572cdebb212.m4a",
    "bajas": "es/tts/bcd66764c945.m4a",
-   "baja": "es/tts/5e7156bf3d57.m4a",
    "bajáis": "es/tts/5ff87cd375eb.m4a",
    "bajan": "es/tts/97323ef87330.m4a",
    "estoy bajando": "es/tts/3e714d85f898.m4a",
@@ -502,7 +871,45 @@
    "bajaras": "es/tts/2273609105bc.m4a",
    "bajáramos": "es/tts/054c644e7a44.m4a",
    "bajarais": "es/tts/83c4f2e55690.m4a",
-   "bajaran": "es/tts/26b14c038cae.m4a"
+   "bajaran": "es/tts/26b14c038cae.m4a",
+   "Un altavoz indicó el nombre de la función y las luces bajaron.": "es/tts/54572ee47f2c.m4a",
+   "Marta la sujetó rápido y las dos bajaron a salvo al jardín.": "es/tts/00344832380d.m4a",
+   "Léo baja a la calle.": "es/tts/f4eea520a9c4.m4a",
+   "Cada mañana baja a la piscina.": "es/tts/73afb9b5efc3.m4a",
+   "Por la noche, baja con un pastel y una sonrisa.": "es/tts/56567bd4f0a8.m4a",
+   "altavoz": "es/tts/2ef5b017500b.m4a",
+   "función": "es/tts/34eb69d9b52d.m4a",
+   "indicó": "es/tts/fc9b99b18e99.m4a",
+   "luces": "es/tts/5d29c43f0846.m4a",
+   "salvo": "es/tts/31cb05c77014.m4a",
+   "sujetó": "es/tts/8e6a45ffa6e4.m4a",
+   "bajar": "es/tts/252328cfb1d6.m4a",
+   "bajo": "es/tts/a572cdebb212.m4a",
+   "baja": "es/tts/5e7156bf3d57.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "calle": "es/tts/de77b0abb8e5.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "léo": "es/tts/049f7f751948.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "nombre": "es/tts/a38aa7aff036.m4a",
+   "pastel": "es/tts/7c7c033fa9cb.m4a",
+   "piscina": "es/tts/e5a66a028528.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "rápido": "es/tts/ec79abfa4f44.m4a",
+   "sonrisa": "es/tts/113df3dd9832.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "descendre": "fr/tts/be615c17fd52.m4a",
@@ -566,7 +973,55 @@
    "soit descendu(e)": "fr/tts/47886dd2c856.m4a",
    "soyons descendu(e)s": "fr/tts/2de30bd615d1.m4a",
    "soyez descendu(e)(s)": "fr/tts/c611b8742afa.m4a",
-   "soient descendu(e)s": "fr/tts/412b20911cca.m4a"
+   "soient descendu(e)s": "fr/tts/412b20911cca.m4a",
+   "Léa est descendue avec les autres pour attendre sur le quai.": "fr/tts/ba010cd9e8e2.m4a",
+   "Ana est vite descendue et a ri quand elle a vu les deux valises.": "fr/tts/ef5a5dfc6001.m4a",
+   "Puis il est descendu, a remué la queue et a disparu parmi les arbres.": "fr/tts/e1eeb42eb80e.m4a",
+   "Léo descend dans la rue.": "fr/tts/b734abd840c2.m4a",
+   "Chaque matin, elle descend à la piscine.": "fr/tts/62eb78ef65cb.m4a",
+   "Ensuite, il descend en bas de l'immeuble.": "fr/tts/edff791d13eb.m4a",
+   "arbres": "fr/tts/5873a671ff6c.m4a",
+   "attendre": "fr/tts/315be9eab66c.m4a",
+   "bas": "fr/tts/8e1b202d13ab.m4a",
+   "descendu": "fr/tts/1db620354cee.m4a",
+   "descendue": "fr/tts/191c6d11c568.m4a",
+   "disparu": "fr/tts/e2e271ed94a5.m4a",
+   "l'immeuble": "fr/tts/433c7d86fd49.m4a",
+   "parmi": "fr/tts/583d2ae4edc3.m4a",
+   "piscine": "fr/tts/813f87869208.m4a",
+   "quai": "fr/tts/6137c6ac0c93.m4a",
+   "queue": "fr/tts/2f2163393916.m4a",
+   "remué": "fr/tts/ef333ff232ac.m4a",
+   "valises": "fr/tts/2aa7918906a1.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ana": "fr/tts/fc49002c5bc6.m4a",
+   "autres": "fr/tts/c0096b45a536.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "ensuite": "fr/tts/43b23dfa9b2c.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "léa": "fr/tts/a38c00afa5a7.m4a",
+   "léo": "fr/tts/7df1bd71c6a5.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "ri": "fr/tts/70bc501e7243.m4a",
+   "rue": "fr/tts/2f9af3b1d50d.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "vite": "fr/tts/8853b3c0332f.m4a",
+   "vu": "fr/tts/0080b2a0e6f8.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

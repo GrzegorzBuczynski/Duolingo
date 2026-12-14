@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "pchnąłem / pchnęłam (wcześniej)",
-    "pchnąłeś / pchnęłaś (wcześniej)",
-    "pchnął / pchnęła (wcześniej)",
-    "pchnęliśmy / pchnęłyśmy (wcześniej)",
-    "pchnęliście / pchnęłyście (wcześniej)",
-    "pchnęli / pchnęły (wcześniej)"
+    "pchnąłem / pchnęłam",
+    "pchnąłeś / pchnęłaś",
+    "pchnął / pchnęła",
+    "pchnęliśmy / pchnęłyśmy",
+    "pchnęliście / pchnęłyście",
+    "pchnęli / pchnęły"
    ],
    "LIT": [
     "pchnąłem / pchnęłam",
@@ -42,12 +42,12 @@
     "pchnęli / pchnęły"
    ],
    "PERF": [
-    "pchnąłem / pchnęłam (już)",
-    "pchnąłeś / pchnęłaś (już)",
-    "pchnął / pchnęła (już)",
-    "pchnęliśmy / pchnęłyśmy (już)",
-    "pchnęliście / pchnęłyście (już)",
-    "pchnęli / pchnęły (już)"
+    "pchnąłem / pchnęłam",
+    "pchnąłeś / pchnęłaś",
+    "pchnął / pchnęła",
+    "pchnęliśmy / pchnęłyśmy",
+    "pchnęliście / pchnęłyście",
+    "pchnęli / pchnęły"
    ],
    "PRES": [
     "pcham",
@@ -58,20 +58,20 @@
     "pchają"
    ],
    "CONT": [
-    "pcham (teraz)",
-    "pchasz (teraz)",
-    "pcha (teraz)",
-    "pchamy (teraz)",
-    "pchacie (teraz)",
-    "pchają (teraz)"
+    "pcham",
+    "pchasz",
+    "pcha",
+    "pchamy",
+    "pchacie",
+    "pchają"
    ],
    "NEAR": [
-    "pchnę (zaraz)",
-    "pchniesz (zaraz)",
-    "pchnie (zaraz)",
-    "pchniemy (zaraz)",
-    "pchniecie (zaraz)",
-    "pchną (zaraz)"
+    "pchnę",
+    "pchniesz",
+    "pchnie",
+    "pchniemy",
+    "pchniecie",
+    "pchną"
    ],
    "FUT": [
     "pchnę",
@@ -90,12 +90,12 @@
     "pchnęliby / pchnęłyby"
    ],
    "COND2": [
-    "pchnąłbym / pchnęłabym (wtedy)",
-    "pchnąłbyś / pchnęłabyś (wtedy)",
-    "pchnąłby / pchnęłaby (wtedy)",
-    "pchnęlibyśmy / pchnęłybyśmy (wtedy)",
-    "pchnęlibyście / pchnęłybyście (wtedy)",
-    "pchnęliby / pchnęłyby (wtedy)"
+    "pchnąłbym / pchnęłabym",
+    "pchnąłbyś / pchnęłabyś",
+    "pchnąłby / pchnęłaby",
+    "pchnęlibyśmy / pchnęłybyśmy",
+    "pchnęlibyście / pchnęłybyście",
+    "pchnęliby / pchnęłyby"
    ],
    "SUBJ": [
     "żebym pchnął / pchnęła",
@@ -106,12 +106,12 @@
     "żeby pchnęli / pchnęły"
    ],
    "SUBJ2": [
-    "żebym pchnął / pchnęła (wtedy)",
-    "żebyś pchnął / pchnęła (wtedy)",
-    "żeby pchnął / pchnęła (wtedy)",
-    "żebyśmy pchnęli / pchnęły (wtedy)",
-    "żebyście pchnęli / pchnęły (wtedy)",
-    "żeby pchnęli / pchnęły (wtedy)"
+    "żebym pchnął / pchnęła",
+    "żebyś pchnął / pchnęła",
+    "żeby pchnął / pchnęła",
+    "żebyśmy pchnęli / pchnęły",
+    "żebyście pchnęli / pchnęły",
+    "żeby pchnęli / pchnęły"
    ]
   },
   "en": {
@@ -410,9 +410,264 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "IMPF": [
+    {
+     "en": "Julián arrived at the old house while the wind was pushing the doors hard.",
+     "pl": "Julián dotarł do starego domu, podczas gdy wiatr mocno pchał drzwi.",
+     "es": "Julián llegó a la casa vieja mientras el viento empujaba las puertas con fuerza.",
+     "fr": "Julián arriva à la vieille maison pendant que le vent poussait les portes avec force."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Greg pushes it away with his pen.",
+     "pl": "Greg odgania ją swoim długopisem.",
+     "es": "Greg la empuja lejos con su bolígrafo.",
+     "fr": "Greg la pousse loin avec son stylo."
+    },
+    {
+     "en": "So he pushes the handle of a door and enters a hotel.",
+     "pl": "Więc naciska klamkę drzwi i wchodzi do hotelu.",
+     "es": "Entonces empuja el mango de una puerta y entra en un hotel.",
+     "fr": "Alors il pousse la poignée d'une porte et entre dans un hôtel."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Greg la empuja lejos con su bolígrafo.",
+     "pl": "Greg odgania ją swoim długopisem.",
+     "fr": "Greg la pousse loin avec son stylo."
+    },
+    {
+     "es": "Entonces empuja el mango de una puerta y entra en un hotel.",
+     "pl": "Więc naciska klamkę i wchodzi do hotelu.",
+     "fr": "Alors il pousse la poignée d'une porte et entre dans un hôtel."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "arrived": {
+    "pl": "dotarł",
+    "es": "llegó",
+    "fr": "est arrivé"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "away": {
+    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
+    "es": "lejos",
+    "fr": "loin"
+   },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
+   "doors": {
+    "pl": "drzwi",
+    "es": "puertas",
+    "fr": "portes"
+   },
+   "enters": {
+    "pl": "wchodzi",
+    "es": "entra",
+    "fr": "il entre"
+   },
+   "greg": {
+    "pl": "Greg (imię)",
+    "es": "Greg (nombre)",
+    "fr": "Greg (prénom)"
+   },
+   "handle": {
+    "pl": "poradzić sobie z",
+    "es": "manejar (arreglárselas con)",
+    "fr": "gérer"
+   },
+   "hard": {
+    "pl": "mocno",
+    "es": "duro",
+    "fr": "dur"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "julián": {
+    "pl": "Julián (imię)",
+    "es": "Julián (nombre)",
+    "fr": "Julián (prénom)"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "pen": {
+    "pl": "długopis",
+    "es": "bolígrafo",
+    "fr": "stylo"
+   },
+   "pushes": {
+    "pl": "odgania (pcha)",
+    "es": "empuja",
+    "fr": "pousse"
+   },
+   "pushing": {
+    "pl": "pchał",
+    "es": "empujaba",
+    "fr": "pousser (en poussant)"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "wind": {
+    "pl": "wiatr",
+    "es": "viento",
+    "fr": "vent"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "bolígrafo": {
+    "pl": "długopis",
+    "fr": "stylo"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "empuja": {
+    "pl": "odgania, pcha",
+    "fr": "pousse"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "entra": {
+    "pl": "wchodzi",
+    "fr": "entre"
+   },
+   "greg": {
+    "pl": "Greg (imię)",
+    "fr": "Greg (nombre)"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lejos": {
+    "pl": "daleko",
+    "fr": "loin"
+   },
+   "mango": {
+    "pl": "klamka (uchwyt)",
+    "fr": "poignée"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -434,7 +689,37 @@
    "were pushing": "en/tts/2300c8906a5e.m4a",
    "am pushing": "en/tts/109887b76dab.m4a",
    "are pushing": "en/tts/33fac0d370db.m4a",
-   "is pushing": "en/tts/c49fcaed9cc1.m4a"
+   "is pushing": "en/tts/c49fcaed9cc1.m4a",
+   "Julián arrived at the old house while the wind was pushing the doors hard.": "en/tts/22cc154e974a.m4a",
+   "Greg pushes it away with his pen.": "en/tts/49bd3e03b4d4.m4a",
+   "So he pushes the handle of a door and enters a hotel.": "en/tts/0f9fc9d41fc1.m4a",
+   "enters": "en/tts/825e18ff28a4.m4a",
+   "handle": "en/tts/911b077f26a0.m4a",
+   "pen": "en/tts/4ec4c3f2ff72.m4a",
+   "pushing": "en/tts/f230b1527f8e.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "arrived": "en/tts/08b2246d7343.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "away": "en/tts/6b3d297c51e7.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
+   "doors": "en/tts/e1e6c8d35caa.m4a",
+   "greg": "en/tts/336557fe8343.m4a",
+   "hard": "en/tts/11a65eb375eb.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "hotel": "en/tts/a4a65d7ccb16.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "julián": "en/tts/edf4fc21edc6.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a",
+   "wind": "en/tts/ff1da2ea9218.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "empujar": "es/tts/1b9e444e7995.m4a",
@@ -502,7 +787,26 @@
    "empujaras": "es/tts/260bc63b9ecb.m4a",
    "empujáramos": "es/tts/493c38a17be4.m4a",
    "empujarais": "es/tts/8f04a0345e09.m4a",
-   "empujaran": "es/tts/33c5708a6029.m4a"
+   "empujaran": "es/tts/33c5708a6029.m4a",
+   "Greg la empuja lejos con su bolígrafo.": "es/tts/0f1103dd8006.m4a",
+   "Entonces empuja el mango de una puerta y entra en un hotel.": "es/tts/1ec9484935a7.m4a",
+   "bolígrafo": "es/tts/79325422d674.m4a",
+   "mango": "es/tts/996c256be487.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "entra": "es/tts/004424686b08.m4a",
+   "greg": "es/tts/70eaa4ed8e42.m4a",
+   "hotel": "es/tts/125fe03fe0d1.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lejos": "es/tts/c2a84e860959.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "pousser": "fr/tts/2a05d1754fa2.m4a",

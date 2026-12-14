@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wybaczyłem / wybaczyłam (wcześniej)",
-    "wybaczyłeś / wybaczyłaś (wcześniej)",
-    "wybaczył / wybaczyła (wcześniej)",
-    "wybaczyliśmy / wybaczyłyśmy (wcześniej)",
-    "wybaczyliście / wybaczyłyście (wcześniej)",
-    "wybaczyli / wybaczyły (wcześniej)"
+    "wybaczyłem / wybaczyłam",
+    "wybaczyłeś / wybaczyłaś",
+    "wybaczył / wybaczyła",
+    "wybaczyliśmy / wybaczyłyśmy",
+    "wybaczyliście / wybaczyłyście",
+    "wybaczyli / wybaczyły"
    ],
    "LIT": [
     "wybaczyłem / wybaczyłam",
@@ -42,12 +42,12 @@
     "wybaczyli / wybaczyły"
    ],
    "PERF": [
-    "wybaczyłem / wybaczyłam (już)",
-    "wybaczyłeś / wybaczyłaś (już)",
-    "wybaczył / wybaczyła (już)",
-    "wybaczyliśmy / wybaczyłyśmy (już)",
-    "wybaczyliście / wybaczyłyście (już)",
-    "wybaczyli / wybaczyły (już)"
+    "wybaczyłem / wybaczyłam",
+    "wybaczyłeś / wybaczyłaś",
+    "wybaczył / wybaczyła",
+    "wybaczyliśmy / wybaczyłyśmy",
+    "wybaczyliście / wybaczyłyście",
+    "wybaczyli / wybaczyły"
    ],
    "PRES": [
     "wybaczam",
@@ -58,20 +58,20 @@
     "wybaczają"
    ],
    "CONT": [
-    "wybaczam (teraz)",
-    "wybaczasz (teraz)",
-    "wybacza (teraz)",
-    "wybaczamy (teraz)",
-    "wybaczacie (teraz)",
-    "wybaczają (teraz)"
+    "wybaczam",
+    "wybaczasz",
+    "wybacza",
+    "wybaczamy",
+    "wybaczacie",
+    "wybaczają"
    ],
    "NEAR": [
-    "wybaczę (zaraz)",
-    "wybaczysz (zaraz)",
-    "wybaczy (zaraz)",
-    "wybaczymy (zaraz)",
-    "wybaczycie (zaraz)",
-    "wybaczą (zaraz)"
+    "wybaczę",
+    "wybaczysz",
+    "wybaczy",
+    "wybaczymy",
+    "wybaczycie",
+    "wybaczą"
    ],
    "FUT": [
     "wybaczę",
@@ -90,12 +90,12 @@
     "wybaczyliby / wybaczyłyby"
    ],
    "COND2": [
-    "wybaczyłbym / wybaczyłabym (wtedy)",
-    "wybaczyłbyś / wybaczyłabyś (wtedy)",
-    "wybaczyłby / wybaczyłaby (wtedy)",
-    "wybaczylibyśmy / wybaczyłybyśmy (wtedy)",
-    "wybaczylibyście / wybaczyłybyście (wtedy)",
-    "wybaczyliby / wybaczyłyby (wtedy)"
+    "wybaczyłbym / wybaczyłabym",
+    "wybaczyłbyś / wybaczyłabyś",
+    "wybaczyłby / wybaczyłaby",
+    "wybaczylibyśmy / wybaczyłybyśmy",
+    "wybaczylibyście / wybaczyłybyście",
+    "wybaczyliby / wybaczyłyby"
    ],
    "SUBJ": [
     "żebym wybaczył / wybaczyła",
@@ -106,12 +106,12 @@
     "żeby wybaczyli / wybaczyły"
    ],
    "SUBJ2": [
-    "żebym wybaczył / wybaczyła (wtedy)",
-    "żebyś wybaczył / wybaczyła (wtedy)",
-    "żeby wybaczył / wybaczyła (wtedy)",
-    "żebyśmy wybaczyli / wybaczyły (wtedy)",
-    "żebyście wybaczyli / wybaczyły (wtedy)",
-    "żeby wybaczyli / wybaczyły (wtedy)"
+    "żebym wybaczył / wybaczyła",
+    "żebyś wybaczył / wybaczyła",
+    "żeby wybaczył / wybaczyła",
+    "żebyśmy wybaczyli / wybaczyły",
+    "żebyście wybaczyli / wybaczyły",
+    "żeby wybaczyli / wybaczyły"
    ]
   },
   "en": {
@@ -410,8 +410,63 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "The man says excuse me and leaves the bag.",
+     "pl": "Mężczyzna przeprasza i zostawia torbę.",
+     "es": "El hombre dice «perdón» y deja el bolso.",
+     "fr": "L'homme dit pardon et laisse le sac."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "bag": {
+    "pl": "torba",
+    "es": "bolsa",
+    "fr": "sac"
+   },
+   "excuse": {
+    "pl": "wymówka",
+    "es": "excusa",
+    "fr": "excuse"
+   },
+   "leaves": {
+    "pl": "liście",
+    "es": "hojas",
+    "fr": "feuilles"
+   },
+   "man": {
+    "pl": "mężczyzna",
+    "es": "hombre",
+    "fr": "homme"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "says": {
+    "pl": "mówi",
+    "es": "dice",
+    "fr": "dit"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +489,15 @@
    "were excusing": "en/tts/0047a89b2394.m4a",
    "am excusing": "en/tts/592c99449deb.m4a",
    "are excusing": "en/tts/66f72b693eac.m4a",
-   "is excusing": "en/tts/def9f66ee690.m4a"
+   "is excusing": "en/tts/def9f66ee690.m4a",
+   "The man says excuse me and leaves the bag.": "en/tts/2a165b9771c7.m4a",
+   "bag": "en/tts/88145ef067d4.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "leaves": "en/tts/83103287e731.m4a",
+   "man": "en/tts/8577e8488ee8.m4a",
+   "says": "en/tts/ddb969a81980.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
    "disculpar": "es/tts/0fbc820e1f11.m4a",
@@ -461,7 +524,6 @@
    "habéis disculpado": "es/tts/f6707f9bdf92.m4a",
    "han disculpado": "es/tts/f923ef422cb9.m4a",
    "disculpo": "es/tts/fd8674205c76.m4a",
-   "disculpas": "es/tts/00562abedf8c.m4a",
    "disculpa": "es/tts/459a4dfa75bb.m4a",
    "disculpáis": "es/tts/4a2b092afac7.m4a",
    "disculpan": "es/tts/596797de13a9.m4a",
@@ -502,7 +564,8 @@
    "disculparas": "es/tts/622c23830ec2.m4a",
    "disculpáramos": "es/tts/e779fd19c665.m4a",
    "disculparais": "es/tts/2f7480e26b7f.m4a",
-   "disculparan": "es/tts/0867ccef630a.m4a"
+   "disculparan": "es/tts/0867ccef630a.m4a",
+   "disculpas": "es/tts/00562abedf8c.m4a"
   },
   "fr": {
    "excuser": "fr/tts/d0de6ec2c5fb.m4a",
@@ -529,7 +592,6 @@
    "avez excusé": "fr/tts/18c4a88a2d85.m4a",
    "ont excusé": "fr/tts/0f49e8488204.m4a",
    "excuse": "fr/tts/f03b8dd07957.m4a",
-   "excuses": "fr/tts/04d77593baf3.m4a",
    "excusons": "fr/tts/f089bf513bec.m4a",
    "excusez": "fr/tts/741b85c8dd07.m4a",
    "excusent": "fr/tts/170b92e8f374.m4a",
@@ -566,7 +628,8 @@
    "ait excusé": "fr/tts/e8048dad9693.m4a",
    "ayons excusé": "fr/tts/a3ab0fdd5a5c.m4a",
    "ayez excusé": "fr/tts/487bb0381d35.m4a",
-   "aient excusé": "fr/tts/174e1385b10b.m4a"
+   "aient excusé": "fr/tts/174e1385b10b.m4a",
+   "excuses": "fr/tts/04d77593baf3.m4a"
   }
  }
 }

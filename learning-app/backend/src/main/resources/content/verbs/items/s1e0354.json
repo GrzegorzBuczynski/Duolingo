@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zaparkowałem / zaparkowałam (wcześniej)",
-    "zaparkowałeś / zaparkowałaś (wcześniej)",
-    "zaparkował / zaparkowała (wcześniej)",
-    "zaparkowaliśmy / zaparkowałyśmy (wcześniej)",
-    "zaparkowaliście / zaparkowałyście (wcześniej)",
-    "zaparkowali / zaparkowały (wcześniej)"
+    "zaparkowałem / zaparkowałam",
+    "zaparkowałeś / zaparkowałaś",
+    "zaparkował / zaparkowała",
+    "zaparkowaliśmy / zaparkowałyśmy",
+    "zaparkowaliście / zaparkowałyście",
+    "zaparkowali / zaparkowały"
    ],
    "LIT": [
     "zaparkowałem / zaparkowałam",
@@ -42,12 +42,12 @@
     "zaparkowali / zaparkowały"
    ],
    "PERF": [
-    "zaparkowałem / zaparkowałam (już)",
-    "zaparkowałeś / zaparkowałaś (już)",
-    "zaparkował / zaparkowała (już)",
-    "zaparkowaliśmy / zaparkowałyśmy (już)",
-    "zaparkowaliście / zaparkowałyście (już)",
-    "zaparkowali / zaparkowały (już)"
+    "zaparkowałem / zaparkowałam",
+    "zaparkowałeś / zaparkowałaś",
+    "zaparkował / zaparkowała",
+    "zaparkowaliśmy / zaparkowałyśmy",
+    "zaparkowaliście / zaparkowałyście",
+    "zaparkowali / zaparkowały"
    ],
    "PRES": [
     "parkuję",
@@ -58,20 +58,20 @@
     "parkują"
    ],
    "CONT": [
-    "parkuję (teraz)",
-    "parkujesz (teraz)",
-    "parkuje (teraz)",
-    "parkujemy (teraz)",
-    "parkujecie (teraz)",
-    "parkują (teraz)"
+    "parkuję",
+    "parkujesz",
+    "parkuje",
+    "parkujemy",
+    "parkujecie",
+    "parkują"
    ],
    "NEAR": [
-    "zaparkuję (zaraz)",
-    "zaparkujesz (zaraz)",
-    "zaparkuje (zaraz)",
-    "zaparkujemy (zaraz)",
-    "zaparkujecie (zaraz)",
-    "zaparkują (zaraz)"
+    "zaparkuję",
+    "zaparkujesz",
+    "zaparkuje",
+    "zaparkujemy",
+    "zaparkujecie",
+    "zaparkują"
    ],
    "FUT": [
     "zaparkuję",
@@ -90,12 +90,12 @@
     "zaparkowaliby / zaparkowałyby"
    ],
    "COND2": [
-    "zaparkowałbym / zaparkowałabym (wtedy)",
-    "zaparkowałbyś / zaparkowałabyś (wtedy)",
-    "zaparkowałby / zaparkowałaby (wtedy)",
-    "zaparkowalibyśmy / zaparkowałybyśmy (wtedy)",
-    "zaparkowalibyście / zaparkowałybyście (wtedy)",
-    "zaparkowaliby / zaparkowałyby (wtedy)"
+    "zaparkowałbym / zaparkowałabym",
+    "zaparkowałbyś / zaparkowałabyś",
+    "zaparkowałby / zaparkowałaby",
+    "zaparkowalibyśmy / zaparkowałybyśmy",
+    "zaparkowalibyście / zaparkowałybyście",
+    "zaparkowaliby / zaparkowałyby"
    ],
    "SUBJ": [
     "żebym zaparkował / zaparkowała",
@@ -106,12 +106,12 @@
     "żeby zaparkowali / zaparkowały"
    ],
    "SUBJ2": [
-    "żebym zaparkował / zaparkowała (wtedy)",
-    "żebyś zaparkował / zaparkowała (wtedy)",
-    "żeby zaparkował / zaparkowała (wtedy)",
-    "żebyśmy zaparkowali / zaparkowały (wtedy)",
-    "żebyście zaparkowali / zaparkowały (wtedy)",
-    "żeby zaparkowali / zaparkowały (wtedy)"
+    "żebym zaparkował / zaparkowała",
+    "żebyś zaparkował / zaparkowała",
+    "żeby zaparkował / zaparkowała",
+    "żebyśmy zaparkowali / zaparkowały",
+    "żebyście zaparkowali / zaparkowały",
+    "żeby zaparkowali / zaparkowały"
    ]
   },
   "en": {
@@ -410,10 +410,139 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Tom parks his car away from the center.",
+     "pl": "Tom parkuje swój samochód daleko od centrum.",
+     "es": "Tom aparca su coche lejos del centro.",
+     "fr": "Tom gare sa voiture loin du centre."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Tom aparca su coche lejos del centro.",
+     "pl": "Tom parkuje swój samochód daleko od centrum.",
+     "fr": "Tom gare sa voiture loin du centre."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Tom gare sa voiture loin du centre.",
+     "pl": "Tom parkuje swój samochód daleko od centrum.",
+     "es": "Tom aparca su coche lejos del centro."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "away": {
+    "pl": "dalej, precz (uciekać od kogoś / z czegoś)",
+    "es": "lejos",
+    "fr": "loin"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche",
+    "fr": "voiture"
+   },
+   "center": {
+    "pl": "centrum",
+    "es": "el centro",
+    "fr": "centre"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "parks": {
+    "pl": "parkuje",
+    "es": "aparca",
+    "fr": "gare (garer)"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)",
+    "fr": "Tom (prénom)"
+   }
+  },
+  "es": {
+   "aparca": {
+    "pl": "parkuje",
+    "fr": "gare"
+   },
+   "centro": {
+    "pl": "centrum",
+    "fr": "centre"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "lejos": {
+    "pl": "daleko",
+    "fr": "loin"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   }
+  },
+  "fr": {
+   "centre": {
+    "pl": "centrum",
+    "es": "centro"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "gare": {
+    "pl": "dworzec",
+    "es": "estación (de tren)"
+   },
+   "loin": {
+    "pl": "daleko",
+    "es": "lejos"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "voiture": {
+    "pl": "samochód",
+    "es": "coche"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -422,7 +551,6 @@
    "parked": "en/tts/02ce973d0faa.m4a",
    "have parked": "en/tts/bc73982835cf.m4a",
    "has parked": "en/tts/3d5a10c88998.m4a",
-   "park": "en/tts/731e0554ded5.m4a",
    "parks": "en/tts/c579f7f0417e.m4a",
    "am going to park": "en/tts/22440d393e88.m4a",
    "are going to park": "en/tts/55b8830e6b57.m4a",
@@ -434,7 +562,16 @@
    "were parking": "en/tts/95751ebf507c.m4a",
    "am parking": "en/tts/a4e8aa8f1d78.m4a",
    "are parking": "en/tts/cd5c9ae25d36.m4a",
-   "is parking": "en/tts/2ab773957248.m4a"
+   "is parking": "en/tts/2ab773957248.m4a",
+   "Tom parks his car away from the center.": "en/tts/b767345cbc17.m4a",
+   "center": "en/tts/d7d68252e2b9.m4a",
+   "park": "en/tts/731e0554ded5.m4a",
+   "away": "en/tts/6b3d297c51e7.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "tom": "en/tts/f671cd79de78.m4a"
   },
   "es": {
    "aparcar": "es/tts/3808e9917ace.m4a",
@@ -502,7 +639,14 @@
    "aparcaras": "es/tts/b46e687f503a.m4a",
    "aparcáramos": "es/tts/718da6d27734.m4a",
    "aparcarais": "es/tts/4bd24e6314c2.m4a",
-   "aparcaran": "es/tts/16b54c45965d.m4a"
+   "aparcaran": "es/tts/16b54c45965d.m4a",
+   "Tom aparca su coche lejos del centro.": "es/tts/ec34c31b734b.m4a",
+   "centro": "es/tts/f2934cd4efe1.m4a",
+   "lejos": "es/tts/c2a84e860959.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "su": "es/tts/c619ffd5590a.m4a"
   },
   "fr": {
    "garer": "fr/tts/2b6498869994.m4a",
@@ -528,7 +672,6 @@
    "avons garé": "fr/tts/8006bf0b4995.m4a",
    "avez garé": "fr/tts/3790be8bbb66.m4a",
    "ont garé": "fr/tts/9fa9156cc770.m4a",
-   "gare": "fr/tts/60c349956704.m4a",
    "gares": "fr/tts/2135256a39a6.m4a",
    "garons": "fr/tts/df9d3ccdaf17.m4a",
    "garez": "fr/tts/9edcc62da1c2.m4a",
@@ -566,7 +709,15 @@
    "ait garé": "fr/tts/db0febe7b87a.m4a",
    "ayons garé": "fr/tts/36c0436fe269.m4a",
    "ayez garé": "fr/tts/02ca7db36db0.m4a",
-   "aient garé": "fr/tts/d0be42d78968.m4a"
+   "aient garé": "fr/tts/d0be42d78968.m4a",
+   "Tom gare sa voiture loin du centre.": "fr/tts/a67929cea332.m4a",
+   "centre": "fr/tts/4dd73cb800fc.m4a",
+   "loin": "fr/tts/60499741e32c.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "voiture": "fr/tts/bef3c9fce343.m4a",
+   "gare": "fr/tts/60c349956704.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a"
   }
  }
 }

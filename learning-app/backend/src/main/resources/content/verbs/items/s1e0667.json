@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zarobiłem / zarobiłam (wcześniej)",
-    "zarobiłeś / zarobiłaś (wcześniej)",
-    "zarobił / zarobiła (wcześniej)",
-    "zarobiliśmy / zarobiłyśmy (wcześniej)",
-    "zarobiliście / zarobiłyście (wcześniej)",
-    "zarobili / zarobiły (wcześniej)"
+    "zarobiłem / zarobiłam",
+    "zarobiłeś / zarobiłaś",
+    "zarobił / zarobiła",
+    "zarobiliśmy / zarobiłyśmy",
+    "zarobiliście / zarobiłyście",
+    "zarobili / zarobiły"
    ],
    "LIT": [
     "zarobiłem / zarobiłam",
@@ -42,12 +42,12 @@
     "zarobili / zarobiły"
    ],
    "PERF": [
-    "zarobiłem / zarobiłam (już)",
-    "zarobiłeś / zarobiłaś (już)",
-    "zarobił / zarobiła (już)",
-    "zarobiliśmy / zarobiłyśmy (już)",
-    "zarobiliście / zarobiłyście (już)",
-    "zarobili / zarobiły (już)"
+    "zarobiłem / zarobiłam",
+    "zarobiłeś / zarobiłaś",
+    "zarobił / zarobiła",
+    "zarobiliśmy / zarobiłyśmy",
+    "zarobiliście / zarobiłyście",
+    "zarobili / zarobiły"
    ],
    "PRES": [
     "zarabiam",
@@ -58,20 +58,20 @@
     "zarabiają"
    ],
    "CONT": [
-    "zarabiam (teraz)",
-    "zarabiasz (teraz)",
-    "zarabia (teraz)",
-    "zarabiamy (teraz)",
-    "zarabiacie (teraz)",
-    "zarabiają (teraz)"
+    "zarabiam",
+    "zarabiasz",
+    "zarabia",
+    "zarabiamy",
+    "zarabiacie",
+    "zarabiają"
    ],
    "NEAR": [
-    "zarobię (zaraz)",
-    "zarobisz (zaraz)",
-    "zarobi (zaraz)",
-    "zarobimy (zaraz)",
-    "zarobicie (zaraz)",
-    "zarobią (zaraz)"
+    "zarobię",
+    "zarobisz",
+    "zarobi",
+    "zarobimy",
+    "zarobicie",
+    "zarobią"
    ],
    "FUT": [
     "zarobię",
@@ -90,12 +90,12 @@
     "zarobiliby / zarobiłyby"
    ],
    "COND2": [
-    "zarobiłbym / zarobiłabym (wtedy)",
-    "zarobiłbyś / zarobiłabyś (wtedy)",
-    "zarobiłby / zarobiłaby (wtedy)",
-    "zarobilibyśmy / zarobiłybyśmy (wtedy)",
-    "zarobilibyście / zarobiłybyście (wtedy)",
-    "zarobiliby / zarobiłyby (wtedy)"
+    "zarobiłbym / zarobiłabym",
+    "zarobiłbyś / zarobiłabyś",
+    "zarobiłby / zarobiłaby",
+    "zarobilibyśmy / zarobiłybyśmy",
+    "zarobilibyście / zarobiłybyście",
+    "zarobiliby / zarobiłyby"
    ],
    "SUBJ": [
     "żebym zarobił / zarobiła",
@@ -106,12 +106,12 @@
     "żeby zarobili / zarobiły"
    ],
    "SUBJ2": [
-    "żebym zarobił / zarobiła (wtedy)",
-    "żebyś zarobił / zarobiła (wtedy)",
-    "żeby zarobił / zarobiła (wtedy)",
-    "żebyśmy zarobili / zarobiły (wtedy)",
-    "żebyście zarobili / zarobiły (wtedy)",
-    "żeby zarobili / zarobiły (wtedy)"
+    "żebym zarobił / zarobiła",
+    "żebyś zarobił / zarobiła",
+    "żeby zarobił / zarobiła",
+    "żebyśmy zarobili / zarobiły",
+    "żebyście zarobili / zarobiły",
+    "żeby zarobili / zarobiły"
    ]
   },
   "en": {
@@ -410,8 +410,68 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Adrien earns a little money by giving extra lessons.",
+     "pl": "Adrien zarabia trochę pieniędzy, udzielając korepetycji.",
+     "es": "Adrien gana un poco de dinero dando clases extra.",
+     "fr": "Adrien gagne un peu d'argent en donnant des cours supplémentaires."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "adrien": {
+    "pl": "Adrien (imię)",
+    "es": "Adrien (nombre)",
+    "fr": "Adrien (prénom)"
+   },
+   "by": {
+    "pl": "przez",
+    "es": "por",
+    "fr": "par"
+   },
+   "earns": {
+    "pl": "zarabia",
+    "es": "gana",
+    "fr": "gagne"
+   },
+   "extra": {
+    "pl": "dodatkowe",
+    "es": "extra, de repuesto",
+    "fr": "supplémentaire"
+   },
+   "giving": {
+    "pl": "dając",
+    "es": "dando",
+    "fr": "donnant"
+   },
+   "lessons": {
+    "pl": "lekcje",
+    "es": "clases",
+    "fr": "cours"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "money": {
+    "pl": "pieniądze",
+    "es": "dinero",
+    "fr": "argent"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -419,7 +479,6 @@
   "en": {
    "to earn": "en/tts/9b35213d2e89.m4a",
    "had earned": "en/tts/3c197a0113c5.m4a",
-   "earned": "en/tts/92927888de13.m4a",
    "have earned": "en/tts/8042a11561df.m4a",
    "has earned": "en/tts/54a5dc1bb01d.m4a",
    "earn": "en/tts/03a8172ae085.m4a",
@@ -434,7 +493,17 @@
    "were earning": "en/tts/90d88b6904e5.m4a",
    "am earning": "en/tts/57c0fbc8f525.m4a",
    "are earning": "en/tts/55fcd484705a.m4a",
-   "is earning": "en/tts/8cf8e12d2a2a.m4a"
+   "is earning": "en/tts/8cf8e12d2a2a.m4a",
+   "Adrien earns a little money by giving extra lessons.": "en/tts/05b969018641.m4a",
+   "adrien": "en/tts/3c2c85a77178.m4a",
+   "extra": "en/tts/9ecfc1e62180.m4a",
+   "giving": "en/tts/d75042abe955.m4a",
+   "earned": "en/tts/92927888de13.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "by": "en/tts/7d28336a5eff.m4a",
+   "lessons": "en/tts/22b20079a048.m4a",
+   "little": "en/tts/915caf88ae14.m4a",
+   "money": "en/tts/903cf8866804.m4a"
   },
   "es": {
    "ganar": "es/tts/763878710fef.m4a",

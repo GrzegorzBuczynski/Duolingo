@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dostarczyłem / dostarczyłam (wcześniej)",
-    "dostarczyłeś / dostarczyłaś (wcześniej)",
-    "dostarczył / dostarczyła (wcześniej)",
-    "dostarczyliśmy / dostarczyłyśmy (wcześniej)",
-    "dostarczyliście / dostarczyłyście (wcześniej)",
-    "dostarczyli / dostarczyły (wcześniej)"
+    "dostarczyłem / dostarczyłam",
+    "dostarczyłeś / dostarczyłaś",
+    "dostarczył / dostarczyła",
+    "dostarczyliśmy / dostarczyłyśmy",
+    "dostarczyliście / dostarczyłyście",
+    "dostarczyli / dostarczyły"
    ],
    "LIT": [
     "dostarczyłem / dostarczyłam",
@@ -42,12 +42,12 @@
     "dostarczyli / dostarczyły"
    ],
    "PERF": [
-    "dostarczyłem / dostarczyłam (już)",
-    "dostarczyłeś / dostarczyłaś (już)",
-    "dostarczył / dostarczyła (już)",
-    "dostarczyliśmy / dostarczyłyśmy (już)",
-    "dostarczyliście / dostarczyłyście (już)",
-    "dostarczyli / dostarczyły (już)"
+    "dostarczyłem / dostarczyłam",
+    "dostarczyłeś / dostarczyłaś",
+    "dostarczył / dostarczyła",
+    "dostarczyliśmy / dostarczyłyśmy",
+    "dostarczyliście / dostarczyłyście",
+    "dostarczyli / dostarczyły"
    ],
    "PRES": [
     "dostarczam",
@@ -58,20 +58,20 @@
     "dostarczają"
    ],
    "CONT": [
-    "dostarczam (teraz)",
-    "dostarczasz (teraz)",
-    "dostarcza (teraz)",
-    "dostarczamy (teraz)",
-    "dostarczacie (teraz)",
-    "dostarczają (teraz)"
+    "dostarczam",
+    "dostarczasz",
+    "dostarcza",
+    "dostarczamy",
+    "dostarczacie",
+    "dostarczają"
    ],
    "NEAR": [
-    "dostarczę (zaraz)",
-    "dostarczysz (zaraz)",
-    "dostarczy (zaraz)",
-    "dostarczymy (zaraz)",
-    "dostarczycie (zaraz)",
-    "dostarczą (zaraz)"
+    "dostarczę",
+    "dostarczysz",
+    "dostarczy",
+    "dostarczymy",
+    "dostarczycie",
+    "dostarczą"
    ],
    "FUT": [
     "dostarczę",
@@ -90,12 +90,12 @@
     "dostarczyliby / dostarczyłyby"
    ],
    "COND2": [
-    "dostarczyłbym / dostarczyłabym (wtedy)",
-    "dostarczyłbyś / dostarczyłabyś (wtedy)",
-    "dostarczyłby / dostarczyłaby (wtedy)",
-    "dostarczylibyśmy / dostarczyłybyśmy (wtedy)",
-    "dostarczylibyście / dostarczyłybyście (wtedy)",
-    "dostarczyliby / dostarczyłyby (wtedy)"
+    "dostarczyłbym / dostarczyłabym",
+    "dostarczyłbyś / dostarczyłabyś",
+    "dostarczyłby / dostarczyłaby",
+    "dostarczylibyśmy / dostarczyłybyśmy",
+    "dostarczylibyście / dostarczyłybyście",
+    "dostarczyliby / dostarczyłyby"
    ],
    "SUBJ": [
     "żebym dostarczył / dostarczyła",
@@ -106,12 +106,12 @@
     "żeby dostarczyli / dostarczyły"
    ],
    "SUBJ2": [
-    "żebym dostarczył / dostarczyła (wtedy)",
-    "żebyś dostarczył / dostarczyła (wtedy)",
-    "żeby dostarczył / dostarczyła (wtedy)",
-    "żebyśmy dostarczyli / dostarczyły (wtedy)",
-    "żebyście dostarczyli / dostarczyły (wtedy)",
-    "żeby dostarczyli / dostarczyły (wtedy)"
+    "żebym dostarczył / dostarczyła",
+    "żebyś dostarczył / dostarczyła",
+    "żeby dostarczył / dostarczyła",
+    "żebyśmy dostarczyli / dostarczyły",
+    "żebyście dostarczyli / dostarczyły",
+    "żeby dostarczyli / dostarczyły"
    ]
   },
   "en": {
@@ -410,8 +410,63 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Every day she delivers letters there on foot.",
+     "pl": "Codziennie roznosi tam listy pieszo.",
+     "es": "Cada día lleva cartas a pie al campo.",
+     "fr": "Chaque jour, elle porte les lettres à pied."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "delivers": {
+    "pl": "roznosi",
+    "es": "reparte",
+    "fr": "distribue"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "foot": {
+    "pl": "stopę",
+    "es": "pie",
+    "fr": "pied"
+   },
+   "letters": {
+    "pl": "listy",
+    "es": "cartas",
+    "fr": "lettres"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +489,15 @@
    "were delivering": "en/tts/d33f7df8bf8f.m4a",
    "am delivering": "en/tts/31a6afc6205b.m4a",
    "are delivering": "en/tts/c166fd9079aa.m4a",
-   "is delivering": "en/tts/fe803e12b83e.m4a"
+   "is delivering": "en/tts/fe803e12b83e.m4a",
+   "Every day she delivers letters there on foot.": "en/tts/95803007bebe.m4a",
+   "foot": "en/tts/85ca89221dfa.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "letters": "en/tts/7af1c303e007.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a"
   },
   "es": {
    "entregar": "es/tts/5270ad9898d8.m4a",
@@ -528,7 +591,6 @@
    "avons livré": "fr/tts/43a4d8c04b47.m4a",
    "avez livré": "fr/tts/38e8bbf8bb7b.m4a",
    "ont livré": "fr/tts/b24c0613494c.m4a",
-   "livres": "fr/tts/d6c47e88f033.m4a",
    "livrons": "fr/tts/474f63a6cfea.m4a",
    "livrez": "fr/tts/ca43bee92c0a.m4a",
    "livrent": "fr/tts/1c460b18f63f.m4a",
@@ -566,7 +628,8 @@
    "ayons livré": "fr/tts/5d5a522df364.m4a",
    "ayez livré": "fr/tts/9ca11f59496a.m4a",
    "aient livré": "fr/tts/335bbc56f579.m4a",
-   "livre": "fr/tts/64ad6482b82a.m4a"
+   "livre": "fr/tts/64ad6482b82a.m4a",
+   "livres": "fr/tts/d6c47e88f033.m4a"
   }
  }
 }

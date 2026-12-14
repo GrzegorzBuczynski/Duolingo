@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "naprawiłem / naprawiłam (wcześniej)",
-    "naprawiłeś / naprawiłaś (wcześniej)",
-    "naprawił / naprawiła (wcześniej)",
-    "naprawiliśmy / naprawiłyśmy (wcześniej)",
-    "naprawiliście / naprawiłyście (wcześniej)",
-    "naprawili / naprawiły (wcześniej)"
+    "naprawiłem / naprawiłam",
+    "naprawiłeś / naprawiłaś",
+    "naprawił / naprawiła",
+    "naprawiliśmy / naprawiłyśmy",
+    "naprawiliście / naprawiłyście",
+    "naprawili / naprawiły"
    ],
    "LIT": [
     "naprawiłem / naprawiłam",
@@ -42,12 +42,12 @@
     "naprawili / naprawiły"
    ],
    "PERF": [
-    "naprawiłem / naprawiłam (już)",
-    "naprawiłeś / naprawiłaś (już)",
-    "naprawił / naprawiła (już)",
-    "naprawiliśmy / naprawiłyśmy (już)",
-    "naprawiliście / naprawiłyście (już)",
-    "naprawili / naprawiły (już)"
+    "naprawiłem / naprawiłam",
+    "naprawiłeś / naprawiłaś",
+    "naprawił / naprawiła",
+    "naprawiliśmy / naprawiłyśmy",
+    "naprawiliście / naprawiłyście",
+    "naprawili / naprawiły"
    ],
    "PRES": [
     "naprawiam",
@@ -58,20 +58,20 @@
     "naprawiają"
    ],
    "CONT": [
-    "naprawiam (teraz)",
-    "naprawiasz (teraz)",
-    "naprawia (teraz)",
-    "naprawiamy (teraz)",
-    "naprawiacie (teraz)",
-    "naprawiają (teraz)"
+    "naprawiam",
+    "naprawiasz",
+    "naprawia",
+    "naprawiamy",
+    "naprawiacie",
+    "naprawiają"
    ],
    "NEAR": [
-    "naprawię (zaraz)",
-    "naprawisz (zaraz)",
-    "naprawi (zaraz)",
-    "naprawimy (zaraz)",
-    "naprawicie (zaraz)",
-    "naprawią (zaraz)"
+    "naprawię",
+    "naprawisz",
+    "naprawi",
+    "naprawimy",
+    "naprawicie",
+    "naprawią"
    ],
    "FUT": [
     "naprawię",
@@ -90,12 +90,12 @@
     "naprawiliby / naprawiłyby"
    ],
    "COND2": [
-    "naprawiłbym / naprawiłabym (wtedy)",
-    "naprawiłbyś / naprawiłabyś (wtedy)",
-    "naprawiłby / naprawiłaby (wtedy)",
-    "naprawilibyśmy / naprawiłybyśmy (wtedy)",
-    "naprawilibyście / naprawiłybyście (wtedy)",
-    "naprawiliby / naprawiłyby (wtedy)"
+    "naprawiłbym / naprawiłabym",
+    "naprawiłbyś / naprawiłabyś",
+    "naprawiłby / naprawiłaby",
+    "naprawilibyśmy / naprawiłybyśmy",
+    "naprawilibyście / naprawiłybyście",
+    "naprawiliby / naprawiłyby"
    ],
    "SUBJ": [
     "żebym naprawił / naprawiła",
@@ -106,12 +106,12 @@
     "żeby naprawili / naprawiły"
    ],
    "SUBJ2": [
-    "żebym naprawił / naprawiła (wtedy)",
-    "żebyś naprawił / naprawiła (wtedy)",
-    "żeby naprawił / naprawiła (wtedy)",
-    "żebyśmy naprawili / naprawiły (wtedy)",
-    "żebyście naprawili / naprawiły (wtedy)",
-    "żeby naprawili / naprawiły (wtedy)"
+    "żebym naprawił / naprawiła",
+    "żebyś naprawił / naprawiła",
+    "żeby naprawił / naprawiła",
+    "żebyśmy naprawili / naprawiły",
+    "żebyście naprawili / naprawiły",
+    "żeby naprawili / naprawiły"
    ]
   },
   "en": {
@@ -410,31 +410,133 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "The dentist fixes the small tooth.",
+     "pl": "Dentysta leczy mały ząb.",
+     "es": "El dentista cura el pequeño diente.",
+     "fr": "Le dentiste soigne la petite dent."
+    }
+   ],
+   "CONT": [
+    {
+     "en": "The painter is fixing an old wall behind the kitchen.",
+     "pl": "Malarz naprawia stary mur za kuchnią.",
+     "es": "El pintor repara una pared vieja detrás de la cocina.",
+     "fr": "Le peintre répare un vieux mur derrière la cuisine."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "behind": {
+    "pl": "za",
+    "es": "detrás de",
+    "fr": "derrière"
+   },
+   "dentist": {
+    "pl": "dentysta",
+    "es": "dentista",
+    "fr": "dentiste"
+   },
+   "fixes": {
+    "pl": "leczy",
+    "es": "cura/arregla",
+    "fr": "soigne"
+   },
+   "fixing": {
+    "pl": "fix – naprawia (is fixing)",
+    "es": "fix – reparando (is fixing)",
+    "fr": "fix – réparer (is fixing)"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "kitchen": {
+    "pl": "kuchnia",
+    "es": "cocina",
+    "fr": "cuisine"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "painter": {
+    "pl": "malarz",
+    "es": "pintor",
+    "fr": "peintre"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "tooth": {
+    "pl": "ząb",
+    "es": "diente",
+    "fr": "dent"
+   },
+   "wall": {
+    "pl": "mur",
+    "es": "pared",
+    "fr": "mur"
+   }
+  },
   "es": {},
   "fr": {}
  },
  "audio": {
   "en": {
    "to fix": "en/tts/92a672130a47.m4a",
-   "fixed": "en/tts/2a255227b2b0.m4a",
-   "fix": "en/tts/ec90b1d83d22.m4a",
+   "had fixed": "en/tts/741ed53a0cdb.m4a",
+   "have fixed": "en/tts/3ce35cf4f21e.m4a",
+   "has fixed": "en/tts/aeac5161b9b7.m4a",
    "fixes": "en/tts/231fab7bcbd3.m4a",
    "am going to fix": "en/tts/f018ac695182.m4a",
    "are going to fix": "en/tts/f756ad290760.m4a",
    "is going to fix": "en/tts/923e8f526349.m4a",
    "will fix": "en/tts/d31b5e391fbe.m4a",
    "would fix": "en/tts/4d341bda7f54.m4a",
+   "would have fixed": "en/tts/ea6c7ed4a7e4.m4a",
    "was fixing": "en/tts/e41b132cc3b7.m4a",
    "were fixing": "en/tts/17cd40b162d8.m4a",
    "am fixing": "en/tts/ff929e905772.m4a",
    "are fixing": "en/tts/d6400d7d298b.m4a",
    "is fixing": "en/tts/5587c7547f1c.m4a",
-   "had fixed": "en/tts/741ed53a0cdb.m4a",
-   "have fixed": "en/tts/3ce35cf4f21e.m4a",
-   "has fixed": "en/tts/aeac5161b9b7.m4a",
-   "would have fixed": "en/tts/ea6c7ed4a7e4.m4a"
+   "The dentist fixes the small tooth.": "en/tts/a2282b52c67c.m4a",
+   "The painter is fixing an old wall behind the kitchen.": "en/tts/26c920c13fab.m4a",
+   "fixing": "en/tts/84f8533f4ad8.m4a",
+   "fixed": "en/tts/2a255227b2b0.m4a",
+   "fix": "en/tts/ec90b1d83d22.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "behind": "en/tts/412e11ac3f04.m4a",
+   "dentist": "en/tts/3ee421391708.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "kitchen": "en/tts/a0708424217b.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "painter": "en/tts/4b79ecb53455.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "tooth": "en/tts/fc0328723af1.m4a",
+   "wall": "en/tts/6aa7a9862424.m4a"
   },
   "es": {
    "reparar": "es/tts/4f28c7e7c651.m4a",

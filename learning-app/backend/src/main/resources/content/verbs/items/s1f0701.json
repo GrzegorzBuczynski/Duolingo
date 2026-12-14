@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "użyłem / użyłam (wcześniej)",
-    "użyłeś / użyłaś (wcześniej)",
-    "użył / użyła (wcześniej)",
-    "użyliśmy / użyłyśmy (wcześniej)",
-    "użyliście / użyłyście (wcześniej)",
-    "użyli / użyły (wcześniej)"
+    "użyłem / użyłam",
+    "użyłeś / użyłaś",
+    "użył / użyła",
+    "użyliśmy / użyłyśmy",
+    "użyliście / użyłyście",
+    "użyli / użyły"
    ],
    "LIT": [
     "użyłem / użyłam",
@@ -42,12 +42,12 @@
     "użyli / użyły"
    ],
    "PERF": [
-    "użyłem / użyłam (już)",
-    "użyłeś / użyłaś (już)",
-    "użył / użyła (już)",
-    "użyliśmy / użyłyśmy (już)",
-    "użyliście / użyłyście (już)",
-    "użyli / użyły (już)"
+    "użyłem / użyłam",
+    "użyłeś / użyłaś",
+    "użył / użyła",
+    "użyliśmy / użyłyśmy",
+    "użyliście / użyłyście",
+    "użyli / użyły"
    ],
    "PRES": [
     "używam",
@@ -58,20 +58,20 @@
     "używają"
    ],
    "CONT": [
-    "używam (teraz)",
-    "używasz (teraz)",
-    "używa (teraz)",
-    "używamy (teraz)",
-    "używacie (teraz)",
-    "używają (teraz)"
+    "używam",
+    "używasz",
+    "używa",
+    "używamy",
+    "używacie",
+    "używają"
    ],
    "NEAR": [
-    "użyję (zaraz)",
-    "użyjesz (zaraz)",
-    "użyje (zaraz)",
-    "użyjemy (zaraz)",
-    "użyjecie (zaraz)",
-    "użyją (zaraz)"
+    "użyję",
+    "użyjesz",
+    "użyje",
+    "użyjemy",
+    "użyjecie",
+    "użyją"
    ],
    "FUT": [
     "użyję",
@@ -90,12 +90,12 @@
     "użyliby / użyłyby"
    ],
    "COND2": [
-    "użyłbym / użyłabym (wtedy)",
-    "użyłbyś / użyłabyś (wtedy)",
-    "użyłby / użyłaby (wtedy)",
-    "użylibyśmy / użyłybyśmy (wtedy)",
-    "użylibyście / użyłybyście (wtedy)",
-    "użyliby / użyłyby (wtedy)"
+    "użyłbym / użyłabym",
+    "użyłbyś / użyłabyś",
+    "użyłby / użyłaby",
+    "użylibyśmy / użyłybyśmy",
+    "użylibyście / użyłybyście",
+    "użyliby / użyłyby"
    ],
    "SUBJ": [
     "żebym użył / użyła",
@@ -106,12 +106,12 @@
     "żeby użyli / użyły"
    ],
    "SUBJ2": [
-    "żebym użył / użyła (wtedy)",
-    "żebyś użył / użyła (wtedy)",
-    "żeby użył / użyła (wtedy)",
-    "żebyśmy użyli / użyły (wtedy)",
-    "żebyście użyli / użyły (wtedy)",
-    "żeby użyli / użyły (wtedy)"
+    "żebym użył / użyła",
+    "żebyś użył / użyła",
+    "żeby użył / użyła",
+    "żebyśmy użyli / użyły",
+    "żebyście użyli / użyły",
+    "żeby użyli / użyły"
    ]
   },
   "en": {
@@ -410,10 +410,204 @@
   }
  },
  "examples": {},
- "glossary": {
-  "en": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He used a long stick to knock down the old plaster from the ceiling.",
+     "pl": "Używał długiego kija, żeby strącić stary tynk z sufitu.",
+     "es": "Usaba un palo largo para derribar el viejo yeso del techo.",
+     "fr": "Il utilisait un long bâton pour faire tomber le vieux plâtre du plafond."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "The next day, granddad uses his new drill to fix a bookshelf.",
+     "pl": "Następnego dnia dziadek używa swojej nowej wiertarki, żeby zamontować półkę.",
+     "es": "Al día siguiente, el abuelo fija un estante con su taladro nuevo.",
+     "fr": "Le lendemain, grand-père utilise sa nouvelle perceuse pour fixer une étagère."
+    }
+   ]
+  },
   "es": {},
-  "fr": {}
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Il utilisait un long bâton pour faire tomber le vieux plâtre du plafond.",
+     "pl": "Używał długiego kija, żeby strącić stary tynk z sufitu.",
+     "es": "Usaba un palo largo para derribar el viejo yeso del techo."
+    }
+   ]
+  }
+ },
+ "glossary": {
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "bookshelf": {
+    "pl": "półka",
+    "es": "estante",
+    "fr": "étagère"
+   },
+   "ceiling": {
+    "pl": "sufit",
+    "es": "techo",
+    "fr": "plafond"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "down": {
+    "pl": "w dół",
+    "es": "abajo",
+    "fr": "en bas"
+   },
+   "drill": {
+    "pl": "wiertarka",
+    "es": "taladro",
+    "fr": "perceuse"
+   },
+   "fix": {
+    "pl": "naprawić, zamontować",
+    "es": "fijar, montar",
+    "fr": "fixer, réparer"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "granddad": {
+    "pl": "dziadek",
+    "es": "abuelo",
+    "fr": "grand-père"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "knock": {
+    "pl": "pukanie",
+    "es": "golpes (en la puerta)",
+    "fr": "frapper (à la porte)"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo",
+    "fr": "long"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "plaster": {
+    "pl": "tynk",
+    "es": "yeso",
+    "fr": "plâtre"
+   },
+   "stick": {
+    "pl": "kija",
+    "es": "palo",
+    "fr": "bâton"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "used": {
+    "pl": "użył",
+    "es": "usó",
+    "fr": "employés (had used)"
+   },
+   "uses": {
+    "pl": "używa",
+    "es": "usa, utiliza",
+    "fr": "utilise"
+   }
+  },
+  "es": {},
+  "fr": {
+   "bâton": {
+    "pl": "kij",
+    "es": "palo"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "faire": {
+    "pl": "zrobić",
+    "es": "hacer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo"
+   },
+   "plafond": {
+    "pl": "sufit",
+    "es": "techo"
+   },
+   "plâtre": {
+    "pl": "tynk",
+    "es": "yeso"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "tomber": {
+    "pl": "upaść",
+    "es": "caer"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "utilisait": {
+    "pl": "utiliser – używał",
+    "es": "utiliser – usaba"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +628,29 @@
    "were using": "en/tts/4a2ea0aedd5a.m4a",
    "am using": "en/tts/15a3f170c1e4.m4a",
    "are using": "en/tts/0d3a827a6475.m4a",
-   "is using": "en/tts/db27ffd12a3a.m4a"
+   "is using": "en/tts/db27ffd12a3a.m4a",
+   "He used a long stick to knock down the old plaster from the ceiling.": "en/tts/e6f10471d933.m4a",
+   "The next day, granddad uses his new drill to fix a bookshelf.": "en/tts/2362c310e4c8.m4a",
+   "bookshelf": "en/tts/f6c9172cf126.m4a",
+   "ceiling": "en/tts/c37983202a4a.m4a",
+   "drill": "en/tts/2708fca3a10b.m4a",
+   "fix": "en/tts/ec90b1d83d22.m4a",
+   "knock": "en/tts/580475f007f0.m4a",
+   "plaster": "en/tts/24e1a2125bac.m4a",
+   "stick": "en/tts/28edcd8c26ab.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "down": "en/tts/224fad890167.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "granddad": "en/tts/c05f63a0948a.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "long": "en/tts/8a02dc5627fa.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a"
   },
   "es": {
    "utilizar": "es/tts/2d2745379018.m4a",
@@ -566,7 +782,20 @@
    "ait utilisé": "fr/tts/96e16fd2abb5.m4a",
    "ayons utilisé": "fr/tts/36c08066a6d2.m4a",
    "ayez utilisé": "fr/tts/b367e80d095e.m4a",
-   "aient utilisé": "fr/tts/71a5464873d7.m4a"
+   "aient utilisé": "fr/tts/71a5464873d7.m4a",
+   "Il utilisait un long bâton pour faire tomber le vieux plâtre du plafond.": "fr/tts/f78a9817869e.m4a",
+   "bâton": "fr/tts/4f7ce6b13d2e.m4a",
+   "plafond": "fr/tts/a90129928bf7.m4a",
+   "plâtre": "fr/tts/ee39358b39b4.m4a",
+   "tomber": "fr/tts/f1784c69b99d.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "long": "fr/tts/e979963881df.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a"
   }
  }
 }

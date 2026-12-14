@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dostałem / dostałam (wcześniej)",
-    "dostałeś / dostałaś (wcześniej)",
-    "dostał / dostała (wcześniej)",
-    "dostaliśmy / dostałyśmy (wcześniej)",
-    "dostaliście / dostałyście (wcześniej)",
-    "dostali / dostały (wcześniej)"
+    "dostałem / dostałam",
+    "dostałeś / dostałaś",
+    "dostał / dostała",
+    "dostaliśmy / dostałyśmy",
+    "dostaliście / dostałyście",
+    "dostali / dostały"
    ],
    "LIT": [
     "dostałem / dostałam",
@@ -42,12 +42,12 @@
     "dostali / dostały"
    ],
    "PERF": [
-    "dostałem / dostałam (już)",
-    "dostałeś / dostałaś (już)",
-    "dostał / dostała (już)",
-    "dostaliśmy / dostałyśmy (już)",
-    "dostaliście / dostałyście (już)",
-    "dostali / dostały (już)"
+    "dostałem / dostałam",
+    "dostałeś / dostałaś",
+    "dostał / dostała",
+    "dostaliśmy / dostałyśmy",
+    "dostaliście / dostałyście",
+    "dostali / dostały"
    ],
    "PRES": [
     "dostaję",
@@ -58,20 +58,20 @@
     "dostają"
    ],
    "CONT": [
-    "dostaję (teraz)",
-    "dostajesz (teraz)",
-    "dostaje (teraz)",
-    "dostajemy (teraz)",
-    "dostajecie (teraz)",
-    "dostają (teraz)"
+    "dostaję",
+    "dostajesz",
+    "dostaje",
+    "dostajemy",
+    "dostajecie",
+    "dostają"
    ],
    "NEAR": [
-    "dostanę (zaraz)",
-    "dostaniesz (zaraz)",
-    "dostanie (zaraz)",
-    "dostaniemy (zaraz)",
-    "dostaniecie (zaraz)",
-    "dostaną (zaraz)"
+    "dostanę",
+    "dostaniesz",
+    "dostanie",
+    "dostaniemy",
+    "dostaniecie",
+    "dostaną"
    ],
    "FUT": [
     "dostanę",
@@ -90,12 +90,12 @@
     "dostaliby / dostałyby"
    ],
    "COND2": [
-    "dostałbym / dostałabym (wtedy)",
-    "dostałbyś / dostałabyś (wtedy)",
-    "dostałby / dostałaby (wtedy)",
-    "dostalibyśmy / dostałybyśmy (wtedy)",
-    "dostalibyście / dostałybyście (wtedy)",
-    "dostaliby / dostałyby (wtedy)"
+    "dostałbym / dostałabym",
+    "dostałbyś / dostałabyś",
+    "dostałby / dostałaby",
+    "dostalibyśmy / dostałybyśmy",
+    "dostalibyście / dostałybyście",
+    "dostaliby / dostałyby"
    ],
    "SUBJ": [
     "żebym dostał / dostała",
@@ -106,12 +106,12 @@
     "żeby dostali / dostały"
    ],
    "SUBJ2": [
-    "żebym dostał / dostała (wtedy)",
-    "żebyś dostał / dostała (wtedy)",
-    "żeby dostał / dostała (wtedy)",
-    "żebyśmy dostali / dostały (wtedy)",
-    "żebyście dostali / dostały (wtedy)",
-    "żeby dostali / dostały (wtedy)"
+    "żebym dostał / dostała",
+    "żebyś dostał / dostała",
+    "żeby dostał / dostała",
+    "żebyśmy dostali / dostały",
+    "żebyście dostali / dostały",
+    "żeby dostali / dostały"
    ]
   },
   "en": {
@@ -410,10 +410,295 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "Leo quería el papel principal, pero su amigo Max lo consiguió en su lugar.",
+     "pl": "Leo chciał główną rolę, ale jego kolega Max dostał ją zamiast niego.",
+     "fr": "Leo voulait le rôle principal, mais son ami Max l'a obtenu à sa place."
+    },
+    {
+     "es": "Con el tiempo, consiguieron la aceptación de los vecinos más conservadores.",
+     "pl": "Z czasem zdobyli akceptację najbardziej konserwatywnych sąsiadów.",
+     "fr": "Avec le temps, ils ont obtenu l'acceptation des voisins les plus conservateurs."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Ella consigue una carta con un billete.",
+     "pl": "Dostaje list z biletem.",
+     "fr": "Elle obtient une lettre avec un billet."
+    }
+   ],
+   "COND": [
+    {
+     "es": "Añadió que, si elegía un oficio con motivación, sin duda lo conseguiría.",
+     "pl": "Dodał, że jeśli z zapałem wybierze zawód, to na pewno jej się uda.",
+     "fr": "Il ajouta que, si elle choisissait un métier avec motivation, elle réussirait certainement."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Leo voulait le rôle principal, mais son ami Max l'a obtenu à sa place.",
+     "pl": "Leo chciał główną rolę, ale jego kolega Max dostał ją zamiast niego.",
+     "es": "Leo quería el papel principal, pero su amigo Max lo consiguió en su lugar."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle obtient une lettre avec un billet.",
+     "pl": "Dostaje list z biletem.",
+     "es": "Ella consigue una carta con un billete."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "aceptación": {
+    "pl": "akceptacja",
+    "fr": "acceptation"
+   },
+   "amigo": {
+    "pl": "przyjaciel",
+    "fr": "ami"
+   },
+   "añadió": {
+    "pl": "dodał",
+    "fr": "ajouta"
+   },
+   "billete": {
+    "pl": "bilet",
+    "fr": "billet"
+   },
+   "carta": {
+    "pl": "list",
+    "fr": "lettre"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "conseguiría": {
+    "pl": "uda jej się",
+    "fr": "réussirait"
+   },
+   "conservadores": {
+    "pl": "konserwatywni",
+    "fr": "conservateurs"
+   },
+   "consigue": {
+    "pl": "dostaje",
+    "fr": "obtient"
+   },
+   "consiguieron": {
+    "pl": "zdobyli",
+    "fr": "ont obtenu"
+   },
+   "consiguió": {
+    "pl": "zyskała",
+    "fr": "a obtenu"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "duda": {
+    "pl": "wątpi",
+    "fr": "doute"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "elegía": {
+    "pl": "wybierze (wybierała)",
+    "fr": "choisissait"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "fr": "Leo (prénom)"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "lugar": {
+    "pl": "miejsce",
+    "fr": "endroit"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "fr": "Max (prénom)"
+   },
+   "motivación": {
+    "pl": "motywacja",
+    "fr": "motivation"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "oficio": {
+    "pl": "zawód",
+    "fr": "métier"
+   },
+   "papel": {
+    "pl": "papier",
+    "fr": "papier"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "principal": {
+    "pl": "główny",
+    "fr": "principal"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "quería": {
+    "pl": "chciał",
+    "fr": "voulait"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tiempo": {
+    "pl": "czas",
+    "fr": "temps"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "vecinos": {
+    "pl": "sąsiedzi",
+    "fr": "voisins"
+   }
+  },
+  "fr": {
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "billet": {
+    "pl": "bilet",
+    "es": "billete"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "l'a": {
+    "pl": "ją (zaimek + avoir)",
+    "es": "la (pronombre + avoir)"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "es": "Leo (nombre)"
+   },
+   "lettre": {
+    "pl": "list",
+    "es": "carta"
+   },
+   "mais": {
+    "pl": "ale",
+    "es": "pero"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "es": "Max (nombre)"
+   },
+   "obtenu": {
+    "pl": "uzyskała",
+    "es": "conseguido (obtenir)"
+   },
+   "obtient": {
+    "pl": "dostaje",
+    "es": "consigue (obtenir)"
+   },
+   "place": {
+    "pl": "plac",
+    "es": "plaza"
+   },
+   "principal": {
+    "pl": "główny",
+    "es": "principal"
+   },
+   "rôle": {
+    "pl": "rola",
+    "es": "papel"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "voulait": {
+    "pl": "chciał",
+    "es": "quería"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -483,7 +768,6 @@
    "conseguiremos": "es/tts/c3cec05e0d2c.m4a",
    "conseguiréis": "es/tts/8be7b505f6b0.m4a",
    "conseguirán": "es/tts/81e2e1b10ca5.m4a",
-   "conseguiría": "es/tts/90d69dbbcf08.m4a",
    "conseguirías": "es/tts/f5792a8e14a1.m4a",
    "conseguiríamos": "es/tts/a77af1a68c99.m4a",
    "conseguiríais": "es/tts/cf75fff736f5.m4a",
@@ -502,7 +786,46 @@
    "consiguieras": "es/tts/4027f19a1a42.m4a",
    "consiguiéramos": "es/tts/d4ab8e3da266.m4a",
    "consiguierais": "es/tts/e6d0f1579791.m4a",
-   "consiguieran": "es/tts/8e454a4adde7.m4a"
+   "consiguieran": "es/tts/8e454a4adde7.m4a",
+   "Leo quería el papel principal, pero su amigo Max lo consiguió en su lugar.": "es/tts/2ebf6c39c55d.m4a",
+   "Con el tiempo, consiguieron la aceptación de los vecinos más conservadores.": "es/tts/37d70a3716da.m4a",
+   "Ella consigue una carta con un billete.": "es/tts/f65302535584.m4a",
+   "aceptación": "es/tts/76d927dce8fd.m4a",
+   "conservadores": "es/tts/8e2dd695aa70.m4a",
+   "max": "es/tts/dcf58e2fff3a.m4a",
+   "conseguiría": "es/tts/90d69dbbcf08.m4a",
+   "Añadió que, si elegía un oficio con motivación, sin duda lo conseguiría.": "es/tts/ffe1816a86f2.m4a",
+   "amigo": "es/tts/b9b30cb37992.m4a",
+   "añadió": "es/tts/cb2e44e00cdb.m4a",
+   "billete": "es/tts/1e3c609c5ed5.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "duda": "es/tts/08779e58c726.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "elegía": "es/tts/ea9a8181dc11.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "leo": "es/tts/95f513003952.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "lugar": "es/tts/add788c2f982.m4a",
+   "motivación": "es/tts/783b9c67cdd9.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "oficio": "es/tts/d8737e893072.m4a",
+   "papel": "es/tts/7f70e3517829.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "principal": "es/tts/9278e1079658.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "quería": "es/tts/419192c4f40e.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tiempo": "es/tts/41faa9cf8bd1.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vecinos": "es/tts/b915bf60c3f5.m4a"
   },
   "fr": {
    "obtenir": "fr/tts/a0291af521f2.m4a",
@@ -567,7 +890,29 @@
    "ait obtenu": "fr/tts/d7c41106b81f.m4a",
    "ayons obtenu": "fr/tts/a06a1b7ee70b.m4a",
    "ayez obtenu": "fr/tts/a8b37e1879d1.m4a",
-   "aient obtenu": "fr/tts/cc45dbc3c53c.m4a"
+   "aient obtenu": "fr/tts/cc45dbc3c53c.m4a",
+   "Leo voulait le rôle principal, mais son ami Max l'a obtenu à sa place.": "fr/tts/bf7ee263485d.m4a",
+   "Elle obtient une lettre avec un billet.": "fr/tts/5ee6d744c2d4.m4a",
+   "max": "fr/tts/5520fb43bc83.m4a",
+   "obtenu": "fr/tts/ba1153c7924f.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "billet": "fr/tts/8d95fcc3cddb.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leo": "fr/tts/eaaac72ea2ec.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "mais": "fr/tts/ed007a8efd2a.m4a",
+   "place": "fr/tts/385e4a51c2b3.m4a",
+   "principal": "fr/tts/d395a314d88b.m4a",
+   "rôle": "fr/tts/089e69bc877b.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "voulait": "fr/tts/332d634425d4.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

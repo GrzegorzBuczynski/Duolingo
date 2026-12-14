@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "ruszyłem / ruszyłam się (wcześniej)",
-    "ruszyłeś / ruszyłaś się (wcześniej)",
-    "ruszył / ruszyła się (wcześniej)",
-    "ruszyliśmy / ruszyłyśmy się (wcześniej)",
-    "ruszyliście / ruszyłyście się (wcześniej)",
-    "ruszyli / ruszyły się (wcześniej)"
+    "ruszyłem / ruszyłam się",
+    "ruszyłeś / ruszyłaś się",
+    "ruszył / ruszyła się",
+    "ruszyliśmy / ruszyłyśmy się",
+    "ruszyliście / ruszyłyście się",
+    "ruszyli / ruszyły się"
    ],
    "LIT": [
     "ruszyłem / ruszyłam się",
@@ -42,12 +42,12 @@
     "ruszyli / ruszyły się"
    ],
    "PERF": [
-    "ruszyłem / ruszyłam się (już)",
-    "ruszyłeś / ruszyłaś się (już)",
-    "ruszył / ruszyła się (już)",
-    "ruszyliśmy / ruszyłyśmy się (już)",
-    "ruszyliście / ruszyłyście się (już)",
-    "ruszyli / ruszyły się (już)"
+    "ruszyłem / ruszyłam się",
+    "ruszyłeś / ruszyłaś się",
+    "ruszył / ruszyła się",
+    "ruszyliśmy / ruszyłyśmy się",
+    "ruszyliście / ruszyłyście się",
+    "ruszyli / ruszyły się"
    ],
    "PRES": [
     "ruszam się",
@@ -58,20 +58,20 @@
     "ruszają się"
    ],
    "CONT": [
-    "ruszam się (teraz)",
-    "ruszasz się (teraz)",
-    "rusza się (teraz)",
-    "ruszamy się (teraz)",
-    "ruszacie się (teraz)",
-    "ruszają się (teraz)"
+    "ruszam się",
+    "ruszasz się",
+    "rusza się",
+    "ruszamy się",
+    "ruszacie się",
+    "ruszają się"
    ],
    "NEAR": [
-    "ruszę się (zaraz)",
-    "ruszysz się (zaraz)",
-    "ruszy się (zaraz)",
-    "ruszymy się (zaraz)",
-    "ruszycie się (zaraz)",
-    "ruszą się (zaraz)"
+    "ruszę się",
+    "ruszysz się",
+    "ruszy się",
+    "ruszymy się",
+    "ruszycie się",
+    "ruszą się"
    ],
    "FUT": [
     "ruszę się",
@@ -90,12 +90,12 @@
     "ruszyliby / ruszyłyby się"
    ],
    "COND2": [
-    "ruszyłbym / ruszyłabym się (wtedy)",
-    "ruszyłbyś / ruszyłabyś się (wtedy)",
-    "ruszyłby / ruszyłaby się (wtedy)",
-    "ruszylibyśmy / ruszyłybyśmy się (wtedy)",
-    "ruszylibyście / ruszyłybyście się (wtedy)",
-    "ruszyliby / ruszyłyby się (wtedy)"
+    "ruszyłbym / ruszyłabym się",
+    "ruszyłbyś / ruszyłabyś się",
+    "ruszyłby / ruszyłaby się",
+    "ruszylibyśmy / ruszyłybyśmy się",
+    "ruszylibyście / ruszyłybyście się",
+    "ruszyliby / ruszyłyby się"
    ],
    "SUBJ": [
     "żebym się ruszył / ruszyła",
@@ -106,12 +106,12 @@
     "żeby się ruszyli / ruszyły"
    ],
    "SUBJ2": [
-    "żebym się ruszył / ruszyła (wtedy)",
-    "żebyś się ruszył / ruszyła (wtedy)",
-    "żeby się ruszył / ruszyła (wtedy)",
-    "żebyśmy się ruszyli / ruszyły (wtedy)",
-    "żebyście się ruszyli / ruszyły (wtedy)",
-    "żeby się ruszyli / ruszyły (wtedy)"
+    "żebym się ruszył / ruszyła",
+    "żebyś się ruszył / ruszyła",
+    "żeby się ruszył / ruszyła",
+    "żebyśmy się ruszyli / ruszyły",
+    "żebyście się ruszyli / ruszyły",
+    "żeby się ruszyli / ruszyły"
    ]
   },
   "en": {
@@ -410,8 +410,427 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Zoe had felt depressed since she had moved to a small flat on Maple Avenue.",
+     "pl": "Zoe czuła się przygnębiona, odkąd przeprowadziła się do małego mieszkania na Maple Avenue.",
+     "es": "Zoe estaba deprimida desde su mudanza a un piso pequeño en la Avenida del Arce.",
+     "fr": "Zoe se sentait déprimée depuis qu'elle avait emménagé dans un petit appartement avenue des Érables."
+    }
+   ],
+   "PERF": [
+    {
+     "en": "Carmen has just moved into the apartment that she had rented last month.",
+     "pl": "Carmen właśnie wprowadziła się do mieszkania, które wynajęła w zeszłym miesiącu.",
+     "es": "Carmen se acaba de mudar al apartamento que había alquilado el mes pasado.",
+     "fr": "Carmen vient d'emménager dans l'appartement qu'elle avait loué le mois dernier."
+    }
+   ],
+   "IMPF": [
+    {
+     "en": "An hour later, he was moving on the water like a real professional.",
+     "pl": "Godzinę później płynął po wodzie jak prawdziwy profesjonalista.",
+     "es": "Una hora después, avanzaba sobre el agua como un verdadero profesional.",
+     "fr": "Une heure plus tard, il avançait sur l'eau comme un vrai professionnel."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "Zoé moved into a small apartment near a big oak.",
+     "pl": "Zoé przeprowadziła się do małego mieszkania przy dużym dębie.",
+     "es": "Zoé se mudó a un pequeño apartamento junto a un gran roble.",
+     "fr": "Zoé a déménagé dans un petit appartement près d'un grand chêne."
+    },
+    {
+     "en": "Zosia moved to a small house next to Adam's garden.",
+     "pl": "Zosia przeprowadziła się do małego domu obok ogrodu Adama.",
+     "es": "Zosia se mudó a una casa pequeña al lado del jardín de Adam.",
+     "fr": "Zosia a déménagé dans une petite maison à côté du jardin d'Adam."
+    },
+    {
+     "en": "Grace moved into a small flat with a big balcony last spring.",
+     "pl": "Grace przeprowadziła się do małego mieszkania z dużym balkonem wiosną ubiegłego roku.",
+     "es": "La primavera pasada, Grace se mudó a un piso pequeño con un balcón grande.",
+     "fr": "Grace a emménagé dans un petit appartement avec un grand balcon le printemps dernier."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Nina moves into a small flat on the fifth floor.",
+     "pl": "Nina wprowadza się do małego mieszkania na piątym piętrze.",
+     "es": "Nina se muda a un piso pequeño en el quinto piso.",
+     "fr": "Nina emménage dans un petit appartement au cinquième étage."
+    },
+    {
+     "en": "Karim moves into a new apartment with a small car park.",
+     "pl": "Karim wprowadza się do nowego mieszkania z małym parkingiem.",
+     "es": "Karim se muda a un nuevo apartamento con un pequeño aparcamiento.",
+     "fr": "Karim emménage dans un nouvel appartement avec un petit parking."
+    },
+    {
+     "en": "The creature moves slowly and Sophie trembles under her blanket.",
+     "pl": "Stworzenie porusza się powoli, a Sophie drży pod kołdrą.",
+     "es": "La criatura avanza despacio y Sophie tiembla bajo su manta.",
+     "fr": "La créature avance lentement et Sophie tremble sous sa couverture."
+    }
+   ],
+   "NEAR": [
+    {
+     "en": "Léo is going to move to Belgium next month.",
+     "pl": "Léo zamierza wyprowadzić się do Belgii w przyszłym miesiącu.",
+     "es": "Léo va a mudarse a Bélgica el mes que viene.",
+     "fr": "Léo va déménager en Belgique le mois prochain."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "adam's": {
+    "pl": "Adama",
+    "es": "de Adam (posesivo)",
+    "fr": "d'Adam (génitif possessif)"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "apartment": {
+    "pl": "mieszkanie",
+    "es": "apartamento",
+    "fr": "appartement"
+   },
+   "avenue": {
+    "pl": "aleja",
+    "es": "avenida",
+    "fr": "avenue"
+   },
+   "balcony": {
+    "pl": "balkon",
+    "es": "balcón",
+    "fr": "balcon"
+   },
+   "belgium": {
+    "pl": "Belgia (kraj)",
+    "es": "Bélgica (país)",
+    "fr": "la Belgique (pays)"
+   },
+   "big": {
+    "pl": "duży",
+    "es": "grande",
+    "fr": "grand"
+   },
+   "blanket": {
+    "pl": "koc",
+    "es": "manta",
+    "fr": "couverture"
+   },
+   "car": {
+    "pl": "samochód",
+    "es": "coche",
+    "fr": "voiture"
+   },
+   "carmen": {
+    "pl": "Carmen (imię)",
+    "es": "Carmen (nombre)",
+    "fr": "Carmen (prénom)"
+   },
+   "creature": {
+    "pl": "stworzenie",
+    "es": "criatura",
+    "fr": "créature"
+   },
+   "depressed": {
+    "pl": "przygnębiona",
+    "es": "deprimida",
+    "fr": "déprimée"
+   },
+   "felt": {
+    "pl": "poczuł",
+    "es": "sintió",
+    "fr": "se sentait"
+   },
+   "fifth": {
+    "pl": "piąte",
+    "es": "quinto",
+    "fr": "cinquième"
+   },
+   "flat": {
+    "pl": "mieszkanie",
+    "es": "piso",
+    "fr": "appartement"
+   },
+   "floor": {
+    "pl": "piętro",
+    "es": "piso",
+    "fr": "étage"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "grace": {
+    "pl": "Grace (imię)",
+    "es": "Grace (nombre)",
+    "fr": "Grace (prénom)"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "has": {
+    "pl": "ma",
+    "es": "tiene",
+    "fr": "a"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "hour": {
+    "pl": "godzina",
+    "es": "hora",
+    "fr": "heure"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "into": {
+    "pl": "do",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "just": {
+    "pl": "właśnie",
+    "es": "simplemente",
+    "fr": "simplement"
+   },
+   "karim": {
+    "pl": "Karim (imię)",
+    "es": "Karim (nombre)",
+    "fr": "Karim (prénom)"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "later": {
+    "pl": "później",
+    "es": "más tarde",
+    "fr": "plus tard"
+   },
+   "like": {
+    "pl": "jak",
+    "es": "como",
+    "fr": "comme"
+   },
+   "léo": {
+    "pl": "Léo (imię)",
+    "es": "Léo (nombre)",
+    "fr": "Léo (prénom)"
+   },
+   "maple": {
+    "pl": "Maple (w nazwie ulicy)",
+    "es": "Maple (en nombre de calle)",
+    "fr": "Maple (nom de rue)"
+   },
+   "month": {
+    "pl": "miesiąc",
+    "es": "mes",
+    "fr": "mois"
+   },
+   "move": {
+    "pl": "przeprowadzić się (się)",
+    "es": "mudarse",
+    "fr": "déménager"
+   },
+   "moved": {
+    "pl": "przeprowadziła się",
+    "es": "se mudó",
+    "fr": "emménager"
+   },
+   "moves": {
+    "pl": "porusza się",
+    "es": "se muda",
+    "fr": "se déplace / avance"
+   },
+   "moving": {
+    "pl": "poruszający się",
+    "es": "moviéndose / merodeando",
+    "fr": "se déplaçant"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "nina": {
+    "pl": "Nina (imię)",
+    "es": "Nina (nombre)",
+    "fr": "Nina (prénom)"
+   },
+   "oak": {
+    "pl": "dąb",
+    "es": "roble",
+    "fr": "chêne"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "park": {
+    "pl": "park",
+    "es": "parque",
+    "fr": "parc"
+   },
+   "professional": {
+    "pl": "profesjonalny",
+    "es": "profesional",
+    "fr": "professionnel"
+   },
+   "real": {
+    "pl": "prawdziwy",
+    "es": "verdadero",
+    "fr": "vrai"
+   },
+   "rented": {
+    "pl": "wynajęli",
+    "es": "alquiló",
+    "fr": "louèrent"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "since": {
+    "pl": "od",
+    "es": "desde",
+    "fr": "depuis"
+   },
+   "slowly": {
+    "pl": "powoli",
+    "es": "lentamente",
+    "fr": "lentement"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "sophie": {
+    "pl": "Sophie (imię)",
+    "es": "Sophie (nombre)",
+    "fr": "Sophie (prénom)"
+   },
+   "spring": {
+    "pl": "wiosna",
+    "es": "primavera",
+    "fr": "printemps"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "trembles": {
+    "pl": "drży",
+    "es": "tiembla",
+    "fr": "tremble"
+   },
+   "under": {
+    "pl": "pod",
+    "es": "bajo",
+    "fr": "sous"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "water": {
+    "pl": "woda",
+    "es": "agua",
+    "fr": "eau"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "zoe": {
+    "pl": "Zoe (imię)",
+    "es": "Zoe (nombre)",
+    "fr": "Zoe (prénom)"
+   },
+   "zosia": {
+    "pl": "Zosia (imię)",
+    "es": "Zosia (nombre)",
+    "fr": "Zosia (prénom)"
+   },
+   "zoé": {
+    "pl": "Zoé (imię)",
+    "es": "Zoé (nombre)",
+    "fr": "Zoé (prénom)"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,10 +853,84 @@
    "were moving": "en/tts/21f549929474.m4a",
    "am moving": "en/tts/786dca596feb.m4a",
    "are moving": "en/tts/559fff587c30.m4a",
-   "is moving": "en/tts/3d2ba5bb0c38.m4a"
+   "is moving": "en/tts/3d2ba5bb0c38.m4a",
+   "Zoe had felt depressed since she had moved to a small flat on Maple Avenue.": "en/tts/c487712ad083.m4a",
+   "Carmen has just moved into the apartment that she had rented last month.": "en/tts/fc0ff231e6aa.m4a",
+   "An hour later, he was moving on the water like a real professional.": "en/tts/bbe42a55ef57.m4a",
+   "Zoé moved into a small apartment near a big oak.": "en/tts/e769afb5cf6e.m4a",
+   "Zosia moved to a small house next to Adam's garden.": "en/tts/50aa461c78e4.m4a",
+   "Grace moved into a small flat with a big balcony last spring.": "en/tts/fad6e76479b4.m4a",
+   "Nina moves into a small flat on the fifth floor.": "en/tts/5c87e3348da9.m4a",
+   "Karim moves into a new apartment with a small car park.": "en/tts/b3670fed3dec.m4a",
+   "The creature moves slowly and Sophie trembles under her blanket.": "en/tts/5ec01f659b64.m4a",
+   "Léo is going to move to Belgium next month.": "en/tts/c99149591f79.m4a",
+   "adam's": "en/tts/821ff7f94454.m4a",
+   "avenue": "en/tts/7c43a0d0705d.m4a",
+   "belgium": "en/tts/ccaa98d407ed.m4a",
+   "blanket": "en/tts/cd253d0925a0.m4a",
+   "carmen": "en/tts/f608791f64b7.m4a",
+   "creature": "en/tts/81115c42d76f.m4a",
+   "depressed": "en/tts/a57f6b9129ec.m4a",
+   "fifth": "en/tts/5d1c180ed20e.m4a",
+   "grace": "en/tts/25d3254b145d.m4a",
+   "just": "en/tts/9ea11cc65032.m4a",
+   "moving": "en/tts/211d431a509f.m4a",
+   "oak": "en/tts/f22acad3285e.m4a",
+   "professional": "en/tts/823972206fa3.m4a",
+   "rented": "en/tts/4d113af3b4d2.m4a",
+   "trembles": "en/tts/326f81015946.m4a",
+   "zoé": "en/tts/fbabd7648388.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "apartment": "en/tts/9df9ba5881d6.m4a",
+   "balcony": "en/tts/c57aa20e3592.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "car": "en/tts/1bd9e9d89354.m4a",
+   "felt": "en/tts/365c5fde9977.m4a",
+   "flat": "en/tts/9bcd2310b5bf.m4a",
+   "floor": "en/tts/482924144a10.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "has": "en/tts/16d721f3adc9.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "hour": "en/tts/d2cfa2062e8b.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "into": "en/tts/cf3135c4d4c8.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "karim": "en/tts/4392e0235327.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "later": "en/tts/7741bd1098d2.m4a",
+   "like": "en/tts/5d1abfa968c9.m4a",
+   "léo": "en/tts/371b8a82772b.m4a",
+   "maple": "en/tts/c4b4a8848a3b.m4a",
+   "month": "en/tts/9ed7d9091ba2.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "nina": "en/tts/bfed6131049b.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "park": "en/tts/731e0554ded5.m4a",
+   "real": "en/tts/337c68d836dc.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "since": "en/tts/2feda04d6fc3.m4a",
+   "slowly": "en/tts/958c8f9a043c.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "sophie": "en/tts/957d70d7a16b.m4a",
+   "spring": "en/tts/8583452f037b.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "under": "en/tts/3fd998778109.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "water": "en/tts/7508ef12b723.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "zoe": "en/tts/08de6f6194cc.m4a",
+   "zosia": "en/tts/3912a4b42119.m4a"
   },
   "es": {
-   "mover": "es/tts/8df73efc70b2.m4a",
    "había movido": "es/tts/2cfd6652a8af.m4a",
    "habías movido": "es/tts/faa7858c2a1d.m4a",
    "habíamos movido": "es/tts/286a61c7870a.m4a",
@@ -503,7 +996,8 @@
    "movieras": "es/tts/00c76daa6ffe.m4a",
    "moviéramos": "es/tts/5ce2db8d3785.m4a",
    "movierais": "es/tts/13adb2501bd8.m4a",
-   "movieran": "es/tts/f9e675214a53.m4a"
+   "movieran": "es/tts/f9e675214a53.m4a",
+   "mover": "es/tts/8df73efc70b2.m4a"
   },
   "fr": {
    "bouger": "fr/tts/35f4d730e172.m4a",

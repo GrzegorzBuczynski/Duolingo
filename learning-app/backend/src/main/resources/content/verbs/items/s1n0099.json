@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "rozwinąłem / rozwinęłam (wcześniej)",
-    "rozwinąłeś / rozwinęłaś (wcześniej)",
-    "rozwinął / rozwinęła (wcześniej)",
-    "rozwinęliśmy / rozwinęłyśmy (wcześniej)",
-    "rozwinęliście / rozwinęłyście (wcześniej)",
-    "rozwinęli / rozwinęły (wcześniej)"
+    "rozwinąłem / rozwinęłam",
+    "rozwinąłeś / rozwinęłaś",
+    "rozwinął / rozwinęła",
+    "rozwinęliśmy / rozwinęłyśmy",
+    "rozwinęliście / rozwinęłyście",
+    "rozwinęli / rozwinęły"
    ],
    "LIT": [
     "rozwinąłem / rozwinęłam",
@@ -42,12 +42,12 @@
     "rozwinęli / rozwinęły"
    ],
    "PERF": [
-    "rozwinąłem / rozwinęłam (już)",
-    "rozwinąłeś / rozwinęłaś (już)",
-    "rozwinął / rozwinęła (już)",
-    "rozwinęliśmy / rozwinęłyśmy (już)",
-    "rozwinęliście / rozwinęłyście (już)",
-    "rozwinęli / rozwinęły (już)"
+    "rozwinąłem / rozwinęłam",
+    "rozwinąłeś / rozwinęłaś",
+    "rozwinął / rozwinęła",
+    "rozwinęliśmy / rozwinęłyśmy",
+    "rozwinęliście / rozwinęłyście",
+    "rozwinęli / rozwinęły"
    ],
    "PRES": [
     "rozwijam",
@@ -58,20 +58,20 @@
     "rozwijają"
    ],
    "CONT": [
-    "rozwijam (teraz)",
-    "rozwijasz (teraz)",
-    "rozwija (teraz)",
-    "rozwijamy (teraz)",
-    "rozwijacie (teraz)",
-    "rozwijają (teraz)"
+    "rozwijam",
+    "rozwijasz",
+    "rozwija",
+    "rozwijamy",
+    "rozwijacie",
+    "rozwijają"
    ],
    "NEAR": [
-    "rozwinę (zaraz)",
-    "rozwiniesz (zaraz)",
-    "rozwinie (zaraz)",
-    "rozwiniemy (zaraz)",
-    "rozwiniecie (zaraz)",
-    "rozwiną (zaraz)"
+    "rozwinę",
+    "rozwiniesz",
+    "rozwinie",
+    "rozwiniemy",
+    "rozwiniecie",
+    "rozwiną"
    ],
    "FUT": [
     "rozwinę",
@@ -90,12 +90,12 @@
     "rozwinęliby / rozwinęłyby"
    ],
    "COND2": [
-    "rozwinąłbym / rozwinęłabym (wtedy)",
-    "rozwinąłbyś / rozwinęłabyś (wtedy)",
-    "rozwinąłby / rozwinęłaby (wtedy)",
-    "rozwinęlibyśmy / rozwinęłybyśmy (wtedy)",
-    "rozwinęlibyście / rozwinęłybyście (wtedy)",
-    "rozwinęliby / rozwinęłyby (wtedy)"
+    "rozwinąłbym / rozwinęłabym",
+    "rozwinąłbyś / rozwinęłabyś",
+    "rozwinąłby / rozwinęłaby",
+    "rozwinęlibyśmy / rozwinęłybyśmy",
+    "rozwinęlibyście / rozwinęłybyście",
+    "rozwinęliby / rozwinęłyby"
    ],
    "SUBJ": [
     "żebym rozwinął / rozwinęła",
@@ -106,12 +106,12 @@
     "żeby rozwinęli / rozwinęły"
    ],
    "SUBJ2": [
-    "żebym rozwinął / rozwinęła (wtedy)",
-    "żebyś rozwinął / rozwinęła (wtedy)",
-    "żeby rozwinął / rozwinęła (wtedy)",
-    "żebyśmy rozwinęli / rozwinęły (wtedy)",
-    "żebyście rozwinęli / rozwinęły (wtedy)",
-    "żeby rozwinęli / rozwinęły (wtedy)"
+    "żebym rozwinął / rozwinęła",
+    "żebyś rozwinął / rozwinęła",
+    "żeby rozwinął / rozwinęła",
+    "żebyśmy rozwinęli / rozwinęły",
+    "żebyście rozwinęli / rozwinęły",
+    "żeby rozwinęli / rozwinęły"
    ]
   },
   "en": {
@@ -410,8 +410,68 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "The photographer from my neighborhood developed the images for me.",
+     "pl": "Fotograf z okolicy wywołał dla mnie zdjęcia.",
+     "es": "El fotógrafo del barrio reveló las imágenes para mí.",
+     "fr": "Le photographe du quartier a développé les images pour moi."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "developed": {
+    "pl": "rozwinęła",
+    "es": "desarrolló",
+    "fr": "elle a développé"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "images": {
+    "pl": "obrazy, zdjęcia",
+    "es": "imágenes",
+    "fr": "images, photos"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "neighborhood": {
+    "pl": "osiedle, okolica",
+    "es": "barrio",
+    "fr": "quartier"
+   },
+   "photographer": {
+    "pl": "fotograf",
+    "es": "fotógrafo",
+    "fr": "photographe"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +494,16 @@
    "were developing": "en/tts/f64bc14a32a1.m4a",
    "am developing": "en/tts/2c19b17bb4de.m4a",
    "are developing": "en/tts/f3339a86333b.m4a",
-   "is developing": "en/tts/7c318b18dbb9.m4a"
+   "is developing": "en/tts/7c318b18dbb9.m4a",
+   "The photographer from my neighborhood developed the images for me.": "en/tts/489a08780214.m4a",
+   "images": "en/tts/9bc7ff97536f.m4a",
+   "neighborhood": "en/tts/d61ade4cdb1e.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "photographer": "en/tts/fa7922250596.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
    "desarrollar": "es/tts/97da25add85d.m4a",

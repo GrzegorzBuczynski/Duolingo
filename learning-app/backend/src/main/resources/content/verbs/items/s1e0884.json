@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "kochałem / kochałam (wcześniej)",
-    "kochałeś / kochałaś (wcześniej)",
-    "kochał / kochała (wcześniej)",
-    "kochaliśmy / kochałyśmy (wcześniej)",
-    "kochaliście / kochałyście (wcześniej)",
-    "kochali / kochały (wcześniej)"
+    "kochałem / kochałam",
+    "kochałeś / kochałaś",
+    "kochał / kochała",
+    "kochaliśmy / kochałyśmy",
+    "kochaliście / kochałyście",
+    "kochali / kochały"
    ],
    "LIT": [
     "kochałem / kochałam",
@@ -42,12 +42,12 @@
     "kochali / kochały"
    ],
    "PERF": [
-    "kochałem / kochałam (już)",
-    "kochałeś / kochałaś (już)",
-    "kochał / kochała (już)",
-    "kochaliśmy / kochałyśmy (już)",
-    "kochaliście / kochałyście (już)",
-    "kochali / kochały (już)"
+    "kochałem / kochałam",
+    "kochałeś / kochałaś",
+    "kochał / kochała",
+    "kochaliśmy / kochałyśmy",
+    "kochaliście / kochałyście",
+    "kochali / kochały"
    ],
    "PRES": [
     "kocham",
@@ -58,20 +58,20 @@
     "kochają"
    ],
    "CONT": [
-    "kocham (teraz)",
-    "kochasz (teraz)",
-    "kocha (teraz)",
-    "kochamy (teraz)",
-    "kochacie (teraz)",
-    "kochają (teraz)"
+    "kocham",
+    "kochasz",
+    "kocha",
+    "kochamy",
+    "kochacie",
+    "kochają"
    ],
    "NEAR": [
-    "będę kochał / kochała (zaraz)",
-    "będziesz kochał / kochała (zaraz)",
-    "będzie kochał / kochała (zaraz)",
-    "będziemy kochali / kochały (zaraz)",
-    "będziecie kochali / kochały (zaraz)",
-    "będą kochali / kochały (zaraz)"
+    "będę kochał / kochała",
+    "będziesz kochał / kochała",
+    "będzie kochał / kochała",
+    "będziemy kochali / kochały",
+    "będziecie kochali / kochały",
+    "będą kochali / kochały"
    ],
    "FUT": [
     "będę kochał / kochała",
@@ -90,12 +90,12 @@
     "kochaliby / kochałyby"
    ],
    "COND2": [
-    "kochałbym / kochałabym (wtedy)",
-    "kochałbyś / kochałabyś (wtedy)",
-    "kochałby / kochałaby (wtedy)",
-    "kochalibyśmy / kochałybyśmy (wtedy)",
-    "kochalibyście / kochałybyście (wtedy)",
-    "kochaliby / kochałyby (wtedy)"
+    "kochałbym / kochałabym",
+    "kochałbyś / kochałabyś",
+    "kochałby / kochałaby",
+    "kochalibyśmy / kochałybyśmy",
+    "kochalibyście / kochałybyście",
+    "kochaliby / kochałyby"
    ],
    "SUBJ": [
     "żebym kochał / kochała",
@@ -106,12 +106,12 @@
     "żeby kochali / kochały"
    ],
    "SUBJ2": [
-    "żebym kochał / kochała (wtedy)",
-    "żebyś kochał / kochała (wtedy)",
-    "żeby kochał / kochała (wtedy)",
-    "żebyśmy kochali / kochały (wtedy)",
-    "żebyście kochali / kochały (wtedy)",
-    "żeby kochali / kochały (wtedy)"
+    "żebym kochał / kochała",
+    "żebyś kochał / kochała",
+    "żeby kochał / kochała",
+    "żebyśmy kochali / kochały",
+    "żebyście kochali / kochały",
+    "żeby kochali / kochały"
    ]
   },
   "en": {
@@ -386,26 +386,544 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He loved fried food and sweet desserts.",
+     "pl": "Uwielbiał smażone potrawy i słodkie desery.",
+     "es": "Le encantaba la comida frita y los postres dulces.",
+     "fr": "Il adorait la nourriture frite et les desserts sucrés."
+    },
+    {
+     "en": "Adam loved mushrooms because he often went hiking in the forest.",
+     "pl": "Adam kochał grzyby, bo często chodził na wędrówki po lesie.",
+     "es": "Adam amaba las setas porque a menudo iba de senderismo por el bosque.",
+     "fr": "Adam adorait les champignons parce qu'il faisait souvent de la randonnée dans les bois."
+    },
+    {
+     "en": "Clara came home changed, and her readers loved the new stories.",
+     "pl": "Klara wróciła do domu odmieniona, a jej czytelnicy pokochali nowe historie.",
+     "es": "Clara volvió a casa cambiada, y a sus lectores les encantaron las historias nuevas.",
+     "fr": "Clara est rentrée chez elle changée, et ses lecteurs ont adoré les nouvelles histoires."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "I love my room!",
+     "pl": "Uwielbiam mój pokój!",
+     "es": "¡Me encanta mi habitación!",
+     "fr": "J'adore ma chambre !"
+    },
+    {
+     "en": "Léa loves her cat a lot.",
+     "pl": "Léa bardzo kocha swojego kota.",
+     "es": "Léa quiere mucho a su gato.",
+     "fr": "Léa aime beaucoup son chat."
+    },
+    {
+     "en": "Giulia loves this calm and this peace.",
+     "pl": "Giulia uwielbia ten spokój i tę ciszę.",
+     "es": "Giulia adora esta tranquilidad y esta paz.",
+     "fr": "Giulia adore ce calme et cette paix."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Adam amaba las setas porque a menudo iba de senderismo por el bosque.",
+     "pl": "Adam kochał grzyby, bo często chodził na wędrówki po lesie.",
+     "fr": "Adam adorait les champignons parce qu'il faisait souvent de la randonnée dans les bois."
+    },
+    {
+     "es": "Cuando el periodista le preguntó por qué amaba esa vida, ella sonrió.",
+     "pl": "Kiedy dziennikarz zapytał ją, dlaczego kocha to życie, uśmiechnęła się.",
+     "fr": "Quand le journaliste lui a demandé pourquoi elle aimait cette vie, elle a souri."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "¡Amo mi cuarto!",
+     "pl": "Uwielbiam swój pokój!",
+     "fr": "J'aime beaucoup ma pièce !"
+    },
+    {
+     "es": "Mi hermana ama la música.",
+     "pl": "Moja siostra lubi muzykę.",
+     "fr": "Ma sœur aime la musique."
+    },
+    {
+     "es": "Soy ingeniero y amo mi trabajo.",
+     "pl": "Jestem inżynierem i kocham swoją pracę.",
+     "fr": "Je suis ingénieur et j'aime mon travail."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Ma sœur aime la musique.",
+     "pl": "Moja siostra lubi muzykę.",
+     "es": "A mi hermana le gusta la música."
+    },
+    {
+     "fr": "Léa aime beaucoup son chat.",
+     "pl": "Léa bardzo kocha swojego kota.",
+     "es": "Léa quiere mucho a su gato."
+    },
+    {
+     "fr": "Fiona a quinze ans et aime le sport.",
+     "pl": "Fiona ma piętnaście lat i kocha sport.",
+     "es": "Fiona tiene quince años y ama el deporte."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "adam": {
+    "pl": "Adam (imię)",
+    "es": "Adam (nombre)",
+    "fr": "Adam (prénom)"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "because": {
+    "pl": "ponieważ",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "calm": {
+    "pl": "spokojny",
+    "es": "tranquilo",
+    "fr": "calme"
+   },
+   "came": {
+    "pl": "przyszła",
+    "es": "llegó",
+    "fr": "venait"
+   },
+   "cat": {
+    "pl": "kot",
+    "es": "gato",
+    "fr": "chat"
+   },
+   "changed": {
+    "pl": "zmieniła",
+    "es": "cambió",
+    "fr": "a changé"
+   },
+   "clara": {
+    "pl": "Clara (imię)",
+    "es": "Clara (nombre)",
+    "fr": "Clara (prénom)"
+   },
+   "desserts": {
+    "pl": "desery",
+    "es": "postres",
+    "fr": "desserts"
+   },
+   "food": {
+    "pl": "jedzenie",
+    "es": "comida",
+    "fr": "nourriture"
+   },
+   "forest": {
+    "pl": "las",
+    "es": "bosque",
+    "fr": "forêt"
+   },
+   "fried": {
+    "pl": "usmażyła",
+    "es": "frió",
+    "fr": "a fait frire"
+   },
+   "giulia": {
+    "pl": "Giulia (imię)",
+    "es": "Giulia (nombre)",
+    "fr": "Giulia (prénom)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "hiking": {
+    "pl": "wędrówka piesza",
+    "es": "senderismo (go hiking – ir de senderismo)",
+    "fr": "randonnée (faire de la randonnée)"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "lot": {
+    "pl": "dużo (a lot of)",
+    "es": "mucho (a lot)",
+    "fr": "beaucoup (a lot of)"
+   },
+   "love": {
+    "pl": "miłość",
+    "es": "amor",
+    "fr": "amour"
+   },
+   "loved": {
+    "pl": "kochał",
+    "es": "amaba",
+    "fr": "adorait"
+   },
+   "loves": {
+    "pl": "kocha",
+    "es": "adora",
+    "fr": "adore"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "es": "Léa (nombre)",
+    "fr": "Léa (prénom)"
+   },
+   "mushrooms": {
+    "pl": "grzyby",
+    "es": "setas",
+    "fr": "champignons"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "often": {
+    "pl": "często",
+    "es": "a menudo",
+    "fr": "souvent"
+   },
+   "peace": {
+    "pl": "spokój",
+    "es": "paz",
+    "fr": "paix"
+   },
+   "readers": {
+    "pl": "czytelnicy",
+    "es": "lectores",
+    "fr": "lecteurs"
+   },
+   "room": {
+    "pl": "pokój",
+    "es": "habitación",
+    "fr": "chambre"
+   },
+   "stories": {
+    "pl": "historie",
+    "es": "historias",
+    "fr": "histoires"
+   },
+   "sweet": {
+    "pl": "słodki",
+    "es": "dulce",
+    "fr": "doux"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "went": {
+    "pl": "poszedł",
+    "es": "fue",
+    "fr": "est allé"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "adam": {
+    "pl": "Adam (imię)",
+    "fr": "Adam (prénom)"
+   },
+   "ama": {
+    "pl": "kocha",
+    "fr": "aime"
+   },
+   "amaba": {
+    "pl": "kochał",
+    "fr": "aimait"
+   },
+   "amo": {
+    "pl": "kocham",
+    "fr": "j'aime, j'adore"
+   },
+   "bosque": {
+    "pl": "las",
+    "fr": "forêt"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "cuarto": {
+    "pl": "pokój",
+    "fr": "quart"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "hermana": {
+    "pl": "siostra",
+    "fr": "sœur"
+   },
+   "iba": {
+    "pl": "miał (zamiar)",
+    "fr": "allait"
+   },
+   "ingeniero": {
+    "pl": "inżynier",
+    "fr": "ingénieur"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "menudo": {
+    "pl": "a menudo – często",
+    "fr": "a menudo – souvent"
+   },
+   "mi": {
+    "pl": "mój",
+    "fr": "mon, ma"
+   },
+   "música": {
+    "pl": "muzyka",
+    "fr": "musique"
+   },
+   "periodista": {
+    "pl": "dziennikarz",
+    "fr": "journaliste"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "preguntó": {
+    "pl": "zapytał",
+    "fr": "a demandé"
+   },
+   "qué": {
+    "pl": "co",
+    "fr": "ce qui"
+   },
+   "senderismo": {
+    "pl": "wędrówka piesza",
+    "fr": "randonnée pédestre"
+   },
+   "setas": {
+    "pl": "grzyby",
+    "fr": "champignons"
+   },
+   "sonrió": {
+    "pl": "uśmiechnął się",
+    "fr": "a souri"
+   },
+   "soy": {
+    "pl": "jestem",
+    "fr": "je suis"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   },
+   "vida": {
+    "pl": "życie",
+    "fr": "vie"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aime": {
+    "pl": "kocha",
+    "es": "ama"
+   },
+   "ans": {
+    "pl": "lata",
+    "es": "años"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "chat": {
+    "pl": "kot",
+    "es": "gato"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fiona": {
+    "pl": "Fiona (imię)",
+    "es": "Fiona (nombre)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "es": "Léa (nombre)"
+   },
+   "ma": {
+    "pl": "moja",
+    "es": "mi"
+   },
+   "musique": {
+    "pl": "muzyka",
+    "es": "música"
+   },
+   "quinze": {
+    "pl": "piętnaście",
+    "es": "quince"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sport": {
+    "pl": "sport",
+    "es": "deporte"
+   },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   }
+  }
  },
  "audio": {
   "en": {
    "to love": "en/tts/ffebdf055889.m4a",
    "had loved": "en/tts/bdc241c6d06d.m4a",
-   "loved": "en/tts/dda5bb4a4a8d.m4a",
    "have loved": "en/tts/ed0d65c562db.m4a",
    "has loved": "en/tts/cd097aa5f82e.m4a",
-   "love": "en/tts/7c01e5d38108.m4a",
-   "loves": "en/tts/a5e01d73c84b.m4a",
    "am going to love": "en/tts/a0e6b3e6d101.m4a",
    "are going to love": "en/tts/d2f7b7bc81d0.m4a",
    "is going to love": "en/tts/00ec74771319.m4a",
    "will love": "en/tts/238572553473.m4a",
    "would love": "en/tts/3cf2f7c59f18.m4a",
-   "would have loved": "en/tts/861d66c65036.m4a"
+   "would have loved": "en/tts/861d66c65036.m4a",
+   "He loved fried food and sweet desserts.": "en/tts/2d6d6b2e5e7d.m4a",
+   "Adam loved mushrooms because he often went hiking in the forest.": "en/tts/730912fb57be.m4a",
+   "I love my room!": "en/tts/5e564c61631d.m4a",
+   "Léa loves her cat a lot.": "en/tts/09696cce7a79.m4a",
+   "Giulia loves this calm and this peace.": "en/tts/e5355ff337dc.m4a",
+   "desserts": "en/tts/49b99dfaa13c.m4a",
+   "food": "en/tts/8382fa6d7743.m4a",
+   "forest": "en/tts/bb79cb9e35c7.m4a",
+   "fried": "en/tts/fa1b2d7d120b.m4a",
+   "hiking": "en/tts/69dda055e8ab.m4a",
+   "mushrooms": "en/tts/792c4e2921c9.m4a",
+   "peace": "en/tts/901bc944eaad.m4a",
+   "sweet": "en/tts/e2ec491098cf.m4a",
+   "loved": "en/tts/dda5bb4a4a8d.m4a",
+   "love": "en/tts/7c01e5d38108.m4a",
+   "loves": "en/tts/a5e01d73c84b.m4a",
+   "Clara came home changed, and her readers loved the new stories.": "en/tts/0c6573424c04.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "adam": "en/tts/3f4145ed0762.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "because": "en/tts/436652023fd7.m4a",
+   "calm": "en/tts/7d827cb2dceb.m4a",
+   "came": "en/tts/5a6ecdef4498.m4a",
+   "cat": "en/tts/c449caec9ca1.m4a",
+   "changed": "en/tts/464eb3d81acb.m4a",
+   "clara": "en/tts/b69dcc121c69.m4a",
+   "giulia": "en/tts/b178b1192898.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "léa": "en/tts/693526d463d6.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "often": "en/tts/161662829025.m4a",
+   "readers": "en/tts/6aa90d28acea.m4a",
+   "room": "en/tts/57acf859bfd5.m4a",
+   "stories": "en/tts/54e061b5e7b1.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "went": "en/tts/02e0d661c971.m4a"
   },
   "es": {
    "amar": "es/tts/c84ff81cb2e9.m4a",
@@ -433,7 +951,6 @@
    "han amado": "es/tts/180f715397f6.m4a",
    "amo": "es/tts/4ddcd508ef39.m4a",
    "amas": "es/tts/2c9e6096f9b0.m4a",
-   "ama": "es/tts/9c624fa24998.m4a",
    "amáis": "es/tts/5b78c3f9d8df.m4a",
    "aman": "es/tts/65cb2e1f5286.m4a",
    "voy a amar": "es/tts/dfc0e951ab71.m4a",
@@ -467,7 +984,43 @@
    "amaras": "es/tts/e866a849ebdd.m4a",
    "amáramos": "es/tts/f438cf537a84.m4a",
    "amarais": "es/tts/b3dcdaabc1d4.m4a",
-   "amaran": "es/tts/4ce45f51733c.m4a"
+   "amaran": "es/tts/4ce45f51733c.m4a",
+   "Adam amaba las setas porque a menudo iba de senderismo por el bosque.": "es/tts/9da12b677996.m4a",
+   "Cuando el periodista le preguntó por qué amaba esa vida, ella sonrió.": "es/tts/d89c05527578.m4a",
+   "¡Amo mi cuarto!": "es/tts/b1d7da35af65.m4a",
+   "Mi hermana ama la música.": "es/tts/ba0ec82918fd.m4a",
+   "Soy ingeniero y amo mi trabajo.": "es/tts/06635e9b894c.m4a",
+   "ingeniero": "es/tts/2a9c68858025.m4a",
+   "periodista": "es/tts/4ca9e77ff06a.m4a",
+   "senderismo": "es/tts/8b48b5f4383d.m4a",
+   "setas": "es/tts/50964a41f6c5.m4a",
+   "ama": "es/tts/9c624fa24998.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "adam": "es/tts/a98720b66468.m4a",
+   "bosque": "es/tts/d1678503a7ee.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "cuarto": "es/tts/75d30abe43ae.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "hermana": "es/tts/9d669adfc56b.m4a",
+   "iba": "es/tts/26abbbd6fe10.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mi": "es/tts/b1c80c73b76c.m4a",
+   "música": "es/tts/1784777ebaae.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "preguntó": "es/tts/ea208e7855c8.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "sonrió": "es/tts/e06c0c55b5ba.m4a",
+   "soy": "es/tts/02392d1f96fe.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "vida": "es/tts/aa93425c80a9.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "aimer": "fr/tts/d5f0483b3d7f.m4a",
@@ -493,7 +1046,6 @@
    "avons aimé": "fr/tts/052936742523.m4a",
    "avez aimé": "fr/tts/0c432b111736.m4a",
    "ont aimé": "fr/tts/61ce22712eea.m4a",
-   "aime": "fr/tts/9d7f8fec782d.m4a",
    "aimes": "fr/tts/5273ab2bfcd2.m4a",
    "aimons": "fr/tts/bdeb2ea66587.m4a",
    "aimez": "fr/tts/75288bf3114b.m4a",
@@ -531,7 +1083,26 @@
    "ait aimé": "fr/tts/738342c04165.m4a",
    "ayons aimé": "fr/tts/7bdbe226e149.m4a",
    "ayez aimé": "fr/tts/dd6a0e0bf722.m4a",
-   "aient aimé": "fr/tts/0244db0b0a3a.m4a"
+   "aient aimé": "fr/tts/0244db0b0a3a.m4a",
+   "Ma sœur aime la musique.": "fr/tts/97cb485137dc.m4a",
+   "Léa aime beaucoup son chat.": "fr/tts/8d95ccabb17e.m4a",
+   "Fiona a quinze ans et aime le sport.": "fr/tts/45fd1b43a2a7.m4a",
+   "fiona": "fr/tts/f5c3185be52c.m4a",
+   "sport": "fr/tts/82143046fe04.m4a",
+   "aime": "fr/tts/9d7f8fec782d.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "chat": "fr/tts/e00a5ac95613.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "léa": "fr/tts/a38c00afa5a7.m4a",
+   "ma": "fr/tts/ee2b361445aa.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "quinze": "fr/tts/332516be047f.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a"
   }
  }
 }

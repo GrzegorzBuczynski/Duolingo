@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "podziwiałem / podziwiałam (wcześniej)",
-    "podziwiałeś / podziwiałaś (wcześniej)",
-    "podziwiał / podziwiała (wcześniej)",
-    "podziwialiśmy / podziwiałyśmy (wcześniej)",
-    "podziwialiście / podziwiałyście (wcześniej)",
-    "podziwiali / podziwiały (wcześniej)"
+    "podziwiałem / podziwiałam",
+    "podziwiałeś / podziwiałaś",
+    "podziwiał / podziwiała",
+    "podziwialiśmy / podziwiałyśmy",
+    "podziwialiście / podziwiałyście",
+    "podziwiali / podziwiały"
    ],
    "LIT": [
     "podziwiałem / podziwiałam",
@@ -42,12 +42,12 @@
     "podziwiali / podziwiały"
    ],
    "PERF": [
-    "podziwiałem / podziwiałam (już)",
-    "podziwiałeś / podziwiałaś (już)",
-    "podziwiał / podziwiała (już)",
-    "podziwialiśmy / podziwiałyśmy (już)",
-    "podziwialiście / podziwiałyście (już)",
-    "podziwiali / podziwiały (już)"
+    "podziwiałem / podziwiałam",
+    "podziwiałeś / podziwiałaś",
+    "podziwiał / podziwiała",
+    "podziwialiśmy / podziwiałyśmy",
+    "podziwialiście / podziwiałyście",
+    "podziwiali / podziwiały"
    ],
    "PRES": [
     "podziwiam",
@@ -58,20 +58,20 @@
     "podziwiają"
    ],
    "CONT": [
-    "podziwiam (teraz)",
-    "podziwiasz (teraz)",
-    "podziwia (teraz)",
-    "podziwiamy (teraz)",
-    "podziwiacie (teraz)",
-    "podziwiają (teraz)"
+    "podziwiam",
+    "podziwiasz",
+    "podziwia",
+    "podziwiamy",
+    "podziwiacie",
+    "podziwiają"
    ],
    "NEAR": [
-    "będę podziwiał / podziwiała (zaraz)",
-    "będziesz podziwiał / podziwiała (zaraz)",
-    "będzie podziwiał / podziwiała (zaraz)",
-    "będziemy podziwiali / podziwiały (zaraz)",
-    "będziecie podziwiali / podziwiały (zaraz)",
-    "będą podziwiali / podziwiały (zaraz)"
+    "będę podziwiał / podziwiała",
+    "będziesz podziwiał / podziwiała",
+    "będzie podziwiał / podziwiała",
+    "będziemy podziwiali / podziwiały",
+    "będziecie podziwiali / podziwiały",
+    "będą podziwiali / podziwiały"
    ],
    "FUT": [
     "będę podziwiał / podziwiała",
@@ -90,12 +90,12 @@
     "podziwialiby / podziwiałyby"
    ],
    "COND2": [
-    "podziwiałbym / podziwiałabym (wtedy)",
-    "podziwiałbyś / podziwiałabyś (wtedy)",
-    "podziwiałby / podziwiałaby (wtedy)",
-    "podziwialibyśmy / podziwiałybyśmy (wtedy)",
-    "podziwialibyście / podziwiałybyście (wtedy)",
-    "podziwialiby / podziwiałyby (wtedy)"
+    "podziwiałbym / podziwiałabym",
+    "podziwiałbyś / podziwiałabyś",
+    "podziwiałby / podziwiałaby",
+    "podziwialibyśmy / podziwiałybyśmy",
+    "podziwialibyście / podziwiałybyście",
+    "podziwialiby / podziwiałyby"
    ],
    "SUBJ": [
     "żebym podziwiał / podziwiała",
@@ -106,12 +106,12 @@
     "żeby podziwiali / podziwiały"
    ],
    "SUBJ2": [
-    "żebym podziwiał / podziwiała (wtedy)",
-    "żebyś podziwiał / podziwiała (wtedy)",
-    "żeby podziwiał / podziwiała (wtedy)",
-    "żebyśmy podziwiali / podziwiały (wtedy)",
-    "żebyście podziwiali / podziwiały (wtedy)",
-    "żeby podziwiali / podziwiały (wtedy)"
+    "żebym podziwiał / podziwiała",
+    "żebyś podziwiał / podziwiała",
+    "żeby podziwiał / podziwiała",
+    "żebyśmy podziwiali / podziwiały",
+    "żebyście podziwiali / podziwiały",
+    "żeby podziwiali / podziwiały"
    ]
   },
   "en": {
@@ -386,26 +386,391 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He admired the local craft and bought a small wooden bowl.",
+     "pl": "Podziwiał lokalne rzemiosło i kupił małą drewnianą miskę.",
+     "es": "Admiró la artesanía local y compró un pequeño plato de madera.",
+     "fr": "Il a admiré l'artisanat local et il a acheté un petit plat en bois."
+    },
+    {
+     "en": "He admired an outstanding writer who had known glory before disappearing.",
+     "pl": "Podziwiał wybitnego pisarza, który zaznał chwały, a potem zniknął.",
+     "es": "Admiraba a un escritor sobresaliente que había conocido la gloria antes de desaparecer.",
+     "fr": "Il admirait un écrivain exceptionnel qui avait connu la gloire avant de disparaître."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Admiró la artesanía local y compró un pequeño plato de madera.",
+     "pl": "Podziwiał lokalne rzemiosło i kupił małą drewnianą miskę.",
+     "fr": "Il a admiré l'artisanat local et il a acheté un petit plat en bois."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Envía fotos de nieve y Martín las admira.",
+     "pl": "Wysyła zdjęcia śniegu, a Martín je podziwia.",
+     "fr": "Il envoie des photos de neige et Martín les admire."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Un soir, ils admiraient le plané des aigles au-dessus des grands acacias.",
+     "pl": "Pewnego wieczoru podziwiali, jak orły szybują nad wysokimi akacjami.",
+     "es": "Una tarde, observaron el planeo de las águilas sobre los altos árboles de acacia."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Il a admiré l'artisanat local et il a acheté un petit plat en bois.",
+     "pl": "Podziwiał lokalne rzemiosło i kupił małą drewnianą miskę.",
+     "es": "Admiró la artesanía local y compró un pequeño plato de madera."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Il envoie des photos de neige et Martín les admire.",
+     "pl": "Wysyła zdjęcia śniegu, a Martín je podziwia.",
+     "es": "Envía fotos de nieve y Martín las admira."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "admired": {
+    "pl": "podziwiany",
+    "es": "admirado",
+    "fr": "admiré"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "bought": {
+    "pl": "kupił",
+    "es": "compró",
+    "fr": "a acheté"
+   },
+   "bowl": {
+    "pl": "miskę",
+    "es": "el cuenco",
+    "fr": "bol"
+   },
+   "craft": {
+    "pl": "rzemiosło",
+    "es": "artesanía",
+    "fr": "artisanat"
+   },
+   "disappearing": {
+    "pl": "zniknięciem (before disappearing – zanim zniknął)",
+    "es": "desaparecer (before disappearing – antes de desaparecer)",
+    "fr": "de disparaître (before disappearing – avant de disparaître)"
+   },
+   "glory": {
+    "pl": "chwała",
+    "es": "gloria",
+    "fr": "gloire"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "known": {
+    "pl": "znany",
+    "es": "conocido",
+    "fr": "connu"
+   },
+   "local": {
+    "pl": "lokalny",
+    "es": "local",
+    "fr": "local"
+   },
+   "outstanding": {
+    "pl": "zaległy, niezapłacony",
+    "es": "pendiente, no pagado",
+    "fr": "impayé, en souffrance"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "who": {
+    "pl": "który",
+    "es": "que",
+    "fr": "qui"
+   },
+   "wooden": {
+    "pl": "drewniany",
+    "es": "de madera",
+    "fr": "en bois"
+   },
+   "writer": {
+    "pl": "pisarza",
+    "es": "escritor",
+    "fr": "écrivain"
+   }
+  },
+  "es": {
+   "admira": {
+    "pl": "podziwia",
+    "fr": "admire"
+   },
+   "admiró": {
+    "pl": "podziwiał",
+    "fr": "a admiré"
+   },
+   "artesanía": {
+    "pl": "rzemiosło, rękodzieło",
+    "fr": "artisanat"
+   },
+   "compró": {
+    "pl": "kupił",
+    "fr": "a acheté"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "envía": {
+    "pl": "wysyła",
+    "fr": "envoie"
+   },
+   "fotos": {
+    "pl": "zdjęcia",
+    "fr": "photos"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "local": {
+    "pl": "lokalny",
+    "fr": "local"
+   },
+   "madera": {
+    "pl": "drewno",
+    "fr": "bois"
+   },
+   "martín": {
+    "pl": "Martín (imię)",
+    "fr": "Martín (prénom)"
+   },
+   "nieve": {
+    "pl": "śnieg",
+    "fr": "neige"
+   },
+   "pequeño": {
+    "pl": "mały",
+    "fr": "petit"
+   },
+   "plato": {
+    "pl": "danie",
+    "fr": "plat"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "acacias": {
+    "pl": "akacje",
+    "es": "acacias"
+   },
+   "acheté": {
+    "pl": "kupił",
+    "es": "comprado"
+   },
+   "admiraient": {
+    "pl": "obserwowali z podziwem (admirer – podziwiać)",
+    "es": "contemplaban con admiración (admirer – admirar)"
+   },
+   "admire": {
+    "pl": "podziwia (admirer)",
+    "es": "admira"
+   },
+   "admiré": {
+    "pl": "podziwiany",
+    "es": "admirado"
+   },
+   "aigles": {
+    "pl": "orły",
+    "es": "águilas"
+   },
+   "au-dessus": {
+    "pl": "nad",
+    "es": "encima de"
+   },
+   "bois": {
+    "pl": "drewno",
+    "es": "madera"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "envoie": {
+    "pl": "wysyła (envoyer)",
+    "es": "envía (envoyer – enviar)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "grands": {
+    "pl": "duże",
+    "es": "grandes"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "l'artisanat": {
+    "pl": "rzemiosło",
+    "es": "la artesanía"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "local": {
+    "pl": "lokalny",
+    "es": "local"
+   },
+   "martín": {
+    "pl": "Martín (imię)",
+    "es": "Martín (nombre)"
+   },
+   "neige": {
+    "pl": "śnieg",
+    "es": "nieve"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "photos": {
+    "pl": "zdjęcia",
+    "es": "fotos"
+   },
+   "plané": {
+    "pl": "szybowanie",
+    "es": "planeo"
+   },
+   "plat": {
+    "pl": "danie",
+    "es": "plato"
+   },
+   "soir": {
+    "pl": "wieczór",
+    "es": "noche, tarde"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
    "to admire": "en/tts/24dbfeace8d7.m4a",
    "had admired": "en/tts/5e0846c96449.m4a",
-   "admired": "en/tts/7ae12bcffd36.m4a",
    "have admired": "en/tts/c8f5c58096a4.m4a",
    "has admired": "en/tts/dc1321a6a2da.m4a",
    "admire": "en/tts/d69032159b84.m4a",
-   "admires": "en/tts/e78162959a89.m4a",
    "am going to admire": "en/tts/52946cb0c43d.m4a",
    "are going to admire": "en/tts/5516f8d96707.m4a",
    "is going to admire": "en/tts/631b1996ded4.m4a",
    "will admire": "en/tts/11a2b08fccbe.m4a",
    "would admire": "en/tts/0c20b32abe60.m4a",
-   "would have admired": "en/tts/9dbf88daeb48.m4a"
+   "would have admired": "en/tts/9dbf88daeb48.m4a",
+   "He admired the local craft and bought a small wooden bowl.": "en/tts/59703612e3e6.m4a",
+   "bowl": "en/tts/5298ad5a0752.m4a",
+   "craft": "en/tts/41806d935c41.m4a",
+   "admired": "en/tts/7ae12bcffd36.m4a",
+   "admires": "en/tts/e78162959a89.m4a",
+   "He admired an outstanding writer who had known glory before disappearing.": "en/tts/69a5daf98d10.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "bought": "en/tts/a4b22748aebe.m4a",
+   "disappearing": "en/tts/d144dca2dbbe.m4a",
+   "glory": "en/tts/3522b15cbf6f.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "known": "en/tts/db0c2321afdb.m4a",
+   "local": "en/tts/18d6f244bbfd.m4a",
+   "outstanding": "en/tts/d3941910fcac.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "who": "en/tts/6b2db165990d.m4a",
+   "wooden": "en/tts/7d9a84f5e2d0.m4a",
+   "writer": "en/tts/0b9de2eacb0f.m4a"
   },
   "es": {
    "admirar": "es/tts/f4a78eb80eaf.m4a",
@@ -433,7 +798,6 @@
    "han admirado": "es/tts/7fd6a872fe65.m4a",
    "admiro": "es/tts/564e655d0944.m4a",
    "admiras": "es/tts/0601a03db153.m4a",
-   "admira": "es/tts/e8c0e65f6cf5.m4a",
    "admiráis": "es/tts/e20970b3357d.m4a",
    "admiran": "es/tts/2b3128b3b346.m4a",
    "voy a admirar": "es/tts/a9234c94243a.m4a",
@@ -467,7 +831,25 @@
    "admiraras": "es/tts/dd83ba0bd181.m4a",
    "admiráramos": "es/tts/c8054efc6442.m4a",
    "admirarais": "es/tts/8e112ee971be.m4a",
-   "admiraran": "es/tts/7934a7a4422d.m4a"
+   "admiraran": "es/tts/7934a7a4422d.m4a",
+   "Admiró la artesanía local y compró un pequeño plato de madera.": "es/tts/b4eb00faa78d.m4a",
+   "artesanía": "es/tts/36a3ad79d8b8.m4a",
+   "admira": "es/tts/e8c0e65f6cf5.m4a",
+   "Envía fotos de nieve y Martín las admira.": "es/tts/0e1295fd1682.m4a",
+   "compró": "es/tts/8f08950727dd.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "envía": "es/tts/86ae78bc318d.m4a",
+   "fotos": "es/tts/ab14b15f1326.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "local": "es/tts/745db1541174.m4a",
+   "madera": "es/tts/9372f09533f2.m4a",
+   "martín": "es/tts/72049d8043cc.m4a",
+   "nieve": "es/tts/4be7a4386e14.m4a",
+   "pequeño": "es/tts/144a29923480.m4a",
+   "plato": "es/tts/86990d981292.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "admirer": "fr/tts/65f24c730a68.m4a",
@@ -493,7 +875,6 @@
    "avons admiré": "fr/tts/403916145586.m4a",
    "avez admiré": "fr/tts/31ed45f5ea78.m4a",
    "ont admiré": "fr/tts/0088b2ef4213.m4a",
-   "admire": "fr/tts/d443ca7f0d2c.m4a",
    "admires": "fr/tts/95f0e8cd8bdb.m4a",
    "admirons": "fr/tts/07e89385d0c5.m4a",
    "admirez": "fr/tts/24710f758996.m4a",
@@ -531,7 +912,38 @@
    "ait admiré": "fr/tts/da5eede84a51.m4a",
    "ayons admiré": "fr/tts/3c4bd7f7dce4.m4a",
    "ayez admiré": "fr/tts/bb71d543ff86.m4a",
-   "aient admiré": "fr/tts/df81f3425bb2.m4a"
+   "aient admiré": "fr/tts/df81f3425bb2.m4a",
+   "Un soir, ils admiraient le plané des aigles au-dessus des grands acacias.": "fr/tts/6505f3d83cd4.m4a",
+   "Il a admiré l'artisanat local et il a acheté un petit plat en bois.": "fr/tts/89975c467e8a.m4a",
+   "acacias": "fr/tts/5d4affa30d69.m4a",
+   "admiré": "fr/tts/7d94ba905da6.m4a",
+   "aigles": "fr/tts/01f303bb3b87.m4a",
+   "au-dessus": "fr/tts/9cbf10b2e043.m4a",
+   "l'artisanat": "fr/tts/f6d9b3c9c24c.m4a",
+   "local": "fr/tts/def8f74c4337.m4a",
+   "plané": "fr/tts/5a3804c261a9.m4a",
+   "plat": "fr/tts/e90c5f221b5f.m4a",
+   "admire": "fr/tts/d443ca7f0d2c.m4a",
+   "Il envoie des photos de neige et Martín les admire.": "fr/tts/7e6bff8af806.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "acheté": "fr/tts/b55308423f6e.m4a",
+   "bois": "fr/tts/550e6991471a.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "envoie": "fr/tts/fffd737294d2.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "grands": "fr/tts/e9beecb3072d.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "martín": "fr/tts/5a27a29fb631.m4a",
+   "neige": "fr/tts/e22e1788cd65.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "photos": "fr/tts/35645c0fb5e7.m4a",
+   "soir": "fr/tts/ea80b5478186.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

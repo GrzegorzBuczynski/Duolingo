@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zadzwoniłem / zadzwoniłam (wcześniej)",
-    "zadzwoniłeś / zadzwoniłaś (wcześniej)",
-    "zadzwonił / zadzwoniła (wcześniej)",
-    "zadzwoniliśmy / zadzwoniłyśmy (wcześniej)",
-    "zadzwoniliście / zadzwoniłyście (wcześniej)",
-    "zadzwonili / zadzwoniły (wcześniej)"
+    "zadzwoniłem / zadzwoniłam",
+    "zadzwoniłeś / zadzwoniłaś",
+    "zadzwonił / zadzwoniła",
+    "zadzwoniliśmy / zadzwoniłyśmy",
+    "zadzwoniliście / zadzwoniłyście",
+    "zadzwonili / zadzwoniły"
    ],
    "LIT": [
     "zadzwoniłem / zadzwoniłam",
@@ -42,12 +42,12 @@
     "zadzwonili / zadzwoniły"
    ],
    "PERF": [
-    "zadzwoniłem / zadzwoniłam (już)",
-    "zadzwoniłeś / zadzwoniłaś (już)",
-    "zadzwonił / zadzwoniła (już)",
-    "zadzwoniliśmy / zadzwoniłyśmy (już)",
-    "zadzwoniliście / zadzwoniłyście (już)",
-    "zadzwonili / zadzwoniły (już)"
+    "zadzwoniłem / zadzwoniłam",
+    "zadzwoniłeś / zadzwoniłaś",
+    "zadzwonił / zadzwoniła",
+    "zadzwoniliśmy / zadzwoniłyśmy",
+    "zadzwoniliście / zadzwoniłyście",
+    "zadzwonili / zadzwoniły"
    ],
    "PRES": [
     "dzwonię",
@@ -58,20 +58,20 @@
     "dzwonią"
    ],
    "CONT": [
-    "dzwonię (teraz)",
-    "dzwonisz (teraz)",
-    "dzwoni (teraz)",
-    "dzwonimy (teraz)",
-    "dzwonicie (teraz)",
-    "dzwonią (teraz)"
+    "dzwonię",
+    "dzwonisz",
+    "dzwoni",
+    "dzwonimy",
+    "dzwonicie",
+    "dzwonią"
    ],
    "NEAR": [
-    "zadzwonię (zaraz)",
-    "zadzwonisz (zaraz)",
-    "zadzwoni (zaraz)",
-    "zadzwonimy (zaraz)",
-    "zadzwonicie (zaraz)",
-    "zadzwonią (zaraz)"
+    "zadzwonię",
+    "zadzwonisz",
+    "zadzwoni",
+    "zadzwonimy",
+    "zadzwonicie",
+    "zadzwonią"
    ],
    "FUT": [
     "zadzwonię",
@@ -90,12 +90,12 @@
     "zadzwoniliby / zadzwoniłyby"
    ],
    "COND2": [
-    "zadzwoniłbym / zadzwoniłabym (wtedy)",
-    "zadzwoniłbyś / zadzwoniłabyś (wtedy)",
-    "zadzwoniłby / zadzwoniłaby (wtedy)",
-    "zadzwonilibyśmy / zadzwoniłybyśmy (wtedy)",
-    "zadzwonilibyście / zadzwoniłybyście (wtedy)",
-    "zadzwoniliby / zadzwoniłyby (wtedy)"
+    "zadzwoniłbym / zadzwoniłabym",
+    "zadzwoniłbyś / zadzwoniłabyś",
+    "zadzwoniłby / zadzwoniłaby",
+    "zadzwonilibyśmy / zadzwoniłybyśmy",
+    "zadzwonilibyście / zadzwoniłybyście",
+    "zadzwoniliby / zadzwoniłyby"
    ],
    "SUBJ": [
     "żebym zadzwonił / zadzwoniła",
@@ -106,12 +106,12 @@
     "żeby zadzwonili / zadzwoniły"
    ],
    "SUBJ2": [
-    "żebym zadzwonił / zadzwoniła (wtedy)",
-    "żebyś zadzwonił / zadzwoniła (wtedy)",
-    "żeby zadzwonił / zadzwoniła (wtedy)",
-    "żebyśmy zadzwonili / zadzwoniły (wtedy)",
-    "żebyście zadzwonili / zadzwoniły (wtedy)",
-    "żeby zadzwonili / zadzwoniły (wtedy)"
+    "żebym zadzwonił / zadzwoniła",
+    "żebyś zadzwonił / zadzwoniła",
+    "żeby zadzwonił / zadzwoniła",
+    "żebyśmy zadzwonili / zadzwoniły",
+    "żebyście zadzwonili / zadzwoniły",
+    "żeby zadzwonili / zadzwoniły"
    ]
   },
   "en": {
@@ -410,15 +410,488 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "His mobile rings in his pocket.",
+     "pl": "Jego telefon komórkowy dzwoni w kieszeni.",
+     "es": "Su móvil suena en el bolsillo.",
+     "fr": "Son portable sonne dans sa poche."
+    },
+    {
+     "en": "On Friday, the bell of the café rings a lot.",
+     "pl": "W piątek dzwonek w kawiarni często dzwoni.",
+     "es": "El viernes, la campana de la cafetería suena mucho.",
+     "fr": "Le vendredi, la cloche de la cafétéria sonne souvent."
+    },
+    {
+     "en": "One morning, very early, the museum alarm rings.",
+     "pl": "Pewnego ranka, bardzo wcześnie, dzwoni alarm w muzeum.",
+     "es": "Una mañana, muy temprano, suena la alarma del museo.",
+     "fr": "Un matin, très tôt, l'alarme du musée sonne."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Practicaron durante una hora, y la canción sonaba cada vez mejor.",
+     "pl": "Ćwiczyli przez godzinę, i piosenka brzmiała coraz lepiej.",
+     "fr": "Ils ont répété pendant une heure, et la chanson devenait de plus en plus belle."
+    },
+    {
+     "es": "Su jefa le pidió modificar varias frases porque sonaban anticuadas.",
+     "pl": "Jego szefowa poprosiła go o zmodyfikowanie kilku fraz, ponieważ brzmiały staroświecko.",
+     "fr": "Sa patronne lui a demandé de modifier plusieurs phrases parce qu'elles sonnaient démodées."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "El despertador de Marta sonó a las siete de la mañana.",
+     "pl": "Budzik Marty zadzwonił o siódmej rano.",
+     "fr": "Le réveil de Marta a sonné à sept heures du matin."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Su móvil suena en el bolsillo.",
+     "pl": "Jego telefon komórkowy dzwoni w kieszeni.",
+     "fr": "Son portable sonne dans sa poche."
+    },
+    {
+     "es": "Pero la música suena más fuerte que antes.",
+     "pl": "Ale muzyka jest głośniejsza niż wcześniej.",
+     "fr": "Mais la musique est plus forte qu'avant."
+    },
+    {
+     "es": "El viernes, la campana de la cafetería suena mucho.",
+     "pl": "W piątek dzwonek w kawiarni często dzwoni.",
+     "fr": "Le vendredi, la cloche de la cafétéria sonne souvent."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Le réveil de Marta a sonné à sept heures du matin.",
+     "pl": "Budzik Marty zadzwonił o siódmej rano.",
+     "es": "El despertador de Marta sonó a las siete de la mañana."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Son portable sonne dans sa poche.",
+     "pl": "Jego telefon komórkowy dzwoni w kieszeni.",
+     "es": "Su móvil suena en el bolsillo."
+    },
+    {
+     "fr": "Un matin, très tôt, l'alarme du musée sonne.",
+     "pl": "Pewnego ranka, bardzo wcześnie, dzwoni alarm w muzeum.",
+     "es": "Una mañana, muy temprano, suena la alarma del museo."
+    },
+    {
+     "fr": "Le vendredi, la cloche de la cafétéria sonne souvent.",
+     "pl": "W piątek dzwonek w kawiarni często dzwoni.",
+     "es": "El viernes, la campana de la cafetería suena mucho."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "alarm": {
+    "pl": "alarm",
+    "es": "alarma",
+    "fr": "alarme"
+   },
+   "bell": {
+    "pl": "Bell (nazwisko)",
+    "es": "Bell (apellido)",
+    "fr": "Bell (nom)"
+   },
+   "café": {
+    "pl": "kawiarnia",
+    "es": "café",
+    "fr": "café"
+   },
+   "early": {
+    "pl": "wcześnie",
+    "es": "temprano",
+    "fr": "tôt"
+   },
+   "friday": {
+    "pl": "piątek",
+    "es": "viernes",
+    "fr": "vendredi"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "lot": {
+    "pl": "dużo (a lot of)",
+    "es": "mucho (a lot)",
+    "fr": "beaucoup (a lot of)"
+   },
+   "mobile": {
+    "pl": "telefon komórkowy",
+    "es": "el móvil",
+    "fr": "portable"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "museum": {
+    "pl": "muzeum",
+    "es": "museo",
+    "fr": "musée"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "pocket": {
+    "pl": "kieszeń",
+    "es": "bolsillo",
+    "fr": "poche"
+   },
+   "rings": {
+    "pl": "dzwoni",
+    "es": "suena",
+    "fr": "sonne"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "very": {
+    "pl": "bardzo",
+    "es": "muy",
+    "fr": "très"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "anticuadas": {
+    "pl": "staroświeckie",
+    "fr": "démodées"
+   },
+   "bolsillo": {
+    "pl": "kieszeń",
+    "fr": "poche"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "cafetería": {
+    "pl": "kawiarnia",
+    "fr": "cafétéria"
+   },
+   "campana": {
+    "pl": "dzwonek",
+    "fr": "cloche, sonnette"
+   },
+   "canción": {
+    "pl": "piosenka",
+    "fr": "chanson"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "despertador": {
+    "pl": "budzik",
+    "fr": "réveil"
+   },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "frases": {
+    "pl": "zdania",
+    "fr": "phrases"
+   },
+   "fuerte": {
+    "pl": "silny",
+    "fr": "fort"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "jefa": {
+    "pl": "szefowa",
+    "fr": "patronne"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "fr": "Marta (prénom)"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
+   },
+   "modificar": {
+    "pl": "zmodyfikować",
+    "fr": "modifier"
+   },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "móvil": {
+    "pl": "telefon komórkowy",
+    "fr": "téléphone portable"
+   },
+   "música": {
+    "pl": "muzyka",
+    "fr": "musique"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "pidió": {
+    "pl": "poprosił",
+    "fr": "a demandé"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "practicaron": {
+    "pl": "ćwiczyli",
+    "fr": "ont répété, ont pratiqué"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "siete": {
+    "pl": "siedem",
+    "fr": "sept"
+   },
+   "sonaba": {
+    "pl": "brzmiała",
+    "fr": "sonnait"
+   },
+   "sonaban": {
+    "pl": "brzmiały",
+    "fr": "sonnaient"
+   },
+   "sonó": {
+    "pl": "zadzwonił",
+    "fr": "a sonné"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "suena": {
+    "pl": "dzwoni",
+    "fr": "sonne"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "varias": {
+    "pl": "kilka",
+    "fr": "plusieurs"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "cafétéria": {
+    "pl": "stołówka (bufet)",
+    "es": "cafetería"
+   },
+   "cloche": {
+    "pl": "dzwon",
+    "es": "campana"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "l'alarme": {
+    "pl": "alarm",
+    "es": "la alarma"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "musée": {
+    "pl": "muzeum",
+    "es": "museo"
+   },
+   "poche": {
+    "pl": "kieszeń",
+    "es": "bolsillo"
+   },
+   "portable": {
+    "pl": "telefon komórkowy",
+    "es": "teléfono móvil"
+   },
+   "réveil": {
+    "pl": "budzik",
+    "es": "despertador"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "sept": {
+    "pl": "siedem",
+    "es": "siete"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sonne": {
+    "pl": "dzwoni",
+    "es": "suena"
+   },
+   "sonné": {
+    "pl": "zadzwonił",
+    "es": "sonó"
+   },
+   "souvent": {
+    "pl": "często",
+    "es": "a menudo"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "vendredi": {
+    "pl": "piątek",
+    "es": "viernes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
    "to ring": "en/tts/1b5462760de5.m4a",
+   "had rung": "en/tts/a0797c7f6054.m4a",
    "rang": "en/tts/40e12736d286.m4a",
+   "have rung": "en/tts/87d3799a4b79.m4a",
+   "has rung": "en/tts/fdfd230fbb48.m4a",
    "ring": "en/tts/6bfad8cd2914.m4a",
    "rings": "en/tts/0eaef2199806.m4a",
    "am going to ring": "en/tts/781b2320a2d2.m4a",
@@ -426,15 +899,33 @@
    "is going to ring": "en/tts/eaa406d51c87.m4a",
    "will ring": "en/tts/79a3030bc6ae.m4a",
    "would ring": "en/tts/44f2117695ec.m4a",
+   "would have rung": "en/tts/14f772f8640c.m4a",
    "was ringing": "en/tts/6684cf016223.m4a",
    "were ringing": "en/tts/693b9dd9cea3.m4a",
    "am ringing": "en/tts/750ae1fbed9c.m4a",
    "are ringing": "en/tts/a6991389269b.m4a",
    "is ringing": "en/tts/762ce2b9fd13.m4a",
-   "had rung": "en/tts/a0797c7f6054.m4a",
-   "have rung": "en/tts/87d3799a4b79.m4a",
-   "has rung": "en/tts/fdfd230fbb48.m4a",
-   "would have rung": "en/tts/14f772f8640c.m4a"
+   "His mobile rings in his pocket.": "en/tts/d63ea726ee68.m4a",
+   "On Friday, the bell of the café rings a lot.": "en/tts/7ae82d242b2e.m4a",
+   "One morning, very early, the museum alarm rings.": "en/tts/cf6fd09abf3a.m4a",
+   "alarm": "en/tts/206260e00e42.m4a",
+   "bell": "en/tts/ba6fc95585f1.m4a",
+   "café": "en/tts/79f450e54966.m4a",
+   "friday": "en/tts/ee194f0becb0.m4a",
+   "lot": "en/tts/11f1060eabb1.m4a",
+   "mobile": "en/tts/74425b39b689.m4a",
+   "museum": "en/tts/15b34020b9de.m4a",
+   "pocket": "en/tts/fbe348c825a9.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "early": "en/tts/553d6140d8bf.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "very": "en/tts/19f24c2c896c.m4a"
   },
   "es": {
    "sonar": "es/tts/07511a70aa02.m4a",
@@ -498,11 +989,57 @@
    "sonemos": "es/tts/8bb69d6802f8.m4a",
    "sonéis": "es/tts/0d390ea3ee62.m4a",
    "suenen": "es/tts/0bbcafbb92ea.m4a",
-   "sonara": "es/tts/1ef2d9ab9c32.m4a",
    "sonaras": "es/tts/6dad534c6716.m4a",
    "sonáramos": "es/tts/d8db02a8b3dd.m4a",
    "sonarais": "es/tts/9a36c4a8c4df.m4a",
-   "sonaran": "es/tts/459340c63685.m4a"
+   "sonaran": "es/tts/459340c63685.m4a",
+   "Practicaron durante una hora, y la canción sonaba cada vez mejor.": "es/tts/d272aa7b2c69.m4a",
+   "Su jefa le pidió modificar varias frases porque sonaban anticuadas.": "es/tts/fe4efd873a84.m4a",
+   "El despertador de Marta sonó a las siete de la mañana.": "es/tts/7135ea0eaf33.m4a",
+   "Su móvil suena en el bolsillo.": "es/tts/bbf4cdb7e57a.m4a",
+   "Pero la música suena más fuerte que antes.": "es/tts/282507956f93.m4a",
+   "El viernes, la campana de la cafetería suena mucho.": "es/tts/1f216ef3f1ce.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "anticuadas": "es/tts/d0e5223eca97.m4a",
+   "bolsillo": "es/tts/6ad57072bd13.m4a",
+   "cafetería": "es/tts/9ef7f8b3b6d8.m4a",
+   "campana": "es/tts/bfdb87147fc8.m4a",
+   "canción": "es/tts/596f09c0e82e.m4a",
+   "despertador": "es/tts/49db6c2427a8.m4a",
+   "frases": "es/tts/8122536d7629.m4a",
+   "fuerte": "es/tts/e315f2dc9f37.m4a",
+   "hora": "es/tts/abbfabd03d2f.m4a",
+   "jefa": "es/tts/6faac754d2b5.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "modificar": "es/tts/01b80e51d654.m4a",
+   "móvil": "es/tts/3b578b25a3b4.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "pidió": "es/tts/8fd82845b8f0.m4a",
+   "practicaron": "es/tts/9d261e903cbc.m4a",
+   "siete": "es/tts/e5cf06c18c5a.m4a",
+   "varias": "es/tts/e3634a1fafe4.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "sonara": "es/tts/1ef2d9ab9c32.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "música": "es/tts/1784777ebaae.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "sonner": "fr/tts/324b481ef254.m4a",
@@ -566,7 +1103,37 @@
    "ait sonné": "fr/tts/e9d0b7307e6a.m4a",
    "ayons sonné": "fr/tts/fc4c9797410a.m4a",
    "ayez sonné": "fr/tts/d2992bff5671.m4a",
-   "aient sonné": "fr/tts/11aa35673110.m4a"
+   "aient sonné": "fr/tts/11aa35673110.m4a",
+   "Le réveil de Marta a sonné à sept heures du matin.": "fr/tts/73ce0153e77e.m4a",
+   "Son portable sonne dans sa poche.": "fr/tts/c4c1462eca18.m4a",
+   "Un matin, très tôt, l'alarme du musée sonne.": "fr/tts/388c84f3d244.m4a",
+   "Le vendredi, la cloche de la cafétéria sonne souvent.": "fr/tts/e1d1c546556a.m4a",
+   "cafétéria": "fr/tts/9639d8260de3.m4a",
+   "cloche": "fr/tts/cd1065bd6983.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "l'alarme": "fr/tts/2fe58cdeb07d.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "musée": "fr/tts/6fdac873f914.m4a",
+   "poche": "fr/tts/65d6c9c6a971.m4a",
+   "portable": "fr/tts/9fcbcb1c7d32.m4a",
+   "réveil": "fr/tts/731dbf4b1470.m4a",
+   "sept": "fr/tts/719723a9531d.m4a",
+   "sonné": "fr/tts/58e8b352e582.m4a",
+   "souvent": "fr/tts/c29857d648ac.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

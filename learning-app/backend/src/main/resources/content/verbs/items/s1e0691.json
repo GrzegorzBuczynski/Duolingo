@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "poszukałem / poszukałam (wcześniej)",
-    "poszukałeś / poszukałaś (wcześniej)",
-    "poszukał / poszukała (wcześniej)",
-    "poszukaliśmy / poszukałyśmy (wcześniej)",
-    "poszukaliście / poszukałyście (wcześniej)",
-    "poszukali / poszukały (wcześniej)"
+    "poszukałem / poszukałam",
+    "poszukałeś / poszukałaś",
+    "poszukał / poszukała",
+    "poszukaliśmy / poszukałyśmy",
+    "poszukaliście / poszukałyście",
+    "poszukali / poszukały"
    ],
    "LIT": [
     "poszukałem / poszukałam",
@@ -42,12 +42,12 @@
     "poszukali / poszukały"
    ],
    "PERF": [
-    "poszukałem / poszukałam (już)",
-    "poszukałeś / poszukałaś (już)",
-    "poszukał / poszukała (już)",
-    "poszukaliśmy / poszukałyśmy (już)",
-    "poszukaliście / poszukałyście (już)",
-    "poszukali / poszukały (już)"
+    "poszukałem / poszukałam",
+    "poszukałeś / poszukałaś",
+    "poszukał / poszukała",
+    "poszukaliśmy / poszukałyśmy",
+    "poszukaliście / poszukałyście",
+    "poszukali / poszukały"
    ],
    "PRES": [
     "szukam",
@@ -58,20 +58,20 @@
     "szukają"
    ],
    "CONT": [
-    "szukam (teraz)",
-    "szukasz (teraz)",
-    "szuka (teraz)",
-    "szukamy (teraz)",
-    "szukacie (teraz)",
-    "szukają (teraz)"
+    "szukam",
+    "szukasz",
+    "szuka",
+    "szukamy",
+    "szukacie",
+    "szukają"
    ],
    "NEAR": [
-    "poszukam (zaraz)",
-    "poszukasz (zaraz)",
-    "poszuka (zaraz)",
-    "poszukamy (zaraz)",
-    "poszukacie (zaraz)",
-    "poszukają (zaraz)"
+    "poszukam",
+    "poszukasz",
+    "poszuka",
+    "poszukamy",
+    "poszukacie",
+    "poszukają"
    ],
    "FUT": [
     "poszukam",
@@ -90,12 +90,12 @@
     "poszukaliby / poszukałyby"
    ],
    "COND2": [
-    "poszukałbym / poszukałabym (wtedy)",
-    "poszukałbyś / poszukałabyś (wtedy)",
-    "poszukałby / poszukałaby (wtedy)",
-    "poszukalibyśmy / poszukałybyśmy (wtedy)",
-    "poszukalibyście / poszukałybyście (wtedy)",
-    "poszukaliby / poszukałyby (wtedy)"
+    "poszukałbym / poszukałabym",
+    "poszukałbyś / poszukałabyś",
+    "poszukałby / poszukałaby",
+    "poszukalibyśmy / poszukałybyśmy",
+    "poszukalibyście / poszukałybyście",
+    "poszukaliby / poszukałyby"
    ],
    "SUBJ": [
     "żebym poszukał / poszukała",
@@ -106,12 +106,12 @@
     "żeby poszukali / poszukały"
    ],
    "SUBJ2": [
-    "żebym poszukał / poszukała (wtedy)",
-    "żebyś poszukał / poszukała (wtedy)",
-    "żeby poszukał / poszukała (wtedy)",
-    "żebyśmy poszukali / poszukały (wtedy)",
-    "żebyście poszukali / poszukały (wtedy)",
-    "żeby poszukali / poszukały (wtedy)"
+    "żebym poszukał / poszukała",
+    "żebyś poszukał / poszukała",
+    "żeby poszukał / poszukała",
+    "żebyśmy poszukali / poszukały",
+    "żebyście poszukali / poszukały",
+    "żeby poszukali / poszukały"
    ]
   },
   "en": {
@@ -410,10 +410,912 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Diana, who had never looked for leadership, then approached her boss.",
+     "pl": "Diana, która nigdy nie szukała przywództwa, podeszła wtedy do swojej szefowej.",
+     "es": "Diana, que nunca había buscado el liderazgo, se acercó entonces a su jefa.",
+     "fr": "Diana, qui n'avait jamais cherché le leadership, s'approcha alors de sa cheffe."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "I looked for it everywhere at home.",
+     "pl": "Szukałem go wszędzie w domu.",
+     "es": "La busqué por todas partes en casa.",
+     "fr": "Je l'ai cherché partout dans la maison."
+    },
+    {
+     "en": "In front of the door, he looked for his key.",
+     "pl": "Przed drzwiami szukał klucza.",
+     "es": "Delante de la puerta, buscó su llave.",
+     "fr": "Devant la porte, il a cherché sa clé."
+    },
+    {
+     "en": "He looked for the objects somewhere in the garden, but found nothing.",
+     "pl": "Szukał przedmiotów gdzieś w ogrodzie, ale nic nie znalazł.",
+     "es": "Buscó los objetos en algún sitio del jardín, pero no encontró nada.",
+     "fr": "Il a cherché les affaires quelque part dans le jardin, en vain."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Lucy looks for the biscuit box.",
+     "pl": "Lucy szuka pudełka z herbatnikami.",
+     "es": "Lucy busca la caja de galletas.",
+     "fr": "Lucy cherche la boîte de biscuits."
+    },
+    {
+     "en": "He looks for his sister in front of the house.",
+     "pl": "On szuka swojej siostry przed domem.",
+     "es": "Él busca a su hermana delante de la casa.",
+     "fr": "Il cherche sa sœur devant la maison."
+    },
+    {
+     "en": "One day, an agency looks for a photographer for a clothes advertisement.",
+     "pl": "Pewnego dnia agencja szuka fotografa do reklamy ubrań.",
+     "es": "Un día, una agencia busca un fotógrafo para un anuncio de ropa.",
+     "fr": "Un jour, une agence cherche un photographe pour une publicité de vêtements."
+    }
+   ],
+   "CONT": [
+    {
+     "en": "Diane is a businesswoman who is looking for a new apartment.",
+     "pl": "Diane jest bizneswoman, która szuka nowego mieszkania.",
+     "es": "Diane es una mujer de negocios que busca un apartamento nuevo.",
+     "fr": "Diane est une femme d'affaires qui cherche un nouvel appartement."
+    },
+    {
+     "en": "Therefore, the company is looking for a new person to lead the team.",
+     "pl": "Dlatego firma szuka nowej osoby, która poprowadzi zespół.",
+     "es": "Por lo tanto, la empresa busca una persona nueva para dirigir al equipo.",
+     "fr": "Donc, l'entreprise cherche une nouvelle personne pour mener l'équipe."
+    }
+   ]
+  },
+  "es": {
+   "PQP": [
+    {
+     "es": "Diana, que nunca había buscado el liderazgo, se acercó entonces a su jefa.",
+     "pl": "Diana, która nigdy nie szukała przywództwa, podeszła wtedy do swojej szefowej.",
+     "fr": "Diana, qui n'avait jamais cherché le leadership, s'approcha alors de sa cheffe."
+    }
+   ],
+   "IMPF": [
+    {
+     "es": "Pero la policía creía que era un accidente y no buscaba a ningún asesino.",
+     "pl": "Ale policja uważała, że to był wypadek, i nie szukała żadnego mordercy.",
+     "fr": "Mais la police croyait que c'était un accident et ne cherchait aucun meurtrier."
+    },
+    {
+     "es": "Nerea llevaba seis meses en paro y cada mañana buscaba trabajo en internet.",
+     "pl": "Nerea od sześciu miesięcy była bez pracy i każdego ranka szukała pracy w internecie.",
+     "fr": "Nerea était au chômage depuis six mois et cherchait chaque matin du travail sur internet."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "La busqué por todas partes en casa.",
+     "pl": "Szukałem go po całym domu.",
+     "fr": "Je l'ai cherché partout dans la maison."
+    },
+    {
+     "es": "Delante de la puerta, buscó su llave.",
+     "pl": "Przed drzwiami szukał klucza.",
+     "fr": "Devant la porte, il a cherché sa clé."
+    },
+    {
+     "es": "Juntos buscaron cada palabra difícil en internet.",
+     "pl": "Razem szukali każdego trudnego słowa w internecie.",
+     "fr": "Ensemble, ils ont cherché chaque mot difficile sur internet."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Lucy busca la caja de galletas.",
+     "pl": "Lucy szuka pudełka z herbatnikami.",
+     "fr": "Lucy cherche la boîte de biscuits."
+    },
+    {
+     "es": "Busca cerca del maíz en el jardín.",
+     "pl": "Szuka jej obok kukurydzy w ogrodzie.",
+     "fr": "Il cherche près du maïs dans le jardin."
+    },
+    {
+     "es": "Sube las escaleras y busca el piano.",
+     "pl": "Wchodzi po schodach i szuka fortepianu.",
+     "fr": "Elle monte les escaliers et cherche le piano."
+    }
+   ],
+   "CONT": [
+    {
+     "es": "Por eso esta semana está buscando un tema competitivo y muy interesante.",
+     "pl": "Dlatego w tym tygodniu szuka konkurencyjnego i bardzo ciekawego tematu.",
+     "fr": "C'est pourquoi cette semaine elle cherche un sujet compétitif et très intéressant."
+    }
+   ],
+   "COND2": [
+    {
+     "es": "Si Ian hubiera sabido que algo estaba oculto allí, habría buscado antes.",
+     "pl": "Gdyby Ian wiedział, że coś tam jest ukryte, poszukałby wcześniej.",
+     "fr": "Si Ian avait su que quelque chose était caché là, il aurait cherché plus tôt."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Devant la porte, il a cherché sa clé.",
+     "pl": "Przed drzwiami szukał klucza.",
+     "es": "Delante de la puerta, buscó su llave."
+    },
+    {
+     "fr": "Je l'ai cherché partout dans la maison.",
+     "pl": "Szukałem go wszędzie w domu.",
+     "es": "La busqué por todas partes en casa."
+    },
+    {
+     "fr": "Kevin a cherché partout et l'a enfin trouvée sous une table.",
+     "pl": "Kevin szukał wszędzie i w końcu znalazł ją pod stołem.",
+     "es": "Kevin buscó por todas partes y finalmente la encontró bajo una mesa."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Lucy cherche la boîte de biscuits.",
+     "pl": "Lucy szuka pudełka z herbatnikami.",
+     "es": "Lucy busca la caja de galletas."
+    },
+    {
+     "fr": "Il cherche sa sœur devant la maison.",
+     "pl": "On szuka swojej siostry przed domem.",
+     "es": "Él busca a su hermana delante de la casa."
+    },
+    {
+     "fr": "Il cherche près du maïs dans le jardin.",
+     "pl": "Szuka jej obok kukurydzy w ogrodzie.",
+     "es": "Busca cerca del maíz en el jardín."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "advertisement": {
+    "pl": "ogłoszenie",
+    "es": "anuncio",
+    "fr": "annonce"
+   },
+   "agency": {
+    "pl": "agencja",
+    "es": "agencia",
+    "fr": "agence"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "apartment": {
+    "pl": "mieszkanie",
+    "es": "apartamento",
+    "fr": "appartement"
+   },
+   "approached": {
+    "pl": "podszedł do",
+    "es": "se acercó a",
+    "fr": "s'est approché de"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "biscuit": {
+    "pl": "herbatnik",
+    "es": "galleta",
+    "fr": "biscuit"
+   },
+   "boss": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "box": {
+    "pl": "pudełko",
+    "es": "caja",
+    "fr": "boîte"
+   },
+   "businesswoman": {
+    "pl": "bizneswoman",
+    "es": "mujer de negocios",
+    "fr": "femme d'affaires"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "clothes": {
+    "pl": "ubrania",
+    "es": "ropa",
+    "fr": "vêtements"
+   },
+   "company": {
+    "pl": "firma",
+    "es": "empresa",
+    "fr": "entreprise"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "diana": {
+    "pl": "Diana (imię)",
+    "es": "Diana (nombre)",
+    "fr": "Diana (prénom)"
+   },
+   "diane": {
+    "pl": "Diane (imię)",
+    "es": "Diane (nombre)",
+    "fr": "Diane (prénom)"
+   },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
+   "everywhere": {
+    "pl": "wszędzie",
+    "es": "por todas partes",
+    "fr": "partout"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "found": {
+    "pl": "znalazł",
+    "es": "encontró",
+    "fr": "a trouvé"
+   },
+   "front": {
+    "pl": "przed (in front of)",
+    "es": "principal",
+    "fr": "devant (in front of)"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "house": {
+    "pl": "dom",
+    "es": "casa",
+    "fr": "maison"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "key": {
+    "pl": "klucz",
+    "es": "la llave",
+    "fr": "clé"
+   },
+   "lead": {
+    "pl": "prowadzić (kierować)",
+    "es": "dirigir",
+    "fr": "diriger"
+   },
+   "leadership": {
+    "pl": "przywództwo, rola lidera (look for leadership – szukać roli lidera)",
+    "es": "liderazgo (look for leadership – buscar el liderazgo)",
+    "fr": "leadership, rôle de leader (look for leadership – chercher à diriger)"
+   },
+   "looked": {
+    "pl": "wyglądał",
+    "es": "parecía",
+    "fr": "ressemblait"
+   },
+   "looking": {
+    "pl": "szukać (look for)",
+    "es": "buscar (look for)",
+    "fr": "chercher (look for)"
+   },
+   "looks": {
+    "pl": "patrzy",
+    "es": "mira",
+    "fr": "regarde"
+   },
+   "lucy": {
+    "pl": "Lucy (imię)",
+    "es": "Lucy (nombre)",
+    "fr": "Lucy (prénom)"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "nothing": {
+    "pl": "nic",
+    "es": "nada",
+    "fr": "rien"
+   },
+   "objects": {
+    "pl": "przedmioty",
+    "es": "objetos",
+    "fr": "objets"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "person": {
+    "pl": "osoba",
+    "es": "persona",
+    "fr": "personne"
+   },
+   "photographer": {
+    "pl": "fotograf",
+    "es": "fotógrafo",
+    "fr": "photographe"
+   },
+   "sister": {
+    "pl": "siostra",
+    "es": "hermana",
+    "fr": "sœur"
+   },
+   "somewhere": {
+    "pl": "gdzieś",
+    "es": "en algún lugar",
+    "fr": "quelque part"
+   },
+   "team": {
+    "pl": "zespół",
+    "es": "equipo",
+    "fr": "équipe"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "therefore": {
+    "pl": "dlatego",
+    "es": "por lo tanto",
+    "fr": "donc"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "who": {
+    "pl": "który",
+    "es": "que",
+    "fr": "qui"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "accidente": {
+    "pl": "wypadek",
+    "fr": "accident"
+   },
+   "acercó": {
+    "pl": "podeszedł",
+    "fr": "s'approcha"
+   },
+   "algo": {
+    "pl": "coś",
+    "fr": "quelque chose"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "asesino": {
+    "pl": "morderca",
+    "fr": "meurtrier"
+   },
+   "busca": {
+    "pl": "szuka",
+    "fr": "cherche"
+   },
+   "buscaba": {
+    "pl": "szukała",
+    "fr": "cherchait"
+   },
+   "buscado": {
+    "pl": "szukała (imiesłów)",
+    "fr": "cherché (participe passé)"
+   },
+   "buscando": {
+    "pl": "szukając",
+    "fr": "cherchant"
+   },
+   "buscaron": {
+    "pl": "szukali",
+    "fr": "ont cherché"
+   },
+   "buscó": {
+    "pl": "szukał",
+    "fr": "il a cherché"
+   },
+   "busqué": {
+    "pl": "szukałem",
+    "fr": "j'ai cherché"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "caja": {
+    "pl": "pudełko",
+    "fr": "boîte"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "competitivo": {
+    "pl": "konkurencyjny",
+    "fr": "compétitif"
+   },
+   "creía": {
+    "pl": "wierzył",
+    "fr": "croyait"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "delante": {
+    "pl": "przed (delante de)",
+    "fr": "devant (delante de)"
+   },
+   "diana": {
+    "pl": "Diana (imię)",
+    "fr": "Diana (prénom)"
+   },
+   "difícil": {
+    "pl": "trudny",
+    "fr": "difficile"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "escaleras": {
+    "pl": "schody",
+    "fr": "escaliers"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "está": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "galletas": {
+    "pl": "ciastka",
+    "fr": "biscuits"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "ian": {
+    "pl": "Ian (imię)",
+    "fr": "Ian (prénom)"
+   },
+   "interesante": {
+    "pl": "ciekawy",
+    "fr": "intéressant"
+   },
+   "internet": {
+    "pl": "internet",
+    "fr": "internet"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
+   "jefa": {
+    "pl": "szefowa",
+    "fr": "patronne"
+   },
+   "juntos": {
+    "pl": "razem",
+    "fr": "ensemble"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "liderazgo": {
+    "pl": "przywództwo",
+    "fr": "leadership"
+   },
+   "llave": {
+    "pl": "klucz",
+    "fr": "clé"
+   },
+   "llevaba": {
+    "pl": "nosił",
+    "fr": "portait"
+   },
+   "lucy": {
+    "pl": "Lucy (imię)",
+    "fr": "Lucy (prénom)"
+   },
+   "maíz": {
+    "pl": "kukurydza",
+    "fr": "maïs"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "meses": {
+    "pl": "miesiące",
+    "fr": "mois"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "nerea": {
+    "pl": "Nerea (imię)",
+    "fr": "Nerea (prénom)"
+   },
+   "ningún": {
+    "pl": "żaden",
+    "fr": "aucun"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "oculto": {
+    "pl": "ukryty",
+    "fr": "caché"
+   },
+   "palabra": {
+    "pl": "słowo",
+    "fr": "mot"
+   },
+   "paro": {
+    "pl": "bezrobocie, utrata pracy",
+    "fr": "chômage, perte d'emploi"
+   },
+   "partes": {
+    "pl": "części",
+    "fr": "parties"
+   },
+   "pero": {
+    "pl": "ale",
+    "fr": "mais"
+   },
+   "piano": {
+    "pl": "pianino",
+    "fr": "piano"
+   },
+   "policía": {
+    "pl": "policja",
+    "fr": "police"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "puerta": {
+    "pl": "drzwi",
+    "fr": "porte"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "sabido": {
+    "pl": "wiedział (haber sabido)",
+    "fr": "su (participe passé)"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "seis": {
+    "pl": "sześć",
+    "fr": "six"
+   },
+   "semana": {
+    "pl": "tydzień",
+    "fr": "semaine"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sube": {
+    "pl": "wchodzi",
+    "fr": "monte"
+   },
+   "tema": {
+    "pl": "temat",
+    "fr": "sujet"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "biscuits": {
+    "pl": "ciastka",
+    "es": "galletas"
+   },
+   "boîte": {
+    "pl": "pudełko",
+    "es": "caja"
+   },
+   "cherche": {
+    "pl": "szuka",
+    "es": "busca"
+   },
+   "cherché": {
+    "pl": "szukał",
+    "es": "busqué"
+   },
+   "clé": {
+    "pl": "klucz",
+    "es": "llave"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "devant": {
+    "pl": "przed",
+    "es": "delante de"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "enfin": {
+    "pl": "w końcu",
+    "es": "por fin"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "je": {
+    "pl": "ja",
+    "es": "yo"
+   },
+   "kevin": {
+    "pl": "Kevin (imię)",
+    "es": "Kevin (nombre)"
+   },
+   "l'a": {
+    "pl": "ją (zaimek + avoir)",
+    "es": "la (pronombre + avoir)"
+   },
+   "l'ai": {
+    "pl": "go + mam (zaimek + avoir)",
+    "es": "lo + he (pronombre + avoir)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lucy": {
+    "pl": "Lucy (imię)",
+    "es": "Lucy (nombre)"
+   },
+   "maison": {
+    "pl": "dom",
+    "es": "casa"
+   },
+   "maïs": {
+    "pl": "kukurydza",
+    "es": "maíz"
+   },
+   "partout": {
+    "pl": "wszędzie",
+    "es": "por todas partes"
+   },
+   "porte": {
+    "pl": "drzwi",
+    "es": "puerta"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "sous": {
+    "pl": "pod",
+    "es": "bajo"
+   },
+   "sœur": {
+    "pl": "siostra",
+    "es": "hermana"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa"
+   },
+   "trouvée": {
+    "pl": "znaleziona",
+    "es": "encontrada"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,10 +1336,74 @@
    "were looking for": "en/tts/f085cf9c8eff.m4a",
    "am looking for": "en/tts/7110232e9887.m4a",
    "are looking for": "en/tts/a772bbec3168.m4a",
-   "is looking for": "en/tts/6649495752db.m4a"
+   "is looking for": "en/tts/6649495752db.m4a",
+   "Diana, who had never looked for leadership, then approached her boss.": "en/tts/e5dffc0e1135.m4a",
+   "I looked for it everywhere at home.": "en/tts/7adcf15db970.m4a",
+   "In front of the door, he looked for his key.": "en/tts/a96794942d75.m4a",
+   "He looked for the objects somewhere in the garden, but found nothing.": "en/tts/e931640681f8.m4a",
+   "Lucy looks for the biscuit box.": "en/tts/68ec869e8d3d.m4a",
+   "He looks for his sister in front of the house.": "en/tts/17718951f968.m4a",
+   "One day, an agency looks for a photographer for a clothes advertisement.": "en/tts/0a6cb60228f5.m4a",
+   "Diane is a businesswoman who is looking for a new apartment.": "en/tts/74bfa63d5ea5.m4a",
+   "Therefore, the company is looking for a new person to lead the team.": "en/tts/8a5ab6b60d99.m4a",
+   "advertisement": "en/tts/9a9b824ed060.m4a",
+   "agency": "en/tts/ff994b2bb4fb.m4a",
+   "apartment": "en/tts/9df9ba5881d6.m4a",
+   "approached": "en/tts/2a13c25fd5f8.m4a",
+   "biscuit": "en/tts/ba560bf47623.m4a",
+   "box": "en/tts/9aad5f08fd5a.m4a",
+   "businesswoman": "en/tts/00e7da7082ed.m4a",
+   "diana": "en/tts/6e4f71e3f162.m4a",
+   "diane": "en/tts/30070234497a.m4a",
+   "everywhere": "en/tts/035074394385.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
+   "lead": "en/tts/b1be720340ea.m4a",
+   "leadership": "en/tts/1899ee2a2b40.m4a",
+   "looked": "en/tts/f9141fdb3fe2.m4a",
+   "looking": "en/tts/f3070cb1e6d5.m4a",
+   "objects": "en/tts/283b681bedf2.m4a",
+   "person": "en/tts/a4b02db55d1c.m4a",
+   "photographer": "en/tts/fa7922250596.m4a",
+   "somewhere": "en/tts/398a253be996.m4a",
+   "therefore": "en/tts/6b9e177772aa.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "clothes": "en/tts/fdbb00275573.m4a",
+   "company": "en/tts/aa3e2fbecb18.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "found": "en/tts/c7f207b838c0.m4a",
+   "front": "en/tts/3e36d518a8ed.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "house": "en/tts/34d318df1a63.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "key": "en/tts/ef0f291c3b17.m4a",
+   "looks": "en/tts/bc16c7164d1e.m4a",
+   "lucy": "en/tts/bf1a5a8726b1.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "nothing": "en/tts/3e19b761cdc5.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "sister": "en/tts/86c533782a5b.m4a",
+   "team": "en/tts/ceefda73e493.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "who": "en/tts/6b2db165990d.m4a"
   },
   "es": {
-   "buscar": "es/tts/6f4e6b6f9f37.m4a",
    "había buscado": "es/tts/af0a2762018b.m4a",
    "habías buscado": "es/tts/81d59ab59c39.m4a",
    "habíamos buscado": "es/tts/5937961ac48b.m4a",
@@ -502,7 +1468,94 @@
    "buscaras": "es/tts/cf96d11dacf2.m4a",
    "buscáramos": "es/tts/adf42c63a8d0.m4a",
    "buscarais": "es/tts/71ea8f7b81ca.m4a",
-   "buscaran": "es/tts/1e5d59af52ef.m4a"
+   "buscaran": "es/tts/1e5d59af52ef.m4a",
+   "Diana, que nunca había buscado el liderazgo, se acercó entonces a su jefa.": "es/tts/9294197a0aaf.m4a",
+   "Pero la policía creía que era un accidente y no buscaba a ningún asesino.": "es/tts/888122a6574b.m4a",
+   "Nerea llevaba seis meses en paro y cada mañana buscaba trabajo en internet.": "es/tts/8b528b50340a.m4a",
+   "La busqué por todas partes en casa.": "es/tts/12b378c03b7a.m4a",
+   "Delante de la puerta, buscó su llave.": "es/tts/c2b5c12036a4.m4a",
+   "Juntos buscaron cada palabra difícil en internet.": "es/tts/3617b872ccf5.m4a",
+   "Lucy busca la caja de galletas.": "es/tts/c10e4742b793.m4a",
+   "Busca cerca del maíz en el jardín.": "es/tts/b00d9b4aae8d.m4a",
+   "Sube las escaleras y busca el piano.": "es/tts/b36e100e4d46.m4a",
+   "Por eso esta semana está buscando un tema competitivo y muy interesante.": "es/tts/305b90a5812f.m4a",
+   "Si Ian hubiera sabido que algo estaba oculto allí, habría buscado antes.": "es/tts/95c274b3a2fe.m4a",
+   "accidente": "es/tts/f4d9ecbbdcda.m4a",
+   "acercó": "es/tts/86868f51d9c4.m4a",
+   "asesino": "es/tts/5802c983d751.m4a",
+   "buscado": "es/tts/da0a6744aba3.m4a",
+   "buscando": "es/tts/8c9b3787a727.m4a",
+   "competitivo": "es/tts/cd2eb206b271.m4a",
+   "creía": "es/tts/f4a5ba85e91d.m4a",
+   "diana": "es/tts/bb63f91b901b.m4a",
+   "escaleras": "es/tts/a6abd0a9921c.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
+   "ian": "es/tts/cf8d04528603.m4a",
+   "liderazgo": "es/tts/04465e26d0af.m4a",
+   "maíz": "es/tts/260884388f47.m4a",
+   "nerea": "es/tts/d6d2f35525fd.m4a",
+   "ningún": "es/tts/ff7c0ebabfcf.m4a",
+   "paro": "es/tts/6e67520b9c5a.m4a",
+   "partes": "es/tts/f8943acf8959.m4a",
+   "piano": "es/tts/03efe90cffd6.m4a",
+   "sube": "es/tts/97e97ac8dd14.m4a",
+   "tema": "es/tts/401ec5b4fca9.m4a",
+   "buscar": "es/tts/6f4e6b6f9f37.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
+   "allí": "es/tts/26322c630c66.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "caja": "es/tts/72e066021819.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "delante": "es/tts/c43d94c741b1.m4a",
+   "difícil": "es/tts/0e2ecc1bd00d.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "está": "es/tts/8a94a7a7fe06.m4a",
+   "galletas": "es/tts/64baed41c42e.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "interesante": "es/tts/68b0bf3f0bb7.m4a",
+   "internet": "es/tts/4181bbc606d8.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
+   "jefa": "es/tts/6faac754d2b5.m4a",
+   "juntos": "es/tts/88f1d815ecb4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "llave": "es/tts/5837dfb7de55.m4a",
+   "llevaba": "es/tts/3e24382afc0b.m4a",
+   "lucy": "es/tts/f31f28286d62.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "meses": "es/tts/a8ec4c73a80f.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "oculto": "es/tts/3633b1085def.m4a",
+   "palabra": "es/tts/9b208ab2a878.m4a",
+   "pero": "es/tts/393ccf040658.m4a",
+   "policía": "es/tts/4d4b7fbec6ed.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "puerta": "es/tts/6508f7a07973.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "sabido": "es/tts/61141ad1a188.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "seis": "es/tts/38a8771f8562.m4a",
+   "semana": "es/tts/bcb5e8bcb75d.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "chercher": "fr/tts/0d2950d73b55.m4a",
@@ -566,7 +1619,44 @@
    "ait cherché": "fr/tts/74d5c0eb529e.m4a",
    "ayons cherché": "fr/tts/9ecd1d57fde1.m4a",
    "ayez cherché": "fr/tts/cd01c4f0db43.m4a",
-   "aient cherché": "fr/tts/62f3d9999b2b.m4a"
+   "aient cherché": "fr/tts/62f3d9999b2b.m4a",
+   "Devant la porte, il a cherché sa clé.": "fr/tts/82ba7e44ae31.m4a",
+   "Je l'ai cherché partout dans la maison.": "fr/tts/c924e1658003.m4a",
+   "Kevin a cherché partout et l'a enfin trouvée sous une table.": "fr/tts/16414c076113.m4a",
+   "Lucy cherche la boîte de biscuits.": "fr/tts/0d85737557f1.m4a",
+   "Il cherche sa sœur devant la maison.": "fr/tts/3308308aafae.m4a",
+   "Il cherche près du maïs dans le jardin.": "fr/tts/f5562f7dbf43.m4a",
+   "biscuits": "fr/tts/907b6a6ac99d.m4a",
+   "cherché": "fr/tts/e1a811e251bb.m4a",
+   "l'ai": "fr/tts/798a4f098f57.m4a",
+   "maïs": "fr/tts/859455c70255.m4a",
+   "trouvée": "fr/tts/e94b6e3bba94.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "boîte": "fr/tts/1d4fa57eb91f.m4a",
+   "clé": "fr/tts/3a23e600ad80.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "devant": "fr/tts/211d2f2a4dc7.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "je": "fr/tts/0c7fbd4fc62f.m4a",
+   "kevin": "fr/tts/a60baffda801.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lucy": "fr/tts/a4e30d721c65.m4a",
+   "maison": "fr/tts/31763cf33933.m4a",
+   "partout": "fr/tts/15843c79b762.m4a",
+   "porte": "fr/tts/d06f586fb825.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "sous": "fr/tts/3bb717fa58e9.m4a",
+   "sœur": "fr/tts/254489f8c5ac.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a"
   }
  }
 }

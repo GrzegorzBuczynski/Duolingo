@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wysłałem / wysłałam (wcześniej)",
-    "wysłałeś / wysłałaś (wcześniej)",
-    "wysłał / wysłała (wcześniej)",
-    "wysłaliśmy / wysłałyśmy (wcześniej)",
-    "wysłaliście / wysłałyście (wcześniej)",
-    "wysłali / wysłały (wcześniej)"
+    "wysłałem / wysłałam",
+    "wysłałeś / wysłałaś",
+    "wysłał / wysłała",
+    "wysłaliśmy / wysłałyśmy",
+    "wysłaliście / wysłałyście",
+    "wysłali / wysłały"
    ],
    "LIT": [
     "wysłałem / wysłałam",
@@ -42,12 +42,12 @@
     "wysłali / wysłały"
    ],
    "PERF": [
-    "wysłałem / wysłałam (już)",
-    "wysłałeś / wysłałaś (już)",
-    "wysłał / wysłała (już)",
-    "wysłaliśmy / wysłałyśmy (już)",
-    "wysłaliście / wysłałyście (już)",
-    "wysłali / wysłały (już)"
+    "wysłałem / wysłałam",
+    "wysłałeś / wysłałaś",
+    "wysłał / wysłała",
+    "wysłaliśmy / wysłałyśmy",
+    "wysłaliście / wysłałyście",
+    "wysłali / wysłały"
    ],
    "PRES": [
     "wysyłam",
@@ -58,20 +58,20 @@
     "wysyłają"
    ],
    "CONT": [
-    "wysyłam (teraz)",
-    "wysyłasz (teraz)",
-    "wysyła (teraz)",
-    "wysyłamy (teraz)",
-    "wysyłacie (teraz)",
-    "wysyłają (teraz)"
+    "wysyłam",
+    "wysyłasz",
+    "wysyła",
+    "wysyłamy",
+    "wysyłacie",
+    "wysyłają"
    ],
    "NEAR": [
-    "wyślę (zaraz)",
-    "wyślesz (zaraz)",
-    "wyśle (zaraz)",
-    "wyślemy (zaraz)",
-    "wyślecie (zaraz)",
-    "wyślą (zaraz)"
+    "wyślę",
+    "wyślesz",
+    "wyśle",
+    "wyślemy",
+    "wyślecie",
+    "wyślą"
    ],
    "FUT": [
     "wyślę",
@@ -90,12 +90,12 @@
     "wysłaliby / wysłałyby"
    ],
    "COND2": [
-    "wysłałbym / wysłałabym (wtedy)",
-    "wysłałbyś / wysłałabyś (wtedy)",
-    "wysłałby / wysłałaby (wtedy)",
-    "wysłalibyśmy / wysłałybyśmy (wtedy)",
-    "wysłalibyście / wysłałybyście (wtedy)",
-    "wysłaliby / wysłałyby (wtedy)"
+    "wysłałbym / wysłałabym",
+    "wysłałbyś / wysłałabyś",
+    "wysłałby / wysłałaby",
+    "wysłalibyśmy / wysłałybyśmy",
+    "wysłalibyście / wysłałybyście",
+    "wysłaliby / wysłałyby"
    ],
    "SUBJ": [
     "żebym wysłał / wysłała",
@@ -106,12 +106,12 @@
     "żeby wysłali / wysłały"
    ],
    "SUBJ2": [
-    "żebym wysłał / wysłała (wtedy)",
-    "żebyś wysłał / wysłała (wtedy)",
-    "żeby wysłał / wysłała (wtedy)",
-    "żebyśmy wysłali / wysłały (wtedy)",
-    "żebyście wysłali / wysłały (wtedy)",
-    "żeby wysłali / wysłały (wtedy)"
+    "żebym wysłał / wysłała",
+    "żebyś wysłał / wysłała",
+    "żeby wysłał / wysłała",
+    "żebyśmy wysłali / wysłały",
+    "żebyście wysłali / wysłały",
+    "żeby wysłali / wysłały"
    ]
   },
   "en": {
@@ -410,9 +410,59 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Vierte té caliente y envía un correo al dueño.",
+     "pl": "Nalewa gorącą herbatę i pisze e-mail do właściciela.",
+     "fr": "Elle verse du thé chaud et envoie un e-mail au propriétaire."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "caliente": {
+    "pl": "gorący",
+    "fr": "chaud"
+   },
+   "correo": {
+    "pl": "e-mail",
+    "fr": "courriel"
+   },
+   "dueño": {
+    "pl": "właściciel",
+    "fr": "propriétaire"
+   },
+   "envía": {
+    "pl": "wysyła",
+    "fr": "envoie"
+   },
+   "té": {
+    "pl": "herbata",
+    "fr": "thé"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "vierte": {
+    "pl": "wlewa",
+    "fr": "verse"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,7 +552,17 @@
    "enviaras un correo": "es/tts/6043aae363b3.m4a",
    "enviáramos un correo": "es/tts/a7e3c8ee9fdb.m4a",
    "enviarais un correo": "es/tts/4f49d3892592.m4a",
-   "enviaran un correo": "es/tts/dfb74162e9c7.m4a"
+   "enviaran un correo": "es/tts/dfb74162e9c7.m4a",
+   "Vierte té caliente y envía un correo al dueño.": "es/tts/74ee1f4f9a17.m4a",
+   "correo": "es/tts/6b68fc55ea7a.m4a",
+   "vierte": "es/tts/61f0c3a69f2c.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "caliente": "es/tts/f77f334fb865.m4a",
+   "dueño": "es/tts/d331d8384fda.m4a",
+   "envía": "es/tts/86ae78bc318d.m4a",
+   "té": "es/tts/9befe755f6e5.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "envoyer un e-mail": "fr/tts/b0052ae301a8.m4a",

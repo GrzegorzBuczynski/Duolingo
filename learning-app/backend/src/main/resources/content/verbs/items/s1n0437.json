@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "nauczyłem / nauczyłam (wcześniej)",
-    "nauczyłeś / nauczyłaś (wcześniej)",
-    "nauczył / nauczyła (wcześniej)",
-    "nauczyliśmy / nauczyłyśmy (wcześniej)",
-    "nauczyliście / nauczyłyście (wcześniej)",
-    "nauczyli / nauczyły (wcześniej)"
+    "nauczyłem / nauczyłam",
+    "nauczyłeś / nauczyłaś",
+    "nauczył / nauczyła",
+    "nauczyliśmy / nauczyłyśmy",
+    "nauczyliście / nauczyłyście",
+    "nauczyli / nauczyły"
    ],
    "LIT": [
     "nauczyłem / nauczyłam",
@@ -42,12 +42,12 @@
     "nauczyli / nauczyły"
    ],
    "PERF": [
-    "nauczyłem / nauczyłam (już)",
-    "nauczyłeś / nauczyłaś (już)",
-    "nauczył / nauczyła (już)",
-    "nauczyliśmy / nauczyłyśmy (już)",
-    "nauczyliście / nauczyłyście (już)",
-    "nauczyli / nauczyły (już)"
+    "nauczyłem / nauczyłam",
+    "nauczyłeś / nauczyłaś",
+    "nauczył / nauczyła",
+    "nauczyliśmy / nauczyłyśmy",
+    "nauczyliście / nauczyłyście",
+    "nauczyli / nauczyły"
    ],
    "PRES": [
     "uczę",
@@ -58,20 +58,20 @@
     "uczą"
    ],
    "CONT": [
-    "uczę (teraz)",
-    "uczysz (teraz)",
-    "uczy (teraz)",
-    "uczymy (teraz)",
-    "uczycie (teraz)",
-    "uczą (teraz)"
+    "uczę",
+    "uczysz",
+    "uczy",
+    "uczymy",
+    "uczycie",
+    "uczą"
    ],
    "NEAR": [
-    "nauczę (zaraz)",
-    "nauczysz (zaraz)",
-    "nauczy (zaraz)",
-    "nauczymy (zaraz)",
-    "nauczycie (zaraz)",
-    "nauczą (zaraz)"
+    "nauczę",
+    "nauczysz",
+    "nauczy",
+    "nauczymy",
+    "nauczycie",
+    "nauczą"
    ],
    "FUT": [
     "nauczę",
@@ -90,12 +90,12 @@
     "nauczyliby / nauczyłyby"
    ],
    "COND2": [
-    "nauczyłbym / nauczyłabym (wtedy)",
-    "nauczyłbyś / nauczyłabyś (wtedy)",
-    "nauczyłby / nauczyłaby (wtedy)",
-    "nauczylibyśmy / nauczyłybyśmy (wtedy)",
-    "nauczylibyście / nauczyłybyście (wtedy)",
-    "nauczyliby / nauczyłyby (wtedy)"
+    "nauczyłbym / nauczyłabym",
+    "nauczyłbyś / nauczyłabyś",
+    "nauczyłby / nauczyłaby",
+    "nauczylibyśmy / nauczyłybyśmy",
+    "nauczylibyście / nauczyłybyście",
+    "nauczyliby / nauczyłyby"
    ],
    "SUBJ": [
     "żebym nauczył / nauczyła",
@@ -106,12 +106,12 @@
     "żeby nauczyli / nauczyły"
    ],
    "SUBJ2": [
-    "żebym nauczył / nauczyła (wtedy)",
-    "żebyś nauczył / nauczyła (wtedy)",
-    "żeby nauczył / nauczyła (wtedy)",
-    "żebyśmy nauczyli / nauczyły (wtedy)",
-    "żebyście nauczyli / nauczyły (wtedy)",
-    "żeby nauczyli / nauczyły (wtedy)"
+    "żebym nauczył / nauczyła",
+    "żebyś nauczył / nauczyła",
+    "żeby nauczył / nauczyła",
+    "żebyśmy nauczyli / nauczyły",
+    "żebyście nauczyli / nauczyły",
+    "żeby nauczyli / nauczyły"
    ]
   },
   "en": {
@@ -410,10 +410,613 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "The malady had not defeated him but had taught him what really mattered.",
+     "pl": "Choroba go nie pokonała, ale nauczyła go, co naprawdę się liczy.",
+     "es": "La enfermedad no lo había vencido, sino que le había enseñado lo que de verdad contaba.",
+     "fr": "La maladie ne l'avait pas vaincu ; elle lui avait appris ce qui comptait vraiment."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "Nevertheless, he taught them that boxing is not about hitting people.",
+     "pl": "Jednak nauczył ich, że boks nie polega na biciu.",
+     "es": "Sin embargo, él les enseñó que el boxeo no se trata de golpear.",
+     "fr": "Néanmoins, il leur a appris que la boxe ne consiste pas à frapper."
+    },
+    {
+     "en": "Victor taught literature and dreamed of resolving a real mystery one day.",
+     "pl": "Victor uczył literatury i marzył, żeby kiedyś rozwiązać prawdziwą zagadkę.",
+     "es": "Victor enseñaba literatura y soñaba con resolver un verdadero enigma algún día.",
+     "fr": "Victor enseignait la littérature et rêvait de résoudre une vraie énigme un jour."
+    },
+    {
+     "en": "He explains to them that his malady taught him more than all his victories.",
+     "pl": "Wyjaśnia im, że jego choroba nauczyła go więcej niż wszystkie zwycięstwa.",
+     "es": "Les explica que su enfermedad le ha enseñado más que todas sus victorias.",
+     "fr": "Il leur explique que sa maladie lui a appris plus que toutes ses victoires."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "He teaches history and design.",
+     "pl": "Uczy historii i projektowania.",
+     "es": "Enseña historia y diseño.",
+     "fr": "Il enseigne l'histoire et le design."
+    },
+    {
+     "en": "Granny teaches him her way of cooking.",
+     "pl": "Babcia uczy go swojego sposobu gotowania.",
+     "es": "La abuela le enseña su manera de cocinar.",
+     "fr": "La mamie lui montre sa manière de cuisiner."
+    },
+    {
+     "en": "Zoe understands that the computer cannot teach her everything.",
+     "pl": "Zoe rozumie, że komputer nie może nauczyć jej wszystkiego.",
+     "es": "Zoe entiende que el ordenador no puede enseñar todo.",
+     "fr": "Zoe comprend que l'ordinateur ne peut pas tout enseigner."
+    }
+   ],
+   "NEAR": [
+    {
+     "en": "Today my granny is going to teach me to cook paella.",
+     "pl": "Dziś babcia nauczy mnie gotować paellę.",
+     "es": "Hoy mi abuela va a enseñarme a cocinar paella.",
+     "fr": "Aujourd'hui, ma mamie va m'apprendre à cuisiner la paella."
+    }
+   ],
+   "COND": [
+    {
+     "en": "Grandpa smiled and said that he would teach him if he practised regularly.",
+     "pl": "Dziadek się uśmiechnął i powiedział, że nauczy go grać, jeśli będzie regularnie ćwiczył.",
+     "es": "El abuelo sonrió y dijo que le daría clases de violín si practicaba con regularidad.",
+     "fr": "Souriant, le grand-père a dit qu'il se chargerait de son enseignement s'il pratiquait régulièrement."
+    }
+   ]
+  },
+  "es": {
+   "PERF": [
+    {
+     "es": "Les explica que su enfermedad le ha enseñado más que todas sus victorias.",
+     "pl": "Wyjaśnia im, że jego choroba nauczyła go więcej niż wszystkie zwycięstwa.",
+     "fr": "Il leur explique que sa maladie lui a appris plus que toutes ses victoires."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Enseña historia y diseño.",
+     "pl": "Uczy historii i projektowania.",
+     "fr": "Il enseigne l'histoire et le design."
+    },
+    {
+     "es": "La abuela le enseña su manera de cocinar.",
+     "pl": "Babcia uczy go swojego sposobu gotowania.",
+     "fr": "La mamie lui montre sa manière de cuisiner."
+    },
+    {
+     "es": "Henry es un inglés que enseña historia en un instituto de Oxford.",
+     "pl": "Henry jest Anglikiem, który uczy historii w szkole średniej w Oksfordzie.",
+     "fr": "Henry est un Anglais qui enseigne l'histoire dans un lycée à Oxford."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Il enseigne l'histoire et le design.",
+     "pl": "Uczy historii i projektowania.",
+     "es": "Enseña historia y diseño."
+    },
+    {
+     "fr": "Henry est un Anglais qui enseigne l'histoire dans un lycée à Oxford.",
+     "pl": "Henry jest Anglikiem, który uczy historii w szkole średniej w Oksfordzie.",
+     "es": "Henry es un inglés que enseña historia en un instituto de Oxford."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "boxing": {
+    "pl": "boks",
+    "es": "boxeo",
+    "fr": "boxe"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "cannot": {
+    "pl": "nie może",
+    "es": "no puede",
+    "fr": "ne peut pas"
+   },
+   "computer": {
+    "pl": "komputer",
+    "es": "ordenador",
+    "fr": "ordinateur"
+   },
+   "cook": {
+    "pl": "gotować",
+    "es": "cocinar",
+    "fr": "cuisiner"
+   },
+   "cooking": {
+    "pl": "gotowanie",
+    "es": "de cocina (culinario)",
+    "fr": "cuisine (culinaire)"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "defeated": {
+    "pl": "pokonała",
+    "es": "había vencido / vencido",
+    "fr": "a vaincu"
+   },
+   "design": {
+    "pl": "projekt; projektowanie",
+    "es": "diseño",
+    "fr": "design"
+   },
+   "dreamed": {
+    "pl": "marzył",
+    "es": "soñaba",
+    "fr": "rêvait"
+   },
+   "everything": {
+    "pl": "wszystko",
+    "es": "todo",
+    "fr": "tout"
+   },
+   "explains": {
+    "pl": "wyjaśnia",
+    "es": "explica",
+    "fr": "explique"
+   },
+   "going": {
+    "pl": "zamierza (is going to)",
+    "es": "va a (is going to)",
+    "fr": "going to – avoir l'intention de"
+   },
+   "grandpa": {
+    "pl": "dziadek",
+    "es": "abuelo",
+    "fr": "grand-père"
+   },
+   "granny": {
+    "pl": "babcia",
+    "es": "abuela",
+    "fr": "mamie"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "history": {
+    "pl": "historia",
+    "es": "historia",
+    "fr": "histoire"
+   },
+   "hitting": {
+    "pl": "bicie, uderzanie",
+    "es": "golpear",
+    "fr": "frapper (le fait de frapper)"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "literature": {
+    "pl": "literatura",
+    "es": "literatura",
+    "fr": "littérature"
+   },
+   "malady": {
+    "pl": "choroba",
+    "es": "enfermedad",
+    "fr": "maladie"
+   },
+   "mattered": {
+    "pl": "liczyła się",
+    "es": "importaba",
+    "fr": "comptait"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "more": {
+    "pl": "więcej",
+    "es": "más",
+    "fr": "plus"
+   },
+   "my": {
+    "pl": "mój",
+    "es": "mi",
+    "fr": "mon, ma, mes"
+   },
+   "mystery": {
+    "pl": "tajemnica",
+    "es": "misterio",
+    "fr": "mystère"
+   },
+   "nevertheless": {
+    "pl": "jednak, mimo to",
+    "es": "sin embargo",
+    "fr": "néanmoins"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "paella": {
+    "pl": "paella",
+    "es": "paella (plato)",
+    "fr": "paella (plat)"
+   },
+   "people": {
+    "pl": "ludzie",
+    "es": "la gente",
+    "fr": "gens"
+   },
+   "practised": {
+    "pl": "ćwiczyła",
+    "es": "practicaba",
+    "fr": "s'entraînait"
+   },
+   "real": {
+    "pl": "prawdziwy",
+    "es": "verdadero",
+    "fr": "vrai"
+   },
+   "really": {
+    "pl": "naprawdę",
+    "es": "realmente",
+    "fr": "vraiment"
+   },
+   "regularly": {
+    "pl": "regularnie",
+    "es": "de forma regular",
+    "fr": "régulièrement"
+   },
+   "resolving": {
+    "pl": "rozwiązania (dream of resolving – marzyć o rozwiązaniu)",
+    "es": "resolver (dream of resolving – soñar con resolver)",
+    "fr": "résoudre (dream of resolving – rêver de résoudre)"
+   },
+   "said": {
+    "pl": "powiedział",
+    "es": "dijo",
+    "fr": "a dit"
+   },
+   "smiled": {
+    "pl": "uśmiechnął się",
+    "es": "sonrió",
+    "fr": "a souri"
+   },
+   "taught": {
+    "pl": "uczył",
+    "es": "enseñó",
+    "fr": "enseignait"
+   },
+   "teach": {
+    "pl": "nauczyć",
+    "es": "enseñar",
+    "fr": "enseigner"
+   },
+   "teaches": {
+    "pl": "uczy",
+    "es": "enseña",
+    "fr": "enseigne"
+   },
+   "than": {
+    "pl": "niż",
+    "es": "que (comparativo)",
+    "fr": "que"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "understands": {
+    "pl": "rozumie",
+    "es": "comprende",
+    "fr": "comprend"
+   },
+   "victor": {
+    "pl": "Victor (imię)",
+    "es": "Victor (nombre)",
+    "fr": "Victor (prénom)"
+   },
+   "victories": {
+    "pl": "zwycięstwa",
+    "es": "las victorias",
+    "fr": "victoires"
+   },
+   "way": {
+    "pl": "sposób",
+    "es": "manera",
+    "fr": "manière"
+   },
+   "what": {
+    "pl": "co",
+    "es": "lo que",
+    "fr": "ce que"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "zoe": {
+    "pl": "Zoe (imię)",
+    "es": "Zoe (nombre)",
+    "fr": "Zoe (prénom)"
+   }
+  },
+  "es": {
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "cocinar": {
+    "pl": "gotować",
+    "fr": "cuisiner"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "diseño": {
+    "pl": "wzór",
+    "fr": "design, motif"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "enfermedad": {
+    "pl": "choroba",
+    "fr": "maladie"
+   },
+   "enseña": {
+    "pl": "uczy",
+    "fr": "enseigne"
+   },
+   "enseñado": {
+    "pl": "nauczyło",
+    "fr": "appris (apprendre)"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "explica": {
+    "pl": "wyjaśnia",
+    "fr": "explique"
+   },
+   "ha": {
+    "pl": "ma (czasownik pomocniczy)",
+    "fr": "a (auxiliaire)"
+   },
+   "henry": {
+    "pl": "Henry (imię)",
+    "fr": "Henry (prénom)"
+   },
+   "historia": {
+    "pl": "historia",
+    "fr": "histoire"
+   },
+   "inglés": {
+    "pl": "angielski",
+    "fr": "anglais"
+   },
+   "instituto": {
+    "pl": "szkoła średnia",
+    "fr": "institut"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "les": {
+    "pl": "im",
+    "fr": "leur"
+   },
+   "manera": {
+    "pl": "sposób",
+    "fr": "manière"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "oxford": {
+    "pl": "Oksford (miasto)",
+    "fr": "Oxford (ville)"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "victorias": {
+    "pl": "zwycięstwa",
+    "fr": "victoires"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "anglais": {
+    "pl": "po angielsku",
+    "es": "inglés"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "design": {
+    "pl": "wzór",
+    "es": "diseño"
+   },
+   "enseigne": {
+    "pl": "uczy",
+    "es": "enseña"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "henry": {
+    "pl": "Henry (imię)",
+    "es": "Henry (nombre)"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'histoire": {
+    "pl": "historia",
+    "es": "la historia"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lycée": {
+    "pl": "szkoła średnia",
+    "es": "instituto"
+   },
+   "oxford": {
+    "pl": "Oksford (miasto)",
+    "es": "Oxford (ciudad)"
+   },
+   "qui": {
+    "pl": "który",
+    "es": "que"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1037,77 @@
    "were teaching": "en/tts/fc234c8cb9a6.m4a",
    "am teaching": "en/tts/785d9bbf3cfc.m4a",
    "are teaching": "en/tts/193b9c896555.m4a",
-   "is teaching": "en/tts/7572d011b231.m4a"
+   "is teaching": "en/tts/7572d011b231.m4a",
+   "The malady had not defeated him but had taught him what really mattered.": "en/tts/8a5d24a2ad78.m4a",
+   "Nevertheless, he taught them that boxing is not about hitting people.": "en/tts/74b424172863.m4a",
+   "Victor taught literature and dreamed of resolving a real mystery one day.": "en/tts/06018181719b.m4a",
+   "He explains to them that his malady taught him more than all his victories.": "en/tts/98a5d8fe0dbf.m4a",
+   "He teaches history and design.": "en/tts/8247618e34a0.m4a",
+   "Granny teaches him her way of cooking.": "en/tts/8f5c202fca3f.m4a",
+   "Zoe understands that the computer cannot teach her everything.": "en/tts/009595167a9e.m4a",
+   "Today my granny is going to teach me to cook paella.": "en/tts/c63fba7fbd34.m4a",
+   "Grandpa smiled and said that he would teach him if he practised regularly.": "en/tts/6db8e6bf695a.m4a",
+   "cannot": "en/tts/6f1277df454c.m4a",
+   "cook": "en/tts/0fe1f79e7938.m4a",
+   "cooking": "en/tts/b6f468b207ac.m4a",
+   "defeated": "en/tts/373e993b361e.m4a",
+   "dreamed": "en/tts/415117739ac8.m4a",
+   "explains": "en/tts/508a51eec1ae.m4a",
+   "granny": "en/tts/06491fa7409a.m4a",
+   "hitting": "en/tts/838f723c2edf.m4a",
+   "literature": "en/tts/98af56f83825.m4a",
+   "malady": "en/tts/d8ddb98f4fe3.m4a",
+   "mattered": "en/tts/c94dc187aaf9.m4a",
+   "mystery": "en/tts/1dcb5242fcf1.m4a",
+   "nevertheless": "en/tts/9460428535ac.m4a",
+   "paella": "en/tts/6a61d8eca48b.m4a",
+   "practised": "en/tts/f328bf5aa1c6.m4a",
+   "regularly": "en/tts/0bf493cbaff3.m4a",
+   "resolving": "en/tts/e29c5ddf3f7b.m4a",
+   "understands": "en/tts/66ccd2fa2079.m4a",
+   "victories": "en/tts/f829971dab0d.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "about": "en/tts/688722a467b2.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "boxing": "en/tts/9b40ee7cee38.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "computer": "en/tts/dde31fcfc744.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "design": "en/tts/3d9d0dc247e2.m4a",
+   "everything": "en/tts/55db578ae716.m4a",
+   "going": "en/tts/bef09607bf6f.m4a",
+   "grandpa": "en/tts/218138866416.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "history": "en/tts/43b42c3c7a86.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "more": "en/tts/d1dabb7a8faa.m4a",
+   "my": "en/tts/16ac312bf4e7.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "people": "en/tts/4da335980063.m4a",
+   "real": "en/tts/337c68d836dc.m4a",
+   "really": "en/tts/0530010cb0c3.m4a",
+   "said": "en/tts/094d41662475.m4a",
+   "smiled": "en/tts/21b08e7e4665.m4a",
+   "than": "en/tts/bde89601e5e8.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "victor": "en/tts/410dcba0ec81.m4a",
+   "way": "en/tts/0516218f1d3d.m4a",
+   "what": "en/tts/545169d0dca4.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "zoe": "en/tts/08de6f6194cc.m4a"
   },
   "es": {
    "enseñar": "es/tts/a0c374f239f4.m4a",
@@ -502,7 +1175,38 @@
    "enseñaras": "es/tts/56437bfc5939.m4a",
    "enseñáramos": "es/tts/9141d69259ab.m4a",
    "enseñarais": "es/tts/ce6ce577a23b.m4a",
-   "enseñaran": "es/tts/1cbc33fd73fa.m4a"
+   "enseñaran": "es/tts/1cbc33fd73fa.m4a",
+   "Les explica que su enfermedad le ha enseñado más que todas sus victorias.": "es/tts/5b61557701b0.m4a",
+   "Enseña historia y diseño.": "es/tts/7235057776e3.m4a",
+   "La abuela le enseña su manera de cocinar.": "es/tts/c5e9f1564241.m4a",
+   "Henry es un inglés que enseña historia en un instituto de Oxford.": "es/tts/3976c32c28e9.m4a",
+   "cocinar": "es/tts/535754625d35.m4a",
+   "diseño": "es/tts/8833140b3664.m4a",
+   "enseñado": "es/tts/02c47ab47af9.m4a",
+   "explica": "es/tts/4eff2ae6fa3d.m4a",
+   "instituto": "es/tts/6d8524d609af.m4a",
+   "oxford": "es/tts/5e05cef74656.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "victorias": "es/tts/aec0d6cd17a1.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "enfermedad": "es/tts/59ab76329251.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "ha": "es/tts/3a5e58840db0.m4a",
+   "henry": "es/tts/7d9e3099b907.m4a",
+   "historia": "es/tts/1daa2e48207e.m4a",
+   "inglés": "es/tts/33e0ab3aa4af.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "les": "es/tts/54b55284d5ba.m4a",
+   "manera": "es/tts/0ec01b38b507.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "enseigner": "fr/tts/fafd6eddd818.m4a",
@@ -566,7 +1270,23 @@
    "ait enseigné": "fr/tts/a2843f7333db.m4a",
    "ayons enseigné": "fr/tts/913815c77f1b.m4a",
    "ayez enseigné": "fr/tts/2cb28bd9816b.m4a",
-   "aient enseigné": "fr/tts/7898d7aef7dd.m4a"
+   "aient enseigné": "fr/tts/7898d7aef7dd.m4a",
+   "Il enseigne l'histoire et le design.": "fr/tts/6a8362a65ab6.m4a",
+   "Henry est un Anglais qui enseigne l'histoire dans un lycée à Oxford.": "fr/tts/f96f0dea24ae.m4a",
+   "anglais": "fr/tts/56f313536301.m4a",
+   "design": "fr/tts/28313ac56a14.m4a",
+   "lycée": "fr/tts/3c934a5da99f.m4a",
+   "oxford": "fr/tts/b1ca4b530d10.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "henry": "fr/tts/825097532aee.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "l'histoire": "fr/tts/e4ffac704141.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "qui": "fr/tts/5858ff8072d2.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

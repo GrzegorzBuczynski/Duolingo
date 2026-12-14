@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zarządzałem / zarządzałam (wcześniej)",
-    "zarządzałeś / zarządzałaś (wcześniej)",
-    "zarządzał / zarządzała (wcześniej)",
-    "zarządzaliśmy / zarządzałyśmy (wcześniej)",
-    "zarządzaliście / zarządzałyście (wcześniej)",
-    "zarządzali / zarządzały (wcześniej)"
+    "zarządzałem / zarządzałam",
+    "zarządzałeś / zarządzałaś",
+    "zarządzał / zarządzała",
+    "zarządzaliśmy / zarządzałyśmy",
+    "zarządzaliście / zarządzałyście",
+    "zarządzali / zarządzały"
    ],
    "LIT": [
     "zarządzałem / zarządzałam",
@@ -42,12 +42,12 @@
     "zarządzali / zarządzały"
    ],
    "PERF": [
-    "zarządzałem / zarządzałam (już)",
-    "zarządzałeś / zarządzałaś (już)",
-    "zarządzał / zarządzała (już)",
-    "zarządzaliśmy / zarządzałyśmy (już)",
-    "zarządzaliście / zarządzałyście (już)",
-    "zarządzali / zarządzały (już)"
+    "zarządzałem / zarządzałam",
+    "zarządzałeś / zarządzałaś",
+    "zarządzał / zarządzała",
+    "zarządzaliśmy / zarządzałyśmy",
+    "zarządzaliście / zarządzałyście",
+    "zarządzali / zarządzały"
    ],
    "PRES": [
     "zarządzam",
@@ -58,20 +58,20 @@
     "zarządzają"
    ],
    "CONT": [
-    "zarządzam (teraz)",
-    "zarządzasz (teraz)",
-    "zarządza (teraz)",
-    "zarządzamy (teraz)",
-    "zarządzacie (teraz)",
-    "zarządzają (teraz)"
+    "zarządzam",
+    "zarządzasz",
+    "zarządza",
+    "zarządzamy",
+    "zarządzacie",
+    "zarządzają"
    ],
    "NEAR": [
-    "będę zarządzał / zarządzała (zaraz)",
-    "będziesz zarządzał / zarządzała (zaraz)",
-    "będzie zarządzał / zarządzała (zaraz)",
-    "będziemy zarządzali / zarządzały (zaraz)",
-    "będziecie zarządzali / zarządzały (zaraz)",
-    "będą zarządzali / zarządzały (zaraz)"
+    "będę zarządzał / zarządzała",
+    "będziesz zarządzał / zarządzała",
+    "będzie zarządzał / zarządzała",
+    "będziemy zarządzali / zarządzały",
+    "będziecie zarządzali / zarządzały",
+    "będą zarządzali / zarządzały"
    ],
    "FUT": [
     "będę zarządzał / zarządzała",
@@ -90,12 +90,12 @@
     "zarządzaliby / zarządzałyby"
    ],
    "COND2": [
-    "zarządzałbym / zarządzałabym (wtedy)",
-    "zarządzałbyś / zarządzałabyś (wtedy)",
-    "zarządzałby / zarządzałaby (wtedy)",
-    "zarządzalibyśmy / zarządzałybyśmy (wtedy)",
-    "zarządzalibyście / zarządzałybyście (wtedy)",
-    "zarządzaliby / zarządzałyby (wtedy)"
+    "zarządzałbym / zarządzałabym",
+    "zarządzałbyś / zarządzałabyś",
+    "zarządzałby / zarządzałaby",
+    "zarządzalibyśmy / zarządzałybyśmy",
+    "zarządzalibyście / zarządzałybyście",
+    "zarządzaliby / zarządzałyby"
    ],
    "SUBJ": [
     "żebym zarządzał / zarządzała",
@@ -106,12 +106,12 @@
     "żeby zarządzali / zarządzały"
    ],
    "SUBJ2": [
-    "żebym zarządzał / zarządzała (wtedy)",
-    "żebyś zarządzał / zarządzała (wtedy)",
-    "żeby zarządzał / zarządzała (wtedy)",
-    "żebyśmy zarządzali / zarządzały (wtedy)",
-    "żebyście zarządzali / zarządzały (wtedy)",
-    "żeby zarządzali / zarządzały (wtedy)"
+    "żebym zarządzał / zarządzała",
+    "żebyś zarządzał / zarządzała",
+    "żeby zarządzał / zarządzała",
+    "żebyśmy zarządzali / zarządzały",
+    "żebyście zarządzali / zarządzały",
+    "żeby zarządzali / zarządzały"
    ]
   },
   "en": {
@@ -410,10 +410,160 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "His boss managed a big area full of machines.",
+     "pl": "Jego szef zarządzał dużym obszarem pełnym maszyn.",
+     "es": "Su jefe gestionaba una gran zona llena de máquinas.",
+     "fr": "Son chef gérait une grande zone pleine de machines."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Su jefe gestionaba una gran zona llena de máquinas.",
+     "pl": "Jego szef zarządzał dużym obszarem pełnym maszyn.",
+     "fr": "Son chef gérait une grande zone pleine de machines."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Son chef gérait une grande zone pleine de machines.",
+     "pl": "Jego szef zarządzał dużym obszarem pełnym maszyn.",
+     "es": "Su jefe gestionaba una gran zona llena de máquinas."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "area": {
+    "pl": "teren",
+    "es": "zona",
+    "fr": "zone"
+   },
+   "big": {
+    "pl": "duży",
+    "es": "grande",
+    "fr": "grand"
+   },
+   "boss": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "full": {
+    "pl": "pełen",
+    "es": "lleno",
+    "fr": "plein"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "machines": {
+    "pl": "maszyny",
+    "es": "máquinas",
+    "fr": "machines"
+   },
+   "managed": {
+    "pl": "udało mu się",
+    "es": "gestionaba",
+    "fr": "réussit à"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   }
+  },
+  "es": {
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "gestionaba": {
+    "pl": "zarządzał",
+    "fr": "il gérait"
+   },
+   "gran": {
+    "pl": "wielki",
+    "fr": "grand"
+   },
+   "jefe": {
+    "pl": "szef",
+    "fr": "chef"
+   },
+   "llena": {
+    "pl": "pełna",
+    "fr": "pleine"
+   },
+   "máquinas": {
+    "pl": "maszyny",
+    "fr": "machines"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "zona": {
+    "pl": "obszar",
+    "fr": "zone"
+   }
+  },
+  "fr": {
+   "chef": {
+    "pl": "szef",
+    "es": "jefe"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "grande": {
+    "pl": "wielka",
+    "es": "grande"
+   },
+   "gérait": {
+    "pl": "zarządzał",
+    "es": "gestionaba"
+   },
+   "machines": {
+    "pl": "maszyny",
+    "es": "máquinas"
+   },
+   "pleine": {
+    "pl": "pełna",
+    "es": "llena"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "zone": {
+    "pl": "strefa",
+    "es": "zona"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +584,16 @@
    "were managing": "en/tts/50213b2f34c1.m4a",
    "am managing": "en/tts/9a57c17a1f29.m4a",
    "are managing": "en/tts/078cc6f3386e.m4a",
-   "is managing": "en/tts/c9afc8ed951f.m4a"
+   "is managing": "en/tts/c9afc8ed951f.m4a",
+   "His boss managed a big area full of machines.": "en/tts/0006ecc7c108.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "area": "en/tts/a985336f1f80.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "full": "en/tts/123bd5449a17.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "machines": "en/tts/abf25461e18e.m4a",
+   "of": "en/tts/9429daefc494.m4a"
   },
   "es": {
    "gestionar": "es/tts/7747f9b5e4f6.m4a",
@@ -443,7 +602,6 @@
    "habíamos gestionado": "es/tts/9ee7e0233e54.m4a",
    "habíais gestionado": "es/tts/f3a37771b475.m4a",
    "habían gestionado": "es/tts/2881dab6b0f7.m4a",
-   "gestionaba": "es/tts/c0d76276eec5.m4a",
    "gestionabas": "es/tts/da5fca0ff298.m4a",
    "gestionábamos": "es/tts/4786ecacd056.m4a",
    "gestionabais": "es/tts/cef6f3b859db.m4a",
@@ -502,7 +660,17 @@
    "gestionaras": "es/tts/7895ade702c6.m4a",
    "gestionáramos": "es/tts/a139104d76f7.m4a",
    "gestionarais": "es/tts/e81bc2f00386.m4a",
-   "gestionaran": "es/tts/a90146a28339.m4a"
+   "gestionaran": "es/tts/a90146a28339.m4a",
+   "gestionaba": "es/tts/c0d76276eec5.m4a",
+   "Su jefe gestionaba una gran zona llena de máquinas.": "es/tts/4bf9b7287b86.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "gran": "es/tts/0fdd39fe0665.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "llena": "es/tts/078513cfb15a.m4a",
+   "máquinas": "es/tts/c2b45f7c5669.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "zona": "es/tts/7965c16ac060.m4a"
   },
   "fr": {
    "gérer": "fr/tts/0e0eeb5d0815.m4a",
@@ -566,7 +734,16 @@
    "ait géré": "fr/tts/f6188ffa04c1.m4a",
    "ayons géré": "fr/tts/bc08fae7fb2d.m4a",
    "ayez géré": "fr/tts/fe92da1302e4.m4a",
-   "aient géré": "fr/tts/2a4da5c2c3af.m4a"
+   "aient géré": "fr/tts/2a4da5c2c3af.m4a",
+   "Son chef gérait une grande zone pleine de machines.": "fr/tts/37ca4997e89a.m4a",
+   "machines": "fr/tts/44caf8b7a8c0.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "grande": "fr/tts/53e6217aea64.m4a",
+   "pleine": "fr/tts/f944c17d5abb.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "zone": "fr/tts/a881144d4493.m4a"
   }
  }
 }

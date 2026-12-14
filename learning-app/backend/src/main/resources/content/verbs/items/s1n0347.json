@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przyznałem / przyznałam się (wcześniej)",
-    "przyznałeś / przyznałaś się (wcześniej)",
-    "przyznał / przyznała się (wcześniej)",
-    "przyznaliśmy / przyznałyśmy się (wcześniej)",
-    "przyznaliście / przyznałyście się (wcześniej)",
-    "przyznali / przyznały się (wcześniej)"
+    "przyznałem / przyznałam się",
+    "przyznałeś / przyznałaś się",
+    "przyznał / przyznała się",
+    "przyznaliśmy / przyznałyśmy się",
+    "przyznaliście / przyznałyście się",
+    "przyznali / przyznały się"
    ],
    "LIT": [
     "przyznałem / przyznałam się",
@@ -42,12 +42,12 @@
     "przyznali / przyznały się"
    ],
    "PERF": [
-    "przyznałem / przyznałam się (już)",
-    "przyznałeś / przyznałaś się (już)",
-    "przyznał / przyznała się (już)",
-    "przyznaliśmy / przyznałyśmy się (już)",
-    "przyznaliście / przyznałyście się (już)",
-    "przyznali / przyznały się (już)"
+    "przyznałem / przyznałam się",
+    "przyznałeś / przyznałaś się",
+    "przyznał / przyznała się",
+    "przyznaliśmy / przyznałyśmy się",
+    "przyznaliście / przyznałyście się",
+    "przyznali / przyznały się"
    ],
    "PRES": [
     "przyznaję się",
@@ -58,20 +58,20 @@
     "przyznają się"
    ],
    "CONT": [
-    "przyznaję się (teraz)",
-    "przyznajesz się (teraz)",
-    "przyznaje się (teraz)",
-    "przyznajemy się (teraz)",
-    "przyznajecie się (teraz)",
-    "przyznają się (teraz)"
+    "przyznaję się",
+    "przyznajesz się",
+    "przyznaje się",
+    "przyznajemy się",
+    "przyznajecie się",
+    "przyznają się"
    ],
    "NEAR": [
-    "przyznam się (zaraz)",
-    "przyznasz się (zaraz)",
-    "przyzna się (zaraz)",
-    "przyznamy się (zaraz)",
-    "przyznacie się (zaraz)",
-    "przyznają się (zaraz)"
+    "przyznam się",
+    "przyznasz się",
+    "przyzna się",
+    "przyznamy się",
+    "przyznacie się",
+    "przyznają się"
    ],
    "FUT": [
     "przyznam się",
@@ -90,12 +90,12 @@
     "przyznaliby / przyznałyby się"
    ],
    "COND2": [
-    "przyznałbym / przyznałabym się (wtedy)",
-    "przyznałbyś / przyznałabyś się (wtedy)",
-    "przyznałby / przyznałaby się (wtedy)",
-    "przyznalibyśmy / przyznałybyśmy się (wtedy)",
-    "przyznalibyście / przyznałybyście się (wtedy)",
-    "przyznaliby / przyznałyby się (wtedy)"
+    "przyznałbym / przyznałabym się",
+    "przyznałbyś / przyznałabyś się",
+    "przyznałby / przyznałaby się",
+    "przyznalibyśmy / przyznałybyśmy się",
+    "przyznalibyście / przyznałybyście się",
+    "przyznaliby / przyznałyby się"
    ],
    "SUBJ": [
     "żebym się przyznał / przyznała",
@@ -106,12 +106,12 @@
     "żeby się przyznali / przyznały"
    ],
    "SUBJ2": [
-    "żebym się przyznał / przyznała (wtedy)",
-    "żebyś się przyznał / przyznała (wtedy)",
-    "żeby się przyznał / przyznała (wtedy)",
-    "żebyśmy się przyznali / przyznały (wtedy)",
-    "żebyście się przyznali / przyznały (wtedy)",
-    "żeby się przyznali / przyznały (wtedy)"
+    "żebym się przyznał / przyznała",
+    "żebyś się przyznał / przyznała",
+    "żeby się przyznał / przyznała",
+    "żebyśmy się przyznali / przyznały",
+    "żebyście się przyznali / przyznały",
+    "żeby się przyznali / przyznały"
    ]
   },
   "en": {
@@ -410,20 +410,215 @@
   }
  },
  "examples": {},
- "glossary": {
-  "en": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "After breakfast, Tom admitted the truth to his mother.",
+     "pl": "Po śniadaniu Tom przyznał się mamie do prawdy.",
+     "es": "Después del desayuno, Tom le confesó la verdad a su madre.",
+     "fr": "Après le petit déjeuner, Tom a avoué la vérité à sa mère."
+    },
+    {
+     "en": "She admitted that few candidates had stayed so calm while working blind.",
+     "pl": "Przyznała, że mało który kandydat zachował tak spokój, pracując na ślepo.",
+     "es": "Admitió que muy pocos candidatos se habían mantenido tan serenos mientras trabajaban a ciegas.",
+     "fr": "Elle admit que peu de candidats étaient restés aussi calmes en travaillant sans rien voir."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "He admits that he hates the smoke, but that he isn't unfriendly.",
+     "pl": "Przyznaje, że nienawidzi dymu, ale że nie jest niemiły.",
+     "es": "Confiesa que odia el humo, pero que no es antipático.",
+     "fr": "Il avoue qu'il déteste la fumée, mais qu'il n'est pas antipathique."
+    }
+   ]
+  },
   "es": {},
-  "fr": {}
+  "fr": {
+   "PRES": [
+    {
+     "fr": "L'assistant devient pâle et avoue tout.",
+     "pl": "Asystent staje się blady i przyznaje się do wszystkiego.",
+     "es": "El asistente se pone pálido y confiesa todo."
+    }
+   ]
+  }
+ },
+ "glossary": {
+  "en": {
+   "admits": {
+    "pl": "przyznaje",
+    "es": "admite",
+    "fr": "avoue"
+   },
+   "admitted": {
+    "pl": "przyznał",
+    "es": "admitió",
+    "fr": "a admis"
+   },
+   "after": {
+    "pl": "po",
+    "es": "después de",
+    "fr": "après"
+   },
+   "blind": {
+    "pl": "ślepy",
+    "es": "ciego",
+    "fr": "aveugle"
+   },
+   "breakfast": {
+    "pl": "śniadanie",
+    "es": "desayuno",
+    "fr": "petit déjeuner"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "calm": {
+    "pl": "spokojny",
+    "es": "tranquilo",
+    "fr": "calme"
+   },
+   "candidates": {
+    "pl": "kandydatów",
+    "es": "candidatos",
+    "fr": "candidats"
+   },
+   "few": {
+    "pl": "kilka",
+    "es": "pocos",
+    "fr": "quelques"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "hates": {
+    "pl": "nienawidzi",
+    "es": "odia",
+    "fr": "déteste"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "isn't": {
+    "pl": "nie jest (is not)",
+    "es": "no es (is not)",
+    "fr": "n'est pas (is not)"
+   },
+   "mother": {
+    "pl": "mama",
+    "es": "madre",
+    "fr": "mère"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "smoke": {
+    "pl": "dym",
+    "es": "humo",
+    "fr": "fumée"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "stayed": {
+    "pl": "została",
+    "es": "se quedó",
+    "fr": "est resté"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)",
+    "fr": "Tom (prénom)"
+   },
+   "truth": {
+    "pl": "prawda",
+    "es": "verdad",
+    "fr": "vérité"
+   },
+   "unfriendly": {
+    "pl": "niemiły, nieprzyjazny",
+    "es": "antipático, poco amable",
+    "fr": "antipathique, pas aimable"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   },
+   "working": {
+    "pl": "pracować",
+    "es": "trabajar",
+    "fr": "travailler"
+   }
+  },
+  "es": {},
+  "fr": {
+   "avoue": {
+    "pl": "przyznaje (avouer)",
+    "es": "confiesa (avouer)"
+   },
+   "devient": {
+    "pl": "staje się",
+    "es": "se pone / se vuelve"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "l'assistant": {
+    "pl": "asystent",
+    "es": "asistente"
+   },
+   "pâle": {
+    "pl": "blady",
+    "es": "pálido"
+   },
+   "tout": {
+    "pl": "wszystko",
+    "es": "todo"
+   }
+  }
  },
  "audio": {
   "en": {
    "to admit": "en/tts/59461189f189.m4a",
    "had admitted": "en/tts/dd348a67e891.m4a",
-   "admitted": "en/tts/1371b99135fa.m4a",
    "have admitted": "en/tts/d0610782540b.m4a",
    "has admitted": "en/tts/370a2d3ef05a.m4a",
    "admit": "en/tts/423e4a8bfd88.m4a",
-   "admits": "en/tts/cf6da2740836.m4a",
    "am going to admit": "en/tts/c69c25b55f68.m4a",
    "are going to admit": "en/tts/4274825872ab.m4a",
    "is going to admit": "en/tts/afd3d5f8b11d.m4a",
@@ -434,7 +629,37 @@
    "were admitting": "en/tts/ca21868733b4.m4a",
    "am admitting": "en/tts/e0f195dcf984.m4a",
    "are admitting": "en/tts/e27a9a96141a.m4a",
-   "is admitting": "en/tts/d4d121b17469.m4a"
+   "is admitting": "en/tts/d4d121b17469.m4a",
+   "After breakfast, Tom admitted the truth to his mother.": "en/tts/ddad7b8e8bb2.m4a",
+   "He admits that he hates the smoke, but that he isn't unfriendly.": "en/tts/aa49ce431f67.m4a",
+   "hates": "en/tts/bebf93f4f440.m4a",
+   "isn't": "en/tts/067a9ee9e2a6.m4a",
+   "unfriendly": "en/tts/bf35db4a2663.m4a",
+   "admitted": "en/tts/1371b99135fa.m4a",
+   "admits": "en/tts/cf6da2740836.m4a",
+   "She admitted that few candidates had stayed so calm while working blind.": "en/tts/a666194d0818.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "blind": "en/tts/e215adbde7f9.m4a",
+   "breakfast": "en/tts/aac63d36e600.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "calm": "en/tts/7d827cb2dceb.m4a",
+   "candidates": "en/tts/aa1f2777e2a6.m4a",
+   "few": "en/tts/cedc69578d03.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "mother": "en/tts/cb7899fd984e.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "smoke": "en/tts/0b318d133e89.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "stayed": "en/tts/13a415c57e03.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tom": "en/tts/f671cd79de78.m4a",
+   "truth": "en/tts/d20825b011bd.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a",
+   "working": "en/tts/41b5816865c6.m4a"
   },
   "es": {
    "admitir": "es/tts/ab455cfdc05e.m4a",
@@ -528,7 +753,6 @@
    "avons avoué": "fr/tts/6d9d05039cd0.m4a",
    "avez avoué": "fr/tts/53302a39c9fb.m4a",
    "ont avoué": "fr/tts/671530912fdc.m4a",
-   "avoue": "fr/tts/bd66c59029bd.m4a",
    "avoues": "fr/tts/6e0407744833.m4a",
    "avouons": "fr/tts/fd848969a4a0.m4a",
    "avouez": "fr/tts/b309d88c8de9.m4a",
@@ -566,7 +790,14 @@
    "ait avoué": "fr/tts/1d7a3c8746f5.m4a",
    "ayons avoué": "fr/tts/6a41a1a36c25.m4a",
    "ayez avoué": "fr/tts/cb537e6630af.m4a",
-   "aient avoué": "fr/tts/ffcb7d3e76bc.m4a"
+   "aient avoué": "fr/tts/ffcb7d3e76bc.m4a",
+   "avoue": "fr/tts/bd66c59029bd.m4a",
+   "L'assistant devient pâle et avoue tout.": "fr/tts/821dacbcbe72.m4a",
+   "devient": "fr/tts/0d13d5b3d0c1.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "l'assistant": "fr/tts/4a9d4656589f.m4a",
+   "pâle": "fr/tts/5f866f5e0e20.m4a",
+   "tout": "fr/tts/68c2804255a5.m4a"
   }
  }
 }

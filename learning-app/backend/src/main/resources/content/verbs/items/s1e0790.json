@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wyszedłem / wyszłam (wcześniej)",
-    "wyszedłeś / wyszłaś (wcześniej)",
-    "wyszedł / wyszła (wcześniej)",
-    "wyszliśmy / wyszłyśmy (wcześniej)",
-    "wyszliście / wyszłyście (wcześniej)",
-    "wyszli / wyszły (wcześniej)"
+    "wyszedłem / wyszłam",
+    "wyszedłeś / wyszłaś",
+    "wyszedł / wyszła",
+    "wyszliśmy / wyszłyśmy",
+    "wyszliście / wyszłyście",
+    "wyszli / wyszły"
    ],
    "LIT": [
     "wyszedłem / wyszłam",
@@ -42,12 +42,12 @@
     "wyszli / wyszły"
    ],
    "PERF": [
-    "wyszedłem / wyszłam (już)",
-    "wyszedłeś / wyszłaś (już)",
-    "wyszedł / wyszła (już)",
-    "wyszliśmy / wyszłyśmy (już)",
-    "wyszliście / wyszłyście (już)",
-    "wyszli / wyszły (już)"
+    "wyszedłem / wyszłam",
+    "wyszedłeś / wyszłaś",
+    "wyszedł / wyszła",
+    "wyszliśmy / wyszłyśmy",
+    "wyszliście / wyszłyście",
+    "wyszli / wyszły"
    ],
    "PRES": [
     "wychodzę",
@@ -58,20 +58,20 @@
     "wychodzą"
    ],
    "CONT": [
-    "wychodzę (teraz)",
-    "wychodzisz (teraz)",
-    "wychodzi (teraz)",
-    "wychodzimy (teraz)",
-    "wychodzicie (teraz)",
-    "wychodzą (teraz)"
+    "wychodzę",
+    "wychodzisz",
+    "wychodzi",
+    "wychodzimy",
+    "wychodzicie",
+    "wychodzą"
    ],
    "NEAR": [
-    "wyjdę (zaraz)",
-    "wyjdziesz (zaraz)",
-    "wyjdzie (zaraz)",
-    "wyjdziemy (zaraz)",
-    "wyjdziecie (zaraz)",
-    "wyjdą (zaraz)"
+    "wyjdę",
+    "wyjdziesz",
+    "wyjdzie",
+    "wyjdziemy",
+    "wyjdziecie",
+    "wyjdą"
    ],
    "FUT": [
     "wyjdę",
@@ -90,12 +90,12 @@
     "wyszliby / wyszłyby"
    ],
    "COND2": [
-    "wyszedłbym / wyszłabym (wtedy)",
-    "wyszedłbyś / wyszłabyś (wtedy)",
-    "wyszedłby / wyszłaby (wtedy)",
-    "wyszlibyśmy / wyszłybyśmy (wtedy)",
-    "wyszlibyście / wyszłybyście (wtedy)",
-    "wyszliby / wyszłyby (wtedy)"
+    "wyszedłbym / wyszłabym",
+    "wyszedłbyś / wyszłabyś",
+    "wyszedłby / wyszłaby",
+    "wyszlibyśmy / wyszłybyśmy",
+    "wyszlibyście / wyszłybyście",
+    "wyszliby / wyszłyby"
    ],
    "SUBJ": [
     "żebym wyszedł / wyszła",
@@ -106,12 +106,12 @@
     "żeby wyszli / wyszły"
    ],
    "SUBJ2": [
-    "żebym wyszedł / wyszła (wtedy)",
-    "żebyś wyszedł / wyszła (wtedy)",
-    "żeby wyszedł / wyszła (wtedy)",
-    "żebyśmy wyszli / wyszły (wtedy)",
-    "żebyście wyszli / wyszły (wtedy)",
-    "żeby wyszli / wyszły (wtedy)"
+    "żebym wyszedł / wyszła",
+    "żebyś wyszedł / wyszła",
+    "żeby wyszedł / wyszła",
+    "żebyśmy wyszli / wyszły",
+    "żebyście wyszli / wyszły",
+    "żeby wyszli / wyszły"
    ]
   },
   "en": {
@@ -410,10 +410,620 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "IMPF": [
+    {
+     "es": "El agua salía por todas partes y ella no sabía qué hacer.",
+     "pl": "Woda leciała wszędzie, a ona nie wiedziała, co robić.",
+     "fr": "L'eau coulait partout et elle ne savait pas quoi faire."
+    },
+    {
+     "es": "Cuando estaba cerca de la cima, vio vapor que salía entre las rocas.",
+     "pl": "Kiedy był blisko szczytu, zobaczył, że między skałami unosi się para.",
+     "fr": "Près du sommet, il a vu de la vapeur qui sortait entre les rochers."
+    },
+    {
+     "es": "De vez en cuando salía a hacer footing el domingo para mantenerse en forma.",
+     "pl": "Od czasu do czasu biegała w niedzielę, żeby utrzymać formę.",
+     "fr": "De temps en temps, elle faisait un footing le dimanche pour rester en forme."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Por eso consultó el horario de los trenes y salió muy temprano.",
+     "pl": "Dlatego sprawdziła rozkład jazdy pociągów i wyszła bardzo wcześnie.",
+     "fr": "C'est pourquoi elle a consulté l'horaire des trains et est sortie très tôt."
+    },
+    {
+     "es": "Salí y encontré a Diego, sin dormir, con pintura en la barbilla.",
+     "pl": "Wyszedłem i znalazłem Diego, niewyspanego, z farbą na podbródku.",
+     "fr": "Je suis sorti et j'ai trouvé Diego, qui n'avait pas dormi, avec de la peinture au menton."
+    },
+    {
+     "es": "Oscar salió de su casa con sus cables y una gran sonrisa.",
+     "pl": "Oscar wyszedł z domu ze swoimi kablami i szerokim uśmiechem.",
+     "fr": "Oscar est sorti de chez lui avec ses câbles et un grand sourire."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Después paga y sale.",
+     "pl": "Potem płaci i wychodzi.",
+     "fr": "Ensuite, il paie et sort."
+    },
+    {
+     "es": "La oveja sale con él.",
+     "pl": "Owca wychodzi z nim.",
+     "fr": "Le mouton sort avec lui."
+    },
+    {
+     "es": "Tom sale de viaje con su coche.",
+     "pl": "Tom wyjeżdża w podróż swoim samochodem.",
+     "fr": "Tom part en voyage avec sa voiture."
+    }
+   ],
+   "FUT": [
+    {
+     "es": "El cliente leerá el texto mañana y todo saldrá bien.",
+     "pl": "Klient przeczyta tekst jutro i wszystko pójdzie dobrze.",
+     "fr": "Le client lira le texte demain et tout se passera bien."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Un petit chaton sortit des buissons et fit un grand saut sur ses genoux.",
+     "pl": "Mały kociak wyskoczył z krzaków i wielkim skokiem wylądował na jego kolanach.",
+     "es": "Un gatito salió de los arbustos y dio un gran salto sobre sus rodillas."
+    }
+   ],
+   "IMPF": [
+    {
+     "fr": "Près du sommet, il a vu de la vapeur qui sortait entre les rochers.",
+     "pl": "Kiedy był blisko szczytu, zobaczył, że między skałami unosi się para.",
+     "es": "Cuando estaba cerca de la cima, vio vapor que salía entre las rocas."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "C'est pourquoi elle a consulté l'horaire des trains et est sortie très tôt.",
+     "pl": "Dlatego sprawdziła rozkład jazdy pociągów i wyszła bardzo wcześnie.",
+     "es": "Por eso consultó el horario de los trenes y salió muy temprano."
+    },
+    {
+     "fr": "Oscar est sorti de chez lui avec ses câbles et un grand sourire.",
+     "pl": "Oscar wyszedł z domu ze swoimi kablami i szerokim uśmiechem.",
+     "es": "Oscar salió de su casa con sus cables y una gran sonrisa."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Après, il paie et sort.",
+     "pl": "Potem płaci i wychodzi.",
+     "es": "Después paga y sale."
+    },
+    {
+     "fr": "Le mouton sort avec lui.",
+     "pl": "Owca wychodzi z nim.",
+     "es": "La oveja sale con él."
+    },
+    {
+     "fr": "Puis elle sort et marche le long de la vieille route.",
+     "pl": "Potem wychodzi i idzie wzdłuż starej drogi.",
+     "es": "Luego ella sale y camina a lo largo del camino antiguo."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "barbilla": {
+    "pl": "podbródek",
+    "fr": "menton"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
+   },
+   "cables": {
+    "pl": "kable",
+    "fr": "câbles"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "cima": {
+    "pl": "szczyt",
+    "fr": "sommet"
+   },
+   "cliente": {
+    "pl": "klient",
+    "fr": "client"
+   },
+   "coche": {
+    "pl": "samochód",
+    "fr": "voiture"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "consultó": {
+    "pl": "sprawdziła",
+    "fr": "elle a consulté"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "diego": {
+    "pl": "Diego (imię)",
+    "fr": "Diego (prénom)"
+   },
+   "domingo": {
+    "pl": "niedziela",
+    "fr": "dimanche"
+   },
+   "dormir": {
+    "pl": "spać",
+    "fr": "dormir"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "encontré": {
+    "pl": "znalazłem",
+    "fr": "j'ai trouvé"
+   },
+   "entre": {
+    "pl": "między",
+    "fr": "entre"
+   },
+   "eso": {
+    "pl": "to",
+    "fr": "cela"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "footing": {
+    "pl": "trucht, jogging",
+    "fr": "footing, jogging"
+   },
+   "forma": {
+    "pl": "sposób",
+    "fr": "forme"
+   },
+   "gran": {
+    "pl": "wielki",
+    "fr": "grand"
+   },
+   "hacer": {
+    "pl": "zrobić",
+    "fr": "faire"
+   },
+   "horario": {
+    "pl": "rozkład jazdy",
+    "fr": "horaire"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "leerá": {
+    "pl": "przeczyta",
+    "fr": "lira"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mantenerse": {
+    "pl": "utrzymywać się",
+    "fr": "se maintenir (garder la forme)"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "oscar": {
+    "pl": "Oscar (imię)",
+    "fr": "Oscar (prénom)"
+   },
+   "oveja": {
+    "pl": "owca",
+    "fr": "mouton"
+   },
+   "paga": {
+    "pl": "płaci",
+    "fr": "paie"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "partes": {
+    "pl": "części",
+    "fr": "parties"
+   },
+   "pintura": {
+    "pl": "farba",
+    "fr": "peinture"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "qué": {
+    "pl": "co",
+    "fr": "ce qui"
+   },
+   "rocas": {
+    "pl": "skały",
+    "fr": "rochers"
+   },
+   "sabía": {
+    "pl": "wiedział",
+    "fr": "savait"
+   },
+   "saldrá": {
+    "pl": "pójdzie (wyjdzie)",
+    "fr": "se passera (sortira)"
+   },
+   "sale": {
+    "pl": "wychodzi",
+    "fr": "part"
+   },
+   "salió": {
+    "pl": "wyszedł",
+    "fr": "sortit"
+   },
+   "salí": {
+    "pl": "wyszedłem",
+    "fr": "je suis sorti(e)"
+   },
+   "salía": {
+    "pl": "wychodził",
+    "fr": "quittait (sortait)"
+   },
+   "sin": {
+    "pl": "bez",
+    "fr": "sans"
+   },
+   "sonrisa": {
+    "pl": "uśmiech",
+    "fr": "sourire"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "temprano": {
+    "pl": "wcześnie",
+    "fr": "tôt"
+   },
+   "texto": {
+    "pl": "tekst",
+    "fr": "texte"
+   },
+   "todas": {
+    "pl": "wszystkie",
+    "fr": "toutes"
+   },
+   "todo": {
+    "pl": "wszystko",
+    "fr": "tout"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   },
+   "trenes": {
+    "pl": "pociągi",
+    "fr": "trains"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "vapor": {
+    "pl": "para (wodna)",
+    "fr": "vapeur"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "viaje": {
+    "pl": "podróż",
+    "fr": "voyage"
+   },
+   "vio": {
+    "pl": "zobaczył",
+    "fr": "a vu"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "après": {
+    "pl": "po",
+    "es": "después de"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "buissons": {
+    "pl": "krzaków",
+    "es": "arbustos"
+   },
+   "c'est": {
+    "pl": "to jest",
+    "es": "es / esto es"
+   },
+   "chaton": {
+    "pl": "kociak",
+    "es": "gatito"
+   },
+   "chez": {
+    "pl": "u",
+    "es": "en casa de"
+   },
+   "consulté": {
+    "pl": "sprawdziła",
+    "es": "consultó, comprobó"
+   },
+   "câbles": {
+    "pl": "kable (rozruchowe)",
+    "es": "cables (de arranque)"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "entre": {
+    "pl": "między",
+    "es": "entre"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "fit": {
+    "pl": "zrobiła (faire)",
+    "es": "hizo (faire)"
+   },
+   "genoux": {
+    "pl": "kolana",
+    "es": "rodillas"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'horaire": {
+    "pl": "plan (harmonogram)",
+    "es": "horario"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "long": {
+    "pl": "długi",
+    "es": "largo"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "marche": {
+    "pl": "idzie",
+    "es": "camina"
+   },
+   "mouton": {
+    "pl": "owca",
+    "es": "oveja"
+   },
+   "oscar": {
+    "pl": "Oscar (imię)",
+    "es": "Oscar (nombre)"
+   },
+   "paie": {
+    "pl": "płaci",
+    "es": "paga"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "pourquoi": {
+    "pl": "dlaczego",
+    "es": "por qué"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "puis": {
+    "pl": "potem",
+    "es": "luego"
+   },
+   "qui": {
+    "pl": "który",
+    "es": "que"
+   },
+   "rochers": {
+    "pl": "skały",
+    "es": "rocas"
+   },
+   "route": {
+    "pl": "droga",
+    "es": "carretera"
+   },
+   "saut": {
+    "pl": "skok",
+    "es": "salto"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "sommet": {
+    "pl": "szczyt",
+    "es": "cima"
+   },
+   "sort": {
+    "pl": "wychodzi",
+    "es": "sale"
+   },
+   "sortait": {
+    "pl": "wychodziła, unosiła się",
+    "es": "salía"
+   },
+   "sorti": {
+    "pl": "wynieśli",
+    "es": "sacado, sacaron"
+   },
+   "sortie": {
+    "pl": "wyjście",
+    "es": "salida"
+   },
+   "sortit": {
+    "pl": "wyszła",
+    "es": "salió"
+   },
+   "sourire": {
+    "pl": "uśmiech",
+    "es": "sonrisa"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "trains": {
+    "pl": "pociągi",
+    "es": "trenes"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "tôt": {
+    "pl": "wcześnie",
+    "es": "temprano"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "vapeur": {
+    "pl": "para",
+    "es": "vapor"
+   },
+   "vieille": {
+    "pl": "stara",
+    "es": "vieja"
+   },
+   "vu": {
+    "pl": "zobaczył",
+    "es": "visto"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -443,7 +1053,6 @@
    "habíamos salido": "es/tts/b5b768e0fb3f.m4a",
    "habíais salido": "es/tts/b4b744285e6f.m4a",
    "habían salido": "es/tts/e034aa5256a7.m4a",
-   "salía": "es/tts/bbae8ec8db95.m4a",
    "salías": "es/tts/aa04aaaa8da5.m4a",
    "salíamos": "es/tts/60653f32e354.m4a",
    "salíais": "es/tts/c98025d2dc92.m4a",
@@ -461,7 +1070,6 @@
    "han salido": "es/tts/133cb532dacb.m4a",
    "salgo": "es/tts/2240d9279a0c.m4a",
    "sales": "es/tts/169ce3324215.m4a",
-   "sale": "es/tts/596c72fa5547.m4a",
    "salís": "es/tts/0dbe829f228b.m4a",
    "salen": "es/tts/ad0bdc8f2492.m4a",
    "estoy saliendo": "es/tts/1e8f585b2c55.m4a",
@@ -478,7 +1086,6 @@
    "van a salir": "es/tts/9207c1d1b6d2.m4a",
    "saldré": "es/tts/9bc03f5268f7.m4a",
    "saldrás": "es/tts/d70bee37e529.m4a",
-   "saldrá": "es/tts/dd7b7c5dd64f.m4a",
    "saldremos": "es/tts/e245a32012bb.m4a",
    "saldréis": "es/tts/3971d182d292.m4a",
    "saldrán": "es/tts/af2485bce9d2.m4a",
@@ -502,7 +1109,86 @@
    "saliéramos": "es/tts/63da4c3fc129.m4a",
    "salierais": "es/tts/44543b5f517e.m4a",
    "salieran": "es/tts/545c5088161b.m4a",
-   "salió": "es/tts/7363a831b1f1.m4a"
+   "El agua salía por todas partes y ella no sabía qué hacer.": "es/tts/94e00cda9250.m4a",
+   "Cuando estaba cerca de la cima, vio vapor que salía entre las rocas.": "es/tts/ec18538af95c.m4a",
+   "De vez en cuando salía a hacer footing el domingo para mantenerse en forma.": "es/tts/09b7e720c7f9.m4a",
+   "Por eso consultó el horario de los trenes y salió muy temprano.": "es/tts/c9bc38a4ea7c.m4a",
+   "Salí y encontré a Diego, sin dormir, con pintura en la barbilla.": "es/tts/69196fb3ec78.m4a",
+   "Oscar salió de su casa con sus cables y una gran sonrisa.": "es/tts/d3e6519c9e96.m4a",
+   "La oveja sale con él.": "es/tts/609f38d4ef80.m4a",
+   "Tom sale de viaje con su coche.": "es/tts/ffdfca3586a1.m4a",
+   "barbilla": "es/tts/8388edcaccd6.m4a",
+   "cables": "es/tts/3b22630b333b.m4a",
+   "consultó": "es/tts/cd458c50b655.m4a",
+   "forma": "es/tts/ea7fa3d530d4.m4a",
+   "horario": "es/tts/eed96f9878b9.m4a",
+   "mantenerse": "es/tts/4ff1d6aca6f1.m4a",
+   "oscar": "es/tts/eed2459d4dae.m4a",
+   "oveja": "es/tts/f6cbc2e29136.m4a",
+   "pintura": "es/tts/cd84d6e33412.m4a",
+   "rocas": "es/tts/12807faae186.m4a",
+   "sonrisa": "es/tts/113df3dd9832.m4a",
+   "trenes": "es/tts/81b9e09e378b.m4a",
+   "vapor": "es/tts/865ca8d8dfe3.m4a",
+   "salía": "es/tts/bbae8ec8db95.m4a",
+   "salió": "es/tts/7363a831b1f1.m4a",
+   "sale": "es/tts/596c72fa5547.m4a",
+   "saldrá": "es/tts/dd7b7c5dd64f.m4a",
+   "Después paga y sale.": "es/tts/75c4074a6bf9.m4a",
+   "El cliente leerá el texto mañana y todo saldrá bien.": "es/tts/0ba59f1934d6.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "cima": "es/tts/396e6ecc4114.m4a",
+   "cliente": "es/tts/99859231a607.m4a",
+   "coche": "es/tts/1318baea465a.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "diego": "es/tts/abeee62e7579.m4a",
+   "domingo": "es/tts/3154ad6f2005.m4a",
+   "dormir": "es/tts/1ac8736473f6.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encontré": "es/tts/a542786e8c53.m4a",
+   "entre": "es/tts/90aaacec35cd.m4a",
+   "eso": "es/tts/354b877cbfd8.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "footing": "es/tts/f73b27e7d5cb.m4a",
+   "gran": "es/tts/0fdd39fe0665.m4a",
+   "hacer": "es/tts/1cdab88fd962.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "leerá": "es/tts/b8a9379c4abd.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "paga": "es/tts/fd0e9215d8ab.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "partes": "es/tts/f8943acf8959.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "qué": "es/tts/3f5a2d416d00.m4a",
+   "sabía": "es/tts/cc1230fdf462.m4a",
+   "sin": "es/tts/a07bb65be366.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "temprano": "es/tts/d8471c306fb8.m4a",
+   "texto": "es/tts/ed26635b054e.m4a",
+   "todas": "es/tts/cfe57650a8ba.m4a",
+   "todo": "es/tts/050c5d4b3aa4.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "vio": "es/tts/2362b98a7dbc.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "sortir": "fr/tts/9d7df3f28c1e.m4a",
@@ -559,14 +1245,72 @@
    "serions sorti(e)s": "fr/tts/23e0e07563c0.m4a",
    "seriez sorti(e)(s)": "fr/tts/2eb5860e091e.m4a",
    "seraient sorti(e)s": "fr/tts/b3c66149acba.m4a",
-   "sorte": "fr/tts/b75a24a09703.m4a",
    "sortes": "fr/tts/f5c5e8da19f5.m4a",
    "sois sorti(e)": "fr/tts/e96b3f865919.m4a",
    "soit sorti(e)": "fr/tts/26531e926be7.m4a",
    "soyons sorti(e)s": "fr/tts/5d32f1e0614c.m4a",
    "soyez sorti(e)(s)": "fr/tts/2c3c4d376cb4.m4a",
    "soient sorti(e)s": "fr/tts/6690baab1ce1.m4a",
-   "sortis": "fr/tts/080bd108d975.m4a"
+   "Un petit chaton sortit des buissons et fit un grand saut sur ses genoux.": "fr/tts/632d96a8573e.m4a",
+   "Près du sommet, il a vu de la vapeur qui sortait entre les rochers.": "fr/tts/028d4226d77b.m4a",
+   "C'est pourquoi elle a consulté l'horaire des trains et est sortie très tôt.": "fr/tts/c0a176014aac.m4a",
+   "Oscar est sorti de chez lui avec ses câbles et un grand sourire.": "fr/tts/0cd8ccac446a.m4a",
+   "Après, il paie et sort.": "fr/tts/2f9ee39e0d41.m4a",
+   "Le mouton sort avec lui.": "fr/tts/7247e0451240.m4a",
+   "Puis elle sort et marche le long de la vieille route.": "fr/tts/7971d970180d.m4a",
+   "buissons": "fr/tts/7bb488260b83.m4a",
+   "chaton": "fr/tts/2788a07777c3.m4a",
+   "consulté": "fr/tts/330ac9710c80.m4a",
+   "câbles": "fr/tts/a1159a4556e8.m4a",
+   "genoux": "fr/tts/5628e65035e7.m4a",
+   "l'horaire": "fr/tts/422c056ab728.m4a",
+   "mouton": "fr/tts/8816d3b499e0.m4a",
+   "oscar": "fr/tts/ef54acd12b8d.m4a",
+   "paie": "fr/tts/00ddba2f7a89.m4a",
+   "pourquoi": "fr/tts/78e666aeca3e.m4a",
+   "rochers": "fr/tts/8faee7dd8aab.m4a",
+   "sortie": "fr/tts/d14891ad855e.m4a",
+   "trains": "fr/tts/6dabe4c71948.m4a",
+   "vapeur": "fr/tts/f5dc02bf4a70.m4a",
+   "vieille": "fr/tts/62787bdfc103.m4a",
+   "sortis": "fr/tts/080bd108d975.m4a",
+   "sorte": "fr/tts/b75a24a09703.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "c'est": "fr/tts/4e62205f1b98.m4a",
+   "chez": "fr/tts/adb5c1b3b398.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "entre": "fr/tts/24245844988f.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fit": "fr/tts/114c6e719cc4.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "long": "fr/tts/e979963881df.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "marche": "fr/tts/27518f8647f9.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "qui": "fr/tts/5858ff8072d2.m4a",
+   "route": "fr/tts/845e2a975cfc.m4a",
+   "saut": "fr/tts/f501e50c74c9.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "sommet": "fr/tts/f5a450ddf808.m4a",
+   "sorti": "fr/tts/ad7a6ee023f0.m4a",
+   "sourire": "fr/tts/92c20d5fea95.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "tôt": "fr/tts/96cacfbdcee1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vu": "fr/tts/0080b2a0e6f8.m4a"
   }
  }
 }

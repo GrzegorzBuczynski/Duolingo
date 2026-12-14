@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "udekorowałem / udekorowałam (wcześniej)",
-    "udekorowałeś / udekorowałaś (wcześniej)",
-    "udekorował / udekorowała (wcześniej)",
-    "udekorowaliśmy / udekorowałyśmy (wcześniej)",
-    "udekorowaliście / udekorowałyście (wcześniej)",
-    "udekorowali / udekorowały (wcześniej)"
+    "udekorowałem / udekorowałam",
+    "udekorowałeś / udekorowałaś",
+    "udekorował / udekorowała",
+    "udekorowaliśmy / udekorowałyśmy",
+    "udekorowaliście / udekorowałyście",
+    "udekorowali / udekorowały"
    ],
    "LIT": [
     "udekorowałem / udekorowałam",
@@ -42,12 +42,12 @@
     "udekorowali / udekorowały"
    ],
    "PERF": [
-    "udekorowałem / udekorowałam (już)",
-    "udekorowałeś / udekorowałaś (już)",
-    "udekorował / udekorowała (już)",
-    "udekorowaliśmy / udekorowałyśmy (już)",
-    "udekorowaliście / udekorowałyście (już)",
-    "udekorowali / udekorowały (już)"
+    "udekorowałem / udekorowałam",
+    "udekorowałeś / udekorowałaś",
+    "udekorował / udekorowała",
+    "udekorowaliśmy / udekorowałyśmy",
+    "udekorowaliście / udekorowałyście",
+    "udekorowali / udekorowały"
    ],
    "PRES": [
     "dekoruję",
@@ -58,20 +58,20 @@
     "dekorują"
    ],
    "CONT": [
-    "dekoruję (teraz)",
-    "dekorujesz (teraz)",
-    "dekoruje (teraz)",
-    "dekorujemy (teraz)",
-    "dekorujecie (teraz)",
-    "dekorują (teraz)"
+    "dekoruję",
+    "dekorujesz",
+    "dekoruje",
+    "dekorujemy",
+    "dekorujecie",
+    "dekorują"
    ],
    "NEAR": [
-    "udekoruję (zaraz)",
-    "udekorujesz (zaraz)",
-    "udekoruje (zaraz)",
-    "udekorujemy (zaraz)",
-    "udekorujecie (zaraz)",
-    "udekorują (zaraz)"
+    "udekoruję",
+    "udekorujesz",
+    "udekoruje",
+    "udekorujemy",
+    "udekorujecie",
+    "udekorują"
    ],
    "FUT": [
     "udekoruję",
@@ -90,12 +90,12 @@
     "udekorowaliby / udekorowałyby"
    ],
    "COND2": [
-    "udekorowałbym / udekorowałabym (wtedy)",
-    "udekorowałbyś / udekorowałabyś (wtedy)",
-    "udekorowałby / udekorowałaby (wtedy)",
-    "udekorowalibyśmy / udekorowałybyśmy (wtedy)",
-    "udekorowalibyście / udekorowałybyście (wtedy)",
-    "udekorowaliby / udekorowałyby (wtedy)"
+    "udekorowałbym / udekorowałabym",
+    "udekorowałbyś / udekorowałabyś",
+    "udekorowałby / udekorowałaby",
+    "udekorowalibyśmy / udekorowałybyśmy",
+    "udekorowalibyście / udekorowałybyście",
+    "udekorowaliby / udekorowałyby"
    ],
    "SUBJ": [
     "żebym udekorował / udekorowała",
@@ -106,12 +106,12 @@
     "żeby udekorowali / udekorowały"
    ],
    "SUBJ2": [
-    "żebym udekorował / udekorowała (wtedy)",
-    "żebyś udekorował / udekorowała (wtedy)",
-    "żeby udekorował / udekorowała (wtedy)",
-    "żebyśmy udekorowali / udekorowały (wtedy)",
-    "żebyście udekorowali / udekorowały (wtedy)",
-    "żeby udekorowali / udekorowały (wtedy)"
+    "żebym udekorował / udekorowała",
+    "żebyś udekorował / udekorowała",
+    "żeby udekorował / udekorowała",
+    "żebyśmy udekorowali / udekorowały",
+    "żebyście udekorowali / udekorowały",
+    "żeby udekorowali / udekorowały"
    ]
   },
   "en": {
@@ -410,10 +410,121 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Léa corta una cinta con las tijeras y decora la cocina.",
+     "pl": "Léa tnie wstążkę nożyczkami i dekoruje kuchnię.",
+     "fr": "Léa coupe du ruban avec les ciseaux et décore la cuisine."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Léa coupe du ruban avec les ciseaux et décore la cuisine.",
+     "pl": "Léa tnie wstążkę nożyczkami i dekoruje kuchnię.",
+     "es": "Léa corta una cinta con las tijeras y decora la cocina."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "cinta": {
+    "pl": "wstążka",
+    "fr": "ruban"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "corta": {
+    "pl": "tnie (cortar)",
+    "fr": "courte"
+   },
+   "decora": {
+    "pl": "dekoruje (decorar)",
+    "fr": "décore (decorar)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "fr": "Léa (prénom)"
+   },
+   "tijeras": {
+    "pl": "nożyczki",
+    "fr": "ciseaux"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "ciseaux": {
+    "pl": "nożyczki (les ciseaux)",
+    "es": "tijeras (les ciseaux)"
+   },
+   "coupe": {
+    "pl": "wycinka",
+    "es": "corta"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "décore": {
+    "pl": "dekoruje (décorer)",
+    "es": "decora (décorer)"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "léa": {
+    "pl": "Léa (imię)",
+    "es": "Léa (nombre)"
+   },
+   "ruban": {
+    "pl": "wstążka",
+    "es": "cinta"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -423,7 +534,6 @@
    "have decorated": "en/tts/9c156bfe88e9.m4a",
    "has decorated": "en/tts/224e671a1636.m4a",
    "decorate": "en/tts/f668c392f39b.m4a",
-   "decorates": "en/tts/db57aaa4209c.m4a",
    "am going to decorate": "en/tts/b30dc4b187a9.m4a",
    "are going to decorate": "en/tts/266a65c0349a.m4a",
    "is going to decorate": "en/tts/2aa8cd42dae6.m4a",
@@ -434,7 +544,8 @@
    "were decorating": "en/tts/c946d93e3559.m4a",
    "am decorating": "en/tts/eb0612ec5c8d.m4a",
    "are decorating": "en/tts/4413a784685c.m4a",
-   "is decorating": "en/tts/55d0d4bf3d71.m4a"
+   "is decorating": "en/tts/55d0d4bf3d71.m4a",
+   "decorates": "en/tts/db57aaa4209c.m4a"
   },
   "es": {
    "decorar": "es/tts/01929e284d10.m4a",
@@ -462,7 +573,6 @@
    "han decorado": "es/tts/6a00302f7984.m4a",
    "decoro": "es/tts/a48faa2606f9.m4a",
    "decoras": "es/tts/b3c5ad30754a.m4a",
-   "decora": "es/tts/694ae1d73f5d.m4a",
    "decoráis": "es/tts/0463b56fad0f.m4a",
    "decoran": "es/tts/662f83490458.m4a",
    "estoy decorando": "es/tts/66d3fe052cab.m4a",
@@ -502,7 +612,19 @@
    "decoraras": "es/tts/4c0eeef621fa.m4a",
    "decoráramos": "es/tts/accdec8172da.m4a",
    "decorarais": "es/tts/e649b619417e.m4a",
-   "decoraran": "es/tts/cdf4091df1cc.m4a"
+   "decoraran": "es/tts/cdf4091df1cc.m4a",
+   "decora": "es/tts/694ae1d73f5d.m4a",
+   "Léa corta una cinta con las tijeras y decora la cocina.": "es/tts/e875202a6d58.m4a",
+   "cinta": "es/tts/dac79834ca31.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "corta": "es/tts/54a662cca42f.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "léa": "es/tts/d2d5850a258b.m4a",
+   "tijeras": "es/tts/7e9d7e7cbdce.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "décorer": "fr/tts/7b48f45f9e37.m4a",
@@ -528,7 +650,6 @@
    "avons décoré": "fr/tts/4211b7c341e4.m4a",
    "avez décoré": "fr/tts/522d4cf7d201.m4a",
    "ont décoré": "fr/tts/5aa8c0f47bd4.m4a",
-   "décore": "fr/tts/22bf0deecdd7.m4a",
    "décores": "fr/tts/b1e0ee030f38.m4a",
    "décorons": "fr/tts/7ad56b20c85f.m4a",
    "décorez": "fr/tts/4de2e51def73.m4a",
@@ -566,7 +687,19 @@
    "ait décoré": "fr/tts/3b7e689abfb9.m4a",
    "ayons décoré": "fr/tts/c88d58967c67.m4a",
    "ayez décoré": "fr/tts/3278dfb1cb9d.m4a",
-   "aient décoré": "fr/tts/e0313f8f0c2c.m4a"
+   "aient décoré": "fr/tts/e0313f8f0c2c.m4a",
+   "décore": "fr/tts/22bf0deecdd7.m4a",
+   "Léa coupe du ruban avec les ciseaux et décore la cuisine.": "fr/tts/68c8fa8de3d6.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "ciseaux": "fr/tts/f4b021ea654a.m4a",
+   "coupe": "fr/tts/edc634980730.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "léa": "fr/tts/a38c00afa5a7.m4a",
+   "ruban": "fr/tts/c78bbe7cdcb1.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "doceniałem / doceniałam (wcześniej)",
-    "doceniałeś / doceniałaś (wcześniej)",
-    "doceniał / doceniała (wcześniej)",
-    "docenialiśmy / doceniałyśmy (wcześniej)",
-    "docenialiście / doceniałyście (wcześniej)",
-    "doceniali / doceniały (wcześniej)"
+    "doceniałem / doceniałam",
+    "doceniałeś / doceniałaś",
+    "doceniał / doceniała",
+    "docenialiśmy / doceniałyśmy",
+    "docenialiście / doceniałyście",
+    "doceniali / doceniały"
    ],
    "LIT": [
     "doceniałem / doceniałam",
@@ -42,12 +42,12 @@
     "doceniali / doceniały"
    ],
    "PERF": [
-    "doceniałem / doceniałam (już)",
-    "doceniałeś / doceniałaś (już)",
-    "doceniał / doceniała (już)",
-    "docenialiśmy / doceniałyśmy (już)",
-    "docenialiście / doceniałyście (już)",
-    "doceniali / doceniały (już)"
+    "doceniałem / doceniałam",
+    "doceniałeś / doceniałaś",
+    "doceniał / doceniała",
+    "docenialiśmy / doceniałyśmy",
+    "docenialiście / doceniałyście",
+    "doceniali / doceniały"
    ],
    "PRES": [
     "doceniam",
@@ -58,20 +58,20 @@
     "doceniają"
    ],
    "CONT": [
-    "doceniam (teraz)",
-    "doceniasz (teraz)",
-    "docenia (teraz)",
-    "doceniamy (teraz)",
-    "doceniacie (teraz)",
-    "doceniają (teraz)"
+    "doceniam",
+    "doceniasz",
+    "docenia",
+    "doceniamy",
+    "doceniacie",
+    "doceniają"
    ],
    "NEAR": [
-    "będę doceniał / doceniała (zaraz)",
-    "będziesz doceniał / doceniała (zaraz)",
-    "będzie doceniał / doceniała (zaraz)",
-    "będziemy doceniali / doceniały (zaraz)",
-    "będziecie doceniali / doceniały (zaraz)",
-    "będą doceniali / doceniały (zaraz)"
+    "będę doceniał / doceniała",
+    "będziesz doceniał / doceniała",
+    "będzie doceniał / doceniała",
+    "będziemy doceniali / doceniały",
+    "będziecie doceniali / doceniały",
+    "będą doceniali / doceniały"
    ],
    "FUT": [
     "będę doceniał / doceniała",
@@ -90,12 +90,12 @@
     "docenialiby / doceniałyby"
    ],
    "COND2": [
-    "doceniałbym / doceniałabym (wtedy)",
-    "doceniałbyś / doceniałabyś (wtedy)",
-    "doceniałby / doceniałaby (wtedy)",
-    "docenialibyśmy / doceniałybyśmy (wtedy)",
-    "docenialibyście / doceniałybyście (wtedy)",
-    "docenialiby / doceniałyby (wtedy)"
+    "doceniałbym / doceniałabym",
+    "doceniałbyś / doceniałabyś",
+    "doceniałby / doceniałaby",
+    "docenialibyśmy / doceniałybyśmy",
+    "docenialibyście / doceniałybyście",
+    "docenialiby / doceniałyby"
    ],
    "SUBJ": [
     "żebym doceniał / doceniała",
@@ -106,12 +106,12 @@
     "żeby doceniali / doceniały"
    ],
    "SUBJ2": [
-    "żebym doceniał / doceniała (wtedy)",
-    "żebyś doceniał / doceniała (wtedy)",
-    "żeby doceniał / doceniała (wtedy)",
-    "żebyśmy doceniali / doceniały (wtedy)",
-    "żebyście doceniali / doceniały (wtedy)",
-    "żeby doceniali / doceniały (wtedy)"
+    "żebym doceniał / doceniała",
+    "żebyś doceniał / doceniała",
+    "żeby doceniał / doceniała",
+    "żebyśmy doceniali / doceniały",
+    "żebyście doceniali / doceniały",
+    "żeby doceniali / doceniały"
    ]
   },
   "en": {
@@ -386,9 +386,67 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Un dependiente aprecia sus esfuerzos y repite cada palabra con paciencia.",
+     "pl": "Sprzedawca docenia jego wysiłki i powtarza każde słowo z cierpliwością.",
+     "fr": "Un vendeur apprécie ses efforts et répète chaque mot avec patience."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "aprecia": {
+    "pl": "docenia",
+    "fr": "apprécie"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "dependiente": {
+    "pl": "sprzedawca",
+    "fr": "vendeur"
+   },
+   "esfuerzos": {
+    "pl": "wysiłki",
+    "fr": "efforts"
+   },
+   "paciencia": {
+    "pl": "cierpliwość",
+    "fr": "patience"
+   },
+   "palabra": {
+    "pl": "słowo",
+    "fr": "mot"
+   },
+   "repite": {
+    "pl": "powtarza",
+    "fr": "répète"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -433,7 +491,6 @@
    "han apreciado": "es/tts/7be2cb50d869.m4a",
    "aprecio": "es/tts/4346c199fe01.m4a",
    "aprecias": "es/tts/5e49e0205d5a.m4a",
-   "aprecia": "es/tts/aef380a7dd6c.m4a",
    "apreciáis": "es/tts/44b0ff8aa14d.m4a",
    "aprecian": "es/tts/7c4c54700568.m4a",
    "voy a apreciar": "es/tts/f89c14e3ebf4.m4a",
@@ -467,7 +524,19 @@
    "apreciaras": "es/tts/b08672ed8d48.m4a",
    "apreciáramos": "es/tts/2c193562ef10.m4a",
    "apreciarais": "es/tts/ca97cb2b542a.m4a",
-   "apreciaran": "es/tts/6bd710ee1dcb.m4a"
+   "apreciaran": "es/tts/6bd710ee1dcb.m4a",
+   "aprecia": "es/tts/aef380a7dd6c.m4a",
+   "Un dependiente aprecia sus esfuerzos y repite cada palabra con paciencia.": "es/tts/008806600ed8.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "dependiente": "es/tts/8af2db116ad6.m4a",
+   "esfuerzos": "es/tts/c0a14c0fe3fe.m4a",
+   "paciencia": "es/tts/0f963f75b135.m4a",
+   "palabra": "es/tts/9b208ab2a878.m4a",
+   "repite": "es/tts/0dfa7ba26125.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "apprécier": "fr/tts/2dd6f76d7591.m4a",

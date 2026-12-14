@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zatrzymałem / zatrzymałam (wcześniej)",
-    "zatrzymałeś / zatrzymałaś (wcześniej)",
-    "zatrzymał / zatrzymała (wcześniej)",
-    "zatrzymaliśmy / zatrzymałyśmy (wcześniej)",
-    "zatrzymaliście / zatrzymałyście (wcześniej)",
-    "zatrzymali / zatrzymały (wcześniej)"
+    "zatrzymałem / zatrzymałam",
+    "zatrzymałeś / zatrzymałaś",
+    "zatrzymał / zatrzymała",
+    "zatrzymaliśmy / zatrzymałyśmy",
+    "zatrzymaliście / zatrzymałyście",
+    "zatrzymali / zatrzymały"
    ],
    "LIT": [
     "zatrzymałem / zatrzymałam",
@@ -42,12 +42,12 @@
     "zatrzymali / zatrzymały"
    ],
    "PERF": [
-    "zatrzymałem / zatrzymałam (już)",
-    "zatrzymałeś / zatrzymałaś (już)",
-    "zatrzymał / zatrzymała (już)",
-    "zatrzymaliśmy / zatrzymałyśmy (już)",
-    "zatrzymaliście / zatrzymałyście (już)",
-    "zatrzymali / zatrzymały (już)"
+    "zatrzymałem / zatrzymałam",
+    "zatrzymałeś / zatrzymałaś",
+    "zatrzymał / zatrzymała",
+    "zatrzymaliśmy / zatrzymałyśmy",
+    "zatrzymaliście / zatrzymałyście",
+    "zatrzymali / zatrzymały"
    ],
    "PRES": [
     "trzymam",
@@ -58,20 +58,20 @@
     "trzymają"
    ],
    "CONT": [
-    "trzymam (teraz)",
-    "trzymasz (teraz)",
-    "trzyma (teraz)",
-    "trzymamy (teraz)",
-    "trzymacie (teraz)",
-    "trzymają (teraz)"
+    "trzymam",
+    "trzymasz",
+    "trzyma",
+    "trzymamy",
+    "trzymacie",
+    "trzymają"
    ],
    "NEAR": [
-    "zatrzymam (zaraz)",
-    "zatrzymasz (zaraz)",
-    "zatrzyma (zaraz)",
-    "zatrzymamy (zaraz)",
-    "zatrzymacie (zaraz)",
-    "zatrzymają (zaraz)"
+    "zatrzymam",
+    "zatrzymasz",
+    "zatrzyma",
+    "zatrzymamy",
+    "zatrzymacie",
+    "zatrzymają"
    ],
    "FUT": [
     "zatrzymam",
@@ -90,12 +90,12 @@
     "zatrzymaliby / zatrzymałyby"
    ],
    "COND2": [
-    "zatrzymałbym / zatrzymałabym (wtedy)",
-    "zatrzymałbyś / zatrzymałabyś (wtedy)",
-    "zatrzymałby / zatrzymałaby (wtedy)",
-    "zatrzymalibyśmy / zatrzymałybyśmy (wtedy)",
-    "zatrzymalibyście / zatrzymałybyście (wtedy)",
-    "zatrzymaliby / zatrzymałyby (wtedy)"
+    "zatrzymałbym / zatrzymałabym",
+    "zatrzymałbyś / zatrzymałabyś",
+    "zatrzymałby / zatrzymałaby",
+    "zatrzymalibyśmy / zatrzymałybyśmy",
+    "zatrzymalibyście / zatrzymałybyście",
+    "zatrzymaliby / zatrzymałyby"
    ],
    "SUBJ": [
     "żebym zatrzymał / zatrzymała",
@@ -106,12 +106,12 @@
     "żeby zatrzymali / zatrzymały"
    ],
    "SUBJ2": [
-    "żebym zatrzymał / zatrzymała (wtedy)",
-    "żebyś zatrzymał / zatrzymała (wtedy)",
-    "żeby zatrzymał / zatrzymała (wtedy)",
-    "żebyśmy zatrzymali / zatrzymały (wtedy)",
-    "żebyście zatrzymali / zatrzymały (wtedy)",
-    "żeby zatrzymali / zatrzymały (wtedy)"
+    "żebym zatrzymał / zatrzymała",
+    "żebyś zatrzymał / zatrzymała",
+    "żeby zatrzymał / zatrzymała",
+    "żebyśmy zatrzymali / zatrzymały",
+    "żebyście zatrzymali / zatrzymały",
+    "żeby zatrzymali / zatrzymały"
    ]
   },
   "en": {
@@ -410,20 +410,706 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Secretly, the father had kept all the letters that his son had written.",
+     "pl": "Potajemnie ojciec przechowywał wszystkie listy, które napisał jego syn.",
+     "es": "En secreto, el padre había guardado todas las cartas que su hijo había escrito.",
+     "fr": "Secrètement, le père avait gardé toutes les lettres que son fils avait écrites."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "The librarian always kept a table for her near the big window.",
+     "pl": "Bibliotekarz zawsze zostawiał jej stolik przy dużym oknie.",
+     "es": "El bibliotecario siempre le reservaba una mesa junto a la gran ventana.",
+     "fr": "Le bibliothécaire lui réservait toujours une table près de la grande fenêtre."
+    },
+    {
+     "en": "Paul kept a photo of this voyage on his bureau at the institute.",
+     "pl": "Paul zachował zdjęcie tej podróży na biurku w instytucie.",
+     "es": "Paul guardó una foto de este viaje en su oficina del instituto.",
+     "fr": "Paul a gardé une photo de ce voyage sur son bureau à l'institut."
+    },
+    {
+     "en": "Although she never spoke about him, she kept his memory like poetry.",
+     "pl": "Chociaż nigdy o nim nie mówiła, pielęgnowała jego pamięć jak poezję.",
+     "es": "Aunque nunca hablaba de él, guardaba su recuerdo como poesía.",
+     "fr": "Bien qu'elle n'ait jamais parlé de lui, elle gardait son souvenir comme de la poésie."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "His uncle keeps water and food in the truck.",
+     "pl": "Jego wujek trzyma wodę i jedzenie w ciężarówce.",
+     "es": "Su tío guarda agua y comida en el camión.",
+     "fr": "L'oncle garde l'eau et la nourriture dans le camion."
+    },
+    {
+     "en": "At the traffic light she gets a bit lost but keeps walking.",
+     "pl": "Na świetle trochę gubi drogę, ale idzie dalej.",
+     "es": "En el semáforo se pierde un poco, pero sigue caminando.",
+     "fr": "Au feu tricolore, elle se perd un peu, mais continue de marcher."
+    }
+   ],
+   "COND": [
+    {
+     "en": "Before saying goodbye, they promised that they would keep in touch.",
+     "pl": "Przed pożegnaniem obiecali sobie, że będą utrzymywać kontakt.",
+     "es": "Antes de despedirse, prometieron que se mantendrían en contacto.",
+     "fr": "Avant de se dire au revoir, ils ont promis de rester en contact."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Aunque nunca hablaba de él, guardaba su recuerdo como poesía.",
+     "pl": "Chociaż nigdy o nim nie mówiła, pielęgnowała jego pamięć jak poezję.",
+     "fr": "Bien qu'elle n'ait jamais parlé de lui, elle gardait son souvenir comme de la poésie."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Paul guardó una foto de este viaje en su oficina del instituto.",
+     "pl": "Paul zachował zdjęcie z tej podróży w swoim gabinecie w instytucie.",
+     "fr": "Paul a gardé une photo de ce voyage sur son bureau à l'institut."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Rita sonríe y guarda un pequeño secreto.",
+     "pl": "Rita się uśmiecha i zachowuje małą tajemnicę.",
+     "fr": "Rita sourit et garde un petit secret."
+    },
+    {
+     "es": "Su tío guarda agua y comida en el camión.",
+     "pl": "Jego wujek trzyma wodę i jedzenie w ciężarówce.",
+     "fr": "L'oncle garde l'eau et la nourriture dans le camion."
+    },
+    {
+     "es": "En la historia, una bruja inusual guarda un tesoro.",
+     "pl": "W historii niezwykła czarownica strzeże skarbu.",
+     "fr": "Dans l'histoire, une sorcière inhabituelle garde un trésor."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Paul a gardé une photo de ce voyage sur son bureau à l'institut.",
+     "pl": "Paul zachował zdjęcie tej podróży na biurku w instytucie.",
+     "es": "Paul guardó una foto de este viaje en su oficina del instituto."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Rita sourit et garde un petit secret.",
+     "pl": "Rita się uśmiecha i zachowuje małą tajemnicę.",
+     "es": "Rita sonríe y guarda un pequeño secreto."
+    },
+    {
+     "fr": "L'oncle garde l'eau et la nourriture dans le camion.",
+     "pl": "Wujek trzyma wodę i jedzenie w ciężarówce.",
+     "es": "Su tío guarda agua y comida en el camión."
+    },
+    {
+     "fr": "Dans l'histoire, une sorcière inhabituelle garde un trésor.",
+     "pl": "W historii niezwykła czarownica strzeże skarbu.",
+     "es": "En la historia, una bruja inusual guarda un tesoro."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "although": {
+    "pl": "chociaż",
+    "es": "aunque",
+    "fr": "bien que"
+   },
+   "always": {
+    "pl": "zawsze",
+    "es": "siempre",
+    "fr": "toujours"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "big": {
+    "pl": "duży",
+    "es": "grande",
+    "fr": "grand"
+   },
+   "bit": {
+    "pl": "kawałek",
+    "es": "un poco",
+    "fr": "morceau"
+   },
+   "bureau": {
+    "pl": "biurko",
+    "es": "escritorio",
+    "fr": "bureau"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "father": {
+    "pl": "ojciec",
+    "es": "padre",
+    "fr": "père"
+   },
+   "food": {
+    "pl": "jedzenie",
+    "es": "comida",
+    "fr": "nourriture"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "gets": {
+    "pl": "dostaje",
+    "es": "recibe",
+    "fr": "se déshabille (get undressed)"
+   },
+   "goodbye": {
+    "pl": "pożegnanie",
+    "es": "adiós",
+    "fr": "au revoir"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "institute": {
+    "pl": "instytut",
+    "es": "instituto",
+    "fr": "institut"
+   },
+   "keep": {
+    "pl": "utrzymać",
+    "es": "mantener",
+    "fr": "garder"
+   },
+   "keeps": {
+    "pl": "trzyma",
+    "es": "guarda",
+    "fr": "garde"
+   },
+   "kept": {
+    "pl": "trzymała",
+    "es": "guardaba",
+    "fr": "gardait"
+   },
+   "letters": {
+    "pl": "listy",
+    "es": "cartas",
+    "fr": "lettres"
+   },
+   "librarian": {
+    "pl": "bibliotekarz",
+    "es": "el bibliotecario",
+    "fr": "bibliothécaire"
+   },
+   "light": {
+    "pl": "światło",
+    "es": "luz",
+    "fr": "lumière"
+   },
+   "like": {
+    "pl": "jak",
+    "es": "como",
+    "fr": "comme"
+   },
+   "lost": {
+    "pl": "stracił",
+    "es": "perdido",
+    "fr": "perdu"
+   },
+   "memory": {
+    "pl": "pamięć",
+    "es": "memoria",
+    "fr": "mémoire"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)",
+    "fr": "Paul (prénom)"
+   },
+   "photo": {
+    "pl": "zdjęcie",
+    "es": "foto",
+    "fr": "photo"
+   },
+   "poetry": {
+    "pl": "poezja",
+    "es": "la poesía",
+    "fr": "poésie"
+   },
+   "promised": {
+    "pl": "obiecał",
+    "es": "prometió",
+    "fr": "a promis"
+   },
+   "saying": {
+    "pl": "mówiąc",
+    "es": "diciendo",
+    "fr": "disant"
+   },
+   "secretly": {
+    "pl": "potajemnie",
+    "es": "en secreto",
+    "fr": "secrètement"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "son": {
+    "pl": "syn",
+    "es": "hijo",
+    "fr": "fils"
+   },
+   "spoke": {
+    "pl": "mówił",
+    "es": "hablaba",
+    "fr": "parlait"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa",
+    "fr": "table"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "touch": {
+    "pl": "kontakt (keep in touch)",
+    "es": "tocar",
+    "fr": "toucher"
+   },
+   "traffic": {
+    "pl": "ruch drogowy",
+    "es": "tráfico",
+    "fr": "circulation"
+   },
+   "truck": {
+    "pl": "ciężarówka",
+    "es": "el camión",
+    "fr": "camion"
+   },
+   "uncle": {
+    "pl": "wujek",
+    "es": "tío",
+    "fr": "oncle"
+   },
+   "voyage": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "walking": {
+    "pl": "szedł",
+    "es": "paseos",
+    "fr": "marche"
+   },
+   "water": {
+    "pl": "woda",
+    "es": "agua",
+    "fr": "eau"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "written": {
+    "pl": "napisany",
+    "es": "escrito",
+    "fr": "écrit"
+   }
+  },
+  "es": {
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "aunque": {
+    "pl": "chociaż",
+    "fr": "bien que"
+   },
+   "bruja": {
+    "pl": "bruja – czarownica",
+    "fr": "bruja – sorcière"
+   },
+   "camión": {
+    "pl": "ciężarówka",
+    "fr": "camion"
+   },
+   "comida": {
+    "pl": "jedzenie",
+    "fr": "nourriture"
+   },
+   "como": {
+    "pl": "jak",
+    "fr": "comme"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "este": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "foto": {
+    "pl": "zdjęcie",
+    "fr": "photo"
+   },
+   "guarda": {
+    "pl": "zapisuje",
+    "fr": "garde"
+   },
+   "guardaba": {
+    "pl": "przechowywał",
+    "fr": "gardait"
+   },
+   "guardó": {
+    "pl": "zachował",
+    "fr": "a gardé"
+   },
+   "hablaba": {
+    "pl": "mówił",
+    "fr": "parlait"
+   },
+   "historia": {
+    "pl": "historia",
+    "fr": "histoire"
+   },
+   "instituto": {
+    "pl": "szkoła średnia",
+    "fr": "institut"
+   },
+   "inusual": {
+    "pl": "niezwykły",
+    "fr": "inhabituel"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "oficina": {
+    "pl": "biuro",
+    "fr": "bureau"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "fr": "Paul (prénom)"
+   },
+   "pequeño": {
+    "pl": "mały",
+    "fr": "petit"
+   },
+   "poesía": {
+    "pl": "poezja",
+    "fr": "poésie"
+   },
+   "recuerdo": {
+    "pl": "pamiątka",
+    "fr": "souvenir"
+   },
+   "rita": {
+    "pl": "Rita (imię)",
+    "fr": "Rita (prénom)"
+   },
+   "secreto": {
+    "pl": "sekret",
+    "fr": "secret"
+   },
+   "sonríe": {
+    "pl": "uśmiecha się",
+    "fr": "sourit"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tesoro": {
+    "pl": "skarb",
+    "fr": "trésor"
+   },
+   "tío": {
+    "pl": "wujek",
+    "fr": "oncle"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "viaje": {
+    "pl": "podróż",
+    "fr": "voyage"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "bureau": {
+    "pl": "biuro",
+    "es": "oficina"
+   },
+   "camion": {
+    "pl": "ciężarówka",
+    "es": "camión"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "garde": {
+    "pl": "trzyma",
+    "es": "guarda"
+   },
+   "gardé": {
+    "pl": "zachował",
+    "es": "guardado"
+   },
+   "inhabituelle": {
+    "pl": "niezwykła",
+    "es": "inusual"
+   },
+   "l'eau": {
+    "pl": "woda",
+    "es": "el agua"
+   },
+   "l'histoire": {
+    "pl": "historia",
+    "es": "la historia"
+   },
+   "l'institut": {
+    "pl": "instytut (l'institut)",
+    "es": "el instituto (l'institut)"
+   },
+   "l'oncle": {
+    "pl": "wujek",
+    "es": "el tío"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "nourriture": {
+    "pl": "jedzenie",
+    "es": "comida"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "photo": {
+    "pl": "zdjęcie",
+    "es": "foto"
+   },
+   "rita": {
+    "pl": "Rita (imię)",
+    "es": "Rita (nombre)"
+   },
+   "secret": {
+    "pl": "sekret",
+    "es": "secreto"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sorcière": {
+    "pl": "czarownica",
+    "es": "bruja"
+   },
+   "sourit": {
+    "pl": "uśmiecha się",
+    "es": "sonríe"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "trésor": {
+    "pl": "skarb",
+    "es": "tesoro"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "voyage": {
+    "pl": "podróż",
+    "es": "viaje"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
    "to keep": "en/tts/05fe00c7146f.m4a",
    "had kept": "en/tts/211725c707d1.m4a",
-   "kept": "en/tts/b94bf1e8143f.m4a",
    "have kept": "en/tts/69b971eebffc.m4a",
    "has kept": "en/tts/c80a6b47675c.m4a",
    "keep": "en/tts/01f3995d1022.m4a",
-   "keeps": "en/tts/a3e58e141905.m4a",
    "am going to keep": "en/tts/980c54decd0b.m4a",
    "are going to keep": "en/tts/d4088b69fbb7.m4a",
    "is going to keep": "en/tts/60abb9db62c0.m4a",
@@ -434,7 +1120,73 @@
    "were keeping": "en/tts/1c2cfc6e39d4.m4a",
    "am keeping": "en/tts/59365f3e88d2.m4a",
    "are keeping": "en/tts/6d4b980d1673.m4a",
-   "is keeping": "en/tts/3789eb1ac529.m4a"
+   "is keeping": "en/tts/3789eb1ac529.m4a",
+   "The librarian always kept a table for her near the big window.": "en/tts/36adf63decd2.m4a",
+   "Paul kept a photo of this voyage on his bureau at the institute.": "en/tts/5a1e6f20849f.m4a",
+   "His uncle keeps water and food in the truck.": "en/tts/520e2efcd43a.m4a",
+   "At the traffic light she gets a bit lost but keeps walking.": "en/tts/84f8cb552b2a.m4a",
+   "Before saying goodbye, they promised that they would keep in touch.": "en/tts/11a5bc952d05.m4a",
+   "bit": "en/tts/2e4fe85dee60.m4a",
+   "bureau": "en/tts/7cf175ed6f75.m4a",
+   "goodbye": "en/tts/b1cd2598ebce.m4a",
+   "librarian": "en/tts/05259faa1116.m4a",
+   "saying": "en/tts/029985965f98.m4a",
+   "traffic": "en/tts/61a032841ab5.m4a",
+   "voyage": "en/tts/4734b897e2f4.m4a",
+   "kept": "en/tts/b94bf1e8143f.m4a",
+   "keeps": "en/tts/a3e58e141905.m4a",
+   "Secretly, the father had kept all the letters that his son had written.": "en/tts/4cc84b4ffe8d.m4a",
+   "Although she never spoke about him, she kept his memory like poetry.": "en/tts/4318efa27808.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "about": "en/tts/688722a467b2.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "although": "en/tts/f532ec7a563c.m4a",
+   "always": "en/tts/9aa7fcfda39c.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "father": "en/tts/0f76ccf92f5c.m4a",
+   "food": "en/tts/8382fa6d7743.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "gets": "en/tts/cfb63c93438a.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "institute": "en/tts/cbd2c6915fa5.m4a",
+   "letters": "en/tts/7af1c303e007.m4a",
+   "light": "en/tts/d8e186bdc7f7.m4a",
+   "like": "en/tts/5d1abfa968c9.m4a",
+   "lost": "en/tts/e5bccdfec9ee.m4a",
+   "memory": "en/tts/fdf45fa9af1c.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "paul": "en/tts/99cf364eb745.m4a",
+   "photo": "en/tts/4391ce9efe8a.m4a",
+   "poetry": "en/tts/9438af1b3119.m4a",
+   "promised": "en/tts/5814f07a6463.m4a",
+   "secretly": "en/tts/bd0d7d9ac6de.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "son": "en/tts/ec80d044a69b.m4a",
+   "spoke": "en/tts/4d6e7f8157a2.m4a",
+   "table": "en/tts/c30a62b420ec.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "touch": "en/tts/0d69791689c2.m4a",
+   "truck": "en/tts/cba97e73b510.m4a",
+   "uncle": "en/tts/6d28436ca3bc.m4a",
+   "walking": "en/tts/781985e99400.m4a",
+   "water": "en/tts/7508ef12b723.m4a",
+   "window": "en/tts/40a8346d19c8.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "written": "en/tts/fe7439179725.m4a"
   },
   "es": {
    "guardar": "es/tts/f6d3aba9b05e.m4a",
@@ -443,7 +1195,6 @@
    "habíamos guardado": "es/tts/4c9c554c3435.m4a",
    "habíais guardado": "es/tts/b854af4168a5.m4a",
    "habían guardado": "es/tts/7e7ffc93abb7.m4a",
-   "guardaba": "es/tts/5283ab069549.m4a",
    "guardabas": "es/tts/f77cdbecc707.m4a",
    "guardábamos": "es/tts/b70bda41d737.m4a",
    "guardabais": "es/tts/59b95d4f389b.m4a",
@@ -498,11 +1249,51 @@
    "guardemos": "es/tts/3d2519a44288.m4a",
    "guardéis": "es/tts/743c39e69004.m4a",
    "guarden": "es/tts/46125b74101e.m4a",
-   "guardara": "es/tts/399b951e8e24.m4a",
    "guardaras": "es/tts/8d1bf31d031a.m4a",
    "guardáramos": "es/tts/a85570c466b1.m4a",
    "guardarais": "es/tts/0af391999016.m4a",
-   "guardaran": "es/tts/5a0c555032dc.m4a"
+   "guardaran": "es/tts/5a0c555032dc.m4a",
+   "Paul guardó una foto de este viaje en su oficina del instituto.": "es/tts/60e788d1f509.m4a",
+   "Rita sonríe y guarda un pequeño secreto.": "es/tts/976a34d97a88.m4a",
+   "Su tío guarda agua y comida en el camión.": "es/tts/0f3c8160db97.m4a",
+   "En la historia, una bruja inusual guarda un tesoro.": "es/tts/c8ea88595634.m4a",
+   "bruja": "es/tts/628f0ed5036f.m4a",
+   "inusual": "es/tts/1b05dfd1489d.m4a",
+   "rita": "es/tts/e3104ca8f34e.m4a",
+   "tesoro": "es/tts/0c2d053e2faf.m4a",
+   "guardaba": "es/tts/5283ab069549.m4a",
+   "guardara": "es/tts/399b951e8e24.m4a",
+   "Aunque nunca hablaba de él, guardaba su recuerdo como poesía.": "es/tts/5fc4e8c01f4a.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "aunque": "es/tts/1bdfdbe47dc8.m4a",
+   "camión": "es/tts/3ee7d4c423b9.m4a",
+   "comida": "es/tts/435da6c0226b.m4a",
+   "como": "es/tts/04fdf11d8ce6.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "este": "es/tts/e6b2173e11d1.m4a",
+   "foto": "es/tts/d329b84595ae.m4a",
+   "hablaba": "es/tts/28b2906c19aa.m4a",
+   "historia": "es/tts/1daa2e48207e.m4a",
+   "instituto": "es/tts/6d8524d609af.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "oficina": "es/tts/b3bdbdd3f546.m4a",
+   "paul": "es/tts/0f08cce32483.m4a",
+   "pequeño": "es/tts/144a29923480.m4a",
+   "poesía": "es/tts/3c90ce50426a.m4a",
+   "recuerdo": "es/tts/4cc91d89c418.m4a",
+   "secreto": "es/tts/ce41f778a5f8.m4a",
+   "sonríe": "es/tts/f7be567195ba.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tío": "es/tts/dc5b3bf161d3.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "viaje": "es/tts/ba178ae9eb2f.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "garder": "fr/tts/df53a3237b9a.m4a",
@@ -566,7 +1357,41 @@
    "ait gardé": "fr/tts/812b254aaded.m4a",
    "ayons gardé": "fr/tts/a46a468dc933.m4a",
    "ayez gardé": "fr/tts/ef9375161a23.m4a",
-   "aient gardé": "fr/tts/69734b5d2053.m4a"
+   "aient gardé": "fr/tts/69734b5d2053.m4a",
+   "Paul a gardé une photo de ce voyage sur son bureau à l'institut.": "fr/tts/adba78c5f182.m4a",
+   "Rita sourit et garde un petit secret.": "fr/tts/27c957ee51e3.m4a",
+   "L'oncle garde l'eau et la nourriture dans le camion.": "fr/tts/8992de5a9514.m4a",
+   "Dans l'histoire, une sorcière inhabituelle garde un trésor.": "fr/tts/930fa81bc13a.m4a",
+   "gardé": "fr/tts/0257c22fa983.m4a",
+   "inhabituelle": "fr/tts/1c9f8d51e22c.m4a",
+   "l'oncle": "fr/tts/28d615589832.m4a",
+   "sorcière": "fr/tts/a7f2a5176317.m4a",
+   "trésor": "fr/tts/9459a443ad62.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "bureau": "fr/tts/59695ddd370f.m4a",
+   "camion": "fr/tts/909f1ca00c57.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "l'histoire": "fr/tts/e4ffac704141.m4a",
+   "l'institut": "fr/tts/a48e12bf4ffb.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "nourriture": "fr/tts/3e20bc9e8470.m4a",
+   "paul": "fr/tts/7376869869d0.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "photo": "fr/tts/419f3f1a19c7.m4a",
+   "rita": "fr/tts/bac9b5308a4b.m4a",
+   "secret": "fr/tts/52747a2a72fd.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sourit": "fr/tts/592f61403594.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "voyage": "fr/tts/ce949e8c8bff.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

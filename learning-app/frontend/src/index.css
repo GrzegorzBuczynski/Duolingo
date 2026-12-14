@@ -1712,6 +1712,8 @@ button.box-btn:not(:disabled):not(.active):hover {
 }
 
 .verb-rows {
+  display: grid;
+  grid-template-columns: fit-content(60%) 1fr; /* lewa kolumna tylko tak szeroka, jak najdluzsza forma */
   border: 2px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
@@ -1719,11 +1721,12 @@ button.box-btn:not(:disabled):not(.active):hover {
 
 .verb-row {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-column: 1 / -1;
+  grid-template-columns: 1.2fr 1fr; /* przegladarki bez subgrid */
+  grid-template-columns: subgrid;
   align-items: center;
-  gap: 10px;
-  width: 100%;
-  min-height: 42px;
+  column-gap: 16px;
+  min-height: 40px;
   padding: 6px 12px;
   border: none;
   border-top: 1px solid var(--border);
@@ -1751,8 +1754,51 @@ button.box-btn:not(:disabled):not(.active):hover {
   font-size: 14px;
 }
 
-.verb-example .story-text {
+/* Ramka z przykladami: strony jedna na drugiej (stala wysokosc), pod nimi przelacznik */
+.verb-examples {
+  padding: 8px 12px 6px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.verb-pages {
+  display: grid;
+}
+
+.verb-pages > div {
+  grid-area: 1 / 1;
+  min-width: 0;
+}
+
+.verb-pages > .off {
+  visibility: hidden;
+}
+
+.verb-examples .story-text {
+  font-size: 18px;
   line-height: 1.6;
+}
+
+.verb-pager {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: var(--muted);
+}
+
+.verb-pager button {
+  width: 44px;
+  height: 36px;
+  border: none;
+  background: none;
+  color: var(--select);
+  font-size: 26px;
+  line-height: 1;
+}
+
+.verb-pager button:disabled {
+  color: var(--border);
 }
 
 .verb-translation {

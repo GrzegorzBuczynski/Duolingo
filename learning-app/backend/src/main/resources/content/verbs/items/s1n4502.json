@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "założyłem / założyłam się (wcześniej)",
-    "założyłeś / założyłaś się (wcześniej)",
-    "założył / założyła się (wcześniej)",
-    "założyliśmy / założyłyśmy się (wcześniej)",
-    "założyliście / założyłyście się (wcześniej)",
-    "założyli / założyły się (wcześniej)"
+    "założyłem / założyłam się",
+    "założyłeś / założyłaś się",
+    "założył / założyła się",
+    "założyliśmy / założyłyśmy się",
+    "założyliście / założyłyście się",
+    "założyli / założyły się"
    ],
    "LIT": [
     "założyłem / założyłam się",
@@ -42,12 +42,12 @@
     "założyli / założyły się"
    ],
    "PERF": [
-    "założyłem / założyłam się (już)",
-    "założyłeś / założyłaś się (już)",
-    "założył / założyła się (już)",
-    "założyliśmy / założyłyśmy się (już)",
-    "założyliście / założyłyście się (już)",
-    "założyli / założyły się (już)"
+    "założyłem / założyłam się",
+    "założyłeś / założyłaś się",
+    "założył / założyła się",
+    "założyliśmy / założyłyśmy się",
+    "założyliście / założyłyście się",
+    "założyli / założyły się"
    ],
    "PRES": [
     "zakładam się",
@@ -58,20 +58,20 @@
     "zakładają się"
    ],
    "CONT": [
-    "zakładam się (teraz)",
-    "zakładasz się (teraz)",
-    "zakłada się (teraz)",
-    "zakładamy się (teraz)",
-    "zakładacie się (teraz)",
-    "zakładają się (teraz)"
+    "zakładam się",
+    "zakładasz się",
+    "zakłada się",
+    "zakładamy się",
+    "zakładacie się",
+    "zakładają się"
    ],
    "NEAR": [
-    "założę się (zaraz)",
-    "założysz się (zaraz)",
-    "założy się (zaraz)",
-    "założymy się (zaraz)",
-    "założycie się (zaraz)",
-    "założą się (zaraz)"
+    "założę się",
+    "założysz się",
+    "założy się",
+    "założymy się",
+    "założycie się",
+    "założą się"
    ],
    "FUT": [
     "założę się",
@@ -90,12 +90,12 @@
     "założyliby / założyłyby się"
    ],
    "COND2": [
-    "założyłbym / założyłabym się (wtedy)",
-    "założyłbyś / założyłabyś się (wtedy)",
-    "założyłby / założyłaby się (wtedy)",
-    "założylibyśmy / założyłybyśmy się (wtedy)",
-    "założylibyście / założyłybyście się (wtedy)",
-    "założyliby / założyłyby się (wtedy)"
+    "założyłbym / założyłabym się",
+    "założyłbyś / założyłabyś się",
+    "założyłby / założyłaby się",
+    "założylibyśmy / założyłybyśmy się",
+    "założylibyście / założyłybyście się",
+    "założyliby / założyłyby się"
    ],
    "SUBJ": [
     "żebym się założył / założyła",
@@ -106,12 +106,12 @@
     "żeby się założyli / założyły"
    ],
    "SUBJ2": [
-    "żebym się założył / założyła (wtedy)",
-    "żebyś się założył / założyła (wtedy)",
-    "żeby się założył / założyła (wtedy)",
-    "żebyśmy się założyli / założyły (wtedy)",
-    "żebyście się założyli / założyły (wtedy)",
-    "żeby się założyli / założyły (wtedy)"
+    "żebym się założył / założyła",
+    "żebyś się założył / założyła",
+    "żeby się założył / założyła",
+    "żebyśmy się założyli / założyły",
+    "żebyście się założyli / założyły",
+    "żeby się założyli / założyły"
    ]
   },
   "en": {
@@ -410,10 +410,121 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Sus compañeros apuestan sobre si el árbitro es culpable o inocente.",
+     "pl": "Jej koledzy obstawiają, czy sędzia jest winny, czy niewinny.",
+     "fr": "Ses collègues parient pour savoir si l'arbitre est coupable ou innocent."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Ses collègues parient pour savoir si l'arbitre est coupable ou innocent.",
+     "pl": "Jej koledzy obstawiają, czy sędzia jest winny, czy niewinny.",
+     "es": "Sus compañeros apuestan sobre si el árbitro es culpable o inocente."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "apuestan": {
+    "pl": "obstawiają (zakładają się)",
+    "fr": "parient"
+   },
+   "compañeros": {
+    "pl": "koledzy",
+    "fr": "collègues"
+   },
+   "culpable": {
+    "pl": "winny",
+    "fr": "coupable"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "inocente": {
+    "pl": "niewinny",
+    "fr": "innocent"
+   },
+   "o": {
+    "pl": "albo",
+    "fr": "ou"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sobre": {
+    "pl": "o",
+    "fr": "sur"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "árbitro": {
+    "pl": "sędzia",
+    "fr": "arbitre"
+   }
+  },
+  "fr": {
+   "collègues": {
+    "pl": "kolegów",
+    "es": "compañeros"
+   },
+   "coupable": {
+    "pl": "winny",
+    "es": "culpable"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "innocent": {
+    "pl": "niewinny",
+    "es": "inocente"
+   },
+   "l'arbitre": {
+    "pl": "sędzia",
+    "es": "el árbitro"
+   },
+   "ou": {
+    "pl": "lub",
+    "es": "o"
+   },
+   "parient": {
+    "pl": "obstawiają (parier – zakładać się)",
+    "es": "apuestan (parier – apostar)"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "savoir": {
+    "pl": "wiedzieć",
+    "es": "saber"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -501,7 +612,18 @@
    "apostaras": "es/tts/22e7d2e09a7a.m4a",
    "apostáramos": "es/tts/d1856f175bb6.m4a",
    "apostarais": "es/tts/3fd6aa2826e5.m4a",
-   "apostaran": "es/tts/9899bf671c52.m4a"
+   "apostaran": "es/tts/9899bf671c52.m4a",
+   "Sus compañeros apuestan sobre si el árbitro es culpable o inocente.": "es/tts/75a1fa1d07b2.m4a",
+   "compañeros": "es/tts/ba60cddd9b4d.m4a",
+   "culpable": "es/tts/e76612ee32cc.m4a",
+   "inocente": "es/tts/212090e5c375.m4a",
+   "o": "es/tts/3c211a49649c.m4a",
+   "árbitro": "es/tts/733000a14646.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a"
   },
   "fr": {
    "parier": "fr/tts/ff9cf1ba7051.m4a",
@@ -565,7 +687,18 @@
    "ait parié": "fr/tts/e10ad9420781.m4a",
    "ayons parié": "fr/tts/7b7d32d1fa3f.m4a",
    "ayez parié": "fr/tts/421f51509e88.m4a",
-   "aient parié": "fr/tts/8c5fc968a6ae.m4a"
+   "aient parié": "fr/tts/8c5fc968a6ae.m4a",
+   "Ses collègues parient pour savoir si l'arbitre est coupable ou innocent.": "fr/tts/7a39379a903c.m4a",
+   "coupable": "fr/tts/88e03388b3b2.m4a",
+   "innocent": "fr/tts/6954fb507fef.m4a",
+   "l'arbitre": "fr/tts/de4e30065177.m4a",
+   "collègues": "fr/tts/5635d40d3311.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "ou": "fr/tts/6fa6a94bebb4.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "savoir": "fr/tts/a24e73d050f4.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a"
   }
  }
 }

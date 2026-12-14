@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "położyłem / położyłam (wcześniej)",
-    "położyłeś / położyłaś (wcześniej)",
-    "położył / położyła (wcześniej)",
-    "położyliśmy / położyłyśmy (wcześniej)",
-    "położyliście / położyłyście (wcześniej)",
-    "położyli / położyły (wcześniej)"
+    "położyłem / położyłam",
+    "położyłeś / położyłaś",
+    "położył / położyła",
+    "położyliśmy / położyłyśmy",
+    "położyliście / położyłyście",
+    "położyli / położyły"
    ],
    "LIT": [
     "położyłem / położyłam",
@@ -42,12 +42,12 @@
     "położyli / położyły"
    ],
    "PERF": [
-    "położyłem / położyłam (już)",
-    "położyłeś / położyłaś (już)",
-    "położył / położyła (już)",
-    "położyliśmy / położyłyśmy (już)",
-    "położyliście / położyłyście (już)",
-    "położyli / położyły (już)"
+    "położyłem / położyłam",
+    "położyłeś / położyłaś",
+    "położył / położyła",
+    "położyliśmy / położyłyśmy",
+    "położyliście / położyłyście",
+    "położyli / położyły"
    ],
    "PRES": [
     "kładę",
@@ -58,20 +58,20 @@
     "kładą"
    ],
    "CONT": [
-    "kładę (teraz)",
-    "kładziesz (teraz)",
-    "kładzie (teraz)",
-    "kładziemy (teraz)",
-    "kładziecie (teraz)",
-    "kładą (teraz)"
+    "kładę",
+    "kładziesz",
+    "kładzie",
+    "kładziemy",
+    "kładziecie",
+    "kładą"
    ],
    "NEAR": [
-    "położę (zaraz)",
-    "położysz (zaraz)",
-    "położy (zaraz)",
-    "położymy (zaraz)",
-    "położycie (zaraz)",
-    "położą (zaraz)"
+    "położę",
+    "położysz",
+    "położy",
+    "położymy",
+    "położycie",
+    "położą"
    ],
    "FUT": [
     "położę",
@@ -90,12 +90,12 @@
     "położyliby / położyłyby"
    ],
    "COND2": [
-    "położyłbym / położyłabym (wtedy)",
-    "położyłbyś / położyłabyś (wtedy)",
-    "położyłby / położyłaby (wtedy)",
-    "położylibyśmy / położyłybyśmy (wtedy)",
-    "położylibyście / położyłybyście (wtedy)",
-    "położyliby / położyłyby (wtedy)"
+    "położyłbym / położyłabym",
+    "położyłbyś / położyłabyś",
+    "położyłby / położyłaby",
+    "położylibyśmy / położyłybyśmy",
+    "położylibyście / położyłybyście",
+    "położyliby / położyłyby"
    ],
    "SUBJ": [
     "żebym położył / położyła",
@@ -106,12 +106,12 @@
     "żeby położyli / położyły"
    ],
    "SUBJ2": [
-    "żebym położył / położyła (wtedy)",
-    "żebyś położył / położyła (wtedy)",
-    "żeby położył / położyła (wtedy)",
-    "żebyśmy położyli / położyły (wtedy)",
-    "żebyście położyli / położyły (wtedy)",
-    "żeby położyli / położyły (wtedy)"
+    "żebym położył / położyła",
+    "żebyś położył / położyła",
+    "żeby położył / położyła",
+    "żebyśmy położyli / położyły",
+    "żebyście położyli / położyły",
+    "żeby położyli / położyły"
    ]
   },
   "en": {
@@ -410,14 +410,573 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "She explained that she had put the figure on her bed to dust the shelf.",
+     "pl": "Wyjaśniła, że położyła figurę na swoim łóżku, żeby wyczyścić kurz z półki.",
+     "es": "Explicó que había puesto la figura sobre su cama para limpiar el polvo del estante.",
+     "fr": "Elle expliqua qu'elle avait posé la statuette sur son lit pour dépoussiérer l'étagère."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "The neighbour puts his hands on his heart.",
+     "pl": "Sąsiad kładzie ręce na sercu.",
+     "es": "El vecino pone las manos en el corazón.",
+     "fr": "Le voisin pose les mains sur son coeur."
+    },
+    {
+     "en": "The teacher puts nine prawns in the paella.",
+     "pl": "Nauczyciel wkłada dziewięć krewetek do paelli.",
+     "es": "El profesor pone nueve gambas en la paella.",
+     "fr": "Le professeur met neuf gambas dans la paella."
+    },
+    {
+     "en": "She puts her books on a simple bookshelf near the window.",
+     "pl": "Stawia swoje książki na prostej półce przy oknie.",
+     "es": "Pone sus libros en un estante simple cerca de la ventana.",
+     "fr": "Elle met ses livres sur une étagère simple près de la fenêtre."
+    }
+   ]
+  },
+  "es": {
+   "PQP": [
+    {
+     "es": "Sobre la gran mesa de la terraza, había puesto un mantel de cuadros azules.",
+     "pl": "Na dużym stole tarasu rozłożyła obrus w niebieską kratę.",
+     "fr": "Sur la grande table de la terrasse, elle avait posé une nappe à carreaux bleus."
+    }
+   ],
+   "IMPF": [
+    {
+     "es": "Su vecino, el señor Green, a menudo ponía hip hop en su balcón.",
+     "pl": "Jej sąsiad, pan Green, często puszczał hip-hop na swoim balkonie.",
+     "fr": "Son voisin Monsieur Green jouait souvent du hip-hop sur son balcon."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Marta puso la carta sobre la mesa y ayudó a Manuel.",
+     "pl": "Marta położyła list na stole i pomogła Manuelowi.",
+     "fr": "Marta a posé la lettre sur la table et a aidé Manuel."
+    },
+    {
+     "es": "Esa noche puso el pato a hervir en la cocina grande.",
+     "pl": "Tego wieczoru wstawił kaczkę do gotowania w dużej kuchni.",
+     "fr": "Ce soir-là, il a mis le canard à bouillir sur la grande cuisinière."
+    },
+    {
+     "es": "Puso en la bolsa una nevera portátil pequeña, agua y sándwiches.",
+     "pl": "Włożyła do torby małą lodówkę turystyczną, wodę i kanapki.",
+     "fr": "Elle a mis une petite glacière, de l'eau et des sandwichs dans son sac."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Pone la judía en su pequeña cesta.",
+     "pl": "Kładzie fasolkę do swojego małego koszyka.",
+     "fr": "Il pose le haricot dans son petit panier."
+    },
+    {
+     "es": "El vecino pone las manos en el corazón.",
+     "pl": "Sąsiad kładzie ręce na sercu.",
+     "fr": "Le voisin pose les mains sur son coeur."
+    },
+    {
+     "es": "El profesor pone nueve gambas en la paella.",
+     "pl": "Nauczyciel wkłada dziewięć krewetek do paelli.",
+     "fr": "Le professeur met neuf gambas dans la paella."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Marta a posé la lettre sur la table et a aidé Manuel.",
+     "pl": "Marta położyła list na stole i pomogła Manuelowi.",
+     "es": "Marta puso la carta sobre la mesa y ayudó a Manuel."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Le voisin pose les mains sur son coeur.",
+     "pl": "Sąsiad kładzie ręce na sercu.",
+     "es": "El vecino pone las manos en el corazón."
+    },
+    {
+     "fr": "Il pose le haricot dans son petit panier.",
+     "pl": "Kładzie fasolkę do swojego małego koszyka.",
+     "es": "Pone la judía en su pequeña cesta."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "bed": {
+    "pl": "łóżko",
+    "es": "cama",
+    "fr": "lit"
+   },
+   "books": {
+    "pl": "książki",
+    "es": "libros",
+    "fr": "livres"
+   },
+   "bookshelf": {
+    "pl": "półka",
+    "es": "estante",
+    "fr": "étagère"
+   },
+   "dust": {
+    "pl": "kurz",
+    "es": "polvo",
+    "fr": "poussière"
+   },
+   "explained": {
+    "pl": "wyjaśnił",
+    "es": "explicó",
+    "fr": "a expliqué"
+   },
+   "figure": {
+    "pl": "suma, kwota",
+    "es": "cifra",
+    "fr": "chiffre, somme"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "hands": {
+    "pl": "ręce",
+    "es": "manos",
+    "fr": "mains"
+   },
+   "heart": {
+    "pl": "serce",
+    "es": "corazón",
+    "fr": "cœur"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "neighbour": {
+    "pl": "sąsiad",
+    "es": "vecino",
+    "fr": "voisin"
+   },
+   "nine": {
+    "pl": "dziewięć",
+    "es": "nueve",
+    "fr": "neuf"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "paella": {
+    "pl": "paella",
+    "es": "paella (plato)",
+    "fr": "paella (plat)"
+   },
+   "prawns": {
+    "pl": "krewetki",
+    "es": "gambas",
+    "fr": "crevettes"
+   },
+   "put": {
+    "pl": "położyła",
+    "es": "puso",
+    "fr": "a mis"
+   },
+   "puts": {
+    "pl": "kładzie",
+    "es": "pone",
+    "fr": "met (put on)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shelf": {
+    "pl": "regał",
+    "es": "el estante",
+    "fr": "étagère"
+   },
+   "simple": {
+    "pl": "prosty",
+    "es": "sencillo",
+    "fr": "simple"
+   },
+   "teacher": {
+    "pl": "nauczycielka",
+    "es": "profesora",
+    "fr": "professeur"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "window": {
+    "pl": "okno",
+    "es": "ventana",
+    "fr": "fenêtre"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "ayudó": {
+    "pl": "pomógł",
+    "fr": "a aidé"
+   },
+   "azules": {
+    "pl": "niebieskie",
+    "fr": "bleus"
+   },
+   "balcón": {
+    "pl": "balkon",
+    "fr": "balcon"
+   },
+   "bolsa": {
+    "pl": "torba",
+    "fr": "sac"
+   },
+   "carta": {
+    "pl": "list",
+    "fr": "lettre"
+   },
+   "cesta": {
+    "pl": "koszyk",
+    "fr": "panier"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "corazón": {
+    "pl": "serce",
+    "fr": "cœur"
+   },
+   "cuadros": {
+    "pl": "obrazy",
+    "fr": "tableaux"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "gambas": {
+    "pl": "krewetki",
+    "fr": "crevettes"
+   },
+   "gran": {
+    "pl": "wielki",
+    "fr": "grand"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "green": {
+    "pl": "Green (nazwisko)",
+    "fr": "Green (nom de famille)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "hervir": {
+    "pl": "gotować (we wrzątku); poner a hervir – włożyć do gotowania",
+    "fr": "bouillir ; poner a hervir – mettre à bouillir"
+   },
+   "hip": {
+    "pl": "hip hop – hip-hop",
+    "fr": "hip hop – hip-hop"
+   },
+   "hop": {
+    "pl": "hip hop – hip-hop",
+    "fr": "hip hop – hip-hop"
+   },
+   "judía": {
+    "pl": "fasolka",
+    "fr": "haricot"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "manos": {
+    "pl": "ręce",
+    "fr": "mains"
+   },
+   "mantel": {
+    "pl": "obrus",
+    "fr": "nappe"
+   },
+   "manuel": {
+    "pl": "Manuel (imię)",
+    "fr": "Manuel (prénom)"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "fr": "Marta (prénom)"
+   },
+   "menudo": {
+    "pl": "a menudo – często",
+    "fr": "a menudo – souvent"
+   },
+   "mesa": {
+    "pl": "stół",
+    "fr": "table"
+   },
+   "nevera": {
+    "pl": "lodówka",
+    "fr": "réfrigérateur"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "nueve": {
+    "pl": "dziewięć",
+    "fr": "neuf"
+   },
+   "paella": {
+    "pl": "paella (danie z ryżu)",
+    "fr": "paella (plat de riz)"
+   },
+   "pato": {
+    "pl": "kaczka",
+    "fr": "canard"
+   },
+   "pequeña": {
+    "pl": "mała",
+    "fr": "petite"
+   },
+   "pone": {
+    "pl": "kładzie",
+    "fr": "met (mettre)"
+   },
+   "ponía": {
+    "pl": "odwracała (poner)",
+    "fr": "renversait (poner)"
+   },
+   "portátil": {
+    "pl": "laptop",
+    "fr": "ordinateur portable"
+   },
+   "profesor": {
+    "pl": "nauczyciel",
+    "fr": "professeur"
+   },
+   "puesto": {
+    "pl": "stanowisko",
+    "fr": "poste"
+   },
+   "puso": {
+    "pl": "położyła",
+    "fr": "a posé"
+   },
+   "señor": {
+    "pl": "pan",
+    "fr": "monsieur"
+   },
+   "sobre": {
+    "pl": "o",
+    "fr": "sur"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sándwiches": {
+    "pl": "kanapki",
+    "fr": "sandwichs"
+   },
+   "terraza": {
+    "pl": "taras",
+    "fr": "terrasse"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "vecino": {
+    "pl": "sąsiad",
+    "fr": "voisin"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aidé": {
+    "pl": "pomogła",
+    "es": "ayudó"
+   },
+   "coeur": {
+    "pl": "serce",
+    "es": "corazón"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "haricot": {
+    "pl": "fasolka",
+    "es": "judía"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "lettre": {
+    "pl": "list",
+    "es": "carta"
+   },
+   "mains": {
+    "pl": "ręce",
+    "es": "manos"
+   },
+   "manuel": {
+    "pl": "podręcznik",
+    "es": "manual, libro de texto"
+   },
+   "marta": {
+    "pl": "Marta (imię)",
+    "es": "Marta (nombre)"
+   },
+   "panier": {
+    "pl": "koszyk",
+    "es": "cesta"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "pose": {
+    "pl": "zadaje",
+    "es": "hace, formula (una pregunta)"
+   },
+   "posé": {
+    "pl": "położony",
+    "es": "puso"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "table": {
+    "pl": "stół",
+    "es": "mesa"
+   },
+   "voisin": {
+    "pl": "sąsiad",
+    "es": "vecino"
+   }
+  }
  },
  "audio": {
   "en": {
    "to put": "en/tts/fb19ea6542af.m4a",
+   "She explained that she had put the figure on her bed to dust the shelf.": "en/tts/b69d3d972053.m4a",
+   "The neighbour puts his hands on his heart.": "en/tts/4a13ff1ca2f4.m4a",
+   "The teacher puts nine prawns in the paella.": "en/tts/b121a7032d71.m4a",
+   "She puts her books on a simple bookshelf near the window.": "en/tts/5dab1c7b5462.m4a",
+   "dust": "en/tts/b10625d3eb97.m4a",
+   "figure": "en/tts/b4e2b8e614e5.m4a",
+   "prawns": "en/tts/1f9d1de841b5.m4a",
+   "shelf": "en/tts/a0e7bbdf9dc0.m4a",
    "had put": "en/tts/796957507f7f.m4a",
    "put": "en/tts/62d782dfca90.m4a",
    "have put": "en/tts/0de9c224a6fa.m4a",
@@ -433,7 +992,30 @@
    "were putting": "en/tts/bfab719a68b3.m4a",
    "am putting": "en/tts/4fc483a150db.m4a",
    "are putting": "en/tts/a55c26e3f740.m4a",
-   "is putting": "en/tts/7de8f8dae964.m4a"
+   "is putting": "en/tts/7de8f8dae964.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "bed": "en/tts/b5acf6f79eb5.m4a",
+   "books": "en/tts/876d42d73ae0.m4a",
+   "bookshelf": "en/tts/f6c9172cf126.m4a",
+   "explained": "en/tts/85e0e0943197.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "hands": "en/tts/02b944e9bd44.m4a",
+   "heart": "en/tts/6159980d0e3d.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "neighbour": "en/tts/52def2e18ad2.m4a",
+   "nine": "en/tts/e979925a008c.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "paella": "en/tts/6a61d8eca48b.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "simple": "en/tts/6f3eef45d93c.m4a",
+   "teacher": "en/tts/182b8706bd7d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "window": "en/tts/40a8346d19c8.m4a"
   },
   "es": {
    "poner": "es/tts/efe470075e5c.m4a",
@@ -442,14 +1024,12 @@
    "habíamos puesto": "es/tts/3425357b127e.m4a",
    "habíais puesto": "es/tts/f5281fb74e35.m4a",
    "habían puesto": "es/tts/a2fdd27c73ac.m4a",
-   "ponía": "es/tts/4637bb8beae8.m4a",
    "ponías": "es/tts/377c1dc325ed.m4a",
    "poníamos": "es/tts/921e83f798ff.m4a",
    "poníais": "es/tts/a59b53084fcc.m4a",
    "ponían": "es/tts/5f091bcacc19.m4a",
    "puse": "es/tts/e8876e3a388e.m4a",
    "pusiste": "es/tts/5a4af5bdd641.m4a",
-   "puso": "es/tts/34d1648df53b.m4a",
    "pusimos": "es/tts/787f12a8539f.m4a",
    "pusisteis": "es/tts/3d72781a785b.m4a",
    "pusieron": "es/tts/82c6ef6f95ff.m4a",
@@ -461,7 +1041,6 @@
    "han puesto": "es/tts/67d9336faa4d.m4a",
    "pongo": "es/tts/691ba24b83b2.m4a",
    "pones": "es/tts/bede0b7cdc18.m4a",
-   "pone": "es/tts/c6cd6c6f7e1d.m4a",
    "ponemos": "es/tts/e2481e80f2e5.m4a",
    "ponéis": "es/tts/637e8b609f56.m4a",
    "ponen": "es/tts/5cffc9c1bc03.m4a",
@@ -483,7 +1062,6 @@
    "pondremos": "es/tts/ed13363547c9.m4a",
    "pondréis": "es/tts/a8a0b7a6cae5.m4a",
    "pondrán": "es/tts/7f01f2cd41e9.m4a",
-   "pondría": "es/tts/c1b20ac8854b.m4a",
    "pondrías": "es/tts/e3c8554373d2.m4a",
    "pondríamos": "es/tts/306b196d47de.m4a",
    "pondríais": "es/tts/563a19c16b2e.m4a",
@@ -502,7 +1080,69 @@
    "pusieras": "es/tts/c4252f2f3858.m4a",
    "pusiéramos": "es/tts/270788b75ef4.m4a",
    "pusierais": "es/tts/3ffa8c5ccaa7.m4a",
-   "pusieran": "es/tts/50c6dc663131.m4a"
+   "pusieran": "es/tts/50c6dc663131.m4a",
+   "Sobre la gran mesa de la terraza, había puesto un mantel de cuadros azules.": "es/tts/7c5e758c3a1e.m4a",
+   "Su vecino, el señor Green, a menudo ponía hip hop en su balcón.": "es/tts/e16f9641242a.m4a",
+   "Marta puso la carta sobre la mesa y ayudó a Manuel.": "es/tts/a5f349c40c32.m4a",
+   "Esa noche puso el pato a hervir en la cocina grande.": "es/tts/5e8bc399aed6.m4a",
+   "Puso en la bolsa una nevera portátil pequeña, agua y sándwiches.": "es/tts/53300558f3bf.m4a",
+   "Pone la judía en su pequeña cesta.": "es/tts/9f98106f38c7.m4a",
+   "El vecino pone las manos en el corazón.": "es/tts/3d9c573acac5.m4a",
+   "El profesor pone nueve gambas en la paella.": "es/tts/f6b422a5026d.m4a",
+   "ayudó": "es/tts/d3962c2ea5cc.m4a",
+   "azules": "es/tts/39ce9b207cf3.m4a",
+   "balcón": "es/tts/ea2cbef0d1a4.m4a",
+   "cesta": "es/tts/670f63b55747.m4a",
+   "cuadros": "es/tts/c5cbe3f4d196.m4a",
+   "gambas": "es/tts/2bb8f17355ff.m4a",
+   "green": "es/tts/598f14061d8b.m4a",
+   "hervir": "es/tts/ae206b633125.m4a",
+   "hip": "es/tts/8a2f8bcf7288.m4a",
+   "hop": "es/tts/9db75a0f8d2c.m4a",
+   "judía": "es/tts/5a91a2c53199.m4a",
+   "mantel": "es/tts/10832fe1c46b.m4a",
+   "nevera": "es/tts/bc189d548b24.m4a",
+   "nueve": "es/tts/a8ee591777c4.m4a",
+   "portátil": "es/tts/bf850c86fd76.m4a",
+   "profesor": "es/tts/178dab42ed40.m4a",
+   "sándwiches": "es/tts/04d55201dd56.m4a",
+   "ponía": "es/tts/4637bb8beae8.m4a",
+   "puso": "es/tts/34d1648df53b.m4a",
+   "pone": "es/tts/c6cd6c6f7e1d.m4a",
+   "pondría": "es/tts/c1b20ac8854b.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "bolsa": "es/tts/e8acfcae2108.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "corazón": "es/tts/49591099f259.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "gran": "es/tts/0fdd39fe0665.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "manos": "es/tts/826bf1c83d05.m4a",
+   "manuel": "es/tts/7edc8c99cbdc.m4a",
+   "marta": "es/tts/d339f358476d.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "mesa": "es/tts/f3b30cee4f47.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "paella": "es/tts/84cad42851b2.m4a",
+   "pato": "es/tts/d215c0c0caf0.m4a",
+   "pequeña": "es/tts/ab5a6aa54002.m4a",
+   "puesto": "es/tts/2906fec3b473.m4a",
+   "señor": "es/tts/e44d3c9fbd80.m4a",
+   "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "terraza": "es/tts/bfc5d9cfd85c.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "vecino": "es/tts/e1830b3124ec.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "poser": "fr/tts/0cdc8c73dffd.m4a",
@@ -566,7 +1206,31 @@
    "ait posé": "fr/tts/ee0d79a587b7.m4a",
    "ayons posé": "fr/tts/2eecc2b63f59.m4a",
    "ayez posé": "fr/tts/7770a36e6be9.m4a",
-   "aient posé": "fr/tts/5be0d26830ac.m4a"
+   "aient posé": "fr/tts/5be0d26830ac.m4a",
+   "Marta a posé la lettre sur la table et a aidé Manuel.": "fr/tts/cff750f3286e.m4a",
+   "Le voisin pose les mains sur son coeur.": "fr/tts/a41f10901cdf.m4a",
+   "Il pose le haricot dans son petit panier.": "fr/tts/6435e1739bb5.m4a",
+   "aidé": "fr/tts/eb4e086556d9.m4a",
+   "coeur": "fr/tts/4e6a723f70d4.m4a",
+   "haricot": "fr/tts/45fb16880c7c.m4a",
+   "panier": "fr/tts/9920f8d8739c.m4a",
+   "posé": "fr/tts/2df5bc8b2821.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lettre": "fr/tts/a4546c00b942.m4a",
+   "mains": "fr/tts/9e49c7295540.m4a",
+   "manuel": "fr/tts/e34250ea2416.m4a",
+   "marta": "fr/tts/a520a086fe27.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "table": "fr/tts/e1e61eeb2995.m4a",
+   "voisin": "fr/tts/10fc118df402.m4a"
   }
  }
 }

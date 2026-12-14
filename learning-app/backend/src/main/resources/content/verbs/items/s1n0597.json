@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "poparłem / poparłam (wcześniej)",
-    "poparłeś / poparłaś (wcześniej)",
-    "poparł / poparła (wcześniej)",
-    "poparliśmy / poparłyśmy (wcześniej)",
-    "poparliście / poparłyście (wcześniej)",
-    "poparli / poparły (wcześniej)"
+    "poparłem / poparłam",
+    "poparłeś / poparłaś",
+    "poparł / poparła",
+    "poparliśmy / poparłyśmy",
+    "poparliście / poparłyście",
+    "poparli / poparły"
    ],
    "LIT": [
     "poparłem / poparłam",
@@ -42,12 +42,12 @@
     "poparli / poparły"
    ],
    "PERF": [
-    "poparłem / poparłam (już)",
-    "poparłeś / poparłaś (już)",
-    "poparł / poparła (już)",
-    "poparliśmy / poparłyśmy (już)",
-    "poparliście / poparłyście (już)",
-    "poparli / poparły (już)"
+    "poparłem / poparłam",
+    "poparłeś / poparłaś",
+    "poparł / poparła",
+    "poparliśmy / poparłyśmy",
+    "poparliście / poparłyście",
+    "poparli / poparły"
    ],
    "PRES": [
     "popieram",
@@ -58,20 +58,20 @@
     "popierają"
    ],
    "CONT": [
-    "popieram (teraz)",
-    "popierasz (teraz)",
-    "popiera (teraz)",
-    "popieramy (teraz)",
-    "popieracie (teraz)",
-    "popierają (teraz)"
+    "popieram",
+    "popierasz",
+    "popiera",
+    "popieramy",
+    "popieracie",
+    "popierają"
    ],
    "NEAR": [
-    "poprę (zaraz)",
-    "poprzesz (zaraz)",
-    "poprze (zaraz)",
-    "poprzemy (zaraz)",
-    "poprzecie (zaraz)",
-    "poprą (zaraz)"
+    "poprę",
+    "poprzesz",
+    "poprze",
+    "poprzemy",
+    "poprzecie",
+    "poprą"
    ],
    "FUT": [
     "poprę",
@@ -90,12 +90,12 @@
     "poparliby / poparłyby"
    ],
    "COND2": [
-    "poparłbym / poparłabym (wtedy)",
-    "poparłbyś / poparłabyś (wtedy)",
-    "poparłby / poparłaby (wtedy)",
-    "poparlibyśmy / poparłybyśmy (wtedy)",
-    "poparlibyście / poparłybyście (wtedy)",
-    "poparliby / poparłyby (wtedy)"
+    "poparłbym / poparłabym",
+    "poparłbyś / poparłabyś",
+    "poparłby / poparłaby",
+    "poparlibyśmy / poparłybyśmy",
+    "poparlibyście / poparłybyście",
+    "poparliby / poparłyby"
    ],
    "SUBJ": [
     "żebym poparł / poparła",
@@ -106,12 +106,12 @@
     "żeby poparli / poparły"
    ],
    "SUBJ2": [
-    "żebym poparł / poparła (wtedy)",
-    "żebyś poparł / poparła (wtedy)",
-    "żeby poparł / poparła (wtedy)",
-    "żebyśmy poparli / poparły (wtedy)",
-    "żebyście poparli / poparły (wtedy)",
-    "żeby poparli / poparły (wtedy)"
+    "żebym poparł / poparła",
+    "żebyś poparł / poparła",
+    "żeby poparł / poparła",
+    "żebyśmy poparli / poparły",
+    "żebyście poparli / poparły",
+    "żeby poparli / poparły"
    ]
   },
   "en": {
@@ -410,8 +410,83 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "The trip also supported a charity that protects the ocean and its animals.",
+     "pl": "Wyprawa wspierała też organizację dobroczynną, która chroni ocean i jego zwierzęta.",
+     "es": "El viaje apoyó a una organización de beneficencia que protege el océano y sus animales.",
+     "fr": "Le voyage soutenait aussi une œuvre de charité qui protège l'océan et ses animaux."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "also": {
+    "pl": "także",
+    "es": "también",
+    "fr": "aussi"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "animals": {
+    "pl": "zwierzęta",
+    "es": "animales",
+    "fr": "animaux"
+   },
+   "charity": {
+    "pl": "organizacja charytatywna",
+    "es": "organización benéfica",
+    "fr": "association caritative"
+   },
+   "its": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "ses"
+   },
+   "ocean": {
+    "pl": "ocean",
+    "es": "océano",
+    "fr": "océan"
+   },
+   "protects": {
+    "pl": "chroni",
+    "es": "protege",
+    "fr": "protège"
+   },
+   "supported": {
+    "pl": "wspierała",
+    "es": "apoyó",
+    "fr": "soutenait"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "trip": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +509,19 @@
    "were supporting": "en/tts/dee2ffd87980.m4a",
    "am supporting": "en/tts/ac6a5887a427.m4a",
    "are supporting": "en/tts/858d29826ea4.m4a",
-   "is supporting": "en/tts/598bb7696d9d.m4a"
+   "is supporting": "en/tts/598bb7696d9d.m4a",
+   "The trip also supported a charity that protects the ocean and its animals.": "en/tts/2d662cc59d10.m4a",
+   "charity": "en/tts/6ba36875e0e4.m4a",
+   "ocean": "en/tts/031883fd6474.m4a",
+   "protects": "en/tts/0766a97b5dfc.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "also": "en/tts/ee1d47090611.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "animals": "en/tts/b1bffe722b2e.m4a",
+   "its": "en/tts/8b129796cfcf.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "trip": "en/tts/919cc1475e20.m4a"
   },
   "es": {
    "apoyar": "es/tts/fb37256cbebe.m4a",

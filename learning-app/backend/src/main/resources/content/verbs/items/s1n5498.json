@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zepsułem / zepsułam (wcześniej)",
-    "zepsułeś / zepsułaś (wcześniej)",
-    "zepsuł / zepsuła (wcześniej)",
-    "zepsuliśmy / zepsułyśmy (wcześniej)",
-    "zepsuliście / zepsułyście (wcześniej)",
-    "zepsuli / zepsuły (wcześniej)"
+    "zepsułem / zepsułam",
+    "zepsułeś / zepsułaś",
+    "zepsuł / zepsuła",
+    "zepsuliśmy / zepsułyśmy",
+    "zepsuliście / zepsułyście",
+    "zepsuli / zepsuły"
    ],
    "LIT": [
     "zepsułem / zepsułam",
@@ -42,12 +42,12 @@
     "zepsuli / zepsuły"
    ],
    "PERF": [
-    "zepsułem / zepsułam (już)",
-    "zepsułeś / zepsułaś (już)",
-    "zepsuł / zepsuła (już)",
-    "zepsuliśmy / zepsułyśmy (już)",
-    "zepsuliście / zepsułyście (już)",
-    "zepsuli / zepsuły (już)"
+    "zepsułem / zepsułam",
+    "zepsułeś / zepsułaś",
+    "zepsuł / zepsuła",
+    "zepsuliśmy / zepsułyśmy",
+    "zepsuliście / zepsułyście",
+    "zepsuli / zepsuły"
    ],
    "PRES": [
     "psuję",
@@ -58,20 +58,20 @@
     "psują"
    ],
    "CONT": [
-    "psuję (teraz)",
-    "psujesz (teraz)",
-    "psuje (teraz)",
-    "psujemy (teraz)",
-    "psujecie (teraz)",
-    "psują (teraz)"
+    "psuję",
+    "psujesz",
+    "psuje",
+    "psujemy",
+    "psujecie",
+    "psują"
    ],
    "NEAR": [
-    "zepsuję (zaraz)",
-    "zepsujesz (zaraz)",
-    "zepsuje (zaraz)",
-    "zepsujemy (zaraz)",
-    "zepsujecie (zaraz)",
-    "zepsują (zaraz)"
+    "zepsuję",
+    "zepsujesz",
+    "zepsuje",
+    "zepsujemy",
+    "zepsujecie",
+    "zepsują"
    ],
    "FUT": [
     "zepsuję",
@@ -90,12 +90,12 @@
     "zepsuliby / zepsułyby"
    ],
    "COND2": [
-    "zepsułbym / zepsułabym (wtedy)",
-    "zepsułbyś / zepsułabyś (wtedy)",
-    "zepsułby / zepsułaby (wtedy)",
-    "zepsulibyśmy / zepsułybyśmy (wtedy)",
-    "zepsulibyście / zepsułybyście (wtedy)",
-    "zepsuliby / zepsułyby (wtedy)"
+    "zepsułbym / zepsułabym",
+    "zepsułbyś / zepsułabyś",
+    "zepsułby / zepsułaby",
+    "zepsulibyśmy / zepsułybyśmy",
+    "zepsulibyście / zepsułybyście",
+    "zepsuliby / zepsułyby"
    ],
    "SUBJ": [
     "żebym zepsuł / zepsuła",
@@ -106,12 +106,12 @@
     "żeby zepsuli / zepsuły"
    ],
    "SUBJ2": [
-    "żebym zepsuł / zepsuła (wtedy)",
-    "żebyś zepsuł / zepsuła (wtedy)",
-    "żeby zepsuł / zepsuła (wtedy)",
-    "żebyśmy zepsuli / zepsuły (wtedy)",
-    "żebyście zepsuli / zepsuły (wtedy)",
-    "żeby zepsuli / zepsuły (wtedy)"
+    "żebym zepsuł / zepsuła",
+    "żebyś zepsuł / zepsuła",
+    "żeby zepsuł / zepsuła",
+    "żebyśmy zepsuli / zepsuły",
+    "żebyście zepsuli / zepsuły",
+    "żeby zepsuli / zepsuły"
    ]
   },
   "en": {
@@ -410,9 +410,71 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "FUT": [
+    {
+     "es": "Ella sabe ya que no estropeará esta oportunidad y que demostrará su fuerza.",
+     "pl": "Dziś wie, że nie zmarnuje tej szansy i że udowodni swoją siłę.",
+     "fr": "Elle sait désormais qu'elle ne gâchera pas cette chance et qu'elle prouvera sa force."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "demostrará": {
+    "pl": "udowodni",
+    "fr": "prouvera"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "esta": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "estropeará": {
+    "pl": "zmarnuje (zepsuje)",
+    "fr": "gâchera"
+   },
+   "fuerza": {
+    "pl": "siła",
+    "fr": "force"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "oportunidad": {
+    "pl": "szansa",
+    "fr": "chance"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "sabe": {
+    "pl": "wie",
+    "fr": "sait"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,7 +564,19 @@
    "estropearas": "es/tts/b49b366eb3b2.m4a",
    "estropeáramos": "es/tts/edae26e6a17d.m4a",
    "estropearais": "es/tts/f7fd00b29c92.m4a",
-   "estropearan": "es/tts/a5053f0f4619.m4a"
+   "estropearan": "es/tts/a5053f0f4619.m4a",
+   "Ella sabe ya que no estropeará esta oportunidad y que demostrará su fuerza.": "es/tts/3a4398ba8b74.m4a",
+   "demostrará": "es/tts/878710c3ef44.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "esta": "es/tts/86b4318dd689.m4a",
+   "fuerza": "es/tts/a566317dd87d.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "oportunidad": "es/tts/21f3d18516f3.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "sabe": "es/tts/1a31e68d8293.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "ya": "es/tts/e597311f3c35.m4a"
   },
   "fr": {
    "gâcher": "fr/tts/f8e2468107bd.m4a",

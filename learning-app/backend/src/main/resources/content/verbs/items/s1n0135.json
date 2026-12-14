@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wymówiłem / wymówiłam (wcześniej)",
-    "wymówiłeś / wymówiłaś (wcześniej)",
-    "wymówił / wymówiła (wcześniej)",
-    "wymówiliśmy / wymówiłyśmy (wcześniej)",
-    "wymówiliście / wymówiłyście (wcześniej)",
-    "wymówili / wymówiły (wcześniej)"
+    "wymówiłem / wymówiłam",
+    "wymówiłeś / wymówiłaś",
+    "wymówił / wymówiła",
+    "wymówiliśmy / wymówiłyśmy",
+    "wymówiliście / wymówiłyście",
+    "wymówili / wymówiły"
    ],
    "LIT": [
     "wymówiłem / wymówiłam",
@@ -42,12 +42,12 @@
     "wymówili / wymówiły"
    ],
    "PERF": [
-    "wymówiłem / wymówiłam (już)",
-    "wymówiłeś / wymówiłaś (już)",
-    "wymówił / wymówiła (już)",
-    "wymówiliśmy / wymówiłyśmy (już)",
-    "wymówiliście / wymówiłyście (już)",
-    "wymówili / wymówiły (już)"
+    "wymówiłem / wymówiłam",
+    "wymówiłeś / wymówiłaś",
+    "wymówił / wymówiła",
+    "wymówiliśmy / wymówiłyśmy",
+    "wymówiliście / wymówiłyście",
+    "wymówili / wymówiły"
    ],
    "PRES": [
     "wymawiam",
@@ -58,20 +58,20 @@
     "wymawiają"
    ],
    "CONT": [
-    "wymawiam (teraz)",
-    "wymawiasz (teraz)",
-    "wymawia (teraz)",
-    "wymawiamy (teraz)",
-    "wymawiacie (teraz)",
-    "wymawiają (teraz)"
+    "wymawiam",
+    "wymawiasz",
+    "wymawia",
+    "wymawiamy",
+    "wymawiacie",
+    "wymawiają"
    ],
    "NEAR": [
-    "wymówię (zaraz)",
-    "wymówisz (zaraz)",
-    "wymówi (zaraz)",
-    "wymówimy (zaraz)",
-    "wymówicie (zaraz)",
-    "wymówią (zaraz)"
+    "wymówię",
+    "wymówisz",
+    "wymówi",
+    "wymówimy",
+    "wymówicie",
+    "wymówią"
    ],
    "FUT": [
     "wymówię",
@@ -90,12 +90,12 @@
     "wymówiliby / wymówiłyby"
    ],
    "COND2": [
-    "wymówiłbym / wymówiłabym (wtedy)",
-    "wymówiłbyś / wymówiłabyś (wtedy)",
-    "wymówiłby / wymówiłaby (wtedy)",
-    "wymówilibyśmy / wymówiłybyśmy (wtedy)",
-    "wymówilibyście / wymówiłybyście (wtedy)",
-    "wymówiliby / wymówiłyby (wtedy)"
+    "wymówiłbym / wymówiłabym",
+    "wymówiłbyś / wymówiłabyś",
+    "wymówiłby / wymówiłaby",
+    "wymówilibyśmy / wymówiłybyśmy",
+    "wymówilibyście / wymówiłybyście",
+    "wymówiliby / wymówiłyby"
    ],
    "SUBJ": [
     "żebym wymówił / wymówiła",
@@ -106,12 +106,12 @@
     "żeby wymówili / wymówiły"
    ],
    "SUBJ2": [
-    "żebym wymówił / wymówiła (wtedy)",
-    "żebyś wymówił / wymówiła (wtedy)",
-    "żeby wymówił / wymówiła (wtedy)",
-    "żebyśmy wymówili / wymówiły (wtedy)",
-    "żebyście wymówili / wymówiły (wtedy)",
-    "żeby wymówili / wymówiły (wtedy)"
+    "żebym wymówił / wymówiła",
+    "żebyś wymówił / wymówiła",
+    "żeby wymówił / wymówiła",
+    "żebyśmy wymówili / wymówiły",
+    "żebyście wymówili / wymówiły",
+    "żeby wymówili / wymówiły"
    ]
   },
   "en": {
@@ -410,10 +410,73 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Mamá pronuncia un pequeño discurso.",
+     "pl": "Mama wygłasza krótką przemowę.",
+     "fr": "Maman prononce un petit discours."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Maman prononce un petit discours.",
+     "pl": "Mama wygłasza krótką przemowę.",
+     "es": "Mamá pronuncia un pequeño discurso."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "discurso": {
+    "pl": "przemowa",
+    "fr": "discours"
+   },
+   "mamá": {
+    "pl": "mama",
+    "fr": "maman"
+   },
+   "pequeño": {
+    "pl": "mały",
+    "fr": "petit"
+   },
+   "pronuncia": {
+    "pl": "wygłasza",
+    "fr": "prononce"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "discours": {
+    "pl": "przemowa",
+    "es": "discurso"
+   },
+   "maman": {
+    "pl": "mama",
+    "es": "mamá"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "prononce": {
+    "pl": "wygłasza",
+    "es": "pronuncia"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -437,7 +500,6 @@
    "is pronouncing": "en/tts/2a760bd45186.m4a"
   },
   "es": {
-   "pronunciar": "es/tts/38ae7f39df1d.m4a",
    "había pronunciado": "es/tts/f2eb82bdedbc.m4a",
    "habías pronunciado": "es/tts/dbbe7642059b.m4a",
    "habíamos pronunciado": "es/tts/73a11b5f3e6c.m4a",
@@ -502,10 +564,15 @@
    "pronunciaras": "es/tts/758b54f88a5f.m4a",
    "pronunciáramos": "es/tts/cd9fa34c5773.m4a",
    "pronunciarais": "es/tts/562cdcbb4bbb.m4a",
-   "pronunciaran": "es/tts/00a383a6d321.m4a"
+   "pronunciaran": "es/tts/00a383a6d321.m4a",
+   "Mamá pronuncia un pequeño discurso.": "es/tts/b9a5da77208d.m4a",
+   "discurso": "es/tts/f7369eba170b.m4a",
+   "pronunciar": "es/tts/38ae7f39df1d.m4a",
+   "mamá": "es/tts/6869434ed2d4.m4a",
+   "pequeño": "es/tts/144a29923480.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
-   "prononcer": "fr/tts/542246e680a7.m4a",
    "avais prononcé": "fr/tts/7934d050a9f5.m4a",
    "avait prononcé": "fr/tts/6972d538b476.m4a",
    "avions prononcé": "fr/tts/5432ae24c42d.m4a",
@@ -566,7 +633,13 @@
    "ait prononcé": "fr/tts/340db5579fe2.m4a",
    "ayons prononcé": "fr/tts/0559bdd03349.m4a",
    "ayez prononcé": "fr/tts/4d73315e6dce.m4a",
-   "aient prononcé": "fr/tts/502d564deee2.m4a"
+   "aient prononcé": "fr/tts/502d564deee2.m4a",
+   "Maman prononce un petit discours.": "fr/tts/da734fe4ad56.m4a",
+   "discours": "fr/tts/18d7dae0a855.m4a",
+   "prononcer": "fr/tts/542246e680a7.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zraniłem / zraniłam (wcześniej)",
-    "zraniłeś / zraniłaś (wcześniej)",
-    "zranił / zraniła (wcześniej)",
-    "zraniliśmy / zraniłyśmy (wcześniej)",
-    "zraniliście / zraniłyście (wcześniej)",
-    "zranili / zraniły (wcześniej)"
+    "zraniłem / zraniłam",
+    "zraniłeś / zraniłaś",
+    "zranił / zraniła",
+    "zraniliśmy / zraniłyśmy",
+    "zraniliście / zraniłyście",
+    "zranili / zraniły"
    ],
    "LIT": [
     "zraniłem / zraniłam",
@@ -42,12 +42,12 @@
     "zranili / zraniły"
    ],
    "PERF": [
-    "zraniłem / zraniłam (już)",
-    "zraniłeś / zraniłaś (już)",
-    "zranił / zraniła (już)",
-    "zraniliśmy / zraniłyśmy (już)",
-    "zraniliście / zraniłyście (już)",
-    "zranili / zraniły (już)"
+    "zraniłem / zraniłam",
+    "zraniłeś / zraniłaś",
+    "zranił / zraniła",
+    "zraniliśmy / zraniłyśmy",
+    "zraniliście / zraniłyście",
+    "zranili / zraniły"
    ],
    "PRES": [
     "ranię",
@@ -58,20 +58,20 @@
     "ranią"
    ],
    "CONT": [
-    "ranię (teraz)",
-    "ranisz (teraz)",
-    "rani (teraz)",
-    "ranimy (teraz)",
-    "ranicie (teraz)",
-    "ranią (teraz)"
+    "ranię",
+    "ranisz",
+    "rani",
+    "ranimy",
+    "ranicie",
+    "ranią"
    ],
    "NEAR": [
-    "zranię (zaraz)",
-    "zranisz (zaraz)",
-    "zrani (zaraz)",
-    "zranimy (zaraz)",
-    "zranicie (zaraz)",
-    "zranią (zaraz)"
+    "zranię",
+    "zranisz",
+    "zrani",
+    "zranimy",
+    "zranicie",
+    "zranią"
    ],
    "FUT": [
     "zranię",
@@ -90,12 +90,12 @@
     "zraniliby / zraniłyby"
    ],
    "COND2": [
-    "zraniłbym / zraniłabym (wtedy)",
-    "zraniłbyś / zraniłabyś (wtedy)",
-    "zraniłby / zraniłaby (wtedy)",
-    "zranilibyśmy / zraniłybyśmy (wtedy)",
-    "zranilibyście / zraniłybyście (wtedy)",
-    "zraniliby / zraniłyby (wtedy)"
+    "zraniłbym / zraniłabym",
+    "zraniłbyś / zraniłabyś",
+    "zraniłby / zraniłaby",
+    "zranilibyśmy / zraniłybyśmy",
+    "zranilibyście / zraniłybyście",
+    "zraniliby / zraniłyby"
    ],
    "SUBJ": [
     "żebym zranił / zraniła",
@@ -106,12 +106,12 @@
     "żeby zranili / zraniły"
    ],
    "SUBJ2": [
-    "żebym zranił / zraniła (wtedy)",
-    "żebyś zranił / zraniła (wtedy)",
-    "żeby zranił / zraniła (wtedy)",
-    "żebyśmy zranili / zraniły (wtedy)",
-    "żebyście zranili / zraniły (wtedy)",
-    "żeby zranili / zraniły (wtedy)"
+    "żebym zranił / zraniła",
+    "żebyś zranił / zraniła",
+    "żeby zranił / zraniła",
+    "żebyśmy zranili / zraniły",
+    "żebyście zranili / zraniły",
+    "żeby zranili / zraniły"
    ]
   },
   "en": {
@@ -410,10 +410,121 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "COND2": [
+    {
+     "es": "Si hubiera escuchado los cotilleos, habría herido a un hombre honesto.",
+     "pl": "Gdyby posłuchał plotek, zraniłby uczciwego człowieka.",
+     "fr": "S'il avait écouté les ragots, il aurait blessé un homme honnête."
+    }
+   ]
+  },
+  "fr": {
+   "COND2": [
+    {
+     "fr": "S'il avait écouté les ragots, il aurait blessé un homme honnête.",
+     "pl": "Gdyby posłuchał plotek, zraniłby uczciwego człowieka.",
+     "es": "Si hubiera escuchado los cotilleos, habría herido a un hombre honesto."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "cotilleos": {
+    "pl": "plotek",
+    "fr": "ragots"
+   },
+   "escuchado": {
+    "pl": "słuchało",
+    "fr": "écouté"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "herido": {
+    "pl": "ranny",
+    "fr": "blessé"
+   },
+   "hombre": {
+    "pl": "mężczyzna",
+    "fr": "homme"
+   },
+   "honesto": {
+    "pl": "uczciwy",
+    "fr": "honnête"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "blessé": {
+    "pl": "ranny",
+    "es": "herido"
+   },
+   "homme": {
+    "pl": "mężczyzna",
+    "es": "hombre"
+   },
+   "honnête": {
+    "pl": "uczciwy",
+    "es": "honesto"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "ragots": {
+    "pl": "plotki",
+    "es": "cotilleos"
+   },
+   "s'il": {
+    "pl": "jeśli on",
+    "es": "si él"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "écouté": {
+    "pl": "wysłuchał",
+    "es": "escuchado"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -502,7 +613,19 @@
    "hirieras": "es/tts/9b562df4e66a.m4a",
    "hiriéramos": "es/tts/44f9c0dcd454.m4a",
    "hirierais": "es/tts/b1a897f23d52.m4a",
-   "hirieran": "es/tts/3a398fc5895c.m4a"
+   "hirieran": "es/tts/3a398fc5895c.m4a",
+   "Si hubiera escuchado los cotilleos, habría herido a un hombre honesto.": "es/tts/dc582a581f08.m4a",
+   "cotilleos": "es/tts/b548f02ab3e8.m4a",
+   "escuchado": "es/tts/019239e95e05.m4a",
+   "herido": "es/tts/b9d30eecd055.m4a",
+   "honesto": "es/tts/a81caa897005.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "hombre": "es/tts/d2b561747d3b.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "blesser": "fr/tts/7ad508ccafb7.m4a",
@@ -566,7 +689,19 @@
    "ait blessé": "fr/tts/3c81d255da80.m4a",
    "ayons blessé": "fr/tts/8a83d0f53774.m4a",
    "ayez blessé": "fr/tts/b5a776f12f60.m4a",
-   "aient blessé": "fr/tts/557d26f91282.m4a"
+   "aient blessé": "fr/tts/557d26f91282.m4a",
+   "S'il avait écouté les ragots, il aurait blessé un homme honnête.": "fr/tts/07c68ef67ac0.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "blessé": "fr/tts/0106f74cf30e.m4a",
+   "homme": "fr/tts/d0a2c22879c6.m4a",
+   "honnête": "fr/tts/0bdbceba3162.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "ragots": "fr/tts/8026570ea772.m4a",
+   "s'il": "fr/tts/841bb1605d95.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "écouté": "fr/tts/bde68bc3f2c1.m4a"
   }
  }
 }

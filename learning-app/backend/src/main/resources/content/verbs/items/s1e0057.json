@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "słyszałem / słyszałam (wcześniej)",
-    "słyszałeś / słyszałaś (wcześniej)",
-    "słyszał / słyszała (wcześniej)",
-    "słyszeliśmy / słyszałyśmy (wcześniej)",
-    "słyszeliście / słyszałyście (wcześniej)",
-    "słyszeli / słyszały (wcześniej)"
+    "słyszałem / słyszałam",
+    "słyszałeś / słyszałaś",
+    "słyszał / słyszała",
+    "słyszeliśmy / słyszałyśmy",
+    "słyszeliście / słyszałyście",
+    "słyszeli / słyszały"
    ],
    "LIT": [
     "słyszałem / słyszałam",
@@ -42,12 +42,12 @@
     "słyszeli / słyszały"
    ],
    "PERF": [
-    "słyszałem / słyszałam (już)",
-    "słyszałeś / słyszałaś (już)",
-    "słyszał / słyszała (już)",
-    "słyszeliśmy / słyszałyśmy (już)",
-    "słyszeliście / słyszałyście (już)",
-    "słyszeli / słyszały (już)"
+    "słyszałem / słyszałam",
+    "słyszałeś / słyszałaś",
+    "słyszał / słyszała",
+    "słyszeliśmy / słyszałyśmy",
+    "słyszeliście / słyszałyście",
+    "słyszeli / słyszały"
    ],
    "PRES": [
     "słyszę",
@@ -58,20 +58,20 @@
     "słyszą"
    ],
    "CONT": [
-    "słyszę (teraz)",
-    "słyszysz (teraz)",
-    "słyszy (teraz)",
-    "słyszymy (teraz)",
-    "słyszycie (teraz)",
-    "słyszą (teraz)"
+    "słyszę",
+    "słyszysz",
+    "słyszy",
+    "słyszymy",
+    "słyszycie",
+    "słyszą"
    ],
    "NEAR": [
-    "będę słyszał / słyszała (zaraz)",
-    "będziesz słyszał / słyszała (zaraz)",
-    "będzie słyszał / słyszała (zaraz)",
-    "będziemy słyszeli / słyszały (zaraz)",
-    "będziecie słyszeli / słyszały (zaraz)",
-    "będą słyszeli / słyszały (zaraz)"
+    "będę słyszał / słyszała",
+    "będziesz słyszał / słyszała",
+    "będzie słyszał / słyszała",
+    "będziemy słyszeli / słyszały",
+    "będziecie słyszeli / słyszały",
+    "będą słyszeli / słyszały"
    ],
    "FUT": [
     "będę słyszał / słyszała",
@@ -90,12 +90,12 @@
     "słyszeliby / słyszałyby"
    ],
    "COND2": [
-    "słyszałbym / słyszałabym (wtedy)",
-    "słyszałbyś / słyszałabyś (wtedy)",
-    "słyszałby / słyszałaby (wtedy)",
-    "słyszelibyśmy / słyszałybyśmy (wtedy)",
-    "słyszelibyście / słyszałybyście (wtedy)",
-    "słyszeliby / słyszałyby (wtedy)"
+    "słyszałbym / słyszałabym",
+    "słyszałbyś / słyszałabyś",
+    "słyszałby / słyszałaby",
+    "słyszelibyśmy / słyszałybyśmy",
+    "słyszelibyście / słyszałybyście",
+    "słyszeliby / słyszałyby"
    ],
    "SUBJ": [
     "żebym słyszał / słyszała",
@@ -106,12 +106,12 @@
     "żeby słyszeli / słyszały"
    ],
    "SUBJ2": [
-    "żebym słyszał / słyszała (wtedy)",
-    "żebyś słyszał / słyszała (wtedy)",
-    "żeby słyszał / słyszała (wtedy)",
-    "żebyśmy słyszeli / słyszały (wtedy)",
-    "żebyście słyszeli / słyszały (wtedy)",
-    "żeby słyszeli / słyszały (wtedy)"
+    "żebym słyszał / słyszała",
+    "żebyś słyszał / słyszała",
+    "żeby słyszał / słyszała",
+    "żebyśmy słyszeli / słyszały",
+    "żebyście słyszeli / słyszały",
+    "żeby słyszeli / słyszały"
    ]
   },
   "en": {
@@ -386,10 +386,679 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "This well-dressed gentleman spoke with an accent that he had never heard.",
+     "pl": "Ten dobrze ubrany dżentelmen mówił z akcentem, którego Simon nigdy nie słyszał.",
+     "es": "Aquel caballero bien vestido hablaba con un acento que nunca había oído.",
+     "fr": "Ce gentleman bien habillé parlait avec un accent qu'il n'avait jamais entendu."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "Last night I heard a noise at his door.",
+     "pl": "Wczoraj w nocy usłyszałem hałas przy jego drzwiach.",
+     "es": "Ayer por la noche oí un ruido en su cerradura.",
+     "fr": "Hier soir, j'ai entendu un bruit dans sa serrure."
+    },
+    {
+     "en": "Rosa heard a loud noise in the hallway one morning.",
+     "pl": "Pewnego ranka Rosa usłyszała głośny hałas na korytarzu.",
+     "es": "Una mañana, Rosa oyó un ruido fuerte en el pasillo.",
+     "fr": "Un matin, Rosa a entendu un grand bruit dans le couloir."
+    },
+    {
+     "en": "On the first evening, she heard a violin behind the wall.",
+     "pl": "Pierwszego wieczoru usłyszała skrzypce za ścianą.",
+     "es": "La primera noche, ella escuchó un violín detrás de la pared.",
+     "fr": "Le premier soir, elle a entendu un violon derrière le mur."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "In the park she hears a famous actor.",
+     "pl": "W parku słyszy znanego aktora.",
+     "es": "En el parque oye a un actor famoso.",
+     "fr": "Dans le parc, elle entend un acteur célèbre."
+    },
+    {
+     "en": "She hears strange music near the river.",
+     "pl": "Słyszy dziwną muzykę niedaleko rzeki.",
+     "es": "Ella oye música rara cerca del río.",
+     "fr": "Elle entend une musique bizarre près du fleuve."
+    },
+    {
+     "en": "In an old neighbourhood, she hears a strange rumour.",
+     "pl": "W starej dzielnicy słyszy dziwną plotkę.",
+     "es": "En un barrio viejo, oye un rumor extraño.",
+     "fr": "Dans un vieux quartier, elle entend une étrange rumeur."
+    }
+   ]
+  },
+  "es": {
+   "PQP": [
+    {
+     "es": "Aquel caballero bien vestido hablaba con un acento que nunca había oído.",
+     "pl": "Ten dobrze ubrany dżentelmen mówił z akcentem, którego Simon nigdy nie słyszał.",
+     "fr": "Ce gentleman bien habillé parlait avec un accent qu'il n'avait jamais entendu."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Ayer por la noche oí un ruido en su cerradura.",
+     "pl": "Wczoraj w nocy usłyszałem hałas przy jego zamku.",
+     "fr": "Hier soir, j'ai entendu un bruit dans sa serrure."
+    },
+    {
+     "es": "De repente, Nicolas oyó distintamente un gemido extraño en la roca.",
+     "pl": "Nicolas wyraźnie usłyszał dziwne jękanie dobiegające ze skały.",
+     "fr": "Nicolas a entendu distinctement un gémissement étrange."
+    },
+    {
+     "es": "Esa noche oyó unos ruidos extraños que venían del jardín del vecino.",
+     "pl": "Tej nocy usłyszał dziwne hałasy, które dochodziły z ogrodu sąsiada.",
+     "fr": "Cette nuit-là, il entendit des bruits bizarres qui venaient du jardin du voisin."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "En el parque oye a un actor famoso.",
+     "pl": "W parku słyszy znanego aktora.",
+     "fr": "Dans le parc, elle entend un acteur célèbre."
+    },
+    {
+     "es": "Ella oye música rara cerca del río.",
+     "pl": "Słyszy dziwną muzykę niedaleko rzeki.",
+     "fr": "Elle entend une musique bizarre près du fleuve."
+    },
+    {
+     "es": "En un barrio viejo, oye un rumor extraño.",
+     "pl": "W starej dzielnicy słyszy dziwną plotkę.",
+     "fr": "Dans un vieux quartier, elle entend une étrange rumeur."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "D'abord il a craint le pire, puis il a entendu une voix calme au jardin.",
+     "pl": "Na początku obawiał się najgorszego, ale potem usłyszał spokojny głos w ogrodzie.",
+     "es": "Al principio temió lo peor, pero después escuchó una voz tranquila en el jardín."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Dans le parc, elle entend un acteur célèbre.",
+     "pl": "W parku słyszy znanego aktora.",
+     "es": "En el parque oye a un actor famoso."
+    },
+    {
+     "fr": "Elle entend une musique bizarre près du fleuve.",
+     "pl": "Słyszy dziwną muzykę niedaleko rzeki.",
+     "es": "Ella oye música rara cerca del río."
+    },
+    {
+     "fr": "Dans un vieux quartier, elle entend une étrange rumeur.",
+     "pl": "W starej dzielnicy słyszy dziwną plotkę.",
+     "es": "En un barrio viejo, oye un rumor extraño."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "accent": {
+    "pl": "akcent",
+    "es": "acento",
+    "fr": "accent"
+   },
+   "actor": {
+    "pl": "aktor",
+    "es": "actor",
+    "fr": "acteur"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "behind": {
+    "pl": "za",
+    "es": "detrás de",
+    "fr": "derrière"
+   },
+   "door": {
+    "pl": "drzwi",
+    "es": "puerta",
+    "fr": "porte"
+   },
+   "evening": {
+    "pl": "wieczór",
+    "es": "tarde",
+    "fr": "soir"
+   },
+   "famous": {
+    "pl": "słynny",
+    "es": "famoso",
+    "fr": "célèbre"
+   },
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "gentleman": {
+    "pl": "pan",
+    "es": "señor",
+    "fr": "monsieur"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "hallway": {
+    "pl": "korytarz",
+    "es": "pasillo",
+    "fr": "couloir"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "heard": {
+    "pl": "usłyszał",
+    "es": "escuchó",
+    "fr": "a entendu"
+   },
+   "hears": {
+    "pl": "słyszy",
+    "es": "oye",
+    "fr": "entend"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "i": {
+    "pl": "ja",
+    "es": "yo",
+    "fr": "je"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "loud": {
+    "pl": "głośny",
+    "es": "fuerte",
+    "fr": "bruyant"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "music": {
+    "pl": "muzyka",
+    "es": "música",
+    "fr": "musique"
+   },
+   "near": {
+    "pl": "blisko",
+    "es": "cerca de",
+    "fr": "près de"
+   },
+   "neighbourhood": {
+    "pl": "dzielnica",
+    "es": "barrio",
+    "fr": "quartier"
+   },
+   "never": {
+    "pl": "nigdy",
+    "es": "nunca",
+    "fr": "jamais"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "noise": {
+    "pl": "hałas",
+    "es": "ruido",
+    "fr": "bruit"
+   },
+   "old": {
+    "pl": "stary",
+    "es": "viejo",
+    "fr": "vieux"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "park": {
+    "pl": "park",
+    "es": "parque",
+    "fr": "parc"
+   },
+   "river": {
+    "pl": "rzeka",
+    "es": "río",
+    "fr": "rivière"
+   },
+   "rosa": {
+    "pl": "Rosa (imię)",
+    "es": "Rosa (nombre)",
+    "fr": "Rosa (prénom)"
+   },
+   "rumour": {
+    "pl": "plotka",
+    "es": "rumor",
+    "fr": "rumeur"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "spoke": {
+    "pl": "mówił",
+    "es": "hablaba",
+    "fr": "parlait"
+   },
+   "strange": {
+    "pl": "dziwny",
+    "es": "extraño",
+    "fr": "étrange"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "this": {
+    "pl": "ten",
+    "es": "este",
+    "fr": "ce"
+   },
+   "violin": {
+    "pl": "skrzypce",
+    "es": "violín",
+    "fr": "violon"
+   },
+   "wall": {
+    "pl": "mur",
+    "es": "pared",
+    "fr": "mur"
+   },
+   "well-dressed": {
+    "pl": "well-dressed – dobrze ubrany",
+    "es": "well-dressed – bien vestido",
+    "fr": "bien habillé"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "acento": {
+    "pl": "acento – akcent",
+    "fr": "acento – accent"
+   },
+   "actor": {
+    "pl": "aktor",
+    "fr": "acteur"
+   },
+   "aquel": {
+    "pl": "tamten",
+    "fr": "cet"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "barrio": {
+    "pl": "dzielnica",
+    "fr": "quartier"
+   },
+   "bien": {
+    "pl": "dobrze",
+    "fr": "bien"
+   },
+   "caballero": {
+    "pl": "dżentelmen",
+    "fr": "gentleman"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "cerradura": {
+    "pl": "zamek (do drzwi)",
+    "fr": "serrure"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "distintamente": {
+    "pl": "wyraźnie",
+    "fr": "distinctement"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "esa": {
+    "pl": "ta",
+    "fr": "cette"
+   },
+   "extraño": {
+    "pl": "dziwny",
+    "fr": "étrange"
+   },
+   "extraños": {
+    "pl": "dziwne",
+    "fr": "étranges"
+   },
+   "famoso": {
+    "pl": "słynny",
+    "fr": "célèbre"
+   },
+   "gemido": {
+    "pl": "jęk",
+    "fr": "gémissement"
+   },
+   "hablaba": {
+    "pl": "mówił",
+    "fr": "parlait"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "música": {
+    "pl": "muzyka",
+    "fr": "musique"
+   },
+   "nicolas": {
+    "pl": "Nicolas (imię)",
+    "fr": "Nicolas (prénom)"
+   },
+   "noche": {
+    "pl": "noc",
+    "fr": "nuit"
+   },
+   "nunca": {
+    "pl": "nigdy",
+    "fr": "jamais"
+   },
+   "oye": {
+    "pl": "słyszy",
+    "fr": "entend"
+   },
+   "oyó": {
+    "pl": "usłyszał",
+    "fr": "entendit"
+   },
+   "oí": {
+    "pl": "usłyszałem",
+    "fr": "j'ai entendu"
+   },
+   "oído": {
+    "pl": "usłyszała",
+    "fr": "entendu"
+   },
+   "parque": {
+    "pl": "park",
+    "fr": "parc"
+   },
+   "por": {
+    "pl": "przez",
+    "fr": "par"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "rara": {
+    "pl": "dziwna",
+    "fr": "étrange"
+   },
+   "repente": {
+    "pl": "de repente – nagle",
+    "fr": "de repente – soudain"
+   },
+   "roca": {
+    "pl": "skała",
+    "fr": "rocher"
+   },
+   "ruido": {
+    "pl": "hałas",
+    "fr": "bruit"
+   },
+   "ruidos": {
+    "pl": "hałasy",
+    "fr": "bruits"
+   },
+   "rumor": {
+    "pl": "plotka",
+    "fr": "rumeur"
+   },
+   "río": {
+    "pl": "rzeka",
+    "fr": "rivière"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "unos": {
+    "pl": "kilka",
+    "fr": "quelques"
+   },
+   "vecino": {
+    "pl": "sąsiad",
+    "fr": "voisin"
+   },
+   "venían": {
+    "pl": "przychodzili",
+    "fr": "venaient"
+   },
+   "vestido": {
+    "pl": "sukienka",
+    "fr": "robe"
+   },
+   "viejo": {
+    "pl": "stary",
+    "fr": "vieux"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "acteur": {
+    "pl": "aktor",
+    "es": "actor"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "bizarre": {
+    "pl": "dziwny",
+    "es": "extraño"
+   },
+   "calme": {
+    "pl": "spokojny",
+    "es": "tranquilo"
+   },
+   "craint": {
+    "pl": "obawiał się",
+    "es": "temió"
+   },
+   "célèbre": {
+    "pl": "słynny",
+    "es": "famoso"
+   },
+   "d'abord": {
+    "pl": "najpierw",
+    "es": "primero"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "entend": {
+    "pl": "słyszy",
+    "es": "oye"
+   },
+   "entendu": {
+    "pl": "usłyszał",
+    "es": "oyó"
+   },
+   "fleuve": {
+    "pl": "rzeka",
+    "es": "río"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "musique": {
+    "pl": "muzyka",
+    "es": "música"
+   },
+   "parc": {
+    "pl": "park",
+    "es": "parque"
+   },
+   "pire": {
+    "pl": "najgorszy",
+    "es": "peor"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "puis": {
+    "pl": "potem",
+    "es": "luego"
+   },
+   "quartier": {
+    "pl": "dzielnica",
+    "es": "barrio"
+   },
+   "rumeur": {
+    "pl": "plotka",
+    "es": "rumor"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo"
+   },
+   "voix": {
+    "pl": "głos",
+    "es": "voz"
+   },
+   "étrange": {
+    "pl": "dziwny",
+    "es": "extraño"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -405,7 +1074,57 @@
    "is going to hear": "en/tts/fa8f63c3d5cf.m4a",
    "will hear": "en/tts/44a0d18f96b7.m4a",
    "would hear": "en/tts/2305bb7c461c.m4a",
-   "would have heard": "en/tts/ad3dcb686a60.m4a"
+   "would have heard": "en/tts/ad3dcb686a60.m4a",
+   "This well-dressed gentleman spoke with an accent that he had never heard.": "en/tts/474cdf0f3e36.m4a",
+   "Last night I heard a noise at his door.": "en/tts/82a99ba8cdb9.m4a",
+   "Rosa heard a loud noise in the hallway one morning.": "en/tts/b41373df279a.m4a",
+   "On the first evening, she heard a violin behind the wall.": "en/tts/cb2e80bcb856.m4a",
+   "In the park she hears a famous actor.": "en/tts/d13f84b3afb0.m4a",
+   "She hears strange music near the river.": "en/tts/fbcdd501bac0.m4a",
+   "In an old neighbourhood, she hears a strange rumour.": "en/tts/f232da47be82.m4a",
+   "accent": "en/tts/c2f3f4bf3f17.m4a",
+   "actor": "en/tts/edd36ea5de25.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "behind": "en/tts/412e11ac3f04.m4a",
+   "door": "en/tts/a825a0202b3f.m4a",
+   "evening": "en/tts/b5d418d08fdf.m4a",
+   "famous": "en/tts/ffca219ee209.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "gentleman": "en/tts/ab7cd32d4de4.m4a",
+   "hallway": "en/tts/786a89dcd798.m4a",
+   "i": "en/tts/ce71bba21ec8.m4a",
+   "loud": "en/tts/cef94f59f2eb.m4a",
+   "music": "en/tts/6b00f4ef444f.m4a",
+   "near": "en/tts/668b06ab275c.m4a",
+   "neighbourhood": "en/tts/280d529b1ad7.m4a",
+   "never": "en/tts/f6b288fe8dd2.m4a",
+   "night": "en/tts/fe961551436c.m4a",
+   "noise": "en/tts/08f73f3b63af.m4a",
+   "old": "en/tts/cb9cf1a4ba0c.m4a",
+   "park": "en/tts/731e0554ded5.m4a",
+   "river": "en/tts/5117da40b0de.m4a",
+   "rosa": "en/tts/bff647510dc3.m4a",
+   "rumour": "en/tts/c5de04655ef1.m4a",
+   "spoke": "en/tts/4d6e7f8157a2.m4a",
+   "strange": "en/tts/048fc67d24c3.m4a",
+   "violin": "en/tts/0108981c72ea.m4a",
+   "wall": "en/tts/6aa7a9862424.m4a",
+   "well-dressed": "en/tts/2ff8e4196153.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "this": "en/tts/840f6c8390fb.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "oír": "es/tts/a09d8e050c4e.m4a",
@@ -467,7 +1186,62 @@
    "oyeras": "es/tts/6d2ad4ca4067.m4a",
    "oyéramos": "es/tts/9b54f179e462.m4a",
    "oyerais": "es/tts/af5ad09ec164.m4a",
-   "oyeran": "es/tts/e8b13dae5b16.m4a"
+   "oyeran": "es/tts/e8b13dae5b16.m4a",
+   "Aquel caballero bien vestido hablaba con un acento que nunca había oído.": "es/tts/169fdd0a1d0b.m4a",
+   "Ayer por la noche oí un ruido en su cerradura.": "es/tts/ea724a16bf39.m4a",
+   "De repente, Nicolas oyó distintamente un gemido extraño en la roca.": "es/tts/6ac5605ae371.m4a",
+   "Esa noche oyó unos ruidos extraños que venían del jardín del vecino.": "es/tts/94162fe81682.m4a",
+   "En el parque oye a un actor famoso.": "es/tts/6acfc56d2ed1.m4a",
+   "Ella oye música rara cerca del río.": "es/tts/469b31f278ff.m4a",
+   "En un barrio viejo, oye un rumor extraño.": "es/tts/2dfa395a5279.m4a",
+   "acento": "es/tts/c9c03004561f.m4a",
+   "actor": "es/tts/7859a3a5592b.m4a",
+   "aquel": "es/tts/df509937b101.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "barrio": "es/tts/49eb379e2ff7.m4a",
+   "bien": "es/tts/92a28fb4ebb8.m4a",
+   "caballero": "es/tts/63511a48e79a.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "cerradura": "es/tts/8ee4fcd1a0b9.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "distintamente": "es/tts/6ee0ad3ab3dc.m4a",
+   "esa": "es/tts/5337f9227419.m4a",
+   "extraño": "es/tts/fc3f3cc2121d.m4a",
+   "extraños": "es/tts/d7facb6276fd.m4a",
+   "famoso": "es/tts/44bff1c8b6e2.m4a",
+   "gemido": "es/tts/633d5dbb874a.m4a",
+   "hablaba": "es/tts/28b2906c19aa.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
+   "música": "es/tts/1784777ebaae.m4a",
+   "nicolas": "es/tts/b35cdd4ae313.m4a",
+   "nunca": "es/tts/e591bba3f03f.m4a",
+   "oído": "es/tts/4b5b2f93ea13.m4a",
+   "parque": "es/tts/9f0d73328077.m4a",
+   "rara": "es/tts/6be34accc265.m4a",
+   "repente": "es/tts/3e3dd0862268.m4a",
+   "roca": "es/tts/d487a2aaae68.m4a",
+   "ruido": "es/tts/4b01874dc832.m4a",
+   "ruidos": "es/tts/ad37d0004c9d.m4a",
+   "rumor": "es/tts/1bf64bc7e847.m4a",
+   "río": "es/tts/e845820e8aa3.m4a",
+   "unos": "es/tts/147ce06db4f1.m4a",
+   "vecino": "es/tts/e1830b3124ec.m4a",
+   "venían": "es/tts/c4c90c6b58f7.m4a",
+   "vestido": "es/tts/dccf3770b99c.m4a",
+   "viejo": "es/tts/6ac5f54420dc.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "noche": "es/tts/29746ff1c792.m4a",
+   "por": "es/tts/532bb7f9ed99.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "entendre": "fr/tts/499c492ffd91.m4a",
@@ -532,7 +1306,39 @@
    "ait entendu": "fr/tts/a726c79156f3.m4a",
    "ayons entendu": "fr/tts/8c2c3c29287f.m4a",
    "ayez entendu": "fr/tts/894fe63af2cc.m4a",
-   "aient entendu": "fr/tts/0621e96f9106.m4a"
+   "aient entendu": "fr/tts/0621e96f9106.m4a",
+   "D'abord il a craint le pire, puis il a entendu une voix calme au jardin.": "fr/tts/aec9d10b34e1.m4a",
+   "Dans le parc, elle entend un acteur célèbre.": "fr/tts/60312cfa7f9b.m4a",
+   "Elle entend une musique bizarre près du fleuve.": "fr/tts/e5e64ac6d7d1.m4a",
+   "Dans un vieux quartier, elle entend une étrange rumeur.": "fr/tts/6386542e257d.m4a",
+   "acteur": "fr/tts/e80d0943b1fc.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "bizarre": "fr/tts/a5eae0b50d8d.m4a",
+   "calme": "fr/tts/ca3a97944907.m4a",
+   "craint": "fr/tts/1c40322a3314.m4a",
+   "célèbre": "fr/tts/5609a3af40ea.m4a",
+   "d'abord": "fr/tts/ae650e840b92.m4a",
+   "entendu": "fr/tts/54de881950b2.m4a",
+   "fleuve": "fr/tts/e07f7a04129e.m4a",
+   "parc": "fr/tts/db33d04a94ed.m4a",
+   "pire": "fr/tts/3cc810bb45f8.m4a",
+   "quartier": "fr/tts/0231eea66780.m4a",
+   "rumeur": "fr/tts/593099d757c0.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "voix": "fr/tts/ba81dd2ff3b2.m4a",
+   "étrange": "fr/tts/27b06314e861.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "puis": "fr/tts/444f793d7cdf.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a"
   }
  }
 }

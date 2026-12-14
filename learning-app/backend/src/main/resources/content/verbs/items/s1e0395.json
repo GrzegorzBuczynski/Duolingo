@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "opisałem / opisałam (wcześniej)",
-    "opisałeś / opisałaś (wcześniej)",
-    "opisał / opisała (wcześniej)",
-    "opisaliśmy / opisałyśmy (wcześniej)",
-    "opisaliście / opisałyście (wcześniej)",
-    "opisali / opisały (wcześniej)"
+    "opisałem / opisałam",
+    "opisałeś / opisałaś",
+    "opisał / opisała",
+    "opisaliśmy / opisałyśmy",
+    "opisaliście / opisałyście",
+    "opisali / opisały"
    ],
    "LIT": [
     "opisałem / opisałam",
@@ -42,12 +42,12 @@
     "opisali / opisały"
    ],
    "PERF": [
-    "opisałem / opisałam (już)",
-    "opisałeś / opisałaś (już)",
-    "opisał / opisała (już)",
-    "opisaliśmy / opisałyśmy (już)",
-    "opisaliście / opisałyście (już)",
-    "opisali / opisały (już)"
+    "opisałem / opisałam",
+    "opisałeś / opisałaś",
+    "opisał / opisała",
+    "opisaliśmy / opisałyśmy",
+    "opisaliście / opisałyście",
+    "opisali / opisały"
    ],
    "PRES": [
     "opisuję",
@@ -58,20 +58,20 @@
     "opisują"
    ],
    "CONT": [
-    "opisuję (teraz)",
-    "opisujesz (teraz)",
-    "opisuje (teraz)",
-    "opisujemy (teraz)",
-    "opisujecie (teraz)",
-    "opisują (teraz)"
+    "opisuję",
+    "opisujesz",
+    "opisuje",
+    "opisujemy",
+    "opisujecie",
+    "opisują"
    ],
    "NEAR": [
-    "opiszę (zaraz)",
-    "opiszesz (zaraz)",
-    "opisze (zaraz)",
-    "opiszemy (zaraz)",
-    "opiszecie (zaraz)",
-    "opiszą (zaraz)"
+    "opiszę",
+    "opiszesz",
+    "opisze",
+    "opiszemy",
+    "opiszecie",
+    "opiszą"
    ],
    "FUT": [
     "opiszę",
@@ -90,12 +90,12 @@
     "opisaliby / opisałyby"
    ],
    "COND2": [
-    "opisałbym / opisałabym (wtedy)",
-    "opisałbyś / opisałabyś (wtedy)",
-    "opisałby / opisałaby (wtedy)",
-    "opisalibyśmy / opisałybyśmy (wtedy)",
-    "opisalibyście / opisałybyście (wtedy)",
-    "opisaliby / opisałyby (wtedy)"
+    "opisałbym / opisałabym",
+    "opisałbyś / opisałabyś",
+    "opisałby / opisałaby",
+    "opisalibyśmy / opisałybyśmy",
+    "opisalibyście / opisałybyście",
+    "opisaliby / opisałyby"
    ],
    "SUBJ": [
     "żebym opisał / opisała",
@@ -106,12 +106,12 @@
     "żeby opisali / opisały"
    ],
    "SUBJ2": [
-    "żebym opisał / opisała (wtedy)",
-    "żebyś opisał / opisała (wtedy)",
-    "żeby opisał / opisała (wtedy)",
-    "żebyśmy opisali / opisały (wtedy)",
-    "żebyście opisali / opisały (wtedy)",
-    "żeby opisali / opisały (wtedy)"
+    "żebym opisał / opisała",
+    "żebyś opisał / opisała",
+    "żeby opisał / opisała",
+    "żebyśmy opisali / opisały",
+    "żebyście opisali / opisały",
+    "żeby opisali / opisały"
    ]
   },
   "en": {
@@ -410,10 +410,457 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "During dessert, granddad described the scenery of his village.",
+     "pl": "Podczas deseru dziadek opisał krajobraz swojej wioski.",
+     "es": "Durante el postre, el abuelo describió el paisaje de su pueblo.",
+     "fr": "Pendant le dessert, le grand-père a décrit le paysage de son village."
+    },
+    {
+     "en": "It described a complex mechanism hidden behind the garden's sundial.",
+     "pl": "Opisywała skomplikowany mechanizm ukryty za ogrodowym zegarem.",
+     "es": "Describía un mecanismo complejo oculto detrás del reloj de sol del jardín.",
+     "fr": "Elle décrivait un mécanisme complexe caché derrière le cadran du jardin."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Norman describes his morning and they laugh.",
+     "pl": "Wtedy serce podskakuje mu jak mała żabka.",
+     "es": "Norman describe su mañana y ellos se ríen.",
+     "fr": "Son cœur saute comme une petite grenouille."
+    }
+   ]
+  },
+  "es": {
+   "PQP": [
+    {
+     "es": "En su trabajo, había descrito la cría y el cultivo de plantas en altura.",
+     "pl": "W swojej pracy opisała hodowlę i uprawę roślin w górach.",
+     "fr": "Dans sa copie, elle avait décrit l'élevage et la culture des plantes en altitude."
+    }
+   ],
+   "IMPF": [
+    {
+     "es": "Describía un mecanismo complejo oculto detrás del reloj de sol del jardín.",
+     "pl": "Opisywała skomplikowany mechanizm ukryty za ogrodowym zegarem.",
+     "fr": "Elle décrivait un mécanisme complexe caché derrière le cadran du jardin."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Durante el postre, el abuelo describió el paisaje de su pueblo.",
+     "pl": "Podczas deseru dziadek opisał krajobraz swojego miasteczka.",
+     "fr": "Pendant le dessert, le grand-père a décrit le paysage de son village."
+    }
+   ]
+  },
+  "fr": {
+   "IMPF": [
+    {
+     "fr": "Elle décrivait un mécanisme complexe caché derrière le cadran du jardin.",
+     "pl": "Opisywała skomplikowany mechanizm ukryty za ogrodowym zegarem.",
+     "es": "Describía un mecanismo complejo oculto detrás del reloj de sol del jardín."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Pendant le dessert, le grand-père a décrit le paysage de son village.",
+     "pl": "Podczas deseru dziadek opisał krajobraz swojego miasteczka.",
+     "es": "Durante el postre, el abuelo describió el paisaje de su pueblo."
+    },
+    {
+     "fr": "À l'hôtel, le réceptionniste a décrit à Ramiro un client plein de charme.",
+     "pl": "W hotelu recepcjonista opisał Ramiro gościa pełnego uroku.",
+     "es": "Cuando Ramiro llegó al hotel, el recepcionista le describió a un huésped con mucho encanto."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Norman décrit sa matinée et ils rient ensemble.",
+     "pl": "Norman opisuje swoje przedpołudnie i oboje się śmieją.",
+     "es": "Norman describe su mañana y ellos se ríen."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "behind": {
+    "pl": "za",
+    "es": "detrás de",
+    "fr": "derrière"
+   },
+   "complex": {
+    "pl": "złożony",
+    "es": "complejo",
+    "fr": "complexe"
+   },
+   "described": {
+    "pl": "opisał",
+    "es": "describía",
+    "fr": "décrivait"
+   },
+   "describes": {
+    "pl": "opisuje",
+    "es": "describe",
+    "fr": "décrit"
+   },
+   "dessert": {
+    "pl": "deser",
+    "es": "postre",
+    "fr": "dessert"
+   },
+   "during": {
+    "pl": "podczas",
+    "es": "durante",
+    "fr": "pendant"
+   },
+   "garden's": {
+    "pl": "ogrodu (dopełniacz)",
+    "es": "del jardín (posesivo)",
+    "fr": "du jardin (génitif)"
+   },
+   "granddad": {
+    "pl": "dziadek",
+    "es": "abuelo",
+    "fr": "grand-père"
+   },
+   "hidden": {
+    "pl": "ukryty",
+    "es": "escondido",
+    "fr": "caché"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "laugh": {
+    "pl": "śmiać się",
+    "es": "se ríen",
+    "fr": "rire"
+   },
+   "mechanism": {
+    "pl": "mechanizm",
+    "es": "mecanismo",
+    "fr": "mécanisme"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "norman": {
+    "pl": "Norman (imię)",
+    "es": "Norman (nombre)",
+    "fr": "Norman (prénom)"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "scenery": {
+    "pl": "krajobraz",
+    "es": "paisaje",
+    "fr": "paysage"
+   },
+   "sundial": {
+    "pl": "zegar słoneczny",
+    "es": "reloj de sol",
+    "fr": "cadran solaire"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo",
+    "fr": "village"
+   }
+  },
+  "es": {
+   "abuelo": {
+    "pl": "dziadek",
+    "fr": "grand-père"
+   },
+   "altura": {
+    "pl": "wysokość",
+    "fr": "hauteur"
+   },
+   "complejo": {
+    "pl": "skomplikowany",
+    "fr": "complexe"
+   },
+   "cría": {
+    "pl": "hodowla",
+    "fr": "élevage"
+   },
+   "cultivo": {
+    "pl": "uprawa (tierras de cultivo – grunty rolne)",
+    "fr": "culture (tierras de cultivo – terres agricoles)"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "describió": {
+    "pl": "opisał",
+    "fr": "a décrit"
+   },
+   "describía": {
+    "pl": "opisywał",
+    "fr": "décrivait"
+   },
+   "descrito": {
+    "pl": "opisany",
+    "fr": "décrit"
+   },
+   "detrás": {
+    "pl": "za",
+    "fr": "derrière"
+   },
+   "durante": {
+    "pl": "podczas",
+    "fr": "pendant"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "mecanismo": {
+    "pl": "mechanizm",
+    "fr": "mécanisme"
+   },
+   "oculto": {
+    "pl": "ukryty",
+    "fr": "caché"
+   },
+   "paisaje": {
+    "pl": "krajobraz",
+    "fr": "paysage"
+   },
+   "plantas": {
+    "pl": "rośliny",
+    "fr": "plantes"
+   },
+   "postre": {
+    "pl": "deser",
+    "fr": "dessert"
+   },
+   "pueblo": {
+    "pl": "miasteczko",
+    "fr": "village"
+   },
+   "reloj": {
+    "pl": "zegarek",
+    "fr": "montre"
+   },
+   "sol": {
+    "pl": "słońce",
+    "fr": "soleil"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "caché": {
+    "pl": "ukryty",
+    "es": "escondido"
+   },
+   "cadran": {
+    "pl": "tarcza (zegarka)",
+    "es": "esfera (del reloj)"
+   },
+   "charme": {
+    "pl": "urok",
+    "es": "encanto"
+   },
+   "client": {
+    "pl": "klient",
+    "es": "cliente"
+   },
+   "complexe": {
+    "pl": "złożony",
+    "es": "complejo"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "derrière": {
+    "pl": "za",
+    "es": "detrás de"
+   },
+   "dessert": {
+    "pl": "deser",
+    "es": "postre"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "décrit": {
+    "pl": "opisuje",
+    "es": "descrito"
+   },
+   "décrivait": {
+    "pl": "opisywał",
+    "es": "describía"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "ensemble": {
+    "pl": "razem",
+    "es": "juntos"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "grand-père": {
+    "pl": "dziadek",
+    "es": "abuelo"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "l'hôtel": {
+    "pl": "hotel",
+    "es": "el hotel"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "matinée": {
+    "pl": "przedpołudnie",
+    "es": "la mañana"
+   },
+   "mécanisme": {
+    "pl": "mechanizm",
+    "es": "mecanismo"
+   },
+   "norman": {
+    "pl": "Norman (imię)",
+    "es": "Norman (nombre)"
+   },
+   "paysage": {
+    "pl": "krajobraz",
+    "es": "paisaje"
+   },
+   "pendant": {
+    "pl": "podczas",
+    "es": "durante"
+   },
+   "plein": {
+    "pl": "pełen",
+    "es": "lleno"
+   },
+   "ramiro": {
+    "pl": "Ramiro (imię)",
+    "es": "Ramiro (nombre)"
+   },
+   "rient": {
+    "pl": "śmieją się",
+    "es": "ríen"
+   },
+   "réceptionniste": {
+    "pl": "recepcjonista",
+    "es": "recepcionista"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "village": {
+    "pl": "wioska",
+    "es": "pueblo"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +881,31 @@
    "were describing": "en/tts/ca21021ce3a5.m4a",
    "am describing": "en/tts/301775fb86cb.m4a",
    "are describing": "en/tts/91aa6b4c1e4d.m4a",
-   "is describing": "en/tts/c350a092d235.m4a"
+   "is describing": "en/tts/c350a092d235.m4a",
+   "During dessert, granddad described the scenery of his village.": "en/tts/555d88b581e4.m4a",
+   "It described a complex mechanism hidden behind the garden's sundial.": "en/tts/ec081cf72b9b.m4a",
+   "Norman describes his morning and they laugh.": "en/tts/f760d88d31e0.m4a",
+   "complex": "en/tts/431124267ea8.m4a",
+   "dessert": "en/tts/30d9af55be3b.m4a",
+   "garden's": "en/tts/53dc5b2b4aaf.m4a",
+   "granddad": "en/tts/c05f63a0948a.m4a",
+   "hidden": "en/tts/e903f756b4ce.m4a",
+   "laugh": "en/tts/58f9d5ed545e.m4a",
+   "mechanism": "en/tts/759b5b044fae.m4a",
+   "norman": "en/tts/68c1e3f03784.m4a",
+   "scenery": "en/tts/1b6082f1ee31.m4a",
+   "sundial": "en/tts/d456e37d9793.m4a",
+   "village": "en/tts/4ec88fa658e7.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "behind": "en/tts/412e11ac3f04.m4a",
+   "during": "en/tts/ecfecf9585f7.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a"
   },
   "es": {
    "describir": "es/tts/6ed087fdd8a5.m4a",
@@ -502,7 +973,37 @@
    "describieras": "es/tts/2d85a17a5289.m4a",
    "describiéramos": "es/tts/b5daea57704b.m4a",
    "describierais": "es/tts/118bbd82b826.m4a",
-   "describieran": "es/tts/c7e48b603943.m4a"
+   "describieran": "es/tts/c7e48b603943.m4a",
+   "En su trabajo, había descrito la cría y el cultivo de plantas en altura.": "es/tts/f3012be63d1e.m4a",
+   "Describía un mecanismo complejo oculto detrás del reloj de sol del jardín.": "es/tts/acd368e7f1b9.m4a",
+   "Durante el postre, el abuelo describió el paisaje de su pueblo.": "es/tts/19663fc8f5d0.m4a",
+   "altura": "es/tts/b33c888f3d74.m4a",
+   "complejo": "es/tts/94485a1694c3.m4a",
+   "cría": "es/tts/7a74017f32b0.m4a",
+   "cultivo": "es/tts/9c0521d312a8.m4a",
+   "descrito": "es/tts/dd3f12d86863.m4a",
+   "mecanismo": "es/tts/1c591055fef4.m4a",
+   "oculto": "es/tts/3633b1085def.m4a",
+   "paisaje": "es/tts/a88a9f954a1b.m4a",
+   "pueblo": "es/tts/e5cab4a8a7e6.m4a",
+   "reloj": "es/tts/54a7c92c1bb5.m4a",
+   "abuelo": "es/tts/a21cec211fb7.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "detrás": "es/tts/997c7745386a.m4a",
+   "durante": "es/tts/6b99a8aa204c.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "plantas": "es/tts/a2b89055680c.m4a",
+   "postre": "es/tts/7ae1b70481f3.m4a",
+   "sol": "es/tts/e94776c34dea.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "décrire": "fr/tts/4ea7038bd581.m4a",
@@ -567,7 +1068,43 @@
    "ait décrit": "fr/tts/40a75bedb05c.m4a",
    "ayons décrit": "fr/tts/02f4b3419e9b.m4a",
    "ayez décrit": "fr/tts/9b206232fb6e.m4a",
-   "aient décrit": "fr/tts/d5c6f231e96e.m4a"
+   "aient décrit": "fr/tts/d5c6f231e96e.m4a",
+   "Elle décrivait un mécanisme complexe caché derrière le cadran du jardin.": "fr/tts/259270054b2f.m4a",
+   "Pendant le dessert, le grand-père a décrit le paysage de son village.": "fr/tts/ac3a810ce74a.m4a",
+   "À l'hôtel, le réceptionniste a décrit à Ramiro un client plein de charme.": "fr/tts/442962067a69.m4a",
+   "Norman décrit sa matinée et ils rient ensemble.": "fr/tts/8148810c22ef.m4a",
+   "caché": "fr/tts/c65f9b8e492e.m4a",
+   "cadran": "fr/tts/ac4aa44bb4fb.m4a",
+   "charme": "fr/tts/94c4558ef13c.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "complexe": "fr/tts/22490d690abc.m4a",
+   "derrière": "fr/tts/3812cb6775f6.m4a",
+   "l'hôtel": "fr/tts/5770d884a42e.m4a",
+   "matinée": "fr/tts/27f3d3beeaad.m4a",
+   "mécanisme": "fr/tts/bd329cafecbe.m4a",
+   "norman": "fr/tts/b3eede9925f5.m4a",
+   "plein": "fr/tts/9285a8097b8c.m4a",
+   "ramiro": "fr/tts/489a5f0d0d8a.m4a",
+   "rient": "fr/tts/d47be796606e.m4a",
+   "réceptionniste": "fr/tts/0b7e886221cd.m4a",
+   "village": "fr/tts/f462e5a3971a.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "dessert": "fr/tts/443045fd74af.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "ensemble": "fr/tts/910f3681683f.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "grand-père": "fr/tts/bc95264b7740.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "paysage": "fr/tts/0df7a9d1b824.m4a",
+   "pendant": "fr/tts/e43af3a82ae7.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

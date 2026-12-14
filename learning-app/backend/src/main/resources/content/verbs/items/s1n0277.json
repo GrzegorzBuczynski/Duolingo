@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "ważyłem / ważyłam (wcześniej)",
-    "ważyłeś / ważyłaś (wcześniej)",
-    "ważył / ważyła (wcześniej)",
-    "ważyliśmy / ważyłyśmy (wcześniej)",
-    "ważyliście / ważyłyście (wcześniej)",
-    "ważyli / ważyły (wcześniej)"
+    "ważyłem / ważyłam",
+    "ważyłeś / ważyłaś",
+    "ważył / ważyła",
+    "ważyliśmy / ważyłyśmy",
+    "ważyliście / ważyłyście",
+    "ważyli / ważyły"
    ],
    "LIT": [
     "ważyłem / ważyłam",
@@ -42,12 +42,12 @@
     "ważyli / ważyły"
    ],
    "PERF": [
-    "ważyłem / ważyłam (już)",
-    "ważyłeś / ważyłaś (już)",
-    "ważył / ważyła (już)",
-    "ważyliśmy / ważyłyśmy (już)",
-    "ważyliście / ważyłyście (już)",
-    "ważyli / ważyły (już)"
+    "ważyłem / ważyłam",
+    "ważyłeś / ważyłaś",
+    "ważył / ważyła",
+    "ważyliśmy / ważyłyśmy",
+    "ważyliście / ważyłyście",
+    "ważyli / ważyły"
    ],
    "PRES": [
     "ważę",
@@ -58,20 +58,20 @@
     "ważą"
    ],
    "CONT": [
-    "ważę (teraz)",
-    "ważysz (teraz)",
-    "waży (teraz)",
-    "ważymy (teraz)",
-    "ważycie (teraz)",
-    "ważą (teraz)"
+    "ważę",
+    "ważysz",
+    "waży",
+    "ważymy",
+    "ważycie",
+    "ważą"
    ],
    "NEAR": [
-    "będę ważył / ważyła (zaraz)",
-    "będziesz ważył / ważyła (zaraz)",
-    "będzie ważył / ważyła (zaraz)",
-    "będziemy ważyli / ważyły (zaraz)",
-    "będziecie ważyli / ważyły (zaraz)",
-    "będą ważyli / ważyły (zaraz)"
+    "będę ważył / ważyła",
+    "będziesz ważył / ważyła",
+    "będzie ważył / ważyła",
+    "będziemy ważyli / ważyły",
+    "będziecie ważyli / ważyły",
+    "będą ważyli / ważyły"
    ],
    "FUT": [
     "będę ważył / ważyła",
@@ -90,12 +90,12 @@
     "ważyliby / ważyłyby"
    ],
    "COND2": [
-    "ważyłbym / ważyłabym (wtedy)",
-    "ważyłbyś / ważyłabyś (wtedy)",
-    "ważyłby / ważyłaby (wtedy)",
-    "ważylibyśmy / ważyłybyśmy (wtedy)",
-    "ważylibyście / ważyłybyście (wtedy)",
-    "ważyliby / ważyłyby (wtedy)"
+    "ważyłbym / ważyłabym",
+    "ważyłbyś / ważyłabyś",
+    "ważyłby / ważyłaby",
+    "ważylibyśmy / ważyłybyśmy",
+    "ważylibyście / ważyłybyście",
+    "ważyliby / ważyłyby"
    ],
    "SUBJ": [
     "żebym ważył / ważyła",
@@ -106,12 +106,12 @@
     "żeby ważyli / ważyły"
    ],
    "SUBJ2": [
-    "żebym ważył / ważyła (wtedy)",
-    "żebyś ważył / ważyła (wtedy)",
-    "żeby ważył / ważyła (wtedy)",
-    "żebyśmy ważyli / ważyły (wtedy)",
-    "żebyście ważyli / ważyły (wtedy)",
-    "żeby ważyli / ważyły (wtedy)"
+    "żebym ważył / ważyła",
+    "żebyś ważył / ważyła",
+    "żeby ważył / ważyła",
+    "żebyśmy ważyli / ważyły",
+    "żebyście ważyli / ważyły",
+    "żeby ważyli / ważyły"
    ]
   },
   "en": {
@@ -386,10 +386,147 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "First, Grandpa weighs two hundred grams of sugar.",
+     "pl": "Najpierw dziadek waży dwieście gramów cukru.",
+     "es": "Primero, el abuelo pesa doscientos gramos de azúcar.",
+     "fr": "D'abord, Grand-père pèse deux cents grammes de sucre."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Primero, el abuelo pesa doscientos gramos de azúcar.",
+     "pl": "Najpierw dziadek waży dwieście gramów cukru.",
+     "fr": "D'abord, Grand-père pèse deux cents grammes de sucre."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "D'abord, Grand-père pèse deux cents grammes de sucre.",
+     "pl": "Najpierw dziadek waży dwieście gramów cukru.",
+     "es": "Primero, el abuelo pesa doscientos gramos de azúcar."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "grams": {
+    "pl": "gramów",
+    "es": "gramos",
+    "fr": "grammes"
+   },
+   "grandpa": {
+    "pl": "dziadek",
+    "es": "abuelo",
+    "fr": "grand-père"
+   },
+   "hundred": {
+    "pl": "sto",
+    "es": "cien",
+    "fr": "cent"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "sugar": {
+    "pl": "cukier",
+    "es": "azúcar",
+    "fr": "sucre"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "weighs": {
+    "pl": "waży",
+    "es": "pesa",
+    "fr": "pèse"
+   }
+  },
+  "es": {
+   "abuelo": {
+    "pl": "dziadek",
+    "fr": "grand-père"
+   },
+   "azúcar": {
+    "pl": "cukier",
+    "fr": "sucre"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "doscientos": {
+    "pl": "dwieście",
+    "fr": "deux cents"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "gramos": {
+    "pl": "gramy",
+    "fr": "grammes"
+   },
+   "pesa": {
+    "pl": "waży",
+    "fr": "pèse"
+   },
+   "primero": {
+    "pl": "najpierw",
+    "fr": "d'abord"
+   }
+  },
+  "fr": {
+   "cents": {
+    "pl": "set",
+    "es": "cien"
+   },
+   "d'abord": {
+    "pl": "najpierw",
+    "es": "primero"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "deux": {
+    "pl": "dwa",
+    "es": "dos"
+   },
+   "grammes": {
+    "pl": "gramy",
+    "es": "gramos"
+   },
+   "grand-père": {
+    "pl": "dziadek",
+    "es": "abuelo"
+   },
+   "pèse": {
+    "pl": "waży",
+    "es": "pesa"
+   },
+   "sucre": {
+    "pl": "cukier",
+    "es": "azúcar"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -405,7 +542,15 @@
    "is going to weigh": "en/tts/4b83a37d7fea.m4a",
    "will weigh": "en/tts/e8e8f04c4ddb.m4a",
    "would weigh": "en/tts/c2dd92d4deb0.m4a",
-   "would have weighed": "en/tts/6527e7bac1e5.m4a"
+   "would have weighed": "en/tts/6527e7bac1e5.m4a",
+   "First, Grandpa weighs two hundred grams of sugar.": "en/tts/836d9271100b.m4a",
+   "grams": "en/tts/66f336c571e6.m4a",
+   "hundred": "en/tts/aa3829b11272.m4a",
+   "sugar": "en/tts/ab4865f21e49.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "grandpa": "en/tts/218138866416.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "two": "en/tts/b2b71eec9223.m4a"
   },
   "es": {
    "pesar": "es/tts/c6fa1bb9f472.m4a",
@@ -467,7 +612,15 @@
    "pesaras": "es/tts/d7e94dc50931.m4a",
    "pesáramos": "es/tts/726aab180391.m4a",
    "pesarais": "es/tts/12c06999f877.m4a",
-   "pesaran": "es/tts/c442a88eb2ff.m4a"
+   "pesaran": "es/tts/c442a88eb2ff.m4a",
+   "Primero, el abuelo pesa doscientos gramos de azúcar.": "es/tts/5e514bfcb3c0.m4a",
+   "doscientos": "es/tts/63e584471085.m4a",
+   "gramos": "es/tts/03b9a5c99420.m4a",
+   "abuelo": "es/tts/a21cec211fb7.m4a",
+   "azúcar": "es/tts/d378609cdeb3.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "primero": "es/tts/2a15f7fee149.m4a"
   },
   "fr": {
    "peser": "fr/tts/222af975bb26.m4a",
@@ -531,7 +684,15 @@
    "ait pesé": "fr/tts/8d607f89062c.m4a",
    "ayons pesé": "fr/tts/6da07eff951e.m4a",
    "ayez pesé": "fr/tts/257721b561f1.m4a",
-   "aient pesé": "fr/tts/1531e14079de.m4a"
+   "aient pesé": "fr/tts/1531e14079de.m4a",
+   "D'abord, Grand-père pèse deux cents grammes de sucre.": "fr/tts/ce2f12ebcc92.m4a",
+   "cents": "fr/tts/6610be8c8f97.m4a",
+   "grammes": "fr/tts/b0396ee8f685.m4a",
+   "d'abord": "fr/tts/ae650e840b92.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "grand-père": "fr/tts/bc95264b7740.m4a",
+   "sucre": "fr/tts/1254baad6fd5.m4a"
   }
  }
 }

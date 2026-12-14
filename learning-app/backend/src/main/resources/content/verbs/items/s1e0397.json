@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przedstawiłem / przedstawiłam (wcześniej)",
-    "przedstawiłeś / przedstawiłaś (wcześniej)",
-    "przedstawił / przedstawiła (wcześniej)",
-    "przedstawiliśmy / przedstawiłyśmy (wcześniej)",
-    "przedstawiliście / przedstawiłyście (wcześniej)",
-    "przedstawili / przedstawiły (wcześniej)"
+    "przedstawiłem / przedstawiłam",
+    "przedstawiłeś / przedstawiłaś",
+    "przedstawił / przedstawiła",
+    "przedstawiliśmy / przedstawiłyśmy",
+    "przedstawiliście / przedstawiłyście",
+    "przedstawili / przedstawiły"
    ],
    "LIT": [
     "przedstawiłem / przedstawiłam",
@@ -42,12 +42,12 @@
     "przedstawili / przedstawiły"
    ],
    "PERF": [
-    "przedstawiłem / przedstawiłam (już)",
-    "przedstawiłeś / przedstawiłaś (już)",
-    "przedstawił / przedstawiła (już)",
-    "przedstawiliśmy / przedstawiłyśmy (już)",
-    "przedstawiliście / przedstawiłyście (już)",
-    "przedstawili / przedstawiły (już)"
+    "przedstawiłem / przedstawiłam",
+    "przedstawiłeś / przedstawiłaś",
+    "przedstawił / przedstawiła",
+    "przedstawiliśmy / przedstawiłyśmy",
+    "przedstawiliście / przedstawiłyście",
+    "przedstawili / przedstawiły"
    ],
    "PRES": [
     "przedstawiam",
@@ -58,20 +58,20 @@
     "przedstawiają"
    ],
    "CONT": [
-    "przedstawiam (teraz)",
-    "przedstawiasz (teraz)",
-    "przedstawia (teraz)",
-    "przedstawiamy (teraz)",
-    "przedstawiacie (teraz)",
-    "przedstawiają (teraz)"
+    "przedstawiam",
+    "przedstawiasz",
+    "przedstawia",
+    "przedstawiamy",
+    "przedstawiacie",
+    "przedstawiają"
    ],
    "NEAR": [
-    "przedstawię (zaraz)",
-    "przedstawisz (zaraz)",
-    "przedstawi (zaraz)",
-    "przedstawimy (zaraz)",
-    "przedstawicie (zaraz)",
-    "przedstawią (zaraz)"
+    "przedstawię",
+    "przedstawisz",
+    "przedstawi",
+    "przedstawimy",
+    "przedstawicie",
+    "przedstawią"
    ],
    "FUT": [
     "przedstawię",
@@ -90,12 +90,12 @@
     "przedstawiliby / przedstawiłyby"
    ],
    "COND2": [
-    "przedstawiłbym / przedstawiłabym (wtedy)",
-    "przedstawiłbyś / przedstawiłabyś (wtedy)",
-    "przedstawiłby / przedstawiłaby (wtedy)",
-    "przedstawilibyśmy / przedstawiłybyśmy (wtedy)",
-    "przedstawilibyście / przedstawiłybyście (wtedy)",
-    "przedstawiliby / przedstawiłyby (wtedy)"
+    "przedstawiłbym / przedstawiłabym",
+    "przedstawiłbyś / przedstawiłabyś",
+    "przedstawiłby / przedstawiłaby",
+    "przedstawilibyśmy / przedstawiłybyśmy",
+    "przedstawilibyście / przedstawiłybyście",
+    "przedstawiliby / przedstawiłyby"
    ],
    "SUBJ": [
     "żebym przedstawił / przedstawiła",
@@ -106,12 +106,12 @@
     "żeby przedstawili / przedstawiły"
    ],
    "SUBJ2": [
-    "żebym przedstawił / przedstawiła (wtedy)",
-    "żebyś przedstawił / przedstawiła (wtedy)",
-    "żeby przedstawił / przedstawiła (wtedy)",
-    "żebyśmy przedstawili / przedstawiły (wtedy)",
-    "żebyście przedstawili / przedstawiły (wtedy)",
-    "żeby przedstawili / przedstawiły (wtedy)"
+    "żebym przedstawił / przedstawiła",
+    "żebyś przedstawił / przedstawiła",
+    "żeby przedstawił / przedstawiła",
+    "żebyśmy przedstawili / przedstawiły",
+    "żebyście przedstawili / przedstawiły",
+    "żeby przedstawili / przedstawiły"
    ]
   },
   "en": {
@@ -410,10 +410,463 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Greg introduces the boss to the other workers.",
+     "pl": "Greg przedstawia szefową pozostałym pracownikom.",
+     "es": "Greg presenta a la jefa a los otros trabajadores.",
+     "fr": "Greg présente sa patronne aux autres travailleurs."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "El día de la graduación, presentó una gráfica con precisión.",
+     "pl": "W dniu wręczenia dyplomów zaprezentował wykres z dużą precyzją.",
+     "fr": "Le jour de la remise des diplômes, il a présenté un graphique avec précision."
+    },
+    {
+     "es": "Entonces presentó sus disculpas y pidió el perdón de su hijo.",
+     "pl": "Wtedy przeprosił i poprosił syna o przebaczenie.",
+     "fr": "Il a alors présenté ses excuses et demandé le pardon de son fils."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Greg presenta a la jefa a los otros trabajadores.",
+     "pl": "Greg przedstawia szefową pozostałym pracownikom.",
+     "fr": "Greg présente sa patronne aux autres travailleurs."
+    },
+    {
+     "es": "El viernes presenta su proyecto delante del director.",
+     "pl": "W piątek prezentuje swój projekt przed dyrektorem.",
+     "fr": "Le vendredi, il présente son projet devant le directeur."
+    },
+    {
+     "es": "Ella presenta la muestra al cliente de una manera muy profesional.",
+     "pl": "Prezentuje próbkę klientowi w bardzo profesjonalny sposób.",
+     "fr": "Elle présente l'échantillon au client d'une manière très professionnelle."
+    }
+   ],
+   "FUT": [
+    {
+     "es": "Mañana Damien presentará su resumen y pensará en su amigo.",
+     "pl": "Jutro Damien zaprezentuje swoje streszczenie i pomyśli o swoim przyjacielu.",
+     "fr": "Demain, Damien présentera son résumé et il pensera à son ami."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Il a alors présenté ses excuses et demandé le pardon de son fils.",
+     "pl": "Wtedy przeprosił i poprosił syna o przebaczenie.",
+     "es": "Entonces presentó sus disculpas y pidió el perdón de su hijo."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Greg présente sa patronne aux autres travailleurs.",
+     "pl": "Greg przedstawia szefową pozostałym pracownikom.",
+     "es": "Greg presenta a la jefa a los otros trabajadores."
+    },
+    {
+     "fr": "Le vendredi, il présente son projet devant le directeur.",
+     "pl": "W piątek prezentuje swój projekt przed dyrektorem.",
+     "es": "El viernes presenta su proyecto delante del director."
+    },
+    {
+     "fr": "Elle présente l'échantillon au client d'une manière très professionnelle.",
+     "pl": "Prezentuje próbkę klientowi w bardzo profesjonalny sposób.",
+     "es": "Ella presenta la muestra al cliente de una manera muy profesional."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Demain, Damien présentera son résumé et il pensera à son ami.",
+     "pl": "Jutro Damien zaprezentuje swoje streszczenie i pomyśli o swoim przyjacielu.",
+     "es": "Mañana Damien presentará su resumen y pensará en su amigo."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "boss": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "greg": {
+    "pl": "Greg (imię)",
+    "es": "Greg (nombre)",
+    "fr": "Greg (prénom)"
+   },
+   "introduces": {
+    "pl": "przedstawia",
+    "es": "presenta",
+    "fr": "présente"
+   },
+   "other": {
+    "pl": "inne",
+    "es": "otros",
+    "fr": "autres"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "workers": {
+    "pl": "pracowników",
+    "es": "trabajadores",
+    "fr": "travailleurs"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "amigo": {
+    "pl": "przyjaciel",
+    "fr": "ami"
+   },
+   "cliente": {
+    "pl": "klient",
+    "fr": "client"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "damien": {
+    "pl": "Damien (imię)",
+    "fr": "Damien (prénom)"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "delante": {
+    "pl": "przed (delante de)",
+    "fr": "devant (delante de)"
+   },
+   "director": {
+    "pl": "dyrektor",
+    "fr": "directeur"
+   },
+   "disculpas": {
+    "pl": "przeprosiny",
+    "fr": "excuses"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "graduación": {
+    "pl": "ukończenie studiów",
+    "fr": "remise des diplômes"
+   },
+   "greg": {
+    "pl": "Greg (imię)",
+    "fr": "Greg (nombre)"
+   },
+   "gráfica": {
+    "pl": "wykres",
+    "fr": "graphique"
+   },
+   "hijo": {
+    "pl": "syn",
+    "fr": "fils"
+   },
+   "jefa": {
+    "pl": "szefowa",
+    "fr": "patronne"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "manera": {
+    "pl": "sposób",
+    "fr": "manière"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "muestra": {
+    "pl": "pokazuje",
+    "fr": "montre"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "otros": {
+    "pl": "inne",
+    "fr": "les autres"
+   },
+   "pensará": {
+    "pl": "pomyśli",
+    "fr": "pensera"
+   },
+   "perdón": {
+    "pl": "przepraszam",
+    "fr": "pardon"
+   },
+   "pidió": {
+    "pl": "poprosił",
+    "fr": "a demandé"
+   },
+   "precisión": {
+    "pl": "precyzja",
+    "fr": "précision"
+   },
+   "presenta": {
+    "pl": "prezentuje",
+    "fr": "présente"
+   },
+   "presentará": {
+    "pl": "zaprezentuje",
+    "fr": "présentera"
+   },
+   "presentó": {
+    "pl": "przedstawiła",
+    "fr": "a présenté"
+   },
+   "profesional": {
+    "pl": "profesjonalny",
+    "fr": "professionnel"
+   },
+   "proyecto": {
+    "pl": "projekt",
+    "fr": "projet"
+   },
+   "resumen": {
+    "pl": "streszczenie",
+    "fr": "résumé"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "trabajadores": {
+    "pl": "pracownicy",
+    "fr": "travailleurs"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "viernes": {
+    "pl": "piątek",
+    "fr": "vendredi"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "alors": {
+    "pl": "wtedy",
+    "es": "entonces"
+   },
+   "ami": {
+    "pl": "przyjaciel",
+    "es": "amigo"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "autres": {
+    "pl": "inni",
+    "es": "otros"
+   },
+   "aux": {
+    "pl": "do (à + les)",
+    "es": "a los (à + les)"
+   },
+   "client": {
+    "pl": "klient",
+    "es": "cliente"
+   },
+   "d'une": {
+    "pl": "o jakiejś",
+    "es": "de una"
+   },
+   "damien": {
+    "pl": "Damien (imię)",
+    "es": "Damien (nombre)"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demain": {
+    "pl": "jutro",
+    "es": "mañana"
+   },
+   "demandé": {
+    "pl": "poprosił",
+    "es": "pidió"
+   },
+   "devant": {
+    "pl": "przed",
+    "es": "delante de"
+   },
+   "directeur": {
+    "pl": "dyrektor",
+    "es": "director"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "excuses": {
+    "pl": "przeprosiny",
+    "es": "disculpas"
+   },
+   "fils": {
+    "pl": "syn",
+    "es": "hijo"
+   },
+   "greg": {
+    "pl": "Greg (imię)",
+    "es": "Greg (nombre)"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'échantillon": {
+    "pl": "próbkę",
+    "es": "la muestra"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "manière": {
+    "pl": "sposób",
+    "es": "manera"
+   },
+   "pardon": {
+    "pl": "przepraszam",
+    "es": "perdón"
+   },
+   "patronne": {
+    "pl": "szefowa",
+    "es": "jefa"
+   },
+   "pensera": {
+    "pl": "pomyśli",
+    "es": "pensará"
+   },
+   "professionnelle": {
+    "pl": "zawodowe",
+    "es": "profesional"
+   },
+   "projet": {
+    "pl": "projekt",
+    "es": "proyecto"
+   },
+   "présente": {
+    "pl": "prezentuje",
+    "es": "presenta"
+   },
+   "présentera": {
+    "pl": "zaprezentuje",
+    "es": "presentará"
+   },
+   "présenté": {
+    "pl": "przedstawiła",
+    "es": "presentó"
+   },
+   "résumé": {
+    "pl": "streszczenie",
+    "es": "resumen"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "travailleurs": {
+    "pl": "pracownicy",
+    "es": "trabajadores"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "vendredi": {
+    "pl": "piątek",
+    "es": "viernes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +887,14 @@
    "were introducing": "en/tts/0b9676488672.m4a",
    "am introducing": "en/tts/1abd8a3391d8.m4a",
    "are introducing": "en/tts/30b2d0982aaa.m4a",
-   "is introducing": "en/tts/215b279be1c0.m4a"
+   "is introducing": "en/tts/215b279be1c0.m4a",
+   "Greg introduces the boss to the other workers.": "en/tts/5c5b5a523036.m4a",
+   "greg": "en/tts/336557fe8343.m4a",
+   "workers": "en/tts/4f2e788fc0b7.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "other": "en/tts/d0cb9e3894fe.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a"
   },
   "es": {
    "presentar": "es/tts/30b16c79dbfb.m4a",
@@ -502,7 +962,54 @@
    "presentaras": "es/tts/4552828c78f0.m4a",
    "presentáramos": "es/tts/33352576ddbc.m4a",
    "presentarais": "es/tts/96de2a687bb2.m4a",
-   "presentaran": "es/tts/f34ec6c5b2e2.m4a"
+   "presentaran": "es/tts/f34ec6c5b2e2.m4a",
+   "El día de la graduación, presentó una gráfica con precisión.": "es/tts/53d3aa627fbc.m4a",
+   "Entonces presentó sus disculpas y pidió el perdón de su hijo.": "es/tts/16678c6cddd3.m4a",
+   "Greg presenta a la jefa a los otros trabajadores.": "es/tts/7717290d4885.m4a",
+   "El viernes presenta su proyecto delante del director.": "es/tts/23ec8adb409e.m4a",
+   "Ella presenta la muestra al cliente de una manera muy profesional.": "es/tts/8a0435572953.m4a",
+   "Mañana Damien presentará su resumen y pensará en su amigo.": "es/tts/1c739122725d.m4a",
+   "cliente": "es/tts/99859231a607.m4a",
+   "damien": "es/tts/fda934795cff.m4a",
+   "delante": "es/tts/c43d94c741b1.m4a",
+   "disculpas": "es/tts/00562abedf8c.m4a",
+   "graduación": "es/tts/e3331af79d63.m4a",
+   "greg": "es/tts/70eaa4ed8e42.m4a",
+   "gráfica": "es/tts/7f353d4b2444.m4a",
+   "hijo": "es/tts/66ea3cf25448.m4a",
+   "manera": "es/tts/0ec01b38b507.m4a",
+   "muestra": "es/tts/83b522230915.m4a",
+   "otros": "es/tts/acb3df64e64e.m4a",
+   "pensará": "es/tts/64576c86620d.m4a",
+   "perdón": "es/tts/0b8113d79227.m4a",
+   "precisión": "es/tts/9a3982bdf678.m4a",
+   "profesional": "es/tts/d1a86a44ed6a.m4a",
+   "proyecto": "es/tts/380605b0c4e0.m4a",
+   "resumen": "es/tts/6c047caa92ed.m4a",
+   "trabajadores": "es/tts/71b1205f07f1.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "amigo": "es/tts/b9b30cb37992.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "director": "es/tts/2e13e189f5b5.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "jefa": "es/tts/6faac754d2b5.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "pidió": "es/tts/8fd82845b8f0.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "viernes": "es/tts/0cadb673190b.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "présenter": "fr/tts/5f8b147a8a1b.m4a",
@@ -566,7 +1073,49 @@
    "ait présenté": "fr/tts/6bde1b0415f5.m4a",
    "ayons présenté": "fr/tts/3cfcd98799fa.m4a",
    "ayez présenté": "fr/tts/ed84303aaac5.m4a",
-   "aient présenté": "fr/tts/24556659dddd.m4a"
+   "aient présenté": "fr/tts/24556659dddd.m4a",
+   "Il a alors présenté ses excuses et demandé le pardon de son fils.": "fr/tts/6f437e11cb5f.m4a",
+   "Greg présente sa patronne aux autres travailleurs.": "fr/tts/2ce5c890f18d.m4a",
+   "Le vendredi, il présente son projet devant le directeur.": "fr/tts/e916fec7109b.m4a",
+   "Elle présente l'échantillon au client d'une manière très professionnelle.": "fr/tts/10898be6f56b.m4a",
+   "Demain, Damien présentera son résumé et il pensera à son ami.": "fr/tts/46a2d79779a5.m4a",
+   "autres": "fr/tts/c0096b45a536.m4a",
+   "d'une": "fr/tts/a3327224dd98.m4a",
+   "damien": "fr/tts/1b190230e7d3.m4a",
+   "demandé": "fr/tts/7fb36b0b98e0.m4a",
+   "directeur": "fr/tts/9791e077bd2c.m4a",
+   "excuses": "fr/tts/04d77593baf3.m4a",
+   "fils": "fr/tts/403a2c6e8d97.m4a",
+   "greg": "fr/tts/c7191697d849.m4a",
+   "l'échantillon": "fr/tts/44bfba8916e1.m4a",
+   "manière": "fr/tts/a59cefff7408.m4a",
+   "pardon": "fr/tts/238cc2e0cf32.m4a",
+   "patronne": "fr/tts/1969b4ddf576.m4a",
+   "pensera": "fr/tts/b0961ab834c0.m4a",
+   "professionnelle": "fr/tts/3632693c3d77.m4a",
+   "projet": "fr/tts/dc8dfdd60b86.m4a",
+   "présenté": "fr/tts/08c82d81d550.m4a",
+   "résumé": "fr/tts/c87402fed550.m4a",
+   "travailleurs": "fr/tts/752bf534e174.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "alors": "fr/tts/04ea69526227.m4a",
+   "ami": "fr/tts/4e3708a438f4.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "aux": "fr/tts/02a6aaa677cd.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demain": "fr/tts/5348753a0652.m4a",
+   "devant": "fr/tts/211d2f2a4dc7.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "vendredi": "fr/tts/94ad9c272949.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

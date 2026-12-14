@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "poprawiłem / poprawiłam (wcześniej)",
-    "poprawiłeś / poprawiłaś (wcześniej)",
-    "poprawił / poprawiła (wcześniej)",
-    "poprawiliśmy / poprawiłyśmy (wcześniej)",
-    "poprawiliście / poprawiłyście (wcześniej)",
-    "poprawili / poprawiły (wcześniej)"
+    "poprawiłem / poprawiłam",
+    "poprawiłeś / poprawiłaś",
+    "poprawił / poprawiła",
+    "poprawiliśmy / poprawiłyśmy",
+    "poprawiliście / poprawiłyście",
+    "poprawili / poprawiły"
    ],
    "LIT": [
     "poprawiłem / poprawiłam",
@@ -42,12 +42,12 @@
     "poprawili / poprawiły"
    ],
    "PERF": [
-    "poprawiłem / poprawiłam (już)",
-    "poprawiłeś / poprawiłaś (już)",
-    "poprawił / poprawiła (już)",
-    "poprawiliśmy / poprawiłyśmy (już)",
-    "poprawiliście / poprawiłyście (już)",
-    "poprawili / poprawiły (już)"
+    "poprawiłem / poprawiłam",
+    "poprawiłeś / poprawiłaś",
+    "poprawił / poprawiła",
+    "poprawiliśmy / poprawiłyśmy",
+    "poprawiliście / poprawiłyście",
+    "poprawili / poprawiły"
    ],
    "PRES": [
     "poprawiam",
@@ -58,20 +58,20 @@
     "poprawiają"
    ],
    "CONT": [
-    "poprawiam (teraz)",
-    "poprawiasz (teraz)",
-    "poprawia (teraz)",
-    "poprawiamy (teraz)",
-    "poprawiacie (teraz)",
-    "poprawiają (teraz)"
+    "poprawiam",
+    "poprawiasz",
+    "poprawia",
+    "poprawiamy",
+    "poprawiacie",
+    "poprawiają"
    ],
    "NEAR": [
-    "poprawię (zaraz)",
-    "poprawisz (zaraz)",
-    "poprawi (zaraz)",
-    "poprawimy (zaraz)",
-    "poprawicie (zaraz)",
-    "poprawią (zaraz)"
+    "poprawię",
+    "poprawisz",
+    "poprawi",
+    "poprawimy",
+    "poprawicie",
+    "poprawią"
    ],
    "FUT": [
     "poprawię",
@@ -90,12 +90,12 @@
     "poprawiliby / poprawiłyby"
    ],
    "COND2": [
-    "poprawiłbym / poprawiłabym (wtedy)",
-    "poprawiłbyś / poprawiłabyś (wtedy)",
-    "poprawiłby / poprawiłaby (wtedy)",
-    "poprawilibyśmy / poprawiłybyśmy (wtedy)",
-    "poprawilibyście / poprawiłybyście (wtedy)",
-    "poprawiliby / poprawiłyby (wtedy)"
+    "poprawiłbym / poprawiłabym",
+    "poprawiłbyś / poprawiłabyś",
+    "poprawiłby / poprawiłaby",
+    "poprawilibyśmy / poprawiłybyśmy",
+    "poprawilibyście / poprawiłybyście",
+    "poprawiliby / poprawiłyby"
    ],
    "SUBJ": [
     "żebym poprawił / poprawiła",
@@ -106,12 +106,12 @@
     "żeby poprawili / poprawiły"
    ],
    "SUBJ2": [
-    "żebym poprawił / poprawiła (wtedy)",
-    "żebyś poprawił / poprawiła (wtedy)",
-    "żeby poprawił / poprawiła (wtedy)",
-    "żebyśmy poprawili / poprawiły (wtedy)",
-    "żebyście poprawili / poprawiły (wtedy)",
-    "żeby poprawili / poprawiły (wtedy)"
+    "żebym poprawił / poprawiła",
+    "żebyś poprawił / poprawiła",
+    "żeby poprawił / poprawiła",
+    "żebyśmy poprawili / poprawiły",
+    "żebyście poprawili / poprawiły",
+    "żeby poprawili / poprawiły"
    ]
   },
   "en": {
@@ -410,9 +410,75 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "Con más sal y cariño, la sopa mejoró y los dos recuperaron el apetito.",
+     "pl": "Z większą ilością soli i czułości zupa poprawiła się i oboje odzyskali apetyt.",
+     "fr": "Avec plus de sel et de tendresse, la soupe s'est améliorée et l'appétit est revenu."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
   "en": {},
-  "es": {},
+  "es": {
+   "apetito": {
+    "pl": "apetyt",
+    "fr": "appétit"
+   },
+   "cariño": {
+    "pl": "czułość",
+    "fr": "tendresse"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mejoró": {
+    "pl": "poprawiła się",
+    "fr": "s'améliora"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "recuperaron": {
+    "pl": "odzyskali",
+    "fr": "ont retrouvé"
+   },
+   "sal": {
+    "pl": "sól",
+    "fr": "sel"
+   },
+   "sopa": {
+    "pl": "zupa",
+    "fr": "soupe"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -502,10 +568,22 @@
    "mejoraras": "es/tts/65566c9d46ca.m4a",
    "mejoráramos": "es/tts/c6ff1b23d4cb.m4a",
    "mejorarais": "es/tts/53d9ed4b8936.m4a",
-   "mejoraran": "es/tts/d716a9c85158.m4a"
+   "mejoraran": "es/tts/d716a9c85158.m4a",
+   "Con más sal y cariño, la sopa mejoró y los dos recuperaron el apetito.": "es/tts/57d136fd99cb.m4a",
+   "apetito": "es/tts/4f483bb743d6.m4a",
+   "recuperaron": "es/tts/d45f2ee54b4d.m4a",
+   "sal": "es/tts/8847b1375b2f.m4a",
+   "sopa": "es/tts/b1ee8c356f55.m4a",
+   "cariño": "es/tts/3dc860a6ea17.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
-   "améliorer": "fr/tts/ecde33fb9bc2.m4a",
    "avais amélioré": "fr/tts/503bbdf8c9b0.m4a",
    "avait amélioré": "fr/tts/fc58cd41ae51.m4a",
    "avions amélioré": "fr/tts/c1fd227d4c08.m4a",
@@ -566,7 +644,8 @@
    "ait amélioré": "fr/tts/b2eb260727c3.m4a",
    "ayons amélioré": "fr/tts/85360eeb3435.m4a",
    "ayez amélioré": "fr/tts/190e96223f38.m4a",
-   "aient amélioré": "fr/tts/862b0d6879b1.m4a"
+   "aient amélioré": "fr/tts/862b0d6879b1.m4a",
+   "améliorer": "fr/tts/ecde33fb9bc2.m4a"
   }
  }
 }

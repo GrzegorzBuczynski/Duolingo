@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "rodziłem / rodziłam się (wcześniej)",
-    "rodziłeś / rodziłaś się (wcześniej)",
-    "rodził / rodziła się (wcześniej)",
-    "rodziliśmy / rodziłyśmy się (wcześniej)",
-    "rodziliście / rodziłyście się (wcześniej)",
-    "rodzili / rodziły się (wcześniej)"
+    "rodziłem / rodziłam się",
+    "rodziłeś / rodziłaś się",
+    "rodził / rodziła się",
+    "rodziliśmy / rodziłyśmy się",
+    "rodziliście / rodziłyście się",
+    "rodzili / rodziły się"
    ],
    "LIT": [
     "rodziłem / rodziłam się",
@@ -42,12 +42,12 @@
     "rodzili / rodziły się"
    ],
    "PERF": [
-    "rodziłem / rodziłam się (już)",
-    "rodziłeś / rodziłaś się (już)",
-    "rodził / rodziła się (już)",
-    "rodziliśmy / rodziłyśmy się (już)",
-    "rodziliście / rodziłyście się (już)",
-    "rodzili / rodziły się (już)"
+    "rodziłem / rodziłam się",
+    "rodziłeś / rodziłaś się",
+    "rodził / rodziła się",
+    "rodziliśmy / rodziłyśmy się",
+    "rodziliście / rodziłyście się",
+    "rodzili / rodziły się"
    ],
    "PRES": [
     "rodzę się",
@@ -58,20 +58,20 @@
     "rodzą się"
    ],
    "CONT": [
-    "rodzę się (teraz)",
-    "rodzisz się (teraz)",
-    "rodzi się (teraz)",
-    "rodzimy się (teraz)",
-    "rodzicie się (teraz)",
-    "rodzą się (teraz)"
+    "rodzę się",
+    "rodzisz się",
+    "rodzi się",
+    "rodzimy się",
+    "rodzicie się",
+    "rodzą się"
    ],
    "NEAR": [
-    "będę się rodził / rodziła (zaraz)",
-    "będziesz się rodził / rodziła (zaraz)",
-    "będzie się rodził / rodziła (zaraz)",
-    "będziemy się rodzili / rodziły (zaraz)",
-    "będziecie się rodzili / rodziły (zaraz)",
-    "będą się rodzili / rodziły (zaraz)"
+    "będę się rodził / rodziła",
+    "będziesz się rodził / rodziła",
+    "będzie się rodził / rodziła",
+    "będziemy się rodzili / rodziły",
+    "będziecie się rodzili / rodziły",
+    "będą się rodzili / rodziły"
    ],
    "FUT": [
     "będę się rodził / rodziła",
@@ -90,12 +90,12 @@
     "rodziliby / rodziłyby się"
    ],
    "COND2": [
-    "rodziłbym / rodziłabym się (wtedy)",
-    "rodziłbyś / rodziłabyś się (wtedy)",
-    "rodziłby / rodziłaby się (wtedy)",
-    "rodzilibyśmy / rodziłybyśmy się (wtedy)",
-    "rodzilibyście / rodziłybyście się (wtedy)",
-    "rodziliby / rodziłyby się (wtedy)"
+    "rodziłbym / rodziłabym się",
+    "rodziłbyś / rodziłabyś się",
+    "rodziłby / rodziłaby się",
+    "rodzilibyśmy / rodziłybyśmy się",
+    "rodzilibyście / rodziłybyście się",
+    "rodziliby / rodziłyby się"
    ],
    "SUBJ": [
     "żebym się rodził / rodziła",
@@ -106,12 +106,12 @@
     "żeby się rodzili / rodziły"
    ],
    "SUBJ2": [
-    "żebym się rodził / rodziła (wtedy)",
-    "żebyś się rodził / rodziła (wtedy)",
-    "żeby się rodził / rodziła (wtedy)",
-    "żebyśmy się rodzili / rodziły (wtedy)",
-    "żebyście się rodzili / rodziły (wtedy)",
-    "żeby się rodzili / rodziły (wtedy)"
+    "żebym się rodził / rodziła",
+    "żebyś się rodził / rodziła",
+    "żeby się rodził / rodziła",
+    "żebyśmy się rodzili / rodziły",
+    "żebyście się rodzili / rodziły",
+    "żeby się rodzili / rodziły"
    ]
   },
   "en": {
@@ -386,10 +386,101 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "NEAR": [
+    {
+     "es": "Ella viene a ayudar, porque el bebé va a nacer.",
+     "pl": "Ona przychodzi pomóc, bo dziecko ma się urodzić.",
+     "fr": "Elle vient aider, car le bébé va naître."
+    }
+   ]
+  },
+  "fr": {
+   "NEAR": [
+    {
+     "fr": "Elle vient aider, car le bébé va naître.",
+     "pl": "Ona przychodzi pomóc, bo dziecko ma się urodzić.",
+     "es": "Ella viene a ayudar, porque el bebé va a nacer."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "ayudar": {
+    "pl": "pomagać",
+    "fr": "aider"
+   },
+   "bebé": {
+    "pl": "niemowlę, dziecko",
+    "fr": "bébé"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "nacer": {
+    "pl": "urodzić się",
+    "fr": "naître"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "va": {
+    "pl": "idzie",
+    "fr": "va (aller)"
+   },
+   "viene": {
+    "pl": "przychodzi (venir)",
+    "fr": "vient (venir)"
+   }
+  },
+  "fr": {
+   "aider": {
+    "pl": "pomagać",
+    "es": "ayudar"
+   },
+   "bébé": {
+    "pl": "dziecko, niemowlę",
+    "es": "bebé"
+   },
+   "car": {
+    "pl": "ponieważ",
+    "es": "porque"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "naître": {
+    "pl": "urodzić się",
+    "es": "nacer"
+   },
+   "va": {
+    "pl": "idzie",
+    "es": "va"
+   },
+   "vient": {
+    "pl": "przychodzi",
+    "es": "viene"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -470,7 +561,16 @@
    "nacieras": "es/tts/09af06dd81e0.m4a",
    "naciéramos": "es/tts/760f6f888c19.m4a",
    "nacierais": "es/tts/e2c130a625e5.m4a",
-   "nacieran": "es/tts/c5553fc5e96f.m4a"
+   "nacieran": "es/tts/c5553fc5e96f.m4a",
+   "Ella viene a ayudar, porque el bebé va a nacer.": "es/tts/5d1a10526012.m4a",
+   "ayudar": "es/tts/3855c7591a90.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "bebé": "es/tts/6d31c1807ed8.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "va": "es/tts/f3f0df750441.m4a",
+   "viene": "es/tts/3b9751dc0cfc.m4a"
   },
   "fr": {
    "naître": "fr/tts/7e6a9e0f2a17.m4a",
@@ -534,7 +634,15 @@
    "soit né(e)": "fr/tts/ab504d1a83ec.m4a",
    "soyons né(e)s": "fr/tts/bb4c17da5394.m4a",
    "soyez né(e)(s)": "fr/tts/454b587d41e1.m4a",
-   "soient né(e)s": "fr/tts/bea1283b2455.m4a"
+   "soient né(e)s": "fr/tts/bea1283b2455.m4a",
+   "Elle vient aider, car le bébé va naître.": "fr/tts/6ca8244ab62d.m4a",
+   "aider": "fr/tts/75af02d0378a.m4a",
+   "bébé": "fr/tts/02a3dbc10ad1.m4a",
+   "vient": "fr/tts/9fcf83b0d64a.m4a",
+   "car": "fr/tts/f54f191431f7.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "va": "fr/tts/e869473c73e3.m4a"
   }
  }
 }

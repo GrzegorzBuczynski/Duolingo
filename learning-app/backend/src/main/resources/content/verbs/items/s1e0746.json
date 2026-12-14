@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dostałem / dostałam (wcześniej)",
-    "dostałeś / dostałaś (wcześniej)",
-    "dostał / dostała (wcześniej)",
-    "dostaliśmy / dostałyśmy (wcześniej)",
-    "dostaliście / dostałyście (wcześniej)",
-    "dostali / dostały (wcześniej)"
+    "dostałem / dostałam",
+    "dostałeś / dostałaś",
+    "dostał / dostała",
+    "dostaliśmy / dostałyśmy",
+    "dostaliście / dostałyście",
+    "dostali / dostały"
    ],
    "LIT": [
     "dostałem / dostałam",
@@ -42,12 +42,12 @@
     "dostali / dostały"
    ],
    "PERF": [
-    "dostałem / dostałam (już)",
-    "dostałeś / dostałaś (już)",
-    "dostał / dostała (już)",
-    "dostaliśmy / dostałyśmy (już)",
-    "dostaliście / dostałyście (już)",
-    "dostali / dostały (już)"
+    "dostałem / dostałam",
+    "dostałeś / dostałaś",
+    "dostał / dostała",
+    "dostaliśmy / dostałyśmy",
+    "dostaliście / dostałyście",
+    "dostali / dostały"
    ],
    "PRES": [
     "dostaję",
@@ -58,20 +58,20 @@
     "dostają"
    ],
    "CONT": [
-    "dostaję (teraz)",
-    "dostajesz (teraz)",
-    "dostaje (teraz)",
-    "dostajemy (teraz)",
-    "dostajecie (teraz)",
-    "dostają (teraz)"
+    "dostaję",
+    "dostajesz",
+    "dostaje",
+    "dostajemy",
+    "dostajecie",
+    "dostają"
    ],
    "NEAR": [
-    "dostanę (zaraz)",
-    "dostaniesz (zaraz)",
-    "dostanie (zaraz)",
-    "dostaniemy (zaraz)",
-    "dostaniecie (zaraz)",
-    "dostaną (zaraz)"
+    "dostanę",
+    "dostaniesz",
+    "dostanie",
+    "dostaniemy",
+    "dostaniecie",
+    "dostaną"
    ],
    "FUT": [
     "dostanę",
@@ -90,12 +90,12 @@
     "dostaliby / dostałyby"
    ],
    "COND2": [
-    "dostałbym / dostałabym (wtedy)",
-    "dostałbyś / dostałabyś (wtedy)",
-    "dostałby / dostałaby (wtedy)",
-    "dostalibyśmy / dostałybyśmy (wtedy)",
-    "dostalibyście / dostałybyście (wtedy)",
-    "dostaliby / dostałyby (wtedy)"
+    "dostałbym / dostałabym",
+    "dostałbyś / dostałabyś",
+    "dostałby / dostałaby",
+    "dostalibyśmy / dostałybyśmy",
+    "dostalibyście / dostałybyście",
+    "dostaliby / dostałyby"
    ],
    "SUBJ": [
     "żebym dostał / dostała",
@@ -106,12 +106,12 @@
     "żeby dostali / dostały"
    ],
    "SUBJ2": [
-    "żebym dostał / dostała (wtedy)",
-    "żebyś dostał / dostała (wtedy)",
-    "żeby dostał / dostała (wtedy)",
-    "żebyśmy dostali / dostały (wtedy)",
-    "żebyście dostali / dostały (wtedy)",
-    "żeby dostali / dostały (wtedy)"
+    "żebym dostał / dostała",
+    "żebyś dostał / dostała",
+    "żeby dostał / dostała",
+    "żebyśmy dostali / dostały",
+    "żebyście dostali / dostały",
+    "żeby dostali / dostały"
    ]
   },
   "en": {
@@ -410,16 +410,894 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "Olivier had just received a promotion, but his life seemed too calm.",
+     "pl": "Olivier właśnie dostał awans, ale życie wydawało mu się zbyt spokojne.",
+     "es": "Olivier acababa de recibir un ascenso, pero su vida le parecía demasiado tranquila.",
+     "fr": "Olivier venait de recevoir une promotion, mais sa vie lui semblait trop calme."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "In autumn Felix received a bag of new seeds from Tom.",
+     "pl": "Jesienią Felix dostał od Toma woreczek nowych nasion.",
+     "es": "En otoño Felix recibió de Tom una bolsa de semillas nuevas.",
+     "fr": "En automne, Felix a reçu un sac de nouvelles graines de Tom."
+    },
+    {
+     "en": "One day she received a package with a classic sweater.",
+     "pl": "Pewnego dnia otrzymała paczkę z klasycznym swetrem.",
+     "es": "Un día recibió un paquete con un jersey clásico.",
+     "fr": "Un jour, elle a reçu un paquet avec un pull classique."
+    },
+    {
+     "en": "His ankle started to swell, so he received a tight bandage.",
+     "pl": "Jego kostka zaczęła puchnąć, więc dostał ciasny bandaż.",
+     "es": "Su tobillo empezó a hincharse, así que le pusieron una venda apretada.",
+     "fr": "Sa cheville a commencé à enfler, alors il a reçu un bandage serré."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "One morning, Diane receives a text message from an unknown number.",
+     "pl": "Pewnego ranka Diane dostaje SMS-a z nieznanego numeru.",
+     "es": "Una mañana, Diane recibe un mensaje de texto de un número desconocido.",
+     "fr": "Un matin, Diane reçoit un SMS d'un numéro inconnu."
+    }
+   ],
+   "FUT": [
+    {
+     "en": "The winner will receive a contract and a significant salary.",
+     "pl": "Zwycięzca otrzyma kontrakt i znaczącą pensję.",
+     "es": "El ganador recibirá un contrato y un salario significativo.",
+     "fr": "Le gagnant recevra un contrat et un salaire important."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Como buena casera, recibía a sus huéspedes con una taza de sidra caliente.",
+     "pl": "Jako gospodyni witała swoich gości filiżanką gorącego cydru.",
+     "fr": "En tant que propriétaire, elle accueillait ses hôtes avec une tasse de cidre chaud."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Un día recibió un paquete con un jersey clásico.",
+     "pl": "Pewnego dnia otrzymała paczkę z klasycznym swetrem.",
+     "fr": "Un jour, elle a reçu un paquet avec un pull classique."
+    },
+    {
+     "es": "Su anfitrión, un señor mayor, los recibió junto al lago.",
+     "pl": "Ich gospodarz, starszy mężczyzna, powitał ich nad jeziorem.",
+     "fr": "Leur hôte, un vieil homme, les a accueillis près du lac."
+    },
+    {
+     "es": "En otoño Felix recibió de Tom una bolsa de semillas nuevas.",
+     "pl": "Jesienią Felix dostał od Toma woreczek nowych nasion.",
+     "fr": "En automne, Felix a reçu un sac de nouvelles graines de Tom."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Ella recibe un regalo grande con un lazo rojo.",
+     "pl": "Dostaje duży prezent z czerwoną kokardą.",
+     "fr": "Elle reçoit un grand cadeau avec un nœud rouge."
+    },
+    {
+     "es": "Cada mes los estudiantes reciben un papel nuevo.",
+     "pl": "Każdego miesiąca studenci dostają nową rolę.",
+     "fr": "Chaque mois, les étudiants reçoivent un nouveau rôle."
+    },
+    {
+     "es": "Una mañana, Diane recibe un mensaje de texto de un número desconocido.",
+     "pl": "Pewnego ranka Diane dostaje SMS-a z nieznanego numeru.",
+     "fr": "Un matin, Diane reçoit un SMS d'un numéro inconnu."
+    }
+   ],
+   "COND": [
+    {
+     "es": "Quien dañara un árbol así recibiría un castigo legal muy serio.",
+     "pl": "Każdy, kto uszkodziłby takie drzewo, poniósłby poważną karę prawną.",
+     "fr": "Quiconque endommagerait un tel arbre ferait face à une sanction légale très grave."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Un jour, Victor reçut un compliment étrange signé du nom de cet écrivain.",
+     "pl": "Pewnego dnia Victor otrzymał dziwny komplement podpisany nazwiskiem tego pisarza.",
+     "es": "Un día, Victor recibió un cumplido extraño firmado con el nombre de ese escritor."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Un jour, elle a reçu un paquet avec un pull classique.",
+     "pl": "Pewnego dnia otrzymała paczkę z klasycznym swetrem.",
+     "es": "Un día recibió un paquete con un jersey clásico."
+    },
+    {
+     "fr": "En automne, Felix a reçu un sac de nouvelles graines de Tom.",
+     "pl": "Jesienią Felix dostał od Toma woreczek nowych nasion.",
+     "es": "En otoño Felix recibió de Tom una bolsa de semillas nuevas."
+    },
+    {
+     "fr": "Enfant, elle a reçu du Père Noël une petite planche de surf.",
+     "pl": "Kiedy była dzieckiem, Święty Mikołaj przyniósł jej małą deskę surfingową.",
+     "es": "Cuando era niña, Papá Noel le trajo una pequeña tabla de surf."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle reçoit un grand cadeau avec un nœud rouge.",
+     "pl": "Dostaje duży prezent z czerwoną kokardą.",
+     "es": "Ella recibe un regalo grande con un lazo rojo."
+    },
+    {
+     "fr": "Un matin, Diane reçoit un SMS d'un numéro inconnu.",
+     "pl": "Pewnego ranka Diane dostaje SMS-a z nieznanego numeru.",
+     "es": "Una mañana, Diane recibe un mensaje de texto de un número desconocido."
+    },
+    {
+     "fr": "La docteure reçoit beaucoup de patients chaque jour.",
+     "pl": "Lekarka codziennie przyjmuje wielu pacjentów.",
+     "es": "La doctora atiende a muchos pacientes cada día."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Le gagnant recevra un contrat et un salaire important.",
+     "pl": "Zwycięzca otrzyma kontrakt i wysoką pensję.",
+     "es": "El ganador recibirá un contrato y un salario significativo."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "ankle": {
+    "pl": "kostka",
+    "es": "tobillo",
+    "fr": "cheville"
+   },
+   "autumn": {
+    "pl": "jesień",
+    "es": "otoño",
+    "fr": "automne"
+   },
+   "bag": {
+    "pl": "torba",
+    "es": "bolsa",
+    "fr": "sac"
+   },
+   "bandage": {
+    "pl": "bandaż",
+    "es": "venda",
+    "fr": "bandage"
+   },
+   "but": {
+    "pl": "ale",
+    "es": "pero",
+    "fr": "mais"
+   },
+   "calm": {
+    "pl": "spokojny",
+    "es": "tranquilo",
+    "fr": "calme"
+   },
+   "classic": {
+    "pl": "klasyczny",
+    "es": "clásico",
+    "fr": "classique"
+   },
+   "contract": {
+    "pl": "umowa",
+    "es": "contrato",
+    "fr": "contrat"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "diane": {
+    "pl": "Diane (imię)",
+    "es": "Diane (nombre)",
+    "fr": "Diane (prénom)"
+   },
+   "felix": {
+    "pl": "Felix (imię)",
+    "es": "Felix (nombre)",
+    "fr": "Felix (prénom)"
+   },
+   "from": {
+    "pl": "z",
+    "es": "de",
+    "fr": "de"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "just": {
+    "pl": "właśnie",
+    "es": "simplemente",
+    "fr": "simplement"
+   },
+   "life": {
+    "pl": "życie",
+    "es": "vida",
+    "fr": "vie"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje",
+    "fr": "message"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "new": {
+    "pl": "nowy",
+    "es": "nuevo",
+    "fr": "nouveau"
+   },
+   "number": {
+    "pl": "numer",
+    "es": "número",
+    "fr": "numéro"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "olivier": {
+    "pl": "Olivier (imię)",
+    "es": "Olivier (nombre)",
+    "fr": "Olivier (prénom)"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "package": {
+    "pl": "paczkę",
+    "es": "paquete",
+    "fr": "paquet"
+   },
+   "promotion": {
+    "pl": "awans",
+    "es": "ascenso",
+    "fr": "promotion"
+   },
+   "receive": {
+    "pl": "dostać",
+    "es": "recibir",
+    "fr": "recevoir"
+   },
+   "received": {
+    "pl": "otrzymał",
+    "es": "recibió",
+    "fr": "a reçu"
+   },
+   "receives": {
+    "pl": "receive – dostaje",
+    "es": "receive – recibe",
+    "fr": "receive – reçoit"
+   },
+   "salary": {
+    "pl": "pensja",
+    "es": "sueldo",
+    "fr": "salaire"
+   },
+   "seeds": {
+    "pl": "nasiona",
+    "es": "las semillas",
+    "fr": "graines"
+   },
+   "seemed": {
+    "pl": "wydawało się",
+    "es": "parecía",
+    "fr": "semblait"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "significant": {
+    "pl": "znacząca",
+    "es": "significativo",
+    "fr": "significatif"
+   },
+   "so": {
+    "pl": "więc",
+    "es": "así que",
+    "fr": "alors"
+   },
+   "started": {
+    "pl": "zaczęła",
+    "es": "empezó",
+    "fr": "a commencé"
+   },
+   "sweater": {
+    "pl": "sweter",
+    "es": "el jersey",
+    "fr": "un pull"
+   },
+   "swell": {
+    "pl": "puchnąć",
+    "es": "hincharse",
+    "fr": "enfler"
+   },
+   "text": {
+    "pl": "tekst",
+    "es": "texto",
+    "fr": "texte"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "tight": {
+    "pl": "ciasna",
+    "es": "ajustada",
+    "fr": "serré"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)",
+    "fr": "Tom (prénom)"
+   },
+   "too": {
+    "pl": "zbyt",
+    "es": "demasiado",
+    "fr": "trop"
+   },
+   "unknown": {
+    "pl": "nieznana",
+    "es": "desconocido",
+    "fr": "inconnu"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "winner": {
+    "pl": "zwycięzca",
+    "es": "vencedor",
+    "fr": "vainqueur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "anfitrión": {
+    "pl": "gospodarz",
+    "fr": "hôte"
+   },
+   "así": {
+    "pl": "tak",
+    "fr": "ainsi"
+   },
+   "bolsa": {
+    "pl": "torba",
+    "fr": "sac"
+   },
+   "buena": {
+    "pl": "dobra",
+    "fr": "bonne"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "caliente": {
+    "pl": "gorący",
+    "fr": "chaud"
+   },
+   "casera": {
+    "pl": "gospodyni (wynajmująca pokoje)",
+    "fr": "propriétaire (de chambres d'hôtes)"
+   },
+   "castigo": {
+    "pl": "kara",
+    "fr": "châtiment"
+   },
+   "clásico": {
+    "pl": "klasyczny",
+    "fr": "classique"
+   },
+   "como": {
+    "pl": "jak",
+    "fr": "comme"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "dañara": {
+    "pl": "uszkodziłby (dañar)",
+    "fr": "endommagerait (dañar)"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "desconocido": {
+    "pl": "nieznajomy",
+    "fr": "inconnu"
+   },
+   "diane": {
+    "pl": "Diane (imię)",
+    "fr": "Diane (nombre)"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "estudiantes": {
+    "pl": "studenci",
+    "fr": "étudiants"
+   },
+   "felix": {
+    "pl": "Felix (imię)",
+    "fr": "Felix (prénom)"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "huéspedes": {
+    "pl": "goście",
+    "fr": "hôtes, invités"
+   },
+   "jersey": {
+    "pl": "sweter",
+    "fr": "pull"
+   },
+   "junto": {
+    "pl": "obok (junto a)",
+    "fr": "à côté (junto a)"
+   },
+   "lago": {
+    "pl": "jezioro",
+    "fr": "lac"
+   },
+   "lazo": {
+    "pl": "kokarda",
+    "fr": "nœud (ruban)"
+   },
+   "legal": {
+    "pl": "legalny",
+    "fr": "légale"
+   },
+   "los": {
+    "pl": "rodzajnik męski l.mn.",
+    "fr": "article masculin pluriel"
+   },
+   "mayor": {
+    "pl": "starszy",
+    "fr": "plus grande"
+   },
+   "mañana": {
+    "pl": "rano",
+    "fr": "matin"
+   },
+   "mensaje": {
+    "pl": "wiadomość",
+    "fr": "message"
+   },
+   "mes": {
+    "pl": "miesiąc",
+    "fr": "mois"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "nuevas": {
+    "pl": "nowe",
+    "fr": "nouvelles"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau"
+   },
+   "número": {
+    "pl": "numer",
+    "fr": "numéro"
+   },
+   "otoño": {
+    "pl": "jesień",
+    "fr": "automne"
+   },
+   "papel": {
+    "pl": "papier",
+    "fr": "papier"
+   },
+   "paquete": {
+    "pl": "paczka",
+    "fr": "paquet"
+   },
+   "quien": {
+    "pl": "który",
+    "fr": "qui"
+   },
+   "recibe": {
+    "pl": "dostaje",
+    "fr": "reçoit"
+   },
+   "reciben": {
+    "pl": "dostają",
+    "fr": "reçoivent"
+   },
+   "recibiría": {
+    "pl": "dostałby, otrzymałby",
+    "fr": "il recevrait (conditionnel)"
+   },
+   "recibió": {
+    "pl": "otrzymał",
+    "fr": "a reçu"
+   },
+   "recibía": {
+    "pl": "witała, przyjmowała",
+    "fr": "recevait"
+   },
+   "regalo": {
+    "pl": "prezent",
+    "fr": "cadeau"
+   },
+   "rojo": {
+    "pl": "czerwony",
+    "fr": "rouge"
+   },
+   "semillas": {
+    "pl": "nasiona",
+    "fr": "graines"
+   },
+   "serio": {
+    "pl": "poważny",
+    "fr": "sérieux"
+   },
+   "señor": {
+    "pl": "pan",
+    "fr": "monsieur"
+   },
+   "sidra": {
+    "pl": "cydr",
+    "fr": "cidre"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "taza": {
+    "pl": "filiżanka",
+    "fr": "tasse"
+   },
+   "texto": {
+    "pl": "tekst",
+    "fr": "texte"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "árbol": {
+    "pl": "drzewo",
+    "fr": "arbre"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "automne": {
+    "pl": "jesień",
+    "es": "el otoño"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "beaucoup": {
+    "pl": "dużo",
+    "es": "mucho"
+   },
+   "cadeau": {
+    "pl": "prezent",
+    "es": "regalo"
+   },
+   "cet": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "classique": {
+    "pl": "klasyczna",
+    "es": "clásica"
+   },
+   "compliment": {
+    "pl": "komplement",
+    "es": "cumplido"
+   },
+   "contrat": {
+    "pl": "umowa",
+    "es": "contrato"
+   },
+   "d'un": {
+    "pl": "jakiegoś (de + un)",
+    "es": "de un (de + un)"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "diane": {
+    "pl": "Diane (imię)",
+    "es": "Diane (nombre)"
+   },
+   "docteure": {
+    "pl": "lekarka",
+    "es": "médica"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "enfant": {
+    "pl": "dziecko",
+    "es": "niño"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "felix": {
+    "pl": "Felix (imię)",
+    "es": "Felix (nombre)"
+   },
+   "gagnant": {
+    "pl": "zwycięzca",
+    "es": "ganador"
+   },
+   "graines": {
+    "pl": "nasiona",
+    "es": "las semillas"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "inconnu": {
+    "pl": "nieznajomy",
+    "es": "desconocido"
+   },
+   "jour": {
+    "pl": "dzień",
+    "es": "día"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "nom": {
+    "pl": "imię",
+    "es": "nombre"
+   },
+   "nouvelles": {
+    "pl": "nowe",
+    "es": "nuevas"
+   },
+   "noël": {
+    "pl": "Boże Narodzenie",
+    "es": "Navidad"
+   },
+   "numéro": {
+    "pl": "numer",
+    "es": "número"
+   },
+   "nœud": {
+    "pl": "kokarda",
+    "es": "lazo"
+   },
+   "paquet": {
+    "pl": "paczka",
+    "es": "paquete"
+   },
+   "patients": {
+    "pl": "pacjentów",
+    "es": "pacientes"
+   },
+   "petite": {
+    "pl": "mała",
+    "es": "pequeña"
+   },
+   "planche": {
+    "pl": "deska",
+    "es": "tabla"
+   },
+   "pull": {
+    "pl": "sweter",
+    "es": "suéter"
+   },
+   "père": {
+    "pl": "ojciec",
+    "es": "padre"
+   },
+   "recevra": {
+    "pl": "otrzyma",
+    "es": "recibirá"
+   },
+   "reçoit": {
+    "pl": "przyjmuje",
+    "es": "recibe"
+   },
+   "reçu": {
+    "pl": "otrzymał",
+    "es": "recibido"
+   },
+   "reçut": {
+    "pl": "otrzymał",
+    "es": "recibió"
+   },
+   "rouge": {
+    "pl": "czerwony",
+    "es": "rojo"
+   },
+   "sac": {
+    "pl": "torba",
+    "es": "bolsa"
+   },
+   "salaire": {
+    "pl": "pensja",
+    "es": "sueldo"
+   },
+   "signé": {
+    "pl": "podpisany",
+    "es": "firmado"
+   },
+   "sms": {
+    "pl": "SMS (wiadomość)",
+    "es": "SMS (mensaje)"
+   },
+   "surf": {
+    "pl": "surfing",
+    "es": "surf"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "victor": {
+    "pl": "Victor (imię)",
+    "es": "Victor (nombre)"
+   },
+   "écrivain": {
+    "pl": "pisarz",
+    "es": "escritor"
+   },
+   "étrange": {
+    "pl": "dziwny",
+    "es": "extraño"
+   }
+  }
  },
  "audio": {
   "en": {
    "to receive": "en/tts/70a29aff04a8.m4a",
    "had received": "en/tts/c351712672dc.m4a",
-   "received": "en/tts/8e4d2001ffb5.m4a",
    "have received": "en/tts/002fb5271f1a.m4a",
    "has received": "en/tts/11f68a6e4bd4.m4a",
    "receive": "en/tts/9943da9e61a1.m4a",
@@ -434,7 +1312,63 @@
    "were receiving": "en/tts/88e171e92792.m4a",
    "am receiving": "en/tts/e7b7e3cc5105.m4a",
    "are receiving": "en/tts/debc577f8245.m4a",
-   "is receiving": "en/tts/7b1f2f438dc4.m4a"
+   "is receiving": "en/tts/7b1f2f438dc4.m4a",
+   "In autumn Felix received a bag of new seeds from Tom.": "en/tts/ec8987980bfa.m4a",
+   "One day she received a package with a classic sweater.": "en/tts/20ac7e1ff900.m4a",
+   "His ankle started to swell, so he received a tight bandage.": "en/tts/9359a0afeb98.m4a",
+   "One morning, Diane receives a text message from an unknown number.": "en/tts/73eabc357a44.m4a",
+   "The winner will receive a contract and a significant salary.": "en/tts/c24d93512730.m4a",
+   "bandage": "en/tts/55f76dcccaac.m4a",
+   "classic": "en/tts/86b529bf6f3c.m4a",
+   "contract": "en/tts/e205341a84ea.m4a",
+   "salary": "en/tts/657c576cff67.m4a",
+   "significant": "en/tts/a478da438175.m4a",
+   "sweater": "en/tts/4e445a0fb90c.m4a",
+   "swell": "en/tts/1731a5840c64.m4a",
+   "tight": "en/tts/6d1c8f49e06a.m4a",
+   "unknown": "en/tts/85e05325dde8.m4a",
+   "winner": "en/tts/a35016425a80.m4a",
+   "received": "en/tts/8e4d2001ffb5.m4a",
+   "Olivier had just received a promotion, but his life seemed too calm.": "en/tts/dcdef5138f8a.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "ankle": "en/tts/0c308f53f985.m4a",
+   "autumn": "en/tts/698600b5540a.m4a",
+   "bag": "en/tts/88145ef067d4.m4a",
+   "but": "en/tts/bed05d6a91e6.m4a",
+   "calm": "en/tts/7d827cb2dceb.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "diane": "en/tts/30070234497a.m4a",
+   "felix": "en/tts/54abdfd69ad5.m4a",
+   "from": "en/tts/7495922c08ea.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "just": "en/tts/9ea11cc65032.m4a",
+   "life": "en/tts/123c0e64db9a.m4a",
+   "message": "en/tts/ee5c2d58ea05.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "new": "en/tts/e46a6c60c331.m4a",
+   "number": "en/tts/6e400c8072c6.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "olivier": "en/tts/3e7fd4c70d49.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "package": "en/tts/945061f609a7.m4a",
+   "promotion": "en/tts/b05fa0ae757f.m4a",
+   "seeds": "en/tts/d3103b74b168.m4a",
+   "seemed": "en/tts/f4ccb1e7d5d2.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "so": "en/tts/eea444251607.m4a",
+   "started": "en/tts/b97c192dbdc5.m4a",
+   "text": "en/tts/9e688c3dc6f1.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tom": "en/tts/f671cd79de78.m4a",
+   "too": "en/tts/edec7455b6a1.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "recibir": "es/tts/3a2f2cd5369a.m4a",
@@ -443,7 +1377,6 @@
    "habíamos recibido": "es/tts/7fed31afeb27.m4a",
    "habíais recibido": "es/tts/dbd1411a8956.m4a",
    "habían recibido": "es/tts/0a03521da869.m4a",
-   "recibía": "es/tts/788efc76cb6c.m4a",
    "recibías": "es/tts/9428beb3ef82.m4a",
    "recibíamos": "es/tts/d45d4ad4954e.m4a",
    "recibíais": "es/tts/fa2a57e0e488.m4a",
@@ -462,7 +1395,6 @@
    "han recibido": "es/tts/7281bc7a9980.m4a",
    "recibo": "es/tts/a9723b2edad0.m4a",
    "recibes": "es/tts/6a254c169fec.m4a",
-   "recibe": "es/tts/8842794e4c77.m4a",
    "recibís": "es/tts/7264ba4955c9.m4a",
    "reciben": "es/tts/521d5ad868ad.m4a",
    "estoy recibiendo": "es/tts/ec057243b457.m4a",
@@ -502,7 +1434,73 @@
    "recibieras": "es/tts/6104a1df797d.m4a",
    "recibiéramos": "es/tts/ddb5396f25d7.m4a",
    "recibierais": "es/tts/aa5353c35058.m4a",
-   "recibieran": "es/tts/989cb0a0726d.m4a"
+   "recibieran": "es/tts/989cb0a0726d.m4a",
+   "Como buena casera, recibía a sus huéspedes con una taza de sidra caliente.": "es/tts/82432d8e7ebb.m4a",
+   "Un día recibió un paquete con un jersey clásico.": "es/tts/41ff0b388037.m4a",
+   "Su anfitrión, un señor mayor, los recibió junto al lago.": "es/tts/a4fdaa32dd33.m4a",
+   "En otoño Felix recibió de Tom una bolsa de semillas nuevas.": "es/tts/41d799a168bb.m4a",
+   "Ella recibe un regalo grande con un lazo rojo.": "es/tts/a5e1c1be1e85.m4a",
+   "Cada mes los estudiantes reciben un papel nuevo.": "es/tts/abc6eb776e14.m4a",
+   "Una mañana, Diane recibe un mensaje de texto de un número desconocido.": "es/tts/a15d62257741.m4a",
+   "Quien dañara un árbol así recibiría un castigo legal muy serio.": "es/tts/f42d2fee6c6a.m4a",
+   "anfitrión": "es/tts/52317752f78f.m4a",
+   "casera": "es/tts/77ea90ea58a7.m4a",
+   "castigo": "es/tts/e00ec9d6cf65.m4a",
+   "clásico": "es/tts/79114d13e3ff.m4a",
+   "dañara": "es/tts/a4e811f4d44f.m4a",
+   "huéspedes": "es/tts/01dad2a66ce0.m4a",
+   "lazo": "es/tts/cb82a941c7e3.m4a",
+   "legal": "es/tts/b2ab6af3eaff.m4a",
+   "nuevas": "es/tts/589327468449.m4a",
+   "semillas": "es/tts/9356dfb55b09.m4a",
+   "serio": "es/tts/d5969ef0d620.m4a",
+   "sidra": "es/tts/14ce05c40823.m4a",
+   "recibía": "es/tts/788efc76cb6c.m4a",
+   "recibe": "es/tts/8842794e4c77.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "así": "es/tts/f022a3dbcaf0.m4a",
+   "bolsa": "es/tts/e8acfcae2108.m4a",
+   "buena": "es/tts/c964914c8fa1.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "caliente": "es/tts/f77f334fb865.m4a",
+   "como": "es/tts/04fdf11d8ce6.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "desconocido": "es/tts/6a8bfe317489.m4a",
+   "diane": "es/tts/208bfafc936e.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "estudiantes": "es/tts/b7aaeb861350.m4a",
+   "felix": "es/tts/78ca36d83e13.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "jersey": "es/tts/cbd87696084e.m4a",
+   "junto": "es/tts/91895991dffa.m4a",
+   "lago": "es/tts/369e2955483f.m4a",
+   "los": "es/tts/6ade7ad581fc.m4a",
+   "mayor": "es/tts/6ba63c23d792.m4a",
+   "mañana": "es/tts/fee3dc4affe2.m4a",
+   "mensaje": "es/tts/f5ab6b5c1b74.m4a",
+   "mes": "es/tts/1a17ebc4a349.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "número": "es/tts/940085d567e4.m4a",
+   "otoño": "es/tts/4d5abe8ec33a.m4a",
+   "papel": "es/tts/7f70e3517829.m4a",
+   "paquete": "es/tts/de61192c64e2.m4a",
+   "quien": "es/tts/bf80ceb6e1d0.m4a",
+   "regalo": "es/tts/49e89138cdd9.m4a",
+   "rojo": "es/tts/2789f4a814e6.m4a",
+   "señor": "es/tts/e44d3c9fbd80.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "taza": "es/tts/2b539fd0b14b.m4a",
+   "texto": "es/tts/ed26635b054e.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "árbol": "es/tts/ccfc18778a67.m4a"
   },
   "fr": {
    "recevoir": "fr/tts/8a4a2182e493.m4a",
@@ -567,7 +1565,68 @@
    "ait reçu": "fr/tts/55e1db8c459e.m4a",
    "ayons reçu": "fr/tts/623b0ef258a8.m4a",
    "ayez reçu": "fr/tts/6b0a837767fd.m4a",
-   "aient reçu": "fr/tts/9fa1a9c41ca0.m4a"
+   "aient reçu": "fr/tts/9fa1a9c41ca0.m4a",
+   "Un jour, Victor reçut un compliment étrange signé du nom de cet écrivain.": "fr/tts/e6af7ca82f18.m4a",
+   "Un jour, elle a reçu un paquet avec un pull classique.": "fr/tts/ac1079507db5.m4a",
+   "En automne, Felix a reçu un sac de nouvelles graines de Tom.": "fr/tts/ce4427904fe7.m4a",
+   "Enfant, elle a reçu du Père Noël une petite planche de surf.": "fr/tts/3b98a12ca319.m4a",
+   "Elle reçoit un grand cadeau avec un nœud rouge.": "fr/tts/8bdb13b72c10.m4a",
+   "Un matin, Diane reçoit un SMS d'un numéro inconnu.": "fr/tts/19c47b872dc8.m4a",
+   "La docteure reçoit beaucoup de patients chaque jour.": "fr/tts/cfdeae5bd35a.m4a",
+   "Le gagnant recevra un contrat et un salaire important.": "fr/tts/131b8ab398b1.m4a",
+   "diane": "fr/tts/d0a5cc5e9d5d.m4a",
+   "docteure": "fr/tts/9695d44bbbf4.m4a",
+   "gagnant": "fr/tts/a49ef45165d5.m4a",
+   "graines": "fr/tts/79d95532dc90.m4a",
+   "nœud": "fr/tts/7b108d432401.m4a",
+   "paquet": "fr/tts/5e28201e813a.m4a",
+   "patients": "fr/tts/e655cce3d038.m4a",
+   "planche": "fr/tts/39a680899710.m4a",
+   "reçu": "fr/tts/371ddd98a654.m4a",
+   "salaire": "fr/tts/2a2b14e6c463.m4a",
+   "sms": "fr/tts/fe66092db16f.m4a",
+   "surf": "fr/tts/7fe3a783e7f1.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "automne": "fr/tts/09cb56563030.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "beaucoup": "fr/tts/412b59b3bfae.m4a",
+   "cadeau": "fr/tts/79b912fd0b31.m4a",
+   "cet": "fr/tts/9facd7f54732.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "classique": "fr/tts/d93751f7cbf2.m4a",
+   "compliment": "fr/tts/dc8a2b6c224c.m4a",
+   "contrat": "fr/tts/db40b359e9b3.m4a",
+   "d'un": "fr/tts/b1802abc2106.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfant": "fr/tts/a76a867b82f4.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "felix": "fr/tts/6a1cca1649bd.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "inconnu": "fr/tts/add2ca9e6dff.m4a",
+   "jour": "fr/tts/0b7ef1cc8a0a.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "nom": "fr/tts/1c7f2dce7aac.m4a",
+   "nouvelles": "fr/tts/f40227ad9028.m4a",
+   "noël": "fr/tts/8dc628f62789.m4a",
+   "numéro": "fr/tts/62bac60c9743.m4a",
+   "petite": "fr/tts/c836caffb5a4.m4a",
+   "pull": "fr/tts/5bda8766af99.m4a",
+   "père": "fr/tts/52e0ba7aef8b.m4a",
+   "rouge": "fr/tts/b1ff82ea43f8.m4a",
+   "sac": "fr/tts/160ca6c4fbc9.m4a",
+   "signé": "fr/tts/5c4d7f0ab711.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "victor": "fr/tts/f36a39899bba.m4a",
+   "écrivain": "fr/tts/9ea79903dc73.m4a",
+   "étrange": "fr/tts/27b06314e861.m4a"
   }
  }
 }

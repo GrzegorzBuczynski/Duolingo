@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "skończyłem / skończyłam (wcześniej)",
-    "skończyłeś / skończyłaś (wcześniej)",
-    "skończył / skończyła (wcześniej)",
-    "skończyliśmy / skończyłyśmy (wcześniej)",
-    "skończyliście / skończyłyście (wcześniej)",
-    "skończyli / skończyły (wcześniej)"
+    "skończyłem / skończyłam",
+    "skończyłeś / skończyłaś",
+    "skończył / skończyła",
+    "skończyliśmy / skończyłyśmy",
+    "skończyliście / skończyłyście",
+    "skończyli / skończyły"
    ],
    "LIT": [
     "skończyłem / skończyłam",
@@ -42,12 +42,12 @@
     "skończyli / skończyły"
    ],
    "PERF": [
-    "skończyłem / skończyłam (już)",
-    "skończyłeś / skończyłaś (już)",
-    "skończył / skończyła (już)",
-    "skończyliśmy / skończyłyśmy (już)",
-    "skończyliście / skończyłyście (już)",
-    "skończyli / skończyły (już)"
+    "skończyłem / skończyłam",
+    "skończyłeś / skończyłaś",
+    "skończył / skończyła",
+    "skończyliśmy / skończyłyśmy",
+    "skończyliście / skończyłyście",
+    "skończyli / skończyły"
    ],
    "PRES": [
     "kończę",
@@ -58,20 +58,20 @@
     "kończą"
    ],
    "CONT": [
-    "kończę (teraz)",
-    "kończysz (teraz)",
-    "kończy (teraz)",
-    "kończymy (teraz)",
-    "kończycie (teraz)",
-    "kończą (teraz)"
+    "kończę",
+    "kończysz",
+    "kończy",
+    "kończymy",
+    "kończycie",
+    "kończą"
    ],
    "NEAR": [
-    "skończę (zaraz)",
-    "skończysz (zaraz)",
-    "skończy (zaraz)",
-    "skończymy (zaraz)",
-    "skończycie (zaraz)",
-    "skończą (zaraz)"
+    "skończę",
+    "skończysz",
+    "skończy",
+    "skończymy",
+    "skończycie",
+    "skończą"
    ],
    "FUT": [
     "skończę",
@@ -90,12 +90,12 @@
     "skończyliby / skończyłyby"
    ],
    "COND2": [
-    "skończyłbym / skończyłabym (wtedy)",
-    "skończyłbyś / skończyłabyś (wtedy)",
-    "skończyłby / skończyłaby (wtedy)",
-    "skończylibyśmy / skończyłybyśmy (wtedy)",
-    "skończylibyście / skończyłybyście (wtedy)",
-    "skończyliby / skończyłyby (wtedy)"
+    "skończyłbym / skończyłabym",
+    "skończyłbyś / skończyłabyś",
+    "skończyłby / skończyłaby",
+    "skończylibyśmy / skończyłybyśmy",
+    "skończylibyście / skończyłybyście",
+    "skończyliby / skończyłyby"
    ],
    "SUBJ": [
     "żebym skończył / skończyła",
@@ -106,12 +106,12 @@
     "żeby skończyli / skończyły"
    ],
    "SUBJ2": [
-    "żebym skończył / skończyła (wtedy)",
-    "żebyś skończył / skończyła (wtedy)",
-    "żeby skończył / skończyła (wtedy)",
-    "żebyśmy skończyli / skończyły (wtedy)",
-    "żebyście skończyli / skończyły (wtedy)",
-    "żeby skończyli / skończyły (wtedy)"
+    "żebym skończył / skończyła",
+    "żebyś skończył / skończyła",
+    "żeby skończył / skończyła",
+    "żebyśmy skończyli / skończyły",
+    "żebyście skończyli / skończyły",
+    "żeby skończyli / skończyły"
    ]
   },
   "en": {
@@ -410,10 +410,680 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He finished the race and that moment was marvellous.",
+     "pl": "Ukończył bieg i ten moment był wspaniały.",
+     "es": "Terminó la carrera y ese momento fue maravilloso.",
+     "fr": "Il a fini la course et ce moment était merveilleux."
+    },
+    {
+     "en": "With that information, Tomás finished his theory in a fortnight.",
+     "pl": "Z tą informacją Tomás skończył swoją teorię w ciągu dwóch tygodni.",
+     "es": "Con esa información, Tomás terminó su teoría en dos semanas.",
+     "fr": "Avec cette information, Tomás a terminé sa théorie en quinze jours."
+    },
+    {
+     "en": "Thanks to that mutual respect, the team finished the work a day early.",
+     "pl": "Dzięki temu wzajemnemu szacunkowi zespół skończył pracę dzień wcześniej.",
+     "es": "Gracias a ese respeto mutuo, el equipo terminó el trabajo un día antes.",
+     "fr": "L'équipe a terminé le travail un jour plus tôt, entièrement grâce à ce respect mutuel."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "It is one o'clock when he finishes.",
+     "pl": "Jest pierwsza, kiedy kończy.",
+     "es": "Es la una cuando él termina.",
+     "fr": "Il est une heure quand il finit."
+    },
+    {
+     "en": "Sofía finishes her bath and takes the towel.",
+     "pl": "Sofía kończy kąpiel i bierze ręcznik.",
+     "es": "Sofía termina su baño y toma la toalla.",
+     "fr": "Sofía finit son bain et prend la serviette."
+    }
+   ],
+   "COND": [
+    {
+     "en": "If we all worked in shifts, she explained, we would finish on time.",
+     "pl": "Jeśli wszyscy będziemy pracować na zmiany – wyjaśniała – zdążymy na czas.",
+     "es": "Si todos trabajábamos en turnos, explicaba ella, llegaríamos a tiempo.",
+     "fr": "Si nous travaillions tous par équipes, expliquait-elle, nous arriverions à temps."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Terminó la carrera y ese momento fue maravilloso.",
+     "pl": "Ukończył bieg i ten moment był wspaniały.",
+     "fr": "Il a fini la course et ce moment était merveilleux."
+    },
+    {
+     "es": "Después, la abuela y Nina terminaron el postre juntas.",
+     "pl": "Potem babcia i Nina razem dokończyły deser.",
+     "fr": "Ensuite, Mamie et Nina ont fini le dessert ensemble."
+    },
+    {
+     "es": "Cuando terminó la sinfonía, el pato ya no estaba en la cocina.",
+     "pl": "Kiedy symfonia się skończyła, kaczki nie było już w kuchni.",
+     "fr": "Quand la symphonie s'est terminée, le canard n'était plus sur la cuisinière."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Es la una cuando él termina.",
+     "pl": "Jest pierwsza, kiedy kończy.",
+     "fr": "Il est une heure quand il finit."
+    },
+    {
+     "es": "Sofía termina su baño y toma la toalla.",
+     "pl": "Sofía kończy kąpiel i bierze ręcznik.",
+     "fr": "Sofía finit son bain et prend la serviette."
+    }
+   ],
+   "COND2": [
+    {
+     "es": "Si Dani no hubiera encontrado el boxeo, quizás habría terminado muy mal.",
+     "pl": "Gdyby Dani nie znalazł boksu, skończyłoby się z nim bardzo źle.",
+     "fr": "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Ensuite, Mamie et Nina ont fini le dessert ensemble.",
+     "pl": "Potem babcia i Nina razem dokończyły deser.",
+     "es": "Después, la abuela y Nina terminaron el postre juntas."
+    },
+    {
+     "fr": "Ensemble, ils ont fini les sculptures et les ont exposées près du canal.",
+     "pl": "Razem dokończyli rzeźby i wystawili je przy kanale.",
+     "es": "Juntos terminaron las esculturas y las expusieron junto al canal."
+    }
+   ],
+   "COND": [
+    {
+     "fr": "Si personne ne faisait rien, tous ces déchets finiraient dans la mer.",
+     "pl": "Gdyby nikt nic nie robił, wszystkie te odpadki skończyłyby w morzu.",
+     "es": "Si nadie hacía nada, todos esos residuos acabarían en el mar."
+    }
+   ],
+   "COND2": [
+    {
+     "fr": "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini.",
+     "pl": "Gdyby Dani nie znalazł boksu, skończyłoby się z nim bardzo źle.",
+     "es": "Si Dani no hubiera encontrado el boxeo, quizás habría terminado muy mal."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "all": {
+    "pl": "wszystkie",
+    "es": "todos",
+    "fr": "tous"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "bath": {
+    "pl": "kąpiel",
+    "es": "baño",
+    "fr": "bain"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "early": {
+    "pl": "wcześnie",
+    "es": "temprano",
+    "fr": "tôt"
+   },
+   "explained": {
+    "pl": "wyjaśnił",
+    "es": "explicó",
+    "fr": "a expliqué"
+   },
+   "finish": {
+    "pl": "skończyć",
+    "es": "terminar",
+    "fr": "finir"
+   },
+   "finished": {
+    "pl": "dokończyli",
+    "es": "terminado",
+    "fr": "terminé"
+   },
+   "finishes": {
+    "pl": "kończy",
+    "es": "termina",
+    "fr": "termine, finit"
+   },
+   "fortnight": {
+    "pl": "dwa tygodnie",
+    "es": "dos semanas (quincena)",
+    "fr": "quinze jours (deux semaines)"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "information": {
+    "pl": "informacji",
+    "es": "información",
+    "fr": "informations"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "marvellous": {
+    "pl": "wspaniały",
+    "es": "maravilloso",
+    "fr": "merveilleux"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento",
+    "fr": "moment"
+   },
+   "mutual": {
+    "pl": "wzajemna",
+    "es": "mutuo",
+    "fr": "mutuel"
+   },
+   "o'clock": {
+    "pl": "godzina",
+    "es": "en punto (la hora)",
+    "fr": "heures"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "race": {
+    "pl": "wyścig",
+    "es": "carrera",
+    "fr": "course"
+   },
+   "respect": {
+    "pl": "szacunek",
+    "es": "respeto",
+    "fr": "respect"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "shifts": {
+    "pl": "zmiany (w pracy)",
+    "es": "turnos (de trabajo)",
+    "fr": "postes (au travail)"
+   },
+   "sofía": {
+    "pl": "Sofía (imię)",
+    "es": "Sofía (nombre)",
+    "fr": "Sofía (prénom)"
+   },
+   "takes": {
+    "pl": "bierze",
+    "es": "toma",
+    "fr": "prend"
+   },
+   "team": {
+    "pl": "zespół",
+    "es": "equipo",
+    "fr": "équipe"
+   },
+   "thanks": {
+    "pl": "dziękuje",
+    "es": "agradece",
+    "fr": "remercie"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "theory": {
+    "pl": "teoria",
+    "es": "teoría",
+    "fr": "théorie"
+   },
+   "time": {
+    "pl": "czas",
+    "es": "tiempo",
+    "fr": "temps"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tomás": {
+    "pl": "Tomás (imię)",
+    "es": "Tomás (nombre)",
+    "fr": "Tomás (prénom)"
+   },
+   "towel": {
+    "pl": "ręcznik",
+    "es": "toalla",
+    "fr": "serviette"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "work": {
+    "pl": "praca",
+    "es": "trabajo",
+    "fr": "travail"
+   },
+   "worked": {
+    "pl": "pracował",
+    "es": "trabajaba",
+    "fr": "travaillait"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   }
+  },
+  "es": {
+   "abuela": {
+    "pl": "babcia",
+    "fr": "grand-mère"
+   },
+   "baño": {
+    "pl": "łazienka",
+    "fr": "salle de bains"
+   },
+   "boxeo": {
+    "pl": "boks",
+    "fr": "boxe"
+   },
+   "carrera": {
+    "pl": "wyścig",
+    "fr": "course"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "dani": {
+    "pl": "Dani (imię)",
+    "fr": "Dani (nombre)"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "encontrado": {
+    "pl": "znalazła",
+    "fr": "trouvé"
+   },
+   "es": {
+    "pl": "jest",
+    "fr": "est"
+   },
+   "ese": {
+    "pl": "ten",
+    "fr": "ce"
+   },
+   "estaba": {
+    "pl": "była",
+    "fr": "était"
+   },
+   "fue": {
+    "pl": "był",
+    "fr": "fut"
+   },
+   "habría": {
+    "pl": "by (tryb warunkowy)",
+    "fr": "aurait (conditionnel)"
+   },
+   "hubiera": {
+    "pl": "by (tryb łączący)",
+    "fr": "auxiliaire (subjonctif plus-que-parfait)"
+   },
+   "juntas": {
+    "pl": "razem (obie)",
+    "fr": "ensemble"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "mal": {
+    "pl": "źle",
+    "fr": "mal"
+   },
+   "maravilloso": {
+    "pl": "wspaniały",
+    "fr": "merveilleux"
+   },
+   "momento": {
+    "pl": "moment",
+    "fr": "moment"
+   },
+   "muy": {
+    "pl": "bardzo",
+    "fr": "très"
+   },
+   "nina": {
+    "pl": "Nina (imię)",
+    "fr": "Nina (prénom)"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "pato": {
+    "pl": "kaczka",
+    "fr": "canard"
+   },
+   "postre": {
+    "pl": "deser",
+    "fr": "dessert"
+   },
+   "quizás": {
+    "pl": "może, być może",
+    "fr": "peut-être"
+   },
+   "si": {
+    "pl": "jeśli",
+    "fr": "si"
+   },
+   "sinfonía": {
+    "pl": "symfonia",
+    "fr": "symphonie"
+   },
+   "sofía": {
+    "pl": "Sofía (imię)",
+    "fr": "Sofía (prénom)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "termina": {
+    "pl": "kończy",
+    "fr": "finit"
+   },
+   "terminado": {
+    "pl": "gotowy, ukończony",
+    "fr": "terminé"
+   },
+   "terminaron": {
+    "pl": "dokończyli",
+    "fr": "ont fini"
+   },
+   "terminó": {
+    "pl": "skończyła",
+    "fr": "s'est terminé"
+   },
+   "toalla": {
+    "pl": "ręcznik",
+    "fr": "serviette"
+   },
+   "toma": {
+    "pl": "bierze",
+    "fr": "prend"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "ya": {
+    "pl": "już",
+    "fr": "déjà"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "aurait": {
+    "pl": "by (tryb warunkowy)",
+    "es": "habría (condicional)"
+   },
+   "boxe": {
+    "pl": "boks",
+    "es": "boxeo"
+   },
+   "canal": {
+    "pl": "kanał",
+    "es": "canal"
+   },
+   "ces": {
+    "pl": "te",
+    "es": "esos"
+   },
+   "dani": {
+    "pl": "Dani (imię)",
+    "es": "Dani (nombre)"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "dessert": {
+    "pl": "deser",
+    "es": "postre"
+   },
+   "du": {
+    "pl": "de + le",
+    "es": "del (de + le)"
+   },
+   "déchets": {
+    "pl": "odpady",
+    "es": "residuos"
+   },
+   "ensemble": {
+    "pl": "razem",
+    "es": "juntos"
+   },
+   "ensuite": {
+    "pl": "potem",
+    "es": "después"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "exposées": {
+    "pl": "wystawione",
+    "es": "expuestas"
+   },
+   "faisait": {
+    "pl": "robiła",
+    "es": "hacía"
+   },
+   "fini": {
+    "pl": "ukończył",
+    "es": "terminado"
+   },
+   "finiraient": {
+    "pl": "skończyłyby",
+    "es": "acabarían"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mal": {
+    "pl": "źle",
+    "es": "mal"
+   },
+   "mamie": {
+    "pl": "babcia",
+    "es": "abuela"
+   },
+   "mer": {
+    "pl": "morze",
+    "es": "mar"
+   },
+   "n'avait": {
+    "pl": "nie miał",
+    "es": "no había"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "nina": {
+    "pl": "Nina (imię)",
+    "es": "Nina (nombre)"
+   },
+   "ont": {
+    "pl": "mają (czasownik pomocniczy)",
+    "es": "han (auxiliar avoir)"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "personne": {
+    "pl": "nikt",
+    "es": "nadie"
+   },
+   "peut-être": {
+    "pl": "może",
+    "es": "quizás"
+   },
+   "près": {
+    "pl": "blisko",
+    "es": "cerca"
+   },
+   "rien": {
+    "pl": "nic",
+    "es": "nada"
+   },
+   "sculptures": {
+    "pl": "rzeźby",
+    "es": "esculturas"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "tous": {
+    "pl": "wszyscy",
+    "es": "todos"
+   },
+   "trouvé": {
+    "pl": "znalazł",
+    "es": "encontrado"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1104,57 @@
    "were finishing": "en/tts/6723c74cbad8.m4a",
    "am finishing": "en/tts/7899c49cff81.m4a",
    "are finishing": "en/tts/b7b187cbdc4a.m4a",
-   "is finishing": "en/tts/0ee9da4d37af.m4a"
+   "is finishing": "en/tts/0ee9da4d37af.m4a",
+   "He finished the race and that moment was marvellous.": "en/tts/613f06deadcf.m4a",
+   "With that information, Tomás finished his theory in a fortnight.": "en/tts/6ac9a2c89af9.m4a",
+   "Thanks to that mutual respect, the team finished the work a day early.": "en/tts/f7fa84fe6b76.m4a",
+   "It is one o'clock when he finishes.": "en/tts/43e704283ce3.m4a",
+   "Sofía finishes her bath and takes the towel.": "en/tts/877039430f3a.m4a",
+   "If we all worked in shifts, she explained, we would finish on time.": "en/tts/8432b2459353.m4a",
+   "all": "en/tts/14a8e48d1062.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "bath": "en/tts/6d2a7fff235a.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "early": "en/tts/553d6140d8bf.m4a",
+   "explained": "en/tts/85e0e0943197.m4a",
+   "fortnight": "en/tts/2a7534da6baf.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "information": "en/tts/7476bf97e945.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "marvellous": "en/tts/11f3ca0e464f.m4a",
+   "moment": "en/tts/82a54efdf579.m4a",
+   "mutual": "en/tts/785566b52afe.m4a",
+   "o'clock": "en/tts/2f098223c9df.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "race": "en/tts/301d8106ef03.m4a",
+   "respect": "en/tts/caac68744d63.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "shifts": "en/tts/6ffa5c462923.m4a",
+   "sofía": "en/tts/20d271a065df.m4a",
+   "takes": "en/tts/042b54045ba8.m4a",
+   "team": "en/tts/ceefda73e493.m4a",
+   "thanks": "en/tts/b2f685e51b36.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "theory": "en/tts/29b04e0f88a9.m4a",
+   "time": "en/tts/ae2a2b5b8f3c.m4a",
+   "tomás": "en/tts/2bcd7d2d7c9c.m4a",
+   "towel": "en/tts/f6162ca44446.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "work": "en/tts/de00769dea24.m4a",
+   "worked": "en/tts/79b6ce2ca324.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "was": "en/tts/558a123d259a.m4a"
   },
   "es": {
    "terminar": "es/tts/d5a57224ae26.m4a",
@@ -502,7 +1222,52 @@
    "terminaras": "es/tts/ec0b4d6a7f71.m4a",
    "termináramos": "es/tts/bd3e724ae6f6.m4a",
    "terminarais": "es/tts/adf773c9944e.m4a",
-   "terminaran": "es/tts/e569ec10f5e8.m4a"
+   "terminaran": "es/tts/e569ec10f5e8.m4a",
+   "Terminó la carrera y ese momento fue maravilloso.": "es/tts/a9cec99459dc.m4a",
+   "Después, la abuela y Nina terminaron el postre juntas.": "es/tts/6c0ea6291dc1.m4a",
+   "Cuando terminó la sinfonía, el pato ya no estaba en la cocina.": "es/tts/5ca1687dc2a4.m4a",
+   "Es la una cuando él termina.": "es/tts/122dad4d831e.m4a",
+   "Sofía termina su baño y toma la toalla.": "es/tts/23e38210e717.m4a",
+   "Si Dani no hubiera encontrado el boxeo, quizás habría terminado muy mal.": "es/tts/fa0ea9fdd659.m4a",
+   "abuela": "es/tts/3405ba84b9d9.m4a",
+   "baño": "es/tts/f5c2e7a8dc7f.m4a",
+   "boxeo": "es/tts/afc0eb8490a8.m4a",
+   "carrera": "es/tts/15901f7bab5f.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "dani": "es/tts/02300b40d1fa.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encontrado": "es/tts/d8633b5fe689.m4a",
+   "es": "es/tts/6ff5b4ba4c99.m4a",
+   "ese": "es/tts/aac2b96bd803.m4a",
+   "estaba": "es/tts/bbdb152ff5f7.m4a",
+   "habría": "es/tts/bdc88ec8c32f.m4a",
+   "hubiera": "es/tts/470086c455b2.m4a",
+   "juntas": "es/tts/9110d29a6392.m4a",
+   "mal": "es/tts/87bfeac5c243.m4a",
+   "maravilloso": "es/tts/86cdd6c4fdcf.m4a",
+   "momento": "es/tts/155c0641885a.m4a",
+   "muy": "es/tts/14510ea18f9b.m4a",
+   "nina": "es/tts/b8787c050f39.m4a",
+   "pato": "es/tts/d215c0c0caf0.m4a",
+   "postre": "es/tts/7ae1b70481f3.m4a",
+   "quizás": "es/tts/675fe981fd0e.m4a",
+   "si": "es/tts/daede5ff506e.m4a",
+   "sinfonía": "es/tts/eca54a567e0a.m4a",
+   "sofía": "es/tts/a4b20394d7d2.m4a",
+   "terminado": "es/tts/4eec8b94a370.m4a",
+   "toalla": "es/tts/ba6766183d5f.m4a",
+   "toma": "es/tts/72af71db9d7e.m4a",
+   "ya": "es/tts/e597311f3c35.m4a",
+   "él": "es/tts/895aee5e4705.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "fue": "es/tts/17e5466a5aef.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "finir": "fr/tts/75067bae49cb.m4a",
@@ -565,7 +1330,48 @@
    "ait fini": "fr/tts/4ccfe6a87a87.m4a",
    "ayons fini": "fr/tts/8094c0e9f38f.m4a",
    "ayez fini": "fr/tts/f3d988612b57.m4a",
-   "aient fini": "fr/tts/f603bf19731d.m4a"
+   "aient fini": "fr/tts/f603bf19731d.m4a",
+   "Ensuite, Mamie et Nina ont fini le dessert ensemble.": "fr/tts/064a09e35eb1.m4a",
+   "Ensemble, ils ont fini les sculptures et les ont exposées près du canal.": "fr/tts/5f2b12594d5e.m4a",
+   "Si personne ne faisait rien, tous ces déchets finiraient dans la mer.": "fr/tts/915f3d6efefd.m4a",
+   "Si Dani n'avait pas trouvé la boxe, il aurait peut-être très mal fini.": "fr/tts/557f86314084.m4a",
+   "aurait": "fr/tts/47ad8b1ce55f.m4a",
+   "boxe": "fr/tts/49e8e04d6c96.m4a",
+   "canal": "fr/tts/6618ec3b59d5.m4a",
+   "ces": "fr/tts/2554e70964dd.m4a",
+   "dani": "fr/tts/17707a50d08a.m4a",
+   "dessert": "fr/tts/443045fd74af.m4a",
+   "du": "fr/tts/ad86cc2bf8c6.m4a",
+   "déchets": "fr/tts/bc19f513fc77.m4a",
+   "ensemble": "fr/tts/910f3681683f.m4a",
+   "ensuite": "fr/tts/43b23dfa9b2c.m4a",
+   "exposées": "fr/tts/ea3d11ed4c6f.m4a",
+   "faisait": "fr/tts/9561f7a83233.m4a",
+   "fini": "fr/tts/8f55c59367a4.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mal": "fr/tts/d97c5c4f1832.m4a",
+   "mamie": "fr/tts/1dc2c46f4c98.m4a",
+   "mer": "fr/tts/78507549d7b4.m4a",
+   "n'avait": "fr/tts/9060551f7f12.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "nina": "fr/tts/5bf9608d41fa.m4a",
+   "ont": "fr/tts/01b43edbb498.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "peut-être": "fr/tts/4e2b926ed550.m4a",
+   "près": "fr/tts/143182852b98.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "sculptures": "fr/tts/c7e69a77387d.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "tous": "fr/tts/c6010c2ea9b0.m4a",
+   "trouvé": "fr/tts/9154151a44b1.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a"
   }
  }
 }

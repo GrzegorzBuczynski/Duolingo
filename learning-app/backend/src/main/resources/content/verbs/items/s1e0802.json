@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "włożyłem / włożyłam (wcześniej)",
-    "włożyłeś / włożyłaś (wcześniej)",
-    "włożył / włożyła (wcześniej)",
-    "włożyliśmy / włożyłyśmy (wcześniej)",
-    "włożyliście / włożyłyście (wcześniej)",
-    "włożyli / włożyły (wcześniej)"
+    "włożyłem / włożyłam",
+    "włożyłeś / włożyłaś",
+    "włożył / włożyła",
+    "włożyliśmy / włożyłyśmy",
+    "włożyliście / włożyłyście",
+    "włożyli / włożyły"
    ],
    "LIT": [
     "włożyłem / włożyłam",
@@ -42,12 +42,12 @@
     "włożyli / włożyły"
    ],
    "PERF": [
-    "włożyłem / włożyłam (już)",
-    "włożyłeś / włożyłaś (już)",
-    "włożył / włożyła (już)",
-    "włożyliśmy / włożyłyśmy (już)",
-    "włożyliście / włożyłyście (już)",
-    "włożyli / włożyły (już)"
+    "włożyłem / włożyłam",
+    "włożyłeś / włożyłaś",
+    "włożył / włożyła",
+    "włożyliśmy / włożyłyśmy",
+    "włożyliście / włożyłyście",
+    "włożyli / włożyły"
    ],
    "PRES": [
     "wkładam",
@@ -58,20 +58,20 @@
     "wkładają"
    ],
    "CONT": [
-    "wkładam (teraz)",
-    "wkładasz (teraz)",
-    "wkłada (teraz)",
-    "wkładamy (teraz)",
-    "wkładacie (teraz)",
-    "wkładają (teraz)"
+    "wkładam",
+    "wkładasz",
+    "wkłada",
+    "wkładamy",
+    "wkładacie",
+    "wkładają"
    ],
    "NEAR": [
-    "włożę (zaraz)",
-    "włożysz (zaraz)",
-    "włoży (zaraz)",
-    "włożymy (zaraz)",
-    "włożycie (zaraz)",
-    "włożą (zaraz)"
+    "włożę",
+    "włożysz",
+    "włoży",
+    "włożymy",
+    "włożycie",
+    "włożą"
    ],
    "FUT": [
     "włożę",
@@ -90,12 +90,12 @@
     "włożyliby / włożyłyby"
    ],
    "COND2": [
-    "włożyłbym / włożyłabym (wtedy)",
-    "włożyłbyś / włożyłabyś (wtedy)",
-    "włożyłby / włożyłaby (wtedy)",
-    "włożylibyśmy / włożyłybyśmy (wtedy)",
-    "włożylibyście / włożyłybyście (wtedy)",
-    "włożyliby / włożyłyby (wtedy)"
+    "włożyłbym / włożyłabym",
+    "włożyłbyś / włożyłabyś",
+    "włożyłby / włożyłaby",
+    "włożylibyśmy / włożyłybyśmy",
+    "włożylibyście / włożyłybyście",
+    "włożyliby / włożyłyby"
    ],
    "SUBJ": [
     "żebym włożył / włożyła",
@@ -106,12 +106,12 @@
     "żeby włożyli / włożyły"
    ],
    "SUBJ2": [
-    "żebym włożył / włożyła (wtedy)",
-    "żebyś włożył / włożyła (wtedy)",
-    "żeby włożył / włożyła (wtedy)",
-    "żebyśmy włożyli / włożyły (wtedy)",
-    "żebyście włożyli / włożyły (wtedy)",
-    "żeby włożyli / włożyły (wtedy)"
+    "żebym włożył / włożyła",
+    "żebyś włożył / włożyła",
+    "żeby włożył / włożyła",
+    "żebyśmy włożyli / włożyły",
+    "żebyście włożyli / włożyły",
+    "żeby włożyli / włożyły"
    ]
   },
   "en": {
@@ -410,9 +410,187 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "He puts the bean in his small basket.",
+     "pl": "Kładzie fasolkę do swojego małego koszyka.",
+     "es": "Pone la judía en su pequeña cesta.",
+     "fr": "Il pose le haricot dans son petit panier."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Después metió la carta en un sobre y la envió.",
+     "pl": "Potem włożyła list do koperty i wysłała go.",
+     "fr": "Ensuite, elle a mis la lettre dans une enveloppe et l'a envoyée."
+    },
+    {
+     "es": "Nicolas metió su codo en la grieta para proteger la pata frágil.",
+     "pl": "Nicolas wsunął łokieć w szczelinę, żeby osłonić delikatną nogę zwierzęcia.",
+     "fr": "Nicolas a glissé son coude dans la fissure pour protéger la patte fragile."
+    },
+    {
+     "es": "Alden metió sus mercancías en un paquete grande y lo llevó a la furgoneta.",
+     "pl": "Alden zapakował towary do jednej dużej paczki i przeniósł ją do swojej furgonetki.",
+     "fr": "Alden rangea ses marchandises dans un grand paquet et le porta jusqu'à sa camionnette."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "basket": {
+    "pl": "koszyk",
+    "es": "cesta",
+    "fr": "panier"
+   },
+   "bean": {
+    "pl": "fasolka",
+    "es": "judía",
+    "fr": "haricot"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "puts": {
+    "pl": "kładzie",
+    "es": "pone",
+    "fr": "met (put on)"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "alden": {
+    "pl": "Alden (imię)",
+    "fr": "Alden (prénom)"
+   },
+   "carta": {
+    "pl": "list",
+    "fr": "lettre"
+   },
+   "codo": {
+    "pl": "łokieć",
+    "fr": "coude"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "envió": {
+    "pl": "wysłała",
+    "fr": "envoya"
+   },
+   "frágil": {
+    "pl": "kruchy",
+    "fr": "fragile"
+   },
+   "furgoneta": {
+    "pl": "furgonetka",
+    "fr": "camionnette"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "grieta": {
+    "pl": "pęknięcie",
+    "fr": "fissure"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "llevó": {
+    "pl": "zabrał",
+    "fr": "a emporté"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "mercancías": {
+    "pl": "towary",
+    "fr": "marchandises"
+   },
+   "metió": {
+    "pl": "włożyła",
+    "fr": "il a glissé"
+   },
+   "nicolas": {
+    "pl": "Nicolas (imię)",
+    "fr": "Nicolas (prénom)"
+   },
+   "paquete": {
+    "pl": "paczka",
+    "fr": "paquet"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pata": {
+    "pl": "łapa",
+    "fr": "patte"
+   },
+   "proteger": {
+    "pl": "chronić",
+    "fr": "protéger"
+   },
+   "sobre": {
+    "pl": "o",
+    "fr": "sur"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -433,10 +611,18 @@
    "were putting in": "en/tts/907902e2cd47.m4a",
    "am putting in": "en/tts/ef53531b1229.m4a",
    "are putting in": "en/tts/b695ac60a75f.m4a",
-   "is putting in": "en/tts/a8e77e39430f.m4a"
+   "is putting in": "en/tts/a8e77e39430f.m4a",
+   "He puts the bean in his small basket.": "en/tts/1184c04d882d.m4a",
+   "basket": "en/tts/bdf2c543a8f2.m4a",
+   "bean": "en/tts/d8daff6fb5c4.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "puts": "en/tts/6038f8cc5754.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
-   "meter": "es/tts/48c7d79afc25.m4a",
    "había metido": "es/tts/98f9894afec3.m4a",
    "habías metido": "es/tts/c9f2f5b00511.m4a",
    "habíamos metido": "es/tts/23e1bbb218ab.m4a",
@@ -449,7 +635,6 @@
    "metían": "es/tts/805a13ee4c24.m4a",
    "metí": "es/tts/d51014d19372.m4a",
    "metiste": "es/tts/8a9963921563.m4a",
-   "metió": "es/tts/4d594857c12f.m4a",
    "metimos": "es/tts/18338d5f453c.m4a",
    "metisteis": "es/tts/517511fb6969.m4a",
    "metieron": "es/tts/1916bafab3c7.m4a",
@@ -502,7 +687,37 @@
    "metieras": "es/tts/f35047cc02cc.m4a",
    "metiéramos": "es/tts/b2b0833149c6.m4a",
    "metierais": "es/tts/cc3b7ddb541d.m4a",
-   "metieran": "es/tts/ec50716cbc7e.m4a"
+   "metieran": "es/tts/ec50716cbc7e.m4a",
+   "Después metió la carta en un sobre y la envió.": "es/tts/713c1ed1a4a1.m4a",
+   "Nicolas metió su codo en la grieta para proteger la pata frágil.": "es/tts/8f02ac25f3af.m4a",
+   "codo": "es/tts/fc2fb35a5ad9.m4a",
+   "frágil": "es/tts/5eb55a242907.m4a",
+   "grieta": "es/tts/3764e22fb4f5.m4a",
+   "pata": "es/tts/943bad138ed8.m4a",
+   "proteger": "es/tts/79b6588fd0ed.m4a",
+   "meter": "es/tts/48c7d79afc25.m4a",
+   "metió": "es/tts/4d594857c12f.m4a",
+   "Alden metió sus mercancías en un paquete grande y lo llevó a la furgoneta.": "es/tts/19c077fc61c7.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "alden": "es/tts/6b42fec58f09.m4a",
+   "carta": "es/tts/52fe2f71dcca.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "envió": "es/tts/6ab6fc903487.m4a",
+   "furgoneta": "es/tts/0b508f241732.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "llevó": "es/tts/9f3cfa7d180e.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "mercancías": "es/tts/ddd1435f6fe8.m4a",
+   "nicolas": "es/tts/b35cdd4ae313.m4a",
+   "paquete": "es/tts/de61192c64e2.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "sobre": "es/tts/4d60dcb3adf7.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "mettre": "fr/tts/aa31e33b2cab.m4a",

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "poprosiłem / poprosiłam (wcześniej)",
-    "poprosiłeś / poprosiłaś (wcześniej)",
-    "poprosił / poprosiła (wcześniej)",
-    "poprosiliśmy / poprosiłyśmy (wcześniej)",
-    "poprosiliście / poprosiłyście (wcześniej)",
-    "poprosili / poprosiły (wcześniej)"
+    "poprosiłem / poprosiłam",
+    "poprosiłeś / poprosiłaś",
+    "poprosił / poprosiła",
+    "poprosiliśmy / poprosiłyśmy",
+    "poprosiliście / poprosiłyście",
+    "poprosili / poprosiły"
    ],
    "LIT": [
     "poprosiłem / poprosiłam",
@@ -42,12 +42,12 @@
     "poprosili / poprosiły"
    ],
    "PERF": [
-    "poprosiłem / poprosiłam (już)",
-    "poprosiłeś / poprosiłaś (już)",
-    "poprosił / poprosiła (już)",
-    "poprosiliśmy / poprosiłyśmy (już)",
-    "poprosiliście / poprosiłyście (już)",
-    "poprosili / poprosiły (już)"
+    "poprosiłem / poprosiłam",
+    "poprosiłeś / poprosiłaś",
+    "poprosił / poprosiła",
+    "poprosiliśmy / poprosiłyśmy",
+    "poprosiliście / poprosiłyście",
+    "poprosili / poprosiły"
    ],
    "PRES": [
     "proszę",
@@ -58,20 +58,20 @@
     "proszą"
    ],
    "CONT": [
-    "proszę (teraz)",
-    "prosisz (teraz)",
-    "prosi (teraz)",
-    "prosimy (teraz)",
-    "prosicie (teraz)",
-    "proszą (teraz)"
+    "proszę",
+    "prosisz",
+    "prosi",
+    "prosimy",
+    "prosicie",
+    "proszą"
    ],
    "NEAR": [
-    "poproszę (zaraz)",
-    "poprosisz (zaraz)",
-    "poprosi (zaraz)",
-    "poprosimy (zaraz)",
-    "poprosicie (zaraz)",
-    "poproszą (zaraz)"
+    "poproszę",
+    "poprosisz",
+    "poprosi",
+    "poprosimy",
+    "poprosicie",
+    "poproszą"
    ],
    "FUT": [
     "poproszę",
@@ -90,12 +90,12 @@
     "poprosiliby / poprosiłyby"
    ],
    "COND2": [
-    "poprosiłbym / poprosiłabym (wtedy)",
-    "poprosiłbyś / poprosiłabyś (wtedy)",
-    "poprosiłby / poprosiłaby (wtedy)",
-    "poprosilibyśmy / poprosiłybyśmy (wtedy)",
-    "poprosilibyście / poprosiłybyście (wtedy)",
-    "poprosiliby / poprosiłyby (wtedy)"
+    "poprosiłbym / poprosiłabym",
+    "poprosiłbyś / poprosiłabyś",
+    "poprosiłby / poprosiłaby",
+    "poprosilibyśmy / poprosiłybyśmy",
+    "poprosilibyście / poprosiłybyście",
+    "poprosiliby / poprosiłyby"
    ],
    "SUBJ": [
     "żebym poprosił / poprosiła",
@@ -106,12 +106,12 @@
     "żeby poprosili / poprosiły"
    ],
    "SUBJ2": [
-    "żebym poprosił / poprosiła (wtedy)",
-    "żebyś poprosił / poprosiła (wtedy)",
-    "żeby poprosił / poprosiła (wtedy)",
-    "żebyśmy poprosili / poprosiły (wtedy)",
-    "żebyście poprosili / poprosiły (wtedy)",
-    "żeby poprosili / poprosiły (wtedy)"
+    "żebym poprosił / poprosiła",
+    "żebyś poprosił / poprosiła",
+    "żeby poprosił / poprosiła",
+    "żebyśmy poprosili / poprosiły",
+    "żebyście poprosili / poprosiły",
+    "żeby poprosili / poprosiły"
    ]
   },
   "en": {
@@ -410,10 +410,785 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "First, she asked her parents for permission.",
+     "pl": "Najpierw poprosiła rodziców o pozwolenie.",
+     "es": "Primero, pidió permiso a sus padres.",
+     "fr": "D'abord, elle a demandé la permission à ses parents."
+    },
+    {
+     "en": "Yesterday the boss asked for a response to an important customer.",
+     "pl": "Wczoraj szef poprosił o odpowiedź dla ważnego klienta.",
+     "es": "Ayer el jefe pidió una respuesta para un cliente importante.",
+     "fr": "Hier, le chef a demandé une réponse pour un client important."
+    },
+    {
+     "en": "His teacher asked him for a theory about the fall of the former empire.",
+     "pl": "Profesor poprosiła go o teorię na temat upadku dawnego imperium.",
+     "es": "Su profesora le pidió una teoría sobre la caída del imperio antiguo.",
+     "fr": "Sa professeure lui a demandé une théorie sur la chute de l'ancien empire."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Sam asks Mrs. Bell for one last favour.",
+     "pl": "Sam prosi panią Bell o jedną ostatnią przysługę.",
+     "es": "Sam le pide a la señora Bell un último favor.",
+     "fr": "Sam demande une dernière faveur à Mme Bell."
+    }
+   ],
+   "COND": [
+    {
+     "en": "If the device wasn't repaired, she would have to ask for a refund.",
+     "pl": "Jeśli urządzenia nie uda się naprawić, będzie musiała poprosić o zwrot pieniędzy.",
+     "es": "Si el aparato no se arreglaba, tendría que pedir un reembolso.",
+     "fr": "Si l'appareil ne se réparait pas, elle devrait demander un remboursement."
+    }
+   ]
+  },
+  "es": {
+   "PQP": [
+    {
+     "es": "La policía le había pedido que fuera testigo en un caso difícil.",
+     "pl": "Policja poprosiła go, żeby był świadkiem w trudnej sprawie.",
+     "fr": "La police lui avait demandé d'être témoin dans une affaire difficile."
+    }
+   ],
+   "IMPF": [
+    {
+     "es": "Sus últimas líneas me pedían que guardara el jarrón en recuerdo de su amor.",
+     "pl": "Jej ostatnie wersy prosiły mnie, żebym zachował wazon na pamiątkę ich miłości.",
+     "fr": "Ses dernières lignes me demandaient de garder le vase en souvenir de leur amour."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Primero, pidió permiso a sus padres.",
+     "pl": "Najpierw poprosiła rodziców o pozwolenie.",
+     "fr": "D'abord, elle a demandé la permission à ses parents."
+    },
+    {
+     "es": "Rubén lloró y pidió perdón a su madre.",
+     "pl": "Rubén zapłakał i poprosił mamę o wybaczenie.",
+     "fr": "Rubén a pleuré et a demandé pardon à sa maman."
+    },
+    {
+     "es": "Ayer el jefe pidió una respuesta para un cliente importante.",
+     "pl": "Wczoraj szef poprosił o odpowiedź dla ważnego klienta.",
+     "fr": "Hier, le chef a demandé une réponse pour un client important."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Pide un café con leche.",
+     "pl": "Zamawia kawę z mlekiem.",
+     "fr": "Il commande un café au lait."
+    },
+    {
+     "es": "Marcos cae al agua y pide socorro.",
+     "pl": "Marcos wpada do wody i wzywa pomocy.",
+     "fr": "Marcos tombe dans l'eau et crie au secours."
+    },
+    {
+     "es": "Entonces ella llama a Tom y pide ayuda.",
+     "pl": "Więc dzwoni do Toma i prosi o pomoc.",
+     "fr": "Alors elle appelle Tom et demande du secours."
+    }
+   ]
+  },
+  "fr": {
+   "PQP": [
+    {
+     "fr": "La police lui avait demandé d'être témoin dans une affaire difficile.",
+     "pl": "Policja poprosiła go, żeby był świadkiem w trudnej sprawie.",
+     "es": "La policía le había pedido que fuera testigo en un caso difícil."
+    }
+   ],
+   "LIT": [
+    {
+     "fr": "Plus tard dans l'été, il demanda à Claire de partager sa vie.",
+     "pl": "Później w lecie poprosił Claire, żeby podzieliła z nim życie.",
+     "es": "Más tarde, durante el verano, le pidió a Claire que compartiera su vida."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Rubén a pleuré et a demandé pardon à sa maman.",
+     "pl": "Rubén zapłakał i poprosił mamę o wybaczenie.",
+     "es": "Rubén lloró y pidió perdón a su madre."
+    },
+    {
+     "fr": "D'abord, elle a demandé la permission à ses parents.",
+     "pl": "Najpierw poprosiła rodziców o pozwolenie.",
+     "es": "Primero, pidió permiso a sus padres."
+    },
+    {
+     "fr": "Hier, le chef a demandé une réponse pour un client important.",
+     "pl": "Wczoraj szef poprosił o odpowiedź dla ważnego klienta.",
+     "es": "Ayer el jefe pidió una respuesta para un cliente importante."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Il demande un café au lait.",
+     "pl": "Zamawia kawę z mlekiem.",
+     "es": "Pide un café con leche."
+    },
+    {
+     "fr": "La recette demande une paire de citrons.",
+     "pl": "Przepis wymaga pary cytryn.",
+     "es": "La receta lleva un par de limones."
+    },
+    {
+     "fr": "Sam demande une dernière faveur à Mme Bell.",
+     "pl": "Sam prosi panią Bell o jedną ostatnią przysługę.",
+     "es": "Sam le pide a la señora Bell un último favor."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "ask": {
+    "pl": "pytają",
+    "es": "pedir",
+    "fr": "demander"
+   },
+   "asked": {
+    "pl": "poprosił",
+    "es": "pidió",
+    "fr": "a demandé"
+   },
+   "asks": {
+    "pl": "pyta",
+    "es": "pregunta",
+    "fr": "demande"
+   },
+   "bell": {
+    "pl": "Bell (nazwisko)",
+    "es": "Bell (apellido)",
+    "fr": "Bell (nom)"
+   },
+   "boss": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "customer": {
+    "pl": "klient",
+    "es": "cliente",
+    "fr": "client"
+   },
+   "device": {
+    "pl": "urządzenie",
+    "es": "aparato",
+    "fr": "l'appareil"
+   },
+   "empire": {
+    "pl": "imperium",
+    "es": "imperio",
+    "fr": "empire"
+   },
+   "fall": {
+    "pl": "upadek",
+    "es": "caída",
+    "fr": "chute"
+   },
+   "favour": {
+    "pl": "przysługa",
+    "es": "favor",
+    "fr": "faveur"
+   },
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "former": {
+    "pl": "dawny",
+    "es": "antiguo",
+    "fr": "ancien"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante",
+    "fr": "important"
+   },
+   "last": {
+    "pl": "zeszły",
+    "es": "pasado",
+    "fr": "dernier"
+   },
+   "mrs": {
+    "pl": "pani (tytuł)",
+    "es": "señora (Mrs.)",
+    "fr": "Madame (Mme)"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres",
+    "fr": "parents"
+   },
+   "permission": {
+    "pl": "pozwolenie",
+    "es": "permiso",
+    "fr": "permission"
+   },
+   "refund": {
+    "pl": "zwrot pieniędzy",
+    "es": "reembolso",
+    "fr": "le remboursement"
+   },
+   "repaired": {
+    "pl": "naprawiono",
+    "es": "reparar (se repararan)",
+    "fr": "réparés"
+   },
+   "response": {
+    "pl": "odpowiedź",
+    "es": "respuesta",
+    "fr": "réponse"
+   },
+   "sam": {
+    "pl": "Sam (imię)",
+    "es": "Sam (nombre)",
+    "fr": "Sam (prénom)"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "teacher": {
+    "pl": "nauczycielka",
+    "es": "profesora",
+    "fr": "professeur"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "theory": {
+    "pl": "teoria",
+    "es": "teoría",
+    "fr": "théorie"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "wasn't": {
+    "pl": "nie działał (wasn't working)",
+    "es": "no estaba (was not)",
+    "fr": "ne marchait pas"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   },
+   "yesterday": {
+    "pl": "wczoraj",
+    "es": "ayer",
+    "fr": "hier"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "amor": {
+    "pl": "miłość",
+    "fr": "amour"
+   },
+   "ayer": {
+    "pl": "wczoraj",
+    "fr": "hier"
+   },
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "cae": {
+    "pl": "spada",
+    "fr": "tombe"
+   },
+   "café": {
+    "pl": "kawa",
+    "fr": "café"
+   },
+   "caso": {
+    "pl": "sprawa",
+    "fr": "affaire"
+   },
+   "cliente": {
+    "pl": "klient",
+    "fr": "client"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "difícil": {
+    "pl": "trudny",
+    "fr": "difficile"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "fuera": {
+    "pl": "był (tryb łączący)",
+    "fr": "était (subjonctif)"
+   },
+   "guardara": {
+    "pl": "zachował",
+    "fr": "que je garde (subjonctif)"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "importante": {
+    "pl": "ważny",
+    "fr": "important"
+   },
+   "jarrón": {
+    "pl": "wazon",
+    "fr": "vase"
+   },
+   "jefe": {
+    "pl": "szef",
+    "fr": "chef"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "leche": {
+    "pl": "mleko",
+    "fr": "lait"
+   },
+   "llama": {
+    "pl": "dzwoni",
+    "fr": "appelle"
+   },
+   "lloró": {
+    "pl": "zapłakał",
+    "fr": "a pleuré"
+   },
+   "líneas": {
+    "pl": "wersy",
+    "fr": "lignes, vers"
+   },
+   "madre": {
+    "pl": "matka",
+    "fr": "mère"
+   },
+   "marcos": {
+    "pl": "Marcos (imię)",
+    "fr": "Marcos (prénom)"
+   },
+   "me": {
+    "pl": "mnie",
+    "fr": "me"
+   },
+   "padres": {
+    "pl": "rodzice",
+    "fr": "parents"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pedido": {
+    "pl": "zamówienie",
+    "fr": "commande"
+   },
+   "pedían": {
+    "pl": "prosiły",
+    "fr": "demandaient"
+   },
+   "perdón": {
+    "pl": "przepraszam",
+    "fr": "pardon"
+   },
+   "permiso": {
+    "pl": "pozwolenie",
+    "fr": "permission"
+   },
+   "pide": {
+    "pl": "prosi",
+    "fr": "demande"
+   },
+   "pidió": {
+    "pl": "poprosił",
+    "fr": "a demandé"
+   },
+   "policía": {
+    "pl": "policja",
+    "fr": "police"
+   },
+   "primero": {
+    "pl": "najpierw",
+    "fr": "d'abord"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "recuerdo": {
+    "pl": "pamiątka",
+    "fr": "souvenir"
+   },
+   "respuesta": {
+    "pl": "odpowiedź",
+    "fr": "réponse"
+   },
+   "rubén": {
+    "pl": "Rubén (imię)",
+    "fr": "Rubén (prénom)"
+   },
+   "socorro": {
+    "pl": "pomoc, ratunek",
+    "fr": "au secours (cri de détresse)"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "sus": {
+    "pl": "swoje",
+    "fr": "ses"
+   },
+   "testigo": {
+    "pl": "świadek",
+    "fr": "témoin"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "últimas": {
+    "pl": "ostatnie",
+    "fr": "dernières"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "affaire": {
+    "pl": "sprawa",
+    "es": "asunto"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "bell": {
+    "pl": "Bell (nazwisko)",
+    "es": "Bell (apellido)"
+   },
+   "café": {
+    "pl": "kawa",
+    "es": "café"
+   },
+   "chef": {
+    "pl": "szef",
+    "es": "jefe"
+   },
+   "citrons": {
+    "pl": "cytryn",
+    "es": "limones"
+   },
+   "claire": {
+    "pl": "jasna",
+    "es": "clara"
+   },
+   "client": {
+    "pl": "klient",
+    "es": "cliente"
+   },
+   "d'abord": {
+    "pl": "najpierw",
+    "es": "primero"
+   },
+   "d'être": {
+    "pl": "być",
+    "es": "de ser"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "demanda": {
+    "pl": "poprosiła",
+    "es": "pidió"
+   },
+   "demande": {
+    "pl": "pyta",
+    "es": "pregunta"
+   },
+   "demandé": {
+    "pl": "poprosił",
+    "es": "pidió"
+   },
+   "dernière": {
+    "pl": "ostatnia",
+    "es": "última"
+   },
+   "difficile": {
+    "pl": "trudny",
+    "es": "difícil"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "faveur": {
+    "pl": "przysługa",
+    "es": "favor"
+   },
+   "hier": {
+    "pl": "wczoraj",
+    "es": "ayer"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "important": {
+    "pl": "ważny",
+    "es": "importante"
+   },
+   "l'été": {
+    "pl": "lato",
+    "es": "el verano"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "lait": {
+    "pl": "mleko",
+    "es": "leche"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "maman": {
+    "pl": "mama",
+    "es": "mamá"
+   },
+   "mme": {
+    "pl": "pani (skrót od Madame)",
+    "es": "señora (abreviatura de Madame)"
+   },
+   "paire": {
+    "pl": "para",
+    "es": "par"
+   },
+   "pardon": {
+    "pl": "przepraszam",
+    "es": "perdón"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres"
+   },
+   "partager": {
+    "pl": "dzielić się",
+    "es": "compartir"
+   },
+   "permission": {
+    "pl": "pozwolenie",
+    "es": "permiso"
+   },
+   "pleuré": {
+    "pl": "zapłakała",
+    "es": "llorado"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "police": {
+    "pl": "policja",
+    "es": "policía"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "recette": {
+    "pl": "przepis",
+    "es": "receta"
+   },
+   "rubén": {
+    "pl": "Rubén (imię)",
+    "es": "Rubén (nombre)"
+   },
+   "réponse": {
+    "pl": "odpowiedź",
+    "es": "respuesta"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "sam": {
+    "pl": "Sam (imię)",
+    "es": "Sam (nombre)"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   },
+   "témoin": {
+    "pl": "świadek",
+    "es": "testigo"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vie": {
+    "pl": "życie",
+    "es": "vida"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +1209,52 @@
    "were asking for": "en/tts/3126f9a8eac3.m4a",
    "am asking for": "en/tts/8d3dab42c469.m4a",
    "are asking for": "en/tts/7208b2cf9b5b.m4a",
-   "is asking for": "en/tts/8ef4a8064c01.m4a"
+   "is asking for": "en/tts/8ef4a8064c01.m4a",
+   "First, she asked her parents for permission.": "en/tts/99fcff1e4156.m4a",
+   "Yesterday the boss asked for a response to an important customer.": "en/tts/74d317925926.m4a",
+   "His teacher asked him for a theory about the fall of the former empire.": "en/tts/52809ae558db.m4a",
+   "Sam asks Mrs. Bell for one last favour.": "en/tts/2cb99b433a13.m4a",
+   "If the device wasn't repaired, she would have to ask for a refund.": "en/tts/c7720379173f.m4a",
+   "asked": "en/tts/068e6ad6add2.m4a",
+   "asks": "en/tts/de8f8e6604dd.m4a",
+   "customer": "en/tts/77686c23bd39.m4a",
+   "device": "en/tts/f23865da5dbf.m4a",
+   "empire": "en/tts/bbac830744db.m4a",
+   "fall": "en/tts/839e46ef065e.m4a",
+   "favour": "en/tts/26fb227bfe76.m4a",
+   "permission": "en/tts/10d79d753392.m4a",
+   "refund": "en/tts/6da83d66f144.m4a",
+   "repaired": "en/tts/cd1ca913aa1d.m4a",
+   "response": "en/tts/c98db14d9bed.m4a",
+   "sam": "en/tts/6ba06dd0e6cf.m4a",
+   "teacher": "en/tts/182b8706bd7d.m4a",
+   "wasn't": "en/tts/4010e172dfe7.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "about": "en/tts/688722a467b2.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "ask": "en/tts/91ba0a79872a.m4a",
+   "bell": "en/tts/ba6fc95585f1.m4a",
+   "boss": "en/tts/91e41edc33a9.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "former": "en/tts/ec5323725423.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "important": "en/tts/afeece58ebc5.m4a",
+   "last": "en/tts/e6f0e70b1eb3.m4a",
+   "mrs": "en/tts/8ecafbcb3358.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "parents": "en/tts/d9e7afe0e289.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "theory": "en/tts/29b04e0f88a9.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "would": "en/tts/006058baabf0.m4a",
+   "yesterday": "en/tts/3a6b60816e6b.m4a"
   },
   "es": {
    "pedir": "es/tts/4e59d5e4b6aa.m4a",
@@ -450,7 +1270,6 @@
    "pedían": "es/tts/07ca649e7773.m4a",
    "pedí": "es/tts/f5147f37d563.m4a",
    "pediste": "es/tts/9abaaf7b0e4b.m4a",
-   "pidió": "es/tts/8fd82845b8f0.m4a",
    "pedimos": "es/tts/3e5ccbbf205b.m4a",
    "pedisteis": "es/tts/d3c8d1913bab.m4a",
    "pidieron": "es/tts/624aca0d3097.m4a",
@@ -462,7 +1281,6 @@
    "han pedido": "es/tts/f45460fd0359.m4a",
    "pido": "es/tts/ebff85f51559.m4a",
    "pides": "es/tts/349401934ff5.m4a",
-   "pide": "es/tts/98a93d94999c.m4a",
    "pedís": "es/tts/2c2cf715cf2d.m4a",
    "piden": "es/tts/03577bd530a8.m4a",
    "estoy pidiendo": "es/tts/2372f3398f77.m4a",
@@ -502,7 +1320,69 @@
    "pidieras": "es/tts/39b1867e7464.m4a",
    "pidiéramos": "es/tts/174dc116412a.m4a",
    "pidierais": "es/tts/5e0351ed83dd.m4a",
-   "pidieran": "es/tts/89864b4d8599.m4a"
+   "pidieran": "es/tts/89864b4d8599.m4a",
+   "La policía le había pedido que fuera testigo en un caso difícil.": "es/tts/80dc09ef05ac.m4a",
+   "Sus últimas líneas me pedían que guardara el jarrón en recuerdo de su amor.": "es/tts/41177c8fc556.m4a",
+   "Primero, pidió permiso a sus padres.": "es/tts/d6d58266d617.m4a",
+   "Rubén lloró y pidió perdón a su madre.": "es/tts/bb07513a04c4.m4a",
+   "Ayer el jefe pidió una respuesta para un cliente importante.": "es/tts/563185c31d91.m4a",
+   "Pide un café con leche.": "es/tts/ef3c154ea3d3.m4a",
+   "Marcos cae al agua y pide socorro.": "es/tts/bc6f08103f94.m4a",
+   "Entonces ella llama a Tom y pide ayuda.": "es/tts/2be7c0696b0e.m4a",
+   "amor": "es/tts/eabf0a1d444f.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "cae": "es/tts/3fb580b234b6.m4a",
+   "café": "es/tts/9157448a2eae.m4a",
+   "caso": "es/tts/636b774bc805.m4a",
+   "guardara": "es/tts/399b951e8e24.m4a",
+   "jarrón": "es/tts/4e41f06a1295.m4a",
+   "leche": "es/tts/7ef67889cab2.m4a",
+   "lloró": "es/tts/2af547a72aaa.m4a",
+   "líneas": "es/tts/77e309eff582.m4a",
+   "marcos": "es/tts/2d1961aae25c.m4a",
+   "pedido": "es/tts/83ee7f2140ef.m4a",
+   "permiso": "es/tts/3387f1be06a6.m4a",
+   "primero": "es/tts/2a15f7fee149.m4a",
+   "rubén": "es/tts/ca398e8491f8.m4a",
+   "socorro": "es/tts/98c3867e7ea8.m4a",
+   "testigo": "es/tts/6feeb1d7aad3.m4a",
+   "últimas": "es/tts/8d9be09c14be.m4a",
+   "pidió": "es/tts/8fd82845b8f0.m4a",
+   "pide": "es/tts/98a93d94999c.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "ayer": "es/tts/4e9768bc6861.m4a",
+   "cliente": "es/tts/99859231a607.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "difícil": "es/tts/0e2ecc1bd00d.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "fuera": "es/tts/356c4e1bc1cd.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "importante": "es/tts/7b2dc8fd0ee4.m4a",
+   "jefe": "es/tts/7d3325b17b31.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "llama": "es/tts/7c1664576cab.m4a",
+   "madre": "es/tts/2284a07610bf.m4a",
+   "me": "es/tts/7ef51c0638c2.m4a",
+   "padres": "es/tts/c74c3eba439a.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "perdón": "es/tts/0b8113d79227.m4a",
+   "policía": "es/tts/4d4b7fbec6ed.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "recuerdo": "es/tts/4cc91d89c418.m4a",
+   "respuesta": "es/tts/71cbdf6d568a.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "sus": "es/tts/751d5ef79dd9.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "demander": "fr/tts/b99a170eaac6.m4a",
@@ -566,7 +1446,66 @@
    "ait demandé": "fr/tts/85129e91c556.m4a",
    "ayons demandé": "fr/tts/0a0e7f116d18.m4a",
    "ayez demandé": "fr/tts/79cc193cff9c.m4a",
-   "aient demandé": "fr/tts/af8d0797fbd7.m4a"
+   "aient demandé": "fr/tts/af8d0797fbd7.m4a",
+   "La police lui avait demandé d'être témoin dans une affaire difficile.": "fr/tts/d305a638e640.m4a",
+   "Plus tard dans l'été, il demanda à Claire de partager sa vie.": "fr/tts/b9db9b64e646.m4a",
+   "Rubén a pleuré et a demandé pardon à sa maman.": "fr/tts/e78c6cf9ce90.m4a",
+   "D'abord, elle a demandé la permission à ses parents.": "fr/tts/71b5b192b06b.m4a",
+   "Hier, le chef a demandé une réponse pour un client important.": "fr/tts/655d7dd2bbbc.m4a",
+   "Il demande un café au lait.": "fr/tts/81e0d7f237fb.m4a",
+   "La recette demande une paire de citrons.": "fr/tts/9b4d2fff1765.m4a",
+   "Sam demande une dernière faveur à Mme Bell.": "fr/tts/154474d4e728.m4a",
+   "affaire": "fr/tts/683855104cc7.m4a",
+   "bell": "fr/tts/32f47d97bfe5.m4a",
+   "citrons": "fr/tts/c104b2eb7462.m4a",
+   "claire": "fr/tts/fd925598f28e.m4a",
+   "d'être": "fr/tts/37fab41e97a3.m4a",
+   "dernière": "fr/tts/a1ebe44ff11d.m4a",
+   "difficile": "fr/tts/18ab944ae54f.m4a",
+   "faveur": "fr/tts/5f22847e5e3a.m4a",
+   "lait": "fr/tts/9f2059050583.m4a",
+   "mme": "fr/tts/999ebde7cfc0.m4a",
+   "paire": "fr/tts/e24dcfcf0cff.m4a",
+   "permission": "fr/tts/a6bbfe11111a.m4a",
+   "pleuré": "fr/tts/2c4f6b9cb24a.m4a",
+   "recette": "fr/tts/8122c2fffc1a.m4a",
+   "rubén": "fr/tts/d6eab93fd367.m4a",
+   "témoin": "fr/tts/d108e1bdcae6.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "café": "fr/tts/053891f3a999.m4a",
+   "chef": "fr/tts/84fc95e75894.m4a",
+   "client": "fr/tts/dd7de1031838.m4a",
+   "d'abord": "fr/tts/ae650e840b92.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "demandé": "fr/tts/7fb36b0b98e0.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "hier": "fr/tts/0ca9ed1317e1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "important": "fr/tts/22196b9415fe.m4a",
+   "l'été": "fr/tts/071b98db1312.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "maman": "fr/tts/b5cc28faa260.m4a",
+   "pardon": "fr/tts/238cc2e0cf32.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "partager": "fr/tts/c7d50001553c.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "police": "fr/tts/914abb6dbcce.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "réponse": "fr/tts/fb545cd6183c.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "sam": "fr/tts/91cbc5bb2cdd.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vie": "fr/tts/493cfd3cdd07.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

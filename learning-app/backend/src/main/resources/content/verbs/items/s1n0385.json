@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zasugerowałem / zasugerowałam (wcześniej)",
-    "zasugerowałeś / zasugerowałaś (wcześniej)",
-    "zasugerował / zasugerowała (wcześniej)",
-    "zasugerowaliśmy / zasugerowałyśmy (wcześniej)",
-    "zasugerowaliście / zasugerowałyście (wcześniej)",
-    "zasugerowali / zasugerowały (wcześniej)"
+    "zasugerowałem / zasugerowałam",
+    "zasugerowałeś / zasugerowałaś",
+    "zasugerował / zasugerowała",
+    "zasugerowaliśmy / zasugerowałyśmy",
+    "zasugerowaliście / zasugerowałyście",
+    "zasugerowali / zasugerowały"
    ],
    "LIT": [
     "zasugerowałem / zasugerowałam",
@@ -42,12 +42,12 @@
     "zasugerowali / zasugerowały"
    ],
    "PERF": [
-    "zasugerowałem / zasugerowałam (już)",
-    "zasugerowałeś / zasugerowałaś (już)",
-    "zasugerował / zasugerowała (już)",
-    "zasugerowaliśmy / zasugerowałyśmy (już)",
-    "zasugerowaliście / zasugerowałyście (już)",
-    "zasugerowali / zasugerowały (już)"
+    "zasugerowałem / zasugerowałam",
+    "zasugerowałeś / zasugerowałaś",
+    "zasugerował / zasugerowała",
+    "zasugerowaliśmy / zasugerowałyśmy",
+    "zasugerowaliście / zasugerowałyście",
+    "zasugerowali / zasugerowały"
    ],
    "PRES": [
     "sugeruję",
@@ -58,20 +58,20 @@
     "sugerują"
    ],
    "CONT": [
-    "sugeruję (teraz)",
-    "sugerujesz (teraz)",
-    "sugeruje (teraz)",
-    "sugerujemy (teraz)",
-    "sugerujecie (teraz)",
-    "sugerują (teraz)"
+    "sugeruję",
+    "sugerujesz",
+    "sugeruje",
+    "sugerujemy",
+    "sugerujecie",
+    "sugerują"
    ],
    "NEAR": [
-    "zasugeruję (zaraz)",
-    "zasugerujesz (zaraz)",
-    "zasugeruje (zaraz)",
-    "zasugerujemy (zaraz)",
-    "zasugerujecie (zaraz)",
-    "zasugerują (zaraz)"
+    "zasugeruję",
+    "zasugerujesz",
+    "zasugeruje",
+    "zasugerujemy",
+    "zasugerujecie",
+    "zasugerują"
    ],
    "FUT": [
     "zasugeruję",
@@ -90,12 +90,12 @@
     "zasugerowaliby / zasugerowałyby"
    ],
    "COND2": [
-    "zasugerowałbym / zasugerowałabym (wtedy)",
-    "zasugerowałbyś / zasugerowałabyś (wtedy)",
-    "zasugerowałby / zasugerowałaby (wtedy)",
-    "zasugerowalibyśmy / zasugerowałybyśmy (wtedy)",
-    "zasugerowalibyście / zasugerowałybyście (wtedy)",
-    "zasugerowaliby / zasugerowałyby (wtedy)"
+    "zasugerowałbym / zasugerowałabym",
+    "zasugerowałbyś / zasugerowałabyś",
+    "zasugerowałby / zasugerowałaby",
+    "zasugerowalibyśmy / zasugerowałybyśmy",
+    "zasugerowalibyście / zasugerowałybyście",
+    "zasugerowaliby / zasugerowałyby"
    ],
    "SUBJ": [
     "żebym zasugerował / zasugerowała",
@@ -106,12 +106,12 @@
     "żeby zasugerowali / zasugerowały"
    ],
    "SUBJ2": [
-    "żebym zasugerował / zasugerowała (wtedy)",
-    "żebyś zasugerował / zasugerowała (wtedy)",
-    "żeby zasugerował / zasugerowała (wtedy)",
-    "żebyśmy zasugerowali / zasugerowały (wtedy)",
-    "żebyście zasugerowali / zasugerowały (wtedy)",
-    "żeby zasugerowali / zasugerowały (wtedy)"
+    "żebym zasugerował / zasugerowała",
+    "żebyś zasugerował / zasugerowała",
+    "żeby zasugerował / zasugerowała",
+    "żebyśmy zasugerowali / zasugerowały",
+    "żebyście zasugerowali / zasugerowały",
+    "żeby zasugerowali / zasugerowały"
    ]
   },
   "en": {
@@ -410,16 +410,352 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "A boy suggested shouting that there was an emergency.",
+     "pl": "Jeden chłopiec zasugerował krzyczeć, że jest nagły wypadek.",
+     "es": "Un niño sugirió gritar que había una emergencia.",
+     "fr": "Un enfant a suggéré de crier qu'il y avait une urgence."
+    },
+    {
+     "en": "Then Zoé suggested a small concert for the neighbors.",
+     "pl": "Wtedy Zoé zaproponowała mały koncert dla sąsiadów.",
+     "es": "Entonces Zoé propuso un pequeño concierto para los vecinos.",
+     "fr": "Alors Zoé a proposé un petit concert pour les voisins."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "One Saturday, Julie suggests a trip to the seaside.",
+     "pl": "W sobotę Julie proponuje wyjazd nad morze.",
+     "es": "Un sábado, Julie propone un viaje a la orilla del mar.",
+     "fr": "Un samedi, Julie propose un voyage au bord de la mer."
+    },
+    {
+     "en": "One day, his friend Olivia suggests a hike in the mountains.",
+     "pl": "Pewnego dnia jego przyjaciółka Olivia proponuje mu wędrówkę po górach.",
+     "es": "Un día, su amiga Olivia le propone una caminata por la montaña.",
+     "fr": "Un jour, son amie Olivia lui propose une randonnée en montagne."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Un niño sugirió gritar que había una emergencia.",
+     "pl": "Jeden chłopiec zasugerował krzyczeć, że jest nagły wypadek.",
+     "fr": "Un enfant a suggéré de crier qu'il y avait une urgence."
+    },
+    {
+     "es": "Respondió con amabilidad y sugirió un plan diferente.",
+     "pl": "Odpowiedział uprzejmie i zasugerował inny plan.",
+     "fr": "Il a répondu poliment et a suggéré un autre plan."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Il a répondu poliment et a suggéré un autre plan.",
+     "pl": "Odpowiedział uprzejmie i zasugerował inny plan.",
+     "es": "Respondió con amabilidad y sugirió un plan diferente."
+    },
+    {
+     "fr": "Un enfant a suggéré de crier qu'il y avait une urgence.",
+     "pl": "Jeden chłopiec zasugerował krzyczeć, że jest nagły wypadek.",
+     "es": "Un niño sugirió gritar que había una emergencia."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "boy": {
+    "pl": "chłopiec",
+    "es": "niño",
+    "fr": "garçon"
+   },
+   "concert": {
+    "pl": "koncert",
+    "es": "concierto",
+    "fr": "concert"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "emergency": {
+    "pl": "nagły wypadek",
+    "es": "emergencia",
+    "fr": "urgence"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "friend": {
+    "pl": "przyjaciel",
+    "es": "amigo",
+    "fr": "ami"
+   },
+   "hike": {
+    "pl": "wędrówka piesza",
+    "es": "caminata (por la montaña)",
+    "fr": "randonnée"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "julie": {
+    "pl": "Julie (imię)",
+    "es": "Julie (nombre)",
+    "fr": "Julie (prénom)"
+   },
+   "mountains": {
+    "pl": "góry",
+    "es": "montañas",
+    "fr": "montagnes"
+   },
+   "neighbors": {
+    "pl": "sąsiedzi",
+    "es": "vecinos",
+    "fr": "voisins"
+   },
+   "olivia": {
+    "pl": "Olivia (imię)",
+    "es": "Olivia (nombre)",
+    "fr": "Olivia (prénom)"
+   },
+   "one": {
+    "pl": "pewnego",
+    "es": "un",
+    "fr": "un"
+   },
+   "saturday": {
+    "pl": "sobota",
+    "es": "sábado",
+    "fr": "samedi"
+   },
+   "seaside": {
+    "pl": "nadmorskie",
+    "es": "la orilla del mar",
+    "fr": "au bord de la mer"
+   },
+   "shouting": {
+    "pl": "krzyki",
+    "es": "gritos (shout – gritar)",
+    "fr": "cris"
+   },
+   "small": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "suggested": {
+    "pl": "zaproponowała",
+    "es": "sugirió",
+    "fr": "a proposé"
+   },
+   "suggests": {
+    "pl": "proponuje",
+    "es": "propone",
+    "fr": "propose"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "then": {
+    "pl": "potem",
+    "es": "entonces",
+    "fr": "alors"
+   },
+   "there": {
+    "pl": "tam",
+    "es": "allí",
+    "fr": "là"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "trip": {
+    "pl": "podróż",
+    "es": "viaje",
+    "fr": "voyage"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "zoé": {
+    "pl": "Zoé (imię)",
+    "es": "Zoé (nombre)",
+    "fr": "Zoé (prénom)"
+   }
+  },
+  "es": {
+   "amabilidad": {
+    "pl": "życzliwość",
+    "fr": "gentillesse"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "diferente": {
+    "pl": "inne, inaczej",
+    "fr": "différent"
+   },
+   "emergencia": {
+    "pl": "nagły wypadek",
+    "fr": "urgence"
+   },
+   "gritar": {
+    "pl": "krzyczeć",
+    "fr": "crier"
+   },
+   "había": {
+    "pl": "był (czas zaprzeszły)",
+    "fr": "avait (plus-que-parfait)"
+   },
+   "niño": {
+    "pl": "chłopiec",
+    "fr": "garçon"
+   },
+   "plan": {
+    "pl": "plan",
+    "fr": "plan"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "respondió": {
+    "pl": "odpowiedział",
+    "fr": "répondit"
+   },
+   "sugirió": {
+    "pl": "zasugerowała",
+    "fr": "suggéra"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "autre": {
+    "pl": "inny",
+    "es": "otro"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "crier": {
+    "pl": "krzyczeć",
+    "es": "gritar"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "enfant": {
+    "pl": "dziecko",
+    "es": "niño"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "plan": {
+    "pl": "plan",
+    "es": "plan"
+   },
+   "poliment": {
+    "pl": "uprzejmie",
+    "es": "cortésmente"
+   },
+   "qu'il": {
+    "pl": "że on",
+    "es": "que él"
+   },
+   "répondu": {
+    "pl": "odpowiedział",
+    "es": "respondió"
+   },
+   "suggéré": {
+    "pl": "zasugerował",
+    "es": "sugirió"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "urgence": {
+    "pl": "nagły wypadek",
+    "es": "emergencia"
+   },
+   "y": {
+    "pl": "tam",
+    "es": "allí"
+   }
+  }
  },
  "audio": {
   "en": {
    "to suggest": "en/tts/983aff57aac4.m4a",
    "had suggested": "en/tts/b651b26eb29f.m4a",
-   "suggested": "en/tts/52200a7ffc38.m4a",
    "have suggested": "en/tts/c4e2e949acfe.m4a",
    "has suggested": "en/tts/fcc155806ed3.m4a",
    "suggest": "en/tts/0dd5b84fc783.m4a",
@@ -434,7 +770,40 @@
    "were suggesting": "en/tts/b3b49fe7ec32.m4a",
    "am suggesting": "en/tts/0876dd7991ed.m4a",
    "are suggesting": "en/tts/3ccddcbe387e.m4a",
-   "is suggesting": "en/tts/0ea997ab8f45.m4a"
+   "is suggesting": "en/tts/0ea997ab8f45.m4a",
+   "A boy suggested shouting that there was an emergency.": "en/tts/e1aff65f2bd1.m4a",
+   "Then Zoé suggested a small concert for the neighbors.": "en/tts/15b1a75f4a7a.m4a",
+   "One Saturday, Julie suggests a trip to the seaside.": "en/tts/33271339264d.m4a",
+   "One day, his friend Olivia suggests a hike in the mountains.": "en/tts/e7421d558994.m4a",
+   "concert": "en/tts/4e04298086e5.m4a",
+   "emergency": "en/tts/43acdf0dba5a.m4a",
+   "seaside": "en/tts/1d0ab5448ea4.m4a",
+   "suggested": "en/tts/52200a7ffc38.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "boy": "en/tts/5adb761bfb23.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "friend": "en/tts/9f910d787bd4.m4a",
+   "hike": "en/tts/a423506f8832.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "julie": "en/tts/c2ee36c032aa.m4a",
+   "mountains": "en/tts/78bf0358893d.m4a",
+   "neighbors": "en/tts/4dc7f9e7985c.m4a",
+   "olivia": "en/tts/5f352693549a.m4a",
+   "one": "en/tts/773035adf4fd.m4a",
+   "saturday": "en/tts/b048a2e59141.m4a",
+   "shouting": "en/tts/f2c5218ff187.m4a",
+   "small": "en/tts/4f1624312440.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "then": "en/tts/93e76da41afb.m4a",
+   "there": "en/tts/9c0ebb3779b5.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "trip": "en/tts/919cc1475e20.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "zoé": "en/tts/fbabd7648388.m4a"
   },
   "es": {
    "sugerir": "es/tts/9fdee5cfd094.m4a",
@@ -450,7 +819,6 @@
    "sugerían": "es/tts/283e947df54f.m4a",
    "sugerí": "es/tts/697b969d65f3.m4a",
    "sugeriste": "es/tts/2a49a2f4f197.m4a",
-   "sugirió": "es/tts/f449b2609a4b.m4a",
    "sugerimos": "es/tts/37b42a885518.m4a",
    "sugeristeis": "es/tts/a982bc218259.m4a",
    "sugirieron": "es/tts/5b3074f77b8c.m4a",
@@ -502,7 +870,23 @@
    "sugirieras": "es/tts/2c7c3b85a6c4.m4a",
    "sugiriéramos": "es/tts/532f78ef02ae.m4a",
    "sugirierais": "es/tts/a752d0f1f21c.m4a",
-   "sugirieran": "es/tts/2e5036b30978.m4a"
+   "sugirieran": "es/tts/2e5036b30978.m4a",
+   "Un niño sugirió gritar que había una emergencia.": "es/tts/a0e1d555b670.m4a",
+   "emergencia": "es/tts/a746b8061571.m4a",
+   "niño": "es/tts/c83346f70e8c.m4a",
+   "sugirió": "es/tts/f449b2609a4b.m4a",
+   "Respondió con amabilidad y sugirió un plan diferente.": "es/tts/b5c8540c2e7e.m4a",
+   "amabilidad": "es/tts/d1107abb6dd7.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "diferente": "es/tts/653fef6e13ba.m4a",
+   "gritar": "es/tts/a8901a9179e7.m4a",
+   "había": "es/tts/4c0b601de720.m4a",
+   "plan": "es/tts/c40200b936c3.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "respondió": "es/tts/d79651c236dd.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "suggérer": "fr/tts/a0ec3af3c9e3.m4a",
@@ -566,7 +950,26 @@
    "ait suggéré": "fr/tts/74db8d93213e.m4a",
    "ayons suggéré": "fr/tts/cf5e741ca7bf.m4a",
    "ayez suggéré": "fr/tts/0db2b1afafb4.m4a",
-   "aient suggéré": "fr/tts/1dc43d24bf97.m4a"
+   "aient suggéré": "fr/tts/1dc43d24bf97.m4a",
+   "Un enfant a suggéré de crier qu'il y avait une urgence.": "fr/tts/77de59740e92.m4a",
+   "enfant": "fr/tts/a76a867b82f4.m4a",
+   "urgence": "fr/tts/1718a6332b00.m4a",
+   "Il a répondu poliment et a suggéré un autre plan.": "fr/tts/7649d6f70744.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "autre": "fr/tts/0ae0c8215f24.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "crier": "fr/tts/bfa6ded207b5.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "plan": "fr/tts/ed49c4f34f7c.m4a",
+   "poliment": "fr/tts/c4819a4640c0.m4a",
+   "qu'il": "fr/tts/b4d69cbe602b.m4a",
+   "répondu": "fr/tts/1cad9e4c6598.m4a",
+   "suggéré": "fr/tts/772106256f30.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "y": "fr/tts/fba3fe4f5941.m4a"
   }
  }
 }

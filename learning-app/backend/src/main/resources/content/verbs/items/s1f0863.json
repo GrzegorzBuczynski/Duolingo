@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "naprawiłem / naprawiłam (wcześniej)",
-    "naprawiłeś / naprawiłaś (wcześniej)",
-    "naprawił / naprawiła (wcześniej)",
-    "naprawiliśmy / naprawiłyśmy (wcześniej)",
-    "naprawiliście / naprawiłyście (wcześniej)",
-    "naprawili / naprawiły (wcześniej)"
+    "naprawiłem / naprawiłam",
+    "naprawiłeś / naprawiłaś",
+    "naprawił / naprawiła",
+    "naprawiliśmy / naprawiłyśmy",
+    "naprawiliście / naprawiłyście",
+    "naprawili / naprawiły"
    ],
    "LIT": [
     "naprawiłem / naprawiłam",
@@ -42,12 +42,12 @@
     "naprawili / naprawiły"
    ],
    "PERF": [
-    "naprawiłem / naprawiłam (już)",
-    "naprawiłeś / naprawiłaś (już)",
-    "naprawił / naprawiła (już)",
-    "naprawiliśmy / naprawiłyśmy (już)",
-    "naprawiliście / naprawiłyście (już)",
-    "naprawili / naprawiły (już)"
+    "naprawiłem / naprawiłam",
+    "naprawiłeś / naprawiłaś",
+    "naprawił / naprawiła",
+    "naprawiliśmy / naprawiłyśmy",
+    "naprawiliście / naprawiłyście",
+    "naprawili / naprawiły"
    ],
    "PRES": [
     "naprawiam",
@@ -58,20 +58,20 @@
     "naprawiają"
    ],
    "CONT": [
-    "naprawiam (teraz)",
-    "naprawiasz (teraz)",
-    "naprawia (teraz)",
-    "naprawiamy (teraz)",
-    "naprawiacie (teraz)",
-    "naprawiają (teraz)"
+    "naprawiam",
+    "naprawiasz",
+    "naprawia",
+    "naprawiamy",
+    "naprawiacie",
+    "naprawiają"
    ],
    "NEAR": [
-    "naprawię (zaraz)",
-    "naprawisz (zaraz)",
-    "naprawi (zaraz)",
-    "naprawimy (zaraz)",
-    "naprawicie (zaraz)",
-    "naprawią (zaraz)"
+    "naprawię",
+    "naprawisz",
+    "naprawi",
+    "naprawimy",
+    "naprawicie",
+    "naprawią"
    ],
    "FUT": [
     "naprawię",
@@ -90,12 +90,12 @@
     "naprawiliby / naprawiłyby"
    ],
    "COND2": [
-    "naprawiłbym / naprawiłabym (wtedy)",
-    "naprawiłbyś / naprawiłabyś (wtedy)",
-    "naprawiłby / naprawiłaby (wtedy)",
-    "naprawilibyśmy / naprawiłybyśmy (wtedy)",
-    "naprawilibyście / naprawiłybyście (wtedy)",
-    "naprawiliby / naprawiłyby (wtedy)"
+    "naprawiłbym / naprawiłabym",
+    "naprawiłbyś / naprawiłabyś",
+    "naprawiłby / naprawiłaby",
+    "naprawilibyśmy / naprawiłybyśmy",
+    "naprawilibyście / naprawiłybyście",
+    "naprawiliby / naprawiłyby"
    ],
    "SUBJ": [
     "żebym naprawił / naprawiła",
@@ -106,12 +106,12 @@
     "żeby naprawili / naprawiły"
    ],
    "SUBJ2": [
-    "żebym naprawił / naprawiła (wtedy)",
-    "żebyś naprawił / naprawiła (wtedy)",
-    "żeby naprawił / naprawiła (wtedy)",
-    "żebyśmy naprawili / naprawiły (wtedy)",
-    "żebyście naprawili / naprawiły (wtedy)",
-    "żeby naprawili / naprawiły (wtedy)"
+    "żebym naprawił / naprawiła",
+    "żebyś naprawił / naprawiła",
+    "żeby naprawił / naprawiła",
+    "żebyśmy naprawili / naprawiły",
+    "żebyście naprawili / naprawiły",
+    "żeby naprawili / naprawiły"
    ]
   },
   "en": {
@@ -410,19 +410,398 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "IMPF": [
+    {
+     "en": "While she was repairing it, a patrol appeared, and she felt a real threat.",
+     "pl": "Podczas gdy go naprawiała, pojawił się patrol i poczuła prawdziwe zagrożenie.",
+     "es": "Mientras lo reparaba, apareció una patrulla y sintió una amenaza real.",
+     "fr": "Pendant qu'elle le réparait, une patrouille est apparue, et elle a senti une vraie menace."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "Mientras lo reparaba, apareció una patrulla y sintió una amenaza real.",
+     "pl": "Podczas gdy go naprawiała, pojawił się patrol i poczuła prawdziwe zagrożenie.",
+     "fr": "Pendant qu'elle le réparait, une patrouille est apparue, et elle a senti une vraie menace."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Lo reparó rápidamente con una parte barata.",
+     "pl": "Naprawił go szybko za pomocą taniej części.",
+     "fr": "Il l'a réparé rapidement avec une pièce économique."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Toma un tornillo de su caja y repara la valla.",
+     "pl": "Bierze śrubę ze swojej skrzynki i naprawia płot.",
+     "fr": "Il prend une vis dans sa boîte et répare la clôture."
+    },
+    {
+     "es": "El pintor repara una pared vieja detrás de la cocina.",
+     "pl": "Malarz naprawia starą ścianę za kuchnią.",
+     "fr": "Le peintre répare un vieux mur derrière la cuisine."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Il l'a réparé rapidement avec une pièce économique.",
+     "pl": "Naprawił go szybko za pomocą taniej części zamiennej.",
+     "es": "Lo reparó rápidamente con una parte barata."
+    },
+    {
+     "fr": "Quand le technicien est enfin arrivé, il a réparé l'appareil en une heure.",
+     "pl": "Kiedy w końcu przyszedł technik, naprawił urządzenie w godzinę.",
+     "es": "Cuando por fin llegó el técnico, arregló el aparato en una hora."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Le peintre répare un vieux mur derrière la cuisine.",
+     "pl": "Malarz naprawia stary mur za kuchnią.",
+     "es": "El pintor repara una pared vieja detrás de la cocina."
+    },
+    {
+     "fr": "Il prend une vis dans sa boîte et répare la clôture.",
+     "pl": "Bierze śrubę ze swojej skrzynki i naprawia płot.",
+     "es": "Toma un tornillo de su caja y repara la valla."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "appeared": {
+    "pl": "pojawił się",
+    "es": "apareció",
+    "fr": "est apparu"
+   },
+   "felt": {
+    "pl": "poczuł",
+    "es": "sintió",
+    "fr": "se sentait"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "patrol": {
+    "pl": "patrol",
+    "es": "patrulla",
+    "fr": "patrouille"
+   },
+   "real": {
+    "pl": "prawdziwy",
+    "es": "verdadero",
+    "fr": "vrai"
+   },
+   "repairing": {
+    "pl": "naprawiała",
+    "es": "reparando",
+    "fr": "réparait"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "threat": {
+    "pl": "zagrożenie",
+    "es": "amenaza",
+    "fr": "menace"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   },
+   "while": {
+    "pl": "podczas gdy",
+    "es": "mientras",
+    "fr": "pendant que"
+   }
+  },
+  "es": {
+   "amenaza": {
+    "pl": "zagrożenie",
+    "fr": "menace"
+   },
+   "apareció": {
+    "pl": "pojawił się",
+    "fr": "est apparue"
+   },
+   "barata": {
+    "pl": "tania",
+    "fr": "bon marché, économique"
+   },
+   "caja": {
+    "pl": "pudełko",
+    "fr": "boîte"
+   },
+   "cocina": {
+    "pl": "kuchnia",
+    "fr": "cuisine"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "detrás": {
+    "pl": "za",
+    "fr": "derrière"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "mientras": {
+    "pl": "podczas gdy",
+    "fr": "pendant que"
+   },
+   "pared": {
+    "pl": "ściana",
+    "fr": "mur"
+   },
+   "parte": {
+    "pl": "część",
+    "fr": "partie"
+   },
+   "patrulla": {
+    "pl": "patrol",
+    "fr": "patrouille"
+   },
+   "pintor": {
+    "pl": "malarz",
+    "fr": "peintre"
+   },
+   "real": {
+    "pl": "prawdziwy",
+    "fr": "réel"
+   },
+   "repara": {
+    "pl": "naprawia",
+    "fr": "répare"
+   },
+   "reparaba": {
+    "pl": "naprawiała",
+    "fr": "elle le réparait"
+   },
+   "reparó": {
+    "pl": "naprawił",
+    "fr": "il a réparé"
+   },
+   "rápidamente": {
+    "pl": "szybko",
+    "fr": "rapidement"
+   },
+   "sintió": {
+    "pl": "poczuł",
+    "fr": "a ressenti"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "toma": {
+    "pl": "bierze",
+    "fr": "prend"
+   },
+   "tornillo": {
+    "pl": "śruba",
+    "fr": "vis"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "valla": {
+    "pl": "płot",
+    "fr": "clôture"
+   },
+   "vieja": {
+    "pl": "stara",
+    "fr": "vieille"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "arrivé": {
+    "pl": "dotarł",
+    "es": "llegó"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "boîte": {
+    "pl": "pudełko",
+    "es": "caja"
+   },
+   "clôture": {
+    "pl": "płot",
+    "es": "valla"
+   },
+   "cuisine": {
+    "pl": "kuchnia",
+    "es": "cocina"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "derrière": {
+    "pl": "za",
+    "es": "detrás de"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "enfin": {
+    "pl": "w końcu",
+    "es": "por fin"
+   },
+   "est": {
+    "pl": "jest",
+    "es": "es"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "heure": {
+    "pl": "godzina",
+    "es": "hora"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'a": {
+    "pl": "ją (zaimek + avoir)",
+    "es": "la (pronombre + avoir)"
+   },
+   "l'appareil": {
+    "pl": "aparat",
+    "es": "la cámara"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "mur": {
+    "pl": "ściana",
+    "es": "pared"
+   },
+   "peintre": {
+    "pl": "malarz",
+    "es": "pintor"
+   },
+   "pièce": {
+    "pl": "pokój",
+    "es": "moneda"
+   },
+   "prend": {
+    "pl": "bierze",
+    "es": "toma"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "rapidement": {
+    "pl": "szybko",
+    "es": "rápidamente"
+   },
+   "répare": {
+    "pl": "naprawia",
+    "es": "repara"
+   },
+   "réparé": {
+    "pl": "naprawił",
+    "es": "reparado, reparó"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "technicien": {
+    "pl": "technik",
+    "es": "técnico"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "vieux": {
+    "pl": "stary",
+    "es": "viejo"
+   },
+   "vis": {
+    "pl": "śruba",
+    "es": "tornillo"
+   },
+   "économique": {
+    "pl": "tani",
+    "es": "barato, económico"
+   }
+  }
  },
  "audio": {
   "en": {
    "to repair": "en/tts/072bb8ea72e1.m4a",
    "had repaired": "en/tts/d17d006bdd8b.m4a",
-   "repaired": "en/tts/cd1ca913aa1d.m4a",
    "have repaired": "en/tts/3027f40e0571.m4a",
    "has repaired": "en/tts/c9faefddecee.m4a",
-   "repair": "en/tts/a143e9708422.m4a",
    "repairs": "en/tts/a177df800dd1.m4a",
    "am going to repair": "en/tts/086045055400.m4a",
    "are going to repair": "en/tts/5965a466dedf.m4a",
@@ -434,7 +813,22 @@
    "were repairing": "en/tts/b3fea9a09242.m4a",
    "am repairing": "en/tts/27521d968083.m4a",
    "are repairing": "en/tts/051b1fa92cc3.m4a",
-   "is repairing": "en/tts/c43e92376689.m4a"
+   "is repairing": "en/tts/c43e92376689.m4a",
+   "While she was repairing it, a patrol appeared, and she felt a real threat.": "en/tts/eced0558007d.m4a",
+   "appeared": "en/tts/281a3999e676.m4a",
+   "patrol": "en/tts/096d9427d941.m4a",
+   "repairing": "en/tts/f1e2d1ca6a6b.m4a",
+   "repaired": "en/tts/cd1ca913aa1d.m4a",
+   "repair": "en/tts/a143e9708422.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "felt": "en/tts/365c5fde9977.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "real": "en/tts/337c68d836dc.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "threat": "en/tts/b83506a0e939.m4a",
+   "was": "en/tts/558a123d259a.m4a",
+   "while": "en/tts/65436a1b3ce3.m4a"
   },
   "es": {
    "reparar": "es/tts/4f28c7e7c651.m4a",
@@ -502,10 +896,40 @@
    "repararas": "es/tts/c347a4212a45.m4a",
    "reparáramos": "es/tts/d32373982f3c.m4a",
    "repararais": "es/tts/1dc4dd3d9d25.m4a",
-   "repararan": "es/tts/c8581d63f51a.m4a"
+   "repararan": "es/tts/c8581d63f51a.m4a",
+   "Mientras lo reparaba, apareció una patrulla y sintió una amenaza real.": "es/tts/c9d221a28217.m4a",
+   "Lo reparó rápidamente con una parte barata.": "es/tts/d92b6c334877.m4a",
+   "Toma un tornillo de su caja y repara la valla.": "es/tts/f0dbdf4886db.m4a",
+   "El pintor repara una pared vieja detrás de la cocina.": "es/tts/e49f3df30102.m4a",
+   "amenaza": "es/tts/a2a124a42edd.m4a",
+   "barata": "es/tts/255d720ca003.m4a",
+   "patrulla": "es/tts/24f9d4d379ff.m4a",
+   "pintor": "es/tts/b80db0465e64.m4a",
+   "tornillo": "es/tts/1b576241f09e.m4a",
+   "apareció": "es/tts/802242b26ddc.m4a",
+   "caja": "es/tts/72e066021819.m4a",
+   "cocina": "es/tts/05a15a3a07d4.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "detrás": "es/tts/997c7745386a.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "mientras": "es/tts/f5c3b8e1da89.m4a",
+   "pared": "es/tts/41a502b10a0f.m4a",
+   "parte": "es/tts/d5b14290e5e3.m4a",
+   "real": "es/tts/56ea65372304.m4a",
+   "rápidamente": "es/tts/1363672ddf43.m4a",
+   "sintió": "es/tts/67097d662ec9.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "toma": "es/tts/72af71db9d7e.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "valla": "es/tts/2f5d3ceb7dd4.m4a",
+   "vieja": "es/tts/6cc74dda5e74.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
-   "réparer": "fr/tts/c653f5844d0e.m4a",
    "avais réparé": "fr/tts/bb85535d0268.m4a",
    "avait réparé": "fr/tts/0842af5e03a9.m4a",
    "avions réparé": "fr/tts/0937d3ada0aa.m4a",
@@ -566,7 +990,44 @@
    "ait réparé": "fr/tts/071b0e779ba6.m4a",
    "ayons réparé": "fr/tts/6e069098dd86.m4a",
    "ayez réparé": "fr/tts/4497e9134118.m4a",
-   "aient réparé": "fr/tts/35da65d832e4.m4a"
+   "aient réparé": "fr/tts/35da65d832e4.m4a",
+   "Il l'a réparé rapidement avec une pièce économique.": "fr/tts/3147f7581aa8.m4a",
+   "Quand le technicien est enfin arrivé, il a réparé l'appareil en une heure.": "fr/tts/bbd3a4e39f20.m4a",
+   "Le peintre répare un vieux mur derrière la cuisine.": "fr/tts/00929a456b8b.m4a",
+   "Il prend une vis dans sa boîte et répare la clôture.": "fr/tts/58ae57858939.m4a",
+   "clôture": "fr/tts/325d667b9ac8.m4a",
+   "l'appareil": "fr/tts/ff9913542ea7.m4a",
+   "peintre": "fr/tts/9aa0d8382cbc.m4a",
+   "réparé": "fr/tts/574a5a1e65f6.m4a",
+   "technicien": "fr/tts/6f4fff8a845a.m4a",
+   "économique": "fr/tts/a15556f8eee4.m4a",
+   "réparer": "fr/tts/c653f5844d0e.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrivé": "fr/tts/894c08add73c.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "boîte": "fr/tts/1d4fa57eb91f.m4a",
+   "cuisine": "fr/tts/a72666f9fca0.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "derrière": "fr/tts/3812cb6775f6.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "enfin": "fr/tts/cb8b5bb7b2fa.m4a",
+   "est": "fr/tts/b6b58ebc7413.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "heure": "fr/tts/9a1bae111ca1.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "l'a": "fr/tts/b0576db81431.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "mur": "fr/tts/4abcf30548e1.m4a",
+   "pièce": "fr/tts/630a02f239ca.m4a",
+   "prend": "fr/tts/3c00cfdf8ce5.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "rapidement": "fr/tts/fd79cb1910ae.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "vieux": "fr/tts/e30c80e35267.m4a",
+   "vis": "fr/tts/0b57ef27c6aa.m4a"
   }
  }
 }

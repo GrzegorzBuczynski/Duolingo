@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "odwiedziłem / odwiedziłam (wcześniej)",
-    "odwiedziłeś / odwiedziłaś (wcześniej)",
-    "odwiedził / odwiedziła (wcześniej)",
-    "odwiedziliśmy / odwiedziłyśmy (wcześniej)",
-    "odwiedziliście / odwiedziłyście (wcześniej)",
-    "odwiedzili / odwiedziły (wcześniej)"
+    "odwiedziłem / odwiedziłam",
+    "odwiedziłeś / odwiedziłaś",
+    "odwiedził / odwiedziła",
+    "odwiedziliśmy / odwiedziłyśmy",
+    "odwiedziliście / odwiedziłyście",
+    "odwiedzili / odwiedziły"
    ],
    "LIT": [
     "odwiedziłem / odwiedziłam",
@@ -42,12 +42,12 @@
     "odwiedzili / odwiedziły"
    ],
    "PERF": [
-    "odwiedziłem / odwiedziłam (już)",
-    "odwiedziłeś / odwiedziłaś (już)",
-    "odwiedził / odwiedziła (już)",
-    "odwiedziliśmy / odwiedziłyśmy (już)",
-    "odwiedziliście / odwiedziłyście (już)",
-    "odwiedzili / odwiedziły (już)"
+    "odwiedziłem / odwiedziłam",
+    "odwiedziłeś / odwiedziłaś",
+    "odwiedził / odwiedziła",
+    "odwiedziliśmy / odwiedziłyśmy",
+    "odwiedziliście / odwiedziłyście",
+    "odwiedzili / odwiedziły"
    ],
    "PRES": [
     "odwiedzam",
@@ -58,20 +58,20 @@
     "odwiedzają"
    ],
    "CONT": [
-    "odwiedzam (teraz)",
-    "odwiedzasz (teraz)",
-    "odwiedza (teraz)",
-    "odwiedzamy (teraz)",
-    "odwiedzacie (teraz)",
-    "odwiedzają (teraz)"
+    "odwiedzam",
+    "odwiedzasz",
+    "odwiedza",
+    "odwiedzamy",
+    "odwiedzacie",
+    "odwiedzają"
    ],
    "NEAR": [
-    "odwiedzę (zaraz)",
-    "odwiedzisz (zaraz)",
-    "odwiedzi (zaraz)",
-    "odwiedzimy (zaraz)",
-    "odwiedzicie (zaraz)",
-    "odwiedzą (zaraz)"
+    "odwiedzę",
+    "odwiedzisz",
+    "odwiedzi",
+    "odwiedzimy",
+    "odwiedzicie",
+    "odwiedzą"
    ],
    "FUT": [
     "odwiedzę",
@@ -90,12 +90,12 @@
     "odwiedziliby / odwiedziłyby"
    ],
    "COND2": [
-    "odwiedziłbym / odwiedziłabym (wtedy)",
-    "odwiedziłbyś / odwiedziłabyś (wtedy)",
-    "odwiedziłby / odwiedziłaby (wtedy)",
-    "odwiedzilibyśmy / odwiedziłybyśmy (wtedy)",
-    "odwiedzilibyście / odwiedziłybyście (wtedy)",
-    "odwiedziliby / odwiedziłyby (wtedy)"
+    "odwiedziłbym / odwiedziłabym",
+    "odwiedziłbyś / odwiedziłabyś",
+    "odwiedziłby / odwiedziłaby",
+    "odwiedzilibyśmy / odwiedziłybyśmy",
+    "odwiedzilibyście / odwiedziłybyście",
+    "odwiedziliby / odwiedziłyby"
    ],
    "SUBJ": [
     "żebym odwiedził / odwiedziła",
@@ -106,12 +106,12 @@
     "żeby odwiedzili / odwiedziły"
    ],
    "SUBJ2": [
-    "żebym odwiedził / odwiedziła (wtedy)",
-    "żebyś odwiedził / odwiedziła (wtedy)",
-    "żeby odwiedził / odwiedziła (wtedy)",
-    "żebyśmy odwiedzili / odwiedziły (wtedy)",
-    "żebyście odwiedzili / odwiedziły (wtedy)",
-    "żeby odwiedzili / odwiedziły (wtedy)"
+    "żebym odwiedził / odwiedziła",
+    "żebyś odwiedził / odwiedziła",
+    "żeby odwiedził / odwiedziła",
+    "żebyśmy odwiedzili / odwiedziły",
+    "żebyście odwiedzili / odwiedziły",
+    "żeby odwiedzili / odwiedziły"
    ]
   },
   "en": {
@@ -410,10 +410,167 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {},
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Le lendemain, elle lui rendit visite pour comprendre ce malentendu gênant.",
+     "pl": "Następnego dnia złożyła mu wizytę, żeby zrozumieć to krępujące nieporozumienie.",
+     "es": "Al día siguiente visitó al señor de al lado para comprender aquel malentendido embarazoso."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Aujourd'hui, l'intervieweuse rend visite à chaque personne ici.",
+     "pl": "Dziś prowadząca wywiad odwiedza tu każdą osobę.",
+     "es": "Hoy una entrevistadora visita a cada persona aquí."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Leo rendra visite à Paul dans deux semaines.",
+     "pl": "Leo odwiedzi Paula za dwa tygodnie.",
+     "es": "Su amigo Leo viene de visita dentro de dos semanas."
+    },
+    {
+     "fr": "Il les plantera l'été prochain, quand il rendra visite à Tom.",
+     "pl": "Posadzi je przyszłego lata, kiedy znów odwiedzi Toma.",
+     "es": "Las plantará el verano que viene, cuando visite a Tom otra vez."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
   "es": {},
-  "fr": {}
+  "fr": {
+   "aujourd'hui": {
+    "pl": "dziś",
+    "es": "hoy"
+   },
+   "ce": {
+    "pl": "ten",
+    "es": "este"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "comprendre": {
+    "pl": "zrozumieć",
+    "es": "comprender"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "deux": {
+    "pl": "dwa",
+    "es": "dos"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "gênant": {
+    "pl": "niezręczny",
+    "es": "incómodo"
+   },
+   "ici": {
+    "pl": "tutaj",
+    "es": "aquí"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "l'intervieweuse": {
+    "pl": "kobieta przeprowadzająca wywiad",
+    "es": "la entrevistadora"
+   },
+   "l'été": {
+    "pl": "lato",
+    "es": "el verano"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "lendemain": {
+    "pl": "następnego dnia",
+    "es": "día siguiente"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "es": "Leo (nombre)"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "malentendu": {
+    "pl": "nieporozumienie",
+    "es": "malentendido"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)"
+   },
+   "personne": {
+    "pl": "nikt",
+    "es": "nadie"
+   },
+   "plantera": {
+    "pl": "posadzi",
+    "es": "plantará"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "prochain": {
+    "pl": "przyszły",
+    "es": "próximo"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "rend": {
+    "pl": "oddaje",
+    "es": "devuelve"
+   },
+   "rendit": {
+    "pl": "oddał",
+    "es": "devolvió"
+   },
+   "rendra": {
+    "pl": "rendre visite – odwiedzi",
+    "es": "rendre visite – visitará"
+   },
+   "semaines": {
+    "pl": "tygodnie",
+    "es": "semanas"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "visite": {
+    "pl": "wizyta",
+    "es": "visita"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -567,7 +724,42 @@
    "ait rendu visite": "fr/tts/6e876415c16b.m4a",
    "ayons rendu visite": "fr/tts/7539da5cf3a0.m4a",
    "ayez rendu visite": "fr/tts/1e3da14f3dbb.m4a",
-   "aient rendu visite": "fr/tts/f623526efd65.m4a"
+   "aient rendu visite": "fr/tts/f623526efd65.m4a",
+   "Le lendemain, elle lui rendit visite pour comprendre ce malentendu gênant.": "fr/tts/8b1b5b3e0415.m4a",
+   "Aujourd'hui, l'intervieweuse rend visite à chaque personne ici.": "fr/tts/3c4c621529c5.m4a",
+   "Leo rendra visite à Paul dans deux semaines.": "fr/tts/564c95a38811.m4a",
+   "Il les plantera l'été prochain, quand il rendra visite à Tom.": "fr/tts/a4a83935f78d.m4a",
+   "comprendre": "fr/tts/ed947045dd96.m4a",
+   "gênant": "fr/tts/987c1fad61f2.m4a",
+   "l'intervieweuse": "fr/tts/85bd72e71061.m4a",
+   "malentendu": "fr/tts/6be103fc27af.m4a",
+   "plantera": "fr/tts/3f5db1db948a.m4a",
+   "rendit": "fr/tts/cb760547e584.m4a",
+   "rendra": "fr/tts/0c25153f9bd4.m4a",
+   "semaines": "fr/tts/72cafadf5823.m4a",
+   "aujourd'hui": "fr/tts/a4bf94035840.m4a",
+   "ce": "fr/tts/e12b42478882.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "ici": "fr/tts/2a8962092685.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "l'été": "fr/tts/071b98db1312.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "lendemain": "fr/tts/4c9f25b1e713.m4a",
+   "leo": "fr/tts/eaaac72ea2ec.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "paul": "fr/tts/7376869869d0.m4a",
+   "personne": "fr/tts/dff8a0a94a2b.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "prochain": "fr/tts/780408a313a4.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "rend": "fr/tts/18cba291760e.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "visite": "fr/tts/5321d5df3fc7.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

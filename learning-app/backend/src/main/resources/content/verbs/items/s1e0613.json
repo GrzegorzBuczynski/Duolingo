@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "spędziłem / spędziłam (wcześniej)",
-    "spędziłeś / spędziłaś (wcześniej)",
-    "spędził / spędziła (wcześniej)",
-    "spędziliśmy / spędziłyśmy (wcześniej)",
-    "spędziliście / spędziłyście (wcześniej)",
-    "spędzili / spędziły (wcześniej)"
+    "spędziłem / spędziłam",
+    "spędziłeś / spędziłaś",
+    "spędził / spędziła",
+    "spędziliśmy / spędziłyśmy",
+    "spędziliście / spędziłyście",
+    "spędzili / spędziły"
    ],
    "LIT": [
     "spędziłem / spędziłam",
@@ -42,12 +42,12 @@
     "spędzili / spędziły"
    ],
    "PERF": [
-    "spędziłem / spędziłam (już)",
-    "spędziłeś / spędziłaś (już)",
-    "spędził / spędziła (już)",
-    "spędziliśmy / spędziłyśmy (już)",
-    "spędziliście / spędziłyście (już)",
-    "spędzili / spędziły (już)"
+    "spędziłem / spędziłam",
+    "spędziłeś / spędziłaś",
+    "spędził / spędziła",
+    "spędziliśmy / spędziłyśmy",
+    "spędziliście / spędziłyście",
+    "spędzili / spędziły"
    ],
    "PRES": [
     "spędzam",
@@ -58,20 +58,20 @@
     "spędzają"
    ],
    "CONT": [
-    "spędzam (teraz)",
-    "spędzasz (teraz)",
-    "spędza (teraz)",
-    "spędzamy (teraz)",
-    "spędzacie (teraz)",
-    "spędzają (teraz)"
+    "spędzam",
+    "spędzasz",
+    "spędza",
+    "spędzamy",
+    "spędzacie",
+    "spędzają"
    ],
    "NEAR": [
-    "spędzę (zaraz)",
-    "spędzisz (zaraz)",
-    "spędzi (zaraz)",
-    "spędzimy (zaraz)",
-    "spędzicie (zaraz)",
-    "spędzą (zaraz)"
+    "spędzę",
+    "spędzisz",
+    "spędzi",
+    "spędzimy",
+    "spędzicie",
+    "spędzą"
    ],
    "FUT": [
     "spędzę",
@@ -90,12 +90,12 @@
     "spędziliby / spędziłyby"
    ],
    "COND2": [
-    "spędziłbym / spędziłabym (wtedy)",
-    "spędziłbyś / spędziłabyś (wtedy)",
-    "spędziłby / spędziłaby (wtedy)",
-    "spędzilibyśmy / spędziłybyśmy (wtedy)",
-    "spędzilibyście / spędziłybyście (wtedy)",
-    "spędziliby / spędziłyby (wtedy)"
+    "spędziłbym / spędziłabym",
+    "spędziłbyś / spędziłabyś",
+    "spędziłby / spędziłaby",
+    "spędzilibyśmy / spędziłybyśmy",
+    "spędzilibyście / spędziłybyście",
+    "spędziliby / spędziłyby"
    ],
    "SUBJ": [
     "żebym spędził / spędziła",
@@ -106,12 +106,12 @@
     "żeby spędzili / spędziły"
    ],
    "SUBJ2": [
-    "żebym spędził / spędziła (wtedy)",
-    "żebyś spędził / spędziła (wtedy)",
-    "żeby spędził / spędziła (wtedy)",
-    "żebyśmy spędzili / spędziły (wtedy)",
-    "żebyście spędzili / spędziły (wtedy)",
-    "żeby spędzili / spędziły (wtedy)"
+    "żebym spędził / spędziła",
+    "żebyś spędził / spędziła",
+    "żeby spędził / spędziła",
+    "żebyśmy spędzili / spędziły",
+    "żebyście spędzili / spędziły",
+    "żeby spędzili / spędziły"
    ]
   },
   "en": {
@@ -410,13 +410,855 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "He spent almost an hour trying to get rid of it.",
+     "pl": "Prawie godzinę próbował się go pozbyć.",
+     "es": "Pasó casi una hora entera intentando deshacerse de él.",
+     "fr": "Il a passé presque une heure à essayer de s'en débarrasser."
+    },
+    {
+     "en": "He spent two hours trying to connect his speakers without success.",
+     "pl": "Spędził dwie godziny, próbując bez skutku połączyć swoje głośniki.",
+     "es": "Pasó dos horas intentando conectar sus enormes altavoces sin éxito.",
+     "fr": "Il passa deux heures à essayer de connecter ses enceintes sans succès."
+    },
+    {
+     "en": "Paul spent three years at the institute of physics to study matter.",
+     "pl": "Paul spędził trzy lata w instytucie fizyki, aby studiować materię.",
+     "es": "Paul pasó tres años en el instituto de física para estudiar la materia.",
+     "fr": "Paul a passé trois ans à l'institut de physique pour étudier la matière."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "Bruno spends Easter in a big hotel.",
+     "pl": "Bruno spędza Wielkanoc w dużym hotelu.",
+     "es": "Bruno pasa la Pascua en un hotel grande.",
+     "fr": "Bruno passe Pâques dans un grand hôtel."
+    },
+    {
+     "en": "Tom spends the night at the hotel and returns home in the morning.",
+     "pl": "Tom spędza noc w hotelu i wraca rano.",
+     "es": "Tom pasa la noche en el hotel y vuelve a casa por la mañana.",
+     "fr": "Tom passe la nuit à l'hôtel et rentre le matin."
+    }
+   ],
+   "FUT": [
+    {
+     "en": "If you come with me, we will spend an excellent day.",
+     "pl": "Jeśli przyjdziesz ze mną, spędzimy świetny dzień.",
+     "es": "Si vienes conmigo, pasamos un día excelente.",
+     "fr": "Si tu viens avec moi, nous passerons une journée excellente."
+    }
+   ]
+  },
+  "es": {
+   "IMPF": [
+    {
+     "es": "El autobús de allí pasaba solo dos veces al día, y a menudo salía antes.",
+     "pl": "Autobus jeździł tam tylko dwa razy dziennie i często odjeżdżał wcześniej.",
+     "fr": "Le bus y passait seulement deux fois par jour, et il partait souvent en avance."
+    }
+   ],
+   "PAST": [
+    {
+     "es": "Después de la comida, Nina pasó un tenedor a cada uno.",
+     "pl": "Po posiłku Nina podała widelec każdemu.",
+     "fr": "Après le repas, Nina a passé une fourchette à chacun."
+    },
+    {
+     "es": "Pasó casi una hora entera intentando deshacerse de él.",
+     "pl": "Prawie godzinę próbował się go pozbyć.",
+     "fr": "Il a passé presque une heure à essayer de s'en débarrasser."
+    },
+    {
+     "es": "Carla notó algo raro cuando pasó cerca del lavabo del teatro.",
+     "pl": "Ale Carla zauważyła coś dziwnego, gdy przechodziła obok toalety w teatrze.",
+     "fr": "Carla est une romancière qui se spécialise dans les mystères difficiles à résoudre."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "¡La pelota no pasa!",
+     "pl": "Piłka nie przechodzi!",
+     "fr": "Non, la balle ne passe pas !"
+    },
+    {
+     "es": "En familia, el catarro pasa deprisa.",
+     "pl": "W rodzinie przeziębienie szybko mija.",
+     "fr": "En famille, le rhume passe vite."
+    },
+    {
+     "es": "Bruno pasa la Pascua en un hotel grande.",
+     "pl": "Bruno spędza Wielkanoc w dużym hotelu.",
+     "fr": "Bruno passe Pâques dans un grand hôtel."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Il passa deux heures à essayer de connecter ses enceintes sans succès.",
+     "pl": "Spędził dwie godziny, próbując bez skutku połączyć swoje głośniki.",
+     "es": "Pasó dos horas intentando conectar sus enormes altavoces sin éxito."
+    }
+   ],
+   "PAST": [
+    {
+     "fr": "Il a passé presque une heure à essayer de s'en débarrasser.",
+     "pl": "Prawie godzinę próbował się go pozbyć.",
+     "es": "Pasó casi una hora entera intentando deshacerse de él."
+    },
+    {
+     "fr": "J'ai passé la soirée à faire le repassage et à penser à leur histoire.",
+     "pl": "Spędziłem wieczór prasując i myśląc o ich historii.",
+     "es": "Pasé la tarde haciendo el planchado y pensando en su historia."
+    },
+    {
+     "fr": "Paul a passé trois ans à l'institut de physique pour étudier la matière.",
+     "pl": "Paul spędził trzy lata w instytucie fizyki, aby studiować materię.",
+     "es": "Paul pasó tres años en el instituto de física para estudiar la materia."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Bruno passe Pâques dans un grand hôtel.",
+     "pl": "Bruno spędza Wielkanoc w dużym hotelu.",
+     "es": "Bruno pasa la Pascua en un hotel grande."
+    },
+    {
+     "fr": "Tom passe la nuit à l'hôtel et rentre le matin.",
+     "pl": "Tom spędza noc w hotelu i wraca rano.",
+     "es": "Tom pasa la noche en el hotel y vuelve a casa por la mañana."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Si tu viens avec moi, nous passerons une journée excellente.",
+     "pl": "Jeśli przyjdziesz ze mną, spędzimy świetny dzień.",
+     "es": "Si vienes conmigo, pasamos un día excelente."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "almost": {
+    "pl": "prawie",
+    "es": "casi",
+    "fr": "presque"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "big": {
+    "pl": "duży",
+    "es": "grande",
+    "fr": "grand"
+   },
+   "bruno": {
+    "pl": "Bruno (imię)",
+    "es": "Bruno (nombre)",
+    "fr": "Bruno (prénom)"
+   },
+   "come": {
+    "pl": "przyjechać",
+    "es": "venir",
+    "fr": "venir"
+   },
+   "connect": {
+    "pl": "połączyć się",
+    "es": "conectarse",
+    "fr": "se connecter"
+   },
+   "day": {
+    "pl": "dzień",
+    "es": "día",
+    "fr": "jour"
+   },
+   "easter": {
+    "pl": "Wielkanoc",
+    "es": "la Pascua",
+    "fr": "Pâques"
+   },
+   "excellent": {
+    "pl": "świetny",
+    "es": "excelente",
+    "fr": "excellente"
+   },
+   "get": {
+    "pl": "dostają",
+    "es": "reciben",
+    "fr": "get hurt – se blesser"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "home": {
+    "pl": "do domu",
+    "es": "a casa",
+    "fr": "maison"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "es": "hotel",
+    "fr": "hôtel"
+   },
+   "hour": {
+    "pl": "godzina",
+    "es": "hora",
+    "fr": "heure"
+   },
+   "hours": {
+    "pl": "godziny",
+    "es": "horas",
+    "fr": "heures"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "institute": {
+    "pl": "instytut",
+    "es": "instituto",
+    "fr": "institut"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "matter": {
+    "pl": "sprawa",
+    "es": "asunto",
+    "fr": "affaire"
+   },
+   "me": {
+    "pl": "mnie",
+    "es": "me",
+    "fr": "me"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "of": {
+    "pl": "o",
+    "es": "de",
+    "fr": "de"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)",
+    "fr": "Paul (prénom)"
+   },
+   "physics": {
+    "pl": "fizyka",
+    "es": "física",
+    "fr": "physique"
+   },
+   "returns": {
+    "pl": "wraca",
+    "es": "vuelve",
+    "fr": "rentre"
+   },
+   "rid": {
+    "pl": "get rid of – pozbyć się",
+    "es": "get rid of – deshacerse de",
+    "fr": "se débarrasser de – se débarrasser de"
+   },
+   "speakers": {
+    "pl": "głośniki",
+    "es": "los altavoces",
+    "fr": "enceintes"
+   },
+   "spend": {
+    "pl": "spędzić",
+    "es": "pasar (tiempo)",
+    "fr": "passer"
+   },
+   "spends": {
+    "pl": "spędza",
+    "es": "gasta",
+    "fr": "passe"
+   },
+   "spent": {
+    "pl": "spędził",
+    "es": "pasó",
+    "fr": "passait"
+   },
+   "study": {
+    "pl": "badanie",
+    "es": "estudio",
+    "fr": "étudier"
+   },
+   "success": {
+    "pl": "sukces",
+    "es": "éxito",
+    "fr": "succès"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "three": {
+    "pl": "trzy",
+    "es": "tres",
+    "fr": "trois"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)",
+    "fr": "Tom (prénom)"
+   },
+   "trying": {
+    "pl": "próbując",
+    "es": "intentando",
+    "fr": "en essayant"
+   },
+   "two": {
+    "pl": "dwa",
+    "es": "dos",
+    "fr": "deux"
+   },
+   "we": {
+    "pl": "my",
+    "es": "nosotros",
+    "fr": "nous"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   },
+   "without": {
+    "pl": "bez",
+    "es": "sin",
+    "fr": "sans"
+   },
+   "years": {
+    "pl": "lata",
+    "es": "años",
+    "fr": "ans"
+   },
+   "you": {
+    "pl": "ty",
+    "es": "tú",
+    "fr": "tu"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "al": {
+    "pl": "do (a + el)",
+    "fr": "au (à + le)"
+   },
+   "algo": {
+    "pl": "coś",
+    "fr": "quelque chose"
+   },
+   "allí": {
+    "pl": "tam",
+    "fr": "là"
+   },
+   "antes": {
+    "pl": "przed",
+    "fr": "avant"
+   },
+   "autobús": {
+    "pl": "autobus",
+    "fr": "bus"
+   },
+   "bruno": {
+    "pl": "Bruno (imię)",
+    "fr": "Bruno (prénom)"
+   },
+   "cada": {
+    "pl": "każdy",
+    "fr": "chaque"
+   },
+   "carla": {
+    "pl": "Carla (imię)",
+    "fr": "Carla (prénom)"
+   },
+   "casi": {
+    "pl": "prawie",
+    "fr": "presque"
+   },
+   "catarro": {
+    "pl": "przeziębienie",
+    "fr": "rhume"
+   },
+   "cerca": {
+    "pl": "blisko",
+    "fr": "près"
+   },
+   "comida": {
+    "pl": "jedzenie",
+    "fr": "nourriture"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "del": {
+    "pl": "z (de + el)",
+    "fr": "du (de + el)"
+   },
+   "deprisa": {
+    "pl": "szybko",
+    "fr": "vite, rapidement"
+   },
+   "deshacerse": {
+    "pl": "deshacerse de – pozbyć się",
+    "fr": "deshacerse de – se débarrasser de"
+   },
+   "después": {
+    "pl": "potem",
+    "fr": "après"
+   },
+   "dos": {
+    "pl": "dwa",
+    "fr": "deux"
+   },
+   "día": {
+    "pl": "dzień",
+    "fr": "jour"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entera": {
+    "pl": "cała",
+    "fr": "entière"
+   },
+   "familia": {
+    "pl": "rodzina",
+    "fr": "famille"
+   },
+   "grande": {
+    "pl": "duży",
+    "fr": "grand"
+   },
+   "hora": {
+    "pl": "godzina",
+    "fr": "heure"
+   },
+   "hotel": {
+    "pl": "hotel",
+    "fr": "hôtel"
+   },
+   "intentando": {
+    "pl": "próbując",
+    "fr": "en essayant"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "lavabo": {
+    "pl": "umywalka; toaleta",
+    "fr": "lavabo ; toilettes"
+   },
+   "menudo": {
+    "pl": "a menudo – często",
+    "fr": "a menudo – souvent"
+   },
+   "nina": {
+    "pl": "Nina (imię)",
+    "fr": "Nina (prénom)"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "notó": {
+    "pl": "zauważył",
+    "fr": "remarqua"
+   },
+   "pasa": {
+    "pl": "spędza",
+    "fr": "passe"
+   },
+   "pasaba": {
+    "pl": "spędzała",
+    "fr": "passait"
+   },
+   "pascua": {
+    "pl": "Wielkanoc",
+    "fr": "Pâques"
+   },
+   "pasó": {
+    "pl": "spędził",
+    "fr": "a passé"
+   },
+   "pelota": {
+    "pl": "piłka",
+    "fr": "boule (balle)"
+   },
+   "raro": {
+    "pl": "dziwny",
+    "fr": "étrange"
+   },
+   "salía": {
+    "pl": "wychodził",
+    "fr": "quittait (sortait)"
+   },
+   "solo": {
+    "pl": "tylko",
+    "fr": "seulement"
+   },
+   "teatro": {
+    "pl": "teatr",
+    "fr": "théâtre"
+   },
+   "tenedor": {
+    "pl": "widelec",
+    "fr": "fourchette"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "uno": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "veces": {
+    "pl": "razy",
+    "fr": "fois"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "ans": {
+    "pl": "lata",
+    "es": "años"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "bruno": {
+    "pl": "Bruno (imię)",
+    "es": "Bruno (nombre)"
+   },
+   "connecter": {
+    "pl": "połączyć",
+    "es": "conectar"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "deux": {
+    "pl": "dwa",
+    "es": "dos"
+   },
+   "débarrasser": {
+    "pl": "se débarrasser – pozbyć się",
+    "es": "se débarrasser – deshacerse"
+   },
+   "enceintes": {
+    "pl": "głośniki",
+    "es": "altavoces"
+   },
+   "essayer": {
+    "pl": "spróbować",
+    "es": "intentar"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "excellente": {
+    "pl": "znakomita",
+    "es": "excelente"
+   },
+   "faire": {
+    "pl": "zrobić",
+    "es": "hacer"
+   },
+   "grand": {
+    "pl": "duży",
+    "es": "grande"
+   },
+   "heure": {
+    "pl": "godzina",
+    "es": "hora"
+   },
+   "heures": {
+    "pl": "godziny",
+    "es": "horas"
+   },
+   "histoire": {
+    "pl": "historia",
+    "es": "historia"
+   },
+   "hôtel": {
+    "pl": "hotel",
+    "es": "hotel"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "j'ai": {
+    "pl": "mam",
+    "es": "tengo"
+   },
+   "journée": {
+    "pl": "dzień",
+    "es": "día (entero)"
+   },
+   "l'hôtel": {
+    "pl": "hotel",
+    "es": "el hotel"
+   },
+   "l'institut": {
+    "pl": "instytut (l'institut)",
+    "es": "el instituto (l'institut)"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "leur": {
+    "pl": "ich",
+    "es": "su (de ellos)"
+   },
+   "matin": {
+    "pl": "ranek",
+    "es": "mañana"
+   },
+   "matière": {
+    "pl": "przedmiot",
+    "es": "asignatura"
+   },
+   "moi": {
+    "pl": "mnie",
+    "es": "mí"
+   },
+   "nous": {
+    "pl": "my",
+    "es": "nosotros"
+   },
+   "nuit": {
+    "pl": "noc",
+    "es": "noche"
+   },
+   "passa": {
+    "pl": "spędził",
+    "es": "pasó"
+   },
+   "passe": {
+    "pl": "przechodzi",
+    "es": "pasa"
+   },
+   "passerons": {
+    "pl": "spędzimy (czas przyszły)",
+    "es": "pasaremos (futuro)"
+   },
+   "passé": {
+    "pl": "przeszłości",
+    "es": "pasado"
+   },
+   "paul": {
+    "pl": "Paul (imię)",
+    "es": "Paul (nombre)"
+   },
+   "penser": {
+    "pl": "myśleć",
+    "es": "pensar"
+   },
+   "physique": {
+    "pl": "fizyka",
+    "es": "física"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "presque": {
+    "pl": "prawie",
+    "es": "casi"
+   },
+   "pâques": {
+    "pl": "Wielkanoc",
+    "es": "la Pascua"
+   },
+   "rentre": {
+    "pl": "wraca",
+    "es": "vuelve (a casa)"
+   },
+   "repassage": {
+    "pl": "prasowanie",
+    "es": "planchado"
+   },
+   "s'en": {
+    "pl": "s'en (se moquer de: śmiać się z czegoś)",
+    "es": "s'en (se moquer de: burlarse de)"
+   },
+   "sans": {
+    "pl": "bez",
+    "es": "sin"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "si": {
+    "pl": "jeśli",
+    "es": "si"
+   },
+   "soirée": {
+    "pl": "wieczór",
+    "es": "velada, noche"
+   },
+   "succès": {
+    "pl": "sukces",
+    "es": "éxito"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "trois": {
+    "pl": "trzy",
+    "es": "tres"
+   },
+   "tu": {
+    "pl": "ty",
+    "es": "tú"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "viens": {
+    "pl": "przychodzisz",
+    "es": "vienes"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   },
+   "étudier": {
+    "pl": "studiować, analizować",
+    "es": "estudiar"
+   }
+  }
  },
  "audio": {
   "en": {
+   "He spent almost an hour trying to get rid of it.": "en/tts/94f0e0d8c9e9.m4a",
+   "He spent two hours trying to connect his speakers without success.": "en/tts/eab347dff968.m4a",
+   "Paul spent three years at the institute of physics to study matter.": "en/tts/999d021a97db.m4a",
+   "Bruno spends Easter in a big hotel.": "en/tts/1eaab89534fe.m4a",
+   "Tom spends the night at the hotel and returns home in the morning.": "en/tts/f98834075c41.m4a",
+   "If you come with me, we will spend an excellent day.": "en/tts/76d9806b5100.m4a",
+   "almost": "en/tts/3dffaa034475.m4a",
+   "connect": "en/tts/9dc6983efdf0.m4a",
+   "easter": "en/tts/c9c584471d2d.m4a",
+   "excellent": "en/tts/b012db542116.m4a",
+   "hour": "en/tts/d2cfa2062e8b.m4a",
+   "institute": "en/tts/cbd2c6915fa5.m4a",
+   "matter": "en/tts/954de81f7754.m4a",
+   "physics": "en/tts/e13c60bc17f0.m4a",
+   "returns": "en/tts/3028adfb2e15.m4a",
+   "rid": "en/tts/9001acfcc3b9.m4a",
+   "speakers": "en/tts/be3f62395604.m4a",
+   "success": "en/tts/68e22c248208.m4a",
+   "trying": "en/tts/eeb9e75c0db0.m4a",
    "to spend (time)": "en/tts/44335718cc48.m4a",
    "had spent": "en/tts/8470ac3e2880.m4a",
    "spent": "en/tts/51c2bd438d98.m4a",
@@ -434,7 +1276,41 @@
    "were spending": "en/tts/36e0ea8d404e.m4a",
    "am spending": "en/tts/ace88d6fd4e5.m4a",
    "are spending": "en/tts/d0e825a7b11a.m4a",
-   "is spending": "en/tts/0131a477e0d4.m4a"
+   "is spending": "en/tts/0131a477e0d4.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "big": "en/tts/c3b0d5a7621d.m4a",
+   "bruno": "en/tts/84095b0f34a0.m4a",
+   "come": "en/tts/b29b6db79076.m4a",
+   "day": "en/tts/372506c15c6a.m4a",
+   "get": "en/tts/bee89653615d.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "home": "en/tts/8f0684e0edcc.m4a",
+   "hotel": "en/tts/a4a65d7ccb16.m4a",
+   "hours": "en/tts/8ed88b49be47.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "me": "en/tts/f9a2c584cc2b.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "night": "en/tts/fe961551436c.m4a",
+   "of": "en/tts/9429daefc494.m4a",
+   "paul": "en/tts/99cf364eb745.m4a",
+   "study": "en/tts/e7f329b63295.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "three": "en/tts/8ab4037462c6.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "tom": "en/tts/f671cd79de78.m4a",
+   "two": "en/tts/b2b71eec9223.m4a",
+   "we": "en/tts/5c3e735139b6.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a",
+   "without": "en/tts/aff139d8107a.m4a",
+   "years": "en/tts/4f65caf24e23.m4a",
+   "you": "en/tts/4527f17f8347.m4a"
   },
   "es": {
    "pasar": "es/tts/ffd3eb33672c.m4a",
@@ -443,7 +1319,6 @@
    "habíamos pasado": "es/tts/a3bad533cc39.m4a",
    "habíais pasado": "es/tts/e9f5500a178c.m4a",
    "habían pasado": "es/tts/0239d8d9ce46.m4a",
-   "pasaba": "es/tts/0e45bbea9c57.m4a",
    "pasabas": "es/tts/5511f906ba74.m4a",
    "pasábamos": "es/tts/fcb4e2067e50.m4a",
    "pasabais": "es/tts/2f5d035f143e.m4a",
@@ -462,7 +1337,6 @@
    "han pasado": "es/tts/deb1cad566da.m4a",
    "paso": "es/tts/f0f2bb313d46.m4a",
    "pasas": "es/tts/7e28c6dede64.m4a",
-   "pasa": "es/tts/456fdb221b37.m4a",
    "pasáis": "es/tts/6a1d97b1e9e3.m4a",
    "pasan": "es/tts/53067b94e533.m4a",
    "estoy pasando": "es/tts/1f048a87cfb0.m4a",
@@ -493,7 +1367,6 @@
    "habríamos pasado": "es/tts/9e5ec89a56b7.m4a",
    "habríais pasado": "es/tts/8d5094a1b225.m4a",
    "habrían pasado": "es/tts/634c0cea6288.m4a",
-   "pase": "es/tts/f636e4065be2.m4a",
    "pases": "es/tts/bd904a7833bc.m4a",
    "pasemos": "es/tts/7fc390ebfe66.m4a",
    "paséis": "es/tts/5778a0575260.m4a",
@@ -502,7 +1375,65 @@
    "pasaras": "es/tts/6ee103feb847.m4a",
    "pasáramos": "es/tts/61478126338b.m4a",
    "pasarais": "es/tts/9b2ffc8b2579.m4a",
-   "pasaran": "es/tts/0dc289291e64.m4a"
+   "pasaran": "es/tts/0dc289291e64.m4a",
+   "El autobús de allí pasaba solo dos veces al día, y a menudo salía antes.": "es/tts/d919668d04ed.m4a",
+   "Después de la comida, Nina pasó un tenedor a cada uno.": "es/tts/840e70eba7b5.m4a",
+   "Pasó casi una hora entera intentando deshacerse de él.": "es/tts/5ef982fb3fd3.m4a",
+   "Carla notó algo raro cuando pasó cerca del lavabo del teatro.": "es/tts/799cbf7fd8d1.m4a",
+   "¡La pelota no pasa!": "es/tts/89a86d56b117.m4a",
+   "En familia, el catarro pasa deprisa.": "es/tts/10307969231c.m4a",
+   "Bruno pasa la Pascua en un hotel grande.": "es/tts/3b64aa047073.m4a",
+   "carla": "es/tts/0a21976a7144.m4a",
+   "catarro": "es/tts/035e5cbf01cc.m4a",
+   "deprisa": "es/tts/3cf5828c49db.m4a",
+   "deshacerse": "es/tts/15784d8635ec.m4a",
+   "entera": "es/tts/7cfc959d64d8.m4a",
+   "intentando": "es/tts/40ba34e39ead.m4a",
+   "lavabo": "es/tts/54da18d02e05.m4a",
+   "menudo": "es/tts/77584304d60c.m4a",
+   "notó": "es/tts/5fdd129fbcf1.m4a",
+   "pascua": "es/tts/65f44dfd430a.m4a",
+   "pelota": "es/tts/3ab6ffec58f9.m4a",
+   "salía": "es/tts/bbae8ec8db95.m4a",
+   "tenedor": "es/tts/d45162df5b70.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "pasaba": "es/tts/0e45bbea9c57.m4a",
+   "pasa": "es/tts/456fdb221b37.m4a",
+   "pase": "es/tts/f636e4065be2.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "al": "es/tts/44aa61196e17.m4a",
+   "algo": "es/tts/fee633b1b001.m4a",
+   "allí": "es/tts/26322c630c66.m4a",
+   "antes": "es/tts/2ae9eed87d47.m4a",
+   "autobús": "es/tts/2cc916966cb0.m4a",
+   "bruno": "es/tts/4b406e776c0d.m4a",
+   "cada": "es/tts/55cee790fbfc.m4a",
+   "casi": "es/tts/35094e62ed92.m4a",
+   "cerca": "es/tts/10aaca59ed2c.m4a",
+   "comida": "es/tts/435da6c0226b.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "del": "es/tts/d57a7983d7a4.m4a",
+   "después": "es/tts/4fc9047f84dd.m4a",
+   "dos": "es/tts/b496f8c2f023.m4a",
+   "día": "es/tts/2f0812f3a5d4.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "familia": "es/tts/fe9cd8258ccf.m4a",
+   "grande": "es/tts/4cadfa0b2ab6.m4a",
+   "hora": "es/tts/abbfabd03d2f.m4a",
+   "hotel": "es/tts/125fe03fe0d1.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "nina": "es/tts/b8787c050f39.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "raro": "es/tts/4f7ece2bf6a7.m4a",
+   "solo": "es/tts/d84d121b6ffc.m4a",
+   "teatro": "es/tts/992698b33544.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "uno": "es/tts/7978d20fe5f1.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "passer": "fr/tts/adafe25339e6.m4a",
@@ -566,7 +1497,69 @@
    "ait passé": "fr/tts/478312f86a68.m4a",
    "ayons passé": "fr/tts/d4c767184093.m4a",
    "ayez passé": "fr/tts/f8cd9e1026de.m4a",
-   "aient passé": "fr/tts/e0e4f4010bc8.m4a"
+   "aient passé": "fr/tts/e0e4f4010bc8.m4a",
+   "Il passa deux heures à essayer de connecter ses enceintes sans succès.": "fr/tts/8249d820b71c.m4a",
+   "Il a passé presque une heure à essayer de s'en débarrasser.": "fr/tts/46f68fefa8d2.m4a",
+   "J'ai passé la soirée à faire le repassage et à penser à leur histoire.": "fr/tts/957d4161681b.m4a",
+   "Paul a passé trois ans à l'institut de physique pour étudier la matière.": "fr/tts/30302a0120d9.m4a",
+   "Bruno passe Pâques dans un grand hôtel.": "fr/tts/ad976cd9d176.m4a",
+   "Tom passe la nuit à l'hôtel et rentre le matin.": "fr/tts/9ad46e323a24.m4a",
+   "Si tu viens avec moi, nous passerons une journée excellente.": "fr/tts/1a4eb64d2283.m4a",
+   "connecter": "fr/tts/b31b5187e036.m4a",
+   "débarrasser": "fr/tts/97e1afbc2075.m4a",
+   "enceintes": "fr/tts/db17ea53eefa.m4a",
+   "essayer": "fr/tts/8363b6c6422b.m4a",
+   "excellente": "fr/tts/022af737f97e.m4a",
+   "heure": "fr/tts/9a1bae111ca1.m4a",
+   "l'institut": "fr/tts/a48e12bf4ffb.m4a",
+   "matière": "fr/tts/27b05973f2a1.m4a",
+   "passé": "fr/tts/e9978b339b9c.m4a",
+   "physique": "fr/tts/0cb9be3cd4d2.m4a",
+   "pâques": "fr/tts/6c0918025af5.m4a",
+   "repassage": "fr/tts/67d206209aa5.m4a",
+   "s'en": "fr/tts/1bcee8ff9744.m4a",
+   "succès": "fr/tts/51bbef1c0bf5.m4a",
+   "viens": "fr/tts/8c1b012752e1.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "ans": "fr/tts/b06ec3727b34.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "bruno": "fr/tts/b21acaf0bdf9.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "deux": "fr/tts/a849b6ae3077.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "faire": "fr/tts/7f4831386793.m4a",
+   "grand": "fr/tts/17d990ce5964.m4a",
+   "heures": "fr/tts/af442728c366.m4a",
+   "histoire": "fr/tts/b2948592bfad.m4a",
+   "hôtel": "fr/tts/1347f4e2fbdd.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "j'ai": "fr/tts/fc5f2797b148.m4a",
+   "journée": "fr/tts/559afd42bea2.m4a",
+   "l'hôtel": "fr/tts/5770d884a42e.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "leur": "fr/tts/b9f89171dd9b.m4a",
+   "matin": "fr/tts/318824213110.m4a",
+   "moi": "fr/tts/a2aa207e743b.m4a",
+   "nous": "fr/tts/2e832d708c5e.m4a",
+   "nuit": "fr/tts/b49670cdb4d4.m4a",
+   "paul": "fr/tts/7376869869d0.m4a",
+   "penser": "fr/tts/c78364c6def2.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "presque": "fr/tts/b5c1e21a3fed.m4a",
+   "rentre": "fr/tts/c2a182b37de3.m4a",
+   "sans": "fr/tts/2b65650e5220.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "si": "fr/tts/c438cb8bdf01.m4a",
+   "soirée": "fr/tts/b82571e1ce81.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
+   "tu": "fr/tts/0eab062fadc8.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "à": "fr/tts/699ce4d45287.m4a",
+   "étudier": "fr/tts/aef0bc8cb2da.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "osiągnąłem / osiągnęłam (wcześniej)",
-    "osiągnąłeś / osiągnęłaś (wcześniej)",
-    "osiągnął / osiągnęła (wcześniej)",
-    "osiągnęliśmy / osiągnęłyśmy (wcześniej)",
-    "osiągnęliście / osiągnęłyście (wcześniej)",
-    "osiągnęli / osiągnęły (wcześniej)"
+    "osiągnąłem / osiągnęłam",
+    "osiągnąłeś / osiągnęłaś",
+    "osiągnął / osiągnęła",
+    "osiągnęliśmy / osiągnęłyśmy",
+    "osiągnęliście / osiągnęłyście",
+    "osiągnęli / osiągnęły"
    ],
    "LIT": [
     "osiągnąłem / osiągnęłam",
@@ -42,12 +42,12 @@
     "osiągnęli / osiągnęły"
    ],
    "PERF": [
-    "osiągnąłem / osiągnęłam (już)",
-    "osiągnąłeś / osiągnęłaś (już)",
-    "osiągnął / osiągnęła (już)",
-    "osiągnęliśmy / osiągnęłyśmy (już)",
-    "osiągnęliście / osiągnęłyście (już)",
-    "osiągnęli / osiągnęły (już)"
+    "osiągnąłem / osiągnęłam",
+    "osiągnąłeś / osiągnęłaś",
+    "osiągnął / osiągnęła",
+    "osiągnęliśmy / osiągnęłyśmy",
+    "osiągnęliście / osiągnęłyście",
+    "osiągnęli / osiągnęły"
    ],
    "PRES": [
     "osiągam",
@@ -58,20 +58,20 @@
     "osiągają"
    ],
    "CONT": [
-    "osiągam (teraz)",
-    "osiągasz (teraz)",
-    "osiąga (teraz)",
-    "osiągamy (teraz)",
-    "osiągacie (teraz)",
-    "osiągają (teraz)"
+    "osiągam",
+    "osiągasz",
+    "osiąga",
+    "osiągamy",
+    "osiągacie",
+    "osiągają"
    ],
    "NEAR": [
-    "osiągnę (zaraz)",
-    "osiągniesz (zaraz)",
-    "osiągnie (zaraz)",
-    "osiągniemy (zaraz)",
-    "osiągniecie (zaraz)",
-    "osiągną (zaraz)"
+    "osiągnę",
+    "osiągniesz",
+    "osiągnie",
+    "osiągniemy",
+    "osiągniecie",
+    "osiągną"
    ],
    "FUT": [
     "osiągnę",
@@ -90,12 +90,12 @@
     "osiągnęliby / osiągnęłyby"
    ],
    "COND2": [
-    "osiągnąłbym / osiągnęłabym (wtedy)",
-    "osiągnąłbyś / osiągnęłabyś (wtedy)",
-    "osiągnąłby / osiągnęłaby (wtedy)",
-    "osiągnęlibyśmy / osiągnęłybyśmy (wtedy)",
-    "osiągnęlibyście / osiągnęłybyście (wtedy)",
-    "osiągnęliby / osiągnęłyby (wtedy)"
+    "osiągnąłbym / osiągnęłabym",
+    "osiągnąłbyś / osiągnęłabyś",
+    "osiągnąłby / osiągnęłaby",
+    "osiągnęlibyśmy / osiągnęłybyśmy",
+    "osiągnęlibyście / osiągnęłybyście",
+    "osiągnęliby / osiągnęłyby"
    ],
    "SUBJ": [
     "żebym osiągnął / osiągnęła",
@@ -106,12 +106,12 @@
     "żeby osiągnęli / osiągnęły"
    ],
    "SUBJ2": [
-    "żebym osiągnął / osiągnęła (wtedy)",
-    "żebyś osiągnął / osiągnęła (wtedy)",
-    "żeby osiągnął / osiągnęła (wtedy)",
-    "żebyśmy osiągnęli / osiągnęły (wtedy)",
-    "żebyście osiągnęli / osiągnęły (wtedy)",
-    "żeby osiągnęli / osiągnęły (wtedy)"
+    "żebym osiągnął / osiągnęła",
+    "żebyś osiągnął / osiągnęła",
+    "żeby osiągnął / osiągnęła",
+    "żebyśmy osiągnęli / osiągnęły",
+    "żebyście osiągnęli / osiągnęły",
+    "żeby osiągnęli / osiągnęły"
    ]
   },
   "en": {
@@ -410,9 +410,128 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "Marcos achieved his goal and bought a soft drink to celebrate.",
+     "pl": "Marcos osiągnął swój cel i kupił napój, żeby świętować.",
+     "es": "Marcos logró su objetivo y compró un refresco para celebrar.",
+     "fr": "Marcos a atteint son objectif et a acheté une boisson sans alcool."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Marcos logró su objetivo y compró un refresco para celebrar.",
+     "pl": "Marcos osiągnął swój cel i kupił napój, żeby świętować.",
+     "fr": "Marcos a atteint son objectif et a acheté une boisson sans alcool."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "achieved": {
+    "pl": "osiągnięty",
+    "es": "logrado",
+    "fr": "a atteint (atteindre)"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "bought": {
+    "pl": "kupił",
+    "es": "compró",
+    "fr": "a acheté"
+   },
+   "celebrate": {
+    "pl": "świętować",
+    "es": "celebrar",
+    "fr": "fêtent"
+   },
+   "drink": {
+    "pl": "piją",
+    "es": "beben",
+    "fr": "boivent"
+   },
+   "goal": {
+    "pl": "cel",
+    "es": "objetivo",
+    "fr": "but"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "marcos": {
+    "pl": "Marcos (imię)",
+    "es": "Marcos (nombre)",
+    "fr": "Marcos (prénom)"
+   },
+   "soft": {
+    "pl": "miękka",
+    "es": "suave",
+    "fr": "douce"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   }
+  },
+  "es": {
+   "celebrar": {
+    "pl": "świętować",
+    "fr": "célébrer"
+   },
+   "compró": {
+    "pl": "kupił",
+    "fr": "a acheté"
+   },
+   "logró": {
+    "pl": "udało mu się",
+    "fr": "il réussit à"
+   },
+   "marcos": {
+    "pl": "Marcos (imię)",
+    "fr": "Marcos (prénom)"
+   },
+   "objetivo": {
+    "pl": "cel",
+    "fr": "objectif"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "refresco": {
+    "pl": "napój gazowany",
+    "fr": "soda"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -434,7 +553,18 @@
    "were achieving": "en/tts/2475c9706f9c.m4a",
    "am achieving": "en/tts/0fb61e736d40.m4a",
    "are achieving": "en/tts/926445a65651.m4a",
-   "is achieving": "en/tts/eb7a7d73cbf3.m4a"
+   "is achieving": "en/tts/eb7a7d73cbf3.m4a",
+   "Marcos achieved his goal and bought a soft drink to celebrate.": "en/tts/874b459a780f.m4a",
+   "goal": "en/tts/e07d38da1391.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "bought": "en/tts/a4b22748aebe.m4a",
+   "celebrate": "en/tts/3cc6452cb954.m4a",
+   "drink": "en/tts/ed7c6b155d1a.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "marcos": "en/tts/3fb76e4de7d9.m4a",
+   "soft": "en/tts/276de5883ea4.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a"
   },
   "es": {
    "lograr": "es/tts/52ca23f7eb0d.m4a",
@@ -460,7 +590,6 @@
    "hemos logrado": "es/tts/e9fb2666ebe8.m4a",
    "habéis logrado": "es/tts/7cbafa609567.m4a",
    "han logrado": "es/tts/6dab727a084a.m4a",
-   "logro": "es/tts/e096c861bd83.m4a",
    "logras": "es/tts/02355037b6f7.m4a",
    "logra": "es/tts/4c3a98673d99.m4a",
    "lográis": "es/tts/0e467ff9a595.m4a",
@@ -502,7 +631,18 @@
    "lograras": "es/tts/ea6c893f3ff2.m4a",
    "lográramos": "es/tts/6ddad7d5dcdf.m4a",
    "lograrais": "es/tts/7701bc596fdc.m4a",
-   "lograran": "es/tts/0b44aeee17f4.m4a"
+   "lograran": "es/tts/0b44aeee17f4.m4a",
+   "Marcos logró su objetivo y compró un refresco para celebrar.": "es/tts/de19942d129a.m4a",
+   "objetivo": "es/tts/e61dc5d6e9cb.m4a",
+   "refresco": "es/tts/8e11fc809aad.m4a",
+   "logro": "es/tts/e096c861bd83.m4a",
+   "celebrar": "es/tts/1098707e025d.m4a",
+   "compró": "es/tts/8f08950727dd.m4a",
+   "marcos": "es/tts/2d1961aae25c.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "atteindre": "fr/tts/086e42db4a65.m4a",

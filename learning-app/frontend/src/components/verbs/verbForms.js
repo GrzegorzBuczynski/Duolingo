@@ -25,3 +25,14 @@ export function startTense(tenses, word) {
   const slot = FIRST.find((s) => tenses[at(s)]?.rows.some((row) => rowHasWord(row, word))) ?? START
   return Math.max(0, at(slot))
 }
+
+/** Polskie formy rodzajowe w skrocie, zeby wiersz miescil sie w jednej linii: "bawiłem / bawiłam się" -> "bawiłem/-am się". */
+export function shortGenders(text) {
+  return text.replace(/(\p{L}+) \/ (\p{L}+)/gu, (both, he, she) => {
+    let same = 0
+    while (same < he.length && he[same] === she[same]) same++
+    const [end, other] = [he.slice(same), she.slice(same)]
+    // skrot tylko, gdy koncowke da sie podstawic albo dopisac ("bawił/-a", "bawiłbym/-abym"); "szedł / szła" zostaje cale
+    return same >= 2 && (end.length === other.length || other.endsWith(end)) ? `${he}/-${other}` : both
+  })
+}

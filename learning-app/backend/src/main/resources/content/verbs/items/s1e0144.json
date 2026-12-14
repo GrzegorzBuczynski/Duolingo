@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "uczesałem / uczesałam (wcześniej)",
-    "uczesałeś / uczesałaś (wcześniej)",
-    "uczesał / uczesała (wcześniej)",
-    "uczesaliśmy / uczesałyśmy (wcześniej)",
-    "uczesaliście / uczesałyście (wcześniej)",
-    "uczesali / uczesały (wcześniej)"
+    "uczesałem / uczesałam",
+    "uczesałeś / uczesałaś",
+    "uczesał / uczesała",
+    "uczesaliśmy / uczesałyśmy",
+    "uczesaliście / uczesałyście",
+    "uczesali / uczesały"
    ],
    "LIT": [
     "uczesałem / uczesałam",
@@ -42,12 +42,12 @@
     "uczesali / uczesały"
    ],
    "PERF": [
-    "uczesałem / uczesałam (już)",
-    "uczesałeś / uczesałaś (już)",
-    "uczesał / uczesała (już)",
-    "uczesaliśmy / uczesałyśmy (już)",
-    "uczesaliście / uczesałyście (już)",
-    "uczesali / uczesały (już)"
+    "uczesałem / uczesałam",
+    "uczesałeś / uczesałaś",
+    "uczesał / uczesała",
+    "uczesaliśmy / uczesałyśmy",
+    "uczesaliście / uczesałyście",
+    "uczesali / uczesały"
    ],
    "PRES": [
     "czeszę",
@@ -58,20 +58,20 @@
     "czeszą"
    ],
    "CONT": [
-    "czeszę (teraz)",
-    "czeszesz (teraz)",
-    "czesze (teraz)",
-    "czeszemy (teraz)",
-    "czeszecie (teraz)",
-    "czeszą (teraz)"
+    "czeszę",
+    "czeszesz",
+    "czesze",
+    "czeszemy",
+    "czeszecie",
+    "czeszą"
    ],
    "NEAR": [
-    "uczeszę (zaraz)",
-    "uczeszesz (zaraz)",
-    "uczesze (zaraz)",
-    "uczeszemy (zaraz)",
-    "uczeszecie (zaraz)",
-    "uczeszą (zaraz)"
+    "uczeszę",
+    "uczeszesz",
+    "uczesze",
+    "uczeszemy",
+    "uczeszecie",
+    "uczeszą"
    ],
    "FUT": [
     "uczeszę",
@@ -90,12 +90,12 @@
     "uczesaliby / uczesałyby"
    ],
    "COND2": [
-    "uczesałbym / uczesałabym (wtedy)",
-    "uczesałbyś / uczesałabyś (wtedy)",
-    "uczesałby / uczesałaby (wtedy)",
-    "uczesalibyśmy / uczesałybyśmy (wtedy)",
-    "uczesalibyście / uczesałybyście (wtedy)",
-    "uczesaliby / uczesałyby (wtedy)"
+    "uczesałbym / uczesałabym",
+    "uczesałbyś / uczesałabyś",
+    "uczesałby / uczesałaby",
+    "uczesalibyśmy / uczesałybyśmy",
+    "uczesalibyście / uczesałybyście",
+    "uczesaliby / uczesałyby"
    ],
    "SUBJ": [
     "żebym uczesał / uczesała",
@@ -106,12 +106,12 @@
     "żeby uczesali / uczesały"
    ],
    "SUBJ2": [
-    "żebym uczesał / uczesała (wtedy)",
-    "żebyś uczesał / uczesała (wtedy)",
-    "żeby uczesał / uczesała (wtedy)",
-    "żebyśmy uczesali / uczesały (wtedy)",
-    "żebyście uczesali / uczesały (wtedy)",
-    "żeby uczesali / uczesały (wtedy)"
+    "żebym uczesał / uczesała",
+    "żebyś uczesał / uczesała",
+    "żeby uczesał / uczesała",
+    "żebyśmy uczesali / uczesały",
+    "żebyście uczesali / uczesały",
+    "żeby uczesali / uczesały"
    ]
   },
   "en": {
@@ -410,8 +410,73 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "Every morning she combed her hair and dreamed about her wedding.",
+     "pl": "Każdego rana czesała się i marzyła o swoim weselu.",
+     "es": "Cada mañana se peinaba y soñaba con su boda.",
+     "fr": "Chaque matin, elle se peignait et rêvait de son mariage."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "about": {
+    "pl": "o",
+    "es": "sobre",
+    "fr": "sur"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "combed": {
+    "pl": "czesała się (comb – czesać)",
+    "es": "se peinaba (comb – peinar(se))",
+    "fr": "se peignait (comb – se peigner)"
+   },
+   "dreamed": {
+    "pl": "marzył",
+    "es": "soñaba",
+    "fr": "rêvait"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "hair": {
+    "pl": "włosy",
+    "es": "el pelo",
+    "fr": "cheveux"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "morning": {
+    "pl": "rano",
+    "es": "mañana",
+    "fr": "matin"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "wedding": {
+    "pl": "wesele",
+    "es": "boda",
+    "fr": "mariage"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +499,17 @@
    "were combing": "en/tts/62a6aef600b1.m4a",
    "am combing": "en/tts/a8307a48c9d8.m4a",
    "are combing": "en/tts/0b2c54d467ac.m4a",
-   "is combing": "en/tts/4455c1433466.m4a"
+   "is combing": "en/tts/4455c1433466.m4a",
+   "Every morning she combed her hair and dreamed about her wedding.": "en/tts/62698ce6bf1a.m4a",
+   "hair": "en/tts/1c7ace8a9689.m4a",
+   "about": "en/tts/688722a467b2.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "dreamed": "en/tts/415117739ac8.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "morning": "en/tts/6d2622c7d919.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "wedding": "en/tts/3fdb0db83505.m4a"
   },
   "es": {
    "peinar": "es/tts/8006fca3154f.m4a",

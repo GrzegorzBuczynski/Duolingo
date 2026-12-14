@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zniszczyłem / zniszczyłam (wcześniej)",
-    "zniszczyłeś / zniszczyłaś (wcześniej)",
-    "zniszczył / zniszczyła (wcześniej)",
-    "zniszczyliśmy / zniszczyłyśmy (wcześniej)",
-    "zniszczyliście / zniszczyłyście (wcześniej)",
-    "zniszczyli / zniszczyły (wcześniej)"
+    "zniszczyłem / zniszczyłam",
+    "zniszczyłeś / zniszczyłaś",
+    "zniszczył / zniszczyła",
+    "zniszczyliśmy / zniszczyłyśmy",
+    "zniszczyliście / zniszczyłyście",
+    "zniszczyli / zniszczyły"
    ],
    "LIT": [
     "zniszczyłem / zniszczyłam",
@@ -42,12 +42,12 @@
     "zniszczyli / zniszczyły"
    ],
    "PERF": [
-    "zniszczyłem / zniszczyłam (już)",
-    "zniszczyłeś / zniszczyłaś (już)",
-    "zniszczył / zniszczyła (już)",
-    "zniszczyliśmy / zniszczyłyśmy (już)",
-    "zniszczyliście / zniszczyłyście (już)",
-    "zniszczyli / zniszczyły (już)"
+    "zniszczyłem / zniszczyłam",
+    "zniszczyłeś / zniszczyłaś",
+    "zniszczył / zniszczyła",
+    "zniszczyliśmy / zniszczyłyśmy",
+    "zniszczyliście / zniszczyłyście",
+    "zniszczyli / zniszczyły"
    ],
    "PRES": [
     "niszczę",
@@ -58,20 +58,20 @@
     "niszczą"
    ],
    "CONT": [
-    "niszczę (teraz)",
-    "niszczysz (teraz)",
-    "niszczy (teraz)",
-    "niszczymy (teraz)",
-    "niszczycie (teraz)",
-    "niszczą (teraz)"
+    "niszczę",
+    "niszczysz",
+    "niszczy",
+    "niszczymy",
+    "niszczycie",
+    "niszczą"
    ],
    "NEAR": [
-    "zniszczę (zaraz)",
-    "zniszczysz (zaraz)",
-    "zniszczy (zaraz)",
-    "zniszczymy (zaraz)",
-    "zniszczycie (zaraz)",
-    "zniszczą (zaraz)"
+    "zniszczę",
+    "zniszczysz",
+    "zniszczy",
+    "zniszczymy",
+    "zniszczycie",
+    "zniszczą"
    ],
    "FUT": [
     "zniszczę",
@@ -90,12 +90,12 @@
     "zniszczyliby / zniszczyłyby"
    ],
    "COND2": [
-    "zniszczyłbym / zniszczyłabym (wtedy)",
-    "zniszczyłbyś / zniszczyłabyś (wtedy)",
-    "zniszczyłby / zniszczyłaby (wtedy)",
-    "zniszczylibyśmy / zniszczyłybyśmy (wtedy)",
-    "zniszczylibyście / zniszczyłybyście (wtedy)",
-    "zniszczyliby / zniszczyłyby (wtedy)"
+    "zniszczyłbym / zniszczyłabym",
+    "zniszczyłbyś / zniszczyłabyś",
+    "zniszczyłby / zniszczyłaby",
+    "zniszczylibyśmy / zniszczyłybyśmy",
+    "zniszczylibyście / zniszczyłybyście",
+    "zniszczyliby / zniszczyłyby"
    ],
    "SUBJ": [
     "żebym zniszczył / zniszczyła",
@@ -106,12 +106,12 @@
     "żeby zniszczyli / zniszczyły"
    ],
    "SUBJ2": [
-    "żebym zniszczył / zniszczyła (wtedy)",
-    "żebyś zniszczył / zniszczyła (wtedy)",
-    "żeby zniszczył / zniszczyła (wtedy)",
-    "żebyśmy zniszczyli / zniszczyły (wtedy)",
-    "żebyście zniszczyli / zniszczyły (wtedy)",
-    "żeby zniszczyli / zniszczyły (wtedy)"
+    "żebym zniszczył / zniszczyła",
+    "żebyś zniszczył / zniszczyła",
+    "żeby zniszczył / zniszczyła",
+    "żebyśmy zniszczyli / zniszczyły",
+    "żebyście zniszczyli / zniszczyły",
+    "żeby zniszczyli / zniszczyły"
    ]
   },
   "en": {
@@ -410,10 +410,140 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "El agua era peligrosa y destruyó parcialmente las máquinas.",
+     "pl": "Woda była niebezpieczna i częściowo zniszczyła maszyny.",
+     "fr": "L'eau était dangereuse et a partiellement détruit les machines."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "L'eau était dangereuse et a partiellement détruit les machines.",
+     "pl": "Woda była niebezpieczna i częściowo zniszczyła maszyny.",
+     "es": "El agua era peligrosa y destruyó parcialmente las máquinas."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Le message dit que le secret sera bientôt détruit.",
+     "pl": "Wiadomość mówi, że tajemnica zostanie wkrótce zniszczona.",
+     "es": "El mensaje dice que el secreto será destruido pronto."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "agua": {
+    "pl": "woda",
+    "fr": "eau"
+   },
+   "destruyó": {
+    "pl": "zniszczyła",
+    "fr": "elle a détruit"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "era": {
+    "pl": "był",
+    "fr": "était"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "máquinas": {
+    "pl": "maszyny",
+    "fr": "machines"
+   },
+   "parcialmente": {
+    "pl": "częściowo",
+    "fr": "partiellement"
+   },
+   "peligrosa": {
+    "pl": "niebezpieczna",
+    "fr": "dangereuse"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "bientôt": {
+    "pl": "wkrótce",
+    "es": "pronto"
+   },
+   "dangereuse": {
+    "pl": "niebezpieczna",
+    "es": "peligrosa"
+   },
+   "dit": {
+    "pl": "powiedział",
+    "es": "dijo"
+   },
+   "détruit": {
+    "pl": "zniszczyła",
+    "es": "destruido"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "l'eau": {
+    "pl": "woda",
+    "es": "el agua"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "machines": {
+    "pl": "maszyny",
+    "es": "máquinas"
+   },
+   "message": {
+    "pl": "wiadomość",
+    "es": "mensaje"
+   },
+   "partiellement": {
+    "pl": "częściowo",
+    "es": "parcialmente"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "secret": {
+    "pl": "sekret",
+    "es": "secreto"
+   },
+   "sera": {
+    "pl": "będzie",
+    "es": "será"
+   },
+   "était": {
+    "pl": "był",
+    "es": "era"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -502,7 +632,16 @@
    "destruyeras": "es/tts/bb34482d92ad.m4a",
    "destruyéramos": "es/tts/cf3083c95db1.m4a",
    "destruyerais": "es/tts/3e89163bc432.m4a",
-   "destruyeran": "es/tts/e276d8cfae47.m4a"
+   "destruyeran": "es/tts/e276d8cfae47.m4a",
+   "El agua era peligrosa y destruyó parcialmente las máquinas.": "es/tts/a44b2c8ecc31.m4a",
+   "parcialmente": "es/tts/23e0f0881273.m4a",
+   "peligrosa": "es/tts/5e3bf9dc3eda.m4a",
+   "agua": "es/tts/37b1609278b2.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "era": "es/tts/d3a7d7a38c82.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "máquinas": "es/tts/c2b45f7c5669.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "détruire": "fr/tts/7152528a37d7.m4a",
@@ -567,7 +706,24 @@
    "ait détruit": "fr/tts/7d2ace9a652e.m4a",
    "ayons détruit": "fr/tts/66638c14bd25.m4a",
    "ayez détruit": "fr/tts/10714c13226a.m4a",
-   "aient détruit": "fr/tts/9c0d775af182.m4a"
+   "aient détruit": "fr/tts/9c0d775af182.m4a",
+   "L'eau était dangereuse et a partiellement détruit les machines.": "fr/tts/d417a450d596.m4a",
+   "Le message dit que le secret sera bientôt détruit.": "fr/tts/0d563ee5a382.m4a",
+   "dangereuse": "fr/tts/fd8c52354b37.m4a",
+   "partiellement": "fr/tts/feb0ec5d1e22.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "bientôt": "fr/tts/8b7e55848dbc.m4a",
+   "dit": "fr/tts/df4f83eaebe1.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "l'eau": "fr/tts/b83e80c4e894.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "machines": "fr/tts/44caf8b7a8c0.m4a",
+   "message": "fr/tts/e37dc2977c5f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "secret": "fr/tts/52747a2a72fd.m4a",
+   "sera": "fr/tts/abde6276bcd7.m4a",
+   "était": "fr/tts/557ef2a82082.m4a"
   }
  }
 }

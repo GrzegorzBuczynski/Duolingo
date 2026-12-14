@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "odnowiłem / odnowiłam (wcześniej)",
-    "odnowiłeś / odnowiłaś (wcześniej)",
-    "odnowił / odnowiła (wcześniej)",
-    "odnowiliśmy / odnowiłyśmy (wcześniej)",
-    "odnowiliście / odnowiłyście (wcześniej)",
-    "odnowili / odnowiły (wcześniej)"
+    "odnowiłem / odnowiłam",
+    "odnowiłeś / odnowiłaś",
+    "odnowił / odnowiła",
+    "odnowiliśmy / odnowiłyśmy",
+    "odnowiliście / odnowiłyście",
+    "odnowili / odnowiły"
    ],
    "LIT": [
     "odnowiłem / odnowiłam",
@@ -42,12 +42,12 @@
     "odnowili / odnowiły"
    ],
    "PERF": [
-    "odnowiłem / odnowiłam (już)",
-    "odnowiłeś / odnowiłaś (już)",
-    "odnowił / odnowiła (już)",
-    "odnowiliśmy / odnowiłyśmy (już)",
-    "odnowiliście / odnowiłyście (już)",
-    "odnowili / odnowiły (już)"
+    "odnowiłem / odnowiłam",
+    "odnowiłeś / odnowiłaś",
+    "odnowił / odnowiła",
+    "odnowiliśmy / odnowiłyśmy",
+    "odnowiliście / odnowiłyście",
+    "odnowili / odnowiły"
    ],
    "PRES": [
     "odnawiam",
@@ -58,20 +58,20 @@
     "odnawiają"
    ],
    "CONT": [
-    "odnawiam (teraz)",
-    "odnawiasz (teraz)",
-    "odnawia (teraz)",
-    "odnawiamy (teraz)",
-    "odnawiacie (teraz)",
-    "odnawiają (teraz)"
+    "odnawiam",
+    "odnawiasz",
+    "odnawia",
+    "odnawiamy",
+    "odnawiacie",
+    "odnawiają"
    ],
    "NEAR": [
-    "odnowię (zaraz)",
-    "odnowisz (zaraz)",
-    "odnowi (zaraz)",
-    "odnowimy (zaraz)",
-    "odnowicie (zaraz)",
-    "odnowią (zaraz)"
+    "odnowię",
+    "odnowisz",
+    "odnowi",
+    "odnowimy",
+    "odnowicie",
+    "odnowią"
    ],
    "FUT": [
     "odnowię",
@@ -90,12 +90,12 @@
     "odnowiliby / odnowiłyby"
    ],
    "COND2": [
-    "odnowiłbym / odnowiłabym (wtedy)",
-    "odnowiłbyś / odnowiłabyś (wtedy)",
-    "odnowiłby / odnowiłaby (wtedy)",
-    "odnowilibyśmy / odnowiłybyśmy (wtedy)",
-    "odnowilibyście / odnowiłybyście (wtedy)",
-    "odnowiliby / odnowiłyby (wtedy)"
+    "odnowiłbym / odnowiłabym",
+    "odnowiłbyś / odnowiłabyś",
+    "odnowiłby / odnowiłaby",
+    "odnowilibyśmy / odnowiłybyśmy",
+    "odnowilibyście / odnowiłybyście",
+    "odnowiliby / odnowiłyby"
    ],
    "SUBJ": [
     "żebym odnowił / odnowiła",
@@ -106,12 +106,12 @@
     "żeby odnowili / odnowiły"
    ],
    "SUBJ2": [
-    "żebym odnowił / odnowiła (wtedy)",
-    "żebyś odnowił / odnowiła (wtedy)",
-    "żeby odnowił / odnowiła (wtedy)",
-    "żebyśmy odnowili / odnowiły (wtedy)",
-    "żebyście odnowili / odnowiły (wtedy)",
-    "żeby odnowili / odnowiły (wtedy)"
+    "żebym odnowił / odnowiła",
+    "żebyś odnowił / odnowiła",
+    "żeby odnowił / odnowiła",
+    "żebyśmy odnowili / odnowiły",
+    "żebyście odnowili / odnowiły",
+    "żeby odnowili / odnowiły"
    ]
   },
   "en": {
@@ -410,8 +410,83 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "FUT": [
+    {
+     "en": "Her chief will renew her contract only if she writes an amazing article.",
+     "pl": "Szef odnowi jej umowę tylko wtedy, gdy napisze niesamowity artykuł.",
+     "es": "Su jefe le ha dicho que renovará su contrato solo si escribe un artículo increíble.",
+     "fr": "Son chef lui a dit qu'il renouvellerait son contrat si elle écrivait un article incroyable."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "amazing": {
+    "pl": "niesamowity",
+    "es": "increíble",
+    "fr": "incroyable"
+   },
+   "an": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "article": {
+    "pl": "artykuł",
+    "es": "artículo",
+    "fr": "article"
+   },
+   "chief": {
+    "pl": "szef",
+    "es": "jefe",
+    "fr": "chef"
+   },
+   "contract": {
+    "pl": "umowa",
+    "es": "contrato",
+    "fr": "contrat"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "only": {
+    "pl": "tylko",
+    "es": "solo",
+    "fr": "seulement"
+   },
+   "renew": {
+    "pl": "odnowi",
+    "es": "renovar (renovará)",
+    "fr": "renouveller"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "writes": {
+    "pl": "pisze",
+    "es": "escribe",
+    "fr": "écrit"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +509,19 @@
    "were renewing": "en/tts/44cc5df39ccc.m4a",
    "am renewing": "en/tts/6fd29bae9292.m4a",
    "are renewing": "en/tts/17f7eaa00ba9.m4a",
-   "is renewing": "en/tts/dde9fda6270b.m4a"
+   "is renewing": "en/tts/dde9fda6270b.m4a",
+   "Her chief will renew her contract only if she writes an amazing article.": "en/tts/85851c9e9221.m4a",
+   "amazing": "en/tts/f7b6eff888dd.m4a",
+   "article": "en/tts/62c009de614d.m4a",
+   "chief": "en/tts/32848783a73b.m4a",
+   "an": "en/tts/731e3bd3b105.m4a",
+   "contract": "en/tts/e205341a84ea.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "only": "en/tts/fd3894a174c6.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "writes": "en/tts/8e03d4023d26.m4a"
   },
   "es": {
    "renovar": "es/tts/683eeaf9e04d.m4a",

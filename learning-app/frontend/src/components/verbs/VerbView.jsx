@@ -7,13 +7,13 @@ import { PageBar } from '../layout/SessionBar'
 import ReportButton from '../report/ReportButton'
 import { StoryWord, useBubble } from '../story/WordBubble'
 import { tokens } from '../story/words'
-import { rowHasWord, startTense } from './verbForms'
+import { rowHasWord, shortGenders, startTense } from './verbForms'
 
 /** Zdanie z przykladem: slowa z dymkami (jak w opowiesci), odtwarzanie i tlumaczenie pod spodem. */
 function Example({ sentence, glossary, place, play }) {
   const [bubble, setBubble] = useBubble()
   return (
-    <div className="story verb-example">
+    <div className="story">
       <p className="story-text">
         {tokens(sentence.text).map((t, i) => (
           <span key={i}>
@@ -34,7 +34,35 @@ function Example({ sentence, glossary, place, play }) {
 }
 
 /**
- * Odmiana czasownika w jednym czasie: osoby z odpowiednikiem w jezyku zrodlowym i przyklad. Strzalki przy dolnej
+ * Ramka z przykladami: jedno zdanie na strone, zeby odmiana nad nia zostala widoczna. Wszystkie strony leza w tej samej
+ * komorce siatki (niewidoczne poza biezaca), wiec ramka ma stala wysokosc i przyciski nie skacza.
+ */
+function Examples({ sentences, ...rest }) {
+  const [page, setPage] = useState(0)
+  const turn = (step) => {
+    stopSpeech()
+    setPage(page + step)
+  }
+  return (
+    <section className="verb-examples" aria-label="Przykłady">
+      <div className="verb-pages">
+        {sentences.map((s, i) => (
+          <div key={s.text} className={i === page ? '' : 'off'}><Example sentence={s} {...rest} /></div>
+        ))}
+      </div>
+      {sentences.length > 1 && (
+        <div className="verb-pager">
+          <button aria-label="Poprzedni przykład" disabled={page === 0} onClick={() => turn(-1)}>‹</button>
+          <small aria-live="polite">{page + 1} z {sentences.length}</small>
+          <button aria-label="Następny przykład" disabled={page === sentences.length - 1} onClick={() => turn(1)}>›</button>
+        </div>
+      )}
+    </section>
+  )
+}
+
+/**
+ * Odmiana czasownika w jednym czasie: osoby z odpowiednikiem w jezyku zrodlowym i ramka z przykladami. Strzalki przy dolnej
  * krawedzi: w lewo czasy przeszle, w prawo przyszle i tryby. Uzywany jako strona (VerbPage) i warstwa nad
  * opowiescia (StoryReader); word - slowo z opowiesci: start w czasie, do ktorego pasuje, z zaznaczona forma.
  */
@@ -74,7 +102,7 @@ export default function VerbView({ courseId, verbId, word, onBack }) {
     <ReportButton where={{
       place: `Czasownik · ${verb.text}`,
       question: tense.name,
-      task: { verb: verb.id, slot: tense.slot, example: tense.example, rows: tense.rows.map((r) => `${r.pronoun} ${r.form} = ${r.source}`) },
+      task: { verb: verb.id, slot: tense.slot, examples: tense.examples.map((s) => s.text), rows: tense.rows.map((r) => `${r.pronoun} ${r.form} = ${r.source}`) },
     }} />
   )
   const arrow = (step) => {
@@ -101,15 +129,15 @@ export default function VerbView({ courseId, verbId, word, onBack }) {
             <small>{tense.label}</small>
           </div>
           <div className="verb-rows">
-            {tense.rows.map((row) => (
-              <button key={row.pronoun + row.form} className={`verb-row ${rowHasWord(row, word) ? 'hit' : ''}`}
+            {tense.rows.map((row, i) => ( // klucz z numeru: "you play" jest dwa razy (ty, wy)
+              <button key={i} className={`verb-row ${rowHasWord(row, word) ? 'hit' : ''}`}
                 onClick={() => play(row.form.replace(/\([^)]*\)/g, ''), row.audio)}>
                 <span><span className="verb-pronoun">{row.pronoun}{row.pronoun.endsWith("'") ? '' : ' '}</span><strong>{row.form}</strong></span>
-                <span className="verb-source">{row.source}</span>
+                <span className="verb-source">{shortGenders(row.source)}</span>
               </button>
             ))}
           </div>
-          {tense.example && <Example key={tense.slot} sentence={tense.example} glossary={verb.glossary}
+          {tense.examples.length > 0 && <Examples key={tense.slot} sentences={tense.examples} glossary={verb.glossary}
             place={`Czasownik · ${verb.text}`} play={play} />}
         </div>
       )}

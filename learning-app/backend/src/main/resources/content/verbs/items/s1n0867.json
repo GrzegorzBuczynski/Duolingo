@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "zgiąłem / zgięłam (wcześniej)",
-    "zgiąłeś / zgięłaś (wcześniej)",
-    "zgiął / zgięła (wcześniej)",
-    "zgięliśmy / zgięłyśmy (wcześniej)",
-    "zgięliście / zgięłyście (wcześniej)",
-    "zgięli / zgięły (wcześniej)"
+    "zgiąłem / zgięłam",
+    "zgiąłeś / zgięłaś",
+    "zgiął / zgięła",
+    "zgięliśmy / zgięłyśmy",
+    "zgięliście / zgięłyście",
+    "zgięli / zgięły"
    ],
    "LIT": [
     "zgiąłem / zgięłam",
@@ -42,12 +42,12 @@
     "zgięli / zgięły"
    ],
    "PERF": [
-    "zgiąłem / zgięłam (już)",
-    "zgiąłeś / zgięłaś (już)",
-    "zgiął / zgięła (już)",
-    "zgięliśmy / zgięłyśmy (już)",
-    "zgięliście / zgięłyście (już)",
-    "zgięli / zgięły (już)"
+    "zgiąłem / zgięłam",
+    "zgiąłeś / zgięłaś",
+    "zgiął / zgięła",
+    "zgięliśmy / zgięłyśmy",
+    "zgięliście / zgięłyście",
+    "zgięli / zgięły"
    ],
    "PRES": [
     "zginam",
@@ -58,20 +58,20 @@
     "zginają"
    ],
    "CONT": [
-    "zginam (teraz)",
-    "zginasz (teraz)",
-    "zgina (teraz)",
-    "zginamy (teraz)",
-    "zginacie (teraz)",
-    "zginają (teraz)"
+    "zginam",
+    "zginasz",
+    "zgina",
+    "zginamy",
+    "zginacie",
+    "zginają"
    ],
    "NEAR": [
-    "zegnę (zaraz)",
-    "zegniesz (zaraz)",
-    "zegnie (zaraz)",
-    "zegniemy (zaraz)",
-    "zegniecie (zaraz)",
-    "zegną (zaraz)"
+    "zegnę",
+    "zegniesz",
+    "zegnie",
+    "zegniemy",
+    "zegniecie",
+    "zegną"
    ],
    "FUT": [
     "zegnę",
@@ -90,12 +90,12 @@
     "zgięliby / zgięłyby"
    ],
    "COND2": [
-    "zgiąłbym / zgięłabym (wtedy)",
-    "zgiąłbyś / zgięłabyś (wtedy)",
-    "zgiąłby / zgięłaby (wtedy)",
-    "zgięlibyśmy / zgięłybyśmy (wtedy)",
-    "zgięlibyście / zgięłybyście (wtedy)",
-    "zgięliby / zgięłyby (wtedy)"
+    "zgiąłbym / zgięłabym",
+    "zgiąłbyś / zgięłabyś",
+    "zgiąłby / zgięłaby",
+    "zgięlibyśmy / zgięłybyśmy",
+    "zgięlibyście / zgięłybyście",
+    "zgięliby / zgięłyby"
    ],
    "SUBJ": [
     "żebym zgiął / zgięła",
@@ -106,12 +106,12 @@
     "żeby zgięli / zgięły"
    ],
    "SUBJ2": [
-    "żebym zgiął / zgięła (wtedy)",
-    "żebyś zgiął / zgięła (wtedy)",
-    "żeby zgiął / zgięła (wtedy)",
-    "żebyśmy zgięli / zgięły (wtedy)",
-    "żebyście zgięli / zgięły (wtedy)",
-    "żeby zgięli / zgięły (wtedy)"
+    "żebym zgiął / zgięła",
+    "żebyś zgiął / zgięła",
+    "żeby zgiął / zgięła",
+    "żebyśmy zgięli / zgięły",
+    "żebyście zgięli / zgięły",
+    "żeby zgięli / zgięły"
    ]
   },
   "en": {
@@ -410,10 +410,52 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {},
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Après le pont, ils plient à gauche.",
+     "pl": "Po moście rodzeństwo skręca w lewo.",
+     "es": "Después del puente, los hermanos doblan a la izquierda."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
   "es": {},
-  "fr": {}
+  "fr": {
+   "après": {
+    "pl": "po",
+    "es": "después de"
+   },
+   "gauche": {
+    "pl": "lewo",
+    "es": "izquierda"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "plient": {
+    "pl": "plier – skręcają",
+    "es": "plier – giran, doblan"
+   },
+   "pont": {
+    "pl": "most",
+    "es": "puente"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -493,7 +535,6 @@
    "habríamos doblado": "es/tts/b253e5678a2d.m4a",
    "habríais doblado": "es/tts/70cd07023098.m4a",
    "habrían doblado": "es/tts/9e585abc4cd8.m4a",
-   "doble": "es/tts/260dc64b2737.m4a",
    "dobles": "es/tts/516c00202060.m4a",
    "doblemos": "es/tts/14d84ac70af1.m4a",
    "dobléis": "es/tts/e383ba939783.m4a",
@@ -502,7 +543,8 @@
    "doblaras": "es/tts/ad7a71623da5.m4a",
    "dobláramos": "es/tts/832122496302.m4a",
    "doblarais": "es/tts/8bd79a66bc42.m4a",
-   "doblaran": "es/tts/1384e4e00bf8.m4a"
+   "doblaran": "es/tts/1384e4e00bf8.m4a",
+   "doble": "es/tts/260dc64b2737.m4a"
   },
   "fr": {
    "plier": "fr/tts/c3baf4f8c0e4.m4a",
@@ -566,7 +608,14 @@
    "ait plié": "fr/tts/0bcc76511aca.m4a",
    "ayons plié": "fr/tts/9045c6cc733c.m4a",
    "ayez plié": "fr/tts/1922da0920af.m4a",
-   "aient plié": "fr/tts/5ce441a13b17.m4a"
+   "aient plié": "fr/tts/5ce441a13b17.m4a",
+   "Après le pont, ils plient à gauche.": "fr/tts/6f87bda2af7a.m4a",
+   "gauche": "fr/tts/87b830a61587.m4a",
+   "pont": "fr/tts/c8564e1ed5f0.m4a",
+   "après": "fr/tts/6364ba6c9f90.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

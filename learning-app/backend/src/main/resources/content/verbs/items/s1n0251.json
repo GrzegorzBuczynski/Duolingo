@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "kliknąłem / kliknęłam (wcześniej)",
-    "kliknąłeś / kliknęłaś (wcześniej)",
-    "kliknął / kliknęła (wcześniej)",
-    "kliknęliśmy / kliknęłyśmy (wcześniej)",
-    "kliknęliście / kliknęłyście (wcześniej)",
-    "kliknęli / kliknęły (wcześniej)"
+    "kliknąłem / kliknęłam",
+    "kliknąłeś / kliknęłaś",
+    "kliknął / kliknęła",
+    "kliknęliśmy / kliknęłyśmy",
+    "kliknęliście / kliknęłyście",
+    "kliknęli / kliknęły"
    ],
    "LIT": [
     "kliknąłem / kliknęłam",
@@ -42,12 +42,12 @@
     "kliknęli / kliknęły"
    ],
    "PERF": [
-    "kliknąłem / kliknęłam (już)",
-    "kliknąłeś / kliknęłaś (już)",
-    "kliknął / kliknęła (już)",
-    "kliknęliśmy / kliknęłyśmy (już)",
-    "kliknęliście / kliknęłyście (już)",
-    "kliknęli / kliknęły (już)"
+    "kliknąłem / kliknęłam",
+    "kliknąłeś / kliknęłaś",
+    "kliknął / kliknęła",
+    "kliknęliśmy / kliknęłyśmy",
+    "kliknęliście / kliknęłyście",
+    "kliknęli / kliknęły"
    ],
    "PRES": [
     "klikam",
@@ -58,20 +58,20 @@
     "klikają"
    ],
    "CONT": [
-    "klikam (teraz)",
-    "klikasz (teraz)",
-    "klika (teraz)",
-    "klikamy (teraz)",
-    "klikacie (teraz)",
-    "klikają (teraz)"
+    "klikam",
+    "klikasz",
+    "klika",
+    "klikamy",
+    "klikacie",
+    "klikają"
    ],
    "NEAR": [
-    "kliknę (zaraz)",
-    "klikniesz (zaraz)",
-    "kliknie (zaraz)",
-    "klikniemy (zaraz)",
-    "klikniecie (zaraz)",
-    "klikną (zaraz)"
+    "kliknę",
+    "klikniesz",
+    "kliknie",
+    "klikniemy",
+    "klikniecie",
+    "klikną"
    ],
    "FUT": [
     "kliknę",
@@ -90,12 +90,12 @@
     "kliknęliby / kliknęłyby"
    ],
    "COND2": [
-    "kliknąłbym / kliknęłabym (wtedy)",
-    "kliknąłbyś / kliknęłabyś (wtedy)",
-    "kliknąłby / kliknęłaby (wtedy)",
-    "kliknęlibyśmy / kliknęłybyśmy (wtedy)",
-    "kliknęlibyście / kliknęłybyście (wtedy)",
-    "kliknęliby / kliknęłyby (wtedy)"
+    "kliknąłbym / kliknęłabym",
+    "kliknąłbyś / kliknęłabyś",
+    "kliknąłby / kliknęłaby",
+    "kliknęlibyśmy / kliknęłybyśmy",
+    "kliknęlibyście / kliknęłybyście",
+    "kliknęliby / kliknęłyby"
    ],
    "SUBJ": [
     "żebym kliknął / kliknęła",
@@ -106,12 +106,12 @@
     "żeby kliknęli / kliknęły"
    ],
    "SUBJ2": [
-    "żebym kliknął / kliknęła (wtedy)",
-    "żebyś kliknął / kliknęła (wtedy)",
-    "żeby kliknął / kliknęła (wtedy)",
-    "żebyśmy kliknęli / kliknęły (wtedy)",
-    "żebyście kliknęli / kliknęły (wtedy)",
-    "żeby kliknęli / kliknęły (wtedy)"
+    "żebym kliknął / kliknęła",
+    "żebyś kliknął / kliknęła",
+    "żeby kliknął / kliknęła",
+    "żebyśmy kliknęli / kliknęły",
+    "żebyście kliknęli / kliknęły",
+    "żeby kliknęli / kliknęły"
    ]
   },
   "en": {
@@ -410,9 +410,109 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "She clicks on a vocabulary quiz to practise.",
+     "pl": "Klika w quiz ze słownictwem, żeby poćwiczyć.",
+     "es": "Hace clic en un cuestionario de vocabulario para practicar.",
+     "fr": "Elle clique sur un quiz de vocabulaire pour s'entraîner."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Hace clic en un cuestionario de vocabulario para practicar.",
+     "pl": "Klika w quiz ze słownictwem, żeby poćwiczyć.",
+     "fr": "Elle clique sur un quiz de vocabulaire pour s'entraîner."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "clicks": {
+    "pl": "klika",
+    "es": "hace clic",
+    "fr": "clique"
+   },
+   "on": {
+    "pl": "na",
+    "es": "en",
+    "fr": "sur"
+   },
+   "practise": {
+    "pl": "ćwiczyć",
+    "es": "practicar",
+    "fr": "s'entraîner"
+   },
+   "quiz": {
+    "pl": "quiz",
+    "es": "cuestionario",
+    "fr": "quiz"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   },
+   "vocabulary": {
+    "pl": "słownictwo",
+    "es": "vocabulario",
+    "fr": "vocabulaire"
+   }
+  },
+  "es": {
+   "clic": {
+    "pl": "kliknięcie (hacer clic – klikać)",
+    "fr": "clic (hacer clic – cliquer)"
+   },
+   "cuestionario": {
+    "pl": "quiz",
+    "fr": "quiz"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "hace": {
+    "pl": "robi",
+    "fr": "fait"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "practicar": {
+    "pl": "ćwiczyć",
+    "fr": "s'exercer"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "vocabulario": {
+    "pl": "słownictwo",
+    "fr": "vocabulaire"
+   }
+  },
   "fr": {}
  },
  "audio": {
@@ -434,7 +534,15 @@
    "were clicking": "en/tts/759ccefde827.m4a",
    "am clicking": "en/tts/0b765b945d34.m4a",
    "are clicking": "en/tts/c793c5af8c86.m4a",
-   "is clicking": "en/tts/8b6a822ad577.m4a"
+   "is clicking": "en/tts/8b6a822ad577.m4a",
+   "She clicks on a vocabulary quiz to practise.": "en/tts/6d55fe79a34e.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "on": "en/tts/58b9801000b3.m4a",
+   "practise": "en/tts/5c12f5f03ff0.m4a",
+   "quiz": "en/tts/a7354bd81d96.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a",
+   "vocabulary": "en/tts/7bb5112a42be.m4a"
   },
   "es": {
    "hacer clic": "es/tts/a82cf5edfb35.m4a",
@@ -503,7 +611,17 @@
    "hicieras clic": "es/tts/247309f7c514.m4a",
    "hiciéramos clic": "es/tts/ec46300af0f0.m4a",
    "hicierais clic": "es/tts/dbfe26d667f8.m4a",
-   "hicieran clic": "es/tts/04fb81115352.m4a"
+   "hicieran clic": "es/tts/04fb81115352.m4a",
+   "Hace clic en un cuestionario de vocabulario para practicar.": "es/tts/1ae98e80aaeb.m4a",
+   "clic": "es/tts/37eb359bb388.m4a",
+   "cuestionario": "es/tts/3cb58089323e.m4a",
+   "vocabulario": "es/tts/c23e9c073685.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "hace": "es/tts/c39b7f85e49f.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "practicar": "es/tts/1e2ee43fbe63.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "cliquer": "fr/tts/7ccb21e13fe6.m4a",

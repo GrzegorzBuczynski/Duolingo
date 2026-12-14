@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przeprosiłem / przeprosiłam (wcześniej)",
-    "przeprosiłeś / przeprosiłaś (wcześniej)",
-    "przeprosił / przeprosiła (wcześniej)",
-    "przeprosiliśmy / przeprosiłyśmy (wcześniej)",
-    "przeprosiliście / przeprosiłyście (wcześniej)",
-    "przeprosili / przeprosiły (wcześniej)"
+    "przeprosiłem / przeprosiłam",
+    "przeprosiłeś / przeprosiłaś",
+    "przeprosił / przeprosiła",
+    "przeprosiliśmy / przeprosiłyśmy",
+    "przeprosiliście / przeprosiłyście",
+    "przeprosili / przeprosiły"
    ],
    "LIT": [
     "przeprosiłem / przeprosiłam",
@@ -42,12 +42,12 @@
     "przeprosili / przeprosiły"
    ],
    "PERF": [
-    "przeprosiłem / przeprosiłam (już)",
-    "przeprosiłeś / przeprosiłaś (już)",
-    "przeprosił / przeprosiła (już)",
-    "przeprosiliśmy / przeprosiłyśmy (już)",
-    "przeprosiliście / przeprosiłyście (już)",
-    "przeprosili / przeprosiły (już)"
+    "przeprosiłem / przeprosiłam",
+    "przeprosiłeś / przeprosiłaś",
+    "przeprosił / przeprosiła",
+    "przeprosiliśmy / przeprosiłyśmy",
+    "przeprosiliście / przeprosiłyście",
+    "przeprosili / przeprosiły"
    ],
    "PRES": [
     "przepraszam",
@@ -58,20 +58,20 @@
     "przepraszają"
    ],
    "CONT": [
-    "przepraszam (teraz)",
-    "przepraszasz (teraz)",
-    "przeprasza (teraz)",
-    "przepraszamy (teraz)",
-    "przepraszacie (teraz)",
-    "przepraszają (teraz)"
+    "przepraszam",
+    "przepraszasz",
+    "przeprasza",
+    "przepraszamy",
+    "przepraszacie",
+    "przepraszają"
    ],
    "NEAR": [
-    "przeproszę (zaraz)",
-    "przeprosisz (zaraz)",
-    "przeprosi (zaraz)",
-    "przeprosimy (zaraz)",
-    "przeprosicie (zaraz)",
-    "przeproszą (zaraz)"
+    "przeproszę",
+    "przeprosisz",
+    "przeprosi",
+    "przeprosimy",
+    "przeprosicie",
+    "przeproszą"
    ],
    "FUT": [
     "przeproszę",
@@ -90,12 +90,12 @@
     "przeprosiliby / przeprosiłyby"
    ],
    "COND2": [
-    "przeprosiłbym / przeprosiłabym (wtedy)",
-    "przeprosiłbyś / przeprosiłabyś (wtedy)",
-    "przeprosiłby / przeprosiłaby (wtedy)",
-    "przeprosilibyśmy / przeprosiłybyśmy (wtedy)",
-    "przeprosilibyście / przeprosiłybyście (wtedy)",
-    "przeprosiliby / przeprosiłyby (wtedy)"
+    "przeprosiłbym / przeprosiłabym",
+    "przeprosiłbyś / przeprosiłabyś",
+    "przeprosiłby / przeprosiłaby",
+    "przeprosilibyśmy / przeprosiłybyśmy",
+    "przeprosilibyście / przeprosiłybyście",
+    "przeprosiliby / przeprosiłyby"
    ],
    "SUBJ": [
     "żebym przeprosił / przeprosiła",
@@ -106,12 +106,12 @@
     "żeby przeprosili / przeprosiły"
    ],
    "SUBJ2": [
-    "żebym przeprosił / przeprosiła (wtedy)",
-    "żebyś przeprosił / przeprosiła (wtedy)",
-    "żeby przeprosił / przeprosiła (wtedy)",
-    "żebyśmy przeprosili / przeprosiły (wtedy)",
-    "żebyście przeprosili / przeprosiły (wtedy)",
-    "żeby przeprosili / przeprosiły (wtedy)"
+    "żebym przeprosił / przeprosiła",
+    "żebyś przeprosił / przeprosiła",
+    "żeby przeprosił / przeprosiła",
+    "żebyśmy przeprosili / przeprosiły",
+    "żebyście przeprosili / przeprosiły",
+    "żeby przeprosili / przeprosiły"
    ]
   },
   "en": {
@@ -410,10 +410,322 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "Max apologised and admitted that Leo had a better memory than him.",
+     "pl": "Max przeprosił i przyznał, że Leo miał lepszą pamięć niż jego.",
+     "es": "Max se disculpó y admitió que Leo tenía mejor memoria que él.",
+     "fr": "Max s'est excusé et a admis que Leo avait une meilleure mémoire que lui."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Max se disculpó y admitió que Leo tenía mejor memoria que él.",
+     "pl": "Max przeprosił i przyznał, że Leo miał lepszą pamięć niż on.",
+     "fr": "Max s'est excusé et a admis que Leo avait une meilleure mémoire que lui."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Una colega llega tarde a la fiesta y se disculpa tres veces.",
+     "pl": "Koleżanka przychodzi na imprezę spóźniona i przeprasza trzy razy.",
+     "fr": "Une collègue arrive en retard à la fête et s'excuse trois fois."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "L'agent a ri de son apparence effrayée et s'est excusé.",
+     "pl": "Agent zaśmiał się z jej przestraszonego wyglądu i przeprosił.",
+     "es": "El agente se rio de su apariencia asustada y pidió perdón."
+    },
+    {
+     "fr": "Max s'est excusé et a admis que Leo avait une meilleure mémoire que lui.",
+     "pl": "Max przeprosił i przyznał, że Leo miał lepszą pamięć niż on.",
+     "es": "Max se disculpó y admitió que Leo tenía mejor memoria que él."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Une collègue arrive en retard à la fête et s'excuse trois fois.",
+     "pl": "Koleżanka przychodzi na imprezę spóźniona i przeprasza trzy razy.",
+     "es": "Una colega llega tarde a la fiesta y se disculpa tres veces."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "admitted": {
+    "pl": "przyznał",
+    "es": "admitió",
+    "fr": "a admis"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "apologised": {
+    "pl": "przeprosił",
+    "es": "se disculpó",
+    "fr": "s'est excusé"
+   },
+   "better": {
+    "pl": "lepiej",
+    "es": "mejor",
+    "fr": "mieux"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "es": "Leo (nombre)",
+    "fr": "Leo (prénom)"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "es": "Max (nombre)",
+    "fr": "Max (prénom)"
+   },
+   "memory": {
+    "pl": "pamięć",
+    "es": "memoria",
+    "fr": "mémoire"
+   },
+   "than": {
+    "pl": "niż",
+    "es": "que (comparativo)",
+    "fr": "que"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "admitió": {
+    "pl": "przyznał",
+    "fr": "admit"
+   },
+   "colega": {
+    "pl": "kolega z pracy",
+    "fr": "collègue"
+   },
+   "disculpa": {
+    "pl": "przeprosiny",
+    "fr": "excuses"
+   },
+   "disculpó": {
+    "pl": "przeprosił (disculparse)",
+    "fr": "s'est excusé (disculparse)"
+   },
+   "fiesta": {
+    "pl": "impreza",
+    "fr": "fête"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "fr": "Leo (prénom)"
+   },
+   "llega": {
+    "pl": "przychodzi",
+    "fr": "arrive"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "fr": "Max (prénom)"
+   },
+   "mejor": {
+    "pl": "lepiej",
+    "fr": "meilleur"
+   },
+   "memoria": {
+    "pl": "pamięć",
+    "fr": "mémoire"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "tenía": {
+    "pl": "miał",
+    "fr": "avait"
+   },
+   "tres": {
+    "pl": "trzy",
+    "fr": "trois"
+   },
+   "una": {
+    "pl": "rodzajnik nieokreślony",
+    "fr": "une"
+   },
+   "veces": {
+    "pl": "razy",
+    "fr": "fois"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   },
+   "él": {
+    "pl": "on",
+    "fr": "il"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "admis": {
+    "pl": "przyznał (admettre)",
+    "es": "admitió"
+   },
+   "apparence": {
+    "pl": "wygląd",
+    "es": "apariencia"
+   },
+   "arrive": {
+    "pl": "przychodzi",
+    "es": "llega"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "collègue": {
+    "pl": "kolega",
+    "es": "colega"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "effrayée": {
+    "pl": "przestraszona",
+    "es": "asustada"
+   },
+   "en": {
+    "pl": "w",
+    "es": "en"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "excusé": {
+    "pl": "przeprosił (s'excuser)",
+    "es": "se disculpó (s'excuser)"
+   },
+   "fois": {
+    "pl": "raz",
+    "es": "vez"
+   },
+   "fête": {
+    "pl": "impreza",
+    "es": "fiesta"
+   },
+   "l'agent": {
+    "pl": "agent",
+    "es": "el agente"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "leo": {
+    "pl": "Leo (imię)",
+    "es": "Leo (nombre)"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "max": {
+    "pl": "Max (imię)",
+    "es": "Max (nombre)"
+   },
+   "meilleure": {
+    "pl": "najlepsza",
+    "es": "mejor"
+   },
+   "mémoire": {
+    "pl": "pamięć",
+    "es": "memoria"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "retard": {
+    "pl": "spóźnienie",
+    "es": "retraso"
+   },
+   "ri": {
+    "pl": "roześmiała się (a ri)",
+    "es": "se rió (a ri)"
+   },
+   "s'est": {
+    "pl": "się (czasownik zwrotny)",
+    "es": "se (verbo reflexivo)"
+   },
+   "s'excuse": {
+    "pl": "przeprasza (s'excuser)",
+    "es": "se disculpa (s'excuser)"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "trois": {
+    "pl": "trzy",
+    "es": "tres"
+   },
+   "une": {
+    "pl": "rodzajnik nieokreślony (żeński)",
+    "es": "artículo indefinido (femenino)"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +746,19 @@
    "were apologising": "en/tts/b92ff2e367f2.m4a",
    "am apologising": "en/tts/183a9be20bf4.m4a",
    "are apologising": "en/tts/d44c9f19b991.m4a",
-   "is apologising": "en/tts/8000be717855.m4a"
+   "is apologising": "en/tts/8000be717855.m4a",
+   "Max apologised and admitted that Leo had a better memory than him.": "en/tts/03d1076e1346.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "admitted": "en/tts/1371b99135fa.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "better": "en/tts/03b768cf8b08.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "leo": "en/tts/c44c575a4c0d.m4a",
+   "max": "en/tts/da8c8efa4099.m4a",
+   "memory": "en/tts/fdf45fa9af1c.m4a",
+   "than": "en/tts/bde89601e5e8.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a"
   },
   "es": {
    "disculparse": "es/tts/02010a5b5cda.m4a",
@@ -508,7 +832,30 @@
    "se disculpara": "es/tts/176a8ae96dea.m4a",
    "nos disculpáramos": "es/tts/e2be722be481.m4a",
    "os disculparais": "es/tts/a4b576585cf7.m4a",
-   "se disculparan": "es/tts/e72fb7d593a0.m4a"
+   "se disculparan": "es/tts/e72fb7d593a0.m4a",
+   "Max se disculpó y admitió que Leo tenía mejor memoria que él.": "es/tts/036911c796cf.m4a",
+   "Una colega llega tarde a la fiesta y se disculpa tres veces.": "es/tts/eddcbbc9e236.m4a",
+   "colega": "es/tts/7abf721cd019.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "admitió": "es/tts/e058451bc2f1.m4a",
+   "disculpa": "es/tts/459a4dfa75bb.m4a",
+   "disculpó": "es/tts/0684787200b1.m4a",
+   "fiesta": "es/tts/c6dfe416c1a4.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "leo": "es/tts/95f513003952.m4a",
+   "llega": "es/tts/917dd076da99.m4a",
+   "max": "es/tts/dcf58e2fff3a.m4a",
+   "mejor": "es/tts/0da637234234.m4a",
+   "memoria": "es/tts/eaf516ae29c4.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "tenía": "es/tts/169a1155898c.m4a",
+   "tres": "es/tts/94a27c449a44.m4a",
+   "una": "es/tts/1d958126de4a.m4a",
+   "veces": "es/tts/b085983711c0.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a",
+   "él": "es/tts/895aee5e4705.m4a"
   },
   "fr": {
    "s'excuser": "fr/tts/6e047cf206c5.m4a",
@@ -577,7 +924,38 @@
    "se soit excusé(e)": "fr/tts/34f956e2d338.m4a",
    "nous soyons excusé(e)s": "fr/tts/73169ac02fcc.m4a",
    "vous soyez excusé(e)(s)": "fr/tts/b26f37e14871.m4a",
-   "se soient excusé(e)s": "fr/tts/148e7895a35b.m4a"
+   "se soient excusé(e)s": "fr/tts/148e7895a35b.m4a",
+   "L'agent a ri de son apparence effrayée et s'est excusé.": "fr/tts/a7e456829dab.m4a",
+   "Max s'est excusé et a admis que Leo avait une meilleure mémoire que lui.": "fr/tts/615688986d93.m4a",
+   "Une collègue arrive en retard à la fête et s'excuse trois fois.": "fr/tts/0921036f3f51.m4a",
+   "admis": "fr/tts/4be372c94f31.m4a",
+   "apparence": "fr/tts/2f26c796dcb7.m4a",
+   "collègue": "fr/tts/0b66e91f868f.m4a",
+   "effrayée": "fr/tts/20929e87edac.m4a",
+   "excusé": "fr/tts/6849bf8cac62.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "arrive": "fr/tts/6b5094d54e8b.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "en": "fr/tts/dfb18faab84a.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "fois": "fr/tts/8c4c98c38eef.m4a",
+   "fête": "fr/tts/81872b1cf21a.m4a",
+   "l'agent": "fr/tts/3b10d90c7f2d.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "leo": "fr/tts/eaaac72ea2ec.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "max": "fr/tts/5520fb43bc83.m4a",
+   "meilleure": "fr/tts/308fc7d4894c.m4a",
+   "mémoire": "fr/tts/bb46402cdfe1.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "retard": "fr/tts/9c4df05e2d27.m4a",
+   "ri": "fr/tts/70bc501e7243.m4a",
+   "s'est": "fr/tts/9b1bada6ee96.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "trois": "fr/tts/0234f78b6ea9.m4a",
+   "une": "fr/tts/8fe6e8b41b72.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

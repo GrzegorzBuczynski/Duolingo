@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "chwyciłem / chwyciłam (wcześniej)",
-    "chwyciłeś / chwyciłaś (wcześniej)",
-    "chwycił / chwyciła (wcześniej)",
-    "chwyciliśmy / chwyciłyśmy (wcześniej)",
-    "chwyciliście / chwyciłyście (wcześniej)",
-    "chwycili / chwyciły (wcześniej)"
+    "chwyciłem / chwyciłam",
+    "chwyciłeś / chwyciłaś",
+    "chwycił / chwyciła",
+    "chwyciliśmy / chwyciłyśmy",
+    "chwyciliście / chwyciłyście",
+    "chwycili / chwyciły"
    ],
    "LIT": [
     "chwyciłem / chwyciłam",
@@ -42,12 +42,12 @@
     "chwycili / chwyciły"
    ],
    "PERF": [
-    "chwyciłem / chwyciłam (już)",
-    "chwyciłeś / chwyciłaś (już)",
-    "chwycił / chwyciła (już)",
-    "chwyciliśmy / chwyciłyśmy (już)",
-    "chwyciliście / chwyciłyście (już)",
-    "chwycili / chwyciły (już)"
+    "chwyciłem / chwyciłam",
+    "chwyciłeś / chwyciłaś",
+    "chwycił / chwyciła",
+    "chwyciliśmy / chwyciłyśmy",
+    "chwyciliście / chwyciłyście",
+    "chwycili / chwyciły"
    ],
    "PRES": [
     "chwytam",
@@ -58,20 +58,20 @@
     "chwytają"
    ],
    "CONT": [
-    "chwytam (teraz)",
-    "chwytasz (teraz)",
-    "chwyta (teraz)",
-    "chwytamy (teraz)",
-    "chwytacie (teraz)",
-    "chwytają (teraz)"
+    "chwytam",
+    "chwytasz",
+    "chwyta",
+    "chwytamy",
+    "chwytacie",
+    "chwytają"
    ],
    "NEAR": [
-    "chwycę (zaraz)",
-    "chwycisz (zaraz)",
-    "chwyci (zaraz)",
-    "chwycimy (zaraz)",
-    "chwycicie (zaraz)",
-    "chwycą (zaraz)"
+    "chwycę",
+    "chwycisz",
+    "chwyci",
+    "chwycimy",
+    "chwycicie",
+    "chwycą"
    ],
    "FUT": [
     "chwycę",
@@ -90,12 +90,12 @@
     "chwyciliby / chwyciłyby"
    ],
    "COND2": [
-    "chwyciłbym / chwyciłabym (wtedy)",
-    "chwyciłbyś / chwyciłabyś (wtedy)",
-    "chwyciłby / chwyciłaby (wtedy)",
-    "chwycilibyśmy / chwyciłybyśmy (wtedy)",
-    "chwycilibyście / chwyciłybyście (wtedy)",
-    "chwyciliby / chwyciłyby (wtedy)"
+    "chwyciłbym / chwyciłabym",
+    "chwyciłbyś / chwyciłabyś",
+    "chwyciłby / chwyciłaby",
+    "chwycilibyśmy / chwyciłybyśmy",
+    "chwycilibyście / chwyciłybyście",
+    "chwyciliby / chwyciłyby"
    ],
    "SUBJ": [
     "żebym chwycił / chwyciła",
@@ -106,12 +106,12 @@
     "żeby chwycili / chwyciły"
    ],
    "SUBJ2": [
-    "żebym chwycił / chwyciła (wtedy)",
-    "żebyś chwycił / chwyciła (wtedy)",
-    "żeby chwycił / chwyciła (wtedy)",
-    "żebyśmy chwycili / chwyciły (wtedy)",
-    "żebyście chwycili / chwyciły (wtedy)",
-    "żeby chwycili / chwyciły (wtedy)"
+    "żebym chwycił / chwyciła",
+    "żebyś chwycił / chwyciła",
+    "żeby chwycił / chwyciła",
+    "żebyśmy chwycili / chwyciły",
+    "żebyście chwycili / chwyciły",
+    "żeby chwycili / chwyciły"
    ]
   },
   "en": {
@@ -410,10 +410,137 @@
   }
  },
  "examples": {},
- "glossary": {
-  "en": {},
+ "more": {
+  "en": {
+   "PAST": [
+    {
+     "en": "At the start, Léo seized the camera and Raphaël took his snowboard.",
+     "pl": "Na starcie Léo chwycił kamerę, a Raphaël wziął swoją deskę.",
+     "es": "Al principio, Léo agarró la cámara y Raphaël cogió su tabla de snowboard.",
+     "fr": "Au départ, Léo a saisi la caméra et Raphaël a pris sa planche."
+    }
+   ]
+  },
   "es": {},
-  "fr": {}
+  "fr": {
+   "PAST": [
+    {
+     "fr": "Au départ, Léo a saisi la caméra et Raphaël a pris sa planche.",
+     "pl": "Na starcie Léo chwycił kamerę, a Raphaël wziął swoją deskę.",
+     "es": "Al principio, Léo agarró la cámara y Raphaël cogió su tabla de snowboard."
+    }
+   ]
+  }
+ },
+ "glossary": {
+  "en": {
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "camera": {
+    "pl": "kamera",
+    "es": "cámara",
+    "fr": "caméra"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "léo": {
+    "pl": "Léo (imię)",
+    "es": "Léo (nombre)",
+    "fr": "Léo (prénom)"
+   },
+   "raphaël": {
+    "pl": "Raphaël (imię)",
+    "es": "Raphaël (nombre)",
+    "fr": "Raphaël (prénom)"
+   },
+   "seized": {
+    "pl": "chwycił",
+    "es": "agarró",
+    "fr": "a saisi"
+   },
+   "snowboard": {
+    "pl": "deska snowboardowa",
+    "es": "tabla de snowboard",
+    "fr": "planche de snowboard"
+   },
+   "start": {
+    "pl": "zacząć",
+    "es": "empezar",
+    "fr": "commencer"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "took": {
+    "pl": "wziął",
+    "es": "tomó",
+    "fr": "a pris"
+   }
+  },
+  "es": {},
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "au": {
+    "pl": "w (à + le)",
+    "es": "al (à + le)"
+   },
+   "caméra": {
+    "pl": "kamera",
+    "es": "cámara"
+   },
+   "départ": {
+    "pl": "wyjazd",
+    "es": "partida"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "léo": {
+    "pl": "Léo (imię)",
+    "es": "Léo (nombre)"
+   },
+   "planche": {
+    "pl": "deska",
+    "es": "tabla"
+   },
+   "pris": {
+    "pl": "wziął",
+    "es": "cogió"
+   },
+   "raphaël": {
+    "pl": "Raphaël (imię)",
+    "es": "Raphaël (nombre)"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "saisi": {
+    "pl": "chwycił",
+    "es": "agarrado"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +561,18 @@
    "were seizing": "en/tts/161c98d52db8.m4a",
    "am seizing": "en/tts/30bbab8ce654.m4a",
    "are seizing": "en/tts/c721c2c77da4.m4a",
-   "is seizing": "en/tts/273ab2e6a70c.m4a"
+   "is seizing": "en/tts/273ab2e6a70c.m4a",
+   "At the start, Léo seized the camera and Raphaël took his snowboard.": "en/tts/7dbe9b76433e.m4a",
+   "snowboard": "en/tts/6b93c5024935.m4a",
+   "start": "en/tts/200584f0836b.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "camera": "en/tts/89e94d1d8251.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "léo": "en/tts/371b8a82772b.m4a",
+   "raphaël": "en/tts/44c98f706dd2.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "took": "en/tts/9e6aa5d43b20.m4a"
   },
   "es": {
    "agarrar": "es/tts/b1bb4e0cdd5a.m4a",
@@ -450,7 +588,6 @@
    "agarraban": "es/tts/cda23913dc1b.m4a",
    "agarré": "es/tts/20a89823da74.m4a",
    "agarraste": "es/tts/9de1eb81f1f9.m4a",
-   "agarró": "es/tts/5a8338fdc679.m4a",
    "agarramos": "es/tts/2ee33f47bb89.m4a",
    "agarrasteis": "es/tts/6f5cfb33e5d9.m4a",
    "agarraron": "es/tts/808f5268eaa7.m4a",
@@ -502,7 +639,8 @@
    "agarraras": "es/tts/4b4ffd97c71b.m4a",
    "agarráramos": "es/tts/e7d0d7edd039.m4a",
    "agarrarais": "es/tts/791d1f1fc609.m4a",
-   "agarraran": "es/tts/6f9dc4f0b936.m4a"
+   "agarraran": "es/tts/6f9dc4f0b936.m4a",
+   "agarró": "es/tts/5a8338fdc679.m4a"
   },
   "fr": {
    "saisir": "fr/tts/615f64c3d7ae.m4a",
@@ -565,7 +703,20 @@
    "ait saisi": "fr/tts/79812f2f19ce.m4a",
    "ayons saisi": "fr/tts/7b23d5338478.m4a",
    "ayez saisi": "fr/tts/3b3781703897.m4a",
-   "aient saisi": "fr/tts/2968edf26f7e.m4a"
+   "aient saisi": "fr/tts/2968edf26f7e.m4a",
+   "Au départ, Léo a saisi la caméra et Raphaël a pris sa planche.": "fr/tts/148219440c37.m4a",
+   "saisi": "fr/tts/baebb667dde3.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "au": "fr/tts/5d133ed0ad60.m4a",
+   "caméra": "fr/tts/91781e852c76.m4a",
+   "départ": "fr/tts/e251f9b26585.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "léo": "fr/tts/7df1bd71c6a5.m4a",
+   "planche": "fr/tts/39a680899710.m4a",
+   "pris": "fr/tts/8b9ac0ce826a.m4a",
+   "raphaël": "fr/tts/c33a894fb889.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a"
   }
  }
 }

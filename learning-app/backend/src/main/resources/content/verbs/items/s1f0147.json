@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "umyłem / umyłam się (wcześniej)",
-    "umyłeś / umyłaś się (wcześniej)",
-    "umył / umyła się (wcześniej)",
-    "umyliśmy / umyłyśmy się (wcześniej)",
-    "umyliście / umyłyście się (wcześniej)",
-    "umyli / umyły się (wcześniej)"
+    "umyłem / umyłam się",
+    "umyłeś / umyłaś się",
+    "umył / umyła się",
+    "umyliśmy / umyłyśmy się",
+    "umyliście / umyłyście się",
+    "umyli / umyły się"
    ],
    "LIT": [
     "umyłem / umyłam się",
@@ -42,12 +42,12 @@
     "umyli / umyły się"
    ],
    "PERF": [
-    "umyłem / umyłam się (już)",
-    "umyłeś / umyłaś się (już)",
-    "umył / umyła się (już)",
-    "umyliśmy / umyłyśmy się (już)",
-    "umyliście / umyłyście się (już)",
-    "umyli / umyły się (już)"
+    "umyłem / umyłam się",
+    "umyłeś / umyłaś się",
+    "umył / umyła się",
+    "umyliśmy / umyłyśmy się",
+    "umyliście / umyłyście się",
+    "umyli / umyły się"
    ],
    "PRES": [
     "myję się",
@@ -58,20 +58,20 @@
     "myją się"
    ],
    "CONT": [
-    "myję się (teraz)",
-    "myjesz się (teraz)",
-    "myje się (teraz)",
-    "myjemy się (teraz)",
-    "myjecie się (teraz)",
-    "myją się (teraz)"
+    "myję się",
+    "myjesz się",
+    "myje się",
+    "myjemy się",
+    "myjecie się",
+    "myją się"
    ],
    "NEAR": [
-    "umyję się (zaraz)",
-    "umyjesz się (zaraz)",
-    "umyje się (zaraz)",
-    "umyjemy się (zaraz)",
-    "umyjecie się (zaraz)",
-    "umyją się (zaraz)"
+    "umyję się",
+    "umyjesz się",
+    "umyje się",
+    "umyjemy się",
+    "umyjecie się",
+    "umyją się"
    ],
    "FUT": [
     "umyję się",
@@ -90,12 +90,12 @@
     "umyliby / umyłyby się"
    ],
    "COND2": [
-    "umyłbym / umyłabym się (wtedy)",
-    "umyłbyś / umyłabyś się (wtedy)",
-    "umyłby / umyłaby się (wtedy)",
-    "umylibyśmy / umyłybyśmy się (wtedy)",
-    "umylibyście / umyłybyście się (wtedy)",
-    "umyliby / umyłyby się (wtedy)"
+    "umyłbym / umyłabym się",
+    "umyłbyś / umyłabyś się",
+    "umyłby / umyłaby się",
+    "umylibyśmy / umyłybyśmy się",
+    "umylibyście / umyłybyście się",
+    "umyliby / umyłyby się"
    ],
    "SUBJ": [
     "żebym się umył / umyła",
@@ -106,12 +106,12 @@
     "żeby się umyli / umyły"
    ],
    "SUBJ2": [
-    "żebym się umył / umyła (wtedy)",
-    "żebyś się umył / umyła (wtedy)",
-    "żeby się umył / umyła (wtedy)",
-    "żebyśmy się umyli / umyły (wtedy)",
-    "żebyście się umyli / umyły (wtedy)",
-    "żeby się umyli / umyły (wtedy)"
+    "żebym się umył / umyła",
+    "żebyś się umył / umyła",
+    "żeby się umył / umyła",
+    "żebyśmy się umyli / umyły",
+    "żebyście się umyli / umyły",
+    "żeby się umyli / umyły"
    ]
   },
   "en": {
@@ -410,10 +410,89 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Ella se quita el pijama y se lava.",
+     "pl": "Zdejmuje piżamę i myje się.",
+     "fr": "Elle enlève son pyjama et se lave."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Elle enlève son pyjama et se lave.",
+     "pl": "Zdejmuje piżamę i myje się.",
+     "es": "Ella se quita el pijama y se lava."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "lava": {
+    "pl": "myje",
+    "fr": "lave (laver)"
+   },
+   "pijama": {
+    "pl": "piżama",
+    "fr": "pyjama"
+   },
+   "quita": {
+    "pl": "quitar – zdejmować",
+    "fr": "quitar – enlever"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "enlève": {
+    "pl": "zdejmuje",
+    "es": "se quita"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "lave": {
+    "pl": "myje",
+    "es": "se lava (se laver: lavarse)"
+   },
+   "pyjama": {
+    "pl": "piżama",
+    "es": "pijama"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -551,7 +630,15 @@
    "se lavara": "es/tts/544dd2def343.m4a",
    "nos laváramos": "es/tts/94e77a83e184.m4a",
    "os lavarais": "es/tts/ba6c94f93448.m4a",
-   "se lavaran": "es/tts/fcaae0d02082.m4a"
+   "se lavaran": "es/tts/fcaae0d02082.m4a",
+   "Ella se quita el pijama y se lava.": "es/tts/846b7dcea962.m4a",
+   "pijama": "es/tts/98f310602ca0.m4a",
+   "quita": "es/tts/cef560eddae6.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "lava": "es/tts/12055034e701.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "se laver": "fr/tts/3eb4442e8d1f.m4a",
@@ -620,7 +707,15 @@
    "se soit lavé(e)": "fr/tts/6197a0476bfa.m4a",
    "nous soyons lavé(e)s": "fr/tts/f048ac84f5dd.m4a",
    "vous soyez lavé(e)(s)": "fr/tts/df4a963e6d68.m4a",
-   "se soient lavé(e)s": "fr/tts/f5edd25501d9.m4a"
+   "se soient lavé(e)s": "fr/tts/f5edd25501d9.m4a",
+   "Elle enlève son pyjama et se lave.": "fr/tts/f4e02a1f6253.m4a",
+   "enlève": "fr/tts/e14d96d518e9.m4a",
+   "pyjama": "fr/tts/b56a8a99fdf7.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "lave": "fr/tts/87dea4b692dc.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a",
+   "son": "fr/tts/463e51b6e257.m4a"
   }
  }
 }

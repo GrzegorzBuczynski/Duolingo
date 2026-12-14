@@ -5,7 +5,7 @@ import java.util.Map;
 
 /**
  * Czasownik kursu: odmiana w czasach jezyka nauki (od przeszlosci do przyszlosci), przy kazdej formie odpowiednik
- * w jezyku zrodlowym, przyklad do czasu i slowniczek przykladow (jak w opowiesci).
+ * w jezyku zrodlowym, przyklady do czasu (moze nie byc zadnego) i slowniczek przykladow (jak w opowiesci).
  */
 public record VerbDto(
         String id,
@@ -18,7 +18,7 @@ public record VerbDto(
         Map<String, StoryDto.Gloss> glossary) {
 
     /** slot - znaczenie czasu wspolne dla jezykow ("PRES" - terazniejszy, od niego zaczyna sie widok). */
-    public record Tense(String slot, String name, String label, List<Row> rows, StoryDto.Sentence example) {
+    public record Tense(String slot, String name, String label, List<Row> rows, List<StoryDto.Sentence> examples) {
     }
 
     public record Row(String pronoun, String form, String source, String audio) {

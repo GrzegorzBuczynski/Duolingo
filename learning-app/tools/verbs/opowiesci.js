@@ -201,4 +201,4 @@ function applyToStories(saved) {
   return changed
 }
 
-module.exports = { annotate, applyToStories, formIndex, guess, loadStories, lookup, storyGlossary }
+module.exports = { annotate, applyToStories, formIndex, guess, loadStories, lookup, sourceOf, storyGlossary }

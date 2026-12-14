@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "dałem / dałam w prezencie (wcześniej)",
-    "dałeś / dałaś w prezencie (wcześniej)",
-    "dał / dała w prezencie (wcześniej)",
-    "daliśmy / dałyśmy w prezencie (wcześniej)",
-    "daliście / dałyście w prezencie (wcześniej)",
-    "dali / dały w prezencie (wcześniej)"
+    "dałem / dałam w prezencie",
+    "dałeś / dałaś w prezencie",
+    "dał / dała w prezencie",
+    "daliśmy / dałyśmy w prezencie",
+    "daliście / dałyście w prezencie",
+    "dali / dały w prezencie"
    ],
    "LIT": [
     "dałem / dałam w prezencie",
@@ -42,12 +42,12 @@
     "dali / dały w prezencie"
    ],
    "PERF": [
-    "dałem / dałam w prezencie (już)",
-    "dałeś / dałaś w prezencie (już)",
-    "dał / dała w prezencie (już)",
-    "daliśmy / dałyśmy w prezencie (już)",
-    "daliście / dałyście w prezencie (już)",
-    "dali / dały w prezencie (już)"
+    "dałem / dałam w prezencie",
+    "dałeś / dałaś w prezencie",
+    "dał / dała w prezencie",
+    "daliśmy / dałyśmy w prezencie",
+    "daliście / dałyście w prezencie",
+    "dali / dały w prezencie"
    ],
    "PRES": [
     "daję w prezencie",
@@ -58,20 +58,20 @@
     "dają w prezencie"
    ],
    "CONT": [
-    "daję w prezencie (teraz)",
-    "dajesz w prezencie (teraz)",
-    "daje w prezencie (teraz)",
-    "dajemy w prezencie (teraz)",
-    "dajecie w prezencie (teraz)",
-    "dają w prezencie (teraz)"
+    "daję w prezencie",
+    "dajesz w prezencie",
+    "daje w prezencie",
+    "dajemy w prezencie",
+    "dajecie w prezencie",
+    "dają w prezencie"
    ],
    "NEAR": [
-    "dam w prezencie (zaraz)",
-    "dasz w prezencie (zaraz)",
-    "da w prezencie (zaraz)",
-    "damy w prezencie (zaraz)",
-    "dacie w prezencie (zaraz)",
-    "dadzą w prezencie (zaraz)"
+    "dam w prezencie",
+    "dasz w prezencie",
+    "da w prezencie",
+    "damy w prezencie",
+    "dacie w prezencie",
+    "dadzą w prezencie"
    ],
    "FUT": [
     "dam w prezencie",
@@ -90,12 +90,12 @@
     "daliby / dałyby w prezencie"
    ],
    "COND2": [
-    "dałbym / dałabym w prezencie (wtedy)",
-    "dałbyś / dałabyś w prezencie (wtedy)",
-    "dałby / dałaby w prezencie (wtedy)",
-    "dalibyśmy / dałybyśmy w prezencie (wtedy)",
-    "dalibyście / dałybyście w prezencie (wtedy)",
-    "daliby / dałyby w prezencie (wtedy)"
+    "dałbym / dałabym w prezencie",
+    "dałbyś / dałabyś w prezencie",
+    "dałby / dałaby w prezencie",
+    "dalibyśmy / dałybyśmy w prezencie",
+    "dalibyście / dałybyście w prezencie",
+    "daliby / dałyby w prezencie"
    ],
    "SUBJ": [
     "żebym dał / dała w prezencie",
@@ -106,12 +106,12 @@
     "żeby dali / dały w prezencie"
    ],
    "SUBJ2": [
-    "żebym dał / dała w prezencie (wtedy)",
-    "żebyś dał / dała w prezencie (wtedy)",
-    "żeby dał / dała w prezencie (wtedy)",
-    "żebyśmy dali / dały w prezencie (wtedy)",
-    "żebyście dali / dały w prezencie (wtedy)",
-    "żeby dali / dały w prezencie (wtedy)"
+    "żebym dał / dała w prezencie",
+    "żebyś dał / dała w prezencie",
+    "żeby dał / dała w prezencie",
+    "żebyśmy dali / dały w prezencie",
+    "żebyście dali / dały w prezencie",
+    "żeby dali / dały w prezencie"
    ]
   },
   "en": {
@@ -410,20 +410,184 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Her parents give her a funny gift.",
+     "pl": "Rodzice dają jej zabawny prezent.",
+     "es": "Sus padres le ofrecen un regalo divertido.",
+     "fr": "Ses parents lui offrent un cadeau rigolo."
+    },
+    {
+     "en": "Juan gives a purple ribbon to Julia.",
+     "pl": "Juan daje Julii fioletową wstążkę.",
+     "es": "Juan da a Julia una cinta violeta.",
+     "fr": "Juan donne à Julia un ruban violet."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "Entonces le regaló cajas de colores para su nuevo trabajo.",
+     "pl": "Wtedy podarował mu kolorowe pudełka do jego nowej pracy.",
+     "fr": "Alors il lui a offert des boîtes colorées pour son nouveau travail."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Ses parents lui offrent un cadeau rigolo.",
+     "pl": "Rodzice dają jej zabawny prezent.",
+     "es": "Sus padres le ofrecen un regalo divertido."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "funny": {
+    "pl": "zabawny",
+    "es": "divertido",
+    "fr": "amusant"
+   },
+   "gift": {
+    "pl": "prezent",
+    "es": "regalo",
+    "fr": "cadeau"
+   },
+   "give": {
+    "pl": "dać",
+    "es": "dar",
+    "fr": "donner"
+   },
+   "gives": {
+    "pl": "daje",
+    "es": "da",
+    "fr": "donne"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "juan": {
+    "pl": "Juan (imię)",
+    "es": "Juan (nombre)",
+    "fr": "Juan (prénom)"
+   },
+   "julia": {
+    "pl": "Julia (imię)",
+    "es": "Julia (nombre)",
+    "fr": "Julia (prénom)"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres",
+    "fr": "parents"
+   },
+   "purple": {
+    "pl": "fioletowy",
+    "es": "violeta",
+    "fr": "violet"
+   },
+   "ribbon": {
+    "pl": "wstążka",
+    "es": "cinta",
+    "fr": "ruban"
+   },
+   "to": {
+    "pl": "do",
+    "es": "a",
+    "fr": "à"
+   }
+  },
+  "es": {
+   "cajas": {
+    "pl": "pudełka",
+    "fr": "cartons"
+   },
+   "colores": {
+    "pl": "kolory",
+    "fr": "couleurs"
+   },
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "entonces": {
+    "pl": "wtedy",
+    "fr": "alors"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "nuevo": {
+    "pl": "nowy",
+    "fr": "nouveau"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "regaló": {
+    "pl": "podarował",
+    "fr": "a offert"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "trabajo": {
+    "pl": "praca",
+    "fr": "travail"
+   }
+  },
+  "fr": {
+   "cadeau": {
+    "pl": "prezent",
+    "es": "regalo"
+   },
+   "lui": {
+    "pl": "mu",
+    "es": "le"
+   },
+   "offrent": {
+    "pl": "dają w prezencie",
+    "es": "regalan / ofrecen"
+   },
+   "parents": {
+    "pl": "rodzice",
+    "es": "padres"
+   },
+   "rigolo": {
+    "pl": "zabawny",
+    "es": "divertido / gracioso"
+   },
+   "ses": {
+    "pl": "swoje",
+    "es": "sus"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
    "to give (as a present)": "en/tts/51b0c94a5a89.m4a",
    "had given": "en/tts/177ad28b2879.m4a",
-   "gave": "en/tts/6f503a096547.m4a",
    "have given": "en/tts/96aa5007efeb.m4a",
    "has given": "en/tts/aeef3fd5c6ce.m4a",
-   "give": "en/tts/9eb0765039fb.m4a",
-   "gives": "en/tts/80315186f12f.m4a",
    "am going to give": "en/tts/bdf4e5786999.m4a",
    "are going to give": "en/tts/a9eb5779bb47.m4a",
    "is going to give": "en/tts/85be79b47af8.m4a",
@@ -434,7 +598,22 @@
    "were giving": "en/tts/91a04d45d5e4.m4a",
    "am giving": "en/tts/d8cc9ccd484c.m4a",
    "are giving": "en/tts/291c0fa7e28e.m4a",
-   "is giving": "en/tts/85caf7479038.m4a"
+   "is giving": "en/tts/85caf7479038.m4a",
+   "Her parents give her a funny gift.": "en/tts/24f737028735.m4a",
+   "Juan gives a purple ribbon to Julia.": "en/tts/823c89e96616.m4a",
+   "gift": "en/tts/94ee08c67a7f.m4a",
+   "juan": "en/tts/5bd23ebe02d4.m4a",
+   "purple": "en/tts/31a10a401ffc.m4a",
+   "gave": "en/tts/6f503a096547.m4a",
+   "give": "en/tts/9eb0765039fb.m4a",
+   "gives": "en/tts/80315186f12f.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "funny": "en/tts/5b4a2413a2f6.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "julia": "en/tts/2283d1fb3ac3.m4a",
+   "parents": "en/tts/d9e7afe0e289.m4a",
+   "ribbon": "en/tts/f5cd10dd5018.m4a",
+   "to": "en/tts/85a9e6f3d8dc.m4a"
   },
   "es": {
    "regalar": "es/tts/e65bc4b7656b.m4a",
@@ -502,7 +681,17 @@
    "regalaras": "es/tts/ac7d9c796f9a.m4a",
    "regaláramos": "es/tts/276c128ed1cb.m4a",
    "regalarais": "es/tts/58e4a764c254.m4a",
-   "regalaran": "es/tts/19fb03e91d2a.m4a"
+   "regalaran": "es/tts/19fb03e91d2a.m4a",
+   "Entonces le regaló cajas de colores para su nuevo trabajo.": "es/tts/e292d152c977.m4a",
+   "cajas": "es/tts/89150b8142d9.m4a",
+   "colores": "es/tts/16250e4de5e0.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "entonces": "es/tts/ef7156b502fc.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "nuevo": "es/tts/9251f177f693.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "trabajo": "es/tts/a498fc7457a3.m4a"
   },
   "fr": {
    "offrir": "fr/tts/de45b1d042aa.m4a",
@@ -565,7 +754,14 @@
    "ait offert": "fr/tts/4929994e6266.m4a",
    "ayons offert": "fr/tts/20ca233e9e5a.m4a",
    "ayez offert": "fr/tts/3ad56aec62f1.m4a",
-   "aient offert": "fr/tts/769d0e52e556.m4a"
+   "aient offert": "fr/tts/769d0e52e556.m4a",
+   "Ses parents lui offrent un cadeau rigolo.": "fr/tts/be2c0b59e315.m4a",
+   "cadeau": "fr/tts/79b912fd0b31.m4a",
+   "rigolo": "fr/tts/490489b1a8ff.m4a",
+   "lui": "fr/tts/6bb29891ff5f.m4a",
+   "parents": "fr/tts/c93aeaba7dbd.m4a",
+   "ses": "fr/tts/5052088167bf.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }

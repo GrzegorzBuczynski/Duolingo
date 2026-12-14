@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wydrukowałem / wydrukowałam (wcześniej)",
-    "wydrukowałeś / wydrukowałaś (wcześniej)",
-    "wydrukował / wydrukowała (wcześniej)",
-    "wydrukowaliśmy / wydrukowałyśmy (wcześniej)",
-    "wydrukowaliście / wydrukowałyście (wcześniej)",
-    "wydrukowali / wydrukowały (wcześniej)"
+    "wydrukowałem / wydrukowałam",
+    "wydrukowałeś / wydrukowałaś",
+    "wydrukował / wydrukowała",
+    "wydrukowaliśmy / wydrukowałyśmy",
+    "wydrukowaliście / wydrukowałyście",
+    "wydrukowali / wydrukowały"
    ],
    "LIT": [
     "wydrukowałem / wydrukowałam",
@@ -42,12 +42,12 @@
     "wydrukowali / wydrukowały"
    ],
    "PERF": [
-    "wydrukowałem / wydrukowałam (już)",
-    "wydrukowałeś / wydrukowałaś (już)",
-    "wydrukował / wydrukowała (już)",
-    "wydrukowaliśmy / wydrukowałyśmy (już)",
-    "wydrukowaliście / wydrukowałyście (już)",
-    "wydrukowali / wydrukowały (już)"
+    "wydrukowałem / wydrukowałam",
+    "wydrukowałeś / wydrukowałaś",
+    "wydrukował / wydrukowała",
+    "wydrukowaliśmy / wydrukowałyśmy",
+    "wydrukowaliście / wydrukowałyście",
+    "wydrukowali / wydrukowały"
    ],
    "PRES": [
     "drukuję",
@@ -58,20 +58,20 @@
     "drukują"
    ],
    "CONT": [
-    "drukuję (teraz)",
-    "drukujesz (teraz)",
-    "drukuje (teraz)",
-    "drukujemy (teraz)",
-    "drukujecie (teraz)",
-    "drukują (teraz)"
+    "drukuję",
+    "drukujesz",
+    "drukuje",
+    "drukujemy",
+    "drukujecie",
+    "drukują"
    ],
    "NEAR": [
-    "wydrukuję (zaraz)",
-    "wydrukujesz (zaraz)",
-    "wydrukuje (zaraz)",
-    "wydrukujemy (zaraz)",
-    "wydrukujecie (zaraz)",
-    "wydrukują (zaraz)"
+    "wydrukuję",
+    "wydrukujesz",
+    "wydrukuje",
+    "wydrukujemy",
+    "wydrukujecie",
+    "wydrukują"
    ],
    "FUT": [
     "wydrukuję",
@@ -90,12 +90,12 @@
     "wydrukowaliby / wydrukowałyby"
    ],
    "COND2": [
-    "wydrukowałbym / wydrukowałabym (wtedy)",
-    "wydrukowałbyś / wydrukowałabyś (wtedy)",
-    "wydrukowałby / wydrukowałaby (wtedy)",
-    "wydrukowalibyśmy / wydrukowałybyśmy (wtedy)",
-    "wydrukowalibyście / wydrukowałybyście (wtedy)",
-    "wydrukowaliby / wydrukowałyby (wtedy)"
+    "wydrukowałbym / wydrukowałabym",
+    "wydrukowałbyś / wydrukowałabyś",
+    "wydrukowałby / wydrukowałaby",
+    "wydrukowalibyśmy / wydrukowałybyśmy",
+    "wydrukowalibyście / wydrukowałybyście",
+    "wydrukowaliby / wydrukowałyby"
    ],
    "SUBJ": [
     "żebym wydrukował / wydrukowała",
@@ -106,12 +106,12 @@
     "żeby wydrukowali / wydrukowały"
    ],
    "SUBJ2": [
-    "żebym wydrukował / wydrukowała (wtedy)",
-    "żebyś wydrukował / wydrukowała (wtedy)",
-    "żeby wydrukował / wydrukowała (wtedy)",
-    "żebyśmy wydrukowali / wydrukowały (wtedy)",
-    "żebyście wydrukowali / wydrukowały (wtedy)",
-    "żeby wydrukowali / wydrukowały (wtedy)"
+    "żebym wydrukował / wydrukowała",
+    "żebyś wydrukował / wydrukowała",
+    "żeby wydrukował / wydrukowała",
+    "żebyśmy wydrukowali / wydrukowały",
+    "żebyście wydrukowali / wydrukowały",
+    "żeby wydrukowali / wydrukowały"
    ]
   },
   "en": {
@@ -410,10 +410,241 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "She prints the photos for a little album.",
+     "pl": "Ona drukuje zdjęcia do małego albumu.",
+     "es": "Ella imprime las fotos para un álbum pequeño.",
+     "fr": "Elle imprime les photos pour un petit album."
+    }
+   ]
+  },
+  "es": {
+   "PAST": [
+    {
+     "es": "En la biblioteca encontró información útil e imprimió las páginas.",
+     "pl": "W bibliotece znalazł pomocne informacje i wydrukował strony.",
+     "fr": "À la bibliothèque, il a trouvé et imprimé des informations utiles."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "Ella imprime las fotos para un álbum pequeño.",
+     "pl": "Ona drukuje zdjęcia do małego albumu.",
+     "fr": "Elle imprime les photos pour un petit album."
+    }
+   ]
+  },
+  "fr": {
+   "PAST": [
+    {
+     "fr": "À la bibliothèque, il a trouvé et imprimé des informations utiles.",
+     "pl": "W bibliotece znalazł pomocne informacje i je wydrukował.",
+     "es": "En la biblioteca encontró información útil e imprimió las páginas."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Elle imprime les photos pour un petit album.",
+     "pl": "Drukuje zdjęcia do małego albumu.",
+     "es": "Ella imprime las fotos para un álbum pequeño."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "a": {
+    "pl": "nieokreślony rodzajnik",
+    "es": "artículo indefinido",
+    "fr": "article indéfini"
+   },
+   "album": {
+    "pl": "album",
+    "es": "álbum",
+    "fr": "album"
+   },
+   "for": {
+    "pl": "dla",
+    "es": "para",
+    "fr": "pour"
+   },
+   "little": {
+    "pl": "mały",
+    "es": "pequeño",
+    "fr": "petit"
+   },
+   "photos": {
+    "pl": "zdjęcia",
+    "es": "fotos",
+    "fr": "photos"
+   },
+   "prints": {
+    "pl": "drukuje",
+    "es": "imprime",
+    "fr": "imprime"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   }
+  },
+  "es": {
+   "biblioteca": {
+    "pl": "biblioteka",
+    "fr": "bibliothèque"
+   },
+   "e": {
+    "pl": "i (przed i-)",
+    "fr": "et (devant i-)"
+   },
+   "ella": {
+    "pl": "ona",
+    "fr": "elle"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "encontró": {
+    "pl": "znalazł",
+    "fr": "a trouvé"
+   },
+   "fotos": {
+    "pl": "zdjęcia",
+    "fr": "photos"
+   },
+   "imprime": {
+    "pl": "drukuje",
+    "fr": "imprime"
+   },
+   "imprimió": {
+    "pl": "wydrukował",
+    "fr": "il a imprimé"
+   },
+   "información": {
+    "pl": "informacja",
+    "fr": "information"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "para": {
+    "pl": "dla",
+    "fr": "pour"
+   },
+   "pequeño": {
+    "pl": "mały",
+    "fr": "petit"
+   },
+   "páginas": {
+    "pl": "strony",
+    "fr": "pages"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "álbum": {
+    "pl": "album",
+    "fr": "album"
+   },
+   "útil": {
+    "pl": "pomocny, użyteczny",
+    "fr": "utile"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "album": {
+    "pl": "album",
+    "es": "álbum"
+   },
+   "bibliothèque": {
+    "pl": "biblioteka",
+    "es": "biblioteca"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "imprime": {
+    "pl": "drukuje",
+    "es": "imprime"
+   },
+   "imprimé": {
+    "pl": "wydrukowany",
+    "es": "impreso"
+   },
+   "informations": {
+    "pl": "informacje",
+    "es": "información"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "petit": {
+    "pl": "mały",
+    "es": "pequeño"
+   },
+   "photos": {
+    "pl": "zdjęcia",
+    "es": "fotos"
+   },
+   "pour": {
+    "pl": "dla",
+    "es": "para"
+   },
+   "trouvé": {
+    "pl": "znalazł",
+    "es": "encontrado"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "utiles": {
+    "pl": "przydatne",
+    "es": "útiles"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -434,7 +665,15 @@
    "were printing": "en/tts/18d5a582e471.m4a",
    "am printing": "en/tts/077a3bc3f7ce.m4a",
    "are printing": "en/tts/403b322d0876.m4a",
-   "is printing": "en/tts/60e0b1728870.m4a"
+   "is printing": "en/tts/60e0b1728870.m4a",
+   "She prints the photos for a little album.": "en/tts/69a79f9ff7a3.m4a",
+   "album": "en/tts/ac43801d9949.m4a",
+   "a": "en/tts/714d685ab288.m4a",
+   "for": "en/tts/e9c9dd282d09.m4a",
+   "little": "en/tts/915caf88ae14.m4a",
+   "photos": "en/tts/0701aaf5603e.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "the": "en/tts/7b71b96a4758.m4a"
   },
   "es": {
    "imprimir": "es/tts/93cea1254514.m4a",
@@ -502,7 +741,24 @@
    "imprimieras": "es/tts/7c93436dd0f0.m4a",
    "imprimiéramos": "es/tts/2a1c9f8759ad.m4a",
    "imprimierais": "es/tts/7cf48da050c7.m4a",
-   "imprimieran": "es/tts/347db4cae2d7.m4a"
+   "imprimieran": "es/tts/347db4cae2d7.m4a",
+   "En la biblioteca encontró información útil e imprimió las páginas.": "es/tts/8a6360fa4028.m4a",
+   "Ella imprime las fotos para un álbum pequeño.": "es/tts/402c1c5ee930.m4a",
+   "e": "es/tts/8a9ccebdaa47.m4a",
+   "información": "es/tts/c5b7ecb6b0a0.m4a",
+   "páginas": "es/tts/5253644110ae.m4a",
+   "álbum": "es/tts/5171b37cef23.m4a",
+   "útil": "es/tts/bab118360b5d.m4a",
+   "biblioteca": "es/tts/8613b6e9b481.m4a",
+   "ella": "es/tts/ff8b48dc3c6a.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "encontró": "es/tts/021d2f3a3b9d.m4a",
+   "fotos": "es/tts/ab14b15f1326.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "para": "es/tts/95891f770908.m4a",
+   "pequeño": "es/tts/144a29923480.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "imprimer": "fr/tts/ea3bc927c10e.m4a",
@@ -566,7 +822,27 @@
    "ait imprimé": "fr/tts/8442195d705c.m4a",
    "ayons imprimé": "fr/tts/010fb9cfbae2.m4a",
    "ayez imprimé": "fr/tts/09f3ad2dbcc3.m4a",
-   "aient imprimé": "fr/tts/31a2383ce5b9.m4a"
+   "aient imprimé": "fr/tts/31a2383ce5b9.m4a",
+   "À la bibliothèque, il a trouvé et imprimé des informations utiles.": "fr/tts/7d3092a75af5.m4a",
+   "Elle imprime les photos pour un petit album.": "fr/tts/553c39455555.m4a",
+   "album": "fr/tts/c4df47d08445.m4a",
+   "imprimé": "fr/tts/39170a3a4d0f.m4a",
+   "informations": "fr/tts/804ac2b87db5.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "bibliothèque": "fr/tts/15e1cdea705c.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "petit": "fr/tts/e8bb5ea65f08.m4a",
+   "photos": "fr/tts/35645c0fb5e7.m4a",
+   "pour": "fr/tts/665ff7b5234e.m4a",
+   "trouvé": "fr/tts/9154151a44b1.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "utiles": "fr/tts/244938355516.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

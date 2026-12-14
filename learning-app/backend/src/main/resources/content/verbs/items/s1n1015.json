@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "spanikowałem / spanikowałam (wcześniej)",
-    "spanikowałeś / spanikowałaś (wcześniej)",
-    "spanikował / spanikowała (wcześniej)",
-    "spanikowaliśmy / spanikowałyśmy (wcześniej)",
-    "spanikowaliście / spanikowałyście (wcześniej)",
-    "spanikowali / spanikowały (wcześniej)"
+    "spanikowałem / spanikowałam",
+    "spanikowałeś / spanikowałaś",
+    "spanikował / spanikowała",
+    "spanikowaliśmy / spanikowałyśmy",
+    "spanikowaliście / spanikowałyście",
+    "spanikowali / spanikowały"
    ],
    "LIT": [
     "spanikowałem / spanikowałam",
@@ -42,12 +42,12 @@
     "spanikowali / spanikowały"
    ],
    "PERF": [
-    "spanikowałem / spanikowałam (już)",
-    "spanikowałeś / spanikowałaś (już)",
-    "spanikował / spanikowała (już)",
-    "spanikowaliśmy / spanikowałyśmy (już)",
-    "spanikowaliście / spanikowałyście (już)",
-    "spanikowali / spanikowały (już)"
+    "spanikowałem / spanikowałam",
+    "spanikowałeś / spanikowałaś",
+    "spanikował / spanikowała",
+    "spanikowaliśmy / spanikowałyśmy",
+    "spanikowaliście / spanikowałyście",
+    "spanikowali / spanikowały"
    ],
    "PRES": [
     "panikuję",
@@ -58,20 +58,20 @@
     "panikują"
    ],
    "CONT": [
-    "panikuję (teraz)",
-    "panikujesz (teraz)",
-    "panikuje (teraz)",
-    "panikujemy (teraz)",
-    "panikujecie (teraz)",
-    "panikują (teraz)"
+    "panikuję",
+    "panikujesz",
+    "panikuje",
+    "panikujemy",
+    "panikujecie",
+    "panikują"
    ],
    "NEAR": [
-    "spanikuję (zaraz)",
-    "spanikujesz (zaraz)",
-    "spanikuje (zaraz)",
-    "spanikujemy (zaraz)",
-    "spanikujecie (zaraz)",
-    "spanikują (zaraz)"
+    "spanikuję",
+    "spanikujesz",
+    "spanikuje",
+    "spanikujemy",
+    "spanikujecie",
+    "spanikują"
    ],
    "FUT": [
     "spanikuję",
@@ -90,12 +90,12 @@
     "spanikowaliby / spanikowałyby"
    ],
    "COND2": [
-    "spanikowałbym / spanikowałabym (wtedy)",
-    "spanikowałbyś / spanikowałabyś (wtedy)",
-    "spanikowałby / spanikowałaby (wtedy)",
-    "spanikowalibyśmy / spanikowałybyśmy (wtedy)",
-    "spanikowalibyście / spanikowałybyście (wtedy)",
-    "spanikowaliby / spanikowałyby (wtedy)"
+    "spanikowałbym / spanikowałabym",
+    "spanikowałbyś / spanikowałabyś",
+    "spanikowałby / spanikowałaby",
+    "spanikowalibyśmy / spanikowałybyśmy",
+    "spanikowalibyście / spanikowałybyście",
+    "spanikowaliby / spanikowałyby"
    ],
    "SUBJ": [
     "żebym spanikował / spanikowała",
@@ -106,12 +106,12 @@
     "żeby spanikowali / spanikowały"
    ],
    "SUBJ2": [
-    "żebym spanikował / spanikowała (wtedy)",
-    "żebyś spanikował / spanikowała (wtedy)",
-    "żeby spanikował / spanikowała (wtedy)",
-    "żebyśmy spanikowali / spanikowały (wtedy)",
-    "żebyście spanikowali / spanikowały (wtedy)",
-    "żeby spanikowali / spanikowały (wtedy)"
+    "żebym spanikował / spanikowała",
+    "żebyś spanikował / spanikowała",
+    "żeby spanikował / spanikowała",
+    "żebyśmy spanikowali / spanikowały",
+    "żebyście spanikowali / spanikowały",
+    "żeby spanikowali / spanikowały"
    ]
   },
   "en": {
@@ -410,20 +410,131 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PRES": [
+    {
+     "en": "Víctor panics because writing is not helping him today.",
+     "pl": "Víctor wpada w panikę, bo dzisiaj pisanie mu nie wychodzi.",
+     "es": "Víctor entra en pánico porque la escritura no le ayuda hoy.",
+     "fr": "Víctor panique parce que l'écriture ne l'aide pas aujourd'hui."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "Víctor entra en pánico porque la escritura no le ayuda hoy.",
+     "pl": "Víctor wpada w panikę, bo dzisiaj pisanie mu nie wychodzi.",
+     "fr": "Víctor panique parce que l'écriture ne l'aide pas aujourd'hui."
+    }
+   ]
+  },
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
-  "es": {},
+  "en": {
+   "because": {
+    "pl": "ponieważ",
+    "es": "porque",
+    "fr": "parce que"
+   },
+   "helping": {
+    "pl": "pomaga",
+    "es": "ayuda",
+    "fr": "aidant"
+   },
+   "him": {
+    "pl": "mu",
+    "es": "le",
+    "fr": "lui"
+   },
+   "is": {
+    "pl": "jest",
+    "es": "es",
+    "fr": "est"
+   },
+   "not": {
+    "pl": "nie",
+    "es": "no",
+    "fr": "ne... pas"
+   },
+   "panics": {
+    "pl": "wpada w panikę",
+    "es": "entra en pánico",
+    "fr": "panique"
+   },
+   "today": {
+    "pl": "dziś",
+    "es": "hoy",
+    "fr": "aujourd'hui"
+   },
+   "víctor": {
+    "pl": "Víctor (imię)",
+    "es": "Víctor (nombre)",
+    "fr": "Víctor (nombre)"
+   },
+   "writing": {
+    "pl": "pisał",
+    "es": "escribía",
+    "fr": "écrivait"
+   }
+  },
+  "es": {
+   "ayuda": {
+    "pl": "pomoc",
+    "fr": "aide"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "entra": {
+    "pl": "wchodzi",
+    "fr": "entre"
+   },
+   "escritura": {
+    "pl": "pisanie",
+    "fr": "écriture"
+   },
+   "hoy": {
+    "pl": "dziś",
+    "fr": "aujourd'hui"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "le": {
+    "pl": "mu",
+    "fr": "lui"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "porque": {
+    "pl": "ponieważ",
+    "fr": "parce que"
+   },
+   "pánico": {
+    "pl": "panika",
+    "fr": "panique"
+   },
+   "víctor": {
+    "pl": "Víctor (imię)",
+    "fr": "Víctor (prénom)"
+   }
+  },
   "fr": {}
  },
  "audio": {
   "en": {
    "to panic": "en/tts/9449377e9c25.m4a",
    "had panicked": "en/tts/aaf4f9bdf90c.m4a",
-   "panicked": "en/tts/345477e38542.m4a",
    "have panicked": "en/tts/e1fbe570171d.m4a",
    "has panicked": "en/tts/168cc5b0dabf.m4a",
    "panic": "en/tts/d24c51d19d16.m4a",
-   "panics": "en/tts/09b5afb3c3de.m4a",
    "am going to panic": "en/tts/9c50bb61330c.m4a",
    "are going to panic": "en/tts/3cd3dd5be94d.m4a",
    "is going to panic": "en/tts/bc54c040a850.m4a",
@@ -434,7 +545,18 @@
    "were panicking": "en/tts/3407c9b2866a.m4a",
    "am panicking": "en/tts/ddc17f87c1d8.m4a",
    "are panicking": "en/tts/abdb14ef03bd.m4a",
-   "is panicking": "en/tts/f1fc28c807cd.m4a"
+   "is panicking": "en/tts/f1fc28c807cd.m4a",
+   "panicked": "en/tts/345477e38542.m4a",
+   "panics": "en/tts/09b5afb3c3de.m4a",
+   "Víctor panics because writing is not helping him today.": "en/tts/914fda8a3571.m4a",
+   "because": "en/tts/436652023fd7.m4a",
+   "helping": "en/tts/ab11628e9871.m4a",
+   "him": "en/tts/2118f4eb7e4b.m4a",
+   "is": "en/tts/0a936df9e4ce.m4a",
+   "not": "en/tts/45aac081d0e8.m4a",
+   "today": "en/tts/395d37117a81.m4a",
+   "víctor": "en/tts/008dace3ed26.m4a",
+   "writing": "en/tts/abd9a54393f4.m4a"
   },
   "es": {
    "entrar en pánico": "es/tts/44766e94eb76.m4a",
@@ -502,7 +624,19 @@
    "entraras en pánico": "es/tts/49509a91bf18.m4a",
    "entráramos en pánico": "es/tts/833e378de58e.m4a",
    "entrarais en pánico": "es/tts/79acf3266fb5.m4a",
-   "entraran en pánico": "es/tts/e680e350b425.m4a"
+   "entraran en pánico": "es/tts/e680e350b425.m4a",
+   "Víctor entra en pánico porque la escritura no le ayuda hoy.": "es/tts/3007c27822c5.m4a",
+   "escritura": "es/tts/8057414040e2.m4a",
+   "pánico": "es/tts/0c50c50ca083.m4a",
+   "ayuda": "es/tts/a805e63c32d9.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "entra": "es/tts/004424686b08.m4a",
+   "hoy": "es/tts/4e3a9082521c.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "le": "es/tts/daff42d8baf5.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "porque": "es/tts/06cb5908915f.m4a",
+   "víctor": "es/tts/866eab03db62.m4a"
   },
   "fr": {
    "paniquer": "fr/tts/a0d73f2ee327.m4a",

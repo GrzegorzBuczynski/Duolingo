@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "posadziłem / posadziłam (wcześniej)",
-    "posadziłeś / posadziłaś (wcześniej)",
-    "posadził / posadziła (wcześniej)",
-    "posadziliśmy / posadziłyśmy (wcześniej)",
-    "posadziliście / posadziłyście (wcześniej)",
-    "posadzili / posadziły (wcześniej)"
+    "posadziłem / posadziłam",
+    "posadziłeś / posadziłaś",
+    "posadził / posadziła",
+    "posadziliśmy / posadziłyśmy",
+    "posadziliście / posadziłyście",
+    "posadzili / posadziły"
    ],
    "LIT": [
     "posadziłem / posadziłam",
@@ -42,12 +42,12 @@
     "posadzili / posadziły"
    ],
    "PERF": [
-    "posadziłem / posadziłam (już)",
-    "posadziłeś / posadziłaś (już)",
-    "posadził / posadziła (już)",
-    "posadziliśmy / posadziłyśmy (już)",
-    "posadziliście / posadziłyście (już)",
-    "posadzili / posadziły (już)"
+    "posadziłem / posadziłam",
+    "posadziłeś / posadziłaś",
+    "posadził / posadziła",
+    "posadziliśmy / posadziłyśmy",
+    "posadziliście / posadziłyście",
+    "posadzili / posadziły"
    ],
    "PRES": [
     "sadzę",
@@ -58,20 +58,20 @@
     "sadzą"
    ],
    "CONT": [
-    "sadzę (teraz)",
-    "sadzisz (teraz)",
-    "sadzi (teraz)",
-    "sadzimy (teraz)",
-    "sadzicie (teraz)",
-    "sadzą (teraz)"
+    "sadzę",
+    "sadzisz",
+    "sadzi",
+    "sadzimy",
+    "sadzicie",
+    "sadzą"
    ],
    "NEAR": [
-    "posadzę (zaraz)",
-    "posadzisz (zaraz)",
-    "posadzi (zaraz)",
-    "posadzimy (zaraz)",
-    "posadzicie (zaraz)",
-    "posadzą (zaraz)"
+    "posadzę",
+    "posadzisz",
+    "posadzi",
+    "posadzimy",
+    "posadzicie",
+    "posadzą"
    ],
    "FUT": [
     "posadzę",
@@ -90,12 +90,12 @@
     "posadziliby / posadziłyby"
    ],
    "COND2": [
-    "posadziłbym / posadziłabym (wtedy)",
-    "posadziłbyś / posadziłabyś (wtedy)",
-    "posadziłby / posadziłaby (wtedy)",
-    "posadzilibyśmy / posadziłybyśmy (wtedy)",
-    "posadzilibyście / posadziłybyście (wtedy)",
-    "posadziliby / posadziłyby (wtedy)"
+    "posadziłbym / posadziłabym",
+    "posadziłbyś / posadziłabyś",
+    "posadziłby / posadziłaby",
+    "posadzilibyśmy / posadziłybyśmy",
+    "posadzilibyście / posadziłybyście",
+    "posadziliby / posadziłyby"
    ],
    "SUBJ": [
     "żebym posadził / posadziła",
@@ -106,12 +106,12 @@
     "żeby posadzili / posadziły"
    ],
    "SUBJ2": [
-    "żebym posadził / posadziła (wtedy)",
-    "żebyś posadził / posadziła (wtedy)",
-    "żeby posadził / posadziła (wtedy)",
-    "żebyśmy posadzili / posadziły (wtedy)",
-    "żebyście posadzili / posadziły (wtedy)",
-    "żeby posadzili / posadziły (wtedy)"
+    "żebym posadził / posadziła",
+    "żebyś posadził / posadziła",
+    "żeby posadził / posadziła",
+    "żebyśmy posadzili / posadziły",
+    "żebyście posadzili / posadziły",
+    "żeby posadzili / posadziły"
    ]
   },
   "en": {
@@ -410,16 +410,482 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "PQP": [
+    {
+     "en": "He explained that his wife had planted every flower before she died.",
+     "pl": "Wyjaśnił, że jego żona posadziła każdy kwiat, zanim zmarła.",
+     "es": "Explicó que su esposa había plantado cada flor antes de morir.",
+     "fr": "Il a expliqué que sa femme avait planté chaque fleur avant de mourir."
+    }
+   ],
+   "PAST": [
+    {
+     "en": "At night, he planted flowers, and the barrel simply contained melted wax.",
+     "pl": "W nocy sadził kwiaty, a beczka zawierała po prostu roztopiony wosk.",
+     "es": "Por la noche plantaba flores, y el barril simplemente contenía cera derretida.",
+     "fr": "La nuit, il plantait des fleurs, et le baril contenait simplement de la cire fondue."
+    }
+   ],
+   "PRES": [
+    {
+     "en": "They also plant flowers with granddad in the garden.",
+     "pl": "Sadzą także kwiaty z dziadkiem w ogrodzie.",
+     "es": "También plantan flores con el abuelo en el jardín.",
+     "fr": "Ils plantent aussi des fleurs avec grand-père dans le jardin."
+    }
+   ],
+   "FUT": [
+    {
+     "en": "He will plant them next summer, when he visits Tom again.",
+     "pl": "Posadzi je przyszłego lata, kiedy znów odwiedzi Toma.",
+     "es": "Las plantará el verano que viene, cuando visite a Tom otra vez.",
+     "fr": "Il les plantera l'été prochain, quand il rendra visite à Tom."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "También plantan flores con el abuelo en el jardín.",
+     "pl": "Sadzą także kwiaty z dziadkiem w ogrodzie.",
+     "fr": "Ils plantent aussi des fleurs avec grand-père dans le jardin."
+    }
+   ],
+   "FUT": [
+    {
+     "es": "Las plantará el verano que viene, cuando visite a Tom otra vez.",
+     "pl": "Posadzi je przyszłego lata, kiedy znów odwiedzi Toma.",
+     "fr": "Il les plantera l'été prochain, quand il rendra visite à Tom."
+    }
+   ]
+  },
+  "fr": {
+   "PQP": [
+    {
+     "fr": "Il a expliqué que sa femme avait planté chaque fleur avant de mourir.",
+     "pl": "Wyjaśnił, że jego żona posadziła każdy kwiat, zanim zmarła.",
+     "es": "Explicó que su esposa había plantado cada flor antes de morir."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Ils plantent aussi des fleurs avec grand-père dans le jardin.",
+     "pl": "Sadzą także kwiaty z dziadkiem w ogrodzie.",
+     "es": "También plantan flores con el abuelo en el jardín."
+    }
+   ],
+   "FUT": [
+    {
+     "fr": "Il les plantera l'été prochain, quand il rendra visite à Tom.",
+     "pl": "Posadzi je przyszłego lata, kiedy znów odwiedzi Toma.",
+     "es": "Las plantará el verano que viene, cuando visite a Tom otra vez."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "again": {
+    "pl": "znowu",
+    "es": "otra vez",
+    "fr": "de nouveau"
+   },
+   "also": {
+    "pl": "także",
+    "es": "también",
+    "fr": "aussi"
+   },
+   "and": {
+    "pl": "i",
+    "es": "y",
+    "fr": "et"
+   },
+   "at": {
+    "pl": "na",
+    "es": "en",
+    "fr": "à"
+   },
+   "barrel": {
+    "pl": "beczka",
+    "es": "barril",
+    "fr": "baril"
+   },
+   "before": {
+    "pl": "przed",
+    "es": "antes de",
+    "fr": "avant"
+   },
+   "contained": {
+    "pl": "zawierała",
+    "es": "contenía",
+    "fr": "contenait"
+   },
+   "died": {
+    "pl": "zmarła",
+    "es": "murió",
+    "fr": "est morte"
+   },
+   "every": {
+    "pl": "każdy",
+    "es": "cada",
+    "fr": "chaque"
+   },
+   "explained": {
+    "pl": "wyjaśnił",
+    "es": "explicó",
+    "fr": "a expliqué"
+   },
+   "flower": {
+    "pl": "kwiat",
+    "es": "flor",
+    "fr": "fleur"
+   },
+   "flowers": {
+    "pl": "kwiaty",
+    "es": "flores",
+    "fr": "fleurs"
+   },
+   "garden": {
+    "pl": "ogród",
+    "es": "jardín",
+    "fr": "jardin"
+   },
+   "granddad": {
+    "pl": "dziadek",
+    "es": "abuelo",
+    "fr": "grand-père"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "he": {
+    "pl": "on",
+    "es": "él",
+    "fr": "il"
+   },
+   "his": {
+    "pl": "jego",
+    "es": "su",
+    "fr": "son"
+   },
+   "in": {
+    "pl": "w",
+    "es": "en",
+    "fr": "dans"
+   },
+   "melted": {
+    "pl": "roztopiony",
+    "es": "derretida, derretido",
+    "fr": "fondu"
+   },
+   "next": {
+    "pl": "następny",
+    "es": "siguiente",
+    "fr": "prochain"
+   },
+   "night": {
+    "pl": "noc",
+    "es": "noche",
+    "fr": "nuit"
+   },
+   "plant": {
+    "pl": "zakład",
+    "es": "plantar",
+    "fr": "planter"
+   },
+   "planted": {
+    "pl": "posadził",
+    "es": "plantó",
+    "fr": "a planté"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "simply": {
+    "pl": "po prostu",
+    "es": "simplemente",
+    "fr": "simplement"
+   },
+   "summer": {
+    "pl": "lato",
+    "es": "verano",
+    "fr": "été"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "the": {
+    "pl": "rodzajnik określony",
+    "es": "artículo definido",
+    "fr": "article défini"
+   },
+   "them": {
+    "pl": "im",
+    "es": "les",
+    "fr": "les"
+   },
+   "they": {
+    "pl": "oni",
+    "es": "ellos",
+    "fr": "ils"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)",
+    "fr": "Tom (prénom)"
+   },
+   "visits": {
+    "pl": "odwiedza",
+    "es": "visita",
+    "fr": "rend visite à"
+   },
+   "wax": {
+    "pl": "wosk",
+    "es": "cera",
+    "fr": "cire"
+   },
+   "when": {
+    "pl": "kiedy",
+    "es": "cuando",
+    "fr": "quand"
+   },
+   "wife": {
+    "pl": "żona",
+    "es": "esposa",
+    "fr": "épouse"
+   },
+   "will": {
+    "pl": "będzie (czas przyszły)",
+    "es": "futuro (will + verbo)",
+    "fr": "futur"
+   },
+   "with": {
+    "pl": "z",
+    "es": "con",
+    "fr": "avec"
+   }
+  },
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "abuelo": {
+    "pl": "dziadek",
+    "fr": "grand-père"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuando": {
+    "pl": "kiedy",
+    "fr": "quand"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "flores": {
+    "pl": "kwiaty",
+    "fr": "fleurs"
+   },
+   "jardín": {
+    "pl": "ogród",
+    "fr": "jardin"
+   },
+   "las": {
+    "pl": "rodzajnik żeński l.mn.",
+    "fr": "article féminin pluriel"
+   },
+   "otra": {
+    "pl": "inna",
+    "fr": "autre"
+   },
+   "plantan": {
+    "pl": "sadzą (plantar)",
+    "fr": "ils plantent (plantar)"
+   },
+   "plantará": {
+    "pl": "posadzi",
+    "fr": "plantera"
+   },
+   "que": {
+    "pl": "że",
+    "fr": "que"
+   },
+   "también": {
+    "pl": "też",
+    "fr": "aussi"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "fr": "Tom (prénom)"
+   },
+   "verano": {
+    "pl": "lato",
+    "fr": "été"
+   },
+   "vez": {
+    "pl": "raz",
+    "fr": "fois"
+   },
+   "viene": {
+    "pl": "przychodzi (venir)",
+    "fr": "vient (venir)"
+   },
+   "visite": {
+    "pl": "odwiedzi (subjuntivo)",
+    "fr": "visitera (subjonctif)"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "aussi": {
+    "pl": "też",
+    "es": "también"
+   },
+   "avait": {
+    "pl": "miał",
+    "es": "tenía"
+   },
+   "avant": {
+    "pl": "przed",
+    "es": "antes"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "chaque": {
+    "pl": "każdy",
+    "es": "cada"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "des": {
+    "pl": "rodzajnik nieokreślony l.mn.",
+    "es": "artículo indefinido plural"
+   },
+   "expliqué": {
+    "pl": "wyjaśnił",
+    "es": "explicó"
+   },
+   "femme": {
+    "pl": "kobieta",
+    "es": "mujer"
+   },
+   "fleur": {
+    "pl": "kwiat",
+    "es": "flor"
+   },
+   "fleurs": {
+    "pl": "kwiaty",
+    "es": "flores"
+   },
+   "grand-père": {
+    "pl": "dziadek",
+    "es": "abuelo"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "ils": {
+    "pl": "oni",
+    "es": "ellos"
+   },
+   "jardin": {
+    "pl": "ogród",
+    "es": "jardín"
+   },
+   "l'été": {
+    "pl": "lato",
+    "es": "el verano"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mourir": {
+    "pl": "umrzeć",
+    "es": "morir"
+   },
+   "plantent": {
+    "pl": "sadzą (planter)",
+    "es": "plantan (planter)"
+   },
+   "plantera": {
+    "pl": "posadzi",
+    "es": "plantará"
+   },
+   "planté": {
+    "pl": "posadzony",
+    "es": "plantado"
+   },
+   "prochain": {
+    "pl": "przyszły",
+    "es": "próximo"
+   },
+   "quand": {
+    "pl": "kiedy",
+    "es": "cuando"
+   },
+   "que": {
+    "pl": "że",
+    "es": "que"
+   },
+   "rendra": {
+    "pl": "rendre visite – odwiedzi",
+    "es": "rendre visite – visitará"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "tom": {
+    "pl": "Tom (imię)",
+    "es": "Tom (nombre)"
+   },
+   "visite": {
+    "pl": "wizyta",
+    "es": "visita"
+   },
+   "à": {
+    "pl": "do",
+    "es": "a"
+   }
+  }
  },
  "audio": {
   "en": {
    "to plant": "en/tts/0ab11c97a134.m4a",
    "had planted": "en/tts/dc48ae606bb0.m4a",
-   "planted": "en/tts/3214297e2995.m4a",
    "have planted": "en/tts/e5de278fd5b9.m4a",
    "has planted": "en/tts/399e774064af.m4a",
    "plant": "en/tts/eee88649c3ba.m4a",
@@ -434,7 +900,47 @@
    "were planting": "en/tts/33844ea03dd0.m4a",
    "am planting": "en/tts/0b2f55a238c9.m4a",
    "are planting": "en/tts/82b46b4c470a.m4a",
-   "is planting": "en/tts/6c8167e8e449.m4a"
+   "is planting": "en/tts/6c8167e8e449.m4a",
+   "At night, he planted flowers, and the barrel simply contained melted wax.": "en/tts/1f69d171a431.m4a",
+   "They also plant flowers with granddad in the garden.": "en/tts/09c4575844c0.m4a",
+   "He will plant them next summer, when he visits Tom again.": "en/tts/f1209c6a90ee.m4a",
+   "barrel": "en/tts/6d1d7a4bf39f.m4a",
+   "contained": "en/tts/5ab5e4c05cd0.m4a",
+   "melted": "en/tts/cd47d875716e.m4a",
+   "simply": "en/tts/722a5f8b97d5.m4a",
+   "wax": "en/tts/b2a0bd072e29.m4a",
+   "planted": "en/tts/3214297e2995.m4a",
+   "He explained that his wife had planted every flower before she died.": "en/tts/90c8516ef901.m4a",
+   "again": "en/tts/fbb5fd67a4c3.m4a",
+   "also": "en/tts/ee1d47090611.m4a",
+   "and": "en/tts/9ecdfd42716c.m4a",
+   "at": "en/tts/0c7e22ac0c77.m4a",
+   "before": "en/tts/66a411ca9632.m4a",
+   "died": "en/tts/9555371fd97f.m4a",
+   "every": "en/tts/211066daa8aa.m4a",
+   "explained": "en/tts/85e0e0943197.m4a",
+   "flower": "en/tts/59b0925768ea.m4a",
+   "flowers": "en/tts/8fedf4734327.m4a",
+   "garden": "en/tts/77ab264938dd.m4a",
+   "granddad": "en/tts/c05f63a0948a.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "he": "en/tts/3d4e90077c2c.m4a",
+   "his": "en/tts/6d10857b8e80.m4a",
+   "in": "en/tts/41b6ba096cbd.m4a",
+   "next": "en/tts/7327c7e20728.m4a",
+   "night": "en/tts/fe961551436c.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "summer": "en/tts/f6f2f31110b6.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "the": "en/tts/7b71b96a4758.m4a",
+   "them": "en/tts/fbc00526c170.m4a",
+   "they": "en/tts/0dd1d155a4b7.m4a",
+   "tom": "en/tts/f671cd79de78.m4a",
+   "visits": "en/tts/cfa33f7ca0f5.m4a",
+   "when": "en/tts/2c06b5f76b13.m4a",
+   "wife": "en/tts/01e24d792597.m4a",
+   "will": "en/tts/23d3b59864a9.m4a",
+   "with": "en/tts/d8fb5a994a11.m4a"
   },
   "es": {
    "plantar": "es/tts/3dd6a8650fe8.m4a",
@@ -461,7 +967,6 @@
    "habéis plantado": "es/tts/531cbbf7090a.m4a",
    "han plantado": "es/tts/e10db7aeeead.m4a",
    "planto": "es/tts/86b6a0c7eaaf.m4a",
-   "plantas": "es/tts/a2b89055680c.m4a",
    "planta": "es/tts/cc5e7b4e9a42.m4a",
    "plantáis": "es/tts/1627269f618b.m4a",
    "plantan": "es/tts/7d99910b0a63.m4a",
@@ -479,7 +984,6 @@
    "van a plantar": "es/tts/831d6f8a9ffc.m4a",
    "plantaré": "es/tts/c9610b8a9bcc.m4a",
    "plantarás": "es/tts/4f5126f3cb54.m4a",
-   "plantará": "es/tts/40130aa91b47.m4a",
    "plantaremos": "es/tts/03eb8310fcdd.m4a",
    "plantaréis": "es/tts/83426cdd7014.m4a",
    "plantarán": "es/tts/f127baa07e89.m4a",
@@ -502,7 +1006,28 @@
    "plantaras": "es/tts/eb8bfb3e92ac.m4a",
    "plantáramos": "es/tts/70c6e3445245.m4a",
    "plantarais": "es/tts/42231f78eac2.m4a",
-   "plantaran": "es/tts/a36fb7ffa252.m4a"
+   "plantaran": "es/tts/a36fb7ffa252.m4a",
+   "También plantan flores con el abuelo en el jardín.": "es/tts/36941afa7d92.m4a",
+   "plantas": "es/tts/a2b89055680c.m4a",
+   "plantará": "es/tts/40130aa91b47.m4a",
+   "Las plantará el verano que viene, cuando visite a Tom otra vez.": "es/tts/a75cfd2e7b3f.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "abuelo": "es/tts/a21cec211fb7.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuando": "es/tts/0aa654616ff1.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "flores": "es/tts/2f722e7cc0c6.m4a",
+   "jardín": "es/tts/f61d499cd4c7.m4a",
+   "las": "es/tts/03eae3cd147b.m4a",
+   "otra": "es/tts/0b74a9f3806b.m4a",
+   "que": "es/tts/6c8a796b7b2f.m4a",
+   "también": "es/tts/b01ae36917e4.m4a",
+   "tom": "es/tts/18b604f47c51.m4a",
+   "verano": "es/tts/2a45470f4170.m4a",
+   "vez": "es/tts/1a7abac0a758.m4a",
+   "viene": "es/tts/3b9751dc0cfc.m4a",
+   "visite": "es/tts/bbeaec522dc3.m4a"
   },
   "fr": {
    "planter": "fr/tts/7420851f68ea.m4a",
@@ -547,7 +1072,6 @@
    "vont planter": "fr/tts/8f43a193fce6.m4a",
    "planterai": "fr/tts/81384552b2c9.m4a",
    "planteras": "fr/tts/897c7c603486.m4a",
-   "plantera": "fr/tts/3f5db1db948a.m4a",
    "planterons": "fr/tts/9d99eb68655e.m4a",
    "planterez": "fr/tts/ee7082ae067c.m4a",
    "planteront": "fr/tts/3e00a99ff9f6.m4a",
@@ -566,7 +1090,41 @@
    "ait planté": "fr/tts/f2b4517a2ee5.m4a",
    "ayons planté": "fr/tts/7ce366e44079.m4a",
    "ayez planté": "fr/tts/f864b5b86fe0.m4a",
-   "aient planté": "fr/tts/b219cbd4bf64.m4a"
+   "aient planté": "fr/tts/b219cbd4bf64.m4a",
+   "Il a expliqué que sa femme avait planté chaque fleur avant de mourir.": "fr/tts/7cbb174cd0d7.m4a",
+   "Ils plantent aussi des fleurs avec grand-père dans le jardin.": "fr/tts/175ec3414155.m4a",
+   "fleur": "fr/tts/22c3dc6f1551.m4a",
+   "planté": "fr/tts/bf1002358ea0.m4a",
+   "plantera": "fr/tts/3f5db1db948a.m4a",
+   "Il les plantera l'été prochain, quand il rendra visite à Tom.": "fr/tts/a4a83935f78d.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "aussi": "fr/tts/a46f0dc9b117.m4a",
+   "avait": "fr/tts/a1dbb7a858a9.m4a",
+   "avant": "fr/tts/2bd08ebe3db7.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "chaque": "fr/tts/2b5d40ed29de.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "des": "fr/tts/68e6c5f1e802.m4a",
+   "expliqué": "fr/tts/9e0bdedfe56e.m4a",
+   "femme": "fr/tts/75e9061d332b.m4a",
+   "fleurs": "fr/tts/86d54bb35c53.m4a",
+   "grand-père": "fr/tts/bc95264b7740.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "ils": "fr/tts/c9a95b123570.m4a",
+   "jardin": "fr/tts/163ddc7736c7.m4a",
+   "l'été": "fr/tts/071b98db1312.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mourir": "fr/tts/0c98df9b010f.m4a",
+   "prochain": "fr/tts/780408a313a4.m4a",
+   "quand": "fr/tts/f035fe99212f.m4a",
+   "que": "fr/tts/2af00b49fabd.m4a",
+   "rendra": "fr/tts/0c25153f9bd4.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "tom": "fr/tts/3e62ae997c14.m4a",
+   "visite": "fr/tts/5321d5df3fc7.m4a",
+   "à": "fr/tts/699ce4d45287.m4a"
   }
  }
 }

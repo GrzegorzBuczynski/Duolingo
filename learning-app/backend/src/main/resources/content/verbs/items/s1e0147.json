@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "wziąłem / wzięłam prysznic (wcześniej)",
-    "wziąłeś / wzięłaś prysznic (wcześniej)",
-    "wziął / wzięła prysznic (wcześniej)",
-    "wzięliśmy / wzięłyśmy prysznic (wcześniej)",
-    "wzięliście / wzięłyście prysznic (wcześniej)",
-    "wzięli / wzięły prysznic (wcześniej)"
+    "wziąłem / wzięłam prysznic",
+    "wziąłeś / wzięłaś prysznic",
+    "wziął / wzięła prysznic",
+    "wzięliśmy / wzięłyśmy prysznic",
+    "wzięliście / wzięłyście prysznic",
+    "wzięli / wzięły prysznic"
    ],
    "LIT": [
     "wziąłem / wzięłam prysznic",
@@ -42,12 +42,12 @@
     "wzięli / wzięły prysznic"
    ],
    "PERF": [
-    "wziąłem / wzięłam prysznic (już)",
-    "wziąłeś / wzięłaś prysznic (już)",
-    "wziął / wzięła prysznic (już)",
-    "wzięliśmy / wzięłyśmy prysznic (już)",
-    "wzięliście / wzięłyście prysznic (już)",
-    "wzięli / wzięły prysznic (już)"
+    "wziąłem / wzięłam prysznic",
+    "wziąłeś / wzięłaś prysznic",
+    "wziął / wzięła prysznic",
+    "wzięliśmy / wzięłyśmy prysznic",
+    "wzięliście / wzięłyście prysznic",
+    "wzięli / wzięły prysznic"
    ],
    "PRES": [
     "biorę prysznic",
@@ -58,20 +58,20 @@
     "biorą prysznic"
    ],
    "CONT": [
-    "biorę prysznic (teraz)",
-    "bierzesz prysznic (teraz)",
-    "bierze prysznic (teraz)",
-    "bierzemy prysznic (teraz)",
-    "bierzecie prysznic (teraz)",
-    "biorą prysznic (teraz)"
+    "biorę prysznic",
+    "bierzesz prysznic",
+    "bierze prysznic",
+    "bierzemy prysznic",
+    "bierzecie prysznic",
+    "biorą prysznic"
    ],
    "NEAR": [
-    "wezmę prysznic (zaraz)",
-    "weźmiesz prysznic (zaraz)",
-    "weźmie prysznic (zaraz)",
-    "weźmiemy prysznic (zaraz)",
-    "weźmiecie prysznic (zaraz)",
-    "wezmą prysznic (zaraz)"
+    "wezmę prysznic",
+    "weźmiesz prysznic",
+    "weźmie prysznic",
+    "weźmiemy prysznic",
+    "weźmiecie prysznic",
+    "wezmą prysznic"
    ],
    "FUT": [
     "wezmę prysznic",
@@ -90,12 +90,12 @@
     "wzięliby / wzięłyby prysznic"
    ],
    "COND2": [
-    "wziąłbym / wzięłabym prysznic (wtedy)",
-    "wziąłbyś / wzięłabyś prysznic (wtedy)",
-    "wziąłby / wzięłaby prysznic (wtedy)",
-    "wzięlibyśmy / wzięłybyśmy prysznic (wtedy)",
-    "wzięlibyście / wzięłybyście prysznic (wtedy)",
-    "wzięliby / wzięłyby prysznic (wtedy)"
+    "wziąłbym / wzięłabym prysznic",
+    "wziąłbyś / wzięłabyś prysznic",
+    "wziąłby / wzięłaby prysznic",
+    "wzięlibyśmy / wzięłybyśmy prysznic",
+    "wzięlibyście / wzięłybyście prysznic",
+    "wzięliby / wzięłyby prysznic"
    ],
    "SUBJ": [
     "żebym wziął / wzięła prysznic",
@@ -106,12 +106,12 @@
     "żeby wzięli / wzięły prysznic"
    ],
    "SUBJ2": [
-    "żebym wziął / wzięła prysznic (wtedy)",
-    "żebyś wziął / wzięła prysznic (wtedy)",
-    "żeby wziął / wzięła prysznic (wtedy)",
-    "żebyśmy wzięli / wzięły prysznic (wtedy)",
-    "żebyście wzięli / wzięły prysznic (wtedy)",
-    "żeby wzięli / wzięły prysznic (wtedy)"
+    "żebym wziął / wzięła prysznic",
+    "żebyś wziął / wzięła prysznic",
+    "żeby wziął / wzięła prysznic",
+    "żebyśmy wzięli / wzięły prysznic",
+    "żebyście wzięli / wzięły prysznic",
+    "żeby wzięli / wzięły prysznic"
    ]
   },
   "en": {
@@ -410,10 +410,93 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PRES": [
+    {
+     "es": "Más tarde vuelve a casa y se ducha.",
+     "pl": "Później wraca do domu i bierze prysznic.",
+     "fr": "Plus tard, elle rentre et se douche."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Plus tard, elle rentre et se douche.",
+     "pl": "Później wraca do domu i bierze prysznic.",
+     "es": "Más tarde vuelve a casa y se ducha."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "a": {
+    "pl": "do",
+    "fr": "à"
+   },
+   "casa": {
+    "pl": "dom",
+    "fr": "maison"
+   },
+   "ducha": {
+    "pl": "ducharse – brać prysznic",
+    "fr": "ducharse – se doucher, prendre une douche"
+   },
+   "más": {
+    "pl": "bardziej",
+    "fr": "plus"
+   },
+   "se": {
+    "pl": "się",
+    "fr": "se (pronom réfléchi)"
+   },
+   "tarde": {
+    "pl": "popołudnie",
+    "fr": "après-midi"
+   },
+   "vuelve": {
+    "pl": "wraca",
+    "fr": "revient"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "douche": {
+    "pl": "se doucher – brać prysznic",
+    "es": "se doucher – ducharse"
+   },
+   "elle": {
+    "pl": "ona",
+    "es": "ella"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "plus": {
+    "pl": "więcej",
+    "es": "más"
+   },
+   "rentre": {
+    "pl": "wraca",
+    "es": "vuelve (a casa)"
+   },
+   "se": {
+    "pl": "się",
+    "es": "se"
+   },
+   "tard": {
+    "pl": "późno",
+    "es": "tarde"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -508,7 +591,16 @@
    "se duchara": "es/tts/babcadcd56bc.m4a",
    "nos ducháramos": "es/tts/1437cd9d8a4b.m4a",
    "os ducharais": "es/tts/e875cb31760a.m4a",
-   "se ducharan": "es/tts/fa15917937c4.m4a"
+   "se ducharan": "es/tts/fa15917937c4.m4a",
+   "Más tarde vuelve a casa y se ducha.": "es/tts/4e6148ace980.m4a",
+   "ducha": "es/tts/15844fa9dc17.m4a",
+   "a": "es/tts/87f52d079bc2.m4a",
+   "casa": "es/tts/36882712a721.m4a",
+   "más": "es/tts/b570fad831cb.m4a",
+   "se": "es/tts/fafa7ecb9d06.m4a",
+   "tarde": "es/tts/3ddc5aadb322.m4a",
+   "vuelve": "es/tts/512064d8dfc0.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "se doucher": "fr/tts/7fcf5ddbf6f5.m4a",
@@ -577,7 +669,15 @@
    "se soit douché(e)": "fr/tts/fefba171f419.m4a",
    "nous soyons douché(e)s": "fr/tts/462c55f2ca8f.m4a",
    "vous soyez douché(e)(s)": "fr/tts/7989d05d1989.m4a",
-   "se soient douché(e)s": "fr/tts/591d2e0ec77b.m4a"
+   "se soient douché(e)s": "fr/tts/591d2e0ec77b.m4a",
+   "Plus tard, elle rentre et se douche.": "fr/tts/ee5f69ba23a7.m4a",
+   "douche": "fr/tts/a7ac859a4425.m4a",
+   "plus": "fr/tts/2519710e399d.m4a",
+   "rentre": "fr/tts/c2a182b37de3.m4a",
+   "tard": "fr/tts/ed9a89830c10.m4a",
+   "elle": "fr/tts/5509106d53a7.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "se": "fr/tts/a8e570fbc8b1.m4a"
   }
  }
 }

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "przerobiłem / przerobiłam (wcześniej)",
-    "przerobiłeś / przerobiłaś (wcześniej)",
-    "przerobił / przerobiła (wcześniej)",
-    "przerobiliśmy / przerobiłyśmy (wcześniej)",
-    "przerobiliście / przerobiłyście (wcześniej)",
-    "przerobili / przerobiły (wcześniej)"
+    "przerobiłem / przerobiłam",
+    "przerobiłeś / przerobiłaś",
+    "przerobił / przerobiła",
+    "przerobiliśmy / przerobiłyśmy",
+    "przerobiliście / przerobiłyście",
+    "przerobili / przerobiły"
    ],
    "LIT": [
     "przerobiłem / przerobiłam",
@@ -42,12 +42,12 @@
     "przerobili / przerobiły"
    ],
    "PERF": [
-    "przerobiłem / przerobiłam (już)",
-    "przerobiłeś / przerobiłaś (już)",
-    "przerobił / przerobiła (już)",
-    "przerobiliśmy / przerobiłyśmy (już)",
-    "przerobiliście / przerobiłyście (już)",
-    "przerobili / przerobiły (już)"
+    "przerobiłem / przerobiłam",
+    "przerobiłeś / przerobiłaś",
+    "przerobił / przerobiła",
+    "przerobiliśmy / przerobiłyśmy",
+    "przerobiliście / przerobiłyście",
+    "przerobili / przerobiły"
    ],
    "PRES": [
     "przerabiam",
@@ -58,20 +58,20 @@
     "przerabiają"
    ],
    "CONT": [
-    "przerabiam (teraz)",
-    "przerabiasz (teraz)",
-    "przerabia (teraz)",
-    "przerabiamy (teraz)",
-    "przerabiacie (teraz)",
-    "przerabiają (teraz)"
+    "przerabiam",
+    "przerabiasz",
+    "przerabia",
+    "przerabiamy",
+    "przerabiacie",
+    "przerabiają"
    ],
    "NEAR": [
-    "przerobię (zaraz)",
-    "przerobisz (zaraz)",
-    "przerobi (zaraz)",
-    "przerobimy (zaraz)",
-    "przerobicie (zaraz)",
-    "przerobią (zaraz)"
+    "przerobię",
+    "przerobisz",
+    "przerobi",
+    "przerobimy",
+    "przerobicie",
+    "przerobią"
    ],
    "FUT": [
     "przerobię",
@@ -90,12 +90,12 @@
     "przerobiliby / przerobiłyby"
    ],
    "COND2": [
-    "przerobiłbym / przerobiłabym (wtedy)",
-    "przerobiłbyś / przerobiłabyś (wtedy)",
-    "przerobiłby / przerobiłaby (wtedy)",
-    "przerobilibyśmy / przerobiłybyśmy (wtedy)",
-    "przerobilibyście / przerobiłybyście (wtedy)",
-    "przerobiliby / przerobiłyby (wtedy)"
+    "przerobiłbym / przerobiłabym",
+    "przerobiłbyś / przerobiłabyś",
+    "przerobiłby / przerobiłaby",
+    "przerobilibyśmy / przerobiłybyśmy",
+    "przerobilibyście / przerobiłybyście",
+    "przerobiliby / przerobiłyby"
    ],
    "SUBJ": [
     "żebym przerobił / przerobiła",
@@ -106,12 +106,12 @@
     "żeby przerobili / przerobiły"
    ],
    "SUBJ2": [
-    "żebym przerobił / przerobiła (wtedy)",
-    "żebyś przerobił / przerobiła (wtedy)",
-    "żeby przerobił / przerobiła (wtedy)",
-    "żebyśmy przerobili / przerobiły (wtedy)",
-    "żebyście przerobili / przerobiły (wtedy)",
-    "żeby przerobili / przerobiły (wtedy)"
+    "żebym przerobił / przerobiła",
+    "żebyś przerobił / przerobiła",
+    "żeby przerobił / przerobiła",
+    "żebyśmy przerobili / przerobiły",
+    "żebyście przerobili / przerobiły",
+    "żeby przerobili / przerobiły"
    ]
   },
   "en": {
@@ -410,10 +410,80 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {},
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Il ne regrette rien, car on ne refait pas sa vie les mains dans les poches.",
+     "pl": "Nic nie żałuje, bo życia nie zmienia się z rękami w kieszeniach.",
+     "es": "No lamenta nada, porque la vida no se rehace con las manos en los bolsillos."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
   "es": {},
-  "fr": {}
+  "fr": {
+   "car": {
+    "pl": "ponieważ",
+    "es": "porque"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mains": {
+    "pl": "ręce",
+    "es": "manos"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "on": {
+    "pl": "się (zaimek bezosobowy)",
+    "es": "se (pronombre impersonal)"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "poches": {
+    "pl": "kieszenie",
+    "es": "bolsillos"
+   },
+   "refait": {
+    "pl": "refait – robi od nowa (refaire sa vie)",
+    "es": "refait – rehace (refaire sa vie – rehacer su vida)"
+   },
+   "regrette": {
+    "pl": "żałuje",
+    "es": "lamenta"
+   },
+   "rien": {
+    "pl": "nic",
+    "es": "nada"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "vie": {
+    "pl": "życie",
+    "es": "vida"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -529,7 +599,6 @@
    "avez refait": "fr/tts/45801469eb18.m4a",
    "ont refait": "fr/tts/ec6784e0e26f.m4a",
    "refais": "fr/tts/5a5a7b53296c.m4a",
-   "refait": "fr/tts/36f4fa24a028.m4a",
    "refaisons": "fr/tts/b84b5ca6ecda.m4a",
    "refaites": "fr/tts/8ab28903fd8e.m4a",
    "refont": "fr/tts/4790de2a433e.m4a",
@@ -571,7 +640,22 @@
    "ait refait": "fr/tts/000629718cce.m4a",
    "ayons refait": "fr/tts/d216b3a85c6f.m4a",
    "ayez refait": "fr/tts/9e26d58cca4e.m4a",
-   "aient refait": "fr/tts/bfd00c9b11c3.m4a"
+   "aient refait": "fr/tts/bfd00c9b11c3.m4a",
+   "refait": "fr/tts/36f4fa24a028.m4a",
+   "Il ne regrette rien, car on ne refait pas sa vie les mains dans les poches.": "fr/tts/1499172f16cf.m4a",
+   "car": "fr/tts/f54f191431f7.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mains": "fr/tts/9e49c7295540.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "on": "fr/tts/355a4a23a93c.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "poches": "fr/tts/6ef047ed9f0e.m4a",
+   "regrette": "fr/tts/82f3ff0c0cc0.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "vie": "fr/tts/493cfd3cdd07.m4a"
   }
  }
 }

@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.stream.Stream;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpStatus;
@@ -69,10 +70,13 @@ public class VerbService {
                             i < equivalents.size() ? phrase(equivalents.get(i)) : "", url(audio.get(parts[1]), mediaBaseUrl)));
                 }
             }
-            Map<String, String> example = file.examples().get(tense.slot());
-            list.add(new VerbDto.Tense(tense.slot(), tense.name(), tense.label(), rows,
-                    example == null ? null : new StoryDto.Sentence(example.get(lang), example.get(sourceLang),
-                            url(audio.get(example.get(lang)), mediaBaseUrl), null)));
+            List<StoryDto.Sentence> examples = Stream.concat(
+                            Stream.ofNullable(file.examples().get(tense.slot())),
+                            file.more().getOrDefault(lang, Map.of()).getOrDefault(tense.slot(), List.of()).stream())
+                    .filter(s -> s.get(lang) != null && s.get(sourceLang) != null)
+                    .map(s -> new StoryDto.Sentence(s.get(lang), s.get(sourceLang), url(audio.get(s.get(lang)), mediaBaseUrl), null))
+                    .toList();
+            list.add(new VerbDto.Tense(tense.slot(), tense.name(), tense.label(), rows, examples));
         }
         Map<String, StoryDto.Gloss> glossary = new LinkedHashMap<>();
         file.glossary().getOrDefault(lang, Map.of()).forEach((word, translations) -> glossary.put(word,

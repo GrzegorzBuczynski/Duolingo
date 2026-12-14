@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "żałowałem / żałowałam (wcześniej)",
-    "żałowałeś / żałowałaś (wcześniej)",
-    "żałował / żałowała (wcześniej)",
-    "żałowaliśmy / żałowałyśmy (wcześniej)",
-    "żałowaliście / żałowałyście (wcześniej)",
-    "żałowali / żałowały (wcześniej)"
+    "żałowałem / żałowałam",
+    "żałowałeś / żałowałaś",
+    "żałował / żałowała",
+    "żałowaliśmy / żałowałyśmy",
+    "żałowaliście / żałowałyście",
+    "żałowali / żałowały"
    ],
    "LIT": [
     "żałowałem / żałowałam",
@@ -42,12 +42,12 @@
     "żałowali / żałowały"
    ],
    "PERF": [
-    "żałowałem / żałowałam (już)",
-    "żałowałeś / żałowałaś (już)",
-    "żałował / żałowała (już)",
-    "żałowaliśmy / żałowałyśmy (już)",
-    "żałowaliście / żałowałyście (już)",
-    "żałowali / żałowały (już)"
+    "żałowałem / żałowałam",
+    "żałowałeś / żałowałaś",
+    "żałował / żałowała",
+    "żałowaliśmy / żałowałyśmy",
+    "żałowaliście / żałowałyście",
+    "żałowali / żałowały"
    ],
    "PRES": [
     "żałuję",
@@ -58,20 +58,20 @@
     "żałują"
    ],
    "CONT": [
-    "żałuję (teraz)",
-    "żałujesz (teraz)",
-    "żałuje (teraz)",
-    "żałujemy (teraz)",
-    "żałujecie (teraz)",
-    "żałują (teraz)"
+    "żałuję",
+    "żałujesz",
+    "żałuje",
+    "żałujemy",
+    "żałujecie",
+    "żałują"
    ],
    "NEAR": [
-    "będę żałował / żałowała (zaraz)",
-    "będziesz żałował / żałowała (zaraz)",
-    "będzie żałował / żałowała (zaraz)",
-    "będziemy żałowali / żałowały (zaraz)",
-    "będziecie żałowali / żałowały (zaraz)",
-    "będą żałowali / żałowały (zaraz)"
+    "będę żałował / żałowała",
+    "będziesz żałował / żałowała",
+    "będzie żałował / żałowała",
+    "będziemy żałowali / żałowały",
+    "będziecie żałowali / żałowały",
+    "będą żałowali / żałowały"
    ],
    "FUT": [
     "będę żałował / żałowała",
@@ -90,12 +90,12 @@
     "żałowaliby / żałowałyby"
    ],
    "COND2": [
-    "żałowałbym / żałowałabym (wtedy)",
-    "żałowałbyś / żałowałabyś (wtedy)",
-    "żałowałby / żałowałaby (wtedy)",
-    "żałowalibyśmy / żałowałybyśmy (wtedy)",
-    "żałowalibyście / żałowałybyście (wtedy)",
-    "żałowaliby / żałowałyby (wtedy)"
+    "żałowałbym / żałowałabym",
+    "żałowałbyś / żałowałabyś",
+    "żałowałby / żałowałaby",
+    "żałowalibyśmy / żałowałybyśmy",
+    "żałowalibyście / żałowałybyście",
+    "żałowaliby / żałowałyby"
    ],
    "SUBJ": [
     "żebym żałował / żałowała",
@@ -106,12 +106,12 @@
     "żeby żałowali / żałowały"
    ],
    "SUBJ2": [
-    "żebym żałował / żałowała (wtedy)",
-    "żebyś żałował / żałowała (wtedy)",
-    "żeby żałował / żałowała (wtedy)",
-    "żebyśmy żałowali / żałowały (wtedy)",
-    "żebyście żałowali / żałowały (wtedy)",
-    "żeby żałowali / żałowały (wtedy)"
+    "żebym żałował / żałowała",
+    "żebyś żałował / żałowała",
+    "żeby żałował / żałowała",
+    "żebyśmy żałowali / żałowały",
+    "żebyście żałowali / żałowały",
+    "żeby żałowali / żałowały"
    ]
   },
   "en": {
@@ -386,10 +386,228 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "COND2": [
+    {
+     "en": "If she had stopped after that first lesson, she would have regretted it.",
+     "pl": "Gdyby przestała po tamtej pierwszej lekcji, pożałowałaby tego.",
+     "es": "Si hubiera dejado de intentarlo después de aquella primera clase, se habría arrepentido.",
+     "fr": "Si elle s'était arrêtée après ce premier cours, elle l'aurait regretté."
+    }
+   ]
+  },
+  "es": {
+   "PRES": [
+    {
+     "es": "No lamenta ni un momento de su duro entrenamiento.",
+     "pl": "Nie żałuje ani jednego momentu ciężkiego treningu.",
+     "fr": "Il ne regrette pas un seul moment de son dur entraînement."
+    }
+   ]
+  },
+  "fr": {
+   "PRES": [
+    {
+     "fr": "Il ne regrette pas un seul moment de son dur entraînement.",
+     "pl": "Nie żałuje ani jednego momentu ciężkiego treningu.",
+     "es": "No lamenta ni un momento de su duro entrenamiento."
+    },
+    {
+     "fr": "Il ne regrette rien, car on ne refait pas sa vie les mains dans les poches.",
+     "pl": "Nic nie żałuje, bo życia nie zmienia się z rękami w kieszeniach.",
+     "es": "No lamenta nada, porque la vida no se rehace con las manos en los bolsillos."
+    }
+   ]
+  }
+ },
  "glossary": {
-  "en": {},
-  "es": {},
-  "fr": {}
+  "en": {
+   "after": {
+    "pl": "po",
+    "es": "después de",
+    "fr": "après"
+   },
+   "first": {
+    "pl": "pierwszy",
+    "es": "primero",
+    "fr": "premier"
+   },
+   "had": {
+    "pl": "miał",
+    "es": "tenía",
+    "fr": "avait"
+   },
+   "have": {
+    "pl": "mieć",
+    "es": "tener",
+    "fr": "avoir"
+   },
+   "if": {
+    "pl": "jeśli",
+    "es": "si",
+    "fr": "si"
+   },
+   "it": {
+    "pl": "to",
+    "es": "lo",
+    "fr": "il (impersonnel)"
+   },
+   "lesson": {
+    "pl": "lekcja",
+    "es": "lección",
+    "fr": "leçon"
+   },
+   "regretted": {
+    "pl": "żałował",
+    "es": "lamentó",
+    "fr": "regrettait"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "stopped": {
+    "pl": "zatrzymał się",
+    "es": "se detuvo",
+    "fr": "s'est arrêté"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "would": {
+    "pl": "by (tryb warunkowy)",
+    "es": "-ría (condicional)",
+    "fr": "serait (conditionnel)"
+   }
+  },
+  "es": {
+   "de": {
+    "pl": "z",
+    "fr": "de"
+   },
+   "duro": {
+    "pl": "ciężki",
+    "fr": "dur"
+   },
+   "entrenamiento": {
+    "pl": "trening",
+    "fr": "entraînement"
+   },
+   "lamenta": {
+    "pl": "żałuje",
+    "fr": "regrette"
+   },
+   "momento": {
+    "pl": "moment",
+    "fr": "moment"
+   },
+   "ni": {
+    "pl": "ani",
+    "fr": "ni"
+   },
+   "no": {
+    "pl": "nie",
+    "fr": "ne... pas"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   }
+  },
+  "fr": {
+   "car": {
+    "pl": "ponieważ",
+    "es": "porque"
+   },
+   "dans": {
+    "pl": "w",
+    "es": "en"
+   },
+   "de": {
+    "pl": "przyimek de",
+    "es": "de"
+   },
+   "dur": {
+    "pl": "trudny",
+    "es": "duro"
+   },
+   "entraînement": {
+    "pl": "trening",
+    "es": "entrenamiento"
+   },
+   "il": {
+    "pl": "on",
+    "es": "él"
+   },
+   "les": {
+    "pl": "rodzajnik liczby mnogiej",
+    "es": "artículo plural"
+   },
+   "mains": {
+    "pl": "ręce",
+    "es": "manos"
+   },
+   "moment": {
+    "pl": "moment",
+    "es": "momento"
+   },
+   "ne": {
+    "pl": "nie (część przeczenia)",
+    "es": "no (parte de la negación)"
+   },
+   "on": {
+    "pl": "się (zaimek bezosobowy)",
+    "es": "se (pronombre impersonal)"
+   },
+   "pas": {
+    "pl": "nie",
+    "es": "no"
+   },
+   "poches": {
+    "pl": "kieszenie",
+    "es": "bolsillos"
+   },
+   "refait": {
+    "pl": "refait – robi od nowa (refaire sa vie)",
+    "es": "refait – rehace (refaire sa vie – rehacer su vida)"
+   },
+   "regrette": {
+    "pl": "żałuje",
+    "es": "lamenta"
+   },
+   "rien": {
+    "pl": "nic",
+    "es": "nada"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "seul": {
+    "pl": "sam",
+    "es": "solo"
+   },
+   "son": {
+    "pl": "jego",
+    "es": "su"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   },
+   "vie": {
+    "pl": "życie",
+    "es": "vida"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -405,7 +623,19 @@
    "is going to regret": "en/tts/9d8e0f371e7e.m4a",
    "will regret": "en/tts/1252a7f283c8.m4a",
    "would regret": "en/tts/d4396a3ea011.m4a",
-   "would have regretted": "en/tts/9462a89bd739.m4a"
+   "would have regretted": "en/tts/9462a89bd739.m4a",
+   "If she had stopped after that first lesson, she would have regretted it.": "en/tts/6581a82af20b.m4a",
+   "stopped": "en/tts/4ac446d98547.m4a",
+   "after": "en/tts/fbb2706dcb83.m4a",
+   "first": "en/tts/4843d44bace4.m4a",
+   "had": "en/tts/64ba5c14cc44.m4a",
+   "have": "en/tts/d34534463957.m4a",
+   "if": "en/tts/86b4d5c5df21.m4a",
+   "it": "en/tts/841fa5675358.m4a",
+   "lesson": "en/tts/67026d91d9c9.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "would": "en/tts/006058baabf0.m4a"
   },
   "es": {
    "lamentar": "es/tts/ad002d3d743e.m4a",
@@ -467,7 +697,16 @@
    "lamentáramos": "es/tts/bc181a45c2e8.m4a",
    "lamentarais": "es/tts/2b459e92606d.m4a",
    "lamentaran": "es/tts/979a28055aa2.m4a",
-   "lamentaba": "es/tts/ea71366b223e.m4a"
+   "No lamenta ni un momento de su duro entrenamiento.": "es/tts/88e2ef8a081f.m4a",
+   "ni": "es/tts/38c75eeb8c2d.m4a",
+   "lamentaba": "es/tts/ea71366b223e.m4a",
+   "de": "es/tts/4b1fc4397795.m4a",
+   "duro": "es/tts/9737221b2b99.m4a",
+   "entrenamiento": "es/tts/a7798bd0278a.m4a",
+   "momento": "es/tts/155c0641885a.m4a",
+   "no": "es/tts/69d6c411f209.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "un": "es/tts/fc4940493590.m4a"
   },
   "fr": {
    "regretter": "fr/tts/af5dd8f870e2.m4a",
@@ -530,8 +769,30 @@
    "ayons regretté": "fr/tts/13ed8a1fd2ba.m4a",
    "ayez regretté": "fr/tts/51d5f500da37.m4a",
    "aient regretté": "fr/tts/57a3f533b144.m4a",
+   "Il ne regrette pas un seul moment de son dur entraînement.": "fr/tts/62294010afe2.m4a",
+   "Il ne regrette rien, car on ne refait pas sa vie les mains dans les poches.": "fr/tts/1499172f16cf.m4a",
+   "dur": "fr/tts/dec0a53b953a.m4a",
+   "poches": "fr/tts/6ef047ed9f0e.m4a",
+   "refait": "fr/tts/36f4fa24a028.m4a",
    "regrettait": "fr/tts/753b2bcbb1e3.m4a",
-   "regrette": "fr/tts/82f3ff0c0cc0.m4a"
+   "regrette": "fr/tts/82f3ff0c0cc0.m4a",
+   "car": "fr/tts/f54f191431f7.m4a",
+   "dans": "fr/tts/70a3aa290ecf.m4a",
+   "de": "fr/tts/e4b46a921632.m4a",
+   "entraînement": "fr/tts/df3f0ea3cf4a.m4a",
+   "il": "fr/tts/263db663dbef.m4a",
+   "les": "fr/tts/fec05e027d1c.m4a",
+   "mains": "fr/tts/9e49c7295540.m4a",
+   "moment": "fr/tts/557e91e145d2.m4a",
+   "ne": "fr/tts/5f64c002e188.m4a",
+   "on": "fr/tts/355a4a23a93c.m4a",
+   "pas": "fr/tts/14392fbcfcc5.m4a",
+   "rien": "fr/tts/0ece4b13a350.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "seul": "fr/tts/22be92c54102.m4a",
+   "son": "fr/tts/463e51b6e257.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a",
+   "vie": "fr/tts/493cfd3cdd07.m4a"
   }
  }
 }

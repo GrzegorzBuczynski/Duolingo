@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "okradłem / okradłam (wcześniej)",
-    "okradłeś / okradłaś (wcześniej)",
-    "okradł / okradła (wcześniej)",
-    "okradliśmy / okradłyśmy (wcześniej)",
-    "okradliście / okradłyście (wcześniej)",
-    "okradli / okradły (wcześniej)"
+    "okradłem / okradłam",
+    "okradłeś / okradłaś",
+    "okradł / okradła",
+    "okradliśmy / okradłyśmy",
+    "okradliście / okradłyście",
+    "okradli / okradły"
    ],
    "LIT": [
     "okradłem / okradłam",
@@ -42,12 +42,12 @@
     "okradli / okradły"
    ],
    "PERF": [
-    "okradłem / okradłam (już)",
-    "okradłeś / okradłaś (już)",
-    "okradł / okradła (już)",
-    "okradliśmy / okradłyśmy (już)",
-    "okradliście / okradłyście (już)",
-    "okradli / okradły (już)"
+    "okradłem / okradłam",
+    "okradłeś / okradłaś",
+    "okradł / okradła",
+    "okradliśmy / okradłyśmy",
+    "okradliście / okradłyście",
+    "okradli / okradły"
    ],
    "PRES": [
     "okradam",
@@ -58,20 +58,20 @@
     "okradają"
    ],
    "CONT": [
-    "okradam (teraz)",
-    "okradasz (teraz)",
-    "okrada (teraz)",
-    "okradamy (teraz)",
-    "okradacie (teraz)",
-    "okradają (teraz)"
+    "okradam",
+    "okradasz",
+    "okrada",
+    "okradamy",
+    "okradacie",
+    "okradają"
    ],
    "NEAR": [
-    "okradnę (zaraz)",
-    "okradniesz (zaraz)",
-    "okradnie (zaraz)",
-    "okradniemy (zaraz)",
-    "okradniecie (zaraz)",
-    "okradną (zaraz)"
+    "okradnę",
+    "okradniesz",
+    "okradnie",
+    "okradniemy",
+    "okradniecie",
+    "okradną"
    ],
    "FUT": [
     "okradnę",
@@ -90,12 +90,12 @@
     "okradliby / okradłyby"
    ],
    "COND2": [
-    "okradłbym / okradłabym (wtedy)",
-    "okradłbyś / okradłabyś (wtedy)",
-    "okradłby / okradłaby (wtedy)",
-    "okradlibyśmy / okradłybyśmy (wtedy)",
-    "okradlibyście / okradłybyście (wtedy)",
-    "okradliby / okradłyby (wtedy)"
+    "okradłbym / okradłabym",
+    "okradłbyś / okradłabyś",
+    "okradłby / okradłaby",
+    "okradlibyśmy / okradłybyśmy",
+    "okradlibyście / okradłybyście",
+    "okradliby / okradłyby"
    ],
    "SUBJ": [
     "żebym okradł / okradła",
@@ -106,12 +106,12 @@
     "żeby okradli / okradły"
    ],
    "SUBJ2": [
-    "żebym okradł / okradła (wtedy)",
-    "żebyś okradł / okradła (wtedy)",
-    "żeby okradł / okradła (wtedy)",
-    "żebyśmy okradli / okradły (wtedy)",
-    "żebyście okradli / okradły (wtedy)",
-    "żeby okradli / okradły (wtedy)"
+    "żebym okradł / okradła",
+    "żebyś okradł / okradła",
+    "żeby okradł / okradła",
+    "żebyśmy okradli / okradły",
+    "żebyście okradli / okradły",
+    "żeby okradli / okradły"
    ]
   },
   "en": {
@@ -410,8 +410,63 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {
+   "IMPF": [
+    {
+     "en": "She thought that somebody was robbing her family.",
+     "pl": "Pomyślała, że ktoś okrada jej rodzinę.",
+     "es": "Pensó que alguien estaba robando a su familia.",
+     "fr": "Elle a pensé que quelqu'un volait sa famille."
+    }
+   ]
+  },
+  "es": {},
+  "fr": {}
+ },
  "glossary": {
-  "en": {},
+  "en": {
+   "family": {
+    "pl": "rodzina",
+    "es": "familia",
+    "fr": "famille"
+   },
+   "her": {
+    "pl": "jej",
+    "es": "su",
+    "fr": "son, sa, ses"
+   },
+   "robbing": {
+    "pl": "okradał (rob – okradać)",
+    "es": "rob – robar / estar robando",
+    "fr": "rob – voler / cambrioler"
+   },
+   "she": {
+    "pl": "ona",
+    "es": "ella",
+    "fr": "elle"
+   },
+   "somebody": {
+    "pl": "ktoś",
+    "es": "alguien",
+    "fr": "quelqu'un"
+   },
+   "that": {
+    "pl": "że",
+    "es": "que",
+    "fr": "que"
+   },
+   "thought": {
+    "pl": "pomyślał",
+    "es": "pensó",
+    "fr": "pensait"
+   },
+   "was": {
+    "pl": "był",
+    "es": "era",
+    "fr": "était"
+   }
+  },
   "es": {},
   "fr": {}
  },
@@ -434,7 +489,16 @@
    "were robbing": "en/tts/192cac65db97.m4a",
    "am robbing": "en/tts/8fe8b7abce28.m4a",
    "are robbing": "en/tts/37e27d6c4d26.m4a",
-   "is robbing": "en/tts/0d42028a2818.m4a"
+   "is robbing": "en/tts/0d42028a2818.m4a",
+   "She thought that somebody was robbing her family.": "en/tts/286c865201fe.m4a",
+   "family": "en/tts/12c072c2c9a5.m4a",
+   "her": "en/tts/02a7eba1daa9.m4a",
+   "robbing": "en/tts/b801b712c6a0.m4a",
+   "she": "en/tts/ba88166c0592.m4a",
+   "somebody": "en/tts/10aab2f8ed1d.m4a",
+   "that": "en/tts/301dc2bd7fec.m4a",
+   "thought": "en/tts/2362c31f75a9.m4a",
+   "was": "en/tts/558a123d259a.m4a"
   },
   "es": {
    "robar": "es/tts/9768eb7fe35e.m4a",

@@ -10,12 +10,12 @@
  "forms": {
   "pl": {
    "PQP": [
-    "uwolniłem / uwolniłam (wcześniej)",
-    "uwolniłeś / uwolniłaś (wcześniej)",
-    "uwolnił / uwolniła (wcześniej)",
-    "uwolniliśmy / uwolniłyśmy (wcześniej)",
-    "uwolniliście / uwolniłyście (wcześniej)",
-    "uwolnili / uwolniły (wcześniej)"
+    "uwolniłem / uwolniłam",
+    "uwolniłeś / uwolniłaś",
+    "uwolnił / uwolniła",
+    "uwolniliśmy / uwolniłyśmy",
+    "uwolniliście / uwolniłyście",
+    "uwolnili / uwolniły"
    ],
    "LIT": [
     "uwolniłem / uwolniłam",
@@ -42,12 +42,12 @@
     "uwolnili / uwolniły"
    ],
    "PERF": [
-    "uwolniłem / uwolniłam (już)",
-    "uwolniłeś / uwolniłaś (już)",
-    "uwolnił / uwolniła (już)",
-    "uwolniliśmy / uwolniłyśmy (już)",
-    "uwolniliście / uwolniłyście (już)",
-    "uwolnili / uwolniły (już)"
+    "uwolniłem / uwolniłam",
+    "uwolniłeś / uwolniłaś",
+    "uwolnił / uwolniła",
+    "uwolniliśmy / uwolniłyśmy",
+    "uwolniliście / uwolniłyście",
+    "uwolnili / uwolniły"
    ],
    "PRES": [
     "uwalniam",
@@ -58,20 +58,20 @@
     "uwalniają"
    ],
    "CONT": [
-    "uwalniam (teraz)",
-    "uwalniasz (teraz)",
-    "uwalnia (teraz)",
-    "uwalniamy (teraz)",
-    "uwalniacie (teraz)",
-    "uwalniają (teraz)"
+    "uwalniam",
+    "uwalniasz",
+    "uwalnia",
+    "uwalniamy",
+    "uwalniacie",
+    "uwalniają"
    ],
    "NEAR": [
-    "uwolnię (zaraz)",
-    "uwolnisz (zaraz)",
-    "uwolni (zaraz)",
-    "uwolnimy (zaraz)",
-    "uwolnicie (zaraz)",
-    "uwolnią (zaraz)"
+    "uwolnię",
+    "uwolnisz",
+    "uwolni",
+    "uwolnimy",
+    "uwolnicie",
+    "uwolnią"
    ],
    "FUT": [
     "uwolnię",
@@ -90,12 +90,12 @@
     "uwolniliby / uwolniłyby"
    ],
    "COND2": [
-    "uwolniłbym / uwolniłabym (wtedy)",
-    "uwolniłbyś / uwolniłabyś (wtedy)",
-    "uwolniłby / uwolniłaby (wtedy)",
-    "uwolnilibyśmy / uwolniłybyśmy (wtedy)",
-    "uwolnilibyście / uwolniłybyście (wtedy)",
-    "uwolniliby / uwolniłyby (wtedy)"
+    "uwolniłbym / uwolniłabym",
+    "uwolniłbyś / uwolniłabyś",
+    "uwolniłby / uwolniłaby",
+    "uwolnilibyśmy / uwolniłybyśmy",
+    "uwolnilibyście / uwolniłybyście",
+    "uwolniliby / uwolniłyby"
    ],
    "SUBJ": [
     "żebym uwolnił / uwolniła",
@@ -106,12 +106,12 @@
     "żeby uwolnili / uwolniły"
    ],
    "SUBJ2": [
-    "żebym uwolnił / uwolniła (wtedy)",
-    "żebyś uwolnił / uwolniła (wtedy)",
-    "żeby uwolnił / uwolniła (wtedy)",
-    "żebyśmy uwolnili / uwolniły (wtedy)",
-    "żebyście uwolnili / uwolniły (wtedy)",
-    "żeby uwolnili / uwolniły (wtedy)"
+    "żebym uwolnił / uwolniła",
+    "żebyś uwolnił / uwolniła",
+    "żeby uwolnił / uwolniła",
+    "żebyśmy uwolnili / uwolniły",
+    "żebyście uwolnili / uwolniły",
+    "żeby uwolnili / uwolniły"
    ]
   },
   "en": {
@@ -410,10 +410,219 @@
   }
  },
  "examples": {},
+ "more": {
+  "en": {},
+  "es": {
+   "PAST": [
+    {
+     "es": "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida.",
+     "pl": "Daniel uwolnił ją bardzo ostrożnie, a koza spojrzała na niego z wdzięcznością.",
+     "fr": "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude."
+    }
+   ],
+   "PRES": [
+    {
+     "es": "En el escenario, la música tiene un efecto mágico y libera su danza.",
+     "pl": "Na scenie muzyka ma magiczny efekt i uwalnia jego taniec.",
+     "fr": "Sur scène, la musique a un effet magique et libère sa danse."
+    }
+   ]
+  },
+  "fr": {
+   "LIT": [
+    {
+     "fr": "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude.",
+     "pl": "Daniel uwolnił ją bardzo ostrożnie, a koza spojrzała na niego z wdzięcznością.",
+     "es": "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida."
+    }
+   ],
+   "PRES": [
+    {
+     "fr": "Sur scène, la musique a un effet magique et libère sa danse.",
+     "pl": "Na scenie muzyka ma magiczny efekt i uwalnia jego taniec.",
+     "es": "En el escenario, la música tiene un efecto mágico y libera su danza."
+    }
+   ]
+  }
+ },
  "glossary": {
   "en": {},
-  "es": {},
-  "fr": {}
+  "es": {
+   "agradecida": {
+    "pl": "wdzięczna",
+    "fr": "reconnaissante"
+   },
+   "cabra": {
+    "pl": "kozica",
+    "fr": "chèvre"
+   },
+   "con": {
+    "pl": "z",
+    "fr": "avec"
+   },
+   "cuidado": {
+    "pl": "ostrożnością",
+    "fr": "soin"
+   },
+   "daniel": {
+    "pl": "Daniel (imię)",
+    "fr": "Daniel (prénom)"
+   },
+   "danza": {
+    "pl": "taniec",
+    "fr": "danse"
+   },
+   "efecto": {
+    "pl": "efekt",
+    "fr": "effet"
+   },
+   "el": {
+    "pl": "rodzajnik męski",
+    "fr": "article masculin"
+   },
+   "en": {
+    "pl": "w",
+    "fr": "dans"
+   },
+   "escenario": {
+    "pl": "scena",
+    "fr": "scène"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "fr": "article féminin"
+   },
+   "libera": {
+    "pl": "uwalnia",
+    "fr": "libère"
+   },
+   "liberó": {
+    "pl": "uwolnił",
+    "fr": "a libéré"
+   },
+   "lo": {
+    "pl": "go",
+    "fr": "le (pronom)"
+   },
+   "miró": {
+    "pl": "spojrzał",
+    "fr": "regarda"
+   },
+   "mucho": {
+    "pl": "dużo",
+    "fr": "beaucoup"
+   },
+   "mágico": {
+    "pl": "magiczny",
+    "fr": "magique"
+   },
+   "música": {
+    "pl": "muzyka",
+    "fr": "musique"
+   },
+   "su": {
+    "pl": "jego",
+    "fr": "son, sa"
+   },
+   "tiene": {
+    "pl": "ma",
+    "fr": "a"
+   },
+   "un": {
+    "pl": "jeden",
+    "fr": "un"
+   },
+   "y": {
+    "pl": "i",
+    "fr": "et"
+   }
+  },
+  "fr": {
+   "a": {
+    "pl": "ma",
+    "es": "tiene"
+   },
+   "avec": {
+    "pl": "z",
+    "es": "con"
+   },
+   "chèvre": {
+    "pl": "kozica",
+    "es": "cabra"
+   },
+   "daniel": {
+    "pl": "Daniel (imię)",
+    "es": "Daniel (nombre)"
+   },
+   "danse": {
+    "pl": "taniec",
+    "es": "baile"
+   },
+   "effet": {
+    "pl": "efekt",
+    "es": "efecto"
+   },
+   "et": {
+    "pl": "i",
+    "es": "y"
+   },
+   "gratitude": {
+    "pl": "wdzięczność",
+    "es": "gratitud"
+   },
+   "la": {
+    "pl": "rodzajnik żeński",
+    "es": "artículo femenino"
+   },
+   "le": {
+    "pl": "rodzajnik określony",
+    "es": "artículo determinado"
+   },
+   "libère": {
+    "pl": "uwalnia",
+    "es": "libera"
+   },
+   "libéra": {
+    "pl": "uwolnił",
+    "es": "liberó"
+   },
+   "magique": {
+    "pl": "magiczny",
+    "es": "mágico"
+   },
+   "musique": {
+    "pl": "muzyka",
+    "es": "música"
+   },
+   "regarda": {
+    "pl": "spojrzał",
+    "es": "miró"
+   },
+   "sa": {
+    "pl": "swoją",
+    "es": "su"
+   },
+   "scène": {
+    "pl": "scena",
+    "es": "escenario"
+   },
+   "soigneusement": {
+    "pl": "starannie",
+    "es": "cuidadosamente"
+   },
+   "sur": {
+    "pl": "na",
+    "es": "sobre"
+   },
+   "très": {
+    "pl": "bardzo",
+    "es": "muy"
+   },
+   "un": {
+    "pl": "rodzajnik nieokreślony",
+    "es": "artículo indefinido"
+   }
+  }
  },
  "audio": {
   "en": {
@@ -423,7 +632,6 @@
    "have released": "en/tts/a735d48b44b0.m4a",
    "has released": "en/tts/517097818ef0.m4a",
    "release": "en/tts/2c2615a5625a.m4a",
-   "releases": "en/tts/f3bc4fbde5ea.m4a",
    "am going to release": "en/tts/aa953c43a7ec.m4a",
    "are going to release": "en/tts/550063e06380.m4a",
    "is going to release": "en/tts/f82f5214cdeb.m4a",
@@ -434,7 +642,8 @@
    "were releasing": "en/tts/49d480f1d7f0.m4a",
    "am releasing": "en/tts/b9e55f5e7b05.m4a",
    "are releasing": "en/tts/e9e994c7bcac.m4a",
-   "is releasing": "en/tts/feb61ad51c7f.m4a"
+   "is releasing": "en/tts/feb61ad51c7f.m4a",
+   "releases": "en/tts/f3bc4fbde5ea.m4a"
   },
   "es": {
    "liberar": "es/tts/503db132a482.m4a",
@@ -450,7 +659,6 @@
    "liberaban": "es/tts/38c780ff9088.m4a",
    "liberé": "es/tts/498cae843292.m4a",
    "liberaste": "es/tts/e0cfe8eabc85.m4a",
-   "liberó": "es/tts/c654b98adc0d.m4a",
    "liberamos": "es/tts/64f7b7574d9c.m4a",
    "liberasteis": "es/tts/514d55b7019b.m4a",
    "liberaron": "es/tts/8a1e9a6857df.m4a",
@@ -502,7 +710,30 @@
    "liberaras": "es/tts/e9e39b8e8591.m4a",
    "liberáramos": "es/tts/3a4004c6039e.m4a",
    "liberarais": "es/tts/6c11927dcddb.m4a",
-   "liberaran": "es/tts/874327761afd.m4a"
+   "liberaran": "es/tts/874327761afd.m4a",
+   "En el escenario, la música tiene un efecto mágico y libera su danza.": "es/tts/208f46d2d5d4.m4a",
+   "danza": "es/tts/92be418582e6.m4a",
+   "efecto": "es/tts/ae3198c93459.m4a",
+   "mágico": "es/tts/7a7053808f28.m4a",
+   "liberó": "es/tts/c654b98adc0d.m4a",
+   "Daniel la liberó con mucho cuidado y la cabra lo miró agradecida.": "es/tts/86c4300bdd24.m4a",
+   "agradecida": "es/tts/4bb1a3710162.m4a",
+   "cabra": "es/tts/d5a12c60c759.m4a",
+   "con": "es/tts/8b696e4cdcf8.m4a",
+   "cuidado": "es/tts/d9e52b102a5f.m4a",
+   "daniel": "es/tts/cc765c514252.m4a",
+   "el": "es/tts/fda9ff138810.m4a",
+   "en": "es/tts/d1aea7899263.m4a",
+   "escenario": "es/tts/01baa63993e3.m4a",
+   "la": "es/tts/9416d4f35ecb.m4a",
+   "lo": "es/tts/a03885567316.m4a",
+   "miró": "es/tts/83f674be7321.m4a",
+   "mucho": "es/tts/196202287aeb.m4a",
+   "música": "es/tts/1784777ebaae.m4a",
+   "su": "es/tts/c619ffd5590a.m4a",
+   "tiene": "es/tts/82bccfd74f2c.m4a",
+   "un": "es/tts/fc4940493590.m4a",
+   "y": "es/tts/a9fe4378ffb7.m4a"
   },
   "fr": {
    "libérer": "fr/tts/5e912f91950c.m4a",
@@ -513,7 +744,6 @@
    "avaient libéré": "fr/tts/cfcd095711cd.m4a",
    "libérai": "fr/tts/940622806e5a.m4a",
    "libéras": "fr/tts/739b7ecdc14a.m4a",
-   "libéra": "fr/tts/fccf3436fcff.m4a",
    "libérâmes": "fr/tts/9dbcc2271b7c.m4a",
    "libérâtes": "fr/tts/f80e1edf676e.m4a",
    "libérèrent": "fr/tts/b27cbf54a256.m4a",
@@ -566,7 +796,29 @@
    "ait libéré": "fr/tts/f315fb274d2c.m4a",
    "ayons libéré": "fr/tts/c57d95d66491.m4a",
    "ayez libéré": "fr/tts/13c641aec1f7.m4a",
-   "aient libéré": "fr/tts/d60827d166e6.m4a"
+   "aient libéré": "fr/tts/d60827d166e6.m4a",
+   "Sur scène, la musique a un effet magique et libère sa danse.": "fr/tts/052f1ae90d45.m4a",
+   "effet": "fr/tts/ebba5a4a975b.m4a",
+   "magique": "fr/tts/9fafa1e432ca.m4a",
+   "libéra": "fr/tts/fccf3436fcff.m4a",
+   "Daniel la libéra très soigneusement et la chèvre le regarda avec gratitude.": "fr/tts/ad1915f86a4c.m4a",
+   "a": "fr/tts/4cc0fd477577.m4a",
+   "avec": "fr/tts/515061469b8c.m4a",
+   "chèvre": "fr/tts/e6bdeed10d0b.m4a",
+   "daniel": "fr/tts/e887bc90d862.m4a",
+   "danse": "fr/tts/0c30b15e80b9.m4a",
+   "et": "fr/tts/19e1998255b8.m4a",
+   "gratitude": "fr/tts/904851f2b41a.m4a",
+   "la": "fr/tts/b3e7a576a576.m4a",
+   "le": "fr/tts/3fe828f0ef39.m4a",
+   "musique": "fr/tts/a6b5e17a6ded.m4a",
+   "regarda": "fr/tts/d31dbb47b514.m4a",
+   "sa": "fr/tts/fabfceb01b1c.m4a",
+   "scène": "fr/tts/d9669a4a8f2f.m4a",
+   "soigneusement": "fr/tts/d77b276bbf95.m4a",
+   "sur": "fr/tts/360ecc69052a.m4a",
+   "très": "fr/tts/4adcbd03ebae.m4a",
+   "un": "fr/tts/2d524cbc5554.m4a"
   }
  }
 }
