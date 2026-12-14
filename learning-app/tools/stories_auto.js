@@ -15,18 +15,15 @@
  * Polecenia dla modelu: tools/story-words/polecenia/*.txt. Model odpowiada {"NIEMOZLIWE": "powod"}, gdy z puli nie da sie
  * ulozyc historii - program losuje wtedy inna pule (najwyzej ATTEMPTS prob). Surowe odpowiedzi: tmp/zlecenia/auto/.
  */
-const fs = require('fs')
 const path = require('path')
-const { spawnSync } = require('child_process')
+const { createSender, parseAnswer } = require('./delegate')
 const { wordKey, words } = require('./tts')
 const { importStories } = require('./stories_import')
 const { importTranslated, loadStories } = require('./stories_translate')
 const W = require('./story_words')
 
-const ROOT = path.join(__dirname, '..', '..')
 const WORK_DIR = 'tmp/zlecenia/auto' // wzgledem ROOT, poza gitem
 const PROMPTS = path.join(__dirname, 'story-words', 'polecenia')
-const PYTHON = process.env.PYTHON || 'python'
 // Pelne "myslenie" modelu: przy low opowiesci byly niespojne i z bledami jezyka (decyzja wlasciciela: nie oszczedzac)
 const REASONING = 'high'
 const PORTION = 3 // opowiesci na poziom w jednej fali (po jednej w kazdym jezyku oryginalu); potem zliczanie slow i nowe losowanie
@@ -48,38 +45,9 @@ const GENRES = ['humor', 'zagadka', 'przygoda', 'rodzina', 'praca', 'podróż', 
 const LETTERS = 'ABCDEFGHIJKLMNOPRSTVZ'
 
 const pick = (list) => list[Math.floor(Math.random() * list.length)]
-const prompt = (name) => fs.readFileSync(path.join(PROMPTS, `${name}.txt`), 'utf8')
-const usage = { calls: 0, tokensIn: 0, tokensOut: 0, cost: 0 }
-let parallel = 8
+const { send, usage, options, summary } = createSender({ workDir: WORK_DIR, prompts: PROMPTS, reasoning: REASONING })
 
 const chunks = (list) => Array.from({ length: Math.ceil(list.length / BATCH) }, (_, i) => list.slice(i * BATCH, (i + 1) * BATCH))
-
-/** Wysyla zlecenia [{ name, task }] rownolegle; zwraca Map name -> odpowiedz (bez nieudanych). */
-function send(kind, jobs) {
-  if (!jobs.length) return new Map()
-  const outDir = `${WORK_DIR}/${kind}`
-  fs.mkdirSync(path.join(ROOT, outDir), { recursive: true })
-  const jobsFile = path.join(ROOT, outDir, `jobs-${process.pid}.json`)
-  const system = prompt(kind)
-  fs.writeFileSync(jobsFile, JSON.stringify({ outDir, parallel, reasoning: REASONING, jobs: jobs.map((j) => ({ ...j, system })) }), 'utf8')
-  const res = spawnSync(PYTHON, [path.join(__dirname, 'delegate_batch.py'), jobsFile], { cwd: ROOT, encoding: 'utf8', env: { ...process.env, PYTHONIOENCODING: 'utf-8' } })
-  fs.rmSync(jobsFile, { force: true })
-  if (res.status !== 0) throw new Error('delegate_batch: ' + (res.stderr || res.stdout).trim().slice(-500))
-  const report = JSON.parse(res.stdout.trim().split('\n').pop())
-  for (const k of Object.keys(usage)) usage[k] += report[k]
-  for (const [name, why] of Object.entries(report.failed)) console.log(`  [${kind}] ${name}: ${why}`)
-  return new Map(report.ok.map((name) => [name, fs.readFileSync(path.join(ROOT, outDir, `${name}.txt`), 'utf8')]))
-}
-
-/** Odpowiedz modelu (blok json) -> obiekt; null, gdy to nie jest poprawny JSON. */
-function parseAnswer(text) {
-  try {
-    const data = JSON.parse(text.trim().replace(/^`{3}\w*\s*/, '').replace(/\s*`{3}$/, ''))
-    return data && typeof data === 'object' ? data : null
-  } catch (e) {
-    return null
-  }
-}
 
 /** Slowniczek z kluczami jak w aplikacji (wordKey), bez pustych hasel. */
 function cleanGlossary(glossary) {
@@ -351,7 +319,7 @@ function main() {
     const p = args.indexOf(name)
     return p >= 0 ? Number(args.splice(p, 2)[1]) || fallback : fallback
   }
-  parallel = option('--rownolegle', parallel)
+  options.parallel = option('--rownolegle', options.parallel)
   const goal = option('--cel', 1)
   const [cmd, level, count] = args
   const levels = level === 'all' ? Object.keys(W.PLAN) : [level]
@@ -366,7 +334,7 @@ function main() {
   }
   quiet(W.cmdList)
   W.cmdStatus()
-  console.log(`delegate: wywolan ${usage.calls}, tokeny ${usage.tokensIn} wej. / ${usage.tokensOut} wyj., koszt $${usage.cost.toFixed(4)}, czas ${Math.round((Date.now() - started) / 60000)} min`)
+  console.log(`${summary()}, czas ${Math.round((Date.now() - started) / 60000)} min`)
 }
 
 module.exports = { finish, usage }

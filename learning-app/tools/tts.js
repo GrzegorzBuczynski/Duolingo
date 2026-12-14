@@ -13,6 +13,7 @@
  *   node tools/tts.js sentences [--force]      - nagrania zdan lekcji sciezki (content/sentences, EN/ES/FR)
  *   node tools/tts.js lessons <kurs> [--force] - nagrania obcych slow lekcji z plikow (content/<kurs>/lesson-audio.json)
  *   node tools/tts.js words [--force]          - pojedyncze slowa zdan (kafelki): content/words/<jezyk>.json
+ *   node tools/tts.js verbs [jezyk]            - formy, przyklady i slowa czasownikow (content/verbs/items)
  * Kopie nagran trafiaja tez do data/<kurs>/tts/ (zrodla, poza gitem).
  */
 const fs = require('fs')
@@ -139,8 +140,60 @@ const PIPER_SHORT = { en: { tag: 'slowo1', endings: ['.', ',', '!'], lengthScale
 const shortConfig = (voice, lang, item) => (
   voice.startsWith(PIPER_PREFIX) && !/[.!?…]$/.test(item.text) ? PIPER_SHORT[lang] : null
 )
-const piperJob = (voice, lang, item) => {
+
+// Poprawki zgloszonej wymowy: tts-poprawki.json { "en|she": numer ustawienia } (dopisuje tools/reports.js audio).
+// Kolejne ustawienia glosu do wyprobowania; numer wchodzi do nazwy pliku.
+const FIXES_FILE = path.join(__dirname, 'tts-poprawki.json')
+const FIX_SETTINGS = [
+  { endings: ['.', ',', '!'], lengthScale: 1.2, noiseScale: 0.1, noiseW: 0 },
+  { endings: [',', '.'], lengthScale: 1.1, noiseScale: 0.5, noiseW: 0.3 },
+  { endings: ['!', '.'], lengthScale: 1.0, noiseScale: 0.667, noiseW: 0.8 },
+  { endings: ['...', '.'], lengthScale: 1.3, noiseScale: 0.3, noiseW: 0.2 },
+]
+let fixes = null
+const fixNumber = (lang, text) => {
+  fixes = fixes ?? JSON.parse(fs.readFileSync(FIXES_FILE, 'utf8'))
+  return fixes[`${lang}|${text}`] ?? 0
+}
+
+/** Nazwa pliku nagrania: skrot glosu, tempa, tekstu i ustawien. */
+function audioName(voice, lang, item, variant = fixNumber(lang, item.text)) {
   const short = shortConfig(voice, lang, item)
+  const fix = voice.startsWith(PIPER_PREFIX) ? variant : 0
+  return crypto.createHash('sha1').update(`${voice}${short ? `#${short.tag}` : ''}${fix ? `#poprawka${fix}` : ''}|${item.rate}|${item.text}`).digest('hex').slice(0, 12) + '.m4a'
+}
+
+/**
+ * Tekst, tempo i obecny plik (rel) nagrania o podanej nazwie, szukane wsrod podanych tekstow; null, gdy zaden nie pasuje.
+ * Nazwa moze byc sprzed poprawek - zgloszenie pamieta plik, ktory uzytkownik slyszal.
+ */
+function identify(lang, name, texts) {
+  const voice = voiceFor(lang)
+  for (const text of texts.filter(Boolean)) {
+    for (const rate of [RATE_NORMAL, RATE_SLOW]) {
+      for (let variant = fixNumber(lang, text); variant >= 0; variant--) {
+        if (audioName(voice, lang, { text, rate }, variant) === name) return { text, rate, rel: `${lang}/tts/${audioName(voice, lang, { text, rate })}` }
+      }
+    }
+  }
+  return null
+}
+
+/** Nagrywa tekst kolejnym ustawieniem i zapamietuje je; { rel, variant } albo null, gdy ustawienia sie skonczyly. */
+function recordAgain({ lang, text, rate }) {
+  const variant = fixNumber(lang, text) + 1
+  if (variant > FIX_SETTINGS.length) return null
+  fixes[`${lang}|${text}`] = variant
+  let rel = null
+  synthesize([{ text, rate, set: (p) => { rel = p } }], voiceFor(lang), lang, false, null)
+  fs.writeFileSync(FIXES_FILE, JSON.stringify(Object.fromEntries(Object.entries(fixes).sort()), null, 1) + '\n', 'utf8')
+  return { rel, variant }
+}
+
+const piperJob = (voice, lang, item) => {
+  const setting = FIX_SETTINGS[fixNumber(lang, item.text) - 1]
+  const fix = setting && /[.!?…]$/.test(item.text) ? { ...setting, endings: [''] } : setting // zdanie ma juz znak konca
+  const short = fix ?? shortConfig(voice, lang, item)
   const job = { text: item.text, model: piperModel(voice), lengthScale: PIPER_LENGTH[item.rate] ?? 1.0, out: item.wav }
   return short ? { ...job, endings: short.endings, lengthScale: job.lengthScale * short.lengthScale, noiseScale: short.noiseScale, noiseW: short.noiseW } : job
 }
@@ -189,8 +242,7 @@ function synthesize(items, voice, lang, force, archiveDir) {
   const queued = new Set()
   let cached = 0
   for (const item of items) {
-    const short = shortConfig(voice, lang, item)
-    item.name = crypto.createHash('sha1').update(`${voice}${short ? `#${short.tag}` : ''}|${item.rate}|${item.text}`).digest('hex').slice(0, 12) + '.m4a'
+    item.name = audioName(voice, lang, item)
     item.rel = `${lang}/tts/${item.name}`
     item.abs = path.join(MEDIA_DIR, lang, 'tts', item.name)
     if (queued.has(item.name)) {
@@ -426,6 +478,26 @@ function cmdWords(force) {
   }
 }
 
+/** Nagrania trybu Czasowniki: wszystkie teksty pliku czasownika (tools/verbs/zbuduj.js); mapa tekst -> plik w polu audio. */
+function cmdVerbs(only) {
+  const { builtItems, writeJson } = require('./verbs/zbuduj')
+  const items = builtItems()
+  for (const lang of SENTENCE_LANGS.filter((l) => !only || l === only)) {
+    const voice = voiceFor(lang)
+    if (!voice) {
+      console.log(`${NO_VOICE(lang)} - czasowniki bez nagran`)
+      continue
+    }
+    const jobs = items.filter((it) => it.texts[lang]).flatMap(({ item, texts }) => {
+      item.audio[lang] = {}
+      return [...texts[lang]].map(([key, text]) => ({ text, rate: RATE_NORMAL, set: (p) => { item.audio[lang][key] = p } }))
+    })
+    const r = synthesize(jobs, voice, lang, false, null)
+    console.log(`czasowniki ${lang}: nowe ${r.created}, z pamieci ${r.cached}`)
+    if (!only) items.forEach(({ file, item }) => writeJson(file, item)) // z jezykiem: tylko nagrania (kilka procesow naraz)
+  }
+}
+
 function main() {
   const [cmd, ...rest] = process.argv.slice(2)
   const force = rest.includes('--force')
@@ -440,15 +512,16 @@ function main() {
   else if (cmd === 'stories') cmdStories(kurs, force)
   else if (cmd === 'lessons') cmdLessons(kurs, force)
   else if (cmd === 'words') cmdWords(force)
+  else if (cmd === 'verbs') cmdVerbs(kurs)
   else if (cmd === 'sentences') cmdSentences(force)
   else if (cmd === 'cards') cmdCards(kurs, force)
   else {
-    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force] | lessons <kurs> [--force] | words [--force]')
+    console.log('Uzycie: node tools/tts.js voices | check [kurs] | stories [kurs] [--force] | cards <kurs> [--force] | sentences [--force] | lessons <kurs> [--force] | words [--force] | verbs [jezyk]')
     process.exitCode = 1
   }
 }
 
-module.exports = { wordKey, words }
+module.exports = { identify, recordAgain, speechText, wordKey, words }
 
 if (require.main === module) {
   try {

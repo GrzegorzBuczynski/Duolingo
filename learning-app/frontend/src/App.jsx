@@ -10,6 +10,8 @@ import Lesson from './pages/Lesson.jsx'
 import StoriesPage from './pages/StoriesPage.jsx'
 import StoryReader from './pages/StoryReader.jsx'
 import StoryListening from './pages/StoryListening.jsx'
+import VerbsPage from './pages/VerbsPage.jsx'
+import VerbPage from './pages/VerbPage.jsx'
 import Stats from './pages/Stats.jsx'
 import Profile from './pages/Profile.jsx'
 import Settings from './pages/Settings.jsx'
@@ -37,6 +39,8 @@ function App() {
         <Route path="/c/:courseId/stories" element={<StoriesPage />} />
         <Route path="/c/:courseId/stories/:storyId" element={<StoryReader />} />
         <Route path="/c/:courseId/stories/:storyId/listen" element={<StoryListening />} />
+        <Route path="/c/:courseId/verbs" element={<VerbsPage />} />
+        <Route path="/c/:courseId/verbs/:verbId" element={<VerbPage />} />
         <Route path="/stats" element={<Stats />} />
         <Route path="/profile" element={<Profile />} />
         <Route path="/profile/settings" element={<Settings />} />

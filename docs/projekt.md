@@ -63,7 +63,7 @@ przez nginx z cache i migracje bazy.
 
 | Pakiet | Zawartość |
 |---|---|
-| `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, kolektory, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `CourseController` |
+| `content/` | `ContentService` — katalog treści ładowany przy starcie (kursy, kolektory, talie z plików i z zestawów słownictwa, `VocabDeckBuilder`), `LessonService`, `VerbCatalog`/`VerbService` (czasowniki), `CourseController` |
 | `flashcards/` | `BoxPolicy` (reguły), `RoundPlanner` (plan przebiegu), serwisy sesji/odpowiedzi/statystyk, `FlashcardController`; encje `FlashcardState`, `DeckProgress` |
 | `progress/` | postęp lekcji (upsert w `ProgressService`) |
 | `gamification/` | pasmo nauki: `ActivityRepository` (tabela `activity_days`, wiersz na dzień), `StreakCalculator` (pasmo i zamrożenia wyliczane z dni), `StreakController` |
@@ -72,7 +72,7 @@ przez nginx z cache i migracje bazy.
 | `feedback/` | uwagi i zgłoszenia błędów: `FeedbackRepository` (tabela `feedback`, miejsce zgłoszenia jako JSON), `FeedbackService` (limity), `FeedbackController` |
 | `config/` | `TimeConfig` (zegar w strefie `app.timezone`) |
 
-Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`, V7 logowanie, V8 ustawienia, V9 zaproszenia, V10 dni aktywności, V11 uwagi i zgłoszenia),
+Schemat bazy: Flyway `resources/db/migration` (V1 baseline, V2 kursy, V3 i V4 fiszki, V5 stan kart per kurs, V6 osobne ścieżki postępu `track`, V7 logowanie, V8 ustawienia, V9 zaproszenia, V10 dni aktywności, V11 uwagi i zgłoszenia, V12 ocena zgłoszeń i zaufanie konta),
 Hibernate `validate`.
 
 ### Treść (`backend/src/main/resources/content`)
@@ -85,6 +85,7 @@ english/decks/wiecej/*.json   „… (więcej)”: angielskie słowa spoza słow
 collectors/podstawy.json …    kolektory: manifesty {title, parts: ["slownictwo_1/15", "english-wiecej-01"…]} -> talia <kurs>-<nazwa>
 es_pl/ fr_pl/ fr_es/ es_fr/   kursy słownictwa: tylko course.json (para języków + "vocab")
 <kurs>/stories/<id>.json      opowieści (zdania, tłumaczenia, słowniczek, nagrania z tools/tts.js)
+verbs/                        czasowniki: index.json (lista), tenses.json, items/<ID>.json (tools/verbs.js)
 programming/                  lekcje JS/HTML
 vocab/slownictwo_1.json       zestaw pojęć (budowany przez tools/vocab.js)
 ```
@@ -101,6 +102,8 @@ przenieść pliki do CDN bez zmian w kodzie. Szczegóły: [narzedzia/opowiesci.m
 GET    /api/courses                                → kursy (path, decks z cardCount, lang, sourceLang)
 GET    /api/courses/{c}/lessons/{l}                → pytania lekcji
 GET    /api/courses/{c}/stories/{s}                → opowieść (adresy nagrań z prefiksem media)
+GET    /api/courses/{c}/verbs                      → lista czasowników (id, level, text, translation)
+GET    /api/courses/{c}/verbs/{v}                  → odmiana w czasach z odpowiednikami, przykłady, słowniczek
 GET    /api/users/me                               → {username, lastCourseId, startedCourses}
 PUT    /api/users/me/last-course                   → zapis ostatniego kursu
 PUT    /api/users/me/password {currentPassword, newPassword} → zmiana hasła (wylogowuje inne sesje konta)
@@ -110,9 +113,9 @@ DELETE /api/invites/{id}                           → unieważnienie niewykorzy
 GET    /api/invites/settings | PUT {inviteRequired} → przełącznik „rejestracja tylko z kodem”
 GET    /api/feedback                               → własna notatka i nierozpatrzone zgłoszenia
 PUT    /api/feedback/note {text}                   → zapis notatki (pusty tekst usuwa)
-POST   /api/feedback/reports {kind, text, context} → zgłoszenie błędu (kind: ui, audio, typo, other)
+POST   /api/feedback/reports {kind, text, context, target} → zgłoszenie błędu (kind: ui, audio, typo, other)
 DELETE /api/feedback/reports/{id}                  → wycofanie własnego zgłoszenia
-GET    /api/feedback/all | PUT /all/{id}/done | DELETE /all/{id} → wszystkie zgłoszenia (tylko OWNER)
+GET    /api/feedback/all | PUT /all/{id}/done | /rejected | DELETE /all/{id} → wszystkie zgłoszenia (tylko OWNER)
 GET    /api/progress | PUT                         → postęp lekcji
 DELETE /api/progress/{courseId}                    → reset całego postępu w kursie (lekcje + fiszki/pary/wpisywanie)
 GET    /api/streak                                 → pasmo nauki, zamrożenia i bieżący tydzień

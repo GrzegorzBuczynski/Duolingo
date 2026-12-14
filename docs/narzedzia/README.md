@@ -18,6 +18,8 @@ node tools/<narzędzie>.js <komenda> [argumenty]
 | `tools/levels.js` | `fill` / `check` — poziomy CEFR pojęć z list CEFR-J i Octanove | [slownictwo.md](slownictwo.md#format-tabeli-pojęć) |
 | `tools/decks.js` | `check`/`fix`/`add`/`remove` — talie fiszek z plików JSON | [talie.md](talie.md) |
 | `tools/tts.js` | `check` — słowniczki opowieści; `stories` — nagrania zdań i słów; `cards` — nagrania kart kursu (Piper / głos Windows) | [opowiesci.md](opowiesci.md) |
+| `tools/verbs.js` | czasowniki: odmiana, przykłady, słowniczek, słowa opowieści, budowa `content/verbs` | [czasowniki.md](czasowniki.md) |
+| `tools/reports.js` | naprawa zgłoszeń użytkowników: wymowa, literówki | [zgloszenia.md](zgloszenia.md) |
 | `tools/course.js` | `check` — duplikaty między podgrupami kursu, kolektory, limit 1000; `decks`; `dedupe` — scalanie z przeniesieniem postępu | [datasety.md](datasety.md) |
 
 ## Wymagania

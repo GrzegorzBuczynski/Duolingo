@@ -1,6 +1,7 @@
 package com.mojelingo.feedback;
 
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 import org.springframework.http.HttpStatus;
@@ -18,7 +19,10 @@ public class FeedbackService {
     static final int MAX_NOTE = 400;
     static final int MAX_REPORT_TEXT = 100;
     static final int MAX_CONTEXT = 6000;
-    static final int MAX_OPEN_REPORTS = 30;
+    static final int MAX_TARGET = 200;
+    static final int MAX_OPEN_REPORTS = 30; // bufor konta
+    static final int MAX_ALL_OPEN_REPORTS = 1000; // bufor calej aplikacji
+    static final Map<String, Integer> MAX_PER_DAY = Map.of("low", 2, "normal", 10, "high", 30); // wedlug zaufania konta
     static final int OWNER_LIST = 500;
     private static final Set<String> REPORT_KINDS = Set.of("ui", "audio", "typo", "other");
 
@@ -51,7 +55,7 @@ public class FeedbackService {
     }
 
     @Transactional
-    public void report(User user, String kind, String text, JsonNode context) {
+    public void report(User user, String kind, String text, JsonNode context, String target) {
         if (kind == null || !REPORT_KINDS.contains(kind)) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Wybierz rodzaj błędu");
         }
@@ -66,11 +70,23 @@ public class FeedbackService {
         if (place.length() > MAX_CONTEXT) {
             throw new ResponseStatusException(HttpStatus.PAYLOAD_TOO_LARGE, "Za duże zgłoszenie");
         }
-        if (repository.countOpenReports(user.getId()) >= MAX_OPEN_REPORTS) {
+        String subject = target == null || target.isBlank() ? null : clean(target, MAX_TARGET);
+        repository.lockAccount(user.getId());
+        requireRoom(repository.limitsOf(user.getId()));
+        repository.addReport(user.getId(), kind, note, place, subject);
+    }
+
+    private static void requireRoom(FeedbackRepository.Limits limits) {
+        if (limits.ownOpen() >= MAX_OPEN_REPORTS) {
             throw new ResponseStatusException(HttpStatus.CONFLICT,
                     "Masz już " + MAX_OPEN_REPORTS + " zgłoszeń czekających na sprawdzenie");
         }
-        repository.addReport(user.getId(), kind, note, place);
+        if (limits.ownDay() >= MAX_PER_DAY.get(limits.trust())) {
+            throw new ResponseStatusException(HttpStatus.TOO_MANY_REQUESTS, "Dzisiejszy limit zgłoszeń wykorzystany. Spróbuj jutro");
+        }
+        if (limits.allOpen() >= MAX_ALL_OPEN_REPORTS) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "Mamy teraz dużo zgłoszeń do sprawdzenia. Spróbuj za kilka dni");
+        }
     }
 
     @Transactional
@@ -85,7 +101,13 @@ public class FeedbackService {
 
     @Transactional
     public void markDone(long id) {
-        requireFound(repository.markDone(id));
+        requireFound(repository.close(id, "fixed"));
+    }
+
+    /** Zgloszenie niesluszne - obniza zaufanie konta (mniejszy limit dzienny, bez automatycznych napraw). */
+    @Transactional
+    public void reject(long id) {
+        requireFound(repository.close(id, "rejected"));
     }
 
     @Transactional

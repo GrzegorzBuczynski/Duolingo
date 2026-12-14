@@ -12,6 +12,8 @@ node tools/course.js tracker                                                   #
 node tools/tts.js check && node tools/tts.js stories                         # opowiesci: slowniczek + nagrania
 node tools/story_words.js status                                              # slowa uzyte w opowiesciach (score)
 node tools/stories_auto.js write all 6 && node tools/stories_auto.js translate     # nowe opowiesci przez delegate
+node tools/verbs.js build && node tools/tts.js verbs && node tools/verbs.js check   # czasowniki
+node tools/reports.js list                                                     # zgloszenia uzytkownikow
 node tools/tts.js cards <kurs>                                                 # nagrania kart (Piper)
 node tools/course.js dedupe english <talia> --map <mapa> --sql <plik> --write  # scalanie z przeniesieniem postepu
 ```

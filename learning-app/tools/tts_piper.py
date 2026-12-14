@@ -61,4 +61,5 @@ def main(jobs_file):
 if __name__ == '__main__':
     if len(sys.argv) != 2:
         sys.exit('Uzycie: python tools/tts_piper.py <jobs.json>')
+    sys.stdout.reconfigure(encoding='utf-8')  # konsola Windows (cp1250) nie zna np. "è" i przerywala nagrywanie
     main(sys.argv[1])

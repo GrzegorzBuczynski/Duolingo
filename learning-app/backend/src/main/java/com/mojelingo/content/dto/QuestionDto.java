@@ -12,7 +12,8 @@ import com.fasterxml.jackson.databind.JsonNode;
  * word_blocks z audio = skladanie ze sluchu (word - caly tekst zdania);
  * pairAudio - nagrania slow par ([lewe, prawe] jak pairs, null = brak), odtwarzane po kliknieciu slowa;
  * optionAudio - nagrania odpowiedzi pytania wyboru (jak options, null = brak);
- * blockAudio - nagrania slow kafelkow (jak blocks, null = brak).
+ * blockAudio - nagrania slow kafelkow (jak blocks, null = brak);
+ * translation - tlumaczenie uslyszanego tekstu, pokazywane po sprawdzeniu odpowiedzi (zadania ze sluchu).
  */
 public record QuestionDto(
         String type,
@@ -28,5 +29,14 @@ public record QuestionDto(
         @JsonInclude(JsonInclude.Include.NON_NULL) String lang,
         @JsonInclude(JsonInclude.Include.NON_NULL) List<List<String>> pairAudio,
         @JsonInclude(JsonInclude.Include.NON_NULL) List<String> optionAudio,
-        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> blockAudio) {
+        @JsonInclude(JsonInclude.Include.NON_NULL) List<String> blockAudio,
+        @JsonInclude(JsonInclude.Include.NON_NULL) String translation) {
+
+    /** Pytanie bez tlumaczenia do pokazania po odpowiedzi. */
+    public QuestionDto(String type, String question, List<String> options, JsonNode correct, List<String> blocks,
+            List<List<String>> pairs, String word, List<String> correctOrder, String prompt, String audio, String lang,
+            List<List<String>> pairAudio, List<String> optionAudio, List<String> blockAudio) {
+        this(type, question, options, correct, blocks, pairs, word, correctOrder, prompt, audio, lang, pairAudio,
+                optionAudio, blockAudio, null);
+    }
 }

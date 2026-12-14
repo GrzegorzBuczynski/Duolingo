@@ -1,0 +1,118 @@
+import { useEffect, useRef, useState } from 'react'
+import { getVerb } from '../../api/contentApi'
+import { effectsOn } from '../../state/settings'
+import { speak, stopSpeech } from '../../utils/speech'
+import AppShell from '../layout/AppShell'
+import { PageBar } from '../layout/SessionBar'
+import ReportButton from '../report/ReportButton'
+import { StoryWord, useBubble } from '../story/WordBubble'
+import { tokens } from '../story/words'
+import { rowHasWord, startTense } from './verbForms'
+
+/** Zdanie z przykladem: slowa z dymkami (jak w opowiesci), odtwarzanie i tlumaczenie pod spodem. */
+function Example({ sentence, glossary, place, play }) {
+  const [bubble, setBubble] = useBubble()
+  return (
+    <div className="story verb-example">
+      <p className="story-text">
+        {tokens(sentence.text).map((t, i) => (
+          <span key={i}>
+            <StoryWord token={t} gloss={glossary[t.key]} place={place} open={bubble === i + 1}
+              onOpen={() => {
+                setBubble(i + 1)
+                if (effectsOn()) play(t.key, glossary[t.key]?.audio)
+              }}
+              onPlay={() => play(t.key, glossary[t.key]?.audio)} />{' '}
+          </span>
+        ))}
+        <button className="story-btn play" aria-label="Odtwórz zdanie"
+          onClick={() => play(sentence.text, sentence.audio)}>▶</button>
+      </p>
+      <p className="verb-translation">{sentence.translation}</p>
+    </div>
+  )
+}
+
+/**
+ * Odmiana czasownika w jednym czasie: osoby z odpowiednikiem w jezyku zrodlowym i przyklad. Strzalki przy dolnej
+ * krawedzi: w lewo czasy przeszle, w prawo przyszle i tryby. Uzywany jako strona (VerbPage) i warstwa nad
+ * opowiescia (StoryReader); word - slowo z opowiesci: start w czasie, do ktorego pasuje, z zaznaczona forma.
+ */
+export default function VerbView({ courseId, verbId, word, onBack }) {
+  const [verb, setVerb] = useState(null)
+  const [index, setIndex] = useState(0)
+  const [error, setError] = useState('')
+  const top = useRef(null)
+
+  useEffect(() => {
+    let alive = true
+    setVerb(null)
+    setError('')
+    getVerb(courseId, verbId)
+      .then((v) => {
+        if (!alive) return
+        setIndex(startTense(v.tenses, word))
+        setVerb(v)
+      })
+      .catch(() => alive && setError('Nie udało się pobrać odmiany.'))
+    return () => {
+      alive = false
+      stopSpeech()
+    }
+  }, [courseId, verbId, word])
+
+  const tense = verb?.tenses[index]
+  const play = (text, url) => speak({ url, text, lang: verb.lang })
+
+  function go(step) {
+    stopSpeech()
+    setIndex(index + step)
+    top.current?.scrollIntoView({ block: 'end' })
+  }
+
+  const report = tense && (
+    <ReportButton where={{
+      place: `Czasownik · ${verb.text}`,
+      question: tense.name,
+      task: { verb: verb.id, slot: tense.slot, example: tense.example, rows: tense.rows.map((r) => `${r.pronoun} ${r.form} = ${r.source}`) },
+    }} />
+  )
+  const arrow = (step) => {
+    const target = verb.tenses[index + step]
+    return (
+      <button className="btn verb-arrow" disabled={!target} onClick={() => go(step)}
+        aria-label={target ? target.name : step < 0 ? 'Nie ma wcześniejszego czasu' : 'Nie ma dalszego czasu'}>
+        {step < 0 && <span aria-hidden="true">←</span>}
+        <small>{target?.name}</small>
+        {step > 0 && <span aria-hidden="true">→</span>}
+      </button>
+    )
+  }
+
+  return (
+    <AppShell variant="session" footer={tense && <>{arrow(-1)}{arrow(1)}</>}
+      topbar={<PageBar title={verb?.text ?? 'Czasownik'} right={verb?.translation} onBack={onBack} end={report} />}>
+      {error && <p className="error-text">{error}</p>}
+      {!verb && !error && <p className="empty">Ładowanie...</p>}
+      {tense && (
+        <div className="verb">
+          <div className="verb-tense" ref={top} aria-live="polite">
+            <h2>{tense.name}</h2>
+            <small>{tense.label}</small>
+          </div>
+          <div className="verb-rows">
+            {tense.rows.map((row) => (
+              <button key={row.pronoun + row.form} className={`verb-row ${rowHasWord(row, word) ? 'hit' : ''}`}
+                onClick={() => play(row.form.replace(/\([^)]*\)/g, ''), row.audio)}>
+                <span><span className="verb-pronoun">{row.pronoun}{row.pronoun.endsWith("'") ? '' : ' '}</span><strong>{row.form}</strong></span>
+                <span className="verb-source">{row.source}</span>
+              </button>
+            ))}
+          </div>
+          {tense.example && <Example key={tense.slot} sentence={tense.example} glossary={verb.glossary}
+            place={`Czasownik · ${verb.text}`} play={play} />}
+        </div>
+      )}
+    </AppShell>
+  )
+}

@@ -16,7 +16,8 @@ Ten plik jest celowo krótki (poziom 0). Szczegóły czytaj tylko, gdy zadanie i
 Gotowe i w gicie (gałąź `refactor/frontend-backend-split`): fiszki/pary/wpisywanie z kontenerami, kolektory
 z poziomami (Podstawy A1, Rozszerzenie A2, Więcej słów B1, B1.1, B2, B2.1, B2.2; ok. 6900 pojęć), **ścieżki z etapami A1…C2** generowane z kolektorów
 (`content/LevelPath.java`), lekcje zdaniowe (`content/sentences`, po 10 na A1–B2), opowieści z poziomem (po 363 w każdym kursie językowym) i Słuchanie, konta i logowanie (V7),
-ustawienia na koncie (V8), uwagi i zgłoszenia błędów (V11), reset postępu kursu, PWA, produkcja w Dockerze (RPi/VPS, `docs/wdrozenie.md`),
+ustawienia na koncie (V8), uwagi i zgłoszenia błędów z limitami i narzędziem napraw (V11, V12; `tools/reports.js`), tryb **Czasowniki** (odmiana w czasach, `content/verbs`,
+`tools/verbs.js`; zdania przykładowe i czasowniki B1–B2 w większości do zlecenia, niewgrane na serwer do testów właściciela), reset postępu kursu, PWA, produkcja w Dockerze (RPi/VPS, `docs/wdrozenie.md`),
 własne nagrania wszystkich kursów (EN/FR/ES — Piper; `tools/tts.js`).
 Lista zadań właściciela: `ToDo` (katalog główny, poza gitem); braki treści do zlecenia: [`docs/tracker.md`](docs/tracker.md).
 
@@ -55,4 +56,6 @@ Lista zadań właściciela: `ToDo` (katalog główny, poza gitem); braki treści
 | słownictwo, tłumaczenia, nowa para języków | [docs/narzedzia/slownictwo.md](docs/narzedzia/slownictwo.md) |
 | talie z plików JSON (angielski) | [docs/narzedzia/talie.md](docs/narzedzia/talie.md) |
 | **tworzenie/rozszerzanie datasetów, kolektory, duplikaty** | [docs/narzedzia/datasety.md](docs/narzedzia/datasety.md) |
+| czasowniki: odmiana, przykłady, przycisk „Odmiana” | [docs/narzedzia/czasowniki.md](docs/narzedzia/czasowniki.md) |
+| zgłoszenia błędów: limity, naprawa | [docs/narzedzia/zgloszenia.md](docs/narzedzia/zgloszenia.md) |
 | nagrania (generator mowy `tts.js`: karty, opowieści), serwowanie `/media`, Słuchanie | [docs/narzedzia/opowiesci.md](docs/narzedzia/opowiesci.md) |

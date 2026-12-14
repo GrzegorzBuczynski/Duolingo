@@ -12,9 +12,14 @@ import org.springframework.stereotype.Repository;
 @Repository
 public class FeedbackRepository {
 
+    /** Zgloszenia konta: otwarte i z ostatniej doby; otwarte wszystkich kont; zaufanie konta. */
+    public record Limits(int ownOpen, int ownDay, int allOpen, String trust) {
+    }
+
     private static final String SELECT = """
-            SELECT f.id, u.username, f.kind, f.text, f.context, f.created_at, f.done_at
-            FROM feedback f JOIN users u ON u.id = f.user_id
+            SELECT f.id, u.username, f.kind, f.text, f.context, f.created_at, f.done_at, f.outcome,
+                   coalesce(t.level, 'normal') AS trust
+            FROM feedback f JOIN users u ON u.id = f.user_id LEFT JOIN feedback_trust t ON t.user_id = f.user_id
             """;
 
     private final JdbcTemplate jdbc;
@@ -36,16 +41,26 @@ public class FeedbackRepository {
         jdbc.update("DELETE FROM feedback WHERE user_id = ? AND kind = 'note' AND done_at IS NULL", userId);
     }
 
-    public void addReport(long userId, String kind, String text, String context) {
-        jdbc.update("INSERT INTO feedback (user_id, kind, text, context) VALUES (?, ?, ?, ?)",
-                userId, kind, text, context);
+    /** Otwarte zgloszenie tego samego (target) z tego konta juz jest - nic nie dopisuje. */
+    public void addReport(long userId, String kind, String text, String context, String target) {
+        jdbc.update("INSERT INTO feedback (user_id, kind, text, context, target) VALUES (?, ?, ?, ?, ?) ON CONFLICT DO NOTHING",
+                userId, kind, text, context, target);
     }
 
-    public int countOpenReports(long userId) {
-        Integer count = jdbc.queryForObject(
-                "SELECT count(*) FROM feedback WHERE user_id = ? AND kind <> 'note' AND done_at IS NULL",
-                Integer.class, userId);
-        return count == null ? 0 : count;
+    /** Blokada konta do konca transakcji - rownolegle zgloszenia nie omina limitow. */
+    public void lockAccount(long userId) {
+        jdbc.queryForObject("SELECT id FROM users WHERE id = ? FOR UPDATE", Long.class, userId);
+    }
+
+    public Limits limitsOf(long userId) {
+        return jdbc.queryForObject("""
+                SELECT count(*) FILTER (WHERE user_id = ? AND done_at IS NULL) AS own_open,
+                       count(*) FILTER (WHERE user_id = ? AND created_at > now() - interval '1 day') AS own_day,
+                       count(*) FILTER (WHERE done_at IS NULL) AS all_open,
+                       coalesce((SELECT level FROM feedback_trust WHERE user_id = ?), 'normal') AS trust
+                FROM feedback WHERE kind <> 'note' AND (user_id = ? OR done_at IS NULL)
+                """, (rs, n) -> new Limits(rs.getInt("own_open"), rs.getInt("own_day"), rs.getInt("all_open"),
+                rs.getString("trust")), userId, userId, userId, userId);
     }
 
     public List<FeedbackDto> findOpenOf(long userId) {
@@ -65,8 +80,8 @@ public class FeedbackRepository {
                 FeedbackRepository::row, limit);
     }
 
-    public int markDone(long id) {
-        return jdbc.update("UPDATE feedback SET done_at = now() WHERE id = ? AND done_at IS NULL", id);
+    public int close(long id, String outcome) {
+        return jdbc.update("UPDATE feedback SET done_at = now(), outcome = ? WHERE id = ? AND done_at IS NULL", outcome, id);
     }
 
     public int delete(long id) {
@@ -77,6 +92,6 @@ public class FeedbackRepository {
         Timestamp done = rs.getTimestamp("done_at");
         return new FeedbackDto(rs.getLong("id"), rs.getString("username"), rs.getString("kind"), rs.getString("text"),
                 rs.getString("context"), rs.getTimestamp("created_at").toInstant(),
-                done == null ? null : done.toInstant());
+                done == null ? null : done.toInstant(), rs.getString("outcome"), rs.getString("trust"));
     }
 }

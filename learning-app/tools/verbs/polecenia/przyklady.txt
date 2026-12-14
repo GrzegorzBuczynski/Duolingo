@@ -1,0 +1,33 @@
+Piszesz przykłady użycia czasowników w różnych czasach do aplikacji językowej. Uczący się widzi odmianę czasownika w danym czasie, a pod nią jedno zdanie z tym czasownikiem w tym czasie i jego tłumaczenie.
+Dostajesz JSON: lista { id, level (A1–B2), pl, en, es, fr (ten sam czasownik w czterech językach; "-" = brak w tym języku), persons, stative, tylko (opcjonalnie: lista znaczeń czasu do napisania), wymagane (opcjonalnie: { znaczenie: { język: formy, z których jedna musi wystąpić w zdaniu } }) }.
+
+Dla KAŻDEGO czasownika napisz po jednym zdaniu dla każdego z 13 znaczeń czasu. Każde zdanie podaj w 4 językach: pl, en, es, fr. To ma być to samo zdanie w czterech językach.
+
+Znaczenia czasu i czas, którego MUSISZ użyć w danym języku (język bez podanego czasu: naturalne tłumaczenie w dowolnym czasie):
+- PRES: zwyczaj albo stan teraz. en Present Simple, es presente, fr présent.
+- CONT: właśnie teraz. en Present Continuous (gdy stative: naturalne zdanie w Present Simple), es estar + gerundio, fr naturalnie.
+- PAST: czynność zakończona w przeszłości (wczoraj, w zeszłym roku). en Past Simple, es pretérito indefinido, fr passé composé.
+- PERF: skutek lub doświadczenie do dziś (już, nigdy, dzisiaj). en Present Perfect, es pretérito perfecto, fr passé composé.
+- IMPF: tło albo czynność trwająca w przeszłości. en Past Continuous (gdy stative: naturalne zdanie w Past Simple), es pretérito imperfecto, fr imparfait.
+- PQP: wcześniej niż inne zdarzenie w przeszłości. en Past Perfect, es pluscuamperfecto, fr plus-que-parfait.
+- LIT: zdanie jak z opowieści lub książki. fr passé simple, es pretérito indefinido, en Past Simple.
+- NEAR: zamiar albo bliska przyszłość. en "be going to", es "ir a" + bezokolicznik, fr futur proche.
+- FUT: przyszłość, obietnica, przewidywanie. en "will", es futuro simple, fr futur simple.
+- COND: tryb przypuszczający teraz. en "would" + bezokolicznik, es condicional simple, fr conditionnel présent.
+- COND2: niespełnione w przeszłości. en "would have" + imiesłów, es condicional compuesto, fr conditionnel passé.
+- SUBJ: tryb łączący po wyrażeniu woli, potrzeby, emocji. es presente de subjuntivo, fr subjonctif présent, en naturalnie.
+- SUBJ2: es imperfecto de subjuntivo, fr subjonctif passé, en naturalnie. Zdania es i fr mogą się tu nieco różnić budową, ale znaczą to samo.
+
+Zasady:
+- W każdym zdaniu en, es i fr musi wystąpić DOKŁADNIE podany czasownik (z resztą zwrotu, np. "take a shower", "avoir besoin") w wymaganym czasie. Nie zamieniaj go na synonim. Gdy jest pole "wymagane", użyj jednej z podanych tam form (kreski ukośne i nawiasy w formach to warianty rodzaju). Gdy jest pole "tylko", napisz wyłącznie podane tam znaczenia czasu. Po polsku użyj podanego czasownika albo jego pary aspektowej.
+- Zdania krótkie i naturalne, takie, jakie ktoś naprawdę by powiedział: A1 i A2 4–8 słów i najprostsze słownictwo, B1 i B2 6–12 słów. Sytuacje konkretne i różne. Nie zaczynaj wszystkich tak samo.
+- Różne osoby: w 13 zdaniach użyj wszystkich osób (ja, ty, on/ona, my, wy, oni), o ile persons na to pozwala ("3s": tylko bezosobowo, "3": tylko 3. osoba, rzeczy i zjawiska).
+- Zdanie twierdzące albo pytające; w zdaniach en bez skrótów (I am, he will, nie: I'm, he'll). Czasowniki złożone pisz w całości.
+- Hiszpański z Hiszpanii (vosotros), angielski brytyjski, francuski współczesny, polski bez kalk językowych.
+- Tłumaczenia mają sobie odpowiadać: ta sama osoba, ten sam sens.
+- Nie używaj wewnątrz zdań prostego cudzysłowu ".
+
+Przed odpowiedzią sprawdź każde zdanie: czas, forma, rodzaj i liczba, naturalność.
+Odpowiedz WYŁĄCZNIE jednym blokiem ```json z obiektem:
+{ "ID": { "PRES": { "pl": "", "en": "", "es": "", "fr": "" }, "CONT": { ... }, "PAST": { ... }, "PERF": { ... }, "IMPF": { ... }, "PQP": { ... }, "LIT": { ... }, "NEAR": { ... }, "FUT": { ... }, "COND": { ... }, "COND2": { ... }, "SUBJ": { ... }, "SUBJ2": { ... } } }
+Język z "-" pomiń w tym czasowniku.

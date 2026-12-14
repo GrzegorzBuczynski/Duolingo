@@ -21,6 +21,8 @@ Dokumentacja jest wielopoziomowa, żeby czytać tylko to, co potrzebne:
 | [narzedzia/talie.md](narzedzia/talie.md) | talie z plików JSON, `decks.js` | zmieniasz angielskie talie z plików (`english/decks/wiecej/`) |
 | [narzedzia/opowiesci.md](narzedzia/opowiesci.md) | format opowieści, słowniczek, nagrania `tts.js` (głosy Piper, wolne tempo) | dodajesz opowieść albo nagrania |
 | [narzedzia/zlecenia.md](narzedzia/zlecenia.md) | zlecenia treści przez `delegate`: automat opowieści z puli słów (`stories_auto.js`, lista śledząca), lekcje, słownictwo | zlecasz generowanie treści |
+| [narzedzia/czasowniki.md](narzedzia/czasowniki.md) | tryb Czasowniki: skąd formy, zdania i nagrania, kolejność poleceń `verbs.js` | dodajesz czasowniki albo poprawiasz odmianę |
+| [narzedzia/zgloszenia.md](narzedzia/zgloszenia.md) | limity zgłoszeń, zaufanie kont, naprawa wymowy i literówek (`reports.js`) | rozpatrujesz zgłoszenia użytkowników |
 | [tracker.md](tracker.md) | **generowany** (`node tools/course.js tracker`): co i ile ma każdy kurs — słowa i opowieści na poziom, nagrania, braki do zlecenia | planujesz lub zlecasz nową treść |
 | [narzedzia/datasety.md](narzedzia/datasety.md) | model treści (pojęcie → podgrupa → kolektor), zasady bez duplikatów, `course.js`, przepisy | dodajesz słowa, kategorie, kolektory albo scalasz duplikaty |
 | [archiwum/](archiwum/) | stare notatki robocze | raczej nigdy |

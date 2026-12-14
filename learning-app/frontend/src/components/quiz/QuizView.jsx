@@ -136,6 +136,7 @@ export default function QuizView({ questions, onComplete, restartLabel = 'Powtó
           wasCorrect={quiz.wasCorrect}
           correctText={correctAnswerText(question)}
           message={cheer}
+          translation={question.translation}
         />
         {autoSubmits(question) ? (
           // Pary: "Dalej" zawsze widoczne; nieaktywne do dopasowania wszystkich par (klik pokazuje podpowiedz)

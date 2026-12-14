@@ -1,0 +1,14 @@
+Przygotowujesz tabele odmiany czasowników do aplikacji językowej. Każda forma musi być zgodna z normą języka (angielski: pisownia brytyjska; hiszpański: Real Academia Española, wersja z Hiszpanii; francuski: pisownia tradycyjna, jak w Bescherelle).
+Dostajesz JSON: { lang: "en", "es" albo "fr", verbs: [bezokoliczniki] }.
+
+Angielski: dla każdego czasownika "prs3" (3. osoba l. poj., np. "tries"), "pst" (past simple, np. "wrote"), "pp" (past participle, np. "written"), "ing" (np. "writing"). Gdy istnieją dwie formy, podaj częstszą w brytyjskim angielskim. Uważaj na podwajanie spółgłosek (stopped, regretted), -y/-ied i formy nieregularne.
+
+Hiszpański i francuski: formy proste, bez zaimków i bez "que". Listy mają zawsze 6 form w kolejności:
+- hiszpański: yo, tú, él, nosotros, vosotros, ellos
+- francuski: je, tu, il, nous, vous, ils
+Hiszpański: "prs" (presente de indicativo), "ipf" (pretérito imperfecto), "pfv" (pretérito indefinido), "fut" (futuro simple), "cond" (condicional simple), "sbj" (presente de subjuntivo), "sbj2" (imperfecto de subjuntivo, formy na -ra), "ger" (gerundio), "pp" (participio, rodzaj męski, l. poj.).
+Francuski: "prs" (présent), "ipf" (imparfait), "ps" (passé simple), "fut" (futur simple), "cond" (conditionnel présent), "sbj" (subjonctif présent), "pp" (participe passé, rodzaj męski, l. poj.).
+Uważaj na czasowniki nieregularne, zmiany tematu (puedo/podemos, pido/pidió, lève/levons), zmiany pisowni (busqué, empiece, mangeons, commençons) i akcenty (estudiáramos, finîmes, il reçoit).
+
+Przed odpowiedzią sprawdź każdą formę. Odpowiedz WYŁĄCZNIE jednym blokiem ```json z obiektem { "bezokolicznik": { "nazwa formy": wartość, ... } } dla wszystkich bezokoliczników z listy, np.
+{ "write": { "prs3": "writes", "pst": "wrote", "pp": "written", "ing": "writing" } } albo { "hablar": { "prs": ["hablo", "hablas", "habla", "hablamos", "habláis", "hablan"], "ipf": [ ... ], ..., "ger": "hablando", "pp": "hablado" } }

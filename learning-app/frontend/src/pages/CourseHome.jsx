@@ -90,7 +90,7 @@ function CourseHomeContent({ course }) {
         }}
         onOpenPath={() => navigate(`/c/${course.id}/path`)}
       />
-      {(hasDecks || stories.length > 0) && (
+      {(hasDecks || stories.length > 0 || course.verbCount > 0) && (
         <>
           <h2 className="section-label">Tryby nauki</h2>
           <div className="tiles">
@@ -110,6 +110,10 @@ function CourseHomeContent({ course }) {
                 <ActivityTile icon="🎧" title="Słuchanie" note="ułóż usłyszane zdanie"
                   onClick={() => navigate(`/c/${course.id}/stories?mode=listen`)} />
               </>
+            )}
+            {course.verbCount > 0 && (
+              <ActivityTile icon="🔀" title="Czasowniki" note="odmiana w czasach"
+                onClick={() => navigate(`/c/${course.id}/verbs`)} />
             )}
           </div>
         </>

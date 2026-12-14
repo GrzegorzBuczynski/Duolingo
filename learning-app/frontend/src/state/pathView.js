@@ -2,8 +2,9 @@ import { PATH_KEY, pushPreferences } from './preferences'
 
 /**
  * Widok Sciezki per kurs: wybrany poziom (filtr dzialow) i ostatnio wybrana pozycja (przewiniecie po wejsciu).
- * Takze filtr listy opowiesci: hiddenStoryLevels - ukryte poziomy (nowy poziom jest domyslnie widoczny).
- * W localStorage jako kopia konta (state/preferences.js): { [courseId]: { level, last, hiddenStoryLevels } }.
+ * Takze filtr listy opowiesci: hiddenStoryLevels - ukryte poziomy (nowy poziom jest domyslnie widoczny),
+ * i listy czasownikow: hiddenVerbLevels (bez zapisu - widoczny tylko najlatwiejszy poziom).
+ * W localStorage jako kopia konta (state/preferences.js): { [courseId]: { level, last, hiddenStoryLevels, hiddenVerbLevels } }.
  */
 function loadAll() {
   try {

@@ -28,6 +28,7 @@
 ## Ścieżka i lekcje ([interfejs.md](interfejs.md#ścieżka))
 
 - Etapy A1…C2; przycisk poziomu pokazuje lekcje jednego poziomu; lekcje w dowolnej kolejności; wejście przewija do ostatniej.
+- Zadania ze słuchu (lekcje i Słuchanie): po „Sprawdź” widać tłumaczenie na język źródłowy.
 - Po lekcji „Następna lekcja”. Kafelki zawsze wymieszane i z dźwiękiem po kliknięciu.
 - Dźwięki: włączone / „Wycisz dźwięki w lekcjach ze ścieżki” (wtedy bez zadań ze słuchu) / „Wycisz wszystkie dźwięki”.
   Opowieści grają, dopóki nie wyciszono wszystkiego; przyciski 🔊 i ▶ działają zawsze.
@@ -42,6 +43,19 @@
 - Ukończone opowieści wypełnione kolorem jak węzły ścieżki. Poziom przy tytule, od najłatwiejszych.
 - Przycisk „Poziomy” między tytułem a „Wróć”: „Zaznacz / Odznacz wszystkie” i poziomy, z których widać opowieści.
 - Słuchanie: układanie usłyszanego zdania z kafelków, wersja wolna, na końcu „Następna lekcja”.
+
+## Czasowniki (2026-12-14)
+
+- Osobny kafelek na Nauce: lista czasowników z wyborem poziomów jak w Opowieściach.
+- Widok czasownika: odmiana przez osoby w jednym czasie, obok odpowiednik w języku źródłowym, pod spodem przykład użycia.
+  Start od czasu teraźniejszego; strzałki przy dolnej krawędzi: w lewo kolejne czasy przeszłe, w prawo przyszłe, potem tryb
+  przypuszczający i łączący.
+- W przykładach klik słowa = dymek z tłumaczeniem i dźwięk słowa.
+- W opowieściach dymek czasownika ma obok 🔊 przycisk odmiany. Otwiera ten sam widok w czasie, do którego pasuje kliknięta
+  forma (pierwszy pasujący; zdania nie analizujemy). „Wróć” wraca w to samo miejsce opowieści, z zachowanym postępem czytania.
+- Dymek słowa we wszystkich trybach ma robaka do zgłoszenia złej wymowy, co najmniej na dwa kliknięcia (bez przypadkowych zgłoszeń).
+- Dane (formy, zdania, tłumaczenia) zleca się przez `delegate`, programy je sprawdzają i składają. Najpierw A1 do oceny
+  właściciela, potem pozostałe poziomy.
 
 ## Treść: słowa ([narzedzia/datasety.md](narzedzia/datasety.md))
 
@@ -84,6 +98,9 @@
 - Uwagi użytkowników: w Profilu pole do 400 znaków na osobę. Na ekranach nauki przycisk z robakiem: błąd interfejsu, błąd
   wymowy, literówka albo własny tekst do 100 znaków; zgłoszenie trafia do uwag tej osoby i samo zapisuje miejsce
   (kurs, lekcja, zadanie, nagranie, ekran, wersja). Właściciel widzi wszystkie w Profil › Zgłoszenia.
+- Zgłoszenia mają stały bufor i limit dzienny, żeby nikt nie zasypał nas słowami do naprawy: 30 czekających na konto, 1000 łącznie,
+  10 na dobę (30 dla kont zgłaszających celnie, 2 dla kont z przewagą odrzuconych). Ten sam błąd z jednego konta liczy się raz.
+- Zgłoszenia zbiera i naprawia workflow ([narzedzia/zgloszenia.md](narzedzia/zgloszenia.md)); poprawki robi się dla kont, które tej funkcji nie nadużywają.
 - Narzędzie `delegate` zapisuje tylko wewnątrz repozytorium; nie wysyłamy kluczy ani plików `.env`.
 
 ## Zaplanowane

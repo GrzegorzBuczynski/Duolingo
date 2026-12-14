@@ -122,6 +122,7 @@ class LevelPathTest {
             }
             if (q.type().equals("listening")) {
                 assertEquals("fr", q.lang());
+                assertTrue(q.translation() != null && !q.translation().isBlank());
                 assertTrue(q.audio().startsWith("/media/fr/tts/"));
             }
         }

@@ -1,0 +1,22 @@
+Przygotowujesz polską odmianę czasowników do aplikacji językowej. Odbiorca widzi polskie formy jako tłumaczenie odmiany obcego czasownika, więc każda forma musi być poprawna i naturalna.
+Dostajesz JSON: lista { id, pl (polskie tłumaczenie ze słownika, czasem kilka po przecinku albo z dopiskiem w nawiasie), en, es, fr (ten sam czasownik w innych językach; pomagają ustalić znaczenie) }.
+
+Dla KAŻDEGO id podaj:
+- "nd": aspekt niedokonany (robić, myć się, kupować), albo null, gdy nie istnieje w tym znaczeniu.
+- "dk": aspekt dokonany (zrobić, umyć się, kupić), albo null, gdy nie istnieje albo brzmiałby nienaturalnie (mieć, móc, wiedzieć, mieszkać, być).
+- Wybierz JEDNO, najczęstsze polskie słowo odpowiadające pl i en, bez dopisków w nawiasach. Gdy pl podaje kilka słów, weź pierwsze. Oba aspekty mają być parą tego samego znaczenia (kłaść / położyć).
+- "stative": true, gdy angielskiego czasownika w tym znaczeniu nie używa się w czasach ciągłych (know, want, need, like, love, believe, belong, own, seem, contain, cost, be born itp.), inaczej false. Czasowniki czynności i procesów: false.
+- "persons": "all" zwykle; "3s", gdy czasownik występuje tylko bezosobowo, bo podmiotem nigdy nie jest osoba ani rzecz (padać o deszczu: rain, snow, be necessary); "3", gdy podmiotem są praktycznie tylko rzeczy lub zjawiska, więc "ja" i "ty" nie mają sensu (zdarzać się, wybuchać o wulkanie).
+- "etre": true, gdy francuski czasownik z pola fr w tym znaczeniu tworzy czasy złożone z "être" (aller, venir, naître, rester...; także wszystkie zwrotne se/s'), inaczej false.
+
+Opis aspektu ("nd" i "dk"):
+- "inf": cały zwrot w bezokoliczniku, np. "myć się", "brać prysznic", "nie zgadzać się", "zdawać sobie sprawę".
+- "head": sam główny czasownik ze zwrotu, dokładnie jak w "inf", np. "myć", "brać", "zgadzać", "zdawać".
+- "pres": 6 form OSOBOWYCH samego głównego czasownika (bez "się" i reszty zwrotu): ja, ty, on, my, wy, oni. Dla "nd" czas teraźniejszy (myję, myjesz, myje, myjemy, myjecie, myją), dla "dk" czas przyszły prosty (umyję, umyjesz, umyje, umyjemy, umyjecie, umyją).
+- "past": formy czasu przeszłego samego głównego czasownika: "ja" (rodzaj męski: myłem, szedłem, mogłem), "on" (mył, szedł, mógł), "ona" (myła, szła, mogła), "oni" (męskoosobowy: myli, szli, mogli).
+Podawaj wszystkie 6 i 4 formy także wtedy, gdy persons nie jest "all".
+
+Sprawdź każdą formę: wymiany głosek (mógł/mogłem/mogła, jeść: jem, jesz, je, jemy, jecie, jedzą), końcówki -ą/-ę, ó/o. Odpowiedź obejmuje wszystkie id z listy.
+
+Odpowiedz WYŁĄCZNIE jednym blokiem ```json z obiektem:
+{ "ID": { "nd": { "inf": "", "head": "", "pres": ["", "", "", "", "", ""], "past": { "ja": "", "on": "", "ona": "", "oni": "" } }, "dk": { ... } albo null, "stative": false, "persons": "all", "etre": false } }

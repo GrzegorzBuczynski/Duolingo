@@ -25,8 +25,9 @@ Nauka (/c/:kurs)                      ← chip kursu, dolne zakładki
  ├─ karta „Fiszki · <talia>: N kart do nauki”   → fiszki ostatnio używanej talii
  ├─ „Kontynuuj ścieżkę · Lekcja N”              → lekcja
  ├─ kafelki: Fiszki · Pary · Wpisywanie         → lista talii trybu
- └─ kafelki: Opowieści · Słuchanie (gdy kurs ma opowieści) → lista opowieści (/c/:kurs/stories[?mode=listen])
-      ├─ czytanie (/stories/:id)  ├─ słuchanie (/stories/:id/listen)
+ ├─ kafelki: Opowieści · Słuchanie (gdy kurs ma opowieści) → lista opowieści (/c/:kurs/stories[?mode=listen])
+ │    ├─ czytanie (/stories/:id)  ├─ słuchanie (/stories/:id/listen)
+ └─ kafelek Czasowniki → lista (/c/:kurs/verbs) → odmiana (/verbs/:id)
 Ścieżka (/c/:kurs/path)               ← chip kursu, działy i lekcje (zygzak)
 Lista talii (/c/:kurs/decks?mode=…)   ← „Fiszki|Pary|Wpisywanie” + Wróć
  ├─ fiszki  (/decks/:talia/cards[?box=N])
@@ -123,10 +124,26 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
   „Przeczytaj całość” / „Zatrzymaj” i „Dalej”, a po ostatnim zdaniu „Ukończ” (zapisuje przesłuchanie, ✓ na liście).
   Kod: `pages/StoryReader.jsx`.
 - **Słuchanie:** po wejściu gra zdanie; „🔊 Odtwórz”, „🐢 Wolniej”; kafelki słów (użyty zostaje jako blady ślad,
-  dotknięcie ułożonego zwraca go). Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
+  dotknięcie ułożonego zwraca go); po „Sprawdź” pod wynikiem tłumaczenie zdania. Kod: `pages/StoryListening.jsx`, `components/quiz/SentenceTiles.jsx`.
 - Dźwięk: nagranie z `tools/tts.js`, a bez nagrania synteza mowy przeglądarki (`utils/speech.js`).
 
+## Czasowniki
+
+- Kafelek na Nauce, gdy kurs ma czasowniki (`verbCount`). **Lista** (`pages/VerbsPage.jsx`): poziom, bezokolicznik, tłumaczenie;
+  przycisk „Poziomy” jak w Opowieściach (osobny wybór: `hiddenVerbLevels`, na początku tylko najłatwiejszy poziom).
+  Po powrocie z czasownika lista jest przewinięta do niego.
+- **Odmiana** (`components/verbs/VerbView.jsx`): jeden czas na ekranie: nazwa, osoby z odpowiednikiem w języku źródłowym
+  (dotknięcie wiersza odtwarza formę), przykład z dymkami słów i tłumaczeniem. Strzałki przy dolnej krawędzi z nazwą
+  sąsiedniego czasu: w lewo czasy przeszłe, w prawo „teraz” (EN, ES), przyszłe, przypuszczający i łączący (ES, FR).
+- **Z opowieści:** dymek czasownika ma przycisk „Odmiana” (pole `verb` słowniczka). Otwiera ten sam widok jako warstwę nad
+  opowieścią, w pierwszym czasie, do którego pasuje forma (`components/verbs/verbForms.js`), z zaznaczonym wierszem.
+  Warstwa jest wpisem historii, więc „Wróć” i przycisk wstecz telefonu wracają do opowieści w tym samym miejscu.
+- Dane i nagrania: [narzedzia/czasowniki.md](narzedzia/czasowniki.md).
+
 ## Uwagi i zgłoszenia błędów
+
+- **Robak w dymku słowa** (`components/story/WordBubble.jsx`, opowieści i przykłady czasowników): zła wymowa na dwa kliknięcia,
+  robak pyta „Zgłosić złą wymowę?”, dopiero „Zgłoś” wysyła.
 
 - **Robak** (`components/report/ReportButton.jsx`): przy pasku postępu w lekcjach, fiszkach, parach, wpisywaniu
   i Słuchaniu, w opowieści w pierwszej linii przed „Wróć”. Arkusz: „Błąd interfejsu”, „Błąd wymowy”, „Literówka”,
@@ -137,7 +154,8 @@ Klik odpowiedzi w pytaniu wyboru i słowa w parach odtwarza jego nagranie (`opti
 - Profil › „Podziel się uwagami” (`pages/FeedbackPage.jsx`): jedna notatka na konto do 400 znaków, którą można zmieniać,
   i lista własnych zgłoszeń (można usunąć). Po „Załatwione” właściciela użytkownik pisze nową notatkę.
 - Profil › „Zgłoszenia” (tylko właściciel, `pages/ReportsPage.jsx`): wszystkie uwagi i zgłoszenia, „Szczegóły”,
-  „Załatwione”, „Usuń”, „Kopiuj wszystkie jako tekst”. Limit: 30 otwartych zgłoszeń na konto.
+  „Załatwione”, „Odrzuć” (niesłuszne, obniża limit konta), „Usuń”, „Kopiuj wszystkie jako tekst”.
+  Limity i naprawa: [narzedzia/zgloszenia.md](narzedzia/zgloszenia.md).
 
 ## Logowanie
 

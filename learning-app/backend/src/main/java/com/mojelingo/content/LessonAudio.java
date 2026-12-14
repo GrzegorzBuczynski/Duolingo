@@ -25,7 +25,7 @@ final class LessonAudio {
         List<String> blockAudio = q.blocks().stream()
                 .map(b -> words.get(b.replace('’', '\'').toLowerCase(Locale.ROOT))).toList();
         return new QuestionDto(q.type(), q.question(), q.options(), q.correct(), q.blocks(), q.pairs(), q.word(),
-                q.correctOrder(), q.prompt(), q.audio(), q.lang(), q.pairAudio(), q.optionAudio(), blockAudio);
+                q.correctOrder(), q.prompt(), q.audio(), q.lang(), q.pairAudio(), q.optionAudio(), blockAudio, q.translation());
     }
 
     /** urls: obcy tekst -> adres nagrania. Pytanie, ktore ma juz nagranie, i teksty bez nagrania zostaja bez zmian. */
@@ -49,6 +49,6 @@ final class LessonAudio {
             optionAudio = found.stream().allMatch(Objects::nonNull) ? found : null;
         }
         return new QuestionDto(q.type(), q.question(), q.options(), q.correct(), q.blocks(), q.pairs(), q.word(),
-                q.correctOrder(), q.prompt(), audio, language, pairAudio, optionAudio, q.blockAudio());
+                q.correctOrder(), q.prompt(), audio, language, pairAudio, optionAudio, q.blockAudio(), q.translation());
     }
 }

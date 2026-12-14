@@ -20,6 +20,7 @@ public record StoryDto(
     public record Sentence(String text, String translation, String audio, String audioSlow) {
     }
 
-    public record Gloss(String t, String audio) {
+    /** verb - ID czasownika (content/verbs), gdy slowo jest jego forma w tej opowiesci: przycisk odmiany w dymku. */
+    public record Gloss(String t, String audio, String verb) {
     }
 }

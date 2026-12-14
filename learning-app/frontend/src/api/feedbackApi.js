@@ -11,9 +11,12 @@ export async function saveNote(text) {
   await apiClient.put('/feedback/note', { text })
 }
 
-/** kind: ui | audio | typo | other; context - miejsce zgloszenia (components/report/place.js) */
-export async function sendReport(kind, text, context) {
-  await apiClient.post('/feedback/reports', { kind, text, context })
+/**
+ * kind: ui | audio | typo | other; context - miejsce zgloszenia (components/report/place.js);
+ * target - czego dotyczy (np. adres nagrania): powtorne zgloszenie tego samego nic nie dopisuje.
+ */
+export async function sendReport(kind, text, context, target) {
+  await apiClient.post('/feedback/reports', { kind, text, context, target })
 }
 
 export async function withdrawReport(id) {
@@ -30,6 +33,11 @@ export async function getAllFeedback() {
 
 export async function markFeedbackDone(id) {
   await apiClient.put(`/feedback/all/${id}/done`)
+}
+
+/** Zgloszenie niesluszne: zamyka je i obniza zaufanie konta. */
+export async function rejectFeedback(id) {
+  await apiClient.put(`/feedback/all/${id}/rejected`)
 }
 
 export async function deleteFeedback(id) {

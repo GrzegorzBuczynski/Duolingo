@@ -79,7 +79,7 @@ final class SentenceLessons {
         // word_blocks z nagraniem = skladanie ze sluchu (word: tekst dla glosu przegladarki, gdy nagranie nie zagra)
         listening.forEach(p -> out.add(new QuestionDto("word_blocks", "Ułóż usłyszane zdanie", null, null,
                 blocks(p, lesson.pairs(), random), null, p.target(), words(p.target()), "Słuchanie",
-                p.audio(), lang, null, null, null)));
+                p.audio(), lang, null, null, null, p.source())));
         typing.forEach(p -> out.add(new QuestionDto("typing", p.source(), null,
                 JsonNodeFactory.instance.arrayNode().add(p.target()), null, null, null, null, "Przetłumacz",
                 null, null, null, null, null)));

@@ -1,12 +1,14 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { useLocation, useParams } from 'react-router-dom'
+import { useEffect, useRef, useState } from 'react'
+import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { getStory } from '../api/contentApi'
 import { saveProgress } from '../api/progressApi'
 import { useBack } from '../hooks/useBack'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import ReportButton from '../components/report/ReportButton'
+import { Bubble, StoryWord, useBubble } from '../components/story/WordBubble'
 import { tokens } from '../components/story/words'
+import VerbView from '../components/verbs/VerbView'
 import { effectsOn } from '../state/settings'
 import { speak, stopSpeech } from '../utils/speech'
 
@@ -27,19 +29,22 @@ function TranslateIcon() {
  * i jego nagranie). Na koncu zdania: odtwarzanie i tlumaczenie (w dymku). Klik w slowo - dymek z tlumaczeniem
  * + nagranie slowa; klik poza dymkiem go zwija. "Ukończ" (po ostatnim zdaniu) zapisuje opowiesc jako
  * przesluchana (postep lekcji: lessonId = id opowiesci).
+ * Dymek czasownika ma przycisk odmiany: warstwa z VerbView nad opowiescia, jako wpis historii (location.state.verb),
+ * wiec "Wroc" i przycisk wstecz telefonu wracaja do opowiesci w tym samym miejscu.
  */
 export default function StoryReader() {
   const { courseId, storyId } = useParams()
-  const title = useLocation().state?.title
+  const location = useLocation()
+  const navigate = useNavigate()
+  const { title, verb } = location.state ?? {}
   const exit = useBack(`/c/${courseId}/stories`)
   const [story, setStory] = useState(null)
   const [error, setError] = useState('')
   const [revealed, setRevealed] = useState(1) // ile zdan widac
-  const [bubble, setBubble] = useState(null) // { sentence, index, key } - index slowa albo TRANSLATION
+  const [bubble, setBubble] = useBubble() // { sentence, index, key } - index slowa albo TRANSLATION
   const [playing, setPlaying] = useState(null) // indeks odtwarzanego zdania
   const [readingAll, setReadingAll] = useState(false)
   const run = useRef(0) // kazde nowe odtwarzanie uniewaznia poprzednie (takze czytanie calosci)
-  const bubbleRef = useRef(null)
   const playingRef = useRef(null)
 
   useEffect(() => {
@@ -60,31 +65,10 @@ export default function StoryReader() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseId, storyId])
 
-  // Dymek wysrodkowany pod slowem, ale przesuniety tak, zeby miescil sie w obszarze opowiesci
-  // (mierzone po wyrenderowaniu - dziala przy kazdej szerokosci okna i kolumny aplikacji)
-  useLayoutEffect(() => {
-    const el = bubbleRef.current
-    if (!el) return
-    const box = el.closest('.story').getBoundingClientRect()
-    el.style.transform = 'translateX(-50%)'
-    const r = el.getBoundingClientRect()
-    const shift = r.left < box.left ? box.left - r.left : r.right > box.right ? box.right - r.right : 0
-    el.style.transform = `translateX(calc(-50% + ${shift}px))`
-    el.scrollIntoView({ block: 'nearest' }) // przy dolnej krawedzi dymek nie chowa sie pod przyciskami
-  }, [bubble])
-
   // Czytane zdanie zawsze na ekranie
   useEffect(() => {
     playingRef.current?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
   }, [playing, revealed])
-
-  // Klik poza dymkiem zwija go (dymek i slowa zatrzymuja propagacje)
-  useEffect(() => {
-    if (!bubble) return undefined
-    const close = () => setBubble(null)
-    document.addEventListener('click', close)
-    return () => document.removeEventListener('click', close)
-  }, [bubble])
 
   function stopReading() {
     run.current++
@@ -99,10 +83,15 @@ export default function StoryReader() {
   }
 
   // Dzwiek po dotknieciu slowa - gdy dzwieki wlaczone; glosnik w dymku gra zawsze
-  function openWord(e, key, sentence, index) {
-    e.stopPropagation()
+  function openWord(key, sentence, index) {
     setBubble({ key, sentence, index })
     if (effectsOn()) playWord(key)
+  }
+
+  function openVerb(key) {
+    stopReading()
+    setBubble(null)
+    navigate(location.pathname, { state: { ...location.state, verb: { id: story.glossary[key].verb, word: key } } })
   }
 
   function toggleTranslation(e, sentence) {
@@ -146,19 +135,11 @@ export default function StoryReader() {
   }
 
   function renderWord(t, sentence, index) {
-    if (!t.key) return t.raw
-    const open = bubble?.sentence === sentence && bubble.index === index
+    const gloss = story.glossary[t.key]
     return (
-      <span className="story-word-wrap">
-        <button className={`story-word ${open ? 'open' : ''}`}
-          onClick={(e) => openWord(e, t.key, sentence, index)}>{t.raw}</button>
-        {open && (
-          <span ref={bubbleRef} className="word-bubble" role="dialog" onClick={(e) => e.stopPropagation()}>
-            <span className="word-bubble-text">{story.glossary[t.key]?.t ?? '—'}</span>
-            <button className="word-bubble-play" aria-label={`Odtwórz ${t.raw}`} onClick={() => playWord(t.key)}>🔊</button>
-          </span>
-        )}
-      </span>
+      <StoryWord token={t} gloss={gloss} place={`Opowieść · ${story.title}`} open={bubble?.sentence === sentence && bubble.index === index}
+        onOpen={() => openWord(t.key, sentence, index)} onPlay={() => playWord(t.key)}
+        onConjugate={gloss?.verb && (() => openVerb(t.key))} />
     )
   }
 
@@ -175,9 +156,7 @@ export default function StoryReader() {
               <button className={`story-btn ${open ? 'open' : ''}`} aria-label={`Tłumaczenie zdania ${i + 1}`}
                 aria-expanded={open} onClick={(e) => toggleTranslation(e, i)}><TranslateIcon /></button>
               {open && (
-                <span ref={bubbleRef} className="word-bubble sentence" role="dialog" onClick={(e) => e.stopPropagation()}>
-                  <span className="word-bubble-text">{s.translation}</span>
-                </span>
+                <Bubble><span className="word-bubble-text">{s.translation}</span></Bubble>
               )}
             </span>
           </span>
@@ -210,15 +189,22 @@ export default function StoryReader() {
   )
 
   return (
-    <AppShell variant="session" topbar={topbar} footer={footer}>
-      {error && <p className="error-text">{error}</p>}
-      {!story && !error && <p className="empty">Ładowanie...</p>}
-      {story && (
-        <div className="story">
-          <p className="hint">Dotknij słowa, żeby zobaczyć tłumaczenie. „Dalej” odsłania i czyta następne zdanie.</p>
-          <p className="story-text">{story.sentences.slice(0, revealed).map(renderSentence)}</p>
+    <>
+      <AppShell variant="session" topbar={topbar} footer={footer}>
+        {error && <p className="error-text">{error}</p>}
+        {!story && !error && <p className="empty">Ładowanie...</p>}
+        {story && (
+          <div className="story">
+            <p className="hint">Dotknij słowa, żeby zobaczyć tłumaczenie. „Dalej” odsłania i czyta następne zdanie.</p>
+            <p className="story-text">{story.sentences.slice(0, revealed).map(renderSentence)}</p>
+          </div>
+        )}
+      </AppShell>
+      {verb && (
+        <div className="verb-layer">
+          <VerbView courseId={courseId} verbId={verb.id} word={verb.word} onBack={() => navigate(-1)} />
         </div>
       )}
-    </AppShell>
+    </>
   )
 }

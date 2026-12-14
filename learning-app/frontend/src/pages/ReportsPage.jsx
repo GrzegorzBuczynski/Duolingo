@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useBack } from '../hooks/useBack'
-import { deleteFeedback, getAllFeedback, markFeedbackDone } from '../api/feedbackApi'
+import { deleteFeedback, getAllFeedback, markFeedbackDone, rejectFeedback } from '../api/feedbackApi'
 import AppShell from '../components/layout/AppShell'
 import { PageBar } from '../components/layout/SessionBar'
 import { KINDS } from '../components/report/place'
@@ -24,12 +24,14 @@ function asText(f) {
   ].filter(Boolean).join('\n')
 }
 
-function Entry({ item, onDone, onDelete }) {
+function Entry({ item, onDone, onReject, onDelete }) {
   const { place, question, ...rest } = item.context
   return (
     <article className="feedback-item">
       <p>
         <strong>{label(item)}</strong> · {item.username} <small>{when(item.createdAt)}</small>
+        {item.trust === 'low' && <small className="feedback-low"> często odrzucane</small>}
+        {item.outcome === 'rejected' && <small> · odrzucone</small>}
       </p>
       {item.text && <p className="feedback-text">{item.text}</p>}
       {(place || question) && <p className="hint">{[place, question].filter(Boolean).join(' · ')}</p>}
@@ -45,6 +47,7 @@ function Entry({ item, onDone, onDelete }) {
       )}
       <div className="feedback-actions">
         {onDone && <button className="btn small" onClick={() => onDone(item.id)}>Załatwione</button>}
+        {onReject && item.kind !== 'note' && <button className="btn small" onClick={() => onReject(item.id)}>Odrzuć</button>}
         <button className="btn small danger" onClick={() => onDelete(item.id)}>Usuń</button>
       </div>
     </article>
@@ -96,7 +99,8 @@ export default function ReportsPage() {
           <button className="btn small" onClick={copyAll}>{copied ? 'Skopiowano' : 'Kopiuj wszystkie jako tekst'}</button>
         )}
         {open.map((f) => (
-          <Entry key={f.id} item={f} onDone={(id) => run(markFeedbackDone, id)} onDelete={(id) => run(deleteFeedback, id)} />
+          <Entry key={f.id} item={f} onDone={(id) => run(markFeedbackDone, id)}
+            onReject={(id) => run(rejectFeedback, id)} onDelete={(id) => run(deleteFeedback, id)} />
         ))}
         {done.length > 0 && (
           <details className="feedback-done">

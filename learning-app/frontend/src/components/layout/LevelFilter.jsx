@@ -12,7 +12,7 @@ function label(levels, hidden) {
 
 /**
  * Chip w pierwszej linii listy: ktore poziomy sa widoczne (wiele naraz). Arkusz: "Zaznacz / Odznacz wszystkie"
- * i przycisk na kazdy poziom. levels: [{ level, total, done }]; hidden - poziomy ukryte; onChange(hidden).
+ * i przycisk na kazdy poziom. levels: [{ level, total, done }] albo [{ level, note }]; hidden - poziomy ukryte; onChange(hidden).
  */
 export default function LevelFilter({ levels, hidden, onChange }) {
   const [open, setOpen] = useState(false)
@@ -40,7 +40,7 @@ export default function LevelFilter({ levels, hidden, onChange }) {
               <button key={l.level} className={`course-row ${on ? 'active' : ''}`} aria-pressed={on}
                 onClick={() => toggle(l.level)}>
                 <span className="course-row-icon level-code">{l.level}</span>
-                <span className="course-row-text"><small>ukończone {l.done} z {l.total}</small></span>
+                <span className="course-row-text"><small>{l.note ?? `ukończone ${l.done} z ${l.total}`}</small></span>
                 {on && <span className="course-row-check">✓</span>}
               </button>
             )

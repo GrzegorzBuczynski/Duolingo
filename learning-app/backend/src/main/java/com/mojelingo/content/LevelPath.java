@@ -162,7 +162,8 @@ final class LevelPath {
         }
         order.stream().skip(TYPING).filter(c -> c.audioBack() != null).findFirst()
                 .ifPresent(c -> out.add(new QuestionDto("listening", "Odsłuchaj i wpisz, co słyszysz", null,
-                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null, null, null)));
+                        answers(c.back()), null, null, spoken(c.back()), null, null, c.audioBack(), lang, null, null, null,
+                        c.front())));
         return new LessonDto(lesson.title(), List.copyOf(out));
     }
 

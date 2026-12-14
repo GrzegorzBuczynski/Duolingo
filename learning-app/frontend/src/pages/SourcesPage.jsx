@@ -15,6 +15,11 @@ const SOURCES = [
     link: 'http://www.cefr-j.org/',
   },
   {
+    title: 'Odmiana czasowników (EN, ES, FR)',
+    text: 'Formy czasowników na podstawie UniMorph (dane z Wikisłownika), licencja Creative Commons BY-SA 3.0; uzupełnione i złożone w czasy dla MojeLingo.',
+    link: 'https://unimorph.github.io/',
+  },
+  {
     title: 'Głos angielski (nagrania)',
     text: 'Piper, głos en_GB-cori-high — na nagraniach LibriVox (Cori Samuel), domena publiczna.',
     link: 'https://github.com/rhasspy/piper',

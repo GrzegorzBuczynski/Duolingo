@@ -41,6 +41,7 @@ public class ContentService {
     static final String CONTENT_DIR = "/content/";
 
     private final JsonLoader jsonLoader;
+    private final VerbCatalog verbCatalog;
     private final String mediaBaseUrl;
     private final Map<String, VocabSetDto> vocabSets = new HashMap<>();
     private List<CourseDto> courses;
@@ -48,8 +49,10 @@ public class ContentService {
     private Map<String, LevelPath.Lesson> generatedLessons; // klucz: "<kurs>/<lekcja>"
     private Map<String, SentenceLessons.Lesson> sentenceLessons; // klucz jw.
 
-    public ContentService(JsonLoader jsonLoader, @Value("${app.media-base-url:/media/}") String mediaBaseUrl) {
+    public ContentService(JsonLoader jsonLoader, VerbCatalog verbCatalog,
+            @Value("${app.media-base-url:/media/}") String mediaBaseUrl) {
         this.jsonLoader = jsonLoader;
+        this.verbCatalog = verbCatalog;
         this.mediaBaseUrl = mediaBaseUrl;
     }
 
@@ -124,6 +127,7 @@ public class ContentService {
             levels.lessons().forEach((id, lesson) -> loadedLessons.put(courseId + "/" + id, lesson));
             loadedCourses.add(new CourseDto(raw.id(), raw.name(), raw.icon(), raw.lang(), raw.sourceLang(),
                     List.copyOf(path), List.copyOf(allDecks), List.copyOf(stories),
+                    verbCatalog.list(raw.lang(), raw.sourceLang()).size(),
                     raw.vocab(), raw.collectors()));
         }
         courses = List.copyOf(loadedCourses);

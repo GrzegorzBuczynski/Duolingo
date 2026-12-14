@@ -27,6 +27,7 @@ function listeningQuestions(story) {
       prompt: 'Słuchanie',
       question: 'Ułóż usłyszane zdanie',
       text: s.text,
+      translation: s.translation,
       lang: story.lang,
       audio: s.audio,
       audioSlow: s.audioSlow,
